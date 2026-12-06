@@ -24,9 +24,9 @@ Because gas is collisional, dissipative cooling forces it to settle into a thin 
 
 Consider a thin gaseous disk rotating in circular orbits in the gravitational potential of the galactic nucleus.
 
-The total mass enclosed within radius $r$ consists of the central black hole point mass $M_{\text{BH}}$ plus the distributed stellar mass $M_*(r)$
+The total mass enclosed within radius $r$ consists of the central black hole point mass $M_{\text{BH}}$ plus the distributed stellar mass $M_\ast(r)$
 $$M(r) = M_{\text{BH}} + M_*(r) = M_{\text{BH}} + \left(\frac{M}{L}\right)_* L_*(< r)$$
-where $(M/L)_*$ is the stellar mass-to-light ratio and $L_*(< r)$ is the enclosed stellar luminosity obtained by deprojecting the stellar surface brightness profile.
+where $(M/L)_\ast$ is the stellar mass-to-light ratio and $L_\ast(< r)$ is the enclosed stellar luminosity obtained by deprojecting the stellar surface brightness profile.
 
 ### Circular Velocity Equation
 
@@ -38,9 +38,9 @@ $$v_c^2(r) = \frac{G M_{\text{BH}}}{r} + \frac{G M_*(r)}{r}$$
 
 Taking the square root yields the complete circular velocity
 $$v_c(r) = \sqrt{\frac{G M_{\text{BH}}}{r} + \left(\frac{M}{L}\right)_* v_*^2(r)}$$
-where $v_*^2(r) = G L_*(< r) / r$ represents the circular velocity contribution from the stars alone for a unit mass-to-light ratio.
+where $v_\ast^2(r) = G L_\ast(< r) / r$ represents the circular velocity contribution from the stars alone for a unit mass-to-light ratio.
 
-In the innermost regions within the sphere of influence $r \ll r_{\text{infl}} = G M_{\text{BH}} / \sigma_*^2$, the point mass dominates completely ($M_{\text{BH}} \gg M_*(r)$), yielding pure Keplerian rotation
+In the innermost regions within the sphere of influence $r \ll r_{\text{infl}} = G M_{\text{BH}} / \sigma_\ast^2$, the point mass dominates completely ($M_{\text{BH}} \gg M_\ast(r)$), yielding pure Keplerian rotation
 $$v_c(r) \approx \sqrt{\frac{G M_{\text{BH}}}{r}} \propto r^{-1/2}$$
 
 ### Projection onto the Plane of the Sky
@@ -74,9 +74,9 @@ To measure $M_{\text{BH}}$, the theoretical line-of-sight velocity field $v_{\te
 
 ### The Five Steps of Gas Dynamical Modeling
 
-1. Deproject stellar surface brightness - Determine the 3D stellar potential $\Phi_*(r)$ from high-resolution HST imaging.
+1. Deproject stellar surface brightness - Determine the 3D stellar potential $\Phi_\ast(r)$ from high-resolution HST imaging.
 2. Formulate disk geometry - Determine the disk inclination $i$ and position angle $\text{PA}$ from dust lane morphology or outer kinematic contours.
-3. Compute the velocity field - Calculate $v_c(r)$ on a fine sub-pixel grid for trial values of $(M_{\text{BH}}, (M/L)_*)$.
+3. Compute the velocity field - Calculate $v_c(r)$ on a fine sub-pixel grid for trial values of $(M_{\text{BH}}, (M/L)_\ast)$.
 4. Convolve with instrumental PSF and slit transmission - Integrate light passing through the spectrograph aperture (e.g., HST/STIS $0.1'' \times 52''$ slit) convolved with the point spread function $\text{PSF}(x, y)$
 $$\bar{I}(x, y, v) = \iint I_g(x', y') \exp\left[ -\frac{(v - v_{\text{LOS}}(x', y'))^2}{2\sigma_g^2} \right] \text{PSF}(x - x', y - y') dx' dy'$$
 5. Minimum Chi-squared optimization - Compare modeled emission line profiles directly with observed spectra across all spatial pixels along the slit to determine $M_{\text{BH}}$.

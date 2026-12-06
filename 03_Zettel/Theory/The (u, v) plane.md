@@ -27,7 +27,7 @@ According to the Van Cittert-Zernike theorem, the complex visibility $V(u,v)$ me
 
 $$ V(u,v) = \iint I(l,m) e^{-2\pi i(ul + vm)} \, dl\,dm $$
 
-Because $I(l,m)$ is a real-valued intensity, the visibility function has Hermitian symmetry: $V(-u, -v) = V^*(u,v)$. This means every baseline automatically gives you two mirrored points in the (u,v) plane.
+Because $I(l,m)$ is a real-valued intensity, the visibility function has Hermitian symmetry: $V(-u, -v) = V^\ast(u,v)$. This means every baseline automatically gives you two mirrored points in the (u,v) plane.
 
 ---
 

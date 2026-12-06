@@ -4,7 +4,7 @@ title: "Why hot massive stars dominate luminosity"
 ---
 a key qualitative result that comes up repeatedly: even though massive stars are rare in number, they dominate the **integrated luminosity** at almost every wavelength shortward of their peak. answer to obs3.pdf in spoken form.
 
-Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 19-20), 30-31 (non-intersecting Planck curves: more red energy per unit area from a blue star; Wien peak shifting to $2900\text{ \AA}$ at $T = 10^4\text{ K}$; Stefan-Boltzmann $L = 4\pi R^2 \sigma T^4$).
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 19-20), 30-31 (non-intersecting Planck curves: more red energy per unit area from a blue star; Wien peak shifting to $2900\text{Å}$ at $T = 10^4\text{ K}$; Stefan-Boltzmann $L = 4\pi R^2 \sigma T^4$).
 
 ## the Stefan-Boltzmann scaling
 

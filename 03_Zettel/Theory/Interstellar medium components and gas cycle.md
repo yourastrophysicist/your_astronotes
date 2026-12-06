@@ -133,9 +133,9 @@ molecular clouds are the exception, held by their own gravity at $nT \sim 10^5$.
 - [[Interstellar absorption]]
 - [[Milky Way structure]]
 - [[Molecular clouds]]
-- [[Multi-phase structure of the interstellar medium]]
+- Multi-phase structure of the interstellar medium
 - [[Spiral arm kinematics]]
 - [[Stellar populations I II III]]
-- [[Astrophysics_of_the_Interstellar_Medium_MOC]]
+- Astrophysics of the Interstellar Medium
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 

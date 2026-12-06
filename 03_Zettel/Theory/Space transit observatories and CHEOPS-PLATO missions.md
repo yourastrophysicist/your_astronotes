@@ -29,9 +29,9 @@ PLATO (PLAnetary Transits and Oscillations of stars) aims to detect and characte
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[19_CHEOPS_and_PLATO_Missions]]
-- [[18_Space_Transit_Surveys_TTVs_and_Resonances]]
+- Exoplanetary Astrophysics
+- 19 CHEOPS and PLATO Missions
+- 18 Space Transit Surveys TTVs and Resonances
 - [[Transit false positive vetting and blending validation]]
 
 
@@ -39,6 +39,6 @@ PLATO (PLAnetary Transits and Oscillations of stars) aims to detect and characte
 ## Linked References
 
 - [[Transit false positive vetting and blending validation]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

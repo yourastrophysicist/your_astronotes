@@ -20,13 +20,13 @@ $$QE(\lambda) = \frac{N_{e^-}(\lambda)}{N_{\text{photons}}(\lambda)}$$
 - **Deep-Depletion CCDs**: high-resistivity silicon ($d \sim 50?100\, \mu\text{m}$) maximizing near-infrared $QE$ while suppressing interference fringing.
 
 ## Related Notes
-- [[Piotto 04 - CCD Photometry and Noise Characterization]]
+- Piotto 04 - CCD Photometry and Noise Characterization
 - [[CCD Readout Noise and Output Amplifier]]
 
 
 
 ## Linked References
 
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

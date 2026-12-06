@@ -42,8 +42,8 @@ The joint probability density follows an exact 2-dimensional Wishart distributio
 $$-2\ln \mathcal{L}_\ell = (2\ell+1) \left[ \text{Tr}\left( \hat{\mathbf{C}}_\ell \mathbf{C}_\ell^{-1} \right) + \ln \det \mathbf{C}_\ell \right]$$
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[07_CMB_Power_Spectrum_Likelihood_Analysis_and_Cosmic_Variance]]
+- Astro-Statistics_and_Cosmology_MOC
+- 07 CMB Power Spectrum Likelihood Analysis and Cosmic Variance
 - [[CMB angular power spectrum estimator and cosmic variance]]
 - [[Fisher information matrix and Cramer-Rao bound]]
 
@@ -52,6 +52,6 @@ $$-2\ln \mathcal{L}_\ell = (2\ell+1) \left[ \text{Tr}\left( \hat{\mathbf{C}}_\el
 ## Linked References
 
 - [[CMB angular power spectrum estimator and cosmic variance]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

@@ -34,7 +34,7 @@ Stars of different colors attenuate at slightly different rates over the observi
 
 ## Related Notes
 - [[Differential Photometry and Comparison Star Selection]]
-- [[Malavolta 07 - Differential Photometry and Atmospheric Detrending]]
+- Malavolta 07 - Differential Photometry and Atmospheric Detrending
 
 
 
@@ -42,6 +42,6 @@ Stars of different colors attenuate at slightly different rates over the observi
 
 - [[Laboratory Exercise - Ground-Based Differential Photometry with TASTE]]
 - [[Differential Photometry and Comparison Star Selection]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

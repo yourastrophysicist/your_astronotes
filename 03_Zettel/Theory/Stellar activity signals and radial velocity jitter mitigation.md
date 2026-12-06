@@ -26,8 +26,8 @@ activity signals can be distinguished from planetary signals because they alter 
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[14_Stellar_Activity_and_Radial_Velocity_Jitter]]
+- Exoplanetary Astrophysics
+- 14 Stellar Activity and Radial Velocity Jitter
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
 - [[Gaussian Process Regression in Light Curve Detrending]]
 
@@ -36,6 +36,6 @@ activity signals can be distinguished from planetary signals because they alter 
 ## Linked References
 
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

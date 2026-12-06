@@ -9,7 +9,7 @@ a quick comparison of the main image-deconvolution algorithms used in interferom
 ## the deconvolution problem
 
 given:
-- dirty image $I_{\rm dirty} = I_{\rm true} * B_{\rm dirty}$
+- dirty image $I_{\rm dirty} = I_{\rm true} \ast B_{\rm dirty}$
 - dirty beam $B_{\rm dirty}$
 - noise estimate $\sigma$
 

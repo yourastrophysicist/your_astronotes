@@ -20,7 +20,7 @@ the professor (course notes, Section 7, pp. 7.1-7.136; Cassata Topic 3, slides 4
 
 a homogeneous scalar inflaton field $\phi$ has energy density $\rho_\phi = \frac{1}{2}\dot\phi^2 + V(\phi)$ and pressure $P_\phi = \frac{1}{2}\dot\phi^2 - V(\phi)$. When kinetic energy is negligible ($\frac{1}{2}\dot\phi^2 \ll V(\phi)$, slow-roll parameters $\epsilon, |\eta| \ll 1$), $w = P_\phi/\rho_\phi \approx -1$ and $H \approx \sqrt{8\pi G V / 3} \approx \text{const}$.
 
-quantum zero-point fluctuations of $\phi$ exit the Hubble horizon and freeze as classical, Gaussian, adiabatic, nearly scale-invariant scalar perturbations with power spectrum $P_{\rm prim}(k) = A_s (k/k_*)^{n_s - 1}$, predicting a slight red tilt ($n_s = 1 - 6\epsilon + 2\eta < 1$, confirmed by Planck: $n_s = 0.9649 \pm 0.0042$) and primordial tensor gravitational waves ($r = A_t/A_s = 16\epsilon$, bounded by BICEP/Keck + Planck at $r < 0.036$).
+quantum zero-point fluctuations of $\phi$ exit the Hubble horizon and freeze as classical, Gaussian, adiabatic, nearly scale-invariant scalar perturbations with power spectrum $P_{\rm prim}(k) = A_s (k/k_\ast)^{n_s - 1}$, predicting a slight red tilt ($n_s = 1 - 6\epsilon + 2\eta < 1$, confirmed by Planck: $n_s = 0.9649 \pm 0.0042$) and primordial tensor gravitational waves ($r = A_t/A_s = 16\epsilon$, bounded by BICEP/Keck + Planck at $r < 0.036$).
 
 ## what the professor stresses
 

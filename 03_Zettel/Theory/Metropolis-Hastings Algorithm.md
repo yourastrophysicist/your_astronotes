@@ -27,7 +27,7 @@ ensuring that the unique stationary equilibrium distribution of the Markov chain
 ## Related Notes
 - [[Goodman-Weare Affine Invariant Ensemble Sampler]]
 - [[Affine-Invariant Ensemble MCMC with emcee]]
-- [[Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling]]
+- Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling
 
 
 
@@ -35,6 +35,6 @@ ensuring that the unique stationary equilibrium distribution of the Markov chain
 
 - [[Affine-Invariant Ensemble MCMC with emcee]]
 - [[Goodman-Weare Affine Invariant Ensemble Sampler]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

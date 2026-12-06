@@ -12,7 +12,7 @@ if $I_{\rm true}(\mathbf l)$ is the true sky brightness and $\text{PSF}(\mathbf 
 
 $$I_{\rm obs}(\mathbf l) = I_{\rm true}(\mathbf l) * \text{PSF}(\mathbf l)$$
 
-where $*$ denotes convolution. so to recover $I_{\rm true}$, I need to **deconvolve** the PSF — the central problem of image reconstruction.
+where $\ast$ denotes convolution. so to recover $I_{\rm true}$, I need to **deconvolve** the PSF — the central problem of image reconstruction.
 
 ## the diffraction-limited PSF
 

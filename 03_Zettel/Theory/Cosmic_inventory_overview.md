@@ -171,7 +171,7 @@ at galactic scales (spirals, ellipticals) $M/L \sim 10$ in solar units. at clust
 the textbook argument. for a circular orbit at radius $r$ inside a spherical mass distribution $M(r)$:
 $$V^2(r) = \frac{GM(r)}{r}$$
 
-if all the mass is luminous and concentrated in a stellar disk, then beyond the disk edge $r_*$ the mass enclosed is constant and the velocity drops:
+if all the mass is luminous and concentrated in a stellar disk, then beyond the disk edge $r_\ast$ the mass enclosed is constant and the velocity drops:
 $$V(r) \propto \frac{1}{r^{1/2}} \qquad (\text{Keplerian fall-off})$$
 
 ![intro-18.png](../../assets/images/intro-18.png)

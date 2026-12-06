@@ -38,8 +38,8 @@ Under decision theory with a 0-1 loss function $L(\theta, \hat{\theta}) = -\delt
 3. **Asymptotic convergence**: In the limit of infinite informative data ($N \to \infty$), the likelihood gradient scales as $\mathcal{O}(N)$ while the prior gradient remains $\mathcal{O}(1)$, causing $\hat{\theta}_{\rm MAP} \to \hat{\theta}_{\rm MLE}$ by the Bernstein-von Mises theorem.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals]]
+- Astro-Statistics_and_Cosmology_MOC
+- 02 Parameter Estimation Gaussian Noise and Credible Intervals
 - [[Bernstein-von Mises theorem and Bayesian asymptotics]]
 - [[Fisher information matrix and Cramer-Rao bound]]
 
@@ -48,6 +48,6 @@ Under decision theory with a 0-1 loss function $L(\theta, \hat{\theta}) = -\delt
 ## Linked References
 
 - [[Cox theorem and probability as extended logic]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

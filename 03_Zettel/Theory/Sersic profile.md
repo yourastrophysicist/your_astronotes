@@ -70,7 +70,7 @@ $$L(<R_e) = \frac{2\pi n\, e^{b_n} R_e^2 I_e}{b_n^{2n}} \int_0^{b_n} x^{2n - 1} 
 
 where $\gamma(s, x) = \int_0^x t^{s-1} e^{-t} dt$ is the lower incomplete Gamma function.
 
-Equating $L(<R_e) = \frac{1}{2} L$ yields the condition for $b_n$.
+Equating $L(< R_e) = \frac{1}{2} L$ yields the condition for $b_n$.
 
 $$\boxed{\gamma(2n, b_n) = \frac{1}{2} \Gamma(2n)}$$
 

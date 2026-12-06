@@ -31,7 +31,7 @@ high-equivalent-width He II 1640 with weak/absent metal lines is the cleanest Po
 several intriguing candidates have been reported but not yet definitively confirmed:
 
 - **GLASS-z12 / GN-z11**: $z = 10.6$, JADES NIRSpec confirmation, low-metallicity but not Pop III pure.
-- **LAP1-B** (Vanzella et al. 2023): lensed object at $z = 6.6$ with $M_* < 10^4\,M_\odot$, low metallicity, possible early-galaxy candidate.
+- **LAP1-B** (Vanzella et al. 2023): lensed object at $z = 6.6$ with $M_\ast < 10^4\,M_\odot$, low metallicity, possible early-galaxy candidate.
 - **CR7** (Sobral et al. 2015): pre-JWST candidate at $z = 6.6$ with strong He II + weak metal lines. Later observations weakened the Pop III claim.
 - **JADES-GS-z14-0**: $z = 14$, the highest confirmed redshift galaxy as of 2024-25.
 

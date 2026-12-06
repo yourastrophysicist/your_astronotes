@@ -13,7 +13,7 @@ two waves $\psi_1, \psi_2$ at a detector. the detected intensity is $I = \lvert 
 if $\psi_1$ and $\psi_2$ are **coherent** (same source, fixed phase relationship):
 $$I = \lvert \psi_1\rvert^2 + \lvert \psi_2\rvert^2 + 2 \text{Re}\{\psi_1^* \psi_2\}$$
 
-the cross term $2\text{Re}\{\psi_1^* \psi_2\}$ is the interference. depending on the phase, it can be positive (constructive) or negative (destructive).
+the cross term $2\text{Re}\{\psi_1^\ast \psi_2\}$ is the interference. depending on the phase, it can be positive (constructive) or negative (destructive).
 
 if $\psi_1, \psi_2$ are **incoherent** (independent sources, or same source but with phases that vary much faster than the detector integration time), the cross term **averages to zero**:
 $$\langle I \rangle = \langle \vert\psi_1\vert ^2 \rangle + \langle   \vert\psi_2\vert ^2 \rangle = I_1 + I_2$$
@@ -34,7 +34,7 @@ for stellar interferometry: the source is *partially coherent* spatially (becaus
 
 an interferometer combines light from two telescopes with a *common phase reference* (the same astronomical source). the relative phase between the two telescopes is determined by the geometry (path difference) plus the source brightness distribution. it does not vary on detector-integration timescales (modulo atmosphere).
 
-so the interferometer measures the cross-term $\langle \psi_1^* \psi_2 \rangle$ — the **complex coherence function**. this is the *visibility*, and it is what carries the source information.
+so the interferometer measures the cross-term $\langle \psi_1^\ast \psi_2 \rangle$ — the **complex coherence function**. this is the *visibility*, and it is what carries the source information.
 
 ## why imaging telescopes measure incoherent quantities
 

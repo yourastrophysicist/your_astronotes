@@ -127,7 +127,7 @@ likely oral questions:
 - [[Limber equation]]
 - [[Redshift-space distortions]]
 - [[Higher-order correlation functions]]
-- [[08_Galaxy_Clustering_Point_Processes_and_Shot_Noise]]
+- 08 Galaxy Clustering Point Processes and Shot Noise
 - [[Galaxy power spectrum and Poisson shot noise]]
 - [[Feldman-Kaiser-Peacock optimal weighting for galaxy surveys]]
 

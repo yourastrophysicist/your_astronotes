@@ -60,6 +60,6 @@ for close-in terrestrial exoplanets around M dwarfs (easy to detect in transit b
 - [[Earth atmosphere for observations]]
 - [[Atmospheric layers]]
 - [[Greenhouse effect one-layer and multi-layer models]]
-- [[Venus and Mars as comparative planetology, atmosphere, volcanism and tectonics]]
+- Venus and Mars as comparative planetology, atmosphere, volcanism and tectonics
 - [[2026_Earth_atmosphere]]
 - [[2026_Earth_atmosphere_problems]]

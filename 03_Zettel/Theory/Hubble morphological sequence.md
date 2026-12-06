@@ -59,7 +59,7 @@ the historical terms "early-type" and "late-type" were introduced by Hubble unde
 | dominant kinematic support | velocity dispersion $\sigma$ (pressure) | combined $V$ and $\sigma$ | circular rotation $V_{\mathrm{rot}}$ (cold disk) |
 | kinematic ratio $V/\sigma$ | $V/\sigma \lesssim 0.5$ | $V/\sigma \sim 2 - 5$ | $V/\sigma \sim 10 - 20$ |
 | Sersic index $n$ | $n \approx 3 - 6$ ($R^{1/4}$ law) | bulge $n \approx 2 - 4$, disk $n = 1$ | pure exponential disk $n \approx 1$ |
-| cold gas fraction $M_{\mathrm{HI}}/M_*$ | negligible ($< 0.01$) | moderate ($0.05 - 0.20$) | high ($0.30 - 2.0$) |
+| cold gas fraction $M_{\mathrm{HI}}/M_\ast$ | negligible ($< 0.01$) | moderate ($0.05 - 0.20$) | high ($0.30 - 2.0$) |
 | specific SFR ($\text{sSFR}$) | quiescent ($< 10^{-12} \text{ yr}^{-1}$) | moderate ($\sim 10^{-10.5} \text{ yr}^{-1}$) | intense ($\sim 10^{-9.5} \text{ yr}^{-1}$) |
 | optical color $(B - V)$ | red ($B - V \approx 0.9$) | intermediate ($B - V \approx 0.7$) | blue ($B - V \approx 0.4$) |
 | mean stellar age | old ($> 10$ Gyr) | intermediate ($\sim 5 - 8$ Gyr) | young ($\sim 1 - 3$ Gyr) |
@@ -77,7 +77,7 @@ the historical terms "early-type" and "late-type" were introduced by Hubble unde
 | :--- | :--- | :--- |
 | Bulge-to-disk ratio B/D | high (about 0.5 to 1) | low (about 0) |
 | Spiral arm pitch angle | tightly wound | open |
-| Cold gas fraction $M_{\rm HI}/M_*$ | negligible (below 1%) | dominant (above 50%) |
+| Cold gas fraction $M_{\rm HI}/M_\ast$ | negligible (below 1%) | dominant (above 50%) |
 | Specific star formation rate | quiescent (below $10^{-12}$ yr⁻¹) | active (about $10^{-9}$ yr⁻¹) |
 | Kinematic support $V/\sigma$ | pressure supported | rotation supported |
 

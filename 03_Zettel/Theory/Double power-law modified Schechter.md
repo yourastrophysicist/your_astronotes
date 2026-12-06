@@ -13,7 +13,7 @@ The galaxy luminosity function (LF) $\Phi(L) \, dL$ describes the number density
 
 The standard Schechter function is defined as -
 $$\Phi(L) \, dL = \Phi^* \left( \frac{L}{L^*} \right)^\alpha \exp\left( -\frac{L}{L^*} \right) \frac{dL}{L^*}$$
-At the faint end ($L \ll L^*$), it behaves as a pure power law $\Phi(L) \propto L^\alpha$. At the bright end ($L \gg L^*$), the exponential factor $\exp(-L/L^*)$ produces a rapid exponential cutoff.
+At the faint end ($L \ll L^\ast$), it behaves as a pure power law $\Phi(L) \propto L^\alpha$. At the bright end ($L \gg L^\ast$), the exponential factor $\exp(-L/L^\ast)$ produces a rapid exponential cutoff.
 
 ### Physical Breakdown Mechanisms
 1. **Quasar and AGN Accretion Physics** - AGN luminosities are determined by supermassive black hole accretion rates governed by radiative efficiency and fuel supply rather than dark matter halo viral limits. Quasar luminosity functions systematically exhibit power-law bright ends spanning multiple decades in luminosity.
@@ -24,29 +24,29 @@ At the faint end ($L \ll L^*$), it behaves as a pure power law $\Phi(L) \propto 
 
 ## 2. Mathematical Formulation of the Double Power-Law (DPL)
 
-The Double Power-Law luminosity function smoothly joins two power-law regimes across a characteristic transition luminosity $L^*$.
+The Double Power-Law luminosity function smoothly joins two power-law regimes across a characteristic transition luminosity $L^\ast$.
 
 ### Differential Equation in Luminosity
 $$\Phi(L) \, dL = \frac{\Phi^*}{\left( \frac{L}{L^*} \right)^\alpha + \left( \frac{L}{L^*} \right)^\beta} \frac{dL}{L^*}$$
 where -
-- $\Phi^*$ is the characteristic number density normalization (units - $\text{Mpc}^{-3}$).
-- $L^*$ is the characteristic turnover luminosity separating the two asymptotic power-law regimes.
+- $\Phi^\ast$ is the characteristic number density normalization (units - $\text{Mpc}^{-3}$).
+- $L^\ast$ is the characteristic turnover luminosity separating the two asymptotic power-law regimes.
 - $\alpha$ is the faint-end power-law index.
 - $\beta$ is the bright-end power-law index (with $\beta > \alpha$).
 
 ### Asymptotic Limiting Behavior
-1. **Faint-End Limit ($L \ll L^*$)** -
-   When $L \ll L^*$, the term $(L/L^*)^\alpha$ dominates over $(L/L^*)^\beta$ because $\alpha < \beta$ -
+1. **Faint-End Limit ($L \ll L^\ast$)** -
+   When $L \ll L^\ast$, the term $(L/L^\ast)^\alpha$ dominates over $(L/L^\ast)^\beta$ because $\alpha < \beta$ -
    $$\Phi(L) \approx \frac{\Phi^*}{\left( \frac{L}{L^*} \right)^\alpha} \frac{1}{L^*} = \frac{\Phi^*}{L^*} \left( \frac{L}{L^*} \right)^{-\alpha}$$
    Taking the logarithm -
    $$\frac{d\ln \Phi}{d\ln L} \approx -\alpha$$
    This represents a pure power-law slope with index $-\alpha$.
-2. **Bright-End Limit ($L \gg L^*$)** -
-   When $L \gg L^*$, the term $(L/L^*)^\beta$ dominates completely -
+2. **Bright-End Limit ($L \gg L^\ast$)** -
+   When $L \gg L^\ast$, the term $(L/L^\ast)^\beta$ dominates completely -
    $$\Phi(L) \approx \frac{\Phi^*}{\left( \frac{L}{L^*} \right)^\beta} \frac{1}{L^*} = \frac{\Phi^*}{L^*} \left( \frac{L}{L^*} \right)^{-\beta}$$
    Taking the logarithm -
    $$\frac{d\ln \Phi}{d\ln L} \approx -\beta$$
-   This demonstrates that the bright end follows a power law with index $-\beta$, decaying substantially more slowly than the exponential cutoff $\exp(-L/L^*)$ of the Schechter function.
+   This demonstrates that the bright end follows a power law with index $-\beta$, decaying substantially more slowly than the exponential cutoff $\exp(-L/L^\ast)$ of the Schechter function.
 
 ---
 
@@ -63,16 +63,16 @@ Differentiating both sides with respect to $M$ -
 $$\frac{dL}{L^*} = -0.4 \ln(10) \, 10^{-0.4(M - M^*)} \, dM$$
 Using number conservation $|\Phi(M) \, dM| = |\Phi(L) \, dL|$ -
 $$\Phi(M) \, dM = \frac{\Phi^*}{\left[ 10^{-0.4(M - M^*)} \right]^\alpha + \left[ 10^{-0.4(M - M^*)} \right]^\beta} \cdot 0.4 \ln(10) \, 10^{-0.4(M - M^*)} \, dM$$
-Multiplying the numerator and denominator by $10^{0.4(M - M^*)}$ -
+Multiplying the numerator and denominator by $10^{0.4(M - M^\ast)}$ -
 $$\Phi(M) \, dM = \frac{0.4 \ln(10) \, \Phi^*}{10^{0.4(\alpha + 1)(M - M^*)} + 10^{0.4(\beta + 1)(M - M^*)}} \, dM$$
 
 ### Logarithmic Slopes in Magnitude Space
 Taking $\log_{10} \Phi(M)$ and evaluating the asymptotic derivatives -
-- At the faint end ($M \gg M^*$, intrinsically faint) -
+- At the faint end ($M \gg M^\ast$, intrinsically faint) -
   $$\frac{d\log_{10} \Phi(M)}{dM} \to -0.4 (\alpha + 1)$$
-- At the bright end ($M \ll M^*$, intrinsically luminous) -
+- At the bright end ($M \ll M^\ast$, intrinsically luminous) -
   $$\frac{d\log_{10} \Phi(M)}{dM} \to -0.4 (\beta + 1)$$
-In a plot of $\log_{10} \Phi(M)$ versus absolute magnitude $M$, the Double Power-Law appears as two intersecting straight lines connected by a smooth curved transition zone around $M^*$.
+In a plot of $\log_{10} \Phi(M)$ versus absolute magnitude $M$, the Double Power-Law appears as two intersecting straight lines connected by a smooth curved transition zone around $M^\ast$.
 
 ---
 
@@ -81,7 +81,7 @@ In a plot of $\log_{10} \Phi(M)$ versus absolute magnitude $M$, the Double Power
 ### Total Number Density Integral
 The total comoving number density of galaxies is obtained by integrating over all luminosities -
 $$n_{\mathrm{tot}} = \int_0^\infty \Phi(L) \, dL = \Phi^* \int_0^\infty \frac{1}{\left(\frac{L}{L^*}\right)^\alpha + \left(\frac{L}{L^*}\right)^\beta} \frac{dL}{L^*}$$
-Let $u \equiv L / L^*$, so $du = dL / L^*$ -
+Let $u \equiv L / L^\ast$, so $du = dL / L^\ast$ -
 $$n_{\mathrm{tot}} = \Phi^* \int_0^\infty \frac{du}{u^\alpha + u^\beta} = \Phi^* \int_0^\infty \frac{u^{-\alpha}}{1 + u^{\beta - \alpha}} \, du$$
 Let $t = u^{\beta - \alpha}$, so $u = t^{1/(\beta - \alpha)}$ and $du = \frac{1}{\beta - \alpha} t^{\frac{1}{\beta - \alpha} - 1} \, dt$ -
 $$n_{\mathrm{tot}} = \frac{\Phi^*}{\beta - \alpha} \int_0^\infty \frac{t^{\frac{1 - \alpha}{\beta - \alpha} - 1}}{1 + t} \, dt$$
@@ -102,8 +102,8 @@ For infrared starburst galaxies observed by the IRAS satellite, Saunders et al. 
 
 ### Mathematical Formulation
 $$\Phi(L) \, dL = \Phi^* \left( \frac{L}{L^*} \right)^{1 - \alpha} \exp\left[ -\frac{1}{2\sigma^2} \log_{10}^2\left( 1 + \frac{L}{L^*} \right) \right] \frac{dL}{L^*}$$
-- For low luminosities ($L \ll L^*$), $\log_{10}(1 + L/L^*) \approx \frac{L}{L^* \ln 10} \to 0$. The exponential factor approaches unity, recovering a pure power law $\Phi(L) \propto L^{-\alpha}$.
-- For high luminosities ($L \gg L^*$), $\log_{10}(1 + L/L^*) \approx \log_{10}(L/L^*)$. The distribution behaves as a Gaussian in logarithmic luminosity (a log-normal tail) -
+- For low luminosities ($L \ll L^\ast$), $\log_{10}(1 + L/L^\ast) \approx \frac{L}{L^\ast \ln 10} \to 0$. The exponential factor approaches unity, recovering a pure power law $\Phi(L) \propto L^{-\alpha}$.
+- For high luminosities ($L \gg L^\ast$), $\log_{10}(1 + L/L^\ast) \approx \log_{10}(L/L^\ast)$. The distribution behaves as a Gaussian in logarithmic luminosity (a log-normal tail) -
   $$\Phi(L) \propto \exp\left[ -\frac{1}{2\sigma^2} \log_{10}^2\left( \frac{L}{L^*} \right) \right]$$
 Because a log-normal function decays far more gradually than an exponential ($\exp(-\log^2 x)$ decays slower than $\exp(-x)$ as $x \to \infty$), the Saunders function accurately reproduces the high space densities of Ultra-Luminous Infrared Galaxies (ULIRGs).
 
@@ -123,13 +123,13 @@ Because a log-normal function decays far more gradually than an exponential ($\e
 When asked by Prof. Pizzella - *"Why does the Schechter function fail at the bright end in certain galaxy populations, and how do we model them mathematically?"*
 
 1. **State the physical limitations of the Schechter function** -
-   - Write on the board - $\Phi(L) \propto (L/L^*)^\alpha \exp(-L/L^*)$.
-   - Explain - *"The exponential cutoff $\exp(-L/L^*)$ physically reflects the exponential drop in the dark matter halo mass function combined with catastrophic AGN feedback quenching in massive local galaxies. However, in three major astrophysical contexts, this cutoff fails - (1) high-redshift galaxies at $z \gtrsim 6$, (2) quasars and AGNs, and (3) luminous infrared starbursts."*
+   - Write on the board - $\Phi(L) \propto (L/L^\ast)^\alpha \exp(-L/L^\ast)$.
+   - Explain - *"The exponential cutoff $\exp(-L/L^\ast)$ physically reflects the exponential drop in the dark matter halo mass function combined with catastrophic AGN feedback quenching in massive local galaxies. However, in three major astrophysical contexts, this cutoff fails - (1) high-redshift galaxies at $z \gtrsim 6$, (2) quasars and AGNs, and (3) luminous infrared starbursts."*
 
 2. **Write the Double Power-Law formulation** -
    - Write on the board -
      $$\Phi(L) \, dL = \frac{\Phi^*}{(L/L^*)^\alpha + (L/L^*)^\beta} \frac{dL}{L^*}$$
-   - Demonstrate the limits - *"When $L \ll L^*$, the $(L/L^*)^\alpha$ term dominates, giving a faint-end power law with index $-\alpha$. When $L \gg L^*$, the $(L/L^*)^\beta$ term dominates, giving a bright-end power law with index $-\beta$."*
+   - Demonstrate the limits - *"When $L \ll L^\ast$, the $(L/L^\ast)^\alpha$ term dominates, giving a faint-end power law with index $-\alpha$. When $L \gg L^\ast$, the $(L/L^\ast)^\beta$ term dominates, giving a bright-end power law with index $-\beta$."*
 
 3. **Convert to absolute magnitudes** -
    - Write on the board -
@@ -137,7 +137,7 @@ When asked by Prof. Pizzella - *"Why does the Schechter function fail at the bri
    - Draw the diagram showing that on a logarithmic plot, the DPL is represented by two straight lines with asymptotic slopes $-0.4(\alpha + 1)$ and $-0.4(\beta + 1)$.
 
 4. **Mention the Saunders modified Schechter formulation** -
-   - Write the log-normal tail $\exp[ -\frac{1}{2\sigma^2} \log_{10}^2(1 + L/L^*) ]$.
+   - Write the log-normal tail $\exp[ -\frac{1}{2\sigma^2} \log_{10}^2(1 + L/L^\ast) ]$.
    - Conclude - *"This log-normal tail accounts for the excess of dusty starbursts observed by IRAS and sub-millimeter surveys where merger-driven star formation produces extreme infrared luminosities."*
 
 ---
@@ -169,7 +169,7 @@ When asked by Prof. Pizzella - *"Why does the Schechter function fail at the bri
 
 ## worked example
 
-a double power law $\phi(L) = \phi^*/[(L/L^*)^{-\alpha} + (L/L^*)^{-\beta}]$ falls more slowly than a Schechter function at the bright end. it fits quasars and the infrared luminosity function better.
+a double power law $\phi(L) = \phi^\ast/[(L/L^\ast)^{-\alpha} + (L/L^\ast)^{-\beta}]$ falls more slowly than a Schechter function at the bright end. it fits quasars and the infrared luminosity function better.
 
 
 <!-- sources:wiki-arxiv -->

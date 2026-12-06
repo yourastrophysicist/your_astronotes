@@ -11,7 +11,7 @@ $$X^+ + e^-(KE) \to X^*(n) + h\nu$$
 where:
 - $X^+$ is the recombining ion.
 - $e^-$ has kinetic energy $E_e = (1/2)m_e v^2$.
-- $X^*(n)$ is the final atom in level $n$ with binding energy $\chi_n$ relative to ionisation.
+- $X^\ast(n)$ is the final atom in level $n$ with binding energy $\chi_n$ relative to ionisation.
 - the photon carries $h\nu = \chi_n + E_e$.
 
 so the photon energy is $\ge \chi_n$, the binding energy of the final level. recombinations to the ground produce **above the ionisation edge** continuum; to $n=2$ produce **above the Balmer edge** continuum; etc.

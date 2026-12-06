@@ -49,8 +49,8 @@ Conditioning suppresses uncertainty: $\Sigma_{1\mid2} \le \Sigma_{11}$, with equ
 - **Gaussian Process regression**: Conditioning a non-parametric function distribution on observational flux measurements.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[03_Multivariate_Gaussians_Marginalization_Conditioning_and_Linear_Models]]
+- Astro-Statistics_and_Cosmology_MOC
+- 03 Multivariate Gaussians Marginalization Conditioning and Linear Models
 - [[Generalized least squares and correlated measurement errors]]
 - [[Gaussian Process Regression in Light Curve Detrending]]
 
@@ -62,6 +62,6 @@ Conditioning suppresses uncertainty: $\Sigma_{1\mid2} \le \Sigma_{11}$, with equ
 - [[Generalized least squares and correlated measurement errors]]
 - [[Marginalized versus conditional parameter errors in Fisher forecasting]]
 - [[Principle of maximum entropy in prior assignment]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

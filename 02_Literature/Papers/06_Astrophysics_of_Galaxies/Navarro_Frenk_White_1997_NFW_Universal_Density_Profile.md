@@ -34,13 +34,13 @@ $$M(<r) = 4\pi\rho_0 r_s^3\left[\ln\!\left(1+\frac{r}{r_s}\right) - \frac{r/r_s}
 $$c \equiv \frac{r_{200}}{r_s}, \qquad M_{200} = \frac{4}{3}\pi r_{200}^3\,(200\,\rho_{\mathrm{crit}})$$
 The simulations show $c$ decreases systematically with increasing halo mass (more massive halos, which assemble later in hierarchical clustering, are less concentrated), providing a testable mass-concentration relation.
 
-**Circular velocity profile**, from $v_c^2(r) = GM(<r)/r$:
+**Circular velocity profile**, from $v_c^2(r) = GM(< r)/r$:
 $$v_c^2(r) = \frac{4\pi G\rho_0 r_s^3}{r}\left[\ln\!\left(1+\frac{r}{r_s}\right) - \frac{r/r_s}{1+r/r_s}\right]$$
 
 **Asymptotic regimes**:
 - $r\ll r_s$: $\rho(r)\to\rho_0 r_s/r$, the characteristic NFW cuspy inner profile, $\rho\propto r^{-1}$ — this central cusp is the origin of the long-standing "core-cusp problem" in comparing NFW predictions to the shallower cores inferred in some low-surface-brightness and dwarf-galaxy rotation curves.
 - $r\gg r_s$: $\rho(r)\to\rho_0 r_s^3/r^3$, steeply declining, ensuring finite (logarithmically divergent, but slowly) total mass when integrated to large radius.
-- $M(<r)$ as $r\to0$: $M(<r)\to 4\pi\rho_0 r_s^3(r/r_s)^2/2$, finite and well-behaved despite the diverging central density, since $\rho r^2\to\rho_0 r_s^2 (r/r_s)$ remains integrable.
+- $M(< r)$ as $r\to0$: $M(< r)\to 4\pi\rho_0 r_s^3(r/r_s)^2/2$, finite and well-behaved despite the diverging central density, since $\rho r^2\to\rho_0 r_s^2 (r/r_s)$ remains integrable.
 
 ---
 
@@ -59,6 +59,6 @@ $$v_c^2(r) = \frac{4\pi G\rho_0 r_s^3}{r}\left[\ln\!\left(1+\frac{r}{r_s}\right)
 ---
 
 ## Vault Cross-References
-- Core Theory: [[NFW Dark Matter Halo Profile]], [[Jeans Equations and Virial Theorem]]
+- Core Theory: NFW Dark Matter Halo Profile, Jeans Equations and Virial Theorem
 - Related: [[Tully-Fisher relation]], [[Low surface brightness galaxies]]
 - Map of Content: [[Astrophysics_of_Galaxies_MOC]], [[Observational_Cosmology_MOC]]

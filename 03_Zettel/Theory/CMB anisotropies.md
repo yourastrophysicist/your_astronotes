@@ -2,7 +2,7 @@
 layout: "default"
 title: "CMB anisotropies"
 ---
-**CMB anisotropies** are the tiny ($\Delta T/T \sim 10^{-5}$) directional temperature fluctuations around the $2.7255$ K mean, encoding the primordial density perturbations at the surface of last scattering ($z_* \approx 1090$).
+**CMB anisotropies** are the tiny ($\Delta T/T \sim 10^{-5}$) directional temperature fluctuations around the $2.7255$ K mean, encoding the primordial density perturbations at the surface of last scattering ($z_\ast \approx 1090$).
 
 ## definition
 
@@ -22,7 +22,7 @@ the professor (course notes, Section 6; Chapter 6-a slides, slides 4-6, 25, 37-4
 
 ## thickness of the last-scattering surface (Chapter 6-a, slides 38-40)
 
-recombination is not instantaneous; the visibility function has width $\Delta z \approx 120$ around $z_* \approx 1090$. That corresponds to a comoving thickness $\Delta r \approx 10\,(\Omega_m h^2)^{-1/2}\,\text{Mpc} \approx 23$ Mpc (proper thickness $\Delta x \approx 23$ kpc), enclosing a rich-cluster mass $M \approx 8\times 10^{14}\,M_\odot$ and subtending $\vartheta = \Delta x / d_A \approx 6'$ ($\ell \approx 2000$). Perturbations smaller than $6'$ are washed out by averaging along the line of sight and by **Silk diffusion damping** (random walk of photons with mean free path $\lambda_{\rm mfp} = (n_e \sigma_T)^{-1}$, Chapter 6-b slides 21-24).
+recombination is not instantaneous; the visibility function has width $\Delta z \approx 120$ around $z_\ast \approx 1090$. That corresponds to a comoving thickness $\Delta r \approx 10\,(\Omega_m h^2)^{-1/2}\,\text{Mpc} \approx 23$ Mpc (proper thickness $\Delta x \approx 23$ kpc), enclosing a rich-cluster mass $M \approx 8\times 10^{14}\,M_\odot$ and subtending $\vartheta = \Delta x / d_A \approx 6'$ ($\ell \approx 2000$). Perturbations smaller than $6'$ are washed out by averaging along the line of sight and by **Silk diffusion damping** (random walk of photons with mean free path $\lambda_{\rm mfp} = (n_e \sigma_T)^{-1}$, Chapter 6-b slides 21-24).
 
 ![obscos_deck_ch6a_s38.png](../../assets/images/obscos_deck_ch6a_s38.png)
 *Thickness of the last-scattering surface ($\Delta z = 120$, comoving $\Delta r = 23$ Mpc, enclosed mass $\approx 8\times 10^{14}\,M_\odot$, angular scale $\vartheta \simeq 6'$ or $\ell \approx 2000$) (Chapter 6-a slides, slide 38).*

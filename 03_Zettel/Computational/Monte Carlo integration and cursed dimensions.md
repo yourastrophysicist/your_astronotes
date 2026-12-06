@@ -38,14 +38,14 @@ Crucially, the convergence rate $N^{-1/2}$ is completely independent of the dime
 
 ## Importance Sampling and Variance Reduction
 
-The sample variance $\sigma_f^2 = \text{Var}_p[f(X)/p(X)]$ determines the precision. The optimal sampling density $p^*(x)$ that minimizes variance to zero is:
+The sample variance $\sigma_f^2 = \text{Var}_p[f(X)/p(X)]$ determines the precision. The optimal sampling density $p^\ast(x)$ that minimizes variance to zero is:
 $$p^*(x) = \frac{\lvert f(x)\rvert}{\int \lvert f(x')\rvert \, dx'}$$
 
 Importance sampling chooses an analytical proposal $q(x)$ that closely matches the shape and tails of $\lvert f(x)\rvert$, concentrating samples where the integrand has support and dramatically reducing the variance of cosmological observables.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]]
+- Astro-Statistics_and_Cosmology_MOC
+- 05 Monte Carlo Metropolis Hastings and MCMC Convergence Diagnostics
 - [[Metropolis-Hastings algorithm and detailed balance]]
 - [[Parallel computing architectures and Amdahl scaling laws]]
 
@@ -53,6 +53,6 @@ Importance sampling chooses an analytical proposal $q(x)$ that closely matches t
 
 ## Linked References
 
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

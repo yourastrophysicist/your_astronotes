@@ -68,9 +68,9 @@ to compare observed galaxy spectra to Lick/IDS models, three systematic correcti
 1. **spectral resolution matching**:
    - original Lick/IDS spectra had wavelength-dependent resolution FWHM $\approx 8.4\text{--}11.5$ Å.
    - modern higher-resolution spectra (e.g., SDSS at $\sim 2.5$ Å FWHM) must be smoothed by a Gaussian kernel with $\sigma_{\rm smooth}(\lambda) = \sqrt{\sigma_{\rm Lick}^2(\lambda) - \sigma_{\rm obs}^2(\lambda)}$.
-2. **velocity dispersion broadening ($\sigma_*$)**:
+2. **velocity dispersion broadening ($\sigma_\ast$)**:
    - stellar random motions in early-type galaxies Doppler-broaden absorption lines, smearing flux out of the central index window and lowering the measured EW.
-   - spectra are corrected via kinematic broadening calibration curves derived by convolving stellar templates with a range of velocity dispersions $\sigma_*$.
+   - spectra are corrected via kinematic broadening calibration curves derived by convolving stellar templates with a range of velocity dispersions $\sigma_\ast$.
 3. **nebular emission infill**:
    - ionized gas in star-forming galaxies, LINERs, or cooling flows produces $\mathrm{H}\beta$ emission that directly cancels the stellar $\mathrm{H}\beta$ absorption trough, falsely making the population appear ancient.
    - infill is corrected by spectral fitting (e.g., using **gandalf** or **pPXF**) to measure and subtract pure gas emission lines before computing indices.

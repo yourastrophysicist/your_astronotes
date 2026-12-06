@@ -432,18 +432,28 @@ document.addEventListener('DOMContentLoaded', () => {
     const pages = window.sitePages || (typeof sitePages !== 'undefined' && Array.isArray(sitePages) ? sitePages : []);
     if (!pages || pages.length === 0) return;
 
+    function normalizeWikiKey(str) {
+      return (str || '')
+        .replace(/[\u2018\u2019\u2032]/g, "'")
+        .replace(/[\u201C\u201D]/g, '"')
+        .replace(/[\u2013\u2014]/g, '-')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .toLowerCase();
+    }
+
     const pageByTitle = new Map();
     const pageByBasename = new Map();
 
     pages.forEach(p => {
       if (!p || !p.url) return;
       if (p.title) {
-        pageByTitle.set(p.title.trim().toLowerCase(), p.url);
+        pageByTitle.set(normalizeWikiKey(p.title), p.url);
       }
       if (p.path) {
         const parts = p.path.split('/');
         const fname = parts[parts.length - 1];
-        const base = fname.replace(/\.md$/, '').trim().toLowerCase();
+        const base = normalizeWikiKey(fname.replace(/\.md$/, ''));
         pageByBasename.set(base, p.url);
       }
     });
@@ -479,7 +489,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Matches the heading ids kramdown generates
     function slugifyHeading(h) {
-      return h.toLowerCase()
+      return (h || '')
+        .replace(/[\u2018\u2019\u2032]/g, "'")
+        .replace(/[\u201C\u201D]/g, '"')
+        .replace(/[\u2013\u2014]/g, '-')
+        .toLowerCase()
         .replace(/[^\p{L}\p{N}\s_-]/gu, '')
         .trim()
         .replace(/\s+/g, '-');
@@ -507,9 +521,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         // [[folder/Note]] and [[Note.md]] resolve by file name, as in Obsidian
-        const key = target.split('/').pop().replace(/\.md$/i, '').trim().toLowerCase();
+        const normTarget = normalizeWikiKey(target);
+        const key = normalizeWikiKey(target.split('/').pop().replace(/\.md$/i, ''));
         const resolvedUrl = target
-          ? pageByTitle.get(target.toLowerCase()) || pageByBasename.get(key) || pageByTitle.get(key)
+          ? pageByTitle.get(normTarget) || pageByBasename.get(key) || pageByTitle.get(key)
           : '';
 
         if (resolvedUrl || (!target && anchor)) {

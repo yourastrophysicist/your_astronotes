@@ -109,7 +109,7 @@ $$T_s = T_{\rm eff} \left(1 - \frac{\varepsilon}{2}\right)^{-1/4}.$$
 $$T_s = (N + 1)^{1/4} T_{\rm eff}.$$
 Venus ($T_s \approx 737$ K, $T_{\rm eff} \approx 230$ K) requires $N+1 = (737/230)^4 \approx 105$, i.e. $N \approx 104$ ideal layers. This is a visualization of large IR optical depth, not literal shells; real atmospheres saturate because of spectral windows, convection, pressure/temperature-dependent opacity, and clouds/aerosols. Homonuclear diatomics ($\mathrm{N_2, O_2}$) lack permanent electric dipoles and are IR-inactive, whereas $\mathrm{H_2O, CO_2, CH_4, O_3}$ have strong IR-active rotational-vibrational modes.
 
-Related zettels: [[Greenhouse effect one-layer and multi-layer models]], [[Planet equilibrium temperature from the Bond albedo, and the internal heat that lifts giant planets above it]].
+Related zettels: [[Greenhouse effect one-layer and multi-layer models]], Planet equilibrium temperature from the Bond albedo, and the internal heat that lifts giant planets above it.
 
 ---
 

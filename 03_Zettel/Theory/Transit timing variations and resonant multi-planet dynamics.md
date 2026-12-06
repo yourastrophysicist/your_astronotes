@@ -34,9 +34,9 @@ TTVs provide a method to weigh exoplanets that are too small, too distant, or ar
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[18_Space_Transit_Surveys_TTVs_and_Resonances]]
-- [[22_Case_Study_K2_19_System_and_Atmospheric_Dynamics]]
+- Exoplanetary Astrophysics
+- 18 Space Transit Surveys TTVs and Resonances
+- 22 Case Study K2 19 System and Atmospheric Dynamics
 - [[Mandel-Agol analytical transit light curve model]]
 
 
@@ -44,6 +44,6 @@ TTVs provide a method to weigh exoplanets that are too small, too distant, or ar
 ## Linked References
 
 - [[Millisecond pulsar timing and planetary companions]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

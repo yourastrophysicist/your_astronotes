@@ -44,7 +44,7 @@ We connect the unobservable physical quantities ($M, \langle v^2 \rangle, r_g$) 
 
 2. **Total Luminosity -**
    $$L = c_2 \langle I \rangle_e R_e^2$$
-   By definition of mean surface brightness within $R_e$, the enclosed luminosity is $L(<R_e) = \pi R_e^2 \langle I \rangle_e = \frac{1}{2} L$, so $c_2 = 2\pi$.
+   By definition of mean surface brightness within $R_e$, the enclosed luminosity is $L(< R_e) = \pi R_e^2 \langle I \rangle_e = \frac{1}{2} L$, so $c_2 = 2\pi$.
 
 ### Step 3 - Deriving the Scaling Relation
 Define the dynamical mass-to-light ratio $\Upsilon \equiv \frac{M}{L}$.

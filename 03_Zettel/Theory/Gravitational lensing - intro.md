@@ -47,7 +47,7 @@ the deflection does not depend on photon energy, so lensing is **achromatic** (n
 ### strong lensing
 mass concentration is high enough to produce **multiple images** of the same background source, possibly with **arcs** or **rings** ("Einstein ring" if perfectly aligned).
 
-requires $\Sigma > \Sigma^* = \frac{c^2}{4\pi G}\frac{D_S}{D_D D_{DS}}$ (notes [2.11]). numerically $\Sigma^* \approx 0.35\ \text{g cm}^{-2}\,(D/1\,\text{Gpc})^{-1} = 3.5\ \text{kg m}^{-2}\,(D/1\,\text{Gpc})^{-1}$ with $D = D_D D_{DS}/D_S$ (my check), so a few kg/m$^2$ at typical galaxy distances. occurs in galaxy clusters + dense individual galaxies.
+requires $\Sigma > \Sigma^\ast = \frac{c^2}{4\pi G}\frac{D_S}{D_D D_{DS}}$ (notes [2.11]). numerically $\Sigma^\ast \approx 0.35\ \text{g cm}^{-2}\,(D/1\,\text{Gpc})^{-1} = 3.5\ \text{kg m}^{-2}\,(D/1\,\text{Gpc})^{-1}$ with $D = D_D D_{DS}/D_S$ (my check), so a few kg/m$^2$ at typical galaxy distances. occurs in galaxy clusters + dense individual galaxies.
 
 ### weak lensing
 mass distribution is **diffuse** + the deflection is small ($\Delta\theta \ll \theta_{\rm source}$). produces small **shape distortions** of background galaxies (~$1\%$ ellipticity changes), not multiple images.
@@ -61,7 +61,7 @@ a single compact object (star, planet, dark-matter MACHO) crosses the line of si
 
 a photon travelling through cosmic structure on its way from a source at $d_S$ to the observer is **continuously deflected** by intervening matter. the **convergence** $\kappa$ of light bundles encodes the matter distribution.
 
-the notes make the point with "the Universe at large as a lens" (pp. 2.10-2.11): the mean projected density out to the Hubble radius is of the same order as $\Sigma^*$ for $D = c/H_0$ (about 0.1 g cm$^{-2}$, [2.12b]), so lensing by the whole universe is not negligible. the notes connect this to the turnover of the angular size-redshift relation near $z \sim 1$ ([[Angular diameter distance]]).
+the notes make the point with "the Universe at large as a lens" (pp. 2.10-2.11): the mean projected density out to the Hubble radius is of the same order as $\Sigma^\ast$ for $D = c/H_0$ (about 0.1 g cm$^{-2}$, [2.12b]), so lensing by the whole universe is not negligible. the notes connect this to the turnover of the angular size-redshift relation near $z \sim 1$ ([[Angular diameter distance]]).
 
 modern cosmological weak lensing surveys (DES, KiDS, HSC, Euclid) measure $\kappa$ statistics and constrain $\Omega_m, \sigma_8$, dark energy.
 
@@ -109,7 +109,7 @@ the Sun deflects starlight by $\hat\alpha = 4GM_\odot/(c^2R_\odot) = 1.75''$. Ne
 
 likely oral questions:
 - *what is gravitational lensing and why is it useful in cosmology?* GR deflection; measures total mass without bias; gives $H_0$, $\Omega_\Lambda$, $\sigma_8$.
-- *strong, weak, micro: what separates them?* $\Sigma$ versus $\Sigma^*$, and whether images are resolved.
+- *strong, weak, micro: what separates them?* $\Sigma$ versus $\Sigma^\ast$, and whether images are resolved.
 - *why is lensing achromatic?* the null geodesic does not depend on photon energy ([2.1]-[2.2]).
 
 ## where it goes wrong

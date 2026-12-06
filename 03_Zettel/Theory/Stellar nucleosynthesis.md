@@ -83,7 +83,7 @@ when core hydrogen is exhausted, the core contracts until $T_c \sim 10^8$ K and 
 
 because ${}^8\text{Be}$ is wildly unstable (decaying back into two alphas in $10^{-16}$ s), helium fusion requires an almost simultaneous 3-body collision:
 1. ${}^4\text{He} + {}^4\text{He} \rightleftharpoons {}^8\text{Be} - 92 \text{ keV}$ (unstable equilibrium concentration).
-2. ${}^8\text{Be} + {}^4\text{He} \to {}^{12}\text{C}^* \to {}^{12}\text{C} + \gamma$ ($Q = 7.27$ MeV).
+2. ${}^8\text{Be} + {}^4\text{He} \to {}^{12}\text{C}^\ast \to {}^{12}\text{C} + \gamma$ ($Q = 7.27$ MeV).
 
 Fred Hoyle (1954) famously predicted that this reaction would be impossibly slow unless ${}^{12}\text{C}$ possessed an excited nuclear resonance state at exactly $7.65$ MeV (the **Hoyle state**), which was subsequently confirmed experimentally by Willy Fowler.
 

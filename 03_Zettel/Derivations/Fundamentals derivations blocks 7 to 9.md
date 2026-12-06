@@ -203,11 +203,11 @@ entropy density of a relativistic plasma:
 
 $$s = \frac{\rho + p}{T} = \frac{4}{3} \frac{\rho}{T} = \frac{2\pi^2}{45} g_{*s}(T)\, T^3$$
 
-with the analogous $g_{*s} = \sum_b g_i (T_i/T)^3 + (7/8)\sum_f g_i (T_i/T)^3$. (note: $T^3$ inside the sum, not $T^4$.) entropy per comoving volume is conserved during the expansion:
+with the analogous $g_{\ast s} = \sum_b g_i (T_i/T)^3 + (7/8)\sum_f g_i (T_i/T)^3$. (note: $T^3$ inside the sum, not $T^4$.) entropy per comoving volume is conserved during the expansion:
 
 $$\boxed{\,S = s a^3 = \frac{2\pi^2}{45} g_{*s} T^3 a^3 = \text{const}\,}$$
 
-so when $g_{*s}$ is constant: $T \propto 1/a$. when $g_{*s}$ drops (a species annihilates and dumps its entropy into the rest), the temperature of the species that received the entropy *increases* relative to what $1/a$ would predict.
+so when $g_{\ast s}$ is constant: $T \propto 1/a$. when $g_{\ast s}$ drops (a species annihilates and dumps its entropy into the rest), the temperature of the species that received the entropy *increases* relative to what $1/a$ would predict.
 
 ## 8.4 temperature-time relation
 
@@ -241,11 +241,11 @@ just after neutrino decoupling at $T \sim 1$ MeV, the bath contains $\gamma + e^
 
 as $T$ drops below $m_e \sim 0.511$ MeV, $e^\pm$ pairs annihilate to photons. their entropy is dumped into the photon bath only, not the neutrino bath.
 
-count $g_{*s}$ for the photon-coupled bath:
+count $g_{\ast s}$ for the photon-coupled bath:
 
-before $e^\pm$ annihilation: $g_{*s}^{(\gamma)} = g_\gamma + (7/8)(g_{e^-} + g_{e^+}) = 2 + (7/8)(4) = 11/2$.
+before $e^\pm$ annihilation: $g_{\ast s}^{(\gamma)} = g_\gamma + (7/8)(g_{e^-} + g_{e^+}) = 2 + (7/8)(4) = 11/2$.
 
-after: $g_{*s}^{(\gamma)} = g_\gamma = 2$.
+after: $g_{\ast s}^{(\gamma)} = g_\gamma = 2$.
 
 entropy conservation in the photon-coupled bath ($s_\gamma a^3$ const):
 
@@ -484,11 +484,11 @@ if I had to compress all of blocks 7-9 onto one page, this is what would be on i
 | acceleration | differentiate Friedmann + sub continuity | combine | $\ddot a/a = -(4\pi G/3)(\rho + 3p/c^2) + \Lambda/3$ |
 | $1+z$ | RW null geodesic, two crests | $\delta t / a$ const | $1+z = a_0/a_e$ |
 | $d_L$ | flux = $L/4\pi d_L^2$, photon redshift + time dilation | two factors of $(1+z)$ | $d_L = (1+z)^2 d_A = (1+z) d_C$ |
-| $\rho_R$ | BE / FD integrals | fermion 7/8 factor | $\rho_R = (\pi^2/30) g_* T^4$ |
-| $sa^3 = $ const | $s = (\rho+p)/T$, adiabatic expansion | $g_{*s} T^3 a^3$ const | $T \propto 1/a$ when $g_{*s}$ const |
-| $T(t)$ | radiation Friedmann + $a \propto t^{1/2}$ | $H = 1/(2t)$ | $t \approx 2.4/\sqrt{g_*}\,(1\,\text{MeV}/T)^2$ s |
+| $\rho_R$ | BE / FD integrals | fermion 7/8 factor | $\rho_R = (\pi^2/30) g_\ast T^4$ |
+| $sa^3 = $ const | $s = (\rho+p)/T$, adiabatic expansion | $g_{\ast s} T^3 a^3$ const | $T \propto 1/a$ when $g_{\ast s}$ const |
+| $T(t)$ | radiation Friedmann + $a \propto t^{1/2}$ | $H = 1/(2t)$ | $t \approx 2.4/\sqrt{g_\ast}\,(1\,\text{MeV}/T)^2$ s |
 | decoupling | $\Gamma \sim H$ | $G_F^2 T^5 \sim T^2/M_{Pl}$ | $T_{dec,\nu} \sim 1$ MeV |
-| $T_\nu/T_\gamma$ | $g_{*s,\gamma}$ goes $11/2 \to 2$ at $e^\pm$ annihil | only photons get the entropy | $(4/11)^{1/3}$ |
+| $T_\nu/T_\gamma$ | $g_{\ast s,\gamma}$ goes $11/2 \to 2$ at $e^\pm$ annihil | only photons get the entropy | $(4/11)^{1/3}$ |
 | Saha | $\mu_e + \mu_p = \mu_H$ | non-rel equilibrium n | $X_e^2/(1-X_e) = (1/n_b)(m_e T/2\pi)^{3/2} e^{-B_H/T}$ |
 | BBN $Y_p$ | n/p freeze-out at 0.8 MeV, decay to D synthesis | $(n/p) \to 1/7$ | $Y_p = 2(n/p)/(1+(n/p)) \approx 0.25$ |
 | $\eta$ | $n_b/n_\gamma$ today | $n_\gamma = 411$ cm$^{-3}$ | $\eta \approx 6.1 \times 10^{-10}$ |

@@ -62,7 +62,7 @@ limitations of the $N$-layer formula: it grows without bound as $N \to \infty$, 
 
 ## see also
 
-- [[Planet equilibrium temperature from the Bond albedo, and the internal heat that lifts giant planets above it]]
+- Planet equilibrium temperature from the Bond albedo, and the internal heat that lifts giant planets above it
 - [[Planetary atmospheric escape and evolution]]
 - [[Atmospheric transparency windows]]
 - [[Earth atmosphere for observations]]

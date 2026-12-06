@@ -29,7 +29,7 @@ Initial NIRCam observations indicated a space density of UV-bright galaxies at $
 
 ## early supermassive black holes
 
-JWST has confirmed overmassive SMBHs at $z > 7 - 10$ (e.g., UHZ1 at $z = 10.1$ with $M_{\rm BH}/M_* \sim 0.1 - 1$):
+JWST has confirmed overmassive SMBHs at $z > 7 - 10$ (e.g., UHZ1 at $z = 10.1$ with $M_{\rm BH}/M_\ast \sim 0.1 - 1$):
 - Standard Eddington accretion from stellar-remnant seeds ($M_{\rm seed} \sim 100 M_\odot$) cannot explain $10^7 - 10^8 M_\odot$ black holes in $\lesssim 450$ Myr without super-Eddington accretion.
 - Strongly favors **direct collapse black holes (DCBH)** from primordial gas clouds forming seeds with $M_{\rm seed} \sim 10^4 - 10^6 M_\odot$.
 

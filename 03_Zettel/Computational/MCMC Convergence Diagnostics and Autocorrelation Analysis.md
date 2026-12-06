@@ -36,7 +36,7 @@ Values close to 1.0 indicate proper mixing across the parameter space.
 - [[Laboratory Exercise - Joint Transit Modeling and MCMC Analysis]]
 - [[Affine-Invariant Ensemble MCMC with emcee]]
 - [[Marginalized Posterior Distributions and Corner Plots]]
-- [[Astrophysics_Laboratory_2_MOC]]
-- [[Computational_Astrophysics_MOC]]
+- Astrophysics Laboratory 2
+- Computational Astrophysics
 
 

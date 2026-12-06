@@ -60,4 +60,4 @@ showing that ExAO wavefront correction and coronagraph design are multiplicative
 
 ## Vault Cross-References
 - Core Theory: [[Adaptive optics]], [[Adaptive optics overview]], [[Fried parameter $r_0$]], [[Atmospheric seeing]]
-- Map of Content: [[Observational_Astrophysics_MOC]], [[Exoplanetary_Astrophysics_MOC]]
+- Map of Content: [[Observational_Astrophysics_MOC]]

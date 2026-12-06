@@ -51,7 +51,7 @@ $$X_2 \sim 10^{-12}, \quad X_3 \sim 10^{-23}, \quad X_4 \sim 10^{-28}, \quad X_{
 
 ## Step 3 - $T \sim 0.3 \to 0.1$ MeV ($t \sim 1$ to 3 minutes)
 
-at this epoch $g_* = 3.36$ (3 light neutrinos + photons, since $e^\pm$ have annihilated).
+at this epoch $g_\ast = 3.36$ (3 light neutrinos + photons, since $e^\pm$ have annihilated).
 
 the n/p ratio has slowly decayed to $\sim 1/7$ because of occasional weak processes, mainly free neutron decay. (an interesting check: at NSE at $T = 0.3$ MeV, $(n/p)_{\rm EQ} = e^{-Q/T} = e^{-4.31} \sim 1/74$, much smaller than the actual $1/7$. so the n/p ratio has *decoupled from equilibrium*, exactly what we expect from the freeze-out picture.)
 

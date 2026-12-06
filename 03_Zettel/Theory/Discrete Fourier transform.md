@@ -58,7 +58,7 @@ freqs = np.fft.fftfreq(len(x), d=dt)   # frequency axis
 
 ## the real-input shortcut
 
-if $x_n$ is real, $X_k = X_{N-k}^*$ (complex conjugate), so half the values are redundant. `np.fft.rfft` exploits this:
+if $x_n$ is real, $X_k = X_{N-k}^\ast$ (complex conjugate), so half the values are redundant. `np.fft.rfft` exploits this:
 
 ```python
 X = np.fft.rfft(x)         # length N//2 + 1, just the positive frequencies

@@ -29,7 +29,7 @@ Index: [[Observational_Astrophysics_MOC]] | Problem sets: [[2026_Detectors_SNR_p
   - **Cons**: CCD suffers from slow readout, high power, CTI, and blooming; CMOS suffers from FPN, gain variation, lower full well, and complex calibration.
 - **Astronomical applications (slide 7)**: CCD preferred for precision photometry, spectroscopy, space telescopes (HST, Euclid VIS), and wide-field surveys (LSST/Rubin); CMOS/sCMOS preferred for high-speed imaging (lucky imaging, AO), planetary/solar video, and transient detection / wavefront sensing.
 
-Zettels: [[CCD basics]], [[CCD readout chain]], [[CCD detectors and SNR]], [[Full frame CCD, frame transfer CCD and CMOS readout architectures compared]].
+Zettels: [[CCD basics]], [[CCD readout chain]], [[CCD detectors and SNR]], Full frame CCD, frame transfer CCD and CMOS readout architectures compared.
 
 ---
 
@@ -69,7 +69,7 @@ Zettels: [[CCD basics]], [[Magnitudes and photometric systems]], [[Filter system
 ![obs26_ccd-18.png](../../../assets/images/obs26_ccd-18.png)
 *Gain conversion from photoelectrons to ADU and proof that ADU counts are not Poissonian (Cassata, Observational Astrophysics 2026, slide 18).*
 
-Zettels: [[CCD noise sources]], [[CCD readout chain]], [[Poisson error of a CCD count, converting ADU to electrons before taking the square root]].
+Zettels: [[CCD noise sources]], [[CCD readout chain]], Poisson error of a CCD count, converting ADU to electrons before taking the square root.
 
 ---
 
@@ -106,9 +106,9 @@ Zettels: [[CCD noise sources]], [[Sky brightness]], [[The CCD equation]].
   2. **Shot-noise-limited** (intermediate $t$, source or sky): $\mathrm{S/N} \propto t^{0.5}$.
   3. **SPN-limited** (large $t \to \infty$):
      $$\frac{S}{N} \to \frac{s}{\mathrm{SPN}\cdot(s + N_{\rm pix}\,s_{\rm bkg})} = \text{const}$$
-     - Bright-source limit ($s \gg N_{\rm pix} s_{\rm bkg}$, slide 27 HST, $m_* = 25$, $\mathrm{SPN} = 0.3\%$): $\mathrm{S/N} \to 1/\mathrm{SPN}$ (exact value $267$, slide notes $\sim 250$).
-     - Intermediate ground case (slide 28, $m_* = 23$, $s = 15.85$, $N_{\rm pix} s_{\rm bkg} = 25.2$): $\mathrm{S/N} \to 129$ (slide notes $\sim 120$).
-     - Faint sky-dominated ground case (slide 29, $m_* = 26$, $s = 1.0\text{ e}^-/\text{s}$): $\mathrm{S/N} \to s/(\mathrm{SPN}\,N_{\rm pix}\,s_{\rm bkg}) \approx 13$.
+     - Bright-source limit ($s \gg N_{\rm pix} s_{\rm bkg}$, slide 27 HST, $m_\ast = 25$, $\mathrm{SPN} = 0.3\%$): $\mathrm{S/N} \to 1/\mathrm{SPN}$ (exact value $267$, slide notes $\sim 250$).
+     - Intermediate ground case (slide 28, $m_\ast = 23$, $s = 15.85$, $N_{\rm pix} s_{\rm bkg} = 25.2$): $\mathrm{S/N} \to 129$ (slide notes $\sim 120$).
+     - Faint sky-dominated ground case (slide 29, $m_\ast = 26$, $s = 1.0\text{ e}^-/\text{s}$): $\mathrm{S/N} \to s/(\mathrm{SPN}\,N_{\rm pix}\,s_{\rm bkg}) \approx 13$.
 
 ![obs26_ccd-27.png](../../../assets/images/obs26_ccd-27.png)
 *S/N vs exposure time showing the RON-limited ($t$), shot-noise-limited ($t^{0.5}$), and SPN-limited (constant) regimes (Cassata, Observational Astrophysics 2026, slide 27).*
@@ -138,7 +138,7 @@ Zettels: [[Spatial pattern noise and its mitigation]], [[CCD calibration steps]]
 
 ## 7. Signal-to-noise ratio in spectroscopy (slides 40 to 41)
 
-- **Dispersion makes RON important (slide 40)**: using the same ground example ($\mu_{\rm sky} = 21.5$, $m_* = 23$, $N_{\rm pix} = 10$, $t = 1000\text{ s}$), total electrons are $\sim 25\,000$ (sky) and $\sim 16\,000$ (source). Spreading the light over $\sim 1000$ spectral pixels leaves only $\sim 25\text{ e}^-$ (sky) and $\sim 16\text{ e}^-$ (source) per spectral pixel. With $\mathrm{RON} = 3\text{ e}^-$ ($\mathrm{RON}^2 = 9$ per pixel, $90$ across 10 spatial pixels), read noise becomes comparable to sky and source shot noise.
+- **Dispersion makes RON important (slide 40)**: using the same ground example ($\mu_{\rm sky} = 21.5$, $m_\ast = 23$, $N_{\rm pix} = 10$, $t = 1000\text{ s}$), total electrons are $\sim 25\,000$ (sky) and $\sim 16\,000$ (source). Spreading the light over $\sim 1000$ spectral pixels leaves only $\sim 25\text{ e}^-$ (sky) and $\sim 16\text{ e}^-$ (source) per spectral pixel. With $\mathrm{RON} = 3\text{ e}^-$ ($\mathrm{RON}^2 = 9$ per pixel, $90$ across 10 spatial pixels), read noise becomes comparable to sky and source shot noise.
 - **Emission-line S/N scaling (slide 41)**: in accumulated signal (not flux), doubling exposure time doubles $S_{\rm line}$ ($200 \to 400$), $S_{\rm cont}$ ($80 \to 160$), and $S_{\rm sky}$ ($20 \to 40$). The continuum noise $\sigma_{\rm cont} = \sqrt{S_{\rm cont} + S_{\rm sky}}$ grows by $\sqrt{2}$ ($10 \to \sqrt{200} \approx 14.1$), so $\mathrm{S/N} = S_{\rm line}/\sigma_{\rm cont}$ grows by $\sqrt{2}$ ($20 \to 28.3 \approx 20\sqrt{2}$).
 
 ![obs26_ccd-41.png](../../../assets/images/obs26_ccd-41.png)

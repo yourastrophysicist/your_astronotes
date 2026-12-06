@@ -34,8 +34,8 @@ planets cannot survive the supernova explosion that formed the neutron star. the
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[06_Timing_Methods_and_Pulsar_Planets]]
+- Exoplanetary Astrophysics
+- 06 Timing Methods and Pulsar Planets
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
 - [[Transit timing variations and resonant multi-planet dynamics]]
 
@@ -43,6 +43,6 @@ planets cannot survive the supernova explosion that formed the neutron star. the
 
 ## Linked References
 
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

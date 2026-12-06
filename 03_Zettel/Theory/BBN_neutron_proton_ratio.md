@@ -104,7 +104,7 @@ $X_4$ depends on the n/p ratio at nucleosynthesis, which depends on:
 
 increasing the **neutron half-life** $\tau_{1/2}(n)$ would decrease all weak rates, leading to earlier freeze-out (higher $T_F$), higher $(n/p)_F$, hence more $^4$He.
 
-increasing $g_*$ (e.g. extra neutrino species, primordial gravitational waves) would increase $H \propto g_*^{1/2} T^2$, leading to earlier freeze-out, hence more $^4$He.
+increasing $g_\ast$ (e.g. extra neutrino species, primordial gravitational waves) would increase $H \propto g_\ast^{1/2} T^2$, leading to earlier freeze-out, hence more $^4$He.
 
 → this is how BBN constrains physics beyond the standard model. see [[BBN_predictions]].
 
@@ -128,7 +128,7 @@ the professor's 0.2 at $10^{10}$ K (0.86 MeV) is the same number as the $1/5$ fr
 
 likely oral questions:
 1. *why are there fewer neutrons than protons?* $m_n - m_p = 1.29$ MeV, so the Boltzmann factor favours protons once $kT \lesssim 1$ MeV, and after freeze-out neutrons also decay.
-2. *what fixes the freeze-out temperature?* the weak rate $\Gamma_w \propto T^5$ against $H \propto g_*^{1/2}T^2$; more relativistic species mean earlier freeze-out and more helium.
+2. *what fixes the freeze-out temperature?* the weak rate $\Gamma_w \propto T^5$ against $H \propto g_\ast^{1/2}T^2$; more relativistic species mean earlier freeze-out and more helium.
 
 sources for this section: course notes, Section 5, pp. 5.20-5.24, eqs. [5.34]-[5.38]; Rodighiero slides, Chapter 5, slides 36-37, 44; Wikipedia, [Big Bang nucleosynthesis](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis) (which names the neutron-proton ratio as one of the two cosmological inputs, with the baryon-to-photon ratio).
 
@@ -142,7 +142,7 @@ over the next three minutes free decay ($\tau_n = 879$ s) reduces it to $0.20 \t
 
 ## where it goes wrong
 
-- the freeze-out temperature depends on $g_*$, so extra relativistic species raise $n/p$ and $Y_p$.
+- the freeze-out temperature depends on $g_\ast$, so extra relativistic species raise $n/p$ and $Y_p$.
 - the neutron lifetime enters directly. its experimental value is still debated at the level of 10 s.
 
 ## see also

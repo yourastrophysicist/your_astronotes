@@ -8,7 +8,7 @@ up: [[Pablo_02_Statistical_properties_of_galaxies]]
 
 ## the most informative single plot in galaxy evolution
 
-plot $M_*/M_h$ as a function of $M_h$ on log-log axes. you get a curve that looks like an inverted parabola (in log space): it rises from low $M_*/M_h$ at low halo mass, peaks around $M_h \sim 10^{12}\,M_\odot$, and falls again at high halo mass.
+plot $M_\ast/M_h$ as a function of $M_h$ on log-log axes. you get a curve that looks like an inverted parabola (in log space): it rises from low $M_\ast/M_h$ at low halo mass, peaks around $M_h \sim 10^{12}\,M_\odot$, and falls again at high halo mass.
 
 Behroozi, Wechsler & Conroy 2013 produced the canonical version using **abundance matching** (rank-order the SMF and HMF, assign the most massive galaxy to the most massive halo, walk down both lists). their figure 7 is what pablo shows on this slide.
 
@@ -17,20 +17,20 @@ Behroozi, Wechsler & Conroy 2013 produced the canonical version using **abundanc
 at the peak:
 
 - $M_h \approx 10^{12}\,M_\odot$
-- $M_*/M_h \approx 0.03$
-- (so $M_* \approx 3 \times 10^{10}\,M_\odot$, milky-way mass)
+- $M_\ast/M_h \approx 0.03$
+- (so $M_\ast \approx 3 \times 10^{10}\,M_\odot$, milky-way mass)
 
-if galaxy formation were 100% efficient (every baryon converted to stars), $M_*/M_h$ would be $f_b \approx 0.16$. so even at the peak, only $\sim 20\%$ of the available baryons end up as stars. *most* baryons in galaxies have been ejected, never accreted, or are still in hot halos (CGM, IGM).
+if galaxy formation were 100% efficient (every baryon converted to stars), $M_\ast/M_h$ would be $f_b \approx 0.16$. so even at the peak, only $\sim 20\%$ of the available baryons end up as stars. *most* baryons in galaxies have been ejected, never accreted, or are still in hot halos (CGM, IGM).
 
 at low mass:
 
-- $M_h = 10^{10}\,M_\odot$ → $M_*/M_h \sim 10^{-3}$, so $M_* \sim 10^7\,M_\odot$
+- $M_h = 10^{10}\,M_\odot$ → $M_\ast/M_h \sim 10^{-3}$, so $M_\ast \sim 10^7\,M_\odot$
 - only $\sim 1\%$ of the cosmic baryon budget makes it into stars
 - this is **SN feedback** (see [[Halo gravity suppression of galaxy formation]])
 
 at high mass:
 
-- $M_h = 10^{14}\,M_\odot$ (cluster) → $M_*/M_h \sim 10^{-2}$, so $M_* \sim 10^{12}\,M_\odot$ in the central galaxy
+- $M_h = 10^{14}\,M_\odot$ (cluster) → $M_\ast/M_h \sim 10^{-2}$, so $M_\ast \sim 10^{12}\,M_\odot$ in the central galaxy
 - but most baryons are in the X-ray-emitting intracluster medium, not in stars
 - this is **AGN feedback** + virial shock heating
 
@@ -42,7 +42,7 @@ what *does* evolve: the halo mass function shifts to lower masses at high $z$ (f
 
 ## what abundance matching assumes
 
-- monotonic relation between $M_h$ and $M_*$ at fixed $z$ (no scatter, or controlled scatter)
+- monotonic relation between $M_h$ and $M_\ast$ at fixed $z$ (no scatter, or controlled scatter)
 - both functions are correctly measured (the SMF, see [[Stellar mass function]], and the HMF from N-body or Press-Schechter)
 - no environmental dependence beyond what is captured by halo mass
 

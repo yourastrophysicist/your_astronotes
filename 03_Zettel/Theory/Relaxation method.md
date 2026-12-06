@@ -8,7 +8,7 @@ a fixed-point root finder. recast $f(x) = 0$ as $x = g(x)$ and iterate
 
 $$x_{n+1} = g(x_n)$$
 
-if the iteration converges, the limit $x^*$ satisfies $x^* = g(x^*)$, equivalently $f(x^*) = 0$. simple, derivative-free, and the conceptual ancestor of every iterative method in this course (Gauss-Seidel, Newton, ODE integrators).
+if the iteration converges, the limit $x^\ast$ satisfies $x^\ast = g(x^\ast)$, equivalently $f(x^\ast) = 0$. simple, derivative-free, and the conceptual ancestor of every iterative method in this course (Gauss-Seidel, Newton, ODE integrators).
 
 ## the rewriting
 
@@ -21,14 +21,14 @@ so the *choice* of rewriting determines whether the method works.
 
 ## convergence condition
 
-the iteration $x_{n+1} = g(x_n)$ converges to a fixed point $x^*$ iff $\lvert g'(x^*)\rvert < 1$ (and we start close enough). proof: by Taylor,
+the iteration $x_{n+1} = g(x_n)$ converges to a fixed point $x^\ast$ iff $\lvert g'(x^\ast)\rvert < 1$ (and we start close enough). proof: by Taylor,
 $$x_{n+1} - x^* = g(x_n) - g(x^*) \approx g'(x^*)(x_n - x^*)$$
 
-so the error multiplies by $g'(x^*)$ each step. if $\lvert g'\rvert < 1$ the error shrinks (linear convergence with rate $\lvert g'\rvert$). if $\lvert g'\rvert > 1$ it grows. if $\lvert g'\rvert = 0$, convergence is super-linear (this is what Newton achieves by construction).
+so the error multiplies by $g'(x^\ast)$ each step. if $\lvert g'\rvert < 1$ the error shrinks (linear convergence with rate $\lvert g'\rvert$). if $\lvert g'\rvert > 1$ it grows. if $\lvert g'\rvert = 0$, convergence is super-linear (this is what Newton achieves by construction).
 
 ## convergence rate
 
-linear: error $\sim \lvert g'(x^*)\rvert^n$. iterations to tolerance $\epsilon$:
+linear: error $\sim \lvert g'(x^\ast)\rvert^n$. iterations to tolerance $\epsilon$:
 $$n \sim \frac{\log(1/\epsilon)}{\log(1/\lvert g'(x^*)\rvert)}$$
 
 for $\lvert g'\rvert = 0.9$: 219 steps to $\epsilon = 10^{-10}$. for $\lvert g'\rvert = 0.5$: 33 steps. for $\lvert g'\rvert = 0.1$: 10 steps. compare: bisection is $\log_2(1/\epsilon) \approx 33$ steps for $\epsilon = 10^{-10}$, regardless of the function.
@@ -60,7 +60,7 @@ if $\omega < 1$: under-relaxation, slows things down (useful when relaxation osc
 picking $\omega$:
 - start with $\omega = 1$, observe convergence rate
 - estimate $g'$ from successive errors: $\lvert g'\rvert \approx \lvert x_{n+1} - x_n\rvert / \lvert x_n - x_{n-1}\rvert$
-- for the optimum: $\omega^* = 2/(1 + \sqrt{1 - g'(x^*)^2})$ for symmetric problems
+- for the optimum: $\omega^\ast = 2/(1 + \sqrt{1 - g'(x^\ast)^2})$ for symmetric problems
 
 in practice the optimal $\omega$ depends on the specific problem and is often found empirically.
 
@@ -82,7 +82,7 @@ this damps the oscillations and converges where vanilla relaxation diverges.
 
 ## relation to other methods
 
-- **Newton-Raphson** is a relaxation method with the special choice $g(x) = x - f(x)/f'(x)$. that choice makes $g'(x^*) = 0$, hence quadratic convergence
+- **Newton-Raphson** is a relaxation method with the special choice $g(x) = x - f(x)/f'(x)$. that choice makes $g'(x^\ast) = 0$, hence quadratic convergence
 - **Gauss-Seidel iteration** is relaxation applied to a linear system, equivalent to $\mathbf{x} = (D + L)^{-1}(\mathbf{b} - U\mathbf{x})$
 - **Picard iteration** for solving differential equations is relaxation on the integral form
 

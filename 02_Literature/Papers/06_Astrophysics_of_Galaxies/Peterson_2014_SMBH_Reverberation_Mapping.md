@@ -32,7 +32,7 @@ $$M_\bullet = f\,\frac{c\,\tau_{\mathrm{cent}}\,\sigma_{\mathrm{line}}^2}{G}$$
 where:
 - $\tau_{\mathrm{cent}}$ is the measured continuum-to-line reverberation lag
 - $\sigma_{\mathrm{line}}$ is the velocity dispersion of the variable (rms) broad-line profile, measured from the line width in the rms spectrum (removing the constant, non-varying narrow-line and host-galaxy contributions)
-- $f$ is a dimensionless virial factor of order unity, encoding the unknown BLR geometry, inclination, and kinematics (in-fall, outflow, or Keplerian orbit), calibrated empirically by requiring AGN reverberation masses to lie on the same $M_\bullet$–$\sigma_*$ relation as quiescent, dynamically measured galaxies (see [[Kormendy_Ho_2013_SMBH_Host_Galaxy_Coevolution]])
+- $f$ is a dimensionless virial factor of order unity, encoding the unknown BLR geometry, inclination, and kinematics (in-fall, outflow, or Keplerian orbit), calibrated empirically by requiring AGN reverberation masses to lie on the same $M_\bullet$–$\sigma_\ast$ relation as quiescent, dynamically measured galaxies (see [[Kormendy_Ho_2013_SMBH_Host_Galaxy_Coevolution]])
 
 **Radius-luminosity relation**: because $R_{\mathrm{BLR}}$ scales with the ionizing continuum's photoionization equilibrium radius, reverberation-mapped AGN reveal an empirical relation
 $$R_{\mathrm{BLR}} \propto L^{0.5}$$

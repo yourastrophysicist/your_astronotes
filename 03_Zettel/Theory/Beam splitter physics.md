@@ -48,7 +48,7 @@ equivalently: the beam splitter's transfer matrix is
 
 $$\begin{pmatrix} t & r \\ r & t \end{pmatrix}$$
 
-with $\lvert t\rvert^2 + \lvert r\rvert^2 = 1$ and $t r^* + r t^* = 0$. the second condition forces a $\pi$-phase relationship between $t$ and $r$.
+with $\lvert t\rvert^2 + \lvert r\rvert^2 = 1$ and $t r^\ast + r t^\ast = 0$. the second condition forces a $\pi$-phase relationship between $t$ and $r$.
 
 ## the polarization dependence
 

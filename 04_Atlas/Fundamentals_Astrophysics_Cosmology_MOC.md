@@ -118,8 +118,8 @@ Taxonomy of external galaxies, physical correlations across morphology, multi-wa
 - [[Galaxies in the local universe]] - Hubble eXtreme Deep Field (XDF), galaxy diversity, primary local families: Spirals, Barred Spirals (bars as gas funnels), Ellipticals, Lenticulars (S0/SB0), Irregulars (`galaxies-01` to `11`).
 - [[Hubble morphological sequence]] - Hubble Tuning Fork diagram, Elliptical sequence E0-E7 ($n = 10(1-b/a)$), normal (S) and barred (SB) spiral branches, Sa-Sc progression (decreasing bulge-to-disk ratio $B/T$, unwinding of arms, increasing resolution into HII knots), S0 junction, early-type vs late-type historical terminology vs modern hierarchical merger reality (`galaxies-12` to `16`).
 - [[Galaxy morphology vs physical properties]] - bimodal galaxy color distribution: Red Sequence (passive, early-type, old stars, gas-poor) vs Blue Cloud (active, late-type, star-forming, gas-rich), Green Valley quenching, kinematic support: pressure-supported ellipticals ($V/\sigma < 1$, velocity anisotropy, Faber-Jackson $L \propto \sigma^4$, Fundamental Plane) vs rotation-supported spiral disks ($V_{\text{rot}}/\sigma \gg 1$, Tully-Fisher $L \propto V_{\text{max}}^4$) (`galaxies-17` to `25`).
-- [[Galaxies across wavelengths]] - multi-wavelength tour of the Whirlpool Galaxy (M51): X-rays (Chandra: $10^7$ K gas, X-ray binaries), UV (GALEX: massive young O/B stars, recent SFR), Optical (intermediate stars, dust lanes), $H\alpha$ $656.3$ nm (HII regions, instantaneous SFR), Near-IR (low-mass K/M giants, master tracer of stellar mass $M_*$), Mid/Far-IR (Spitzer/Herschel: thermal dust re-emission, obscured SFR), Radio continuum (VLA: supernova synchrotron and free-free), 21 cm HI (neutral gas reservoir, extended tidal bridges to NGC 5195), panchromatic integrated galaxy SED (`galaxies-26` to `46`).
-- [[Spectral energy distributions]] - Stellar Population Synthesis (SPS), light of galaxies as integrated sum of stars (Tinsley 1978), Initial Mass Function (IMF: Salpeter, Kroupa, Chabrier), Simple Stellar Population (SSP) evolutionary synthesis, isochrones, composite stellar populations via Star Formation History $\text{SFR}(t)$ convolution, dust attenuation (Calzetti law), multi-band photometric SED fitting (determining $M_*$, SFR, age, $A_V$, $Z$), Ultra-Luminous Infrared Galaxies (ULIRGs, $L_{\text{IR}} > 10^{12} L_\odot$), galaxy emission-line diagnostics and the BPT diagram (`galaxies-47` to `64`).
+- [[Galaxies across wavelengths]] - multi-wavelength tour of the Whirlpool Galaxy (M51): X-rays (Chandra: $10^7$ K gas, X-ray binaries), UV (GALEX: massive young O/B stars, recent SFR), Optical (intermediate stars, dust lanes), $H\alpha$ $656.3$ nm (HII regions, instantaneous SFR), Near-IR (low-mass K/M giants, master tracer of stellar mass $M_\ast$), Mid/Far-IR (Spitzer/Herschel: thermal dust re-emission, obscured SFR), Radio continuum (VLA: supernova synchrotron and free-free), 21 cm HI (neutral gas reservoir, extended tidal bridges to NGC 5195), panchromatic integrated galaxy SED (`galaxies-26` to `46`).
+- [[Spectral energy distributions]] - Stellar Population Synthesis (SPS), light of galaxies as integrated sum of stars (Tinsley 1978), Initial Mass Function (IMF: Salpeter, Kroupa, Chabrier), Simple Stellar Population (SSP) evolutionary synthesis, isochrones, composite stellar populations via Star Formation History $\text{SFR}(t)$ convolution, dust attenuation (Calzetti law), multi-band photometric SED fitting (determining $M_\ast$, SFR, age, $A_V$, $Z$), Ultra-Luminous Infrared Galaxies (ULIRGs, $L_{\text{IR}} > 10^{12} L_\odot$), galaxy emission-line diagnostics and the BPT diagram (`galaxies-47` to `64`).
 - [[Galaxy clusters and overview of evolution]] - virial mass, cluster scaling, intracluster medium (ICM), environmental effects (ram pressure stripping, tidal harassment).
 
 ---
@@ -173,10 +173,10 @@ The homogeneous, isotropic universe, cosmic inventory, and the geometry and dyna
 Thermodynamics of expanding plasma, decoupling, Big Bang Nucleosynthesis, and recombination (Slides `bbn-01` to `50`, Tissino et al. Ch 3-4, Baumann Ch 2, Kolb & Turner).
 
 - [[Brief thermal history]] - cosmological timeline: Planck era $\to$ GUT scale $\to$ cosmic inflation $\to$ electroweak transition $\to$ quark-hadron transition ($150$ MeV) $\to$ neutrino decoupling ($1$ MeV) $\to$ electron-positron annihilation ($0.5$ MeV) $\to$ Big Bang Nucleosynthesis ($0.1$ MeV, $3$ min) $\to$ matter-radiation equality ($z \approx 3400$) $\to$ recombination and photon decoupling ($z \approx 1100$, $380,000$ yr) $\to$ cosmic dark ages $\to$ reionization ($z \sim 6-8$) $\to$ dark energy domination ($z \sim 0.3$) $\to$ today (`bbn-01`).
-- [[Thermal equilibrium in the early universe]] - Bose-Einstein and Fermi-Dirac distribution functions in expanding spacetime, relativistic vs non-relativistic limits, effective relativistic degrees of freedom $g_*(T)$ and $g_{*s}(T)$.
+- [[Thermal equilibrium in the early universe]] - Bose-Einstein and Fermi-Dirac distribution functions in expanding spacetime, relativistic vs non-relativistic limits, effective relativistic degrees of freedom $g_\ast(T)$ and $g_{\ast s}(T)$.
 - [[Number density and energy density at thermal equilibrium]] - relativistic limits: $n = \frac{\zeta(3)}{\pi^2} g T^3$ (bosons) vs $\frac{3}{4}$ (fermions), $\rho = \frac{\pi^2}{30} g T^4$ (bosons) vs $\frac{7}{8}$ (fermions).
-- [[Conservation of entropy in a comoving volume]] - entropy density $s = \frac{\rho + P}{T} = \frac{2\pi^2}{45} g_{*s} T^3$, conservation of comoving entropy $S = s a^3 = \text{constant}$, heating of photons relative to decoupled neutrinos during $e^+ e^-$ annihilation ($T_\gamma = (11/4)^{1/3} T_\nu$).
-- [[Temperature-time relation]] - radiation-dominated expansion $H = \sqrt{\frac{8\pi G \rho_r}{3}} \propto T^2$, integrating yields $t \approx 2.42 \, g_*^{-1/2} (T/\text{MeV})^{-2}$ seconds.
+- [[Conservation of entropy in a comoving volume]] - entropy density $s = \frac{\rho + P}{T} = \frac{2\pi^2}{45} g_{\ast s} T^3$, conservation of comoving entropy $S = s a^3 = \text{constant}$, heating of photons relative to decoupled neutrinos during $e^+ e^-$ annihilation ($T_\gamma = (11/4)^{1/3} T_\nu$).
+- [[Temperature-time relation]] - radiation-dominated expansion $H = \sqrt{\frac{8\pi G \rho_r}{3}} \propto T^2$, integrating yields $t \approx 2.42 \, g_\ast^{-1/2} (T/\text{MeV})^{-2}$ seconds.
 - [[Standard model problems]] - Flatness problem (why $\Omega(t)$ had to be fine-tuned to $1 \pm 10^{-60}$ at the Planck era), Horizon problem (why regions separated by $> 100$ causally disconnected horizon lengths at recombination have identical CMB temperatures to $10^{-5}$), Magnetic monopoles problem.
 - [[Inflation overview]] - Guth (1981), exponential de Sitter expansion ($a(t) \propto e^{Ht}$) stretching a microscopic causally connected patch to encompass the entire observable universe, driving spatial curvature to zero ($k/a^2 \to 0$).
 - [[Inflaton scalar field dynamics]] - single scalar field $\phi$, Lagrangian $\mathcal{L} = \frac{1}{2}\partial_\mu\phi\partial^\mu\phi - V(\phi)$, energy density $\rho_\phi = \frac{1}{2}\dot\phi^2 + V(\phi)$, pressure $P_\phi = \frac{1}{2}\dot\phi^2 - V(\phi)$, condition for acceleration $\dot\phi^2 \ll V(\phi) \implies P_\phi \approx -\rho_\phi$.
@@ -211,16 +211,16 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 
 ---
 
-## Derivation deck for the retake
+## Derivation deck
 
-- [[00 index]] - the spine in board order, the units used, and the chains of dependence between files.
+- [[Fundamentals Derivations]] - the complete step-by-step derivation index in board order, with units and dependencies.
 
 ### Geometry and kinematics (Block 7)
 2. [[Cosmological redshift derivation]] - $1 + z = \lambda_o/\lambda_e = a(t_o)/a(t_e)$ from a null geodesic with two crests. Zettel: [[Hubble's law and cosmological redshift]].
 3. [[Hubble law derivation]] - the three statements called Hubble's law kept apart: exact $v_p = H d_p$, the low-redshift law $cz \approx H_0 d$, and $d_L$ to second order. Zettels: [[Hubble law derivation low-z]], [[Hubble law exact form]].
 
 ### Dynamics (Block 7)
-5. [[Friedmann equation Newtonian shell]] - $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$ from energy conservation of a shell. This is the September exam question, with the three rigor points marked. Zettel: [[Newtonian Friedmann derivation]].
+5. [[Friedmann equation Newtonian shell]] - $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$ from energy conservation of a shell. Zettel: [[Newtonian Friedmann derivation]].
 6. [[Friedmann equation General Relativity FLRW]] - both Friedmann equations and continuity from the Einstein equations. Zettel: [[Friedmann equations with Lambda|Friedmann equations with Λ]].
 7. [[Continuity equation cosmology]] - $\dot\rho + 3H(\rho + p/c^2) = 0$ and $\rho \propto a^{-3(1+w)}$. Zettel: [[Friedmann models]].
 8. [[Acceleration equation]] - $\ddot a/a = -\frac{4\pi G}{3}(\rho + 3p/c^2) + \frac{\Lambda c^2}{3}$, pressure gravitates. Zettel: [[Friedmann equations with Lambda|Friedmann equations with Λ]].
@@ -228,9 +228,9 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 
 ### Thermal equilibrium (Block 8)
 10. [[Equilibrium distributions]] - Bose-Einstein, Fermi-Dirac and the Maxwell-Boltzmann limit. Zettel: [[Thermal equilibrium in the early universe]].
-11. [[Relativistic number and energy density]] - $n$ and $\rho$ for $T \gg m$, the $3/4$ and $7/8$ fermion factors, $g_*$. Zettel: [[Number density and energy density at thermal equilibrium]].
-12. [[Entropy conservation cosmology]] - $s = (\rho + P)/T$, $s a^3 =$ const, $T \propto g_{*s}^{-1/3}/a$. Zettel: [[Conservation of entropy in a comoving volume]].
-13. [[Temperature time relation]] - $H = 1.66\sqrt{g_*}\,T^2/M_{\rm Pl}$ and $t \approx 2.42\,g_*^{-1/2}\,(1\,\text{MeV}/T)^2$ s. Zettel: [[Temperature-time relation]].
+11. [[Relativistic number and energy density]] - $n$ and $\rho$ for $T \gg m$, the $3/4$ and $7/8$ fermion factors, $g_\ast$. Zettel: [[Number density and energy density at thermal equilibrium]].
+12. [[Entropy conservation cosmology]] - $s = (\rho + P)/T$, $s a^3 =$ const, $T \propto g_{\ast s}^{-1/3}/a$. Zettel: [[Conservation of entropy in a comoving volume]].
+13. [[Temperature time relation]] - $H = 1.66\sqrt{g_\ast}\,T^2/M_{\rm Pl}$ and $t \approx 2.42\,g_\ast^{-1/2}\,(1\,\text{MeV}/T)^2$ s. Zettel: [[Temperature-time relation]].
 
 ### Decoupling and the early universe (Block 8)
 14. [[Decoupling Gamma vs H]] - the criterion $\Gamma \gtrsim H$, neutrino decoupling at $T_d \sim 1$ MeV, photon decoupling. Zettel: [[Decoupling and freeze-out]].
@@ -247,11 +247,6 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 23. [[Meszaros suppression]] - logarithmic growth in the radiation era, $\delta_m \propto 1 + \frac{3}{2}\,a/a_{\rm eq}$, the turnover of $P(k)$. Zettel: [[Matter power spectrum and BAO]].
 24. [[Spherical collapse delta_c]] - the cycloid solution, $\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686$, $\Delta_{\rm vir} = 18\pi^2$. Zettel: [[Spherical collapse]].
 25. [[Press Schechter mass function]] - the halo abundance from a Gaussian field, with the factor of 2. Zettel: [[Press-Schechter halo mass function]].
-
-### Around the deck
-- [[derivations blocks 7 8 9]] - the original combined file, kept for one-glance review.
-- [[practice_questions]] - practice questions for the oral.
-- [[Study plan freeform]] - the study plan I follow on Freeform.
 
 ---
 
@@ -414,7 +409,7 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 5. **HR Diagram & Isochrones**: Draw an HR diagram with constant radius diagonals. Sketch the post-MS track of a $1 M_\odot$ star (SGB, RGB, He-flash, HB, AGB, PN, WD). Explain how MSTO dates star clusters.
 6. **Milky Way Kinematics & Dark Matter**: Derive Oort constants $A$ and $B$. Explain Lin-Shu density wave theory and the winding problem. Show how flat rotation curves $V \approx \text{const}$ require $\rho \propto R^{-2}$ and $M \propto R$. Describe S2 orbit proving Sgr A* black hole.
 7. **Whirlpool Galaxy (M51) Multi-wavelengths**: Go through X-ray, UV, Optical, $H\alpha$, NIR, FIR, 21 cm HI, and radio continuum emission mechanisms.
-8. **Stellar Population Synthesis**: Explain how an SSP is synthesized from an IMF (Salpeter/Chabrier) and isochrones. Explain multi-band SED fitting for $M_*$, SFR, and $A_V$.
+8. **Stellar Population Synthesis**: Explain how an SSP is synthesized from an IMF (Salpeter/Chabrier) and isochrones. Explain multi-band SED fitting for $M_\ast$, SFR, and $A_V$.
 
 ### Prof. Nicola Bartolo's favorite blackboard topics (Cosmology)
 1. **Cosmic Inventory**: State the current $\Lambda$CDM budget ($\Omega_b h^2 = 0.0224$, $\Omega_{dm} h^2 = 0.120$, $\Omega_\Lambda = 0.685$, $\Omega_k \approx 0$, $H_0 = 67.4$). List the 4 ways to weigh baryons and the missing baryon resolution (WHIM). Deck: [[Critical density and density parameters]], [[Baryon to photon ratio]].
@@ -461,18 +456,7 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 | **Fluid Continuity Equation** | $\dot\rho + 3H\left(\rho + \frac{p}{c^2}\right) = 0 \implies \rho \propto a^{-3(1+w)}$ | scaling of radiation, matter, $\Lambda$ |
 | **Acceleration Equation** | $\frac{\ddot a}{a} = -\frac{4\pi G}{3}\left(\rho + \frac{3p}{c^2}\right) + \frac{\Lambda c^2}{3}$ | deceleration vs acceleration |
 | **Critical Density** | $\rho_c = \frac{3H^2}{8\pi G}, \quad \Omega_i = \frac{\rho_i}{\rho_c}$ | cosmic inventory, flatness |
-| **Entropy Conservation** | $s = \frac{\rho + P}{T}, \quad s\,a^3 = \text{const}$ | $T \propto g_{*s}^{-1/3}/a$ |
+| **Entropy Conservation** | $s = \frac{\rho + P}{T}, \quad s\,a^3 = \text{const}$ | $T \propto g_{\ast s}^{-1/3}/a$ |
 | **Neutrino Temperature Ratio** | $\frac{T_\nu}{T_\gamma} = \left(\frac{4}{11}\right)^{1/3}$ | cosmic neutrino background at $1.945$ K |
-| **Temperature-Time Relation** | $t \approx \frac{2.42}{\sqrt{g_*}}\left(\frac{1\ \text{MeV}}{T}\right)^2$ s | timing of freeze-out and BBN |
+| **Temperature-Time Relation** | $t \approx \frac{2.42}{\sqrt{g_\ast}}\left(\frac{1\ \text{MeV}}{T}\right)^2$ s | timing of freeze-out and BBN |
 | **Spherical Collapse Threshold** | $\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686$ | Press-Schechter halo abundance |
-
----
-
-## Dynamic Zettel Index (Dataview)
-
-```dataview
-LIST
-FROM "03_Zettel/Theory"
-WHERE contains(file.outlinks, this.file.link) OR contains(file.inlinks, this.file.link)
-SORT file.name ASC
-```

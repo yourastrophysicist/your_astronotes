@@ -8,7 +8,7 @@ title: "MaNGA survey"
 
 - **dates**: 2014 to 2020.
 - **target sample**: $\sim 10\,000$ galaxies at $z = 0.01$ to $0.15$.
-- **selection**: roughly mass-balanced sample across $\log M_* = 9$ to $11.5\,M_\odot$.
+- **selection**: roughly mass-balanced sample across $\log M_\ast = 9$ to $11.5\,M_\odot$.
 - **bands**: $u, g, r, i, z$ photometry + IFU spectra.
 - **instrument**: SDSS 2.5m + the BOSS spectrograph + bundle of fibre IFUs (19, 37, 61, 91, 127 fibres per IFU).
 

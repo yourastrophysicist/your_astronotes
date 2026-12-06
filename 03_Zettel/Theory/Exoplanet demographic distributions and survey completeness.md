@@ -26,8 +26,8 @@ where $\eta(P, R_p) = \frac{1}{N_\star} \sum_{j=1}^{N_\star} p_{\text{det}}(P, R
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[03_Demographics_and_Survey_Completeness]]
+- Exoplanetary Astrophysics
+- 03 Demographics and Survey Completeness
 - [[Small exoplanets and the Fulton radius valley]]
 - [[Protoplanetary disk evolution and core accretion paradigm]]
 
@@ -39,6 +39,6 @@ where $\eta(P, R_p) = \frac{1}{N_\star} \sum_{j=1}^{N_\star} p_{\text{det}}(P, R
 - [[Pebble accretion and planetary orbital migration]]
 - [[Protoplanetary disk evolution and core accretion paradigm]]
 - [[Small exoplanets and the Fulton radius valley]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

@@ -48,7 +48,7 @@ This confirms that like Coma, Virgo is heavily dominated by dark matter ($> 85\%
 Because Virgo is dense enough to sustain an intracluster medium ($\rho_{\rm ICM} \sim 10^{-27} \text{ g cm}^{-3}$) while retaining a large population of gas-rich infalling spiral galaxies, it provides the definitive astrophysical testing ground for ram-pressure stripping (Gunn & Gott 1972).
 
 ### The Gunn & Gott (1972) Stripping Condition
-As a spiral galaxy of stellar surface mass density $\Sigma_*$ and cold gas surface density $\Sigma_g$ orbits through the ICM with velocity $v_{\rm rel}$, it experiences an aerodynamic ram pressure
+As a spiral galaxy of stellar surface mass density $\Sigma_\ast$ and cold gas surface density $\Sigma_g$ orbits through the ICM with velocity $v_{\rm rel}$, it experiences an aerodynamic ram pressure
 $$P_{\rm ram} = \rho_{\rm ICM} v_{\rm rel}^2$$
 The restoring gravitational force per unit area exerted by the galaxy's disk trying to retain the gas is
 $$F_{\rm grav} = 2 \pi G \Sigma_*(r) \Sigma_g(r)$$
@@ -95,7 +95,7 @@ Because of its moderate distance, Virgo played a pivotal role in resolving the 2
    - Cluster C to the northwest around M86 ($v \approx -244$ km/s), emphasizing that M86 is blueshifted and plunging through the cluster from behind at a relative speed $> 1500$ km/s.
 3. State the Virial mass $M_{\rm vir} \approx 6 \times 10^{14} M_\odot$ and contrast it with Coma ($M \sim 1.5 \times 10^{15} M_\odot$). Explain that Virgo has lower mass, lower density, and is much younger dynamically.
 4. Contrast the spiral galaxy fraction in Virgo ($\sim 55\%$) with that of Coma ($< 20\%$).
-5. Write the Gunn & Gott ram-pressure stripping formula $P_{\rm ram} = \rho_{\rm ICM} v_{\rm rel}^2 > 2\pi G \Sigma_* \Sigma_g$.
+5. Write the Gunn & Gott ram-pressure stripping formula $P_{\rm ram} = \rho_{\rm ICM} v_{\rm rel}^2 > 2\pi G \Sigma_\ast \Sigma_g$.
 6. Draw the radial surface density diagram comparing the undisturbed stellar disk out to $R_{25}$ with the severely truncated H I gas disk ($R_{\rm HI} \approx 0.4 R_{25}$), citing NGC 4522 as the classic archetype.
 
 ---

@@ -2,11 +2,11 @@
 layout: "default"
 title: "Optically thin recombination lines"
 ---
-**recombination lines** are emitted when a free electron recombines with an ion (e.g. H$^+ + e^- \to$ H$^*$ + $\gamma$), then cascades down through the atomic energy levels emitting photons. dominant in HII regions and AGN broad-line regions.
+**recombination lines** are emitted when a free electron recombines with an ion (e.g. H$^+ + e^- \to$ H$^\ast$ + $\gamma$), then cascades down through the atomic energy levels emitting photons. dominant in HII regions and AGN broad-line regions.
 
 ## the physical picture
 
-step 1: an ion captures a free electron into some bound level $n$. process: $\rm H^+ + e^- \to \rm H^*(n) + h\nu_{\rm recomb}$. probability rate: $n_e n_p \alpha_n(T_e)$ per unit volume.
+step 1: an ion captures a free electron into some bound level $n$. process: $\rm H^+ + e^- \to \rm H^\ast(n) + h\nu_{\rm recomb}$. probability rate: $n_e n_p \alpha_n(T_e)$ per unit volume.
 
 step 2: the captured electron cascades down through allowed transitions, emitting series-line photons until it reaches the ground state.
 

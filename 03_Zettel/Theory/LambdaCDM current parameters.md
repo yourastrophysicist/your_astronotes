@@ -14,7 +14,7 @@ The standard cosmological model ($\Lambda$CDM) is specified by six primary param
 |---|---|---|---|
 | physical baryon density | $\Omega_b h^2$ | $0.02237 \pm 0.00015$ | cosmic baryon fraction from acoustic peak heights |
 | physical cold dark matter density | $\Omega_c h^2$ | $0.1200 \pm 0.0012$ | non-baryonic matter driving gravitational potential wells |
-| acoustic scale angle | $100\,\theta_{\rm MC}$ | $1.04092 \pm 0.00031$ | angular size of the sound horizon at recombination $\theta_* = r_s / d_A$ |
+| acoustic scale angle | $100\,\theta_{\rm MC}$ | $1.04092 \pm 0.00031$ | angular size of the sound horizon at recombination $\theta_\ast = r_s / d_A$ |
 | reionization optical depth | $\tau$ | $0.0544 \pm 0.0073$ | Thomson scattering optical depth from reionized IGM ($z_{\rm reion} \approx 7.7$) |
 | scalar spectral index | $n_s$ | $0.9649 \pm 0.0042$ | primordial tilt of scalar perturbation spectrum ($n_s < 1$ confirms slow-roll inflation) |
 | primordial amplitude | $\ln(10^{10} A_s)$ | $3.044 \pm 0.014$ | amplitude of primordial curvature perturbations at pivot scale $k_0 = 0.05\text{ Mpc}^{-1}$ |

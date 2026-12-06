@@ -56,7 +56,7 @@ plt.plot(freqs_shifted, np.abs(X_shifted))
 
 ## the real-input optimization
 
-if $x$ is real, $X_k = X_{N-k}^*$, half the values are redundant. `rfft` computes only the non-redundant half:
+if $x$ is real, $X_k = X_{N-k}^\ast$, half the values are redundant. `rfft` computes only the non-redundant half:
 
 ```python
 X = np.fft.rfft(x)              # length N//2 + 1

@@ -32,12 +32,12 @@ six primary parameters from the Planck 2018 temperature, polarization and lensin
 |---|---|---|---|
 | physical baryon density | $\Omega_b h^2$ | $0.02237 \pm 0.00015$ | relative heights of odd and even acoustic peaks |
 | physical cold dark matter density | $\Omega_c h^2$ | $0.1200 \pm 0.0012$ | depth of potential wells, equality redshift |
-| acoustic scale angle | $100\,\theta_{\rm MC}$ | $1.04092 \pm 0.00031$ | approximation to $\theta_* = r_*/D_M(z_*)$, the angle of the sound horizon at last scattering |
+| acoustic scale angle | $100\,\theta_{\rm MC}$ | $1.04092 \pm 0.00031$ | approximation to $\theta_\ast = r_\ast/D_M(z_\ast)$, the angle of the sound horizon at last scattering |
 | reionization optical depth | $\tau$ | $0.0544 \pm 0.0073$ | Thomson scattering by the reionized IGM ($z_{\rm re} \approx 7.7$) |
 | scalar spectral index | $n_s$ | $0.9649 \pm 0.0042$ | tilt of the primordial spectrum ($n_s < 1$ as in slow-roll inflation) |
 | primordial amplitude | $\ln(10^{10} A_s)$ | $3.044 \pm 0.014$ | amplitude at $k_0 = 0.05$ Mpc$^{-1}$ |
 
-the abstract rounds these to $\Omega_c h^2 = 0.120 \pm 0.001$, $\Omega_b h^2 = 0.0224 \pm 0.0001$, $n_s = 0.965 \pm 0.004$, $\tau = 0.054 \pm 0.007$, $100\theta_* = 1.0411 \pm 0.0003$.
+the abstract rounds these to $\Omega_c h^2 = 0.120 \pm 0.001$, $\Omega_b h^2 = 0.0224 \pm 0.0001$, $n_s = 0.965 \pm 0.004$, $\tau = 0.054 \pm 0.007$, $100\theta_\ast = 1.0411 \pm 0.0003$.
 
 ## derived parameters
 
@@ -77,7 +77,7 @@ disagrees with Planck at about $5\sigma$. proposed fixes include early dark ener
 
 - mixing parameter sets from different data combinations (e.g. $H_0$ without BAO and age with BAO).
 - quoting $\Omega_\gamma \simeq 0.001$ from the notes in a calculation of $z_{\rm eq}$; it gives $z_{\rm eq} \approx 300$, ten times too low (my check).
-- $100\theta_{\rm MC}$ and $100\theta_*$ are slightly different quantities.
+- $100\theta_{\rm MC}$ and $100\theta_\ast$ are slightly different quantities.
 
 ## sources
 
@@ -97,7 +97,7 @@ disagrees with Planck at about $5\sigma$. proposed fixes include early dark ener
 
 ## changes 2026-11-29
 
-- age corrected to $13.797 \pm 0.023$ Gyr for the stated data combination (old $13.787 \pm 0.020$ is the +BAO value) and $\Omega_K$ attributed to +BAO; $\theta_*$ described as $r_*/D_M$ (comoving), not $r_s/d_A$; added the professor's standard model, figure, DESI and Pantheon+ values, sources.
+- age corrected to $13.797 \pm 0.023$ Gyr for the stated data combination (old $13.787 \pm 0.020$ is the +BAO value) and $\Omega_K$ attributed to +BAO; $\theta_\ast$ described as $r_\ast/D_M$ (comoving), not $r_s/d_A$; added the professor's standard model, figure, DESI and Pantheon+ values, sources.
 
 
 <!-- sources:wiki-arxiv -->

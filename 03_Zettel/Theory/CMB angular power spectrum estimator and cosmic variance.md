@@ -54,16 +54,16 @@ $$\Delta C_\ell = \sqrt{\frac{2}{(2\ell + 1) f_{\rm sky}}} \left( C_\ell + N_\el
 where $N_\ell = w^{-1} e^{\ell(\ell+1)\theta_{\rm beam}^2 / (8\ln 2)}$ accounts for beam smearing and detector noise weight $w$.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[07_CMB_Power_Spectrum_Likelihood_Analysis_and_Cosmic_Variance]]
+- Astro-Statistics_and_Cosmology_MOC
+- 07 CMB Power Spectrum Likelihood Analysis and Cosmic Variance
 - [[Exact CMB Wishart likelihood and Gaussian high-multipole limit]]
-- [[Cosmology_of_the_Early_Universe_MOC]]
+- Cosmology of the Early Universe
 
 
 
 ## Linked References
 
 - [[Exact CMB Wishart likelihood and Gaussian high-multipole limit]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

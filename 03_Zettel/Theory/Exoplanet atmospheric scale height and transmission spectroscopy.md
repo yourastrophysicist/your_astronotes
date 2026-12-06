@@ -34,8 +34,8 @@ $$\Delta \delta(\lambda) \propto \frac{R_p T_{\text{eq}}}{\mu M_p R_\star^2}$$
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[20_Exoplanet_Atmospheres_and_Transmission_Spectroscopy]]
+- Exoplanetary Astrophysics
+- 20 Exoplanet Atmospheres and Transmission Spectroscopy
 - [[Atmospheric radiative transfer equation and Voigt profile]]
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
 - [[Mandel-Agol analytical transit light curve model]]
@@ -47,6 +47,6 @@ $$\Delta \delta(\lambda) \propto \frac{R_p T_{\text{eq}}}{\mu M_p R_\star^2}$$
 - [[Atmospheric radiative transfer equation and Voigt profile]]
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
 - [[Small exoplanets and the Fulton radius valley]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

@@ -22,9 +22,9 @@ for an effective potential $V_{\rm eff}$ that depends on the orbit's conserved q
 
 A circular orbit at radius $r$ requires $\dot r=0$ and $\ddot r=0$ simultaneously, i.e. $V_{\rm eff}=E^2$ and $V_{\rm eff}'=0$. This pair of conditions, applied to the (Kerr-specific) effective potential, determines $E(r)$ and $L(r)$ for a circular orbit at any given $r$. **Stability** against small radial perturbations additionally requires the effective potential to be a local minimum rather than a maximum or inflection point:
 $$V_{\rm eff}''(r) \ge 0$$
-The **marginal stability** condition, $V_{\rm eff}''(r)=0$ evaluated simultaneously with the circular-orbit conditions above, defines the ISCO: it is the smallest radius at which a circular orbit is still (marginally) stable. For $r<r_{\rm ISCO}$, $V_{\rm eff}''<0$ and any circular orbit there is unstable.
+The **marginal stability** condition, $V_{\rm eff}''(r)=0$ evaluated simultaneously with the circular-orbit conditions above, defines the ISCO: it is the smallest radius at which a circular orbit is still (marginally) stable. For $r< r_{\rm ISCO}$, $V_{\rm eff}''<0$ and any circular orbit there is unstable.
 
-Carrying out this three-condition simultaneous solution for the general Kerr metric (the full algebra is lengthy, see Bardeen, Press & Teukolsky 1972 for the complete derivation) yields the ISCO radius in terms of two auxiliary quantities $Z_1, Z_2$ built from the dimensionless spin $a_*\equiv a/M$:
+Carrying out this three-condition simultaneous solution for the general Kerr metric (the full algebra is lengthy, see Bardeen, Press & Teukolsky 1972 for the complete derivation) yields the ISCO radius in terms of two auxiliary quantities $Z_1, Z_2$ built from the dimensionless spin $a_\ast\equiv a/M$:
 $$Z_1 = 1+(1-a_*^2)^{1/3}\left[(1+a_*)^{1/3}+(1-a_*)^{1/3}\right], \qquad Z_2 = \left(3a_*^2+Z_1^2\right)^{1/2}$$
 
 ### 3. Final Analytic Expression & Asymptotics
@@ -36,10 +36,10 @@ The corresponding specific energy at the ISCO, whose complement gives the maximu
 $$\eta \equiv 1 - E_{\rm ISCO}/mc^2$$
 
 **Asymptotic checks**:
-- **Schwarzschild limit ($a_*\to0$)**: $Z_1\to3$, $Z_2\to3$, and $r_{\rm ISCO}\to M(3+3\mp0)=6M$, recovering the well-known Schwarzschild result $r_{\rm ISCO}=6r_g$, with radiative efficiency $\eta = 1-\sqrt{8/9}\approx0.057$.
-- **Extremal prograde limit ($a_*\to1^-$)**: $Z_1\to1$, $Z_2\to2$, and $r_{\rm ISCO}\to M(3+2-\sqrt{2\cdot6})=M(5-\sqrt{12})\to M$, the ISCO coincides with the horizon itself, and the corresponding efficiency reaches its theoretical maximum $\eta\to1-1/\sqrt3\approx0.42$.
-- **Extremal retrograde limit ($a_*\to1^-$, $+$ sign)**: $r_{\rm ISCO}\to9M$, retrograde orbits are pushed to *larger* radii as spin increases, the opposite behavior from prograde orbits, since retrograde orbital angular momentum opposes frame dragging rather than being reinforced by it.
-- **Intermediate check**: $r_{\rm ISCO}(a_*)$ is a monotonically decreasing (prograde) or increasing (retrograde) function of spin between these two limits, smoothly interpolating $6M\to M$ (prograde) or $6M\to9M$ (retrograde) as $a_*$ runs from 0 to 1, consistent with the physical expectation that spin either assists or resists a test particle's ability to maintain a stable close orbit depending on the relative sense of rotation.
+- **Schwarzschild limit ($a_\ast\to0$)**: $Z_1\to3$, $Z_2\to3$, and $r_{\rm ISCO}\to M(3+3\mp0)=6M$, recovering the well-known Schwarzschild result $r_{\rm ISCO}=6r_g$, with radiative efficiency $\eta = 1-\sqrt{8/9}\approx0.057$.
+- **Extremal prograde limit ($a_\ast\to1^-$)**: $Z_1\to1$, $Z_2\to2$, and $r_{\rm ISCO}\to M(3+2-\sqrt{2\cdot6})=M(5-\sqrt{12})\to M$, the ISCO coincides with the horizon itself, and the corresponding efficiency reaches its theoretical maximum $\eta\to1-1/\sqrt3\approx0.42$.
+- **Extremal retrograde limit ($a_\ast\to1^-$, $+$ sign)**: $r_{\rm ISCO}\to9M$, retrograde orbits are pushed to *larger* radii as spin increases, the opposite behavior from prograde orbits, since retrograde orbital angular momentum opposes frame dragging rather than being reinforced by it.
+- **Intermediate check**: $r_{\rm ISCO}(a_\ast)$ is a monotonically decreasing (prograde) or increasing (retrograde) function of spin between these two limits, smoothly interpolating $6M\to M$ (prograde) or $6M\to9M$ (retrograde) as $a_\ast$ runs from 0 to 1, consistent with the physical expectation that spin either assists or resists a test particle's ability to maintain a stable close orbit depending on the relative sense of rotation.
 
 ---
 

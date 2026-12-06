@@ -90,7 +90,7 @@ Quantitative predictions of MOND for the Tully-Fisher relation
 2. The zero-point is fixed entirely by fundamental constants $G$ and $a_0$.
 3. The relation has zero intrinsic scatter. All observed scatter must originate from observational uncertainties in inclination, distance, or stellar mass-to-light ratios.
 
-Observational test - McGaugh et al. (2000, 2012) compiled the Baryonic Tully-Fisher Relation across 5 orders of magnitude in mass, down to gas-dominated dwarf galaxies ($M_b \approx M_{\text{gas}} \gg M_*$) where stellar mass-to-light ratio uncertainties vanish. The empirical data fit $M_b \propto v_{\text{flat}}^4$ with unmatched precision, matching Milgrom's 1983 prediction without any parameter tuning.
+Observational test - McGaugh et al. (2000, 2012) compiled the Baryonic Tully-Fisher Relation across 5 orders of magnitude in mass, down to gas-dominated dwarf galaxies ($M_b \approx M_{\text{gas}} \gg M_\ast$) where stellar mass-to-light ratio uncertainties vanish. The empirical data fit $M_b \propto v_{\text{flat}}^4$ with unmatched precision, matching Milgrom's 1983 prediction without any parameter tuning.
 
 In standard Lambda-CDM, the virial mass of dark matter halos scales as $M_{\text{vir}} \propto v_{\text{vir}}^3$. To reproduce a slope of 4 and keep the scatter tiny, baryonic feedback mechanisms must fine-tune the galaxy-to-halo mass fraction $M_b / M_{\text{vir}}$ across all galaxy masses, an unsolved puzzle known as the disk-halo conspiracy.
 

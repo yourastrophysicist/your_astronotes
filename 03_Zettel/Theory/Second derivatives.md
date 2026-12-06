@@ -81,7 +81,7 @@ the famous **5-point stencil**. this discretizes the Poisson equation $\nabla^2 
 - **Schrödinger equation discretization**: kinetic-energy operator is $-\tfrac{\hbar^2}{2m} \nabla^2$, finite-differenced
 - **diffusion equation**: $\partial_t u = D \nabla^2 u$, the Laplacian is the spatial part
 - **wave equation**: $\partial_t^2 u = c^2 \nabla^2 u$
-- **stability analysis** in oscillator-like systems: locating extrema of an effective potential, $f''(x^*) > 0$ for stability
+- **stability analysis** in oscillator-like systems: locating extrema of an effective potential, $f''(x^\ast) > 0$ for stability
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources

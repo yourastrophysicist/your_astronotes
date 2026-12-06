@@ -52,13 +52,13 @@ print(f"Central PRNU: {prnu_percent:.2f}%")
 
 ## Related Notes
 - [[Flat Field Frame and Pixel Response Non-Uniformity]]
-- [[Malavolta 02 - Flat Field Analysis and Sensitivity Mapping]]
+- Malavolta 02 - Flat Field Analysis and Sensitivity Mapping
 
 
 
 ## Linked References
 
 - [[Flat Field Frame and Pixel Response Non-Uniformity]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

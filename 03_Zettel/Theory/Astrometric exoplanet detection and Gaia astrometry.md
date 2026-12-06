@@ -19,7 +19,7 @@ for Jupiter around the Sun at $10\text{ pc}$, $\alpha_{\text{Jup}} \approx 500\,
 
 ## celestial mechanics and thiele-innes constants
 
-the observed apparent angular position $(\Delta\alpha^*, \Delta\delta)$ in right ascension and declination is:
+the observed apparent angular position $(\Delta\alpha^\ast, \Delta\delta)$ in right ascension and declination is:
 
 $$\Delta\alpha^*(t) = B X(t) + G Y(t)$$
 $$\Delta\delta(t) = A X(t) + F Y(t)$$
@@ -41,8 +41,8 @@ ESA's Gaia space astrometry mission measures positions of $> 1.8$ billion stars 
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[09_Astrometric_Detection_and_Gaia_Capabilities]]
+- Exoplanetary Astrophysics
+- 09 Astrometric Detection and Gaia Capabilities
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
 - [[High-contrast direct imaging and extreme adaptive optics]]
 
@@ -52,6 +52,6 @@ ESA's Gaia space astrometry mission measures positions of $> 1.8$ billion stars 
 
 - [[Coronagraphy and angular differential imaging]]
 - [[High-contrast direct imaging and extreme adaptive optics]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

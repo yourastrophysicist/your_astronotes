@@ -28,7 +28,7 @@ $$\sigma_{\text{MasterBias}}(x, y) \approx \frac{1.253}{\sqrt{N_B}} \sigma_{\tex
 $$\sigma_{\text{MasterFlat}_{\text{norm}}}(x, y) \approx \frac{1.253}{\sqrt{N_F}} \frac{\sigma_{\text{flat}}(x, y)}{\text{median}(F_{\text{stack}})}$$
 
 ## Related Notes
-- [[Malavolta 03 - Science Frame Correction and Error Propagation]]
+- Malavolta 03 - Science Frame Correction and Error Propagation
 - [[Bias Frame and Electronic Offset]]
 - [[Flat Field Frame and Pixel Response Non-Uniformity]]
 
@@ -39,6 +39,6 @@ $$\sigma_{\text{MasterFlat}_{\text{norm}}}(x, y) \approx \frac{1.253}{\sqrt{N_F}
 - [[Laboratory Exercise - Science Frame Reduction and Error Tracking]]
 - [[Cosmic Ray Rejection via Laplacian Edge Detection]]
 - [[Python Class Architecture for Astronomical Pipelines]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

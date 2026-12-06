@@ -37,7 +37,7 @@ the main point: photo-z errors are *not* Gaussian. they have heavy tails and str
 
 ## why this kills high-$z$ science if you ignore it
 
-if 5% of your $z \sim 7$ Lyman-break candidates are actually $z \sim 0.2$ red dwarfs, then a derived $z \sim 7$ luminosity function of $10^4$ candidates contains $\sim 500$ contaminants. those contaminants are *bright* in the rest frame, so they bias $L^*$ upward. JWST has been wrestling with this exact failure mode in 2023-2024 high-$z$ candidates.
+if 5% of your $z \sim 7$ Lyman-break candidates are actually $z \sim 0.2$ red dwarfs, then a derived $z \sim 7$ luminosity function of $10^4$ candidates contains $\sim 500$ contaminants. those contaminants are *bright* in the rest frame, so they bias $L^\ast$ upward. JWST has been wrestling with this exact failure mode in 2023-2024 high-$z$ candidates.
 
 ## mitigations
 

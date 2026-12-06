@@ -47,8 +47,8 @@ $$B_{01} = \frac{\text{Posterior density at the null value}}{\text{Prior density
 2. **Intuitive geometry**: If the posterior distribution concentrates around $\omega_0$, the posterior density exceeds the prior density ($p(\omega_0 \mid D) > p(\omega_0)$), yielding $B_{01} > 1$ (evidence favors the simpler model $M_0$).
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[11_Model_Selection_Bayesian_Evidence_and_Savage_Dickey_Ratio]]
+- Astro-Statistics_and_Cosmology_MOC
+- 11 Model Selection Bayesian Evidence and Savage Dickey Ratio
 - [[Bayesian evidence and model selection]]
 - [[Lindley paradox in statistical hypothesis testing]]
 
@@ -58,6 +58,6 @@ $$B_{01} = \frac{\text{Posterior density at the null value}}{\text{Prior density
 
 - [[Bayesian evidence and model selection]]
 - [[Lindley paradox in statistical hypothesis testing]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

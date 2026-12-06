@@ -64,7 +64,7 @@ $$\tau_{\rm MS} \approx 10\,\text{Gyr}\,\left(\frac{M}{M_\odot}\right)^{-2.5}$$
    $$L_{\rm SSP}(t) \propto t^{-0.7\text{--}0.9}$$
    while the integrated colors shift redward as cooler, lower-mass stars and red giants dominate the light.
 3. **mass-to-light ratio stability in the infrared**:
-   the mass-to-light ratio $\Upsilon_V \equiv M_*/L_V$ grows by a factor $> 100$ between ages $10$ Myr and $10$ Gyr. however, in the near-infrared $K$-band ($2.2\,\mu$m), red giants and low-mass MS stars emit near their Rayleigh-Jeans peak, keeping $\Upsilon_K \approx 0.6\text{--}1.0\,M_\odot/L_\odot$ stable within $\sim 30\%$ across all mature stellar ages. this makes near-IR photometry the gold standard for measuring total stellar masses in galaxies.
+   the mass-to-light ratio $\Upsilon_V \equiv M_\ast/L_V$ grows by a factor $> 100$ between ages $10$ Myr and $10$ Gyr. however, in the near-infrared $K$-band ($2.2\,\mu$m), red giants and low-mass MS stars emit near their Rayleigh-Jeans peak, keeping $\Upsilon_K \approx 0.6\text{--}1.0\,M_\odot/L_\odot$ stable within $\sim 30\%$ across all mature stellar ages. this makes near-IR photometry the gold standard for measuring total stellar masses in galaxies.
 
 ## see also
 

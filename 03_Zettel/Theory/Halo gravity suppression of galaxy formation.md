@@ -20,7 +20,7 @@ $$v_{\text{esc}} \approx \sqrt{\frac{2 G M_h}{R_{\text{vir}}}}$$
 
 at $M_h = 10^{10}\,M_\odot$, $v_{\text{esc}} \sim 50$ km/s. supernova ejecta have characteristic velocities of $\sim 10^3$ km/s. so the energy from a single SN can unbind a substantial fraction of the gas in a low-mass halo.
 
-quantitatively, for a starburst producing $N_{SN}$ supernovae each delivering $E_{SN} \sim 10^{51}$ erg, the kinetic energy is $E_{\text{SN,tot}} \sim 10^{51} N_{SN}$ erg. the binding energy of the halo gas is $E_{\text{bind}} \sim f_b M_h v_{\text{esc}}^2 / 2$. the ratio scales as $E_{SN}/E_{\text{bind}} \propto M_*/(M_h v_{\text{esc}}^2) \propto M_*/M_h^{5/3}$. so SN feedback is much more disruptive in low-mass halos.
+quantitatively, for a starburst producing $N_{SN}$ supernovae each delivering $E_{SN} \sim 10^{51}$ erg, the kinetic energy is $E_{\text{SN,tot}} \sim 10^{51} N_{SN}$ erg. the binding energy of the halo gas is $E_{\text{bind}} \sim f_b M_h v_{\text{esc}}^2 / 2$. the ratio scales as $E_{SN}/E_{\text{bind}} \propto M_\ast/(M_h v_{\text{esc}}^2) \propto M_\ast/M_h^{5/3}$. so SN feedback is much more disruptive in low-mass halos.
 
 result: low-mass halos lose gas, never form many stars, and the SMF is *flatter* at low mass than the HMF.
 
@@ -34,7 +34,7 @@ at $M_h = 10^{13}\,M_\odot$, $T_{\text{vir}} \sim 10^7$ K. at this temperature t
 
 in addition, the central SMBH accretes gas and launches relativistic jets (radio-mode AGN feedback) that re-heat the cooling halo gas. this is what keeps massive ellipticals red and dead.
 
-result: high-mass halos cannot cool gas efficiently, the central galaxy starves, and the SMF is exponentially cut off above $M^* \sim 6 \times 10^{10}\,M_\odot$ even though the HMF extends much further.
+result: high-mass halos cannot cool gas efficiently, the central galaxy starves, and the SMF is exponentially cut off above $M^\ast \sim 6 \times 10^{10}\,M_\odot$ even though the HMF extends much further.
 
 ## the goldilocks scale
 

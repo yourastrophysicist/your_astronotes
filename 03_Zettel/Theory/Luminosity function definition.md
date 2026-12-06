@@ -76,12 +76,12 @@ Let the differential luminosity function be parameterized by the standard **Sche
 
 $$\Phi(L) \, dL = \phi^* \left(\frac{L}{L^*}\right)^\alpha \exp\left(-\frac{L}{L^*}\right) \frac{dL}{L^*}$$
 
-where $\phi^*$ is the normalization ($\mathrm{Mpc}^{-3}$), $L^*$ is the characteristic transition luminosity, and $\alpha$ is the faint-end slope.
+where $\phi^\ast$ is the normalization ($\mathrm{Mpc}^{-3}$), $L^\ast$ is the characteristic transition luminosity, and $\alpha$ is the faint-end slope.
 
 #### Step 1 — Substitute into the Integral
 $$j = \int_0^\infty L \left[ \phi^* \left(\frac{L}{L^*}\right)^\alpha \exp\left(-\frac{L}{L^*}\right) \frac{dL}{L^*} \right]$$
 
-Since $\phi^*$ and $L^*$ do not depend on $L$, factor $\phi^*$ out of the integral:
+Since $\phi^\ast$ and $L^\ast$ do not depend on $L$, factor $\phi^\ast$ out of the integral:
 $$j = \phi^* \int_0^\infty L \left(\frac{L}{L^*}\right)^\alpha \exp\left(-\frac{L}{L^*}\right) \frac{dL}{L^*}$$
 
 #### Step 2 — Dimensionless Variable Substitution
@@ -91,15 +91,15 @@ Differentiating:
 $$dL = L^* dx \implies \frac{dL}{L^*} = dx$$
 
 Examine the integration limits:
-- When $L = 0 \implies x = 0/L^* = 0$
-- When $L \to \infty \implies x = \infty/L^* \to \infty$
+- When $L = 0 \implies x = 0/L^\ast = 0$
+- When $L \to \infty \implies x = \infty/L^\ast \to \infty$
 
 The limits remain $[0, \infty)$.
 
 #### Step 3 — Algebraic Simplification
-Substitute $L = L^* x$ and $dL/L^* = dx$ into the integrand:
+Substitute $L = L^\ast x$ and $dL/L^\ast = dx$ into the integrand:
 $$j = \phi^* \int_0^\infty (L^* x) \cdot x^\alpha \cdot e^{-x} \, dx$$
-Factor out the constant $L^*$:
+Factor out the constant $L^\ast$:
 $$j = \phi^* L^* \int_0^\infty x \cdot x^\alpha \cdot e^{-x} \, dx$$
 Combine powers of $x$ via $x^1 \cdot x^\alpha = x^{\alpha + 1}$:
 $$j = \phi^* L^* \int_0^\infty x^{\alpha + 1} e^{-x} \, dx$$
@@ -131,7 +131,7 @@ Near $x \to 0$, $e^{-x} \approx 1$.
   This integral converges at the lower bound if and only if:
   $$\alpha + 2 > 0 \implies \boxed{\alpha > -2}$$
 - **For Total Galaxy Number Density $n_{\rm gal}$**:
-  Evaluating $n_{\rm gal} = \phi^* \int_0^\infty x^\alpha e^{-x} dx = \phi^* \Gamma(\alpha + 1)$:
+  Evaluating $n_{\rm gal} = \phi^\ast \int_0^\infty x^\alpha e^{-x} dx = \phi^\ast \Gamma(\alpha + 1)$:
   $$\int_0^\epsilon x^\alpha \, dx = \left[ \frac{x^{\alpha + 1}}{\alpha + 1} \right]_0^\epsilon$$
   This integral converges at the lower bound if and only if:
   $$\alpha + 1 > 0 \implies \boxed{\alpha > -1}$$
@@ -149,10 +149,10 @@ $$\alpha_{\rm obs} \approx -1.1 \text{ to } -1.25$$
    $$j = \phi^* L^* \, \Gamma(\alpha + 2) < \infty$$
    *Physical Meaning*: The total energy output of galaxies per unit volume is finite, naturally resolving Olbers-type divergence issues.
 3. **The Dominant Contributors to Cosmic Light**:
-   Because $L \Phi(L) \propto (L/L^*)^{\alpha + 1} e^{-L/L^*} \approx (L/L^*)^{+0.8} e^{-L/L^*}$:
+   Because $L \Phi(L) \propto (L/L^\ast)^{\alpha + 1} e^{-L/L^\ast} \approx (L/L^\ast)^{+0.8} e^{-L/L^\ast}$:
    - As $L \to 0$, $L \Phi(L) \to 0$ (faint dwarfs provide negligible energy).
    - As $L \to \infty$, $L \Phi(L) \to 0$ exponentially (giants are too rare).
-   - The integrand peaks around $L \sim L^*$. Therefore, **galaxies near the characteristic knee $L^*$ (like the Milky Way and M31) dominate the total luminosity density of the universe**.
+   - The integrand peaks around $L \sim L^\ast$. Therefore, **galaxies near the characteristic knee $L^\ast$ (like the Milky Way and M31) dominate the total luminosity density of the universe**.
 
 ---
 
@@ -249,7 +249,7 @@ For a dispersion $\sigma_M \approx 0.5\,\mathrm{mag}$, the observed mean absolut
 While simple and intuitive, the $1/V_{\rm max}$ estimator assumes that galaxies are uniformly distributed in space. If a large galaxy cluster or cosmic void lies within the survey volume, $1/V_{\rm max}$ distorts the inferred luminosity function normalization and shape.
 
 ### 1. The Sandage-Tammann-Yahil (STY 1979) Maximum Likelihood Estimator
-STY fits the parametric shape (e.g. $\alpha$ and $M^*$ of a Schechter function) by maximizing the product of conditional probabilities.
+STY fits the parametric shape (e.g. $\alpha$ and $M^\ast$ of a Schechter function) by maximizing the product of conditional probabilities.
 
 $$\mathcal{L} = \prod_{i=1}^N p(M_i \mid z_i)$$
 
@@ -274,7 +274,7 @@ When illustrating the luminosity function and $V_{\rm max}$ method on the blackb
 
 ### Key Blackboard Features
 - **The Survey Cone** - Draw an expanding cone with solid angle $\Omega$ starting from the observer.
-- **Volume Boundaries** - Draw three concentric arcs showing the tiny detection sphere for dwarf galaxies, the medium sphere for $L^*$ galaxies, and the vast outer sphere for giants.
+- **Volume Boundaries** - Draw three concentric arcs showing the tiny detection sphere for dwarf galaxies, the medium sphere for $L^\ast$ galaxies, and the vast outer sphere for giants.
 - **Formula Annotation** - Write the weighting formula $\Phi(M)\Delta M = \sum 1/V_{\rm max, i}$ and the variance formula $\sigma^2 = \sum 1/V_{\rm max, i}^2$.
 - **Malmquist Bias Formula** - Write the shift $\Delta M = -1.382 \sigma_M^2$ on the blackboard to explain why distance ladder calibrations require bias corrections.
 

@@ -122,6 +122,6 @@ each species's contribution scales with $z$ according to its equation of state. 
 - [[Time-redshift relation]]
 - [[Transition epochs]]
 - [[Various models of the universe]]
-- [[Cosmology_of_the_Early_Universe_MOC]]
+- Cosmology of the Early Universe
 - [[General_Relativity_MOC]]
 

@@ -6,7 +6,7 @@ how precise are BBN theoretical predictions, and on what do they depend?
 
 BBN predictions depend on three things:
 1. **input nuclear physics data** (cross-sections, neutron half-life)
-2. **cosmological parameters**: $g_*(T)$ and $\eta$
+2. **cosmological parameters**: $g_\ast(T)$ and $\eta$
 3. **the way the universe expands**, $H(T)$, set by the radiation-dominated Friedmann equation
 
 ---
@@ -27,11 +27,11 @@ an **increase** in $\tau_{1/2}(n)$ (longer-lived neutron) decreases all weak int
 
 ---
 
-## 2. cosmological parameters - $g_*(T)$ and $\eta$
+## 2. cosmological parameters - $g_\ast(T)$ and $\eta$
 
-since the universe is radiation-dominated during BBN, $H \propto g_*^{1/2} T^2$. so an increase in $g_*$ leads to a faster expansion, an earlier freeze-out of n/p, and a **higher $^4$He abundance**.
+since the universe is radiation-dominated during BBN, $H \propto g_\ast^{1/2} T^2$. so an increase in $g_\ast$ leads to a faster expansion, an earlier freeze-out of n/p, and a **higher $^4$He abundance**.
 
-> *this is how BBN constrains the number of light particle species in the universe.* extra (sterile) neutrino species, or primordial gravitational waves, would all increase $g_*$.
+> *this is how BBN constrains the number of light particle species in the universe.* extra (sterile) neutrino species, or primordial gravitational waves, would all increase $g_\ast$.
 
 the various cross-sections also depend on $T$, and the number densities of nuclear species are
 $$n_A = (X_A/A)(\eta n_\gamma)$$
@@ -96,10 +96,10 @@ the $^4$He mass fraction $Y_p = 4n_4/n_N$ slowly increases with $\eta$ (and with
 |---|---|---|---|
 | increase $\eta$ | slight increase | strong decrease | trough at $\eta \sim 3\times 10^{-10}$ |
 | increase $\tau_{1/2}(n)$ | increase | mild | mild |
-| increase $g_*$ | increase | mild | mild |
+| increase $g_\ast$ | increase | mild | mild |
 
 these specific dependences are what make BBN such a sharp probe:
-- $Y_p$ is a clean probe of $g_*$, hence of light degrees of freedom (e.g. the number of neutrino species)
+- $Y_p$ is a clean probe of $g_\ast$, hence of light degrees of freedom (e.g. the number of neutrino species)
 - D/H is the cleanest probe of $\eta$ (hence of $\Omega_b h^2$)
 - $^7$Li/H provides an independent cross-check, although the famous **lithium problem** muddles things
 

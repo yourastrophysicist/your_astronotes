@@ -33,8 +33,8 @@ measuring $K$ determines the minimum planetary mass $M_p \sin i$. the $\sin i$ d
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[10_Radial_Velocity_Foundations_and_Keplerian_Orbits]]
+- Exoplanetary Astrophysics
+- 10 Radial Velocity Foundations and Keplerian Orbits
 - [[High-precision spectrographs and laser frequency combs]]
 - [[Stellar activity signals and radial velocity jitter mitigation]]
 - [[Rossiter-McLaughlin effect and spin-orbit obliquity]]
@@ -48,6 +48,6 @@ measuring $K$ determines the minimum planetary mass $M_p \sin i$. the $\sin i$ d
 - [[Millisecond pulsar timing and planetary companions]]
 - [[Rossiter-McLaughlin effect and spin-orbit obliquity]]
 - [[Stellar activity signals and radial velocity jitter mitigation]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

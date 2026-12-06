@@ -26,7 +26,7 @@ and approximately $s \simeq [2d_{c1}d_{c2}(1 - \cos\theta)]^{1/2}$ when $d_{c1} 
 
 ## the derivation: a spherical shell in redshift space
 
-the notes follow Mo, van den Bosch & White (p. 1.18 to 1.19, Fig. 9). take a spherical over-density with mean contrast $\bar\delta(<r)$ seen from far away, and follow one mass shell:
+the notes follow Mo, van den Bosch & White (p. 1.18 to 1.19, Fig. 9). take a spherical over-density with mean contrast $\bar\delta(< r)$ seen from far away, and follow one mass shell:
 
 1. **large radius, linear regime.** $\bar\delta \ll 1$: the shell still expands but is decelerated. its infall velocity is smaller than the Hubble velocity across it. the near side is pushed away from us, the far side towards us: the shell appears **squashed** along the line of sight. this is the Kaiser flattening.
 2. **turnaround.** the shell has $\bar\delta \sim 1$ (linear extrapolation) and is just turning around: the peculiar infall exactly cancels the Hubble expansion across its radius. in redshift space it **collapses to a line** perpendicular to the line of sight.

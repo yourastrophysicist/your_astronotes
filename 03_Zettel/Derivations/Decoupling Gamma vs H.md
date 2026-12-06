@@ -70,7 +70,7 @@ $$\Gamma_w \sim G_F^2\,T^5$$
 
 ### step 6 - the Hubble rate
 
-from [[Temperature time relation]], $H = 1.66\sqrt{g_*}\,T^2/M_{\rm Pl}$ with $g_* = 10.75$, so $H \approx 5.4\,T^2/M_{\rm Pl}$.
+from [[Temperature time relation]], $H = 1.66\sqrt{g_\ast}\,T^2/M_{\rm Pl}$ with $g_\ast = 10.75$, so $H \approx 5.4\,T^2/M_{\rm Pl}$.
 
 ### step 7 - the ratio
 
@@ -84,7 +84,7 @@ $G_F^2 = 1.36 \times 10^{-10}$ GeV$^{-4}$ and $G_F^2M_{\rm Pl} = 1.66 \times 10^
 
 $$T_d \sim \left(1.66 \times 10^{9}\right)^{-1/3}\ \text{GeV} \approx 0.84\ \text{MeV}$$
 
-keeping the factor $1.66\sqrt{g_*} = 5.4$ in $H$ multiplies this by $5.4^{1/3} = 1.76$, giving $1.5$ MeV.
+keeping the factor $1.66\sqrt{g_\ast} = 5.4$ in $H$ multiplies this by $5.4^{1/3} = 1.76$, giving $1.5$ MeV.
 
 $$\boxed{\, T_{d,\nu} \sim 1\ \text{MeV}, \qquad t_d \sim 1\ \text{s} \,}$$
 

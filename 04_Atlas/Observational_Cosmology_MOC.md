@@ -4,9 +4,6 @@ title: "Observational_Cosmology_MOC"
 ---
 # Observational Cosmology - Map of Content
 
-> [!warning] Exam chapters (checked 2026-11-29)
-> By the professor's official Section numbers (`Observational Cosmology.pdf`, pp. 0.2-0.6), combination **1-2-5 = Section 1 Large Scale Structure + Section 2 Gravitational Lensing + Section 5 Thermal History**. Distances and $\Lambda$CDM sit in **Section 0** (assumed for every combination). Confirm with Rodighiero whether `Presentation 1-2-5` (which followed the old block labels: Distances, $\Lambda$CDM, Thermal) is accepted or if LSS + Lensing + Thermal is expected.
-
 A.Y. 2024/2025 - **Prof. Giulia Rodighiero** (Sections 0-1: Friedmann universe, distances, large-scale structure), **Dr. Andrea Enia** (Section 2: gravitational lensing), **Prof. Paolo Cassata** (Sections 3-9: perturbations, peculiar velocities, thermal history, CMB, protoclusters, structure formation, IGM), and visiting **Prof. Pablo Pérez-González** (Section 10: galaxy formation and evolution). University of Padova.
 
 This course is the observational branch of [[Fundamentals_Astrophysics_Cosmology_MOC]]. Its central question is:
@@ -72,7 +69,7 @@ The mathematical spine assumed by every exam combination (course notes Section 0
 - [[Supernova Hubble diagram]] - Perlmutter, Riess, Schmidt (1998), Union2.1 (`suzuki_hubble_fig4..6`), $z \sim 0.5$ SNe Ia $\sim 0.2$ mag fainter $\implies \Omega_\Lambda \approx 0.7$.
 
 ### Part 0C - The ΛCDM standard model
-- [[ΛCDM current parameters]] - Planck 2018 6 base parameters ($\Omega_b h^2 = 0.02237$, $\Omega_c h^2 = 0.1200$, $100\theta_* = 1.0409$, $\tau = 0.054$, $A_s$, $n_s = 0.965$), derived $H_0 = 67.4$, $\Omega_m = 0.315$, $\Omega_\Lambda = 0.685$, Hubble & $S_8$ tensions.
+- [[ΛCDM current parameters]] - Planck 2018 6 base parameters ($\Omega_b h^2 = 0.02237$, $\Omega_c h^2 = 0.1200$, $100\theta_\ast = 1.0409$, $\tau = 0.054$, $A_s$, $n_s = 0.965$), derived $H_0 = 67.4$, $\Omega_m = 0.315$, $\Omega_\Lambda = 0.685$, Hubble & $S_8$ tensions.
 - [[Transition epochs]] - radiation-to-matter equality ($z_{\rm eq} \approx 3400$), recombination ($z \approx 1100$), acceleration onset ($z_{\rm acc} \approx 0.63$), matter-$\Lambda$ equality ($z_{m\Lambda} \approx 0.30$).
 - [[Various models of the universe]] - Einstein-de Sitter vs open vs flat $\Lambda$CDM trajectories.
 
@@ -85,7 +82,7 @@ Quantifying the 2D and 3D cosmic web from galaxy catalogues (course notes Sectio
 - [[Large-scale structure of the present-day universe]] - chapter overview: filaments, walls, voids, homogeneity scale ($\sim 100$ Mpc), and fractal analyses.
 - [[Angular two-point correlation function]] - $w(\theta) = A\theta^{-\delta}$ ($\delta \approx 0.8$ from APM), estimators, depth scaling.
 - [[Spatial two-point correlation function and Landy-Szalay estimator]] - $\delta^2 P = n_V^2[1+\xi(r)]dV_1 dV_2$, integral constraint, $\hat\xi_{\rm LS} = (DD-2DR+RR)/RR$, power law $\xi(r) = (r/r_0)^{-1.8}$ with $r_0 \approx 5\,h^{-1}$ Mpc (notes [1.1]-[1.14]).
-- [[Limber equation]] - projecting 3D $\xi(r)$ to 2D $w(\theta)$, slope relation $\delta = \gamma - 1$, cosmological $dN/dz$ form [1.12b] (notes \S1.1.3 & App. 1.A.1).
+- [[Limber equation]] - projecting 3D $\xi(r)$ to 2D $w(\theta)$, slope relation $\delta = \gamma - 1$, cosmological $dN/dz$ form [1.12b] (notes §1.1.3 & App. 1.A.1).
 - [[Redshift-space distortions]] - Kaiser large-scale infall squashing vs small-scale Fingers of God, $\xi(r_p, \pi)$ and $f\sigma_8$.
 - [[Clustering strength of different populations and galaxy bias]] - $\xi_g = b^2\xi_m$, Kaiser peak biasing, ellipticals vs spirals vs rich clusters ($r_0 \approx 15-25\,h^{-1}$ Mpc).
 - [[Higher-order correlation functions]] - 3-point $\zeta$ and $N$-point hierarchical scaling $\zeta \approx Q(\xi_{12}\xi_{23} + \text{cyc.})$.
@@ -145,15 +142,15 @@ Running the Friedmann universe backwards through equilibrium, freeze-outs, BBN, 
 
 - [[Brief thermal history]] - $T(z) = T_0(1+z)$ timeline from Planck scale to today, decoupling criterion $\Gamma \lesssim H$.
 - [[Adiabatic cooling of radiation and matter]] - $T_r \propto a^{-1}$ vs non-relativistic gas $T_m \propto a^{-2}$ after thermal decoupling.
-- [[Thermal equilibrium in the early universe]] - Bose-Einstein and Fermi-Dirac distributions, $g_*$ and $g_{*s}$ relativistic degrees of freedom.
-- [[Temperature-time relation]] - radiation-era clock $t \approx 2.42\,g_*^{-1/2}(1\,\text{MeV}/T)^2$ s.
+- [[Thermal equilibrium in the early universe]] - Bose-Einstein and Fermi-Dirac distributions, $g_\ast$ and $g_{\ast s}$ relativistic degrees of freedom.
+- [[Temperature-time relation]] - radiation-era clock $t \approx 2.42\,g_\ast^{-1/2}(1\,\text{MeV}/T)^2$ s.
 - [[Conservation of entropy in a comoving volume]] - $s a^3 = \text{const}$, $e^\pm$ annihilation heating photons to give $T_\nu/T_\gamma = (4/11)^{1/3}$ and $N_{\rm eff} = 3.044$.
 - [[BBN_baryon_to_photon_ratio]] - $\eta = n_b/n_\gamma \approx 6.1\times 10^{-10}$, entropy per baryon delaying both BBN and recombination.
 - [[BBN_neutron_proton_ratio]] - weak freeze-out at $T \sim 0.8$ MeV ($n/p \approx 1/5$), free neutron decay to $1/7$, helium yield $Y_p = 2(n/p)/(1+n/p) \approx 0.25$.
 - [[Big Bang nucleosynthesis]] - deuterium bottleneck, D/H baryometer agreeing with Planck $\Omega_b h^2$, $^7$Li discrepancy.
 - [[Saha equation and recombination]] - equilibrium ionisation fraction $X_e$, why hydrogen recombines at $T \approx 0.3$ eV ($z \approx 1100$) instead of $13.6$ eV.
 - [[Recombination]] - non-equilibrium Peebles freeze-out ($X_e \sim 10^{-3}$), visibility function.
-- [[Decoupling]] - Thomson rate $\Gamma_{\rm Th} = n_e \sigma_T c$ falling below $H$, release of the CMB at $z_* \approx 1090$.
+- [[Decoupling]] - Thomson rate $\Gamma_{\rm Th} = n_e \sigma_T c$ falling below $H$, release of the CMB at $z_\ast \approx 1090$.
 
 ---
 
@@ -163,7 +160,7 @@ The $2.7255$ K blackbody and its $10^{-5}$ temperature and polarisation anisotro
 
 - [[CMB - discovery and blackbody spectrum]] - Penzias & Wilson 1965, COBE/FIRAS ($T_0 = 2.7255 \pm 0.0006$ K, peak $160$ GHz), $\mu$ and $y$ spectral-distortion limits (Ch. 6-a slide 3).
 - [[CMB anisotropies]] - kinematic dipole ($369$ km/s), Sachs-Wolfe plateau ($\Delta T/T = \frac{1}{3}\Phi/c^2$), finite last-scattering thickness ($\Delta z = 120$, $\vartheta \approx 6'$, $\ell \approx 2000$), Silk damping, ISW and Sunyaev-Zel'dovich effects (Ch. 6-a slide 38).
-- [[CMB power spectrum]] - spherical harmonics $\mathcal{D}_\ell$, cosmic variance, sound horizon $r_s(z_*) \approx 144.4$ Mpc, $\ell_1 \approx 220$ ($\Omega_k$), odd/even peaks ($\Omega_b h^2$), peak 3 ($\Omega_c h^2$) (Ch. 6-b slide 27, Planck 2018 TT/TE).
+- [[CMB power spectrum]] - spherical harmonics $\mathcal{D}_\ell$, cosmic variance, sound horizon $r_s(z_\ast) \approx 144.4$ Mpc, $\ell_1 \approx 220$ ($\Omega_k$), odd/even peaks ($\Omega_b h^2$), peak 3 ($\Omega_c h^2$) (Ch. 6-b slide 27, Planck 2018 TT/TE).
 - [[Polarization E and B modes]] - Thomson scattering of a quadrupole, scalar + reionisation E-modes ($\tau = 0.054$), lensing vs inflationary primordial B-modes ($r < 0.036$).
 
 ---
@@ -219,8 +216,8 @@ Pablo's lecture series (31 March – 3 April):
 - [[Galaxy color, density and morphology]] — Hogg 2004, Blanton & Moustakas 2009
 
 #### Counts
-- [[Galaxy number counts N(m)]] — the Euclidean prediction $N(<m) \propto 10^{0.6 m}$
-- [[Differential vs cumulative number counts]] — $dN/dm$ vs $N(<m)$, $dN/dS$
+- [[Galaxy number counts N(m)]] — the Euclidean prediction $N(< m) \propto 10^{0.6 m}$
+- [[Differential vs cumulative number counts]] — $dN/dm$ vs $N(< m)$, $dN/dS$
 - [[Galaxy counts at different wavelengths]] — Durham compilation, optical to sub-mm
 - [[Driver 1998 counts by morphology]] — faint blue galaxy excess
 
@@ -233,11 +230,11 @@ Pablo's lecture series (31 March – 3 April):
 
 #### Luminosity function
 - [[Luminosity function definition]] — $dN = \phi(L)\, dL\, dV$
-- [[Schechter function]] — $\phi(L) = (\phi^*/L^*)(L/L^*)^\alpha e^{-L/L^*}$
+- [[Schechter function]] — $\phi(L) = (\phi^\ast/L^\ast)(L/L^\ast)^\alpha e^{-L/L^\ast}$
 - [[Schechter function in magnitudes]] — the form fit to data
-- [[Integrals of the Schechter function]] — number, luminosity, $N(>L^*)$ as Gamma functions
+- [[Integrals of the Schechter function]] — number, luminosity, $N(>L^\ast)$ as Gamma functions
 - [[1Vmax estimator]] — Schmidt 1968 non-parametric LF
-- [[Schechter K-band luminosity function]] — Smith 2009: $M^*=-23.19$, $\alpha=-0.81$, $\phi^*=0.0166$
+- [[Schechter K-band luminosity function]] — Smith 2009: $M^\ast=-23.19$, $\alpha=-0.81$, $\phi^\ast=0.0166$
 - [[Double power-law modified Schechter]] — Pérez-González 2005 bright-end excess at high $z$
 - [[LF by morphology and SED]] — Driver 2006, Wolf 2003
 
@@ -250,7 +247,7 @@ Pablo's lecture series (31 March – 3 April):
 #### Cosmic histories (integrals over $z$)
 - [[Cosmic star formation history]] — Madau-Dickinson plot, peak at $z \sim 2$
 - [[Cosmic stellar mass density growth]] — Pérez-González 2008a buildup
-- [[SFR and stellar mass density connection]] — $\rho_{SFR} = d\rho_*/dt$
+- [[SFR and stellar mass density connection]] — $\rho_{SFR} = d\rho_\ast/dt$
 
 #### Scaling relations
 - [[Galaxy main sequence of star formation]] — Rodighiero 2011, Santini 2017
@@ -263,7 +260,7 @@ Pablo's lecture series (31 March – 3 April):
 - [[Pablo_03_Star_formation_in_galaxies]] — the master overview of this block
 
 #### Definitions and time scales
-- [[Star formation rate and sSFR]] — $\psi = dM_*/dt$, sSFR as doubling-time inverse
+- [[Star formation rate and sSFR]] — $\psi = dM_\ast/dt$, sSFR as doubling-time inverse
 - [[Star formation history parametrizations]] — SSP, CON, τ, delayed, non-parametric
 - [[Galaxy time scales]] — Hubble, dynamical $\sqrt{3\pi/16 G\rho}$, cooling, SF, enrichment, merger
 - [[Initial mass function]] — Salpeter 1955 ($\alpha = 2.35$), Kroupa 2001, Chabrier 2003
@@ -338,19 +335,6 @@ Canonical and modern arXiv astro-ph.CO benchmark papers underlying the BAO and w
 
 ---
 
----
-
-## Dynamic Zettel Index (Dataview)
-
-```dataview
-LIST
-FROM "03_Zettel/Theory"
-WHERE contains(file.outlinks, this.file.link) OR contains(file.inlinks, this.file.link)
-SORT file.name ASC
-```
-
----
-
 ## Figure index
 
 Images in `07_Images/Observational_Cosmology/`. Captions checked against the slides on 2026-11-29 (the old index had one generic caption for every slide and filed Enia's lensing slides under growth factor and perturbations).
@@ -359,81 +343,81 @@ Images in `07_Images/Observational_Cosmology/`. Captions checked against the sli
 
 | Image | What it shows | Zettel |
 |---|---|---|
-| `![obscos_lesson1_p05.png](../assets/images/obscos_lesson1_p05.png)` | Enia Lesson 1, slide 5: outline and brief history of lensing (Michell, Laplace, Cavendish) | [[Gravitational lensing - intro]] |
-| `![obscos_lesson1_p15.png](../assets/images/obscos_lesson1_p15.png)` | Enia Lesson 1, slide 15: first microlensing events (Alcock et al. 1993, Aubourg et al. 1993) | [[Microlensing history from Einstein and Eddington to Paczynski 1986 and the dark matter surveys]] |
-| `![obscos_lesson1_p30.png](../assets/images/obscos_lesson1_p30.png)` | Enia Lesson 1, slide 30: light deflection in General Relativity | [[Gravitational lensing - intro]] |
-| `![obscos_lesson1_p45.png](../assets/images/obscos_lesson1_p45.png)` | Enia Lesson 1, slide 45: lensing at first order, the Jacobian (linear solution) | [[Strong vs weak lensing]] |
-| `![obscos_lesson2_p10.png](../assets/images/obscos_lesson2_p10.png)` | Enia Lesson 2, slide 10: mass distribution in galaxy clusters | [[Lensing as a cosmological probe]] |
-| `![obscos_lesson2_p25.png](../assets/images/obscos_lesson2_p25.png)` | Enia Lesson 2, slide 25: galaxy-galaxy strong lensing and source reconstruction | [[Strong vs weak lensing]] |
-| `![obscos_lesson2_p40.png](../assets/images/obscos_lesson2_p40.png)` | Enia Lesson 2, slide 40: time delays, Shapiro plus geometric term, $D_{\Delta t} \propto 1/H_0$ | [[Lensing as a cosmological probe]] |
-| `![obscos_lesson2_p55.png](../assets/images/obscos_lesson2_p55.png)` | Enia Lesson 2, slide 55: weak lensing and the large-scale structure | [[Strong vs weak lensing]] |
+| `obscos_lesson1_p05.png` | Enia Lesson 1, slide 5: outline and brief history of lensing (Michell, Laplace, Cavendish) | [[Gravitational lensing - intro]] |
+| `obscos_lesson1_p15.png` | Enia Lesson 1, slide 15: first microlensing events (Alcock et al. 1993, Aubourg et al. 1993) | [[Microlensing history from Einstein and Eddington to Paczynski 1986 and the dark matter surveys]] |
+| `obscos_lesson1_p30.png` | Enia Lesson 1, slide 30: light deflection in General Relativity | [[Gravitational lensing - intro]] |
+| `obscos_lesson1_p45.png` | Enia Lesson 1, slide 45: lensing at first order, the Jacobian (linear solution) | [[Strong vs weak lensing]] |
+| `obscos_lesson2_p10.png` | Enia Lesson 2, slide 10: mass distribution in galaxy clusters | [[Lensing as a cosmological probe]] |
+| `obscos_lesson2_p25.png` | Enia Lesson 2, slide 25: galaxy-galaxy strong lensing and source reconstruction | [[Strong vs weak lensing]] |
+| `obscos_lesson2_p40.png` | Enia Lesson 2, slide 40: time delays, Shapiro plus geometric term, $D_{\Delta t} \propto 1/H_0$ | [[Lensing as a cosmological probe]] |
+| `obscos_lesson2_p55.png` | Enia Lesson 2, slide 55: weak lensing and the large-scale structure | [[Strong vs weak lensing]] |
 
 ### Course slides, Pérez-González (Section 10)
 
 | Image | What it shows | Zettel |
 |---|---|---|
-| `![obscos_lec0_p01.png](../assets/images/obscos_lec0_p01.png)` | Lecture 0, slide 1: title, introduction to galaxy studies | [[Pablo_01_Introduction_to_galaxy_studies]] |
-| `![obscos_lec0_p05.png](../assets/images/obscos_lec0_p05.png)` | Lecture 0, slide 5: history of galaxy studies, Galileo | [[Pablo_01_Introduction_to_galaxy_studies]] |
-| `![obscos_lec0_p10.png](../assets/images/obscos_lec0_p10.png)` | Lecture 0, slide 10: history of galaxy studies | [[Pablo_01_Introduction_to_galaxy_studies]] |
-| `![obscos_lec0_p15.png](../assets/images/obscos_lec0_p15.png)` | Lecture 0, slide 15: Curtis on Andromeda (the Great Debate) | [[Pablo_01_Introduction_to_galaxy_studies]] |
-| `![obscos_lec1a_p02.png](../assets/images/obscos_lec1a_p02.png)` | Lecture 1A, slide 2: aims, global properties of galaxy populations | [[Pablo_02_Statistical_properties_of_galaxies]] |
-| `![obscos_lec1a_p10.png](../assets/images/obscos_lec1a_p10.png)` | Lecture 1A, slide 10: galaxy number counts with luminosity evolution | [[Galaxy number counts N(m)]] |
-| `![obscos_lec1a_p20.png](../assets/images/obscos_lec1a_p20.png)` | Lecture 1A, slide 20: redshift distribution and selection biases | [[Redshift distribution of flux-limited samples]] |
-| `![obscos_lec1a_p30.png](../assets/images/obscos_lec1a_p30.png)` | Lecture 1A, slide 30: luminosity functions | [[Luminosity function definition]] |
-| `![obscos_lec1a_p40.png](../assets/images/obscos_lec1a_p40.png)` | Lecture 1A, slide 40: stellar-to-halo mass ratio (Behroozi et al. 2013) | [[Stellar-to-halo mass ratio]] |
-| `![obscos_lec1b_p05.png](../assets/images/obscos_lec1b_p05.png)` | Lecture 1B, slide 5: star formation history and timescales (Kennicutt 1998) | [[Star formation history parametrizations]] |
-| `![obscos_lec1b_p15.png](../assets/images/obscos_lec1b_p15.png)` | Lecture 1B, slide 15: the initial mass function | [[Initial mass function]] |
-| `![obscos_lec1b_p25.png](../assets/images/obscos_lec1b_p25.png)` | Lecture 1B, slide 25: Lyman alpha as an SFR tracer | [[Lyman alpha SFR tracer]] |
-| `![obscos_lec1b_p45.png](../assets/images/obscos_lec1b_p45.png)` | Lecture 1B, slide 45: colours against stellar population models | [[SED fitting for SFH]] |
-| `![obscos_lec1b_p60.png](../assets/images/obscos_lec1b_p60.png)` | Lecture 1B, slide 60: LIRGs | [[LIRGs ULIRGs HyLIRGs]] |
-| `![obscos_lec2_p05.png](../assets/images/obscos_lec2_p05.png)` | Lecture 2, slide 5: observational characteristics of AGN, typical spectra | [[AGN taxonomy unified model and feedback]] |
-| `![obscos_lec2_p18.png](../assets/images/obscos_lec2_p18.png)` | Lecture 2, slide 18: AGN as X-ray, gamma, mid-IR and radio emitters | [[AGN taxonomy unified model and feedback]] |
-| `![obscos_lec2_p32.png](../assets/images/obscos_lec2_p32.png)` | Lecture 2, slide 32: AGN classification | [[AGN taxonomy unified model and feedback]] |
-| `![obscos_lec2_p50.png](../assets/images/obscos_lec2_p50.png)` | Lecture 2, slide 50: AGN structure, torus and magnetic fields | [[AGN and supermassive black holes]] |
-| `![obscos_lec3_p08.png](../assets/images/obscos_lec3_p08.png)` | Lecture 3, slide 8: photometric galaxy surveys | [[Photometric redshifts]] |
-| `![obscos_lec3_p22.png](../assets/images/obscos_lec3_p22.png)` | Lecture 3, slide 22: one-colour selection at $z>1$, DRGs (Brammer et al. 2007) | [[High-redshift galaxy selection and Lyman break technique]] |
-| `![obscos_lec3_p40.png](../assets/images/obscos_lec3_p40.png)` | Lecture 3, slide 40: HST plus Spitzer galaxy at $z = 6.7$ | [[Cosmic dawn and high-redshift galaxies with JWST]] |
-| `![obscos_lec3_p65.png](../assets/images/obscos_lec3_p65.png)` | Lecture 3, slide 65: multi-wavelength data, IRAC 3.6 μm | [[Galaxy SED fitting]] |
-| `![obscos_lec3_p85.png](../assets/images/obscos_lec3_p85.png)` | Lecture 3, slide 85: morphology of high-$z$ galaxies (van Dokkum 1999, Conselice 2003 and others) | [[Galaxy morphology vs physical properties]] |
+| `obscos_lec0_p01.png` | Lecture 0, slide 1: title, introduction to galaxy studies | [[Pablo_01_Introduction_to_galaxy_studies]] |
+| `obscos_lec0_p05.png` | Lecture 0, slide 5: history of galaxy studies, Galileo | [[Pablo_01_Introduction_to_galaxy_studies]] |
+| `obscos_lec0_p10.png` | Lecture 0, slide 10: history of galaxy studies | [[Pablo_01_Introduction_to_galaxy_studies]] |
+| `obscos_lec0_p15.png` | Lecture 0, slide 15: Curtis on Andromeda (the Great Debate) | [[Pablo_01_Introduction_to_galaxy_studies]] |
+| `obscos_lec1a_p02.png` | Lecture 1A, slide 2: aims, global properties of galaxy populations | [[Pablo_02_Statistical_properties_of_galaxies]] |
+| `obscos_lec1a_p10.png` | Lecture 1A, slide 10: galaxy number counts with luminosity evolution | [[Galaxy number counts N(m)]] |
+| `obscos_lec1a_p20.png` | Lecture 1A, slide 20: redshift distribution and selection biases | [[Redshift distribution of flux-limited samples]] |
+| `obscos_lec1a_p30.png` | Lecture 1A, slide 30: luminosity functions | [[Luminosity function definition]] |
+| `obscos_lec1a_p40.png` | Lecture 1A, slide 40: stellar-to-halo mass ratio (Behroozi et al. 2013) | [[Stellar-to-halo mass ratio]] |
+| `obscos_lec1b_p05.png` | Lecture 1B, slide 5: star formation history and timescales (Kennicutt 1998) | [[Star formation history parametrizations]] |
+| `obscos_lec1b_p15.png` | Lecture 1B, slide 15: the initial mass function | [[Initial mass function]] |
+| `obscos_lec1b_p25.png` | Lecture 1B, slide 25: Lyman alpha as an SFR tracer | [[Lyman alpha SFR tracer]] |
+| `obscos_lec1b_p45.png` | Lecture 1B, slide 45: colours against stellar population models | [[SED fitting for SFH]] |
+| `obscos_lec1b_p60.png` | Lecture 1B, slide 60: LIRGs | [[LIRGs ULIRGs HyLIRGs]] |
+| `obscos_lec2_p05.png` | Lecture 2, slide 5: observational characteristics of AGN, typical spectra | [[AGN taxonomy unified model and feedback]] |
+| `obscos_lec2_p18.png` | Lecture 2, slide 18: AGN as X-ray, gamma, mid-IR and radio emitters | [[AGN taxonomy unified model and feedback]] |
+| `obscos_lec2_p32.png` | Lecture 2, slide 32: AGN classification | [[AGN taxonomy unified model and feedback]] |
+| `obscos_lec2_p50.png` | Lecture 2, slide 50: AGN structure, torus and magnetic fields | [[AGN and supermassive black holes]] |
+| `obscos_lec3_p08.png` | Lecture 3, slide 8: photometric galaxy surveys | [[Photometric redshifts]] |
+| `obscos_lec3_p22.png` | Lecture 3, slide 22: one-colour selection at $z>1$, DRGs (Brammer et al. 2007) | [[High-redshift galaxy selection and Lyman break technique]] |
+| `obscos_lec3_p40.png` | Lecture 3, slide 40: HST plus Spitzer galaxy at $z = 6.7$ | [[Cosmic dawn and high-redshift galaxies with JWST]] |
+| `obscos_lec3_p65.png` | Lecture 3, slide 65: multi-wavelength data, IRAC 3.6 μm | [[Galaxy SED fitting]] |
+| `obscos_lec3_p85.png` | Lecture 3, slide 85: morphology of high-$z$ galaxies (van Dokkum 1999, Conselice 2003 and others) | [[Galaxy morphology vs physical properties]] |
 
 ### Papers
 
 | Image | What it shows | Zettel |
 |---|---|---|
-| `![suzuki_hubble_fig4.png](../assets/images/suzuki_hubble_fig4.png)` | Union2.1 Hubble diagram, 580 SNe Ia (Suzuki et al. 2012, Fig. 4) | [[Supernova Hubble diagram]] |
-| `![suzuki_hubble_fig5.png](../assets/images/suzuki_hubble_fig5.png)` | $(\Omega_m, \Omega_\Lambda)$ contours from SNe, CMB, BAO, without SN systematics (Suzuki et al. 2012, Fig. 5) | [[Supernova Hubble diagram]] |
-| `![suzuki_hubble_fig6.png](../assets/images/suzuki_hubble_fig6.png)` | same contours with SN systematics (Suzuki et al. 2012, Fig. 6) | [[Supernova Hubble diagram]] |
-| `![planck_TT_spectrum.png](../assets/images/planck_TT_spectrum.png)` | Planck 2018 TT angular power spectrum | [[CMB power spectrum]] |
-| `![planck_TE_spectrum.png](../assets/images/planck_TE_spectrum.png)` | Planck 2018 TE angular power spectrum | [[CMB power spectrum]] |
-| `![tegmark_power_spectrum.png](../assets/images/tegmark_power_spectrum.png)` | pre-WMAP concordance fit by Tegmark and collaborators: CMB temperature and cross-polarization spectra, galaxy $P(k)$, and parameter bars (not the SDSS 2004 $P(k)$) | [[Matter power spectrum and BAO]] |
-| `![linder_growth_history.png](../assets/images/linder_growth_history.png)` | growth $g(a) = \delta/a$ for $\Lambda$, a braneworld model and a matched $(w_0, w_a)$ model (Linder) | [[Growth factor D(z)]] |
-| `![becker_GP_spectra.png](../assets/images/becker_GP_spectra.png)` | SDSS $z \sim 6$ quasar spectra (Becker et al. 2001) | [[Reionization]] |
-| `![becker_GP_trough.png](../assets/images/becker_GP_trough.png)` | the Gunn-Peterson trough (Becker et al. 2001) | [[Reionization]] |
-| `![fan_quasar_spectra.png](../assets/images/fan_quasar_spectra.png)` | $z > 5.7$ quasar spectra (Fan et al. 2006) | [[Reionization]] |
-| `![fan_optical_depth.png](../assets/images/fan_optical_depth.png)` | effective Ly$\alpha$ optical depth against $z$ (Fan et al. 2006) | [[Reionization]] |
-| `![pritchard_loeb_21cm_fig1.png](../assets/images/pritchard_loeb_21cm_fig1.png)` | 21 cm signal (Pritchard & Loeb) | [[Reionization]] |
-| `![pritchard_loeb_21cm_phases.png](../assets/images/pritchard_loeb_21cm_phases.png)` | phases of the 21 cm signal (Pritchard & Loeb) | [[Reionization]] |
-| `![pritchard_loeb_temperatures.png](../assets/images/pritchard_loeb_temperatures.png)` | global 21 cm history: temperatures, ionized fraction and $\delta T_b$ against $1+z$ (Pritchard & Loeb) | [[Reionization]] |
-| `![barkana_loeb_cosmic_evolution.png](../assets/images/barkana_loeb_cosmic_evolution.png)` | Barkana & Loeb review figure, image in 07_Images/Recovered | [[Cosmic dawn and high-redshift galaxies with JWST]] |
-| `![barkana_loeb_halo_mass.png](../assets/images/barkana_loeb_halo_mass.png)` | Barkana & Loeb review figure, image in 07_Images/Recovered | [[Cosmic dawn and high-redshift galaxies with JWST]] |
-| `![barkana_loeb_mass_fluctuations.png](../assets/images/barkana_loeb_mass_fluctuations.png)` | Barkana & Loeb review figure, image in 07_Images/Recovered | [[Cosmic dawn and high-redshift galaxies with JWST]] |
-| `![barkana_loeb_reionization.png](../assets/images/barkana_loeb_reionization.png)` | Barkana & Loeb review figure, image in 07_Images/Recovered | [[Reionization]] |
+| `suzuki_hubble_fig4.png` | Union2.1 Hubble diagram, 580 SNe Ia (Suzuki et al. 2012, Fig. 4) | [[Supernova Hubble diagram]] |
+| `suzuki_hubble_fig5.png` | $(\Omega_m, \Omega_\Lambda)$ contours from SNe, CMB, BAO, without SN systematics (Suzuki et al. 2012, Fig. 5) | [[Supernova Hubble diagram]] |
+| `suzuki_hubble_fig6.png` | same contours with SN systematics (Suzuki et al. 2012, Fig. 6) | [[Supernova Hubble diagram]] |
+| `planck_TT_spectrum.png` | Planck 2018 TT angular power spectrum | [[CMB power spectrum]] |
+| `planck_TE_spectrum.png` | Planck 2018 TE angular power spectrum | [[CMB power spectrum]] |
+| `tegmark_power_spectrum.png` | pre-WMAP concordance fit by Tegmark and collaborators: CMB temperature and cross-polarization spectra, galaxy $P(k)$, and parameter bars (not the SDSS 2004 $P(k)$) | [[Matter power spectrum and BAO]] |
+| `linder_growth_history.png` | growth $g(a) = \delta/a$ for $\Lambda$, a braneworld model and a matched $(w_0, w_a)$ model (Linder) | [[Growth factor D(z)]] |
+| `becker_GP_spectra.png` | SDSS $z \sim 6$ quasar spectra (Becker et al. 2001) | [[Reionization]] |
+| `becker_GP_trough.png` | the Gunn-Peterson trough (Becker et al. 2001) | [[Reionization]] |
+| `fan_quasar_spectra.png` | $z > 5.7$ quasar spectra (Fan et al. 2006) | [[Reionization]] |
+| `fan_optical_depth.png` | effective Ly$\alpha$ optical depth against $z$ (Fan et al. 2006) | [[Reionization]] |
+| `pritchard_loeb_21cm_fig1.png` | 21 cm signal (Pritchard & Loeb) | [[Reionization]] |
+| `pritchard_loeb_21cm_phases.png` | phases of the 21 cm signal (Pritchard & Loeb) | [[Reionization]] |
+| `pritchard_loeb_temperatures.png` | global 21 cm history: temperatures, ionized fraction and $\delta T_b$ against $1+z$ (Pritchard & Loeb) | [[Reionization]] |
+| `barkana_loeb_cosmic_evolution.png` | Barkana & Loeb review figure, image in 07_Images/Recovered | [[Cosmic dawn and high-redshift galaxies with JWST]] |
+| `barkana_loeb_halo_mass.png` | Barkana & Loeb review figure, image in 07_Images/Recovered | [[Cosmic dawn and high-redshift galaxies with JWST]] |
+| `barkana_loeb_mass_fluctuations.png` | Barkana & Loeb review figure, image in 07_Images/Recovered | [[Cosmic dawn and high-redshift galaxies with JWST]] |
+| `barkana_loeb_reionization.png` | Barkana & Loeb review figure, image in 07_Images/Recovered | [[Reionization]] |
 
 ### Course slides and notes, Sections 3, 4, 6, 7, 8 (rendered 2026-11-29)
 
 | Image | What it shows | Zettel |
 |---|---|---|
-| `![obscos_notes_s3_p151.png](../assets/images/obscos_notes_s3_p151.png)` | Course notes Section 3, Fig. 3.1 (p. 3.18): $\log\Delta(a)$ vs $\log a$ for open models ($\Omega_\Lambda = 0$) | [[Cosmological evolution of perturbations in the cosmic fluid]] |
-| `![obscos_notes_s3_p154.png](../assets/images/obscos_notes_s3_p154.png)` | Course notes Section 3, Fig. 3.2 (p. 3.21): $\log\Delta(a)$ vs $\log a$ for flat $\Lambda$ models ($\Omega_0 + \Omega_\Lambda = 1$) | [[Growth factor D(z)]] |
-| `![obscos_deck_ch4_s16.png](../assets/images/obscos_deck_ch4_s16.png)` | Cassata Topic 2, slide 16: Virgo infall $v_{\rm pec}/v_{\rm Hubble} = (f(\Omega_m)/3)\Delta$, scale-independent | [[Peculiar velocities of galaxies and structures]] |
-| `![obscos_deck_ch4_s20.png](../assets/images/obscos_deck_ch4_s20.png)` | Cassata Topic 2, slide 20: CMB dipole ($\pm 3354\,\mu$K) and deep galaxy dipole $\beta = f/b$ | [[Peculiar velocities of galaxies and structures]] |
-| `![obscos_deck_ch6a_s03.png](../assets/images/obscos_deck_ch6a_s03.png)` | Chapter 6-a, slide 3: COBE FIRAS/DMR and Planck blackbody equations (1.0)-(1.1) | [[CMB - discovery and blackbody spectrum]] |
-| `![obscos_deck_ch6a_s38.png](../assets/images/obscos_deck_ch6a_s38.png)` | Chapter 6-a, slide 38: thickness of last-scattering surface ($\Delta z = 120$, $23$ Mpc, $\vartheta \approx 6'$, $\ell \approx 2000$) | [[CMB anisotropies]] |
-| `![obscos_deck_ch6b_s27.png](../assets/images/obscos_deck_ch6b_s27.png)` | Chapter 6-b, slide 27: first CMB peak $\ell_1$ in flat $\Lambda$CDM, EdS, and open models (notes label slip) | [[CMB power spectrum]] |
-| `![obscos_deck_ch7a_s12.png](../assets/images/obscos_deck_ch7a_s12.png)` | Protocluster Lecture 1, slide 12: why X-ray/SZ/red-sequence fail at $z > 2$ and Muldrew+15 collapse footprint | [[Protocluster detection techniques]] |
-| `![obscos_deck_ch7b_s06.png](../assets/images/obscos_deck_ch7b_s06.png)` | Protocluster Lecture 2, slide 6: $\log M_{z=0}$ vs $\delta_{\rm gal}$ at $z = 2.1-5.0$ (Lovell+18, Chiang+13) | [[Protocluster detection techniques]] |
-| `![obscos_deck_ch8_s23.png](../assets/images/obscos_deck_ch8_s23.png)` | Cassata Topic 3, slide 23: HDM vs WDM vs CDM simulations and transfer function $T(k)$ | [[Spherical collapse]] |
-| `![obscos_deck_ch8_s32.png](../assets/images/obscos_deck_ch8_s32.png)` | Cassata Topic 3, slide 32: evolution of $P(k)$ ($n=1$ to $n=-3$) and hierarchical bottom-up merging | [[Spherical collapse]] |
+| `obscos_notes_s3_p151.png` | Course notes Section 3, Fig. 3.1 (p. 3.18): $\log\Delta(a)$ vs $\log a$ for open models ($\Omega_\Lambda = 0$) | [[Cosmological evolution of perturbations in the cosmic fluid]] |
+| `obscos_notes_s3_p154.png` | Course notes Section 3, Fig. 3.2 (p. 3.21): $\log\Delta(a)$ vs $\log a$ for flat $\Lambda$ models ($\Omega_0 + \Omega_\Lambda = 1$) | [[Growth factor D(z)]] |
+| `obscos_deck_ch4_s16.png` | Cassata Topic 2, slide 16: Virgo infall $v_{\rm pec}/v_{\rm Hubble} = (f(\Omega_m)/3)\Delta$, scale-independent | [[Peculiar velocities of galaxies and structures]] |
+| `obscos_deck_ch4_s20.png` | Cassata Topic 2, slide 20: CMB dipole ($\pm 3354\,\mu$K) and deep galaxy dipole $\beta = f/b$ | [[Peculiar velocities of galaxies and structures]] |
+| `obscos_deck_ch6a_s03.png` | Chapter 6-a, slide 3: COBE FIRAS/DMR and Planck blackbody equations (1.0)-(1.1) | [[CMB - discovery and blackbody spectrum]] |
+| `obscos_deck_ch6a_s38.png` | Chapter 6-a, slide 38: thickness of last-scattering surface ($\Delta z = 120$, $23$ Mpc, $\vartheta \approx 6'$, $\ell \approx 2000$) | [[CMB anisotropies]] |
+| `obscos_deck_ch6b_s27.png` | Chapter 6-b, slide 27: first CMB peak $\ell_1$ in flat $\Lambda$CDM, EdS, and open models (notes label slip) | [[CMB power spectrum]] |
+| `obscos_deck_ch7a_s12.png` | Protocluster Lecture 1, slide 12: why X-ray/SZ/red-sequence fail at $z > 2$ and Muldrew+15 collapse footprint | [[Protocluster detection techniques]] |
+| `obscos_deck_ch7b_s06.png` | Protocluster Lecture 2, slide 6: $\log M_{z=0}$ vs $\delta_{\rm gal}$ at $z = 2.1-5.0$ (Lovell+18, Chiang+13) | [[Protocluster detection techniques]] |
+| `obscos_deck_ch8_s23.png` | Cassata Topic 3, slide 23: HDM vs WDM vs CDM simulations and transfer function $T(k)$ | [[Spherical collapse]] |
+| `obscos_deck_ch8_s32.png` | Cassata Topic 3, slide 32: evolution of $P(k)$ ($n=1$ to $n=-3$) and hierarchical bottom-up merging | [[Spherical collapse]] |
 
 Sections 0, 1, 2, 3, 4, 5, 6, 7 (protoclusters), 8, 9, and 10 are now enriched from the professor's course notes/slides, Wikipedia, and verified arXiv papers (`obscos_notes_*`, `obscos_deck_*`, `obscos_enia_*` embedded directly in their zettels).
 
@@ -446,10 +430,10 @@ Sections 0, 1, 2, 3, 4, 5, 6, 7 (protoclusters), 8, 9, and 10 are now enriched f
 - **Starting Equation**: 
   $$r_s(z_*) = \int_{z_*}^\infty \frac{c_s(z)}{H(z)} dz, \quad c_s(z) = \frac{c}{\sqrt{3\left(1 + \frac{3\rho_b}{4\rho_\gamma}\right)}}$$
 - **Derivation & Blackboard Walkthrough**:
-  1. Prior to recombination ($z_* \approx 1090$), photons and baryons are tightly coupled by Thomson scattering into a single relativistic fluid, oscillating inside dark matter gravitational potential wells.
+  1. Prior to recombination ($z_\ast \approx 1090$), photons and baryons are tightly coupled by Thomson scattering into a single relativistic fluid, oscillating inside dark matter gravitational potential wells.
   2. The sound speed is $c_s = c/\sqrt{3(1 + R)}$, where $R = 3\rho_b/(4\rho_\gamma) = \frac{31500 \Omega_b h^2}{T_{\rm CMB}/2.7255}(1+z)^{-1}$.
-  3. The sound horizon $r_s(z_*)$ is the maximum distance an acoustic sound wave can travel from $t=0$ until photon decoupling: $r_s \approx 144.4 \pm 0.3$ Mpc.
-  4. The angular scale observed on the sky today is: $\theta_s = \frac{r_s(z_*)}{D_A(z_*)}$, where $D_A(z_*)$ is the angular diameter distance to the last scattering surface: $D_A(z_*) = \int_0^{z_*} \frac{c dz}{H(z)}$.
+  3. The sound horizon $r_s(z_\ast)$ is the maximum distance an acoustic sound wave can travel from $t=0$ until photon decoupling: $r_s \approx 144.4 \pm 0.3$ Mpc.
+  4. The angular scale observed on the sky today is: $\theta_s = \frac{r_s(z_\ast)}{D_A(z_\ast)}$, where $D_A(z_\ast)$ is the angular diameter distance to the last scattering surface: $D_A(z_\ast) = \int_0^{z_\ast} \frac{c dz}{H(z)}$.
   5. The multipole location of the first peak is: $\ell_1 \approx \frac{\pi}{\theta_s} \approx 220$.
   6. **Parameter Sensitivities**:
      - *Spatial Curvature $\Omega_k$*: Governs geodesic geometry. If $\Omega_k < 0$ (closed), geodesics converge, making $\theta_s$ larger, shifting all peaks to lower multipoles $\ell$. Planck measures $\ell_1 = 220.0 \pm 0.5$, constraining $\lvert\Omega_k\rvert < 0.005$ (flat universe).
@@ -476,7 +460,7 @@ Sections 0, 1, 2, 3, 4, 5, 6, 7 (protoclusters), 8, 9, and 10 are now enriched f
   $$\delta T_b(\nu) = \frac{T_S - T_\gamma}{1+z} (1 - e^{-\tau_{21}}) \approx \frac{T_S - T_\gamma}{1+z} \tau_{21}$$
 - **Derivation & Blackboard Walkthrough**:
   1. The 21cm line arises from the magnetic dipole transition between the singlet ($F=0$) and triplet ($F=1$) states of neutral hydrogen (energy splitting $\Delta E = 5.87 \times 10^{-6}$ eV, $A_{10} = 2.85 \times 10^{-15}\,{\rm s}^{-1}$).
-  2. The spin temperature $T_S$ parameterizes the level population: $\frac{n_1}{n_0} = \frac{g_1}{g_0}e^{-\frac{h\nu_{21}}{k_B T_S}} = 3 e^{-\frac{T_*}{T_S}}$, where $T_* = h\nu_{21}/k_B = 0.068$ K.
+  2. The spin temperature $T_S$ parameterizes the level population: $\frac{n_1}{n_0} = \frac{g_1}{g_0}e^{-\frac{h\nu_{21}}{k_B T_S}} = 3 e^{-\frac{T_\ast}{T_S}}$, where $T_\ast = h\nu_{21}/k_B = 0.068$ K.
   3. In steady state, $T_S$ is a weighted average of radiation temperature $T_\gamma$ and gas kinetic temperature $T_K$:
      $$T_S^{-1} = \frac{T_\gamma^{-1} + x_c T_K^{-1} + x_\alpha T_\alpha^{-1}}{1 + x_c + x_\alpha}$$
      where $x_c$ is the collisional coupling coefficient ($H-H$ and $H-e^-$ collisions) and $x_\alpha$ is the Wouthuysen-Field resonant Ly$\alpha$ scattering coupling.
@@ -491,8 +475,8 @@ Sections 0, 1, 2, 3, 4, 5, 6, 7 (protoclusters), 8, 9, and 10 are now enriched f
 
 | Quantity / Law | Mathematical Expression | Physical Interpretation & Cosmological Role |
 |---|---|---|
-| **Sound Horizon at Decoupling** | $r_s(z_*) = \int_{z_*}^\infty \frac{c_s(z)}{H(z)} dz$ | Characteristic acoustic scale imprinted on CMB ($r_s \approx 144.4$ Mpc) |
-| **Acoustic Multipole Peak** | $\ell_A = \frac{\pi D_A(z_*)}{r_s(z_*)} \approx 220$ | Spacing of acoustic peaks in CMB angular power spectrum |
+| **Sound Horizon at Decoupling** | $r_s(z_\ast) = \int_{z_\ast}^\infty \frac{c_s(z)}{H(z)} dz$ | Characteristic acoustic scale imprinted on CMB ($r_s \approx 144.4$ Mpc) |
+| **Acoustic Multipole Peak** | $\ell_A = \frac{\pi D_A(z_\ast)}{r_s(z_\ast)} \approx 220$ | Spacing of acoustic peaks in CMB angular power spectrum |
 | **Gunn-Peterson Optical Depth** | $\tau_{\rm GP}(z) \approx 4.9 \times 10^5 x_{\rm HI} \left(\frac{1+z}{7}\right)^{3/2}$ | Resonant Ly$\alpha$ absorption in diffuse neutral IGM |
 | **21cm Brightness Temperature** | $\delta T_b \approx 27 x_{\rm HI} \left(1 - \frac{T_\gamma}{T_S}\right)\left(\frac{1+z}{10}\right)^{1/2}\,{\rm mK}$ | Observable intensity of neutral hydrogen relative to CMB |
 | **Linear Growth Factor Equation** | $\ddot{D} + 2H\dot{D} - 4\pi G \bar{\rho}_m D = 0$ | Governs amplitude of linear density perturbations $\delta(z) = D(z)\delta_0$ |

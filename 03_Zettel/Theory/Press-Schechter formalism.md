@@ -21,7 +21,7 @@ assumptions: zero-mean Gaussian linear density field $\delta_M$ smoothed on radi
 3. **convert mass fraction to number density** via $M\,\frac{dn}{dM}\,dM = \bar\rho\,|dF/dM|\,dM$:
    $$\boxed{\frac{dn}{dM}(M, z) = \sqrt{\frac{2}{\pi}}\,\frac{\bar\rho}{M}\,\frac{\delta_c}{\sigma^2(M, z)}\left|\frac{d\sigma(M, z)}{dM}\right|\exp\!\left(-\frac{\delta_c^2}{2\sigma^2(M, z)}\right)}$$
 
-checks: units are $[\bar\rho/M][\sigma^{-2}|d\sigma/dM|] = \text{Mpc}^{-3}\,M_\odot^{-1}$. Defining the characteristic nonlinear mass $M^*(z)$ by $\sigma(M^*, z) = \delta_c$: for $M \ll M^*$ the exponential is $\approx 1$ (steep low-mass power law $\propto M^{-1.9}$); for $M \gg M^*$ the exponential cuts off massive halos sharply. Because $\sigma(M,z) \propto D(z)$ grows with time, $M^*(z)$ increases with time (hierarchical assembly).
+checks: units are $[\bar\rho/M][\sigma^{-2}|d\sigma/dM|] = \text{Mpc}^{-3}\,M_\odot^{-1}$. Defining the characteristic nonlinear mass $M^\ast(z)$ by $\sigma(M^\ast, z) = \delta_c$: for $M \ll M^\ast$ the exponential is $\approx 1$ (steep low-mass power law $\propto M^{-1.9}$); for $M \gg M^\ast$ the exponential cuts off massive halos sharply. Because $\sigma(M,z) \propto D(z)$ grows with time, $M^\ast(z)$ increases with time (hierarchical assembly).
 
 ## extensions and cosmological use
 
@@ -33,12 +33,12 @@ checks: units are $[\bar\rho/M][\sigma^{-2}|d\sigma/dM|] = \text{Mpc}^{-3}\,M_\o
 
 - the cloud-in-cloud problem and the physical reason for the factor of $2$ (Bond et al. 1991).
 - why the halo mass function is steeper at low mass and higher at high mass than the observed galaxy stellar mass function (SN and AGN feedback, see [[Stellar-to-halo mass ratio]]).
-- how $M^*(z)$ shifts to higher masses at lower $z$ as $D(z)$ grows.
+- how $M^\ast(z)$ shifts to higher masses at lower $z$ as $D(z)$ grows.
 
 ## likely oral questions
 
 - *why did Press and Schechter multiply $F(>M)$ by $2$?* without the factor of $2$, $\int_0^\infty (dn/dM)M\,dM = \bar\rho/2$, missing half the mass (underdense regions inside larger collapsing clouds); excursion-set theory (Bond et al. 1991) derives the exact factor of $2$ from first-crossing statistics.
-- *why is cluster counting so sensitive to $\sigma_8$?* clusters lie in the exponential cutoff $M \gg M^*$, where small changes in $\sigma(M) \propto \sigma_8$ produce huge changes in $\exp(-\delta_c^2/2\sigma^2)$.
+- *why is cluster counting so sensitive to $\sigma_8$?* clusters lie in the exponential cutoff $M \gg M^\ast$, where small changes in $\sigma(M) \propto \sigma_8$ produce huge changes in $\exp(-\delta_c^2/2\sigma^2)$.
 
 ## where it goes wrong
 

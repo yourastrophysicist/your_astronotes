@@ -84,6 +84,6 @@ samples = sampler.get_chain(discard=burn, thin=int(np.max(tau)/2), flat=True)
 
 ## Linked References
 
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

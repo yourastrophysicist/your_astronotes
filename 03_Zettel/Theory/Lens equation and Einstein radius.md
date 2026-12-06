@@ -66,7 +66,7 @@ $D' = 2$ Gpc corresponds to $D_D \approx D_{DS} \approx 1$ Gpc, $D_S \approx 2$ 
 
 - lensing as a test of GR and as a bias-free probe of total (baryonic plus dark) mass (p. 2.1).
 - "distances are angular diameter distances" (Fig. 5 caption).
-- two reduced distances: $D = D_D D_{DS}/D_S$ for $\Sigma^*$ ([2.10]) and $D' = D_D D_S/D_{DS}$ for $\theta_E$ ([2.13]). do not mix them.
+- two reduced distances: $D = D_D D_{DS}/D_S$ for $\Sigma^\ast$ ([2.10]) and $D' = D_D D_S/D_{DS}$ for $\theta_E$ ([2.13]). do not mix them.
 - a point lens gives exactly two images; an extended strong lens gives an odd number, typically 3 or 5 (p. 2.20).
 - the "nice theorem" of Fig. 6: image sizes of an extended source follow from two straight lines through the lens centre tangent to the source.
 - Enia (Lesson 1, slides 37-42): same derivation, written as $\alpha D_{DS} + \beta D_S = \theta D_S$.
@@ -92,7 +92,7 @@ likely oral questions:
 - [[Singular isothermal sphere lens]]
 - [[Lensing potential, convergence and shear]]
 - [[Angular diameter distance]]
-- [[Microlensing parallax, the Einstein crossing time and how the lens mass is obtained]]
+- Microlensing parallax, the Einstein crossing time and how the lens mass is obtained
 - [[Observational_Cosmology_MOC]]
 
 ## sources

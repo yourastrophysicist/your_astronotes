@@ -18,17 +18,17 @@ an orthogonal matrix $Q$ preserves length: $\lVert Q\mathbf{x}\rVert = \lVert\ma
 
 [[Gram-Schmidt orthogonalization]] turns the columns $\mathbf{a}_0, \mathbf{a}_1, \ldots, \mathbf{a}_{N-1}$ of $A$ into an orthonormal set $\mathbf{q}_0, \mathbf{q}_1, \ldots, \mathbf{q}_{N-1}$:
 
-$$\mathbf{u}_i = \mathbf{a}_i - \sum_{k=0}^{i-1} (\mathbf{q}_k \cdot \mathbf{a}_i) \mathbf{q}_k, \qquad \mathbf{q}_i = \mathbf{u}_i / \\lvert \mathbf{u}_i\\rvert$$
+$$\mathbf{u}_i = \mathbf{a}_i - \sum_{k=0}^{i-1} (\mathbf{q}_k \cdot \mathbf{a}_i) \mathbf{q}_k, \qquad \mathbf{q}_i = \mathbf{u}_i / \lvert \mathbf{u}_i\rvert$$
 
 writing $\mathbf{a}_i$ in the new basis:
 
-$$\mathbf{a}_i = \\lvert \mathbf{u}_i\\rvert \mathbf{q}_i + \sum_{k=0}^{i-1}(\mathbf{q}_k \cdot \mathbf{a}_i)\mathbf{q}_k$$
+$$\mathbf{a}_i = \lvert \mathbf{u}_i\rvert \mathbf{q}_i + \sum_{k=0}^{i-1}(\mathbf{q}_k \cdot \mathbf{a}_i)\mathbf{q}_k$$
 
 so
 
-$$A = (\mathbf{a}_0\, \mathbf{a}_1\, \cdots\, \mathbf{a}_{N-1}) = (\mathbf{q}_0\, \mathbf{q}_1\, \cdots\, \mathbf{q}_{N-1}) \begin{pmatrix} \\lvert \mathbf{u}_0\\rvert & \mathbf{q}_0\cdot\mathbf{a}_1 & \mathbf{q}_0\cdot\mathbf{a}_2 & \cdots \\ 0 & \\lvert \mathbf{u}_1\\rvert & \mathbf{q}_1\cdot\mathbf{a}_2 & \cdots \\ 0 & 0 & \\lvert \mathbf{u}_2\\rvert & \cdots \\ \vdots & & & \ddots \end{pmatrix} = QR$$
+$$A = (\mathbf{a}_0\, \mathbf{a}_1\, \cdots\, \mathbf{a}_{N-1}) = (\mathbf{q}_0\, \mathbf{q}_1\, \cdots\, \mathbf{q}_{N-1}) \begin{pmatrix} \lvert \mathbf{u}_0\rvert & \mathbf{q}_0\cdot\mathbf{a}_1 & \mathbf{q}_0\cdot\mathbf{a}_2 & \cdots \\ 0 & \lvert \mathbf{u}_1\rvert & \mathbf{q}_1\cdot\mathbf{a}_2 & \cdots \\ 0 & 0 & \lvert \mathbf{u}_2\rvert & \cdots \\ \vdots & & & \ddots \end{pmatrix} = QR$$
 
-with $R$ explicitly upper triangular. the diagonal of $R$ is the lengths $\\lvert \mathbf{u}_i\\rvert$ before normalization. the off-diagonal entries are projections.
+with $R$ explicitly upper triangular. the diagonal of $R$ is the lengths $\lvert \mathbf{u}_i\rvert$ before normalization. the off-diagonal entries are projections.
 
 ## python (production)
 

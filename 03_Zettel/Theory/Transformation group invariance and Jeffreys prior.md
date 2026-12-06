@@ -51,8 +51,8 @@ $$p_\Phi(\phi) = p_\Theta(\theta) \lvert \det J\rvert = \sqrt{\det F(\theta)} \l
 Jeffreys' prior is uniquely invariant under smooth, non-singular reparametrizations of the parameter space.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[10_Prior_Assignment_Transformation_Invariance_and_Maximum_Entropy]]
+- Astro-Statistics_and_Cosmology_MOC
+- 10 Prior Assignment Transformation Invariance and Maximum Entropy
 - [[Fisher information matrix and Cramer-Rao bound]]
 - [[Principle of maximum entropy in prior assignment]]
 
@@ -61,6 +61,6 @@ Jeffreys' prior is uniquely invariant under smooth, non-singular reparametrizati
 ## Linked References
 
 - [[Principle of maximum entropy in prior assignment]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

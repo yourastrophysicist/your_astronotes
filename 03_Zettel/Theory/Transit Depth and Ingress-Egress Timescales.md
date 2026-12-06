@@ -33,13 +33,13 @@ $$T_{12} \approx \frac{P}{\pi} \frac{R_\star}{a} \frac{2 r_p}{\sqrt{1 - b^2}}$$
 ## Related Notes
 - [[Exoplanet Transit Geometry and Impact Parameter]]
 - [[Stellar Limb Darkening Laws]]
-- [[Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling]]
+- Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling
 
 
 
 ## Linked References
 
 - [[Exoplanet Transit Geometry and Impact Parameter]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

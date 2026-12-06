@@ -44,7 +44,7 @@ The Blue Cloud forms a broad, diffuse sequence occupying fainter and intermediat
 
 ### Key Characteristics
 1. **Active Ongoing Star Formation** - Contains young stellar populations dominated by hot, short-lived O and B stars ($M > 8 M_\odot$) that emit intense ultraviolet continuum flux and ionize surrounding hydrogen gas, producing prominent optical emission lines ($\text{H}\alpha$, $\text{H}\beta$, $[\text{O III}]$, $[\text{O II}]$).
-2. **High Cold Gas Fractions** - Maintained by large reservoirs of atomic (H I) and molecular ($\text{H}_2$) gas ($M_{\mathrm{gas}} / M_* \sim 0.2 - 2.0$).
+2. **High Cold Gas Fractions** - Maintained by large reservoirs of atomic (H I) and molecular ($\text{H}_2$) gas ($M_{\mathrm{gas}} / M_\ast \sim 0.2 - 2.0$).
 3. **Internal Dust Extinction** - The intrinsic color dispersion of the blue cloud ($\sigma_{\mathrm{blue}} \sim 0.3$ mag) is substantially broader than that of the red sequence due to inclination-dependent dust attenuation. Edge-on spiral disks experience significant reddening, shifting them toward the red sequence even while actively star-forming.
 
 ---
@@ -53,8 +53,8 @@ The Blue Cloud forms a broad, diffuse sequence occupying fainter and intermediat
 
 The relative fraction of galaxies residing in the red sequence versus the blue cloud shifts dramatically across a characteristic transition stellar mass -
 $$M_{*, \rm trans} \approx 3 \times 10^{10} M_\odot \quad (M_r \approx -20.5 \text{ mag})$$
-- For $M_* < M_{*, \rm trans}$, galaxies are overwhelmingly low-density, gas-rich, star-forming blue disks.
-- For $M_* > M_{*, \rm trans}$, the population becomes overwhelmingly red, quiescent, concentrated spheroids.
+- For $M_\ast < M_{\ast, \rm trans}$, galaxies are overwhelmingly low-density, gas-rich, star-forming blue disks.
+- For $M_\ast > M_{\ast, \rm trans}$, the population becomes overwhelmingly red, quiescent, concentrated spheroids.
 This empirical boundary corresponds to a fundamental cosmological dark matter halo virial mass threshold $M_{\mathrm{halo}} \approx 10^{12} M_\odot$. In halos below this threshold, cold gas accretes unimpeded along cosmic filaments (cold accretion mode), feeding steady star formation. In halos exceeding $10^{12} M_\odot$, infalling gas undergoes stable shock heating to the virial temperature ($T_{\mathrm{vir}} \sim 10^6$ K), establishing a hot quasi-static halo where cooling is suppressed by radio-mode AGN feedback.
 
 ---
@@ -85,7 +85,7 @@ When asked by Prof. Pizzella - *"Describe the color bimodality of galaxies, the 
    - Note that Baldry et al. (2004) derived independent Schechter luminosity functions for both components.
 
 4. **Identify the cosmological transition mass** -
-   - Write - $M_* \sim 3 \times 10^{10} M_\odot$ corresponding to halo mass $M_{\mathrm{halo}} \sim 10^{12} M_\odot$.
+   - Write - $M_\ast \sim 3 \times 10^{10} M_\odot$ corresponding to halo mass $M_{\mathrm{halo}} \sim 10^{12} M_\odot$.
    - Conclude - *"Below this halo mass, gas accretes in cold filaments, sustaining the blue cloud. Above $10^{12} M_\odot$, the gas shock-heats to virial temperatures and AGN feedback halts cooling, quenching star formation and driving galaxies onto the red sequence."*
 
 ---

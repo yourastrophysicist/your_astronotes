@@ -14,9 +14,9 @@ the global galaxy LF is a *sum* of LFs for distinct populations. when you split 
 
 Driver et al. 2006 used MGC visual morphologies to split the local LF:
 
-| type | $M^*_B$ | $\alpha$ | dominant where |
+| type | $M^\ast_B$ | $\alpha$ | dominant where |
 |---|---|---|---|
-| ellipticals | $-20.6$ | $-0.5$ | $L > L^*$ (bright end) |
+| ellipticals | $-20.6$ | $-0.5$ | $L > L^\ast$ (bright end) |
 | early spirals (Sa-Sb) | $-20.3$ | $-1.0$ | knee |
 | late spirals (Sc-Sd) | $-20.1$ | $-1.4$ | knee + faint |
 | irregulars | $-18.5$ | $-1.7$ | faint end (steep) |
@@ -29,8 +29,8 @@ this matters: if you measure the "global $\alpha$" you get a number that is a we
 
 Wolf 2003 used the COMBO-17 17-filter survey to assign each galaxy an SED template (E, Sbc, Scd, Im, starburst), then measured the LF *per template* to $z \sim 1.2$. they found:
 
-- the **red sequence LF** at $z \sim 1$ has a brighter $L^*$ than today (massive ellipticals were brighter in the past per their stellar populations were younger)
-- the **blue cloud LF** has a roughly constant shape but the $\phi^*$ rises with $z$ (more star-forming galaxies in the past)
+- the **red sequence LF** at $z \sim 1$ has a brighter $L^\ast$ than today (massive ellipticals were brighter in the past per their stellar populations were younger)
+- the **blue cloud LF** has a roughly constant shape but the $\phi^\ast$ rises with $z$ (more star-forming galaxies in the past)
 
 this is the LF realization of the [[Color bimodality of galaxies]] story: each subpopulation evolves independently.
 
@@ -46,7 +46,7 @@ this gives basically the same LF decomposition as visual morphology, with the ad
 
 ## why it matters statistically
 
-the Schechter parameters $(\phi^*, L^*, \alpha)$ are not "the LF parameters of the universe". they are the LF parameters *of the sample you happen to have selected*. always quote them with the sample definition (band, $z$ range, color cut, morphology).
+the Schechter parameters $(\phi^\ast, L^\ast, \alpha)$ are not "the LF parameters of the universe". they are the LF parameters *of the sample you happen to have selected*. always quote them with the sample definition (band, $z$ range, color cut, morphology).
 
 ## where it goes wrong
 

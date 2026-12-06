@@ -21,9 +21,9 @@ high-precision instruments (HARPS, HARPS-N, ESPRESSO, EXPRES) share key design p
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[11_High_Precision_Spectrographs_and_Doppler_Measurement]]
-- [[13_RV_Wavelength_Calibration_and_Error_Budgets]]
+- Exoplanetary Astrophysics
+- 11 High Precision Spectrographs and Doppler Measurement
+- 13 RV Wavelength Calibration and Error Budgets
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
 
 
@@ -31,6 +31,6 @@ high-precision instruments (HARPS, HARPS-N, ESPRESSO, EXPRES) share key design p
 ## Linked References
 
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

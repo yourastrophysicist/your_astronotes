@@ -15,7 +15,7 @@ previous: [[Pablo_01_Introduction_to_galaxy_studies]]
 
 "how are galaxies distributed according to their parameters?" that is the whole game. once the historical lecture has set the stage (galaxies are external, the universe expands, we have a tuning fork and a few cepheids), the next move is statistical: stop talking about *one* galaxy and start asking how the population is shaped.
 
-every statistic in this lecture is a function: $N(m)$, $\phi(L)$, $\phi(M_*)$, $n(M_h)$, $\rho_{SFR}(z)$, $\text{SFR}(M_*)$. each one compresses millions of galaxies into a curve, and each curve has a shape that other parts of the course (Press-Schechter, halo mass function, SAMs, Madau-Dickinson) will try to *explain*.
+every statistic in this lecture is a function: $N(m)$, $\phi(L)$, $\phi(M_\ast)$, $n(M_h)$, $\rho_{SFR}(z)$, $\text{SFR}(M_\ast)$. each one compresses millions of galaxies into a curve, and each curve has a shape that other parts of the course (Press-Schechter, halo mass function, SAMs, Madau-Dickinson) will try to *explain*.
 
 reading list pablo recommends:
 - Binney & Merrifield 1998, ch. 4 and 7
@@ -34,7 +34,7 @@ reading list pablo recommends:
 4. **redshift distributions** and the biases that distort them (Malmquist, photo-z catastrophic failures).
 5. **luminosity function** as the master statistic. Schechter parametrization, integrals, the 1/Vmax estimator, departures from a single Schechter at the bright end and the faint end.
 6. **mass functions**: stellar mass function (SMF) and halo mass function. comparing them tells us that galaxy formation is *inefficient*, and pinpoints the mass scale where it is most efficient.
-7. **integrals of the LF/SMF** as functions of redshift give the cosmic star-formation history $\rho_{SFR}(z)$ and the buildup of stellar mass $\rho_*(z)$.
+7. **integrals of the LF/SMF** as functions of redshift give the cosmic star-formation history $\rho_{SFR}(z)$ and the buildup of stellar mass $\rho_\ast(z)$.
 8. **scaling relations** (main sequence, Tully-Fisher, fundamental plane, Schmidt-Kennicutt, Magorrian) sit on top of all of this and tell us *why* the distributions look the way they do.
 
 ---
@@ -56,8 +56,8 @@ these atomic notes give the empirical shape of the population in the color-magni
 
 the simplest extragalactic statistic is "how many galaxies do i see brighter than magnitude $m$ per square degree?". Hubble himself plotted this in 1934.
 
-- [[Galaxy number counts N(m)]] — definition and the Euclidean prediction $N(<m) \propto 10^{0.6 m}$
-- [[Differential vs cumulative number counts]] — $dN/dm$ vs $N(<m)$, and $dN/dS$ when in flux units
+- [[Galaxy number counts N(m)]] — definition and the Euclidean prediction $N(< m) \propto 10^{0.6 m}$
+- [[Differential vs cumulative number counts]] — $dN/dm$ vs $N(< m)$, and $dN/dS$ when in flux units
 - [[Galaxy counts at different wavelengths]] — optical, mid-IR (24 μm), far-IR (70 μm), sub-mm; the Durham compilation [counts.html](https://astro.dur.ac.uk/~nm/pubhtml/counts/counts.html)
 - [[Driver 1998 counts by morphology]] — ellipticals, spirals, irregulars contribute differently as a function of magnitude
 
@@ -91,13 +91,13 @@ without these, every higher-order statistic ($\phi(L,z)$, $\rho_{SFR}(z)$) would
 the master statistic. counts and color are 1-D projections; the LF is the *intrinsic* density of galaxies per unit luminosity per unit volume.
 
 - [[Luminosity function definition]] — $dN = \phi(L)\, dL\, dV$, units of $\text{Mpc}^{-3}\,L^{-1}$
-- [[Schechter function]] — $\phi(L) = \frac{\phi^*}{L^*} (L/L^*)^\alpha e^{-L/L^*}$, the universal three-parameter fit
+- [[Schechter function]] — $\phi(L) = \frac{\phi^\ast}{L^\ast} (L/L^\ast)^\alpha e^{-L/L^\ast}$, the universal three-parameter fit
 - [[Schechter function in magnitudes]] — the form pablo will actually use to fit data
-- [[Integrals of the Schechter function]] — number, luminosity, and number above $L^*$; everything is a Gamma function
+- [[Integrals of the Schechter function]] — number, luminosity, and number above $L^\ast$; everything is a Gamma function
 - [[1Vmax estimator]] — Schmidt 1968 non-parametric LF, the workhorse weighting that corrects for flux limits
-- [[Schechter K-band luminosity function]] — Smith et al. 2009, $M^*=-23.19$, $\alpha=-0.81$, $\phi^*=0.0166\,\text{Mpc}^{-3}$
+- [[Schechter K-band luminosity function]] — Smith et al. 2009, $M^\ast=-23.19$, $\alpha=-0.81$, $\phi^\ast=0.0166\,\text{Mpc}^{-3}$
 - [[Double power-law modified Schechter]] — bright-end excess at high $z$, Pérez-González et al. 2005
-- [[LF by morphology and SED]] — Driver 2006 and Wolf 2003; ellipticals dominate $L > L^*$, late-types dominate the faint end
+- [[LF by morphology and SED]] — Driver 2006 and Wolf 2003; ellipticals dominate $L > L^\ast$, late-types dominate the faint end
 
 ---
 
@@ -116,11 +116,11 @@ these four notes are the bridge to the second half of the course (Cassata's bloc
 
 ## block 7. cosmic histories: integrals of the LF and SMF as functions of $z$
 
-once you have $\phi(L,z)$ and $\phi(M_*, z)$ in slices of redshift, you integrate.
+once you have $\phi(L,z)$ and $\phi(M_\ast, z)$ in slices of redshift, you integrate.
 
 - [[Cosmic star formation history]] — Madau-Dickinson plot, peak at $z \sim 2$ (Pérez-González 2005, Bouwens 2010)
-- [[Cosmic stellar mass density growth]] — Pérez-González 2008a, $\rho_*(z)/\rho_*(0)$
-- [[SFR and stellar mass density connection]] — $\rho_{SFR}(z) = d\rho_*(t)/dt$ (modulo recycling and IMF assumptions)
+- [[Cosmic stellar mass density growth]] — Pérez-González 2008a, $\rho_\ast(z)/\rho_\ast(0)$
+- [[SFR and stellar mass density connection]] — $\rho_{SFR}(z) = d\rho_\ast(t)/dt$ (modulo recycling and IMF assumptions)
 
 this is the punchline of every modern extragalactic survey, and it is what blocks 9 and 10 of the course will try to predict from first principles.
 
@@ -130,7 +130,7 @@ this is the punchline of every modern extragalactic survey, and it is what block
 
 the 2-D cuts through parameter space.
 
-- [[Galaxy main sequence of star formation]] — Rodighiero 2011, Santini 2017; SFR $\propto M_*^\alpha$ with starbursts living above
+- [[Galaxy main sequence of star formation]] — Rodighiero 2011, Santini 2017; SFR $\propto M_\ast^\alpha$ with starbursts living above
 - [[Fundamental plane of ellipticals]] — $R_e \propto \sigma_o^{1.4}\langle I \rangle_e^{-0.9}$
 - [[Tully-Fisher relation]] — asymptotic rotation velocity vs luminosity for spirals
 - [[Schmidt-Kennicutt law]] — $\Sigma_{SFR} \propto \Sigma_{gas}^{1.4}$
@@ -143,7 +143,7 @@ every one of these is a clue to the underlying physics: dynamics + virial theore
 ## what i take from this lecture
 
 - the *form* of the distributions is the punchline. the Schechter exponential cutoff is real, the bimodality in color is real, the SMF/HMF gap is real, the main sequence is real. theory has to reproduce these or it is dead.
-- the LF is the central object. galaxy counts, color distributions, and size-luminosity are partial projections of it. mass functions are its "physical" cousin. cosmic densities are its integrals over $L$ and $M_*$ inside slices of $z$.
+- the LF is the central object. galaxy counts, color distributions, and size-luminosity are partial projections of it. mass functions are its "physical" cousin. cosmic densities are its integrals over $L$ and $M_\ast$ inside slices of $z$.
 - selection effects (Malmquist, K-correction, photo-z) are not corrections to apply at the end. they are the data-generating process. you cannot read $\phi(L,z)$ off a flux-limited catalog without modeling them first.
 - the stellar-to-halo mass ratio (Behroozi 2013) is the single most informative plot of modern galaxy evolution. it says: galaxies are inefficient, the inefficiency has a sweet spot at $\sim 10^{12}\,M_\odot$, and we need two different feedback channels (SN below, AGN above) to make it work.
 
@@ -158,12 +158,12 @@ next lecture (Pablo 03) is on galaxy morphology, SEDs, and how we actually measu
 - **number counts $N(m)$** — galaxies per square degree brighter than $m$; Euclidean slope $\log N \propto 0.6 m$
 - **Malmquist bias** — flux-limited samples preferentially select intrinsically luminous objects at high $z$
 - **photo-z** — redshift estimated from broadband fluxes via SED template fitting
-- **Schechter function** — three-parameter fit to the LF, $\phi^*$, $L^*$, $\alpha$
+- **Schechter function** — three-parameter fit to the LF, $\phi^\ast$, $L^\ast$, $\alpha$
 - **1/Vmax** — non-parametric LF estimator, weights each galaxy by the inverse of the volume in which it could have been detected
-- **SMF** — stellar mass function $\phi(M_*)$
+- **SMF** — stellar mass function $\phi(M_\ast)$
 - **HMF** — halo mass function $n(M_h)$, from theory (Press-Schechter) or simulations
-- **stellar-to-halo mass ratio** — $M_*/M_h$ as a function of $M_h$, peaks at $\sim 0.03$ at $M_h \sim 10^{12}\,M_\odot$
-- **main sequence** — tight SFR-$M_*$ correlation for star-forming galaxies, $\sim 0.3$ dex scatter
+- **stellar-to-halo mass ratio** — $M_\ast/M_h$ as a function of $M_h$, peaks at $\sim 0.03$ at $M_h \sim 10^{12}\,M_\odot$
+- **main sequence** — tight SFR-$M_\ast$ correlation for star-forming galaxies, $\sim 0.3$ dex scatter
 - **fundamental plane / Tully-Fisher / Schmidt-Kennicutt / Magorrian** — the four canonical scaling relations
 
 

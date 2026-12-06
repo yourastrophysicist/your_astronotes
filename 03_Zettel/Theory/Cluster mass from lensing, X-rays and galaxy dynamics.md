@@ -15,8 +15,8 @@ the professor's framing (course notes, Section 2.5.1, pp. 2.24-2.29): clusters a
 | method | observable | key relation | assumption |
 |---|---|---|---|
 | dynamics | $\sigma_v$, radius $R$ | $M \sim \sigma_v^2 R/G$ (virial) | relaxed, isotropic orbits, membership |
-| X-ray | $T(r)$, $n_{\rm gas}(r)$ | $M(<r) = -\frac{kTr}{G\mu m_p}\left(\frac{d\ln n}{d\ln r} + \frac{d\ln T}{d\ln r}\right)$ | hydrostatic equilibrium, spherical |
-| strong lensing | arc radius $\theta_E$ | $M(<\theta_E) = \pi\Sigma^*(D_D\theta_E)^2$ | none on dynamics; projected mass |
+| X-ray | $T(r)$, $n_{\rm gas}(r)$ | $M(< r) = -\frac{kTr}{G\mu m_p}\left(\frac{d\ln n}{d\ln r} + \frac{d\ln T}{d\ln r}\right)$ | hydrostatic equilibrium, spherical |
+| strong lensing | arc radius $\theta_E$ | $M(<\theta_E) = \pi\Sigma^\ast(D_D\theta_E)^2$ | none on dynamics; projected mass |
 | weak lensing | mean tangential shear | $\kappa$ map from $\gamma$ | none on dynamics; mass-sheet degeneracy |
 
 isothermal link between lensing and kinematics (notes [2.39], corrected normalisation, see [[Singular isothermal sphere lens]]): $\theta_E = 4\pi(\sigma_v/c)^2\,D_{DS}/D_S$.
@@ -25,9 +25,9 @@ the X-ray formula is the standard hydrostatic mass (not written in the lensing c
 
 ## the derivation
 
-1. **critical density reached in cores**: $10^{14}\,M_\odot$ within 350 kpc gives $\Sigma \sim \Sigma^* \approx 0.1$ g cm$^{-2}$ (p. 2.25). rich clusters are therefore strong lenses at their centres.
+1. **critical density reached in cores**: $10^{14}\,M_\odot$ within 350 kpc gives $\Sigma \sim \Sigma^\ast \approx 0.1$ g cm$^{-2}$ (p. 2.25). rich clusters are therefore strong lenses at their centres.
 2. **Einstein radius** of a $10^{15}\,M_\odot$ cluster at cosmological distance: tens of arcsec ([2.33]). first giant arcs: Lynds and Petrosian 1986, Soucail et al. 1987 (Abell 370).
-3. **mass inside the arc**: for any circularly symmetric lens the mean convergence inside the Einstein ring is 1 (my check from $\alpha(\theta_E) = \theta_E$ and [2.6]), so $M(<\xi_E) = \pi\xi_E^2\Sigma^*$. one arc radius gives one mass.
+3. **mass inside the arc**: for any circularly symmetric lens the mean convergence inside the Einstein ring is 1 (my check from $\alpha(\theta_E) = \theta_E$ and [2.6]), so $M(<\xi_E) = \pi\xi_E^2\Sigma^\ast$. one arc radius gives one mass.
 4. **isothermal model** of a relaxed cluster ([2.35]-[2.39]): $\theta_E \propto \sigma_v^2$. comparing the arc radius with the spectroscopic $\sigma_v$ tests the two methods against each other. for relaxed clusters they agree within 10% (p. 2.27).
 5. **beyond the core**: weak lensing of many background galaxies (tangential alignment, Fig. 10) gives $\gamma$, then $\kappa$ by the inversion of [2.24]: the full projected mass map (Fig. 13, CL0024+17).
 6. **free-form models** (Enia Lesson 2, slide 11): either "light traces mass" parametric models, or pixel/radial-basis-function models with no assumption that light traces mass.
@@ -60,7 +60,7 @@ the X-ray formula is the standard hydrostatic mass (not written in the lensing c
 
 likely oral questions:
 - *compare the three ways to weigh a cluster.* table above, with assumptions.
-- *what does one giant arc tell you?* the projected mass inside its radius, $\pi\Sigma^*\xi_E^2$.
+- *what does one giant arc tell you?* the projected mass inside its radius, $\pi\Sigma^\ast\xi_E^2$.
 - *why is the Bullet Cluster evidence for dark matter?* lensing mass follows the collisionless galaxies, not the dominant baryonic gas.
 
 ## where it goes wrong

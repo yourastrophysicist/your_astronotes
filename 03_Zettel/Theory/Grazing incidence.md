@@ -8,7 +8,7 @@ For example, the energy of $1~keV$ corresponds to a radiation of $12.4~\mathring
 
 According to Snell's Law of the refraction, when a light ray passes through from a medium with a refractive index $n_1$ to a medium with refractive index $n_2$, the direction of propagation changes:
 $$n_1~\text{sin}~\alpha_i=n_2~\text{sin}~\alpha_r$$
-In particular, when $n_1<n_2$ we have $a_r<a_i$, if we invert this this should be $n_1>n_2$ and we have $a_r>a_i$
+In particular, when $n_1< n_2$ we have $a_r< a_i$, if we invert this this should be $n_1>n_2$ and we have $a_r>a_i$
 What happens when $a_r=90°$ ? we can define the **critical angle**:
 $$\alpha_c=\text{arcsin}\frac{n_2}{n_1}$$
 

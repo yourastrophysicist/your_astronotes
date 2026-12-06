@@ -75,7 +75,7 @@ Since the observed faint-end slope in optical bands is $\alpha \approx -1.1$ to 
 The cosmic luminosity density $j$ is the first luminosity moment of the luminosity function.
 $$j = \int_0^\infty L\, \Phi(L)\, dL$$
 
-Substitute $L = L^* t$ and $\Phi(L) dL = \Phi^* t^\alpha e^{-t} dt$.
+Substitute $L = L^\ast t$ and $\Phi(L) dL = \Phi^\ast t^\alpha e^{-t} dt$.
 $$j = \int_0^\infty (L^* t) \left( \Phi^* t^\alpha e^{-t} dt \right) = \Phi^* L^* \int_0^\infty t^{\alpha + 1} e^{-t}\, dt$$
 
 Match the power of $t$ to the Euler Gamma function definition.
@@ -100,21 +100,21 @@ $$\boxed{\text{Total Luminosity Density } j_{\rm tot} \text{ ALWAYS CONVERGES!}}
 For $\alpha = -1.25$.
 $$\alpha + 2 = 0.75 \implies \Gamma(0.75) \approx 1.2254$$
 $$j_{\rm tot} = 1.2254\, \Phi^* L^*$$
-Galaxies near the knee $L \sim L^*$ dominate the cosmic luminosity budget!
+Galaxies near the knee $L \sim L^\ast$ dominate the cosmic luminosity budget!
 
 ---
 
-### Derivation 3 - Luminosity Fraction Above $L^*$
+### Derivation 3 - Luminosity Fraction Above $L^\ast$
 
-The luminosity emitted exclusively by bright galaxies ($L > L^*$, $t > 1$) is.
+The luminosity emitted exclusively by bright galaxies ($L > L^\ast$, $t > 1$) is.
 $$j(>L^*) = \Phi^* L^* \int_1^\infty t^{\alpha + 1} e^{-t}\, dt = \Phi^* L^* \Gamma(\alpha + 2, 1)$$
 
-The fraction of total light emitted by galaxies with $L > L^*$ is.
+The fraction of total light emitted by galaxies with $L > L^\ast$ is.
 $$\frac{j(>L^*)}{j_{\rm tot}} = \frac{\Gamma(\alpha + 2, 1)}{\Gamma(\alpha + 2)}$$
 
 For $\alpha = -1.25$.
 $$\Gamma(0.75, 1) \approx 0.3953 \implies \frac{0.3953}{1.2254} \approx 0.3226 \quad (32.3\%)$$
-Thus, approximately one-third of the entire starlight in the universe is produced by galaxies brighter than $L^*$.
+Thus, approximately one-third of the entire starlight in the universe is produced by galaxies brighter than $L^\ast$.
 
 ---
 

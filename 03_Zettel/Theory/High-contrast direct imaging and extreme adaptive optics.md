@@ -25,8 +25,8 @@ atmospheric turbulence distorts incoming wavefronts over Fried parameter $r_0 \s
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[07_Direct_Imaging_Physics_and_High_Contrast_Techniques]]
+- Exoplanetary Astrophysics
+- 07 Direct Imaging Physics and High Contrast Techniques
 - [[Coronagraphy and angular differential imaging]]
 - [[Astrometric exoplanet detection and Gaia astrometry]]
 
@@ -36,6 +36,6 @@ atmospheric turbulence distorts incoming wavefronts over Fried parameter $r_0 \s
 
 - [[Astrometric exoplanet detection and Gaia astrometry]]
 - [[Coronagraphy and angular differential imaging]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

@@ -27,7 +27,7 @@ custom_mask = median_frame > threshold
 - Custom masks prevent flux contamination from nearby background stars within the large $21\text{ arcsec/pixel}$ TESS plate scale.
 
 ## Related Notes
-- [[Malavolta 08 - TESS Mission Architecture and Target Pixel Files]]
+- Malavolta 08 - TESS Mission Architecture and Target Pixel Files
 - [[TESS SAP vs PDCSAP Flux and Cotrending Basis Vectors]]
 
 
@@ -35,6 +35,6 @@ custom_mask = median_frame > threshold
 ## Linked References
 
 - [[Laboratory Exercise - TESS Target Pixel Extraction and Filtering]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

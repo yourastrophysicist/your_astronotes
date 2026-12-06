@@ -28,13 +28,13 @@ $$\Omega_{\rm ZAMO}(r,\theta) = -\frac{g_{t\phi}}{g_{\phi\phi}} = \frac{2Mar}{(r
 **Innermost stable circular orbit (ISCO)**, obtained from the effective potential for equatorial timelike geodesics, requiring simultaneously $V_{\rm eff}=E$, $V_{\rm eff}'=0$, and $V_{\rm eff}''=0$ (marginal stability):
 $$\boxed{\, r_{\rm ISCO} = M\left\{3+Z_2 \mp \left[(3-Z_1)(3+Z_1+2Z_2)\right]^{1/2}\right\} \,}$$
 $$Z_1 = 1+(1-a_*^2)^{1/3}\left[(1+a_*)^{1/3}+(1-a_*)^{1/3}\right], \qquad Z_2 = \left(3a_*^2+Z_1^2\right)^{1/2}$$
-where $a_*=a/M$ is the dimensionless spin parameter, and the $\mp$ sign corresponds to prograde/retrograde orbits respectively.
+where $a_\ast=a/M$ is the dimensionless spin parameter, and the $\mp$ sign corresponds to prograde/retrograde orbits respectively.
 
 **Accretion efficiency**, defined as the fraction of accreted rest-mass energy radiated away before the matter crosses the horizon, equal to $1$ minus the specific binding energy at the ISCO:
 $$\eta = 1 - E_{\rm ISCO}/mc^2$$
-which evaluates to $\eta\approx0.057$ for a non-spinning (Schwarzschild, $a_*=0$) black hole and rises to $\eta\approx0.42$ for a maximally spinning, prograde-accreting ($a_*=1$) Kerr black hole — an enormous efficiency compared to nuclear fusion ($\eta\sim0.007$ for hydrogen burning), explaining why accretion onto compact objects is the most efficient known astrophysical energy-release mechanism.
+which evaluates to $\eta\approx0.057$ for a non-spinning (Schwarzschild, $a_\ast=0$) black hole and rises to $\eta\approx0.42$ for a maximally spinning, prograde-accreting ($a_\ast=1$) Kerr black hole — an enormous efficiency compared to nuclear fusion ($\eta\sim0.007$ for hydrogen burning), explaining why accretion onto compact objects is the most efficient known astrophysical energy-release mechanism.
 
-**Asymptotic checks**: as $a_*\to0$ (Schwarzschild limit), $r_{\rm ISCO}\to6M$ and $\eta\to1-\sqrt{8/9}\approx0.057$, recovering the well-known Schwarzschild result; as $a_*\to1$ (extremal, prograde), $r_{\rm ISCO}\to M$ (coincident with the horizon in these coordinates) and $\eta\to1-1/\sqrt3\approx0.42$ — the theoretical maximum efficiency for standard disk accretion, setting an upper bound tested against observationally inferred radiative efficiencies of AGN and X-ray binaries.
+**Asymptotic checks**: as $a_\ast\to0$ (Schwarzschild limit), $r_{\rm ISCO}\to6M$ and $\eta\to1-\sqrt{8/9}\approx0.057$, recovering the well-known Schwarzschild result; as $a_\ast\to1$ (extremal, prograde), $r_{\rm ISCO}\to M$ (coincident with the horizon in these coordinates) and $\eta\to1-1/\sqrt3\approx0.42$ — the theoretical maximum efficiency for standard disk accretion, setting an upper bound tested against observationally inferred radiative efficiencies of AGN and X-ray binaries.
 
 ---
 

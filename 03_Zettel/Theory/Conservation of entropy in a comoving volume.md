@@ -25,13 +25,13 @@ most of the standard model evolution conserves entropy precisely.
 
 ## practical use
 
-since $s = (2\pi^2/45) g_{*s}(T) T^3$ and $s a^3 =$ const:
+since $s = (2\pi^2/45) g_{\ast s}(T) T^3$ and $s a^3 =$ const:
 $$g_{*s}(T)\, T^3\, a^3 = \text{const}$$
 
 so:
 $$T \propto \frac{1}{a\, [g_{*s}(T)]^{1/3}}$$
 
-across a smooth epoch with constant $g_{*s}$, this reduces to $T \propto 1/a$. across a transition where $g_{*s}$ drops (a species annihilating), $T$ falls more slowly than $1/a$, i.e., the photon temperature gets a "boost" from the absorbed entropy.
+across a smooth epoch with constant $g_{\ast s}$, this reduces to $T \propto 1/a$. across a transition where $g_{\ast s}$ drops (a species annihilating), $T$ falls more slowly than $1/a$, i.e., the photon temperature gets a "boost" from the absorbed entropy.
 
 ---
 
@@ -68,10 +68,10 @@ $$T_\nu \approx 1.95\,\text{K}$$
 
 ## connection to the baryon-to-photon ratio
 
-the conservation of $n_b/s$ (baryon number per comoving volume) is what makes the **baryon-to-photon ratio** $\eta = n_b/n_\gamma$ approximately constant in time, except across transitions where $g_{*s}$ changes:
+the conservation of $n_b/s$ (baryon number per comoving volume) is what makes the **baryon-to-photon ratio** $\eta = n_b/n_\gamma$ approximately constant in time, except across transitions where $g_{\ast s}$ changes:
 $$\eta = 1.8\, g_{*s}(T) \cdot \frac{n_b}{s}$$
 
-after $e^\pm$ annihilation (everything settled), $g_{*s}$ is constant and $\eta$ is rigorously constant. this is why we can use the present-day $\eta \approx 6 \times 10^{-10}$ to compute BBN abundances at $T \sim 0.1$ MeV: by then $\eta$ is already at its present value.
+after $e^\pm$ annihilation (everything settled), $g_{\ast s}$ is constant and $\eta$ is rigorously constant. this is why we can use the present-day $\eta \approx 6 \times 10^{-10}$ to compute BBN abundances at $T \sim 0.1$ MeV: by then $\eta$ is already at its present value.
 
 → see [[BBN_baryon_to_photon_ratio]].
 
@@ -79,7 +79,7 @@ after $e^\pm$ annihilation (everything settled), $g_{*s}$ is constant and $\eta$
 
 ## where it goes wrong
 
-- it is $g_{*s}$, not $g_*$, that enters entropy conservation. they differ once neutrinos decouple.
+- it is $g_{\ast s}$, not $g_\ast$, that enters entropy conservation. they differ once neutrinos decouple.
 - entropy is conserved only when no out-of-equilibrium process adds heat.
 
 ## see also

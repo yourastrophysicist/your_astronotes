@@ -59,8 +59,8 @@ Kauffmann et al. (2003) demonstrated that plotting $D_n4000$ against $\mathrm{H}
 ### cosmic downsizing and quenching ages
 
 measuring the stellar ages of quiescent galaxies across cosmic time reveals the phenomenon of **galaxy downsizing** (Cowie et al. 1996; Thomas et al. 2005):
-- the most massive early-type galaxies ($M_* > 10^{11}\,M_\odot$) exhibit the oldest mass-weighted ages ($\langle \tau \rangle_M \approx 10\text{--}12$ Gyr locally) and formed at $z_f > 2\text{--}3$ in short, intense bursts ($\Delta t_{\rm burst} < 1$ Gyr), evidenced by their high $[\alpha/\mathrm{Fe}]$ ratios.
-- lower-mass galaxies ($M_* < 10^{10}\,M_\odot$) have systematically younger mass-weighted ages, longer formation timescales, and lower $[\alpha/\mathrm{Fe}]$.
+- the most massive early-type galaxies ($M_\ast > 10^{11}\,M_\odot$) exhibit the oldest mass-weighted ages ($\langle \tau \rangle_M \approx 10\text{--}12$ Gyr locally) and formed at $z_f > 2\text{--}3$ in short, intense bursts ($\Delta t_{\rm burst} < 1$ Gyr), evidenced by their high $[\alpha/\mathrm{Fe}]$ ratios.
+- lower-mass galaxies ($M_\ast < 10^{10}\,M_\odot$) have systematically younger mass-weighted ages, longer formation timescales, and lower $[\alpha/\mathrm{Fe}]$.
 
 ---
 

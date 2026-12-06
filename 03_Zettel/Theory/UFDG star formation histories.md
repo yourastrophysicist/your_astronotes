@@ -15,7 +15,7 @@ ultra-faint dwarf galaxies are **fossils of the early universe**. their colour-m
 **reionisation as the regulator**:
 
 - below a halo mass of $\sim 10^9 M_\odot$, the UV photoionising background can heat baryons above the virial temperature and prevent further accretion of cold gas. this is the **filtering mass** picture (gnedin 2000, bullock et al. 2000).
-- UFDG halo masses are around $10^8$-$10^9 M_\odot$ (extrapolated from current $M(<r_{1/2})$ to virial mass), straddling this threshold. so reionisation cleanly shuts them off.
+- UFDG halo masses are around $10^8$-$10^9 M_\odot$ (extrapolated from current $M(< r_{1/2})$ to virial mass), straddling this threshold. so reionisation cleanly shuts them off.
 - the few UFDGs that show extended SF (eridanus ii, leo t at the boundary) sit in slightly more massive halos that retained some gas.
 
 **chemical signatures of a quick burst**:

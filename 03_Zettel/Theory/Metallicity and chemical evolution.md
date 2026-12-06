@@ -41,13 +41,13 @@ the ratio of **$\alpha$-elements** (O, Ne, Mg, Si, S, Ca, Ti—synthesized by ca
 ## analytical chemical evolution: the simple closed-box model
 
 consider an isolated gas reservoir with initial gas mass $M_{\rm gas}(0) = M_0$ and initial metallicity $Z(0) = 0$, with no gas inflows or outflows (**closed box**):
-- let $dM_*$ be the mass forming stars, of which a fraction $R \approx 0.3\text{--}0.5$ is returned to the ISM via stellar winds and supernovae (**instantaneous recycling approximation**), so the net star formation is $dM_{*,{\rm net}} = (1 - R) dM_*$.
+- let $dM_\ast$ be the mass forming stars, of which a fraction $R \approx 0.3\text{--}0.5$ is returned to the ISM via stellar winds and supernovae (**instantaneous recycling approximation**), so the net star formation is $dM_{\ast,{\rm net}} = (1 - R) dM_\ast$.
 - the mass of new heavy elements synthesized and ejected per unit net mass of stars formed is the **yield** $y_Z \equiv \frac{p_Z}{1 - R}$.
 
 conservation of gas mass and metal mass:
 $$dM_{\rm gas} = -dM_{*,{\rm net}}$$
 $$d(Z M_{\rm gas}) = -Z dM_{*,{\rm net}} + y_Z dM_{*,{\rm net}} = (y_Z - Z) dM_{*,{\rm net}}$$
-expanding $d(Z M_{\rm gas}) = Z dM_{\rm gas} + M_{\rm gas} dZ$ and substituting $dM_{*,{\rm net}} = -dM_{\rm gas}$:
+expanding $d(Z M_{\rm gas}) = Z dM_{\rm gas} + M_{\rm gas} dZ$ and substituting $dM_{\ast,{\rm net}} = -dM_{\rm gas}$:
 $$M_{\rm gas} dZ = -y_Z dM_{\rm gas} \implies dZ = -y_Z \frac{dM_{\rm gas}}{M_{\rm gas}}$$
 integrating from $Z(0) = 0$ and $M_{\rm gas}(0) = M_0$:
 $$Z(t) = y_Z \ln\!\left(\frac{M_0}{M_{\rm gas}(t)}\right) = y_Z \ln\!\left(\frac{1}{\mu_{\rm gas}}\right)$$

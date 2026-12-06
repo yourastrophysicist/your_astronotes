@@ -34,7 +34,7 @@ The decisive power of the Bullet Cluster stems from the fundamentally contrastin
 Galaxies are composed of discrete stars. Consider a stellar population where each star has radius $R_\odot \approx 6.96 \times 10^{10}$ cm and mass $M_\odot \approx 1.99 \times 10^{33}$ g.
 The physical geometric cross section per unit mass is
 $$\frac{\sigma_*}{m_*} = \frac{\pi R_\odot^2}{M_\odot} \approx \frac{\pi \times (6.96 \times 10^{10} \text{ cm})^2}{1.989 \times 10^{33} \text{ g}} \approx 7.65 \times 10^{-12} \text{ cm}^2 \text{ g}^{-1}$$
-In a cluster core with a high stellar surface mass density of $\Sigma_* \sim 0.1 \text{ g cm}^{-2} \approx 500 M_\odot \text{ pc}^{-2}$, the optical depth for direct physical collisions between stars during the cluster crossing is
+In a cluster core with a high stellar surface mass density of $\Sigma_\ast \sim 0.1 \text{ g cm}^{-2} \approx 500 M_\odot \text{ pc}^{-2}$, the optical depth for direct physical collisions between stars during the cluster crossing is
 $$\tau_* = \Sigma_* \left(\frac{\sigma_*}{m_*}\right) \sim 0.1 \text{ g cm}^{-2} \times (7.65 \times 10^{-12} \text{ cm}^2 \text{ g}^{-1}) \sim 7.6 \times 10^{-13} \ll 1$$
 The mean free path between direct stellar collisions is
 $$\lambda_* = \frac{1}{n_* \sigma_*} \sim 10^8 \text{ pc} \gg R_{\rm cluster} \sim 1 \text{ Mpc}$$

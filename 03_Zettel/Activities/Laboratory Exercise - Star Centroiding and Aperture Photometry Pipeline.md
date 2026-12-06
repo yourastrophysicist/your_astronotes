@@ -63,6 +63,6 @@ for f_path in calibrated_science_files:
 
 ## Linked References
 
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

@@ -4,7 +4,7 @@ title: "Stellar mass function xi(M)"
 ---
 the **stellar mass function** $\xi(M)$ is the number of stars per unit mass interval. it is the single most important statistic linking star formation to galaxy and [[Globular Clusters\|cluster]] evolution, because almost every observable (luminosity, colour, chemical yield, supernova rate, [[Black holes in globular clusters\|black hole]] population) depends on how many stars formed at each mass.
 
-(note: this zettel covers the stellar IMF $\xi(M)$. for the integrated galaxy stellar-mass distribution $\phi(M_*)$, see [[Stellar mass function]] (Schechter form for galaxies), the two are distinct objects with similar names.)
+(note: this zettel covers the stellar IMF $\xi(M)$. for the integrated galaxy stellar-mass distribution $\phi(M_\ast)$, see [[Stellar mass function]] (Schechter form for galaxies), the two are distinct objects with similar names.)
 
 **linear and logarithmic forms**
 

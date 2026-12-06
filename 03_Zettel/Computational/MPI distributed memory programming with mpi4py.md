@@ -57,8 +57,8 @@ req.Wait()
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[12_MPI_Distributed_Memory_Programming_with_Python]]
+- Computational Astrophysics
+- 12 MPI Distributed Memory Programming with Python
 - [[Parallel computing architectures and Amdahl scaling laws]]
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
 
@@ -67,6 +67,6 @@ req.Wait()
 ## Linked References
 
 - [[Parallel computing architectures and Amdahl scaling laws]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

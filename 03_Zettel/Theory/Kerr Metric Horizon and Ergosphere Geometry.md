@@ -43,7 +43,7 @@ every local frame at the horizon, regardless of construction, is forced to co-ro
 
 ### 5. Final Analytic Expression & Asymptotics
 
-Collecting the key surfaces in order of increasing radius for a sub-extremal spin ($0<a<M$): the inner (Cauchy) horizon $r_-$, the event horizon $r_+$, and the ergosphere $r_{\rm ergo}(\theta)\ge r_+$.
+Collecting the key surfaces in order of increasing radius for a sub-extremal spin ($0< a< M$): the inner (Cauchy) horizon $r_-$, the event horizon $r_+$, and the ergosphere $r_{\rm ergo}(\theta)\ge r_+$.
 
 - **Schwarzschild limit ($a\to0$)**: $r_+\to2M$, $r_-\to0$ (degenerate/coordinate artifact), $r_{\rm ergo}(\theta)\to2M$ for all $\theta$, the ergosphere collapses onto the horizon and frame dragging vanishes, recovering the standard non-rotating black hole with no distinction between horizon and any "ergosphere."
 - **Extremal limit ($a\to M$)**: $r_+\to r_-\to M$ (the two horizons merge), while $r_{\rm ergo}(\theta)\to M(1+\sin\theta)$ remains distinct from the horizon except at the poles, the ergosphere remains a physically extended region even as the horizons degenerate, and $\Omega_H\to1/2M$ reaches its maximum possible value.

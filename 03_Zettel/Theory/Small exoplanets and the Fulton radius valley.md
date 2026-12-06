@@ -31,8 +31,8 @@ both mechanisms predict a negative slope in the period-radius plane ($R_{\text{v
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[04_Small_Planets_and_Host_Star_Correlations]]
+- Exoplanetary Astrophysics
+- 04 Small Planets and Host Star Correlations
 - [[Exoplanet demographic distributions and survey completeness]]
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]]
 
@@ -41,6 +41,6 @@ both mechanisms predict a negative slope in the period-radius plane ($R_{\text{v
 ## Linked References
 
 - [[Exoplanet demographic distributions and survey completeness]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

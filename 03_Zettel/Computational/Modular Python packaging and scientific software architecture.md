@@ -61,8 +61,8 @@ favoring object-oriented encapsulation:
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[03_Modular_Python_Software_Architecture_and_Packaging]]
+- Computational Astrophysics
+- 03 Modular Python Software Architecture and Packaging
 - [[Python Class Architecture for Astronomical Pipelines]]
 - [[Distributed version control DAG and GitLab workflows]]
 
@@ -72,6 +72,6 @@ favoring object-oriented encapsulation:
 
 - [[Distributed version control DAG and GitLab workflows]]
 - [[Linux containers and Docker architecture in astrophysics]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

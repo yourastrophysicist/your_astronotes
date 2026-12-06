@@ -44,7 +44,7 @@ for a stellar system of age $t$:
 
 ## why the IMF choice governs observational astrophysics
 
-1. **stellar mass estimates ($M_*$)**:
+1. **stellar mass estimates ($M_\ast$)**:
    because low-mass stars contribute virtually all the mass but almost none of the light, the assumed low-mass turnover dictates the stellar mass-to-light ratio:
    $$\Upsilon_{\rm Salpeter} \approx 1.6\text{--}1.8\,\Upsilon_{\rm Chabrier} \implies \log_{10} M_{*,{\rm Salpeter}} \approx \log_{10} M_{*,{\rm Chabrier}} + 0.24\,\text{dex}$$
    every published galaxy stellar mass is strictly conditional on the assumed IMF.

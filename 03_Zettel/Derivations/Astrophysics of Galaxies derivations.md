@@ -11,15 +11,15 @@ title: "Astrophysics of Galaxies derivations"
 ### Step 1 - Mathematical Definition of the Object
 The differential luminosity function $\Phi(L)dL$ defines the number density of galaxies per comoving unit volume with luminosities in the interval $[L, L + dL]$:
 $$\Phi(L) dL = \phi^* \left(\frac{L}{L^*}\right)^\alpha \exp\left(-\frac{L}{L^*}\right) \frac{dL}{L^*}$$
-Here $\phi^*$ is the normalization (units of $\mathrm{Mpc}^{-3}$), $L^*$ is the characteristic transition luminosity, and $\alpha$ is the faint-end logarithmic slope.
+Here $\phi^\ast$ is the normalization (units of $\mathrm{Mpc}^{-3}$), $L^\ast$ is the characteristic transition luminosity, and $\alpha$ is the faint-end logarithmic slope.
 
 ### Step 2 - Total Number Density Integral and Divergence Mechanics
 We calculate the total space density of galaxies $n_{\rm gal}$:
 $$n_{\rm gal} = \int_0^\infty \Phi(L) dL = \phi^* \int_0^\infty \left(\frac{L}{L^*}\right)^\alpha \exp\left(-\frac{L}{L^*}\right) \frac{dL}{L^*}$$
 
 - **Change of Variables**:
-  Define the dimensionless variable $x \equiv L / L^*$.
-  The differential element is $dx = dL / L^*$.
+  Define the dimensionless variable $x \equiv L / L^\ast$.
+  The differential element is $dx = dL / L^\ast$.
   The limits of integration remain $[0, \infty)$.
 - **Integrand Evaluation**:
   $$n_{\rm gal} = \phi^* \int_0^\infty x^\alpha e^{-x} dx$$
@@ -39,16 +39,16 @@ Now compute the total luminosity emitted per unit comoving volume, $j$:
 $$j = \int_0^\infty L \, \Phi(L) dL = \phi^* L^* \int_0^\infty \left(\frac{L}{L^*}\right)^{\alpha+1} \exp\left(-\frac{L}{L^*}\right) \frac{dL}{L^*}$$
 
 - **Evaluation**:
-  Using $x \equiv L/L^*$:
+  Using $x \equiv L/L^\ast$:
   $$j = \phi^* L^* \int_0^\infty x^{\alpha+1} e^{-x} dx = \phi^* L^* \int_0^\infty x^{(\alpha+2)-1} e^{-x} dx$$
   $$\boxed{ j = \phi^* L^* \, \Gamma(\alpha + 2) }$$
 - **Convergence**:
   For convergence as $x \to 0$, we require $\alpha + 2 > 0 \implies \alpha > -2$.
-  Since observed $\alpha \approx -1.2 > -2$, **the total luminosity density converges strictly**. Faint galaxies dominate the total numbers, but galaxies near $L^*$ dominate the cosmic energy budget.
+  Since observed $\alpha \approx -1.2 > -2$, **the total luminosity density converges strictly**. Faint galaxies dominate the total numbers, but galaxies near $L^\ast$ dominate the cosmic energy budget.
 
 ### Step 4 - Transformation to Absolute Magnitude Form
-Recall the Pogson relation: $M - M^* = -2.5 \log_{10}(L / L^*)$.
-Invert: $L / L^* = 10^{-0.4(M - M^*)}$.
+Recall the Pogson relation: $M - M^\ast = -2.5 \log_{10}(L / L^\ast)$.
+Invert: $L / L^\ast = 10^{-0.4(M - M^\ast)}$.
 Compute the differential:
 $$\frac{dL}{L^*} = \frac{d}{dM} \left[ 10^{-0.4(M - M^*)} \right] dM = -0.4 \ln(10) \, 10^{-0.4(M - M^*)} dM$$
 Substitute into $\Phi(L)dL$ (taking absolute value for distribution densities):
@@ -191,7 +191,7 @@ In photoionization equilibrium, the ionization parameter $U$ is:
 $$U = \frac{Q(H)}{4\pi r^2 n_e c} \propto \frac{L_{\rm ion}}{n_e r^2}$$
 Because broad-line regions across all AGN share remarkably similar spectral line ratios, $U$ and the local gas density $n_e$ must be nearly invariant across different AGN:
 $$\frac{L}{R_{\rm BLR}^2} \approx \text{constant} \implies \boxed{ R_{\rm BLR} \propto L^{1/2} }$$
-Empirically confirmed by Bentz et al. (2009): $R_{\rm BLR} \propto [\lambda L_\lambda(5100\text{\AA})]^{0.52 \pm 0.04}$.
+Empirically confirmed by Bentz et al. (2009): $R_{\rm BLR} \propto [\lambda L_\lambda(5100\text{Å})]^{0.52 \pm 0.04}$.
 
 ### Step 3 - Virial Black Hole Mass Calculation
 Assuming the BLR gas motion is gravitationally dominated by the central point mass $M_{\rm BH}$:
@@ -227,7 +227,7 @@ Sort eigenvalues in descending order: $\lambda_1 \ge \lambda_2 \ge \dots \ge \la
 The fractional variance explained by the $k$-th eigenspectrum is:
 $$f_k = \frac{\lambda_k}{\sum_{m=1}^M \lambda_m}$$
 In optical galaxy surveys (e.g. SDSS, 2dFGRS), the first two eigenspectra account for $> 90\%$ of the total spectral variance across the entire galaxy population:
-- **Eigenspectrum 1 ($\mathbf{e}_1$)**: Represents the continuum color slope (4000 \AA\ break, stellar age, and overall metallicity).
+- **Eigenspectrum 1 ($\mathbf{e}_1$)**: Represents the continuum color slope (4000 Å break, stellar age, and overall metallicity).
 - **Eigenspectrum 2 ($\mathbf{e}_2$)**: Represents emission-line strength ($\mathrm{H}\alpha, [\mathrm{O}\,\text{II}], [\mathrm{O}\,\text{III}]$) orthogonal to the continuum, directly measuring the current star formation rate.
 
 ### Step 4 - Spectral Projection and the 2dFGRS $\eta$ Parameter
@@ -412,7 +412,7 @@ This is the **singular isothermal sphere**, proving that flat rotation curves re
 ### Step 2 - Hydrostatic Equilibrium in Cluster Hot Intracluster Medium
 In rich galaxy clusters (e.g. Coma, Virgo), the hot X-ray plasma ($T_X \sim 10^7 - 10^8\,\mathrm{K}$) is in hydrostatic equilibrium within the cluster's total gravitational potential $\Phi(r)$:
 $$\frac{dP_{\rm gas}}{dr} = - \rho_{\rm gas}(r) \frac{d\Phi}{dr} = - \frac{G M(<r) \rho_{\rm gas}(r)}{r^2}$$
-where $M(<r)$ is the total gravitating mass (dark matter + hot gas + galaxies).
+where $M(< r)$ is the total gravitating mass (dark matter + hot gas + galaxies).
 Model the intracluster medium as an ideal gas:
 $$P_{\rm gas}(r) = \frac{\rho_{\rm gas}(r) k_B T_X(r)}{\mu m_p}$$
 where $\mu \approx 0.6$ is the mean molecular weight for a fully ionized primordial plasma.
@@ -430,7 +430,7 @@ The logarithmic density gradient is:
 $$\frac{d\ln\rho_{\rm gas}}{d\ln r} = r \frac{d}{dr} \left[ -\frac{3\beta}{2} \ln\left(1 + \frac{r^2}{r_c^2}\right) \right] = - \frac{3\beta r^2}{r^2 + r_c^2}$$
 Substitute into the hydrostatic mass formula:
 $$\boxed{ M(<r) = \frac{3\beta k_B T_X}{G \mu m_p} \frac{r^3}{r^2 + r_c^2} }$$
-At large radii ($r \gg r_c$), $M(<r) \to \frac{3\beta k_B T_X}{G \mu m_p} r \propto r$, reproducing the isothermal halo potential and providing independent, pristine confirmation of dark matter in clusters.
+At large radii ($r \gg r_c$), $M(< r) \to \frac{3\beta k_B T_X}{G \mu m_p} r \propto r$, reproducing the isothermal halo potential and providing independent, pristine confirmation of dark matter in clusters.
 
 ---
 
@@ -449,8 +449,8 @@ Under the **Instantaneous Recycling Approximation (IRA)**:
 2. The mass of newly synthesized metals returned per unit mass of long-lived stars is the yield $y_Z$.
 The conservation of metal mass in the interstellar gas gives:
 $$dM_Z = d(Z M_g) = M_g dZ + Z dM_g = - Z dM_*' + y_Z dM_*$$
-where $dM_* = (1 - R) dM_*'$ is the net mass locked into long-lived stars.
-Substitute $dM_g = - dM_*$:
+where $dM_\ast = (1 - R) dM_\ast'$ is the net mass locked into long-lived stars.
+Substitute $dM_g = - dM_\ast$:
 $$M_g dZ - Z dM_* = - Z dM_* + y_Z dM_* \implies M_g dZ = y_Z dM_* = - y_Z dM_g$$
 Divide by $M_g$:
 $$dZ = - y_Z \frac{dM_g}{M_g}$$

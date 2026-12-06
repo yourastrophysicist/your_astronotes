@@ -79,7 +79,7 @@ the turnover exists in every model with a horizon. as $z \to \infty$, $d_M$ tend
 
 ### CMB acoustic peak position
 
-the sound horizon at last scattering is a **comoving** ruler, $r_* \approx 145$ Mpc. its angle is $\theta_* = r_*/d_M(z_*)$, or equivalently its proper size $r_*/(1+z_*)$ divided by $d_A$. Planck measures $100\,\theta_* = 1.0411 \pm 0.0003$, $\theta_* \approx 0.6°$, which puts the first peak at $\ell \approx 220$. with $r_d = 147$ Mpc and $d_M = 13.9$ Gpc I get $0.61°$ (my check). this pins $d_M$ to last scattering and, with BAO, the curvature.
+the sound horizon at last scattering is a **comoving** ruler, $r_\ast \approx 145$ Mpc. its angle is $\theta_\ast = r_\ast/d_M(z_\ast)$, or equivalently its proper size $r_\ast/(1+z_\ast)$ divided by $d_A$. Planck measures $100\,\theta_\ast = 1.0411 \pm 0.0003$, $\theta_\ast \approx 0.6°$, which puts the first peak at $\ell \approx 220$. with $r_d = 147$ Mpc and $d_M = 13.9$ Gpc I get $0.61°$ (my check). this pins $d_M$ to last scattering and, with BAO, the curvature.
 
 ### BAO (baryon acoustic oscillations)
 

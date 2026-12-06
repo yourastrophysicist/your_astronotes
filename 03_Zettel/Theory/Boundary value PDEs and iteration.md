@@ -59,7 +59,7 @@ successive over-relaxation. update the new value as
 
 $$\phi_{i,j}^{(k+1)} = (1 - \omega) \phi_{i,j}^{(k)} + \omega \cdot (\text{Gauss-Seidel update})$$
 
-with $\omega \in (1, 2)$. for a 2D Laplacian on $N \times N$ grid, optimal $\omega^* = 2/(1 + \sin(\pi/N))$, accelerating convergence by a factor $N$. see [[Overrelaxation]].
+with $\omega \in (1, 2)$. for a 2D Laplacian on $N \times N$ grid, optimal $\omega^\ast = 2/(1 + \sin(\pi/N))$, accelerating convergence by a factor $N$. see [[Overrelaxation]].
 
 ## the Poisson equation $\nabla^2 \phi = \rho$
 

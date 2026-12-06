@@ -8,13 +8,13 @@ up: [[Pablo_02_Statistical_properties_of_galaxies]]
 
 ## the relation
 
-plot $\log \text{SFR}$ vs $\log M_*$ for star-forming galaxies. they fall on a tight, nearly linear relation called the **main sequence (MS)**:
+plot $\log \text{SFR}$ vs $\log M_\ast$ for star-forming galaxies. they fall on a tight, nearly linear relation called the **main sequence (MS)**:
 
 $$\text{SFR} \propto M_*^\alpha, \quad \alpha \approx 0.7\text{-}1.0$$
 
 with intrinsic scatter $\sim 0.3$ dex (a factor of 2). this is much tighter than you would naively expect, given the diversity of galaxy histories.
 
-normalization rises with redshift: at fixed $M_*$, the typical SFR was $\sim 20$ times higher at $z = 2$ than today. the slope $\alpha$ stays roughly constant.
+normalization rises with redshift: at fixed $M_\ast$, the typical SFR was $\sim 20$ times higher at $z = 2$ than today. the slope $\alpha$ stays roughly constant.
 
 ## who measured it
 
@@ -32,7 +32,7 @@ starbursts (above the MS) are the *out-of-equilibrium* objects, mostly major mer
 
 quenched galaxies (below the MS) are *post-equilibrium*, having shut off star formation entirely (these are the [[Red sequence and blue cloud]] red sequence).
 
-## three modes in the SFR-$M_*$ plane
+## three modes in the SFR-$M_\ast$ plane
 
 Rodighiero 2011 fig. 1 shows three populations:
 
@@ -40,7 +40,7 @@ Rodighiero 2011 fig. 1 shows three populations:
 - **starbursts** (red): SFR $\geq 4 \times$ MS, the merger-driven extreme
 - **strong starbursts** (open star): SFR $\geq 10 \times$ MS, ULIRGs
 
-the MS line on his plot is solid. the dashed and dotted lines are $4\times$ and $10\times$ above. the inset replots in specific SFR (sSFR = SFR / $M_*$), making the threshold horizontal.
+the MS line on his plot is solid. the dashed and dotted lines are $4\times$ and $10\times$ above. the inset replots in specific SFR (sSFR = SFR / $M_\ast$), making the threshold horizontal.
 
 ## what i remember
 

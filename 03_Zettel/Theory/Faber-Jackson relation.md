@@ -65,7 +65,7 @@ Substitute this into the virial mass equation.
 $$\Upsilon L = \frac{c_1 R_e \sigma_0^2}{G} \implies L = \frac{c_1 R_e \sigma_0^2}{G \Upsilon}$$
 
 ### Step 3 - Eliminating the Radius via Mean Surface Brightness
-The total luminosity of a circular galaxy profile is related to the effective radius $R_e$ and the mean surface brightness $\langle I_e \rangle \equiv \langle I(<R_e) \rangle$ enclosed within $R_e$ by.
+The total luminosity of a circular galaxy profile is related to the effective radius $R_e$ and the mean surface brightness $\langle I_e \rangle \equiv \langle I(< R_e) \rangle$ enclosed within $R_e$ by.
 
 $$L = 2\pi R_e^2 \langle I_e \rangle$$
 

@@ -32,7 +32,7 @@ light_curve = m.light_curve(params)
 ```
 
 ## Related Notes
-- [[Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling]]
+- Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling
 - [[Stellar Limb Darkening Laws]]
 - [[Exposure Time Smearing in Transit Photometry]]
 
@@ -42,7 +42,7 @@ light_curve = m.light_curve(params)
 
 - [[Exposure Time Smearing in Transit Photometry]]
 - [[Mandel-Agol analytical transit light curve model]]
-- [[Astrophysics_Laboratory_2_MOC]]
-- [[Computational_Astrophysics_MOC]]
+- Astrophysics Laboratory 2
+- Computational Astrophysics
 
 

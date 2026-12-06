@@ -16,8 +16,8 @@ the professor (Pablo Perez-Gonzalez, Lecture 3 `lecture3_highz.pdf`, slides 40-1
 - **the $z > 10$ UV-bright overabundance:** UV luminosity functions at $z = 10-14$ sit above pre-JWST extrapolations assuming constant star-formation efficiency. Leading physical explanations (not requiring breaking $\Lambda$CDM):
   1. **bursty / stochastic star formation:** UV-bright bursts temporarily scatter lower-mass halos above flux limits (Eddington bias).
   2. **higher star-formation efficiency or lower dust attenuation** in compact, low-metallicity early halos.
-  3. **top-heavy IMF:** higher $L_{\rm UV}/M_*$ per unit stellar mass formed.
-- **Little Red Dots (LRDs):** compact, V-shaped SED sources at $z \sim 4-9$ (blue rest-UV, steep red rest-optical) often showing broad Balmer lines (FWHM $> 2000$ km/s), debated between dust-reddened early AGN with overmassive black holes ($M_{\rm BH}/M_* \sim 1\%-10\%$) and ultra-compact dusty starbursts.
+  3. **top-heavy IMF:** higher $L_{\rm UV}/M_\ast$ per unit stellar mass formed.
+- **Little Red Dots (LRDs):** compact, V-shaped SED sources at $z \sim 4-9$ (blue rest-UV, steep red rest-optical) often showing broad Balmer lines (FWHM $> 2000$ km/s), debated between dust-reddened early AGN with overmassive black holes ($M_{\rm BH}/M_\ast \sim 1\%-10\%$) and ultra-compact dusty starbursts.
 
 ![obscos_lec3_p40.png](../../assets/images/obscos_lec3_p40.png)
 *Pre-JWST HST + Spitzer detection of a $z = 6.7$ galaxy illustrating the necessity of infrared sensitivity for rest-frame optical measurements at high $z$ (Perez-Gonzalez slides, Lecture 3, slide 40).*

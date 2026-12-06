@@ -60,7 +60,7 @@ root = newton(f, x0)                       # secant method
 
 ### relaxation wins when
 - the problem comes from a fixed-point reformulation $x = g(x)$ that is naturally smooth
-- the convergence rate $\lvert g'(x^*)\rvert$ happens to be small
+- the convergence rate $\lvert g'(x^\ast)\rvert$ happens to be small
 
 ## the multi-dimensional case
 
@@ -86,9 +86,9 @@ root = newton(f, x0)                       # secant method
 
 after any root finder converges:
 
-1. **plug in**: compute $f(x^*)$. should be near zero
-2. **plot**: $f$ in the neighborhood of $x^*$ with the converged root marked
-3. **think**: does the value of $x^*$ make physical sense?
+1. **plug in**: compute $f(x^\ast)$. should be near zero
+2. **plot**: $f$ in the neighborhood of $x^\ast$ with the converged root marked
+3. **think**: does the value of $x^\ast$ make physical sense?
 
 skipping this step is the cause of more wrong-answer bugs than any algorithm choice.
 

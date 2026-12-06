@@ -79,7 +79,7 @@ likely oral questions:
 - [[Large-scale structure of the present-day universe]]
 - [[Higher-order correlation functions]]
 - [[Counts-in-cells statistics]]
-- [[Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations]]
+- Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations
 - [[Observational_Cosmology_MOC]]
 
 ## sources

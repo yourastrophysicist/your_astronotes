@@ -160,7 +160,7 @@ When illustrating the Petrosian radius on the blackboard.
 
 ### Key Blackboard Features
 - **Top Panel** - Vertical axis $\eta(r)$ from $0$ to $1.0$; horizontal axis radius $r$. Show monotonic decline starting at $(0, 1.0)$, crossing the horizontal dashed line $\eta = 0.20$ at $r_P \approx 3.62 h$ for an exponential disk.
-- **Bottom Panel** - Curve of growth $F(<r)/L_{\rm tot}$ showing asymptotic saturation. Mark $F(<r_P) \approx 88\%$ and $F(<2 r_P) \approx 99.4\%$ for spirals; mark $F(<2 r_P) \approx 82\%$ for ellipticals.
+- **Bottom Panel** - Curve of growth $F(< r)/L_{\rm tot}$ showing asymptotic saturation. Mark $F(< r_P) \approx 88\%$ and $F(<2 r_P) \approx 99.4\%$ for spirals; mark $F(<2 r_P) \approx 82\%$ for ellipticals.
 - **Cosmological Proof** - Write the cancellation $\eta(r, z) = \frac{\mathcal{D}(z) I_0}{\mathcal{D}(z) \langle I_0 \rangle} = \eta_0(r)$ clearly on the side.
 
 ---

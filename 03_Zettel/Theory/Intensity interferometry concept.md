@@ -8,7 +8,7 @@ a different beast from amplitude interferometry. correlate the *intensity fluctu
 
 ## the basic idea
 
-amplitude interferometry: combine $E_1, E_2$ at a beam combiner, observe interference. the visibility is $\langle E_1^* E_2 \rangle$, sensitive to the wave's **phase relationship** between the two telescopes.
+amplitude interferometry: combine $E_1, E_2$ at a beam combiner, observe interference. the visibility is $\langle E_1^\ast E_2 \rangle$, sensitive to the wave's **phase relationship** between the two telescopes.
 
 intensity interferometry: separately detect $I_1 = \lvert E_1\rvert^2$ and $I_2 = \lvert E_2\rvert^2$ at each telescope, *electronically* correlate the intensity fluctuations:
 

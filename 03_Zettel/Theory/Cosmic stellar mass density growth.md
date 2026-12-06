@@ -16,9 +16,9 @@ units of $M_\odot\, \text{Mpc}^{-3}$. it is the first moment of the stellar mass
 
 ## perez-gonzalez 2008a result
 
-P-G et al. 2008a measured $\rho_*(z)$ from $z = 0$ to $z \sim 4$ using SED-fit stellar masses in the GOODS, ECDF-S, and other deep fields. his fig. 14 shows:
+P-G et al. 2008a measured $\rho_\ast(z)$ from $z = 0$ to $z \sim 4$ using SED-fit stellar masses in the GOODS, ECDF-S, and other deep fields. his fig. 14 shows:
 
-- $\rho_*(z)/\rho_*(z=0)$ rises from $\sim 0.03$ at $z = 4$ to $1$ at $z = 0$
+- $\rho_\ast(z)/\rho_\ast(z=0)$ rises from $\sim 0.03$ at $z = 4$ to $1$ at $z = 0$
 - half of all stellar mass today was formed by $z \sim 1$ ($\sim 8$ Gyr ago)
 - 90% of stellar mass was formed by $z \sim 0.5$
 
@@ -38,11 +38,11 @@ historically, integrating the Madau-Dickinson SFR overshot the measured stellar 
 
 ## the IMF dependence
 
-both $\rho_*$ (via $M_*/L$) and $\rho_{SFR}$ (via SFR/$L_{UV}$ or SFR/$L_{IR}$) are IMF-dependent. switching from Chabrier to Salpeter shifts both by $\sim 0.24$ dex in the *same* direction, so the *ratio* is more robust than either number.
+both $\rho_\ast$ (via $M_\ast/L$) and $\rho_{SFR}$ (via SFR/$L_{UV}$ or SFR/$L_{IR}$) are IMF-dependent. switching from Chabrier to Salpeter shifts both by $\sim 0.24$ dex in the *same* direction, so the *ratio* is more robust than either number.
 
 ## what i remember
 
-- $\rho_*(z=0) \approx 5 \times 10^8\, M_\odot\, \text{Mpc}^{-3}$ (a factor $\sim 10\%$ of the cosmic baryon density in stars today)
+- $\rho_\ast(z=0) \approx 5 \times 10^8\, M_\odot\, \text{Mpc}^{-3}$ (a factor $\sim 10\%$ of the cosmic baryon density in stars today)
 - the stellar mass density buildup tracks the integrated cosmic SFR within $\sim 30\%$
 - 50% of today's stellar mass was already in place by $z = 1$
 
@@ -61,7 +61,7 @@ both $\rho_*$ (via $M_*/L$) and $\rho_{SFR}$ (via SFR/$L_{UV}$ or SFR/$L_{IR}$) 
 
 - Pérez-González et al. 2008a, ApJ 675, 234
 - Madau & Dickinson 2014, ARAA 52, 415
-- Davidzon et al. 2017 (COSMOS SMF and $\rho_*$ to $z \sim 5$)
+- Davidzon et al. 2017 (COSMOS SMF and $\rho_\ast$ to $z \sim 5$)
 
 
 

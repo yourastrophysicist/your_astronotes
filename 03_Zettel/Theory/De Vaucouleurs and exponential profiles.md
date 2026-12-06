@@ -94,7 +94,7 @@ The mean surface brightness inside the effective radius $R_e$ is.
 
 $$\langle I \rangle_{<R_e} \equiv \frac{L_{\rm tot} / 2}{\pi R_e^2} = \frac{7.215 \, \pi R_e^2 I_e / 2}{\pi R_e^2} = 3.6075 \, I_e$$
 
-Converting to astronomical magnitudes ($\langle \mu \rangle_e = -2.5 \log_{10} \langle I \rangle_{<R_e}$).
+Converting to astronomical magnitudes ($\langle \mu \rangle_e = -2.5 \log_{10} \langle I \rangle_{< R_e}$).
 
 $$\boxed{\langle \mu \rangle_e = \mu_e - 2.5 \log_{10}(3.6075) = \mu_e - 1.393 \, \mathrm{mag}}$$
 
@@ -138,7 +138,7 @@ Integrating by parts ($u = R'$, $dv = e^{-R'/h} dR'$).
 
 $$L(<R) = 2\pi I_0 \left( \left[ -h R' e^{-R'/h} \right]_0^R + h \int_0^R e^{-R'/h} \, dR' \right) = 2\pi I_0 h^2 \left[ 1 - \left(1 + \frac{R}{h}\right) e^{-R/h} \right]$$
 
-Setting $L(<R_e) = 0.5 L_{\rm tot} = \pi I_0 h^2$.
+Setting $L(< R_e) = 0.5 L_{\rm tot} = \pi I_0 h^2$.
 
 $$2\pi I_0 h^2 \left[ 1 - \left(1 + \frac{R_e}{h}\right) e^{-R_e/h} \right] = \pi I_0 h^2$$
 

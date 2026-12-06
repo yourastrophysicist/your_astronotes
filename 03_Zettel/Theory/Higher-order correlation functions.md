@@ -77,7 +77,7 @@ likely oral questions:
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
 - [[Counts-in-cells statistics]]
 - [[Topology of large-scale structure and the genus statistic]]
-- [[Primordial non-Gaussianity and bispectrum shapes]]
+- Primordial non-Gaussianity and bispectrum shapes
 - [[Bispectrum and triple correlation]]
 - [[Observational_Cosmology_MOC]]
 

@@ -65,7 +65,7 @@ the total energy absorbed by dust at UV, optical, and near-IR wavelengths is set
 ### impact on inferred galaxy parameters
 
 - **star formation rates (SFR)**: uncorrected UV star formation rates in dusty galaxies underestimate the true rate by factors of $10\text{--}100$.
-- **stellar mass ($M_*$)**: adopting an overly steep attenuation curve overcorrects optical starlight, artificially inflating the inferred stellar mass by $0.1\text{--}0.3$ dex.
+- **stellar mass ($M_\ast$)**: adopting an overly steep attenuation curve overcorrects optical starlight, artificially inflating the inferred stellar mass by $0.1\text{--}0.3$ dex.
 - **age-dust degeneracy**: reddening by dust closely mimics the spectral reddening caused by older stellar ages, requiring UV slopes ($\beta$), Balmer breaks, and thermal IR constraints to decouple.
 
 ---

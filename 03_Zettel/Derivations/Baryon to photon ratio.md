@@ -59,11 +59,11 @@ often written $\eta_{10} \equiv 10^{10}\eta \approx 6.1$, and $\eta_{10} = 273.3
 ## why $\eta$ is constant in time
 
 - **baryons.** baryon number is conserved at all temperatures relevant here, so $n_b\,a^3 = $ const exactly.
-- **photons.** photon number is not conserved by any law. but in equilibrium $n_\gamma \propto T^3$, and [[Entropy conservation cosmology]] gives $g_{*s}T^3a^3 = $ const. so $n_\gamma a^3 \propto 1/g_{*s}$, constant whenever $g_{*s}$ is constant. after decoupling, photons are simply conserved and $n_\gamma \propto a^{-3}$.
+- **photons.** photon number is not conserved by any law. but in equilibrium $n_\gamma \propto T^3$, and [[Entropy conservation cosmology]] gives $g_{\ast s}T^3a^3 = $ const. so $n_\gamma a^3 \propto 1/g_{\ast s}$, constant whenever $g_{\ast s}$ is constant. after decoupling, photons are simply conserved and $n_\gamma \propto a^{-3}$.
 
 $$\eta \propto \frac{n_ba^3}{n_\gamma a^3} \propto g_{*s}(T)$$
 
-so $\eta$ is constant after the last change of $g_{*s}$ that affects the photons, which is $e^\pm$ annihilation at $T \lesssim 0.05$ MeV. before that, $\eta$ was larger. across $e^\pm$ annihilation $n_\gamma a^3$ grows by $11/4$, so $\eta$ before was $11/4$ times the present value. nucleosynthesis at $T \approx 0.07$ MeV happens near the end of this change, and the quoted $\eta$ is the value after it.
+so $\eta$ is constant after the last change of $g_{\ast s}$ that affects the photons, which is $e^\pm$ annihilation at $T \lesssim 0.05$ MeV. before that, $\eta$ was larger. across $e^\pm$ annihilation $n_\gamma a^3$ grows by $11/4$, so $\eta$ before was $11/4$ times the present value. nucleosynthesis at $T \approx 0.07$ MeV happens near the end of this change, and the quoted $\eta$ is the value after it.
 
 the quantity that is constant at all times is the baryon number per unit entropy,
 
@@ -106,7 +106,7 @@ about one extra quark per billion pairs. generating it from symmetric initial co
 ## questions I should be ready for
 
 - *why $\Omega_bh^2$ and not $\Omega_b$?* $n_b \propto \rho_b \propto \Omega_bH_0^2$. the physical density is what enters.
-- *is $n_\gamma$ conserved?* not by a conservation law, but $n_\gamma a^3$ is constant whenever $g_{*s}$ is, and exactly constant after decoupling.
+- *is $n_\gamma$ conserved?* not by a conservation law, but $n_\gamma a^3$ is constant whenever $g_{\ast s}$ is, and exactly constant after decoupling.
 - *was $\eta$ the same during BBN?* nearly. it reaches its final value at the end of $e^\pm$ annihilation.
 - *which light element measures $\eta$ best?* deuterium.
 - *what does $\eta$ tell me about entropy?* the entropy per baryon is $7.04/\eta \sim 10^{10}$.

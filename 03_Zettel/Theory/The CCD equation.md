@@ -9,7 +9,7 @@ the master equation that tells me whether my observation is going to detect anyt
 $$\boxed{\, \mathrm{SNR} = \frac{N_*}{\sqrt{\,N_* + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)\,}} \,}$$
 
 with:
-- $N_* = R_*\, t$: source counts (e$^-$) integrated over the aperture.
+- $N_\ast = R_\ast\, t$: source counts (e$^-$) integrated over the aperture.
 - $n_{\rm pix}$: number of pixels in the aperture.
 - $N_{\rm sky} = R_{\rm sky}\, t$: sky counts per pixel.
 - $N_d = D\, t$: dark current per pixel.
@@ -17,7 +17,7 @@ with:
 
 in Cassata's 2026 notation (`Npix`, `s`, `Sky`, `Dark`, `RON`, `SPN`), including residual **spatial pattern noise (SPN)** and writing $N_{\rm pix} \approx \pi (r_{\rm ap}/\text{scale})^2$:
 $$\boxed{\, \mathrm{SNR} = \frac{s\,t}{\sqrt{\,N_{\rm pix}\,\mathrm{RON}^2 + N_{\rm pix}\,\mathrm{Dark}\,t + s\,t + N_{\rm pix}\,S_{\rm sky}\,t + \bigl[\mathrm{SPN}\cdot(N_{\rm pix}\,S_{\rm sky} + s)\,t\bigr]^2\,}} \,}$$
-where $S_{\rm sky} = 10^{-0.4(\mu_{\rm sky} - \mathrm{ZP})}\cdot\text{scale}^2$ and $s = 10^{-0.4(m_* - \mathrm{ZP})}$ (in $\text{e}^-/\text{s}$, assuming $g = 1\text{ e}^-/\text{ADU}$ if rates are quoted in ADU). for $N_{\rm exp}$ independent exposures of total time $t$, replace $N_{\rm pix}\mathrm{RON}^2$ by $N_{\rm exp} N_{\rm pix}\mathrm{RON}^2$.
+where $S_{\rm sky} = 10^{-0.4(\mu_{\rm sky} - \mathrm{ZP})}\cdot\text{scale}^2$ and $s = 10^{-0.4(m_\ast - \mathrm{ZP})}$ (in $\text{e}^-/\text{s}$, assuming $g = 1\text{ e}^-/\text{ADU}$ if rates are quoted in ADU). for $N_{\rm exp}$ independent exposures of total time $t$, replace $N_{\rm pix}\mathrm{RON}^2$ by $N_{\rm exp} N_{\rm pix}\mathrm{RON}^2$.
 
 Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 20 to 30). Worked problems: [[2026_Detectors_SNR_problems]] (Problems 1 to 5), [[2026_Magnitude_flux_problems]] (Question 5).
 
@@ -59,9 +59,9 @@ at large $t$, SPN grows linearly with $t$ just like the signal, so $t$ cancels a
 
 ## a worked numerical example
 
-target: galaxy with $R_* = 5$ e$^-$/s, $R_{\rm sky} = 10$ e$^-$/s/pix, $D = 0.01$ e$^-$/s/pix, $\sigma_{\rm RN} = 5$ e$^-$/pix, aperture $n_{\rm pix} = 20$, exposure $t = 600$ s.
+target: galaxy with $R_\ast = 5$ e$^-$/s, $R_{\rm sky} = 10$ e$^-$/s/pix, $D = 0.01$ e$^-$/s/pix, $\sigma_{\rm RN} = 5$ e$^-$/pix, aperture $n_{\rm pix} = 20$, exposure $t = 600$ s.
 
-- $N_* = 3000$
+- $N_\ast = 3000$
 - $N_{\rm sky} = 6000$
 - $N_d = 6$
 - $\sigma_{\rm RN}^2 = 25$
@@ -73,7 +73,7 @@ interpretation: sky-limited (sky $\gg$ source, $20 \times 6000 \gg 3000$). doubl
 ## the master decision tree
 
 ask three questions:
-1. is $N_* \gg n_{\rm pix} N_{\rm sky}$? if yes, **source-limited**, take whatever exposure works.
+1. is $N_\ast \gg n_{\rm pix} N_{\rm sky}$? if yes, **source-limited**, take whatever exposure works.
 2. is $N_{\rm sky} \gg \sigma_{\rm RN}^2/t$? if yes, **sky-limited**, prefer many medium exposures (cosmic-ray rejection) at moderate read noise penalty.
 3. otherwise **read-noise-limited**, prefer few long exposures.
 

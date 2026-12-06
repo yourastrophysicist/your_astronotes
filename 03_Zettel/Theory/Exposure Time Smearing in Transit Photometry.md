@@ -21,13 +21,13 @@ Typically, $N_{\text{sub}} = 5?7$ sub-samples completely eliminates exposure sme
 
 ## Related Notes
 - [[Transit Modeling with batman]]
-- [[Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling]]
+- Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling
 
 
 
 ## Linked References
 
 - [[Transit Modeling with batman]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

@@ -44,8 +44,8 @@ $$\hat{R} = \sqrt{\frac{\widehat{\text{Var}}(\theta\midD)}{W}} = \sqrt{\frac{N-1
 - A standard convergence threshold in modern cosmological analysis is $\hat{R} < 1.01$ (or at minimum $\hat{R} < 1.05$) across all monitored cosmological and nuisance parameters.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]]
+- Astro-Statistics_and_Cosmology_MOC
+- 05 Monte Carlo Metropolis Hastings and MCMC Convergence Diagnostics
 - [[Metropolis-Hastings algorithm and detailed balance]]
 - [[Gibbs sampling and conditional state transitions]]
 
@@ -55,6 +55,6 @@ $$\hat{R} = \sqrt{\frac{\widehat{\text{Var}}(\theta\midD)}{W}} = \sqrt{\frac{N-1
 
 - [[Gibbs sampling and conditional state transitions]]
 - [[Metropolis-Hastings algorithm and detailed balance]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

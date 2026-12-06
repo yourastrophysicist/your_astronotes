@@ -72,9 +72,9 @@ zi = griddata((x, y), z, (xi, yi), method='cubic')        # 'nearest', 'linear',
 
 ### radial basis function (RBF)
 
-express $f$ as a weighted sum of radial functions $\phi(\\lvert r - r_i\\rvert)$ centered at each data point:
+express $f$ as a weighted sum of radial functions $\phi(\lvert r - r_i\rvert)$ centered at each data point:
 
-$$f(x, y) = \sum_i w_i \phi(\\lvert (x, y) - (x_i, y_i)\\rvert)$$
+$$f(x, y) = \sum_i w_i \phi(\lvert (x, y) - (x_i, y_i)\rvert)$$
 
 solve a linear system for the weights $w_i$ such that $f(x_j, y_j) = f_j$ for all $j$. choices of $\phi$: Gaussian, multiquadric, thin-plate spline.
 
@@ -107,7 +107,7 @@ statistical interpolation that also gives uncertainty estimates. used in geostat
 
 - **CMB maps in pixel space**: HEALPix is the specialized framework, but for small patches `RegularGridInterpolator` works
 - **opacity tables** $\kappa(\rho, T)$ for stellar interior codes: bicubic spline on the $(\log T, \log \rho)$ grid
-- **photometric magnitudes from a stellar SED grid**: $(M_*, age)$ grid → magnitudes
+- **photometric magnitudes from a stellar SED grid**: $(M_\ast, age)$ grid → magnitudes
 - **gravitational potential on a Cartesian grid** in cosmological simulations: bilinear or higher-order interpolation to particle positions
 - **scattered observations** of a spatial field (e.g. dust extinction map from sparse sightlines)
 

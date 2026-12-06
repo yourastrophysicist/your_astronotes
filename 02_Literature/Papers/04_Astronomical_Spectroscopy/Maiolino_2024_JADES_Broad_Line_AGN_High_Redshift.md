@@ -11,7 +11,7 @@ title: "Maiolino et al. (2024) — JADES: The Diverse Population of Infant Black
 - **Sub-field**: astro-ph.GA / astro-ph.SR
 - **Key Observatory / Code**: JWST/NIRSpec, JADES (JWST Advanced Deep Extragalactic Survey)
 
-**Provenance note**: the original enrichment brief described this paper generically as "JWST NIRSpec spectroscopy of early galaxies and low-metallicity broad-line AGN at z > 10"; the verified title/topic is the JADES infant-black-hole census across $4<z<11$, including the GN-z11 broad-line AGN and twelve additional broad-H$\alpha$ systems.
+**Provenance note**: the original enrichment brief described this paper generically as "JWST NIRSpec spectroscopy of early galaxies and low-metallicity broad-line AGN at z > 10"; the verified title/topic is the JADES infant-black-hole census across $4< z<11$, including the GN-z11 broad-line AGN and twelve additional broad-H$\alpha$ systems.
 
 ---
 

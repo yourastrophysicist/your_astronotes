@@ -87,7 +87,7 @@ introduced by **Lohmann, Weigelt, and Wirnitzer** (1983), the "Erlangen group" i
 
 ## not to be confused with the LSS bispectrum
 
-in cosmology the same triple product of Fourier modes is applied to the density field: the bispectrum is the Fourier transform of the reduced 3-point correlation function, "useful for looking for non-Gaussian fluctuation signatures" (Observational Cosmology notes, Section 1, p. 1.33). there the point is non-Gaussianity of the field, not phase recovery through the atmosphere. see [[Higher-order correlation functions]] and [[Primordial non-Gaussianity and bispectrum shapes]].
+in cosmology the same triple product of Fourier modes is applied to the density field: the bispectrum is the Fourier transform of the reduced 3-point correlation function, "useful for looking for non-Gaussian fluctuation signatures" (Observational Cosmology notes, Section 1, p. 1.33). there the point is non-Gaussianity of the field, not phase recovery through the atmosphere. see [[Higher-order correlation functions]] and Primordial non-Gaussianity and bispectrum shapes.
 
 ## see also
 

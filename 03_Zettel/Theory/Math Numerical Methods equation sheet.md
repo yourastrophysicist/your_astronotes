@@ -24,7 +24,7 @@ a fast-lookup reference for everything I might need on the exam. organized by pr
 
 ## eigenvalues
 
-- **power iteration**: $\mathbf{v}_{k+1} = A\mathbf{v}_k / \\lvert A\mathbf{v}_k\\rvert$, finds dominant eigenvalue
+- **power iteration**: $\mathbf{v}_{k+1} = A\mathbf{v}_k / \lvert A\mathbf{v}_k\rvert$, finds dominant eigenvalue
 - **QR algorithm**: $A_k = Q_k R_k$, $A_{k+1} = R_k Q_k$, converges to diagonal
 - **scipy**: `np.linalg.eigh(A)` for symmetric, `np.linalg.eig(A)` general
 
@@ -72,7 +72,7 @@ a fast-lookup reference for everything I might need on the exam. organized by pr
 
 $$\mathbf{a}_i = -G \sum_{j \neq i} m_j \frac{\mathbf{r}_i - \mathbf{r}_j}{(\lvert \mathbf{r}_i - \mathbf{r}_j\rvert^2 + \epsilon^2)^{3/2}}$$
 
-energy: $E = \tfrac12 \sum m_i v_i^2 - G \sum_{i<j} m_i m_j/\lvert \mathbf{r}_i - \mathbf{r}_j\rvert$
+energy: $E = \tfrac12 \sum m_i v_i^2 - G \sum_{i< j} m_i m_j/\lvert \mathbf{r}_i - \mathbf{r}_j\rvert$
 
 ## interpolation
 

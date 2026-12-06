@@ -127,7 +127,7 @@ $$\boxed{\,\nabla_\mu V_\nu + \nabla_\nu V_\mu = 0\,}$$
 
 ### finding Killing vectors by inspection
 
-if the metric components don't depend on a coordinate $x^{\alpha_*}$, then $\partial_{\alpha_*}$ is a Killing vector. this is the fastest way to spot them.
+if the metric components don't depend on a coordinate $x^{\alpha_\ast}$, then $\partial_{\alpha_\ast}$ is a Killing vector. this is the fastest way to spot them.
 
 example, **Schwarzschild metric**:
 

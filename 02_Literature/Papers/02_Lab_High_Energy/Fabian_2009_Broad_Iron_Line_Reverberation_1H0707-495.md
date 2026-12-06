@@ -46,7 +46,7 @@ where the geometric factor $(1+\cos i)$ accounts for the extra path length light
 ## Critical Findings & Scientific Impact
 1. First measurement of an X-ray reverberation lag consistent with light-travel time across a few gravitational radii, providing timing-domain confirmation independent of the spectral-fitting-only evidence for compact, relativistic disk reflection.
 2. Directly supports a picture of 1H0707-495 harboring a rapidly spinning black hole with an X-ray corona confined to a very compact region above the inner disk.
-3. Open follow-up (Zoghbi et al. 2010, [[Understanding Reverberation Lags in 1H0707-495]] arXiv:1010.3744) refined the lag-frequency spectrum and addressed alternative absorption-dominated interpretations of the soft excess, strengthening the reflection scenario.
+3. Open follow-up (Zoghbi et al. 2010, Understanding Reverberation Lags in 1H0707-495 arXiv:1010.3744) refined the lag-frequency spectrum and addressed alternative absorption-dominated interpretations of the soft excess, strengthening the reflection scenario.
 
 ---
 

@@ -52,11 +52,11 @@ massive ellipticals have enhanced [α/Fe] (Thomas 2005): they formed their stars
 
 **open box with inflow** (Larson 1972): dilutes gas, lowers $Z$. solves G-dwarf problem
 
-**leaky box / outflow**: winds remove metals preferentially (supernova-driven). relevant for dwarfs. explains the mass-metallicity relation: lower $M_*$ → stronger relative outflow → lower $Z$
+**leaky box / outflow**: winds remove metals preferentially (supernova-driven). relevant for dwarfs. explains the mass-metallicity relation: lower $M_\ast$ → stronger relative outflow → lower $Z$
 
 ## the mass-metallicity relation
 
-Tremonti 2004 (SDSS): gas-phase O/H rises with $M_*$ over $\sim 2$ dex in mass, flattens near $\log M_* / M_\odot \sim 10.5$.
+Tremonti 2004 (SDSS): gas-phase O/H rises with $M_\ast$ over $\sim 2$ dex in mass, flattens near $\log M_\ast / M_\odot \sim 10.5$.
 
 $$12 + \log(\text{O/H}) \simeq 8.5 + 0.5\,\log(M_*/10^{10}\,M_\odot)$$
 

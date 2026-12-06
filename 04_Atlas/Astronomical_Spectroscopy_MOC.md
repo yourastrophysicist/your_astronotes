@@ -229,18 +229,10 @@ Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abunda
 - [[Lab_High-Energy_MOC]] - X-ray spectroscopy (CCD energy resolution, XRS, microcalorimeters) is a different waveband but the same concept.
 - [[General_Relativity_MOC]] - only intersects via gravitational redshift (a small but real spectroscopic effect in white dwarfs and near black holes).
 
-## the exam-answer drafts I have
-
-- [[Figure by figure]] - every figure of Ciroi's notes, axes, shape, step-by-step physics, numbers, traps, and the zettels for each one (24 Nov 2026)
-- [[Block by block]] - the course as a sequence of exam answers
-- [[The full story]] and [[The complete companion]] - the narrative versions
-- [[Master Derivations and Mathematical Rigor]] - the derivations
-
 ## see also
 
 - Moc - vault root MOC
 - [[Spectroscopy_course_intro]]
-- [[Figure by figure]] - exam guide to every figure of the notes
 - [[Bremsstrahlung]]
 - [[Synchroton]]
 - [[Saha equation and recombination]] - the cosmological-recombination version
@@ -255,8 +247,6 @@ Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abunda
 Every figure in `07_Images/Astronomical_Spectroscopy/`, embedded as a thumbnail, with the zettels that use it. Ciroi's material is `intro_spec.pdf` (37 slides) and `notes_28Jul2021.pdf` (119 pages) in `02_Literature/Lectures/Spectroscopy/`.
 
 ### Ciroi's notes, figures cropped with their captions
-
-> Each of these 53 figures is explained step by step in [[Figure by figure]], with its zettels.
 
 | Figure | What it shows | Source | Used in |
 |---|---|---|---|

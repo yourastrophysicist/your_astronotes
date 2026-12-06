@@ -49,8 +49,8 @@ interactive development on remote HPC nodes requires forwarding graphical and we
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[13_CloudVeneto_HPC_Infrastructure_and_OpenStack_Deployment]]
+- Computational Astrophysics
+- 13 CloudVeneto HPC Infrastructure and OpenStack Deployment
 - [[Linux containers and Docker architecture in astrophysics]]
 - [[Parallel computing architectures and Amdahl scaling laws]]
 
@@ -61,6 +61,6 @@ interactive development on remote HPC nodes requires forwarding graphical and we
 - [[Linux containers and Docker architecture in astrophysics]]
 - [[MPI distributed memory programming with mpi4py]]
 - [[Parallel computing architectures and Amdahl scaling laws]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

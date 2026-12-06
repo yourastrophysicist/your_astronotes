@@ -22,8 +22,8 @@ Before transit modeling, cadences with non-zero quality bits indicating momentum
 $$\text{clean\_mask} = (\text{QUALITY} \,\&\, \text{critical\_bits}) == 0$$
 
 ## Related Notes
-- [[Malavolta 09 - TESS Light Curve Processing and Systematic Correction]]
-- [[Malavolta 10 - Light Curve Filtering and Detrending Techniques]]
+- Malavolta 09 - TESS Light Curve Processing and Systematic Correction
+- Malavolta 10 - Light Curve Filtering and Detrending Techniques
 
 
 
@@ -31,6 +31,6 @@ $$\text{clean\_mask} = (\text{QUALITY} \,\&\, \text{critical\_bits}) == 0$$
 
 - [[Laboratory Exercise - TESS Target Pixel Extraction and Filtering]]
 - [[TESS Target Pixel Files and Custom Aperture Masks]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

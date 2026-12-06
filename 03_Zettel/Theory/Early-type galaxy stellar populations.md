@@ -15,8 +15,8 @@ In the classical monolithic collapse model (Eggen, Lynden-Bell & Sandage 1962, L
 
 ### The Modern Two-Phase Assembly Paradigm (Oser et al. 2010)
 High-redshift observations with HST and JWST, coupled with high-resolution cosmological hydrodynamical simulations (IllustrisTNG, EAGLE), reveal that massive ellipticals formed via two distinct physical phases
-1. Phase 1 - Early In-Situ Starburst ($z \ge 2 - 5$) - A compact, massive progenitor ("red nugget", with stellar mass $M_* \sim 10^{11} M_\odot$ and effective radius $R_e \sim 1$ kpc) formed through rapid, dissipative gas accretion and intense starburst activity. Star formation was abruptly terminated by quasar-mode AGN feedback, creating a dense, old, highly $\alpha$-enhanced stellar core.
-2. Phase 2 - Late Minor Merger Accretion ($z < 2$) - The galaxy grew predominantly in physical size (with $R_e \propto M_*^2$) by accreting stars from satellite dwarf galaxies via collisionless, dissipationless (dry) minor mergers. These accreted stars are deposited primarily into the outer stellar halo ($r > 1 - 2 R_e$), establishing the observed negative metallicity gradients and extended envelopes without triggering new star formation.
+1. Phase 1 - Early In-Situ Starburst ($z \ge 2 - 5$) - A compact, massive progenitor ("red nugget", with stellar mass $M_\ast \sim 10^{11} M_\odot$ and effective radius $R_e \sim 1$ kpc) formed through rapid, dissipative gas accretion and intense starburst activity. Star formation was abruptly terminated by quasar-mode AGN feedback, creating a dense, old, highly $\alpha$-enhanced stellar core.
+2. Phase 2 - Late Minor Merger Accretion ($z < 2$) - The galaxy grew predominantly in physical size (with $R_e \propto M_\ast^2$) by accreting stars from satellite dwarf galaxies via collisionless, dissipationless (dry) minor mergers. These accreted stars are deposited primarily into the outer stellar halo ($r > 1 - 2 R_e$), establishing the observed negative metallicity gradients and extended envelopes without triggering new star formation.
 
 ---
 
@@ -98,7 +98,7 @@ For decades, the stellar initial mass function was assumed to be universal, matc
 
 ### Dynamical Evidence (ATLAS3D)
 By combining 2D stellar kinematics from SAURON/ATLAS3D with Jeans Anisotropic Multi-Gaussian Expansion (JAM) models, Cappellari et al. (2012, 2013) measured the dynamical mass-to-light ratio $(M/L)_{\rm dyn}$ in the central regions ($r \le R_e$).
-Subtracting the contribution of dark matter halos (constrained via weak lensing and X-ray gas), the resulting stellar mass-to-light ratio $(M/L)_*$ systematically exceeds the prediction of a standard Kroupa IMF for galaxies with $\sigma > 200$ km/s, matching or exceeding a Salpeter IMF ($(M/L)_* / (M/L)_{\rm Kroupa} \approx 1.5 - 2.0$).
+Subtracting the contribution of dark matter halos (constrained via weak lensing and X-ray gas), the resulting stellar mass-to-light ratio $(M/L)_\ast$ systematically exceeds the prediction of a standard Kroupa IMF for galaxies with $\sigma > 200$ km/s, matching or exceeding a Salpeter IMF ($(M/L)_\ast / (M/L)_{\rm Kroupa} \approx 1.5 - 2.0$).
 
 ### Spectroscopic Confirmation via Dwarf-Sensitive Spectral Features
 High-signal-to-noise optical and near-infrared spectroscopy (Conroy & van Dokkum 2012) confirmed that this excess mass is driven by a genuine excess of low-mass red dwarf stars ($M < 0.3 M_\odot$)

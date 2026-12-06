@@ -74,6 +74,6 @@ bjd_tdb = (t_utc.tdb + ltt).jd
 
 ## Linked References
 
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

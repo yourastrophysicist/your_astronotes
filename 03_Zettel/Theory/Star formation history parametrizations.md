@@ -46,7 +46,7 @@ typical outputs of a code like BAGPIPES, Prospector, CIGALE, MAGPHYS, Rainbow (P
 - $\tau$ or its equivalent
 - $Z$, $A_V$, redshift, stellar mass
 
-typical uncertainties on $M_*$ are $\sim 0.1$ to $0.2$ dex, on SFR $\sim 0.3$ dex, on SFH shape much worse.
+typical uncertainties on $M_\ast$ are $\sim 0.1$ to $0.2$ dex, on SFR $\sim 0.3$ dex, on SFH shape much worse.
 
 ## where it goes wrong
 

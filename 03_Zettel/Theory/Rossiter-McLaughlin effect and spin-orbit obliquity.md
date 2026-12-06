@@ -36,8 +36,8 @@ Winn et al. (2010) discovered that hot Jupiters around hot stars ($T_{\text{eff}
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[15_Planetary_Transits_Geometry_and_Rossiter_McLaughlin]]
+- Exoplanetary Astrophysics
+- 15 Planetary Transits Geometry and Rossiter McLaughlin
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
 - [[Mandel-Agol analytical transit light curve model]]
 
@@ -46,6 +46,6 @@ Winn et al. (2010) discovered that hot Jupiters around hot stars ($T_{\text{eff}
 ## Linked References
 
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

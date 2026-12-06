@@ -297,7 +297,7 @@ every interferometry exam question maps to one of these boxes. recognising the b
 | **uniform disk visibility** | "estimate the diameter of star X from..." | $V(B) = 2 J_1(\pi\theta B/\lambda)/(\pi\theta B/\lambda)$ | 11 |
 | **(u, v) coverage** | "design an array to image..." | $\mathbf{u} = \mathbf{B}/\lambda$, Earth-rotation tracks | 3 |
 | **radio sensitivity** | "how long do I need to observe with ALMA/VLA..." | $\sigma_S \simeq {\rm SEFD}/\sqrt{N(N-1)\Delta\nu t}$ | 8 |
-| **receiver / correlator chain** | "how does the signal become a visibility?" | $R_{ij}(\tau)=\langle V_i(t)V_j^*(t+\tau)\rangle$ | 8 |
+| **receiver / correlator chain** | "how does the signal become a visibility?" | $R_{ij}(\tau)=\langle V_i(t)V_j^\ast(t+\tau)\rangle$ | 8 |
 | **atmospheric coherence** | "what is the seeing-limited resolution?" | $\theta = \lambda/r_0$ | 4 |
 | **CLEAN / dirty image** | "describe the imaging procedure for..." | iterative beam subtraction | 9 |
 | **polarization / emission physics** | "what does the interferometer actually measure physically?" | Stokes parameters, Faraday rotation, emission mechanism | 9, 11 |
@@ -349,140 +349,140 @@ Every single instrument layout, fringe diagram, UV coverage simulation, and obse
 
 | Image Asset | Diagnostic Category & Physics | Primary Zettel Note |
 |---|---|---|
-| `![AGN_and_supermassive_black_holes.jpg](../assets/images/AGN_and_supermassive_black_holes.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Adaptive_optics.gif](../assets/images/Adaptive_optics.gif)` | Adaptive optics wavefront sensor, deformable mirror, and Strehl ratio enhancement | [[Adaptive optics overview]] |
-| `![Amplitude-division_interferometers.png](../assets/images/Amplitude-division_interferometers.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Aperture_masking.jpg](../assets/images/Aperture_masking.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Apodization.png](../assets/images/Apodization.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Atmospheric_turbulence_overview.jpg](../assets/images/Atmospheric_turbulence_overview.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Bandpass_calibration.jpg](../assets/images/Bandpass_calibration.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Beam_combiners.jpg](../assets/images/Beam_combiners.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Beam_splitter_physics.png](../assets/images/Beam_splitter_physics.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Binary_star_orbits.jpg](../assets/images/Binary_star_orbits.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Bispectrum_and_triple_correlation.jpg](../assets/images/Bispectrum_and_triple_correlation.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Bracewell_nuller.svg](../assets/images/Bracewell_nuller.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![CHARA_array.jpg](../assets/images/CHARA_array.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![COAST_Cambridge_Optical_Aperture_Synthesis_Telescope.jpg](../assets/images/COAST_Cambridge_Optical_Aperture_Synthesis_Telescope.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Closure_amplitude.jpg](../assets/images/Closure_amplitude.jpg)` | Closure phase and closure amplitude eliminating station-based atmospheric phase errors | Closure phase |
-| `![Coherent_vs_incoherent_imaging.png](../assets/images/Coherent_vs_incoherent_imaging.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Components_of_a_modern_interferometer.jpg](../assets/images/Components_of_a_modern_interferometer.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Connected_element_interferometer.jpg](../assets/images/Connected_element_interferometer.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Coronagraphy.jpg](../assets/images/Coronagraphy.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Cosmological_masers.jpg](../assets/images/Cosmological_masers.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Crowding_limitation.jpg](../assets/images/Crowding_limitation.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Deconvolution_algorithms_compared.jpg](../assets/images/Deconvolution_algorithms_compared.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Deformable_mirrors_and_tip-tilt.jpg](../assets/images/Deformable_mirrors_and_tip-tilt.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Dust_shells_and_Wolf-Rayet_stars.jpg](../assets/images/Dust_shells_and_Wolf-Rayet_stars.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Earth_rotation_synthesis_in_radio.svg](../assets/images/Earth_rotation_synthesis_in_radio.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Exoplanet_imaging.jpg](../assets/images/Exoplanet_imaging.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Fabry-Perot_interferometer.png](../assets/images/Fabry-Perot_interferometer.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Flux_calibration.jpg](../assets/images/Flux_calibration.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Fresnel_biprism.PNG](../assets/images/Fresnel_biprism.PNG)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Fresnel_double_mirror.svg](../assets/images/Fresnel_double_mirror.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Fried_parameter__r_0_.jpg](../assets/images/Fried_parameter__r_0_.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Fringe_tracking.jpg](../assets/images/Fringe_tracking.jpg)` | Interference fringe visibility, contrast, and phase measurement | Visibility function and fringes |
-| `![Fringe_visibility_and_contrast.png](../assets/images/Fringe_visibility_and_contrast.png)` | Interference fringe visibility, contrast, and phase measurement | Visibility function and fringes |
-| `![Fringes_of_equal_inclination.svg](../assets/images/Fringes_of_equal_inclination.svg)` | Interference fringe visibility, contrast, and phase measurement | Visibility function and fringes |
-| `![Fringes_of_equal_thickness.jpg](../assets/images/Fringes_of_equal_thickness.jpg)` | Interference fringe visibility, contrast, and phase measurement | Visibility function and fringes |
-| `![Frozen_turbulence_and_Taylor_hypothesis.gif](../assets/images/Frozen_turbulence_and_Taylor_hypothesis.gif)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Future_ground-based_optical.jpg](../assets/images/Future_ground-based_optical.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Future_space-based.jpg](../assets/images/Future_space-based.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Galactic_Center_Sgr_A_and_S-stars.jpg](../assets/images/Galactic_Center_Sgr_A_and_S-stars.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Guide_stars_and_laser_guide_stars.jpg](../assets/images/Guide_stars_and_laser_guide_stars.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Hanbury_Brown_Twiss_effect.gif](../assets/images/Hanbury_Brown_Twiss_effect.gif)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Hypertelescope.jpg](../assets/images/Hypertelescope.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Imaging_artifacts.svg](../assets/images/Imaging_artifacts.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Intensity_interferometry_concept.svg](../assets/images/Intensity_interferometry_concept.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Interferometry_course_intro.jpg](../assets/images/Interferometry_course_intro.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Interferometry_equation_sheet.svg](../assets/images/Interferometry_equation_sheet.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Interferometry_exam_rules.PNG](../assets/images/Interferometry_exam_rules.PNG)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Isoplanatic_patch.svg](../assets/images/Isoplanatic_patch.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Keck_interferometer.jpg](../assets/images/Keck_interferometer.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Keck_interferometer.png](../assets/images/Keck_interferometer.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Kolmogorov_turbulence.png](../assets/images/Kolmogorov_turbulence.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Large_Binocular_Telescope_LBT.JPG](../assets/images/Large_Binocular_Telescope_LBT.JPG)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Light_waves_and_the_EM_spectrum.svg](../assets/images/Light_waves_and_the_EM_spectrum.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Lloyd_mirror.jpg](../assets/images/Lloyd_mirror.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Lunar_interferometry_concepts.jpg](../assets/images/Lunar_interferometry_concepts.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Mach-Zehnder_interferometer.jpg](../assets/images/Mach-Zehnder_interferometer.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Major_radio_interferometers.jpg](../assets/images/Major_radio_interferometers.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Maximum_entropy_method.svg](../assets/images/Maximum_entropy_method.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Michelson_laboratory_interferometer.svg](../assets/images/Michelson_laboratory_interferometer.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Michelson_stellar_interferometer.jpg](../assets/images/Michelson_stellar_interferometer.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Mosaicking.jpg](../assets/images/Mosaicking.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![NPOI_Navy_Prototype_Optical_Interferometer.jpg](../assets/images/NPOI_Navy_Prototype_Optical_Interferometer.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Narrabri_stellar_interferometer.jpg](../assets/images/Narrabri_stellar_interferometer.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Newton_s_rings.jpeg](../assets/images/Newton_s_rings.jpeg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Nulling_interferometry.jpg](../assets/images/Nulling_interferometry.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Optical_path_difference_OPD.svg](../assets/images/Optical_path_difference_OPD.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Optical_transfer_function.svg](../assets/images/Optical_transfer_function.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Optimal_array_geometry.jpg](../assets/images/Optimal_array_geometry.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Phase_closure.jpg](../assets/images/Phase_closure.jpg)` | Closure phase and closure amplitude eliminating station-based atmospheric phase errors | Closure phase |
-| `![Phase_referencing.svg](../assets/images/Phase_referencing.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Photon_noise_and_statistics.jpg](../assets/images/Photon_noise_and_statistics.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Point_spread_function.svg](../assets/images/Point_spread_function.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Polarization_in_interferometry.png](../assets/images/Polarization_in_interferometry.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Pulsar_interferometry.jpg](../assets/images/Pulsar_interferometry.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Pulsar_timing_arrays_as_interferometers.jpg](../assets/images/Pulsar_timing_arrays_as_interferometers.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Pulsating_stars_and_Mira_variables.jpg](../assets/images/Pulsating_stars_and_Mira_variables.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Sagnac_interferometer.svg](../assets/images/Sagnac_interferometer.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Scintillation_and_twinkling.jpg](../assets/images/Scintillation_and_twinkling.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Self-calibration.png](../assets/images/Self-calibration.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Sensitivity_and_modern_revival.jpeg](../assets/images/Sensitivity_and_modern_revival.jpeg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Spatial_coherence.gif](../assets/images/Spatial_coherence.gif)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Speckle_imaging_algorithms.gif](../assets/images/Speckle_imaging_algorithms.gif)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Speckle_interferometry.jpg](../assets/images/Speckle_interferometry.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Stellar_diameters_and_limb_darkening.svg](../assets/images/Stellar_diameters_and_limb_darkening.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Stellar_surface_imaging.jpg](../assets/images/Stellar_surface_imaging.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Steps_in_radio_interferometric_observations.jpg](../assets/images/Steps_in_radio_interferometric_observations.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Structure_function_and_correlation_function.png](../assets/images/Structure_function_and_correlation_function.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Temporal_coherence.gif](../assets/images/Temporal_coherence.gif)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![The_Square_Kilometre_Array_SKA.png](../assets/images/The_Square_Kilometre_Array_SKA.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![The__u__v__plane.png](../assets/images/The__u__v__plane.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![The_phase_problem_in_interferometry.jpg](../assets/images/The_phase_problem_in_interferometry.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Theory_of_speckle_interferometry.jpg](../assets/images/Theory_of_speckle_interferometry.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Two-element_correlator.jpg](../assets/images/Two-element_correlator.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Wavefront-division_interferometers.svg](../assets/images/Wavefront-division_interferometers.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Wavefront_sensors.svg](../assets/images/Wavefront_sensors.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Why_intensity_interferometry_escapes_atmospheric_phase.png](../assets/images/Why_intensity_interferometry_escapes_atmospheric_phase.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Why_interferometry.svg](../assets/images/Why_interferometry.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Wiener-Khinchin_theorem.svg](../assets/images/Wiener-Khinchin_theorem.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![Young_stellar_object_disks.jpg](../assets/images/Young_stellar_object_disks.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![abbe_fourier_optics_orders.svg](../assets/images/abbe_fourier_optics_orders.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![airy_pattern_generated.png](../assets/images/airy_pattern_generated.png)` | Airy disk diffraction pattern and spatial resolution limit $\theta \sim 1.22\lambda/D$ | Airy disk and resolution |
-| `![alma_signal_path_official.gif](../assets/images/alma_signal_path_official.gif)` | ALMA millimeter/submillimeter array configuration, baselines, and calibration | ALMA observatory and capabilities |
-| `![antenna_effective_area_gain.svg](../assets/images/antenna_effective_area_gain.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![digitization_quantization_sampling.svg](../assets/images/digitization_quantization_sampling.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![downconversion_mixer_if.svg](../assets/images/downconversion_mixer_if.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![eht_m87_eso1907a.jpg](../assets/images/eht_m87_eso1907a.jpg)` | Very Long Baseline Interferometry (VLBI) and Event Horizon Telescope imaging | [[Very Long Baseline Interferometry VLBI]] |
-| `![eht_planet_scale_array_eso1907j.jpg](../assets/images/eht_planet_scale_array_eso1907j.jpg)` | Very Long Baseline Interferometry (VLBI) and Event Horizon Telescope imaging | [[Very Long Baseline Interferometry VLBI]] |
-| `![ivkovic_2024_fig1.png](../assets/images/ivkovic_2024_fig1.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig1_rg.webp](../assets/images/ivkovic_2024_fig1_rg.webp)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig2.png](../assets/images/ivkovic_2024_fig2.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig3.png](../assets/images/ivkovic_2024_fig3.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig3_rg.png](../assets/images/ivkovic_2024_fig3_rg.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig4.png](../assets/images/ivkovic_2024_fig4.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig4_rg.png](../assets/images/ivkovic_2024_fig4_rg.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig5.png](../assets/images/ivkovic_2024_fig5.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig5_rg.png](../assets/images/ivkovic_2024_fig5_rg.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig6.png](../assets/images/ivkovic_2024_fig6.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig6_rg.png](../assets/images/ivkovic_2024_fig6_rg.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig7.png](../assets/images/ivkovic_2024_fig7.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ivkovic_2024_fig8.png](../assets/images/ivkovic_2024_fig8.png)` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
-| `![ngVLA_Next_Generation_VLA.jpg](../assets/images/ngVLA_Next_Generation_VLA.jpg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![nrao_snapshot_dirty_beam.jpg](../assets/images/nrao_snapshot_dirty_beam.jpg)` | Adaptive optics wavefront sensor, deformable mirror, and Strehl ratio enhancement | [[Adaptive optics overview]] |
-| `![nrao_snapshot_dirty_image.jpg](../assets/images/nrao_snapshot_dirty_image.jpg)` | Adaptive optics wavefront sensor, deformable mirror, and Strehl ratio enhancement | [[Adaptive optics overview]] |
-| `![nrao_snapshot_uv_coverage.jpg](../assets/images/nrao_snapshot_uv_coverage.jpg)` | UV-plane baseline sampling, aperture synthesis, and Earth rotation synthesis | UV coverage and aperture synthesis |
-| `![polarization_stokes_ellipse.svg](../assets/images/polarization_stokes_ellipse.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![radiation_mechanisms_spectra.png](../assets/images/radiation_mechanisms_spectra.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![radio_interferometer_signal_chain.svg](../assets/images/radio_interferometer_signal_chain.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![radio_observing_workflow.svg](../assets/images/radio_observing_workflow.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![radiometer_noise_scaling.png](../assets/images/radiometer_noise_scaling.png)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![specific_intensity_flux_beam.svg](../assets/images/specific_intensity_flux_beam.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
-| `![uv_coverage_dirty_beam_demo.png](../assets/images/uv_coverage_dirty_beam_demo.png)` | UV-plane baseline sampling, aperture synthesis, and Earth rotation synthesis | UV coverage and aperture synthesis |
-| `![van_cittert_zernike_geometry.svg](../assets/images/van_cittert_zernike_geometry.svg)` | Van Cittert-Zernike theorem relating complex visibility to source brightness distribution | [[Van Cittert-Zernike theorem]] |
-| `![vlti_delay_line_eso9811a.jpg](../assets/images/vlti_delay_line_eso9811a.jpg)` | Optical delay line compensation for geometric path delay $\vec{B} \cdot \hat{s}$ | Delay lines and path compensation |
-| `![young_double_slit_interference.svg](../assets/images/young_double_slit_interference.svg)` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `AGN_and_supermassive_black_holes.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Adaptive_optics.gif` | Adaptive optics wavefront sensor, deformable mirror, and Strehl ratio enhancement | [[Adaptive optics overview]] |
+| `Amplitude-division_interferometers.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Aperture_masking.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Apodization.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Atmospheric_turbulence_overview.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Bandpass_calibration.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Beam_combiners.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Beam_splitter_physics.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Binary_star_orbits.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Bispectrum_and_triple_correlation.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Bracewell_nuller.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `CHARA_array.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `COAST_Cambridge_Optical_Aperture_Synthesis_Telescope.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Closure_amplitude.jpg` | Closure phase and closure amplitude eliminating station-based atmospheric phase errors | Closure phase |
+| `Coherent_vs_incoherent_imaging.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Components_of_a_modern_interferometer.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Connected_element_interferometer.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Coronagraphy.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Cosmological_masers.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Crowding_limitation.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Deconvolution_algorithms_compared.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Deformable_mirrors_and_tip-tilt.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Dust_shells_and_Wolf-Rayet_stars.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Earth_rotation_synthesis_in_radio.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Exoplanet_imaging.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Fabry-Perot_interferometer.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Flux_calibration.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Fresnel_biprism.PNG` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Fresnel_double_mirror.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Fried_parameter__r_0_.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Fringe_tracking.jpg` | Interference fringe visibility, contrast, and phase measurement | Visibility function and fringes |
+| `Fringe_visibility_and_contrast.png` | Interference fringe visibility, contrast, and phase measurement | Visibility function and fringes |
+| `Fringes_of_equal_inclination.svg` | Interference fringe visibility, contrast, and phase measurement | Visibility function and fringes |
+| `Fringes_of_equal_thickness.jpg` | Interference fringe visibility, contrast, and phase measurement | Visibility function and fringes |
+| `Frozen_turbulence_and_Taylor_hypothesis.gif` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Future_ground-based_optical.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Future_space-based.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Galactic_Center_Sgr_A_and_S-stars.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Guide_stars_and_laser_guide_stars.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Hanbury_Brown_Twiss_effect.gif` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Hypertelescope.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Imaging_artifacts.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Intensity_interferometry_concept.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Interferometry_course_intro.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Interferometry_equation_sheet.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Interferometry_exam_rules.PNG` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Isoplanatic_patch.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Keck_interferometer.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Keck_interferometer.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Kolmogorov_turbulence.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Large_Binocular_Telescope_LBT.JPG` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Light_waves_and_the_EM_spectrum.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Lloyd_mirror.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Lunar_interferometry_concepts.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Mach-Zehnder_interferometer.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Major_radio_interferometers.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Maximum_entropy_method.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Michelson_laboratory_interferometer.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Michelson_stellar_interferometer.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Mosaicking.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `NPOI_Navy_Prototype_Optical_Interferometer.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Narrabri_stellar_interferometer.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Newton_s_rings.jpeg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Nulling_interferometry.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Optical_path_difference_OPD.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Optical_transfer_function.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Optimal_array_geometry.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Phase_closure.jpg` | Closure phase and closure amplitude eliminating station-based atmospheric phase errors | Closure phase |
+| `Phase_referencing.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Photon_noise_and_statistics.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Point_spread_function.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Polarization_in_interferometry.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Pulsar_interferometry.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Pulsar_timing_arrays_as_interferometers.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Pulsating_stars_and_Mira_variables.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Sagnac_interferometer.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Scintillation_and_twinkling.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Self-calibration.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Sensitivity_and_modern_revival.jpeg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Spatial_coherence.gif` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Speckle_imaging_algorithms.gif` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Speckle_interferometry.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Stellar_diameters_and_limb_darkening.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Stellar_surface_imaging.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Steps_in_radio_interferometric_observations.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Structure_function_and_correlation_function.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Temporal_coherence.gif` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `The_Square_Kilometre_Array_SKA.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `The__u__v__plane.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `The_phase_problem_in_interferometry.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Theory_of_speckle_interferometry.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Two-element_correlator.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Wavefront-division_interferometers.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Wavefront_sensors.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Why_intensity_interferometry_escapes_atmospheric_phase.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Why_interferometry.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Wiener-Khinchin_theorem.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `Young_stellar_object_disks.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `abbe_fourier_optics_orders.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `airy_pattern_generated.png` | Airy disk diffraction pattern and spatial resolution limit $\theta \sim 1.22\lambda/D$ | Airy disk and resolution |
+| `alma_signal_path_official.gif` | ALMA millimeter/submillimeter array configuration, baselines, and calibration | ALMA observatory and capabilities |
+| `antenna_effective_area_gain.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `digitization_quantization_sampling.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `downconversion_mixer_if.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `eht_m87_eso1907a.jpg` | Very Long Baseline Interferometry (VLBI) and Event Horizon Telescope imaging | [[Very Long Baseline Interferometry VLBI]] |
+| `eht_planet_scale_array_eso1907j.jpg` | Very Long Baseline Interferometry (VLBI) and Event Horizon Telescope imaging | [[Very Long Baseline Interferometry VLBI]] |
+| `ivkovic_2024_fig1.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig1_rg.webp` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig2.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig3.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig3_rg.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig4.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig4_rg.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig5.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig5_rg.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig6.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig6_rg.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig7.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ivkovic_2024_fig8.png` | Ivkovic et al. (2024) second-order intensity correlation $g^{(2)}$ and modern intensity interferometry | [[Intensity interferometry concept]] |
+| `ngVLA_Next_Generation_VLA.jpg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `nrao_snapshot_dirty_beam.jpg` | Adaptive optics wavefront sensor, deformable mirror, and Strehl ratio enhancement | [[Adaptive optics overview]] |
+| `nrao_snapshot_dirty_image.jpg` | Adaptive optics wavefront sensor, deformable mirror, and Strehl ratio enhancement | [[Adaptive optics overview]] |
+| `nrao_snapshot_uv_coverage.jpg` | UV-plane baseline sampling, aperture synthesis, and Earth rotation synthesis | UV coverage and aperture synthesis |
+| `polarization_stokes_ellipse.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `radiation_mechanisms_spectra.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `radio_interferometer_signal_chain.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `radio_observing_workflow.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `radiometer_noise_scaling.png` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `specific_intensity_flux_beam.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
+| `uv_coverage_dirty_beam_demo.png` | UV-plane baseline sampling, aperture synthesis, and Earth rotation synthesis | UV coverage and aperture synthesis |
+| `van_cittert_zernike_geometry.svg` | Van Cittert-Zernike theorem relating complex visibility to source brightness distribution | [[Van Cittert-Zernike theorem]] |
+| `vlti_delay_line_eso9811a.jpg` | Optical delay line compensation for geometric path delay $\vec{B} \cdot \hat{s}$ | Delay lines and path compensation |
+| `young_double_slit_interference.svg` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
 
 ---
 
@@ -493,9 +493,9 @@ Every single instrument layout, fringe diagram, UV coverage simulation, and obse
 - **Starting Equation**: 
   $$\mu(\vec{r}_1, \vec{r}_2, 0) = \frac{\iint I(\vec{s}) e^{-i \frac{2\pi}{\lambda} \vec{s} \cdot (\vec{r}_1 - \vec{r}_2)} d\Omega}{\iint I(\vec{s}) d\Omega}$$
 - **Derivation & Blackboard Walkthrough**:
-  1. Consider an extended, spatially incoherent thermal source at distance $R$. Two points on the source $\vec{s}_1, \vec{s}_2$ satisfy $\langle E(\vec{s}_1) E^*(\vec{s}_2) \rangle = I(\vec{s}_1) \delta(\vec{s}_1 - \vec{s}_2)$.
+  1. Consider an extended, spatially incoherent thermal source at distance $R$. Two points on the source $\vec{s}_1, \vec{s}_2$ satisfy $\langle E(\vec{s}_1) E^\ast(\vec{s}_2) \rangle = I(\vec{s}_1) \delta(\vec{s}_1 - \vec{s}_2)$.
   2. Propagate electric fields to two detectors on Earth located at $\vec{r}_1, \vec{r}_2$ via spherical Huygens wavelets: $E(\vec{r}_1) = \int \frac{E(\vec{s})}{R} e^{i k \lvert\vec{r}_1 - \vec{s}\rvert} d^2 s$.
-  3. Write the mutual cross-correlation (coherence function) $\Gamma_{12} = \langle E(\vec{r}_1) E^*(\vec{r}_2) \rangle$.
+  3. Write the mutual cross-correlation (coherence function) $\Gamma_{12} = \langle E(\vec{r}_1) E^\ast(\vec{r}_2) \rangle$.
   4. Expand $\lvert\vec{r}_1 - \vec{s}\rvert \approx R - \vec{s} \cdot \vec{r}_1 / R$. In the Fraunhofer approximation, the distance cancels out.
   5. The resulting complex degree of coherence $\mu_{12}$ is exactly the two-dimensional spatial Fourier transform of the normalized sky brightness distribution $I_{\rm norm}(\vec{\sigma})$.
   6. Define baseline coordinates in units of wavelength: $u = (x_1 - x_2)/\lambda$, $v = (y_1 - y_2)/\lambda$. The complex visibility is $V(u,v) = \mathcal{F}\{I(x,y)\}$.

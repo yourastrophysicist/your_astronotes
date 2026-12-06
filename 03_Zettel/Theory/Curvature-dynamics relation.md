@@ -50,7 +50,7 @@ the curvature radius $\Re = (c/H_0)/\sqrt{\lvert\Omega_K\rvert}$ exceeds $4448/\
 
 the sound horizon at last scattering is a comoving ruler of $\approx 145$-$147$ Mpc. its angle on the sky is
 $$\theta_* = \frac{r_*}{D_M(z_*)}$$
-with $D_M$ the transverse comoving distance (equivalently proper size over $d_A$). Planck measures $100\,\theta_* = 1.0411 \pm 0.0003$, i.e. $\theta_* \approx 0.60°$. with $r_d = 147$ Mpc and $D_M = 13.9$ Gpc I get $0.61°$ (my check). the first acoustic peak sits at $\ell \approx 220$.
+with $D_M$ the transverse comoving distance (equivalently proper size over $d_A$). Planck measures $100\,\theta_\ast = 1.0411 \pm 0.0003$, i.e. $\theta_\ast \approx 0.60°$. with $r_d = 147$ Mpc and $D_M = 13.9$ Gpc I get $0.61°$ (my check). the first acoustic peak sits at $\ell \approx 220$.
 
 $D_M$ depends on curvature through the $\text{sinn}$ in (0.17): closed models bend rays together, making the ruler look bigger (peak at lower $\ell$); open models make it smaller (higher $\ell$). the CMB alone has a geometric degeneracy with $H_0$; adding BAO breaks it.
 
@@ -73,7 +73,7 @@ inflation drives $\Omega_K \to 0$ exponentially, whatever the initial curvature.
 ## where it goes wrong
 
 - $\Omega_{\rm tot} = 1$ means flat geometry, not a particular fate.
-- the sound horizon is comoving, so it is compared with $D_M$, or its proper size $r_*/(1+z_*)$ with $d_A$. mixing the two gives an angle wrong by a factor $1100$.
+- the sound horizon is comoving, so it is compared with $D_M$, or its proper size $r_\ast/(1+z_\ast)$ with $d_A$. mixing the two gives an angle wrong by a factor $1100$.
 - measuring curvature needs a standard ruler at high $z$.
 
 ## sources
@@ -99,7 +99,7 @@ inflation drives $\Omega_K \to 0$ exponentially, whatever the initial curvature.
 
 ## changes 2026-11-29
 
-- fixed the curvature radius bound (63 Gpc for $\lvert\Omega_K\rvert < 0.005$, not 14 Gpc); replaced the unverified "$\ell_1 = 219.4 \pm 0.4$" with Planck's $100\theta_* = 1.0411 \pm 0.0003$; acoustic angle now uses $D_M$; added notes derivation, figure, sources.
+- fixed the curvature radius bound (63 Gpc for $\lvert\Omega_K\rvert < 0.005$, not 14 Gpc); replaced the unverified "$\ell_1 = 219.4 \pm 0.4$" with Planck's $100\theta_\ast = 1.0411 \pm 0.0003$; acoustic angle now uses $D_M$; added notes derivation, figure, sources.
 
 
 <!-- sources:wiki-arxiv -->

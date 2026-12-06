@@ -61,7 +61,7 @@ Going $1\text{ mag}$ deeper increases the Euclidean survey volume by nearly a fa
 
 **c) Why this fails for high-redshift galaxy surveys**
 1. **Non-Euclidean cosmological geometry**: luminosity distance $d_L(z) = (1+z)\,d_M(z)$ grows faster than comoving distance $d_M(z)$ because of $(1+z)$ photon energy loss and $(1+z)$ arrival-rate time dilation; meanwhile comoving volume $dV_c/dz$ does not scale as $d_L^3$.
-2. **K-corrections**: fixed observed filters sample bluer rest-frame wavelengths at higher $z$, shifting flux in or out of the bandpass (e.g. across the $4000\text{ \AA}$ or Lyman break).
+2. **K-corrections**: fixed observed filters sample bluer rest-frame wavelengths at higher $z$, shifting flux in or out of the bandpass (e.g. across the $4000\text{Å}$ or Lyman break).
 3. **Luminosity and number-density evolution**: galaxies are not a static constant-$L$ population across cosmic time (star formation rate density, stellar mass function, and dust attenuation all evolve with $z$).
 4. **Surface brightness dimming**: extended sources suffer cosmological $(1+z)^{-4}$ bolometric surface brightness dimming, altering completeness.
 
@@ -163,7 +163,7 @@ d) Would the answer be the same if the source's own photon noise, rather than th
 ### Solution
 
 **a) Sky-background-limited SNR scaling**
-In the sky-limited regime ($N_{\rm pix} S_{\rm sky} t \gg N_*$, dark, $\mathrm{RON}^2$), the signal is $S \propto F\,t$ while the noise is $N \approx \sqrt{N_{\rm pix} S_{\rm sky} t} \propto \sqrt{t}$ (independent of $F$). Therefore:
+In the sky-limited regime ($N_{\rm pix} S_{\rm sky} t \gg N_\ast$, dark, $\mathrm{RON}^2$), the signal is $S \propto F\,t$ while the noise is $N \approx \sqrt{N_{\rm pix} S_{\rm sky} t} \propto \sqrt{t}$ (independent of $F$). Therefore:
 $$\mathrm{SNR} \propto \frac{F\,t}{\sqrt{t}} = F\sqrt{t}$$
 
 **b) Exposure-time factor for $+1\text{ mag}$**
@@ -176,7 +176,7 @@ Starting from $t_{25} = 1\text{ hour}$:
 $$t_{26} = 6.310 \times 1\text{ hour} \approx 6.31\text{ hours}$$
 
 **d) Source-photon-noise-limited regime**
-**No**, the answer is smaller. When the source's own photon noise dominates ($N_* \gg N_{\rm pix} S_{\rm sky} t$):
+**No**, the answer is smaller. When the source's own photon noise dominates ($N_\ast \gg N_{\rm pix} S_{\rm sky} t$):
 $$\mathrm{SNR} \approx \sqrt{N_*} \propto \sqrt{F\,t}$$
 At fixed $\mathrm{SNR}$, $F\,t = \text{const} \implies t \propto F^{-1}$:
 $$\frac{t_{26}}{t_{25}} = \frac{F_{25}}{F_{26}} = 10^{0.4} \approx 2.512 \implies t_{26} \approx 2.51\text{ hours}$$

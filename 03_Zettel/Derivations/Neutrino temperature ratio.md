@@ -14,7 +14,7 @@ natural units $c = \hbar = k_B = 1$.
 
 ## inputs
 
-1. [[Entropy conservation cosmology]]. the entropy in a comoving volume, $s\,a^3 \propto g_{*s}T^3a^3$, is conserved separately for each set of species that is decoupled from the rest.
+1. [[Entropy conservation cosmology]]. the entropy in a comoving volume, $s\,a^3 \propto g_{\ast s}T^3a^3$, is conserved separately for each set of species that is decoupled from the rest.
 2. [[Decoupling Gamma vs H]]. neutrinos decouple at $T_d \sim 1$ to $2$ MeV.
 3. $m_e = 0.511$ MeV. $e^\pm$ pairs annihilate when $T$ falls below about $m_e$.
 
@@ -49,7 +49,7 @@ the plasma of $\gamma$ and $e^\pm$ is in equilibrium and isolated from the neutr
 
 $$g_{*s}^{\rm em}(T_\gamma)\;T_\gamma^3\,a^3 = \text{const} \equiv C_{\rm em}$$
 
-$g_{*s}^{\rm em}$ changes during stage C. the equation holds throughout, with $g_{*s}^{\rm em}(T)$ the smooth function that interpolates between its two limiting values.
+$g_{\ast s}^{\rm em}$ changes during stage C. the equation holds throughout, with $g_{\ast s}^{\rm em}(T)$ the smooth function that interpolates between its two limiting values.
 
 ### step 3 - divide
 
@@ -103,7 +103,7 @@ $$\rho_R = \rho_\gamma\left[1 + \frac{7}{8}\left(\frac{4}{11}\right)^{4/3}N_{\rm
 
 this is what sets $\Omega_{r,0}h^2 = 4.18 \times 10^{-5}$ and $z_{\rm eq} \approx 3400$ in [[Critical density and density parameters]].
 
-### $g_*$ and $g_{*s}$ after annihilation
+### $g_\ast$ and $g_{\ast s}$ after annihilation
 
 neutrinos contribute $g = 3$ flavours $\times\ 2 = 6$ fermionic states.
 
@@ -119,9 +119,9 @@ $$\Omega_\nu h^2 = \frac{\sum m_\nu}{93.1\ \text{eV}}$$
 
 ## checks
 
-- **consistency of the count.** the total before annihilation, $g_{*s} = 11/2 + \frac78\cdot 6 = 10.75$, matches the standard value at $T \sim 1$ MeV.
+- **consistency of the count.** the total before annihilation, $g_{\ast s} = 11/2 + \frac78\cdot 6 = 10.75$, matches the standard value at $T \sim 1$ MeV.
 - **direction.** $T_\nu < T_\gamma$, as it must be since entropy was added to the photons.
-- **generalisation.** any species that decouples when the plasma has $g_{*s}^{\rm dec}$ ends up with $T_X/T_\gamma = \left(g_{*s}^{\rm today,\,plasma}/g_{*s}^{\rm dec}\right)^{1/3}$ relative to the particles still coupled. a relic that decoupled above the QCD transition is much colder than the neutrinos.
+- **generalisation.** any species that decouples when the plasma has $g_{\ast s}^{\rm dec}$ ends up with $T_X/T_\gamma = \left(g_{\ast s}^{\rm today,\,plasma}/g_{\ast s}^{\rm dec}\right)^{1/3}$ relative to the particles still coupled. a relic that decoupled above the QCD transition is much colder than the neutrinos.
 
 ## corrections to the idealisation
 
@@ -131,16 +131,16 @@ decoupling is not instantaneous. the high-energy tail of the neutrino distributi
 
 - *why are the neutrinos not heated?* they decoupled before annihilation, so they do not interact with the $e^\pm$ pairs or with the photons produced.
 - *why $11/2$?* two photon states plus $7/8$ of four electron and positron states.
-- *why can I use entropy conservation during annihilation, when electrons are neither relativistic nor negligible?* $s\,a^3$ is conserved for any equilibrium fluid, whatever the mass. I only need the simple formula for $g_{*s}$ at the two ends.
+- *why can I use entropy conservation during annihilation, when electrons are neither relativistic nor negligible?* $s\,a^3$ is conserved for any equilibrium fluid, whatever the mass. I only need the simple formula for $g_{\ast s}$ at the two ends.
 - *what if neutrinos decoupled after annihilation?* they would share the heating and have $T_\nu = T_\gamma$.
 - *has the neutrino background been detected?* not directly. its energy density is measured through $N_{\rm eff}$ in the CMB and in BBN.
 
 ## board summary (60 seconds)
 
-neutrinos decoupled, $T_\nu a = $ const. plasma entropy conserved, $g_{*s}^{\rm em}T_\gamma^3a^3 = $ const. divide, $g_{*s}^{\rm em}(T_\gamma/T_\nu)^3 = $ const. before annihilation $g_{*s}^{\rm em} = 2 + \frac78\cdot4 = 11/2$ and the ratio is $1$. after, $g_{*s}^{\rm em} = 2$. so $(T_\gamma/T_\nu)^3 = 11/4$, $T_\nu/T_\gamma = (4/11)^{1/3} = 0.714$, $T_{\nu,0} = 1.95$ K.
+neutrinos decoupled, $T_\nu a = $ const. plasma entropy conserved, $g_{\ast s}^{\rm em}T_\gamma^3a^3 = $ const. divide, $g_{\ast s}^{\rm em}(T_\gamma/T_\nu)^3 = $ const. before annihilation $g_{\ast s}^{\rm em} = 2 + \frac78\cdot4 = 11/2$ and the ratio is $1$. after, $g_{\ast s}^{\rm em} = 2$. so $(T_\gamma/T_\nu)^3 = 11/4$, $T_\nu/T_\gamma = (4/11)^{1/3} = 0.714$, $T_{\nu,0} = 1.95$ K.
 
 ## see also
 
 - [[Entropy conservation cosmology]] is the mechanism.
 - [[Decoupling Gamma vs H]] sets $T_{d,\nu} \sim 1$ MeV.
-- [[Relativistic number and energy density]] defines $g_*$ and $g_{*s}$.
+- [[Relativistic number and energy density]] defines $g_\ast$ and $g_{\ast s}$.

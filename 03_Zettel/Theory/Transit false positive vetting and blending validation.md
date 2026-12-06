@@ -30,8 +30,8 @@ a candidate is statistically validated when $\text{FPP} < 10^{-3}$ ($< 0.1\%$).
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[17_Transit_False_Positives_and_Vetting_Protocols]]
+- Exoplanetary Astrophysics
+- 17 Transit False Positives and Vetting Protocols
 - [[Mandel-Agol analytical transit light curve model]]
 - [[Space transit observatories and CHEOPS-PLATO missions]]
 
@@ -41,6 +41,6 @@ a candidate is statistically validated when $\text{FPP} < 10^{-3}$ ($< 0.1\%$).
 
 - [[Mean stellar density determination from transit observables]]
 - [[Space transit observatories and CHEOPS-PLATO missions]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

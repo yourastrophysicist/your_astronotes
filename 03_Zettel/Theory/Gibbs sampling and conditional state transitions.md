@@ -42,8 +42,8 @@ Every proposed move in Gibbs sampling is accepted without rejection.
 - **Hierarchical Models**: Alternating between updating latent individual supernova distances and global cosmological parameters ($\Omega_m, w$).
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]]
+- Astro-Statistics_and_Cosmology_MOC
+- 05 Monte Carlo Metropolis Hastings and MCMC Convergence Diagnostics
 - [[Metropolis-Hastings algorithm and detailed balance]]
 - [[MCMC convergence diagnostics and Gelman-Rubin statistic]]
 
@@ -53,6 +53,6 @@ Every proposed move in Gibbs sampling is accepted without rejection.
 
 - [[MCMC convergence diagnostics and Gelman-Rubin statistic]]
 - [[Metropolis-Hastings algorithm and detailed balance]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

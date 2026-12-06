@@ -54,8 +54,8 @@ physical Schwarzschild radii to keep in my head:
 | Earth | $6 \times 10^{24}$ kg | 9 mm |
 | Sun | $2 \times 10^{30}$ kg | 3 km |
 | stellar BH | $\sim 4 M_\odot$ | $\sim 12$ km |
-| Sgr A$^*$ (galactic center BH) | $4 \times 10^6 M_\odot$ | $\sim 10^{10}$ m |
-| M87$^*$ (the EHT image) | $6.5 \times 10^9 M_\odot$ | $\sim 10^{13}$ m |
+| Sgr A$^\ast$ (galactic center BH) | $4 \times 10^6 M_\odot$ | $\sim 10^{10}$ m |
+| M87$^\ast$ (the EHT image) | $6.5 \times 10^9 M_\odot$ | $\sim 10^{13}$ m |
 
 ordinary stars and planets have $R \gg R_S$, so the Schwarzschild radius is buried inside the matter and the metric doesn't apply there. only when matter is compressed below $R_S$ (post-collapse of a $> 4 M_\odot$ star past white-dwarf and neutron-star phases) does a black hole form.
 
@@ -88,11 +88,11 @@ so **the near-horizon geometry of a Schwarzschild black hole is just disguised f
 
 the failure of Schwarzschild coordinates at the horizon is visible in light cones: radial null geodesics have $dt/dr = \pm 1/(1 - 2GM/r)$, which **diverges** at $r = 2GM$. light cones "close up" near the horizon in these coordinates.
 
-introduce the **tortoise coordinate** $r^*$ via $dr^*/dr = (1 - 2GM/r)^{-1}$:
+introduce the **tortoise coordinate** $r^\ast$ via $dr^\ast/dr = (1 - 2GM/r)^{-1}$:
 
 $$r^* = r + 2GM\ln\lvert r/(2GM) - 1\rvert$$
 
-then radial null geodesics have $dt = \pm dr^*$, $\pm 45°$ slope. but $r^* \to -\infty$ at $r = 2GM$, so the horizon is pushed to infinity.
+then radial null geodesics have $dt = \pm dr^\ast$, $\pm 45°$ slope. but $r^\ast \to -\infty$ at $r = 2GM$, so the horizon is pushed to infinity.
 
 now define the **null coordinates**
 
@@ -100,7 +100,7 @@ $$v \equiv t + r^*, \qquad u \equiv t - r^*$$
 
 ingoing null rays have $v = $ const, outgoing null rays have $u = $ const.
 
-substituting $t = v - r^*$ into the Schwarzschild metric gives the **ingoing Eddington-Finkelstein form**:
+substituting $t = v - r^\ast$ into the Schwarzschild metric gives the **ingoing Eddington-Finkelstein form**:
 
 $$\boxed{\,ds^2 = -(1 - 2GM/r)\,dv^2 + 2 dv\, dr + r^2 d\Omega^2\,}$$
 

@@ -37,8 +37,8 @@ computed efficiently in $\mathcal{O}(N_{\text{params}})$ operations via reverse-
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[06_Deep_Learning_Architectures_and_Optimization]]
+- Computational Astrophysics
+- 06 Deep Learning Architectures and Optimization
 - [[Supervised regression basis models and regularization]]
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
 
@@ -47,6 +47,6 @@ computed efficiently in $\mathcal{O}(N_{\text{params}})$ operations via reverse-
 ## Linked References
 
 - [[Supervised regression basis models and regularization]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

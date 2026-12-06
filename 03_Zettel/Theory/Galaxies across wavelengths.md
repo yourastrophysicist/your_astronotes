@@ -79,7 +79,7 @@ every waveband isolates distinct physical emission mechanisms:
 - **emission mechanism**: thermal emission peaking from old, low-mass stars (K and M giants).
 - **why NIR is the master tracer of stellar mass**:
   1. dust extinction is minimal ($A_K \approx 0.1 A_V$), revealing the true underlying disk structure without obscuration.
-  2. NIR light is dominated by the long-lived stars that make up $> 90\%$ of the galaxy's total **stellar mass $M_*$**, unaffected by transient bursts of young stars.
+  2. NIR light is dominated by the long-lived stars that make up $> 90\%$ of the galaxy's total **stellar mass $M_\ast$**, unaffected by transient bursts of young stars.
 
 ![galaxies-38.png](../../assets/images/galaxies-38.png)
 

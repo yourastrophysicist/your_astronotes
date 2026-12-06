@@ -71,7 +71,7 @@ to decouple age from metallicity, one must exploit spectral features that depend
 ### consequences for galaxy evolution
 
 - **downsizing and galaxy ages**: early claims that massive elliptical galaxies were young ($2\text{--}4$ Gyr) were artifacts of the age-metallicity degeneracy compounded by non-solar $[\alpha/\mathrm{Fe}]$ enhancement. Breaking the degeneracy proved that massive early-type galaxies formed the bulk of their stars early ($z > 2$) and quenched rapidly.
-- **stellar mass estimates**: fortunately, the stellar mass-to-light ratio $\Upsilon_*$ correlates with color in a manner that partially compensates for the degeneracy. an older-metal-poor population and a younger-metal-rich population have comparable $\Upsilon_K$, keeping inferred galaxy masses relatively stable ($\sim 0.1\text{--}0.2$ dex).
+- **stellar mass estimates**: fortunately, the stellar mass-to-light ratio $\Upsilon_\ast$ correlates with color in a manner that partially compensates for the degeneracy. an older-metal-poor population and a younger-metal-rich population have comparable $\Upsilon_K$, keeping inferred galaxy masses relatively stable ($\sim 0.1\text{--}0.2$ dex).
 
 ---
 

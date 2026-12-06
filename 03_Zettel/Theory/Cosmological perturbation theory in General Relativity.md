@@ -44,11 +44,11 @@ $$\delta G^\mu_\nu = 8\pi G\, \delta T^\mu_\nu$$
 
 ## connections & zettel links
 
-* parent moc: [[Cosmology_of_the_Early_Universe_MOC]]
+* parent moc: Cosmology of the Early Universe
 * related zettels:
-  - [[Gauge transformations and Bardeen potentials]]
-  - [[Gauge-invariant density perturbation and relativistic Poisson equation]]
-  - [[Part5_GR_Cosmological_Perturbation_Theory]]
+  - Gauge transformations and Bardeen potentials
+  - Gauge-invariant density perturbation and relativistic Poisson equation
+  - Part5 GR Cosmological Perturbation Theory
 
 ---
 
@@ -68,9 +68,9 @@ $$\delta G^\mu_\nu = 8\pi G\, \delta T^\mu_\nu$$
 <!-- /sources:wiki-arxiv -->
 ## Linked References
 
-- [[Curvature perturbation R and zeta]]
-- [[Gauge transformations and Bardeen potentials]]
-- [[Gauge-invariant density perturbation and relativistic Poisson equation]]
-- [[Cosmology_of_the_Early_Universe_MOC]]
+- Curvature perturbation R and zeta
+- Gauge transformations and Bardeen potentials
+- Gauge-invariant density perturbation and relativistic Poisson equation
+- Cosmology of the Early Universe
 - [[General_Relativity_MOC]]
 

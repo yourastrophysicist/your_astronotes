@@ -87,7 +87,7 @@ This rigorous derivation reveals that $L \propto V_{\rm max}^4$ holds if and onl
 
 ## The Baryonic Tully-Fisher Relation (BTFR)
 
-In low-mass dwarf galaxies ($V_{\rm flat} < 50\,\mathrm{km\,s^{-1}}$), the cold interstellar gas mass ($M_{\rm gas} = 1.4 M_{\rm HI}$) exceeds the stellar mass ($M_{\rm gas} \gg M_*$). Plotting optical luminosity $L$ causes dwarf galaxies to peel off below the classical Tully-Fisher line.
+In low-mass dwarf galaxies ($V_{\rm flat} < 50\,\mathrm{km\,s^{-1}}$), the cold interstellar gas mass ($M_{\rm gas} = 1.4 M_{\rm HI}$) exceeds the stellar mass ($M_{\rm gas} \gg M_\ast$). Plotting optical luminosity $L$ causes dwarf galaxies to peel off below the classical Tully-Fisher line.
 
 McGaugh (2000, 2005) showed that replacing optical luminosity with total **baryonic mass**.
 $$M_{\rm bar} \equiv M_* + M_{\rm gas} = \Upsilon_* L + 1.4 M_{\rm HI}$$

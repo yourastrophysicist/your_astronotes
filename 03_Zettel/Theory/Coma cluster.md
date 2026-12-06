@@ -96,10 +96,10 @@ Dividing both sides by $P_{\rm gas} = \frac{\rho_{\rm gas} k_B T_X}{\mu m_p}$
 $$\frac{1}{P_{\rm gas}} \frac{dP_{\rm gas}}{dr} = \frac{1}{\rho_{\rm gas}} \frac{d\rho_{\rm gas}}{dr} + \frac{1}{T_X} \frac{dT_X}{dr} = \frac{d\ln\rho_{\rm gas}}{dr} + \frac{d\ln T_X}{dr}$$
 Multiplying by $r$ to express in terms of logarithmic derivatives
 $$\frac{r}{P_{\rm gas}} \frac{dP_{\rm gas}}{dr} = \frac{d\ln P_{\rm gas}}{d\ln r} = \frac{d\ln\rho_{\rm gas}}{d\ln r} + \frac{d\ln T_X}{d\ln r}$$
-Substituting $\frac{dP_{\rm gas}}{dr} = -\frac{G M(<r) \rho_{\rm gas}}{r^2}$ into this expression
+Substituting $\frac{dP_{\rm gas}}{dr} = -\frac{G M(< r) \rho_{\rm gas}}{r^2}$ into this expression
 $$\frac{r}{\rho_{\rm gas} k_B T_X / (\mu m_p)} \left( -\frac{G M(<r) \rho_{\rm gas}}{r^2} \right) = \frac{d\ln\rho_{\rm gas}}{d\ln r} + \frac{d\ln T_X}{d\ln r}$$
 $$-\frac{G M(<r) \mu m_p}{k_B T_X r} = \frac{d\ln\rho_{\rm gas}}{d\ln r} + \frac{d\ln T_X}{d\ln r}$$
-Solving explicitly for the enclosed gravitational mass $M(<r)$
+Solving explicitly for the enclosed gravitational mass $M(< r)$
 $$M(<r) = -\frac{k_B T_X(r) r}{G \mu m_p} \left[ \frac{d\ln\rho_{\rm gas}}{d\ln r} + \frac{d\ln T_X}{d\ln r} \right]$$
 
 ### The Isothermal Beta-Model (Cavaliere & Fusco-Femiano 1976)
@@ -130,7 +130,7 @@ Within the virial boundary of the Coma cluster ($R_{200} \approx 2.2$ Mpc, where
 | Total | $M_{200}$ (virial mass) | $1.6\times10^{15}$ M☉ | 100% |
 
 ### The Critical Exam Insights
-1. Hot Gas Out-Masses Stars by a Factor of 6 to 7 - The total baryonic mass is $M_{\rm bar} = M_{\rm gas} + M_* \approx 2.3 \times 10^{14} M_\odot$. Hot intergalactic gas accounts for $87\%$ of all baryons in the cluster. Galaxies are a minor trace constituent of the baryonic budget.
+1. Hot Gas Out-Masses Stars by a Factor of 6 to 7 - The total baryonic mass is $M_{\rm bar} = M_{\rm gas} + M_\ast \approx 2.3 \times 10^{14} M_\odot$. Hot intergalactic gas accounts for $87\%$ of all baryons in the cluster. Galaxies are a minor trace constituent of the baryonic budget.
 2. The Universal Cosmic Baryon Fraction - The cluster baryon fraction evaluates to
 $$f_{\rm b, cluster} = \frac{M_{\rm bar}}{M_{\rm tot}} = \frac{2.3 \times 10^{14} M_\odot}{1.6 \times 10^{15} M_\odot} \approx 0.144$$
 This matches the cosmic baryon fraction determined from Planck Cosmic Microwave Background measurements
@@ -151,9 +151,9 @@ Because galaxy clusters are the largest gravitationally collapsed structures in 
 3. Show the complete derivation - substitute $K = \frac{3}{2} M \sigma_r^2$ and $U = -\frac{1}{2} G M^2 / R_G$, solving for $M_{\rm vir} = \frac{3 \sigma_r^2 R_{\rm vir}}{G}$.
 4. Plug in the numbers from memory - $\sigma_r \approx 1000$ km/s, $R_{\rm vir} \approx 2$ Mpc, yielding $M_{\rm vir} \approx 1.4 \times 10^{15} M_\odot$.
 5. Contrast this mass with the optical luminosity $L_B \approx 5 \times 10^{12} L_\odot$ to derive $(M/L)_B \approx 300 - 400 M_\odot / L_\odot$. Explain Fritz Zwicky's 1933 discovery of dark matter from this calculation.
-6. Write the hydrostatic equilibrium equation for the hot X-ray gas $\frac{dP}{dr} = -\frac{G M \rho}{r^2}$ and derive the master formula $M(<r) = -\frac{k_B T r}{G \mu m_p} [\frac{d\ln\rho}{d\ln r} + \frac{d\ln T}{d\ln r}]$.
+6. Write the hydrostatic equilibrium equation for the hot X-ray gas $\frac{dP}{dr} = -\frac{G M \rho}{r^2}$ and derive the master formula $M(< r) = -\frac{k_B T r}{G \mu m_p} [\frac{d\ln\rho}{d\ln r} + \frac{d\ln T}{d\ln r}]$.
 7. State the isothermal $\beta$-model with $r_c \approx 250$ kpc and $\beta \approx 0.75$.
-8. Draw the three cumulative mass curves on the blackboard - $M_{\rm tot}(r)$ ($85\%$ dark matter), $M_{\rm gas}(r)$ ($13\%$ hot plasma), and $M_*(r)$ ($2\%$ stars). Emphasize that the hot gas out-masses stars by a factor of 6!
+8. Draw the three cumulative mass curves on the blackboard - $M_{\rm tot}(r)$ ($85\%$ dark matter), $M_{\rm gas}(r)$ ($13\%$ hot plasma), and $M_\ast(r)$ ($2\%$ stars). Emphasize that the hot gas out-masses stars by a factor of 6!
 9. Conclude with the baryon fraction $f_b \approx 0.14 - 0.15$, proving that clusters are representative fair samples of the cosmic matter budget.
 
 ---

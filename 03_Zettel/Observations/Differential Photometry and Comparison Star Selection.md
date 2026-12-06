@@ -27,7 +27,7 @@ $$F_{\text{diff}}(t) = \frac{F_{\text{target}}(t)}{F_{\text{ens}}(t)}$$
 
 ## Related Notes
 - [[Airmass and Atmospheric Extinction Correction]]
-- [[Malavolta 07 - Differential Photometry and Atmospheric Detrending]]
+- Malavolta 07 - Differential Photometry and Atmospheric Detrending
 - [[Laboratory Exercise - Ground-Based Differential Photometry with TASTE]]
 
 
@@ -37,6 +37,6 @@ $$F_{\text{diff}}(t) = \frac{F_{\text{target}}(t)}{F_{\text{ens}}(t)}$$
 - [[Laboratory Exercise - Ground-Based Differential Photometry with TASTE]]
 - [[Airmass and Atmospheric Extinction Correction]]
 - [[Aperture Photometry and Optimal Aperture Selection]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

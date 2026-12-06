@@ -26,13 +26,13 @@ the notes' route, [2.35]-[2.39]:
 $$\frac{d}{dr}\left(r^2\frac{d\ln\rho}{dr}\right) = -\frac{4\pi G}{\sigma_v^2}\,r^2\rho .$$
 3. **power-law solution** valid at large $r$ ([2.37]): try $\rho = K_0/r^2$. the left side is $d(-2r)/dr = -2$, the right side $-4\pi G K_0/\sigma_v^2$, so $K_0 = \sigma_v^2/(2\pi G)$ (my check).
 4. **project** along the line of sight with $z = p\tan\vartheta$: $\Sigma(p) = 2\int_0^\infty \rho\,dz = \pi K_0/p = \sigma_v^2/(2Gp)$.
-5. **enclosed mass**: $M(<p) = \int_0^p 2\pi p'\Sigma\,dp' = \pi\sigma_v^2 p/G$. it grows linearly, so $M/p$ is constant.
-6. **deflection**: $\hat\alpha = 4GM(<p)/(c^2p) = 4\pi\sigma_v^2/c^2$, independent of $p$ ("a remarkable result", p. 2.27).
+5. **enclosed mass**: $M(< p) = \int_0^p 2\pi p'\Sigma\,dp' = \pi\sigma_v^2 p/G$. it grows linearly, so $M/p$ is constant.
+6. **deflection**: $\hat\alpha = 4GM(< p)/(c^2p) = 4\pi\sigma_v^2/c^2$, independent of $p$ ("a remarkable result", p. 2.27).
 7. **lens equation**: $\alpha = \hat\alpha D_{DS}/D_S = \theta_E$ for $\theta>0$, so $\beta = \theta - \theta_E\,\mathrm{sign}(\theta)$.
 
 checks:
 - units: $\sigma_v^2/c^2$ is dimensionless, the angle is in radians.
-- convergence $\kappa = \Sigma/\Sigma^* = \theta_E/(2\theta)$ (my check from step 4 and [2.11]): $\kappa = 1/2$ on the Einstein ring, not 1. the mean convergence inside $\theta_E$ is 1, as for any symmetric lens.
+- convergence $\kappa = \Sigma/\Sigma^\ast = \theta_E/(2\theta)$ (my check from step 4 and [2.11]): $\kappa = 1/2$ on the Einstein ring, not 1. the mean convergence inside $\theta_E$ is 1, as for any symmetric lens.
 - the model fails at $r \to 0$ (density diverges, real clusters have a core radius $r_C$) and at $r \to \infty$ (mass diverges linearly; real clusters are truncated at the tidal radius $r_T$), notes p. 2.26.
 
 ## worked numbers
@@ -65,7 +65,7 @@ likely oral questions:
 
 ## where it goes wrong
 
-- the printed notes write $K_0 = \langle v_\parallel^2\rangle/(4\pi G)$ ([2.38]) and $M(<p) = \pi\langle v_\parallel^2\rangle p/(4G)$, ending with $\hat\alpha = \pi\langle v_\parallel^2\rangle/c^2 \approx 6''$ for 1000 km/s ([2.39]). inserting $\rho = K_0/r^2$ into [2.36] requires $K_0 = \sigma_v^2/(2\pi G)$, and the projection then gives $\hat\alpha = 4\pi\sigma_v^2/c^2 \approx 29''$ (my check, and the standard result in Narayan & Bartelmann). the notes' value is low by a factor 4. use the standard formula at the exam and mention the scaling $\hat\alpha \propto \sigma_v^2$, which is what the notes want to show.
+- the printed notes write $K_0 = \langle v_\parallel^2\rangle/(4\pi G)$ ([2.38]) and $M(< p) = \pi\langle v_\parallel^2\rangle p/(4G)$, ending with $\hat\alpha = \pi\langle v_\parallel^2\rangle/c^2 \approx 6''$ for 1000 km/s ([2.39]). inserting $\rho = K_0/r^2$ into [2.36] requires $K_0 = \sigma_v^2/(2\pi G)$, and the projection then gives $\hat\alpha = 4\pi\sigma_v^2/c^2 \approx 29''$ (my check, and the standard result in Narayan & Bartelmann). the notes' value is low by a factor 4. use the standard formula at the exam and mention the scaling $\hat\alpha \propto \sigma_v^2$, which is what the notes want to show.
 - using the three-dimensional dispersion $\langle v^2\rangle = 3\sigma_v^2$ in place of $\sigma_v^2$.
 - thinking $\kappa = 1$ at the Einstein ring for the SIS.
 

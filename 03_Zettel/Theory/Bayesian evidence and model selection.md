@@ -48,8 +48,8 @@ The factor $\Omega_{\rm Occam} = \frac{\delta \theta_{\rm posterior}}{\Delta \th
 - Determining whether exoplanetary transit data requires circular versus eccentric Keplerian orbits.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[11_Model_Selection_Bayesian_Evidence_and_Savage_Dickey_Ratio]]
+- Astro-Statistics_and_Cosmology_MOC
+- 11 Model Selection Bayesian Evidence and Savage Dickey Ratio
 - [[Savage-Dickey density ratio for nested model comparison]]
 - [[Lindley paradox in statistical hypothesis testing]]
 
@@ -59,6 +59,6 @@ The factor $\Omega_{\rm Occam} = \frac{\delta \theta_{\rm posterior}}{\Delta \th
 
 - [[Lindley paradox in statistical hypothesis testing]]
 - [[Savage-Dickey density ratio for nested model comparison]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

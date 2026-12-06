@@ -45,8 +45,8 @@ High-dimensional Bayesian posteriors can thus be mapped without evaluating the i
 - If proposal variance is too large, proposed points land in low-probability tails, $\alpha \to 0$, and the chain freezes in place.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]]
+- Astro-Statistics_and_Cosmology_MOC
+- 05 Monte Carlo Metropolis Hastings and MCMC Convergence Diagnostics
 - [[Gibbs sampling and conditional state transitions]]
 - [[MCMC convergence diagnostics and Gelman-Rubin statistic]]
 
@@ -57,6 +57,6 @@ High-dimensional Bayesian posteriors can thus be mapped without evaluating the i
 - [[Monte Carlo integration and cursed dimensions]]
 - [[Gibbs sampling and conditional state transitions]]
 - [[MCMC convergence diagnostics and Gelman-Rubin statistic]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

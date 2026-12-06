@@ -72,7 +72,7 @@ $$N \equiv \int H\, dt = \int\frac{d a}{a}$$
 
 so $N$ counts how many times the scale factor doubles by $e$ during inflation. solving the flatness and horizon problems requires $N \gtrsim 60$. typical inflation models naturally produce $N \sim 60$ to $100$.
 
-in the slow-roll regime, the number of e-folds from $\phi_*$ to $\phi_{\rm end}$ is:
+in the slow-roll regime, the number of e-folds from $\phi_\ast$ to $\phi_{\rm end}$ is:
 $$N(\phi_*) = \int_{\phi_{\rm end}}^{\phi_*}\frac{d\phi}{M_{\rm Pl}\sqrt{2\epsilon(\phi)}}$$
 
 ---
@@ -103,7 +103,7 @@ $$\frac{\delta\rho}{\rho} \sim \frac{H^2}{\dot\phi}$$
 
 ## worked example
 
-for $V = \frac{1}{2}m^2\phi^2$, $\epsilon = 2M_{\rm Pl}^2/\phi^2$ and $N \simeq \phi^2/(4M_{\rm Pl}^2)$. 60 e-folds need $\phi_* = 15.5\,M_{\rm Pl}$. the predictions are $n_s = 1 - 2/N = 0.967$ and $r = 8/N = 0.13$, which is now excluded by the B-mode limit $r < 0.036$.
+for $V = \frac{1}{2}m^2\phi^2$, $\epsilon = 2M_{\rm Pl}^2/\phi^2$ and $N \simeq \phi^2/(4M_{\rm Pl}^2)$. 60 e-folds need $\phi_\ast = 15.5\,M_{\rm Pl}$. the predictions are $n_s = 1 - 2/N = 0.967$ and $r = 8/N = 0.13$, which is now excluded by the B-mode limit $r < 0.036$.
 
 ## where it goes wrong
 

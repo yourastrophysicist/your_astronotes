@@ -35,14 +35,14 @@ where:
 
 stars do not retain their initial birth mass. High-mass stars explode as core-collapse supernovae, and intermediate-mass stars expel their envelopes during the AGB phase, returning processed gas to the interstellar medium (ISM).
 
-the surviving stellar mass $M_*(\tau)$ at age $\tau$ is:
+the surviving stellar mass $M_\ast(\tau)$ at age $\tau$ is:
 
 $$M_*(\tau) = M_0 \left[ 1 - R(\tau) \right]$$
 
 where $R(\tau)$ is the **returned mass fraction**:
 - for a standard Chabrier (2003) or Kroupa (2001) IMF, $R(\tau) \approx 0.30$ at $\tau = 100$ Myr, reaching $R(\tau) \approx 0.40\text{--}0.45$ by $\tau = 10$ Gyr.
 - for a Salpeter (1955) IMF with its excess of low-mass stars, $R(\tau) \approx 0.28\text{--}0.32$ at 10 Gyr.
-- accounting for $R(\tau)$ is essential when distinguishing between **formed stellar mass** $M_{\rm form} \equiv \int \psi(t) dt$ and **current surviving stellar mass** $M_*$.
+- accounting for $R(\tau)$ is essential when distinguishing between **formed stellar mass** $M_{\rm form} \equiv \int \psi(t) dt$ and **current surviving stellar mass** $M_\ast$.
 
 ---
 

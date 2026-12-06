@@ -80,9 +80,9 @@ Extensive observational programs (Rubin et al. 1980, 1985; Persic, Salucci & Ste
 
 | Galaxy type and luminosity | Inner rise ($r < 2$ kpc) | Outer shape | Dominant mass |
 | :--- | :--- | :--- | :--- |
-| Massive spirals (Sa, Sb), $L > L_*$, $v_{\max} > 220$ km/s | very steep, sharp central peak | flat to slightly declining | bulge in the core, dark matter beyond about 2 $R_d$ |
-| Intermediate spirals (Sc), $L \approx L_*$, $v_{\max} \approx 150$ to 200 km/s | moderate, plateau by about 2 $R_d$ | broad flat plateau | disk in the middle, dark matter outside |
-| Dwarf spirals and irregulars (Sm, Im), $L < 0.1L_*$, $v_{\max} < 100$ km/s | gentle solid-body rise ($v \propto r$) | still rising at the last point | dark matter at all radii |
+| Massive spirals (Sa, Sb), $L > L_\ast$, $v_{\max} > 220$ km/s | very steep, sharp central peak | flat to slightly declining | bulge in the core, dark matter beyond about 2 $R_d$ |
+| Intermediate spirals (Sc), $L \approx L_\ast$, $v_{\max} \approx 150$ to 200 km/s | moderate, plateau by about 2 $R_d$ | broad flat plateau | disk in the middle, dark matter outside |
+| Dwarf spirals and irregulars (Sm, Im), $L < 0.1L_\ast$, $v_{\max} < 100$ km/s | gentle solid-body rise ($v \propto r$) | still rising at the last point | dark matter at all radii |
 
 ### The Universal Rotation Curve (URC)
 Persic, Salucci & Stel (1996) synthesized over 1000 rotation curves into the Universal Rotation Curve parameterization, demonstrating that $v_{\rm rot}(r/R_{\rm opt})$ is an explicit monotonic function of galaxy luminosity. Faint galaxies have continuously rising rotation curves dominated by dark matter at all radii, while bright galaxies have flat curves with dark matter taking over beyond $R \sim 2 R_d$.
@@ -104,7 +104,7 @@ Persic, Salucci & Stel (1996) synthesized over 1000 rotation curves into the Uni
 2. Write down the projected velocity formula $v_{\rm LOS}(x, y) = v_{\rm sys} + v_{\rm rot}(r) \cos\psi \sin i$. Explain how the tilted-ring model fits $v_{\rm rot}(r), i(r), \phi_0(r)$ ring by ring.
 3. Write down the asymmetric drift equation $v_c^2 - \bar{v}_\phi^2 = \sigma_R^2 [\frac{\sigma_\phi^2}{\sigma_R^2} - 1 - \frac{\partial\ln(\nu\sigma_R^2)}{\partial\ln R}]$. Explain why stars rotate more slowly than gas due to radial velocity dispersion pressure support.
 4. Draw the 1D rotation curve plot comparing a massive Sa spiral (steep inner rise to $250$ km/s and flat plateau) with a dwarf irregular (slow solid-body rise $v \propto r$ never reaching a plateau).
-5. State the fundamental conclusion - The flat rotation curve requires total enclosed mass $M(<r) \propto r$ and density $\rho(r) \propto r^{-2}$, establishing the presence of an extended dark matter halo.
+5. State the fundamental conclusion - The flat rotation curve requires total enclosed mass $M(< r) \propto r$ and density $\rho(r) \propto r^{-2}$, establishing the presence of an extended dark matter halo.
 
 ---
 
@@ -162,7 +162,7 @@ Persic, Salucci & Stel (1996) synthesized over 1000 rotation curves into the Uni
 <!-- /sources:wiki-arxiv -->
 ## Linked References
 
-- [[Galactic HI kinematics and Milky Way spiral structure]]
+- Galactic HI kinematics and Milky Way spiral structure
 - [[Ionized gas kinematics]]
 - [[Astrophysics_of_Galaxies_MOC]]
 

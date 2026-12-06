@@ -40,8 +40,8 @@ comparing $\bar{\rho}_{\star, \text{transit}}$ to the spectroscopic density $\ba
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[16_Transit_Light_Curve_Modeling_and_Limb_Darkening]]
+- Exoplanetary Astrophysics
+- 16 Transit Light Curve Modeling and Limb Darkening
 - [[Mandel-Agol analytical transit light curve model]]
 - [[Transit false positive vetting and blending validation]]
 
@@ -50,6 +50,6 @@ comparing $\bar{\rho}_{\star, \text{transit}}$ to the spectroscopic density $\ba
 ## Linked References
 
 - [[Mandel-Agol analytical transit light curve model]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

@@ -43,8 +43,8 @@ In observational astrophysics, identifying $A$ with a physical hypothesis or par
 $$P(\theta \mid D, I) = \frac{P(D \mid \theta, I) P(\theta \mid I)}{P(D \mid I)}$$
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations]]
+- Astro-Statistics_and_Cosmology_MOC
+- 01 Plausible Reasoning Cox Theorem and Bayesian Foundations
 - [[Maximum likelihood versus maximum a posteriori estimation]]
 - [[Frequentist confidence intervals versus Bayesian credible regions]]
 
@@ -53,6 +53,6 @@ $$P(\theta \mid D, I) = \frac{P(D \mid \theta, I) P(\theta \mid I)}{P(D \mid I)}
 ## Linked References
 
 - [[Frequentist confidence intervals versus Bayesian credible regions]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

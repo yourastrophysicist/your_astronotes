@@ -27,8 +27,8 @@ Perri & Cameron (1974), Mizuno (1980), Pollack et al. (1996):
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[21_Protoplanetary_Disks_and_Planet_Formation_Mechanisms]]
+- Exoplanetary Astrophysics
+- 21 Protoplanetary Disks and Planet Formation Mechanisms
 - [[Pebble accretion and planetary orbital migration]]
 - [[Exoplanet demographic distributions and survey completeness]]
 
@@ -38,6 +38,6 @@ Perri & Cameron (1974), Mizuno (1980), Pollack et al. (1996):
 
 - [[Exoplanet demographic distributions and survey completeness]]
 - [[Pebble accretion and planetary orbital migration]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

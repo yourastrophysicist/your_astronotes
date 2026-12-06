@@ -33,7 +33,7 @@ Because the proposal moves along vectors defined by the walker distribution itse
 - [[Nested sampling algorithm and Bayesian evidence computation]]
 - [[Goodman-Weare Affine Invariant Ensemble Sampler]]
 - [[Metropolis-Hastings Algorithm]]
-- [[Astrophysics_Laboratory_2_MOC]]
-- [[Computational_Astrophysics_MOC]]
+- Astrophysics Laboratory 2
+- Computational Astrophysics
 
 

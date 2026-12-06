@@ -36,10 +36,10 @@ $$\sigma_8 \equiv \sigma(R = 8\,h^{-1}\,\text{Mpc}) \qquad [1.45]$$
 
 assumptions: a volume $V = L^3$ large enough to be representative; a statistically homogeneous and isotropic field; ergodicity.
 
-1. **Fourier series.** $\Delta(\vec x) = \sum_k \delta_k\,e^{i\vec k\cdot\vec x}$ with $k_i = 2\pi n_i/L$ [1.21], [1.22], and $\delta_k = \frac{1}{V}\int_V\Delta(\vec x)e^{-i\vec k\cdot\vec x}d^3x$ [1.23]. $\delta_{k=0} = 0$ (zero mean); $\delta_{-k} = \delta_k^*$ (real field).
+1. **Fourier series.** $\Delta(\vec x) = \sum_k \delta_k\,e^{i\vec k\cdot\vec x}$ with $k_i = 2\pi n_i/L$ [1.21], [1.22], and $\delta_k = \frac{1}{V}\int_V\Delta(\vec x)e^{-i\vec k\cdot\vec x}d^3x$ [1.23]. $\delta_{k=0} = 0$ (zero mean); $\delta_{-k} = \delta_k^\ast$ (real field).
 2. **variance by Parseval.** $\sigma^2 = \langle\Delta^2\rangle = \sum_k\langle\delta_k^2\rangle$ [1.24], [1.25]. in the continuum and for isotropy, $\sigma^2 = \frac{1}{2\pi^2}\int P(k)k^2dk$ with $P(k) \equiv \langle\delta_k^2\rangle$ [1.25b]. $P$ has units of volume.
 3. **covariance is $\xi$.** for a point sample, $d^2P = n_V^2[1+\xi]dV_1dV_2$ and for the fluid $d^2P \propto \langle\rho(\vec x)\rho(\vec x+\vec r)\rangle$. expanding $\langle\Delta(\vec x)\Delta(\vec x+\vec r)\rangle$ gives $\langle\rho\rho\rangle/\langle\rho\rangle^2 - 1 = \xi(r)$ [1.29], [1.30]: "these are essentially the same thing".
-4. **insert the Fourier series.** $\xi(r) = \frac{1}{V}\int\Delta(\vec x)\Delta(\vec x+\vec r)d^3x = \sum_{k,k'}\delta_k\delta^*_{k'}\frac{1}{V}\int e^{i(\vec k - \vec k')\cdot\vec x}d^3x\;e^{-i\vec k'\cdot\vec r}$. the volume integral kills $k \ne k'$, leaving $\xi(r) = \sum_k\langle\delta_k^2\rangle e^{-i\vec k\cdot\vec r}$, i.e. [1.31]. inverting gives [1.32], the Wiener-Khinchin theorem.
+4. **insert the Fourier series.** $\xi(r) = \frac{1}{V}\int\Delta(\vec x)\Delta(\vec x+\vec r)d^3x = \sum_{k,k'}\delta_k\delta^\ast_{k'}\frac{1}{V}\int e^{i(\vec k - \vec k')\cdot\vec x}d^3x\;e^{-i\vec k'\cdot\vec r}$. the volume integral kills $k \ne k'$, leaving $\xi(r) = \sum_k\langle\delta_k^2\rangle e^{-i\vec k\cdot\vec r}$, i.e. [1.31]. inverting gives [1.32], the Wiener-Khinchin theorem.
 5. **angular integral.** the field is real, so keep $\cos(kr\cos\theta)$. integrate over directions: $\frac{1}{4\pi}\int\cos(kr\cos\theta)\,d\Omega = \frac{\sin kr}{kr}$. this gives [1.33].
 6. **limits.** $r \to 0$: $\sin kr/kr \to 1$, so $\xi(0)$ is the total variance [1.34]. $kr \gg 1$: $\sin kr/kr \to 0$. the factor is a **window**: at scale $r$ only $k \lesssim 1/r$ contribute; shorter waves average out.
 7. **spheres.** smoothing with a top hat of radius $R$ multiplies $\delta_k$ by $W_R(k)$, the Fourier transform of the top hat. so $\sigma^2(R)$ is [1.34] with $W_R^2$ inside [1.44]. as $R \to 0$, $W_R \to 1$ and $\sigma^2(R) \to \langle\sigma^2\rangle$.
@@ -88,8 +88,8 @@ likely oral questions:
 - [[Matter power spectrum and BAO]]
 - [[Mass fluctuation spectrum and the Harrison-Zeldovich spectrum]]
 - [[Galaxy power spectrum and Poisson shot noise]]
-- [[Power spectrum as the diagonal covariance in Fourier space, and the two step inference]]
-- [[Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations]]
+- Power spectrum as the diagonal covariance in Fourier space, and the two step inference
+- Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations
 - [[Observational_Cosmology_MOC]]
 
 ## sources

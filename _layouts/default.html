@@ -678,18 +678,18 @@ main {
 }
 
   </style>
-  <link rel="stylesheet" id="theme-stylesheet" href="{{ '/assets/css/style.css?v=13' | relative_url }}" onerror="if(!this.dataset.retried){this.dataset.retried=1;this.href='{{ site.baseurl }}'+'/assets/css/style.css'}">
+  <link rel="stylesheet" id="theme-stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}" onerror="if(!this.dataset.retried){this.dataset.retried=1;this.href='{{ site.baseurl }}'+'/assets/css/style.css'}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@300;400&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="{{ '/assets/css/velocity.css?v=2' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/layout.css?v=1' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/site-theme.css?v=3' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/velocity.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/layout.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site-theme.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" type="image/png" href="/img/favicon.png?v=2">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=2">
   <meta name="theme-color" content="#f2f2f2">
-  <script src="{{ '/assets/js/site-data.js?v=13' | relative_url }}" onerror="if(!this.dataset.retried){this.dataset.retried=1;var s=document.createElement('script');s.src='{{ site.baseurl }}'+'/assets/js/site-data.js';document.head.appendChild(s);}"></script>
-  <script src="{{ '/assets/js/app.js?v=14' | relative_url }}" onerror="if(!this.dataset.retried){this.dataset.retried=1;var s=document.createElement('script');s.src='{{ site.baseurl }}'+'/assets/js/app.js';document.head.appendChild(s);}"></script>
+  <script src="{{ '/assets/js/site-data.js' | relative_url }}?v={{ site.time | date: '%s' }}" onerror="if(!this.dataset.retried){this.dataset.retried=1;var s=document.createElement('script');s.src='{{ site.baseurl }}'+'/assets/js/site-data.js';document.head.appendChild(s);}"></script>
+  <script src="{{ '/assets/js/app.js' | relative_url }}?v={{ site.time | date: '%s' }}" onerror="if(!this.dataset.retried){this.dataset.retried=1;var s=document.createElement('script');s.src='{{ site.baseurl }}'+'/assets/js/app.js';document.head.appendChild(s);}"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
   <script>
@@ -702,33 +702,104 @@ main {
       return count;
     }
 
+    function repairMathHTML(html) {
+      if (!html || html.indexOf('$') === -1) return html;
+      if (html.indexOf('<em') === -1 && html.indexOf('<i') === -1 && html.indexOf('<strong') === -1) return html;
+
+      var repaired = html.replace(/<(em|i)[^>]*>([\s\S]*?)<\/\1>/gi, function(emMatch, tag, innerText, offset, fullStr) {
+        var charBefore = offset > 0 ? fullStr.charAt(offset - 1) : '';
+        var charAfter = (offset + emMatch.length < fullStr.length) ? fullStr.charAt(offset + emMatch.length) : '';
+        var isAsterisk = (charBefore === '_' || charBefore === '^') ||
+          (charBefore === '{' && offset >= 2 && (fullStr.charAt(offset - 2) === '_' || fullStr.charAt(offset - 2) === '^'));
+        var delim = isAsterisk ? '*' : '_';
+
+        if (/[\{\}\\\^\_\=\<\>]/.test(innerText)) return delim + innerText + delim;
+        if (charBefore && !/\s/.test(charBefore) && /[\w\}\)\]\$\\]/.test(charBefore)) {
+          return delim + innerText + delim;
+        }
+        if (charAfter && !/\s/.test(charAfter) && /[\{\$\\]/.test(charAfter)) {
+          return delim + innerText + delim;
+        }
+        if (countSingleDollars(fullStr.substring(0, offset)) % 2 !== 0) {
+          return delim + innerText + delim;
+        }
+        return emMatch;
+      });
+
+      repaired = repaired.replace(/<(strong|b)[^>]*>([\s\S]*?)<\/\1>/gi, function(match, tag, innerText, offset, fullStr) {
+        if (countSingleDollars(fullStr.substring(0, offset)) % 2 !== 0) {
+          var charBefore = offset > 0 ? fullStr.charAt(offset - 1) : '';
+          var isAsterisk = (charBefore === '_' || charBefore === '^');
+          return (isAsterisk ? '**' : '__') + innerText + (isAsterisk ? '**' : '__');
+        }
+        return match;
+      });
+
+      return repaired;
+    }
+
     function sanitizeMathInDOM(root) {
       if (!root) root = document.querySelector('.markdown-body') || document.body;
+      var blockTags = { P:1, UL:1, OL:1, LI:1, TD:1, TH:1, DD:1, DT:1, BLOCKQUOTE:1, TABLE:1, PRE:1, DIV:1, H1:1, H2:1, H3:1, H4:1, H5:1, H6:1 };
       var selector = 'p, li, td, th, h1, h2, h3, h4, h5, h6, dd, dt, blockquote';
       var nodes = root.querySelectorAll(selector);
+
+      function repairDirectRuns(el) {
+        var child = el.firstChild;
+        var run = [];
+        function flushRun() {
+          if (run.length === 0) return;
+          var hasTextDollar = false;
+          var hasEm = false;
+          for (var i = 0; i < run.length; i++) {
+            var n = run[i];
+            if (n.nodeType === 3 && n.nodeValue && n.nodeValue.indexOf('$') !== -1) hasTextDollar = true;
+            if (n.nodeType === 1) {
+              var t = n.tagName.toUpperCase();
+              if (t === 'EM' || t === 'I' || t === 'STRONG' || t === 'B') hasEm = true;
+              if (n.textContent && n.textContent.indexOf('$') !== -1) hasTextDollar = true;
+            }
+          }
+          if (hasTextDollar && hasEm) {
+            var tmp = document.createElement('div');
+            for (var j = 0; j < run.length; j++) {
+              tmp.appendChild(run[j].cloneNode(true));
+            }
+            var origHtml = tmp.innerHTML;
+            var fixedHtml = repairMathHTML(origHtml);
+            if (fixedHtml !== origHtml) {
+              tmp.innerHTML = fixedHtml;
+              var insertBeforeNode = run[0];
+              var parent = insertBeforeNode.parentNode;
+              while (tmp.firstChild) {
+                parent.insertBefore(tmp.firstChild, insertBeforeNode);
+              }
+              for (var k = 0; k < run.length; k++) {
+                if (run[k].parentNode === parent) parent.removeChild(run[k]);
+              }
+            }
+          }
+          run = [];
+        }
+        while (child) {
+          var next = child.nextSibling;
+          if (child.nodeType === 1 && blockTags[child.tagName.toUpperCase()]) {
+            flushRun();
+          } else {
+            run.push(child);
+          }
+          child = next;
+        }
+        flushRun();
+      }
+
       nodes.forEach(function(el) {
-        if (el.querySelector('p, li, td, th, dd, dt, blockquote')) return;
+        if (el.querySelector('p, ul, ol, li, td, th, dd, dt, blockquote, table, pre, div, h1, h2, h3, h4, h5, h6')) {
+          repairDirectRuns(el);
+          return;
+        }
         var html = el.innerHTML;
-        if (html.indexOf('$') === -1) return;
-        if (html.indexOf('<em') === -1 && html.indexOf('<i') === -1) return;
-
-        var repaired = html.replace(/<(em|i)[^>]*>([\s\S]*?)<\/\1>/gi, function(emMatch, tag, innerText, offset, fullStr) {
-          if (/[\{\}\\\^\_\=\<\>]/.test(innerText)) return '_' + innerText + '_';
-          var charBefore = offset > 0 ? fullStr.charAt(offset - 1) : '';
-          var charAfter = (offset + emMatch.length < fullStr.length) ? fullStr.charAt(offset + emMatch.length) : '';
-          if (charBefore && !/\s/.test(charBefore) && /[\w\}\$\\]/.test(charBefore)) {
-            return '_' + innerText + '_';
-          }
-          if (charAfter && !/\s/.test(charAfter) && /[\{\$\\]/.test(charAfter)) {
-            return '_' + innerText + '_';
-          }
-          var dollarsBefore = countSingleDollars(fullStr.substring(0, offset));
-          if (dollarsBefore % 2 !== 0) {
-            return '_' + innerText + '_';
-          }
-          return emMatch;
-        });
-
+        var repaired = repairMathHTML(html);
         if (repaired !== html) {
           el.innerHTML = repaired;
         }
@@ -737,6 +808,8 @@ main {
 
     function renderMathWithSanitizer() {
       if (typeof renderMathInElement !== 'function') return;
+      if (window.__anMathRendered) return;
+      window.__anMathRendered = true;
       try {
         sanitizeMathInDOM();
       } catch (err) {
@@ -749,6 +822,9 @@ main {
           {left: '\\[', right: '\\]', display: true},
           {left: '\\(', right: '\\)', display: false}
         ],
+        macros: {
+          "\\AA": "\\text{Å}"
+        },
         throwOnError: false,
         strict: false
       });

@@ -56,8 +56,8 @@ with projection vector $w = (1, \alpha, -\beta)^T$.
 This model delivers completely debiased, robust cosmological constraints from modern datasets (Pantheon+, DES-SN5YR).
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[09_Bayesian_Hierarchical_Models_for_Type_Ia_Supernovae]]
+- Astro-Statistics_and_Cosmology_MOC
+- 09 Bayesian Hierarchical Models for Type Ia Supernovae
 - [[Multivariate Gaussian conditioning and marginalization]]
 - [[Generalized least squares and correlated measurement errors]]
 
@@ -65,6 +65,6 @@ This model delivers completely debiased, robust cosmological constraints from mo
 
 ## Linked References
 
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

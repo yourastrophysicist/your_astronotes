@@ -22,7 +22,7 @@ $$Y_{\text{biweight}} = M + \frac{\sum (y_i - M) (1 - u_i^2)^2}{\sum (1 - u_i^2)
 Typically with tuning constant $c = 6.0$ or $c = 9.0$.
 
 ## Related Notes
-- [[Malavolta 10 - Light Curve Filtering and Detrending Techniques]]
+- Malavolta 10 - Light Curve Filtering and Detrending Techniques
 - [[Savitzky-Golay Filtering for Stellar Time Series]]
 
 
@@ -31,6 +31,6 @@ Typically with tuning constant $c = 6.0$ or $c = 9.0$.
 
 - [[Laboratory Exercise - TESS Target Pixel Extraction and Filtering]]
 - [[Savitzky-Golay Filtering for Stellar Time Series]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

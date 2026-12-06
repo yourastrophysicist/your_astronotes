@@ -11,11 +11,11 @@ $$x_{n+1} = x_n + \omega (g(x_n) - x_n)$$
 equivalently
 $$x_{n+1} = (1 - \omega) x_n + \omega g(x_n)$$
 
-if the iteration converges with rate $\lvert g'(x^*)\rvert$ slowly approaching 1, overrelaxation can accelerate it dramatically by canceling the leading error mode.
+if the iteration converges with rate $\lvert g'(x^\ast)\rvert$ slowly approaching 1, overrelaxation can accelerate it dramatically by canceling the leading error mode.
 
 ## the formula
 
-for vanilla relaxation the error obeys $e_{n+1} \approx g'(x^*) e_n$. for overrelaxation:
+for vanilla relaxation the error obeys $e_{n+1} \approx g'(x^\ast) e_n$. for overrelaxation:
 
 $$e_{n+1} \approx [1 + \omega(g'(x^*) - 1)] e_n$$
 
@@ -23,7 +23,7 @@ this multiplier vanishes when
 
 $$\omega^* = \frac{1}{1 - g'(x^*)}$$
 
-at this *optimal* $\omega^*$, the error contracts in one step (well, in the linearized regime). in practice $g'$ is unknown, but a few iterations let me estimate it from successive errors:
+at this *optimal* $\omega^\ast$, the error contracts in one step (well, in the linearized regime). in practice $g'$ is unknown, but a few iterations let me estimate it from successive errors:
 
 $$\lvert g'(x^*)\rvert \approx \frac{\lvert x_{n+1} - x_n\rvert}{\lvert x_n - x_{n-1}\rvert}$$
 

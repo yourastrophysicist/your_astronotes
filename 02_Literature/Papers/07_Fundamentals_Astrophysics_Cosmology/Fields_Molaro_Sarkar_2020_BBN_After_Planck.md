@@ -53,4 +53,4 @@ Planck's CMB-derived $\Omega_bh^2 = 0.02237\pm0.00015$ (see [[Planck_Collaborati
 ## Vault Cross-References
 - Core Theory: [[Big Bang nucleosynthesis]], [[BBN_concordance_with_CMB]]
 - Related: [[Saha equation and recombination]]
-- Map of Content: [[Fundamentals_Astrophysics_Cosmology_MOC]], [[Cosmology_of_the_Early_Universe_MOC]]
+- Map of Content: [[Fundamentals_Astrophysics_Cosmology_MOC]]

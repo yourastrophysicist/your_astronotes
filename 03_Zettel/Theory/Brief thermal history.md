@@ -101,7 +101,7 @@ at energies above what any accelerator can reach, the early universe is the only
 
 ## worked example
 
-$t \simeq 1\ \text{s}\,(T/1\ \text{MeV})^{-2}$ in the radiation era, with $g_* \approx 10$:
+$t \simeq 1\ \text{s}\,(T/1\ \text{MeV})^{-2}$ in the radiation era, with $g_\ast \approx 10$:
 
 - $T = 1$ MeV: 1 s, neutrinos decouple
 - $T = 0.1$ MeV: 100 s, nuclei form

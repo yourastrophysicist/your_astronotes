@@ -18,7 +18,7 @@ this is the Newton iteration. geometrically: draw the tangent at $x_n$, slide al
 
 ## convergence - quadratic when it works
 
-assuming $f'(x^*) \neq 0$ at the root and starting "close enough":
+assuming $f'(x^\ast) \neq 0$ at the root and starting "close enough":
 
 $$\lvert x_{n+1} - x^*\rvert \leq C \lvert x_n - x^*\rvert^2$$
 

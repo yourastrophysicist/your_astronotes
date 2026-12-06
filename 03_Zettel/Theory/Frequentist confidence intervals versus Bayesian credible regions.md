@@ -47,8 +47,8 @@ $$L(\theta) \propto \theta^3 (1-\theta)^9$$
 - **Frequentist result**: The p-values and confidence intervals differ because the tail areas sum over different unobserved experimental outcomes, yielding different conclusions from identical observed data.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[04_Frequentist_vs_Bayesian_Inference_and_Confidence_Intervals]]
+- Astro-Statistics_and_Cosmology_MOC
+- 04 Frequentist vs Bayesian Inference and Confidence Intervals
 - [[Cox theorem and probability as extended logic]]
 - [[Lindley paradox in statistical hypothesis testing]]
 
@@ -58,6 +58,6 @@ $$L(\theta) \propto \theta^3 (1-\theta)^9$$
 
 - [[Bernstein-von Mises theorem and Bayesian asymptotics]]
 - [[Cox theorem and probability as extended logic]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

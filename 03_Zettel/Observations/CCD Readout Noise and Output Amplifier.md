@@ -35,7 +35,7 @@ Typical astronomical CCD readout noise ranges from $2\, e^-$ to $8\, e^-\text{ r
 - [[CCD Dark Current and Thermal Generation]]
 - [[Bias Frame and Electronic Offset]]
 - [[Janesick Photon Transfer Method for Gain and Readout Noise]]
-- [[Piotto 04 - CCD Photometry and Noise Characterization]]
+- Piotto 04 - CCD Photometry and Noise Characterization
 
 
 
@@ -45,6 +45,6 @@ Typical astronomical CCD readout noise ranges from $2\, e^-$ to $8\, e^-\text{ r
 - [[CCD Dark Current and Thermal Generation]]
 - [[Janesick Photon Transfer Method for Gain and Readout Noise]]
 - [[Quantum Efficiency in Astronomical Detectors]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

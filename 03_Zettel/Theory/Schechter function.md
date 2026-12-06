@@ -13,8 +13,8 @@ Paul Schechter (1976, ApJ 203, 297) proposed an analytic parametrization of the 
 $$\boxed{\Phi(L)\, dL = \frac{\Phi^*}{L^*} \left(\frac{L}{L^*}\right)^\alpha \exp\!\left(-\frac{L}{L^*}\right) dL}$$
 
 The three parameters and their physical dimensions.
-- $\Phi^*$ - Normalization constant representing the characteristic number density of galaxies per unit volume (units - $\mathrm{Mpc}^{-3}$ or $h^3\,\mathrm{Mpc}^{-3}$).
-- $L^*$ - Characteristic luminosity (the "knee" of the distribution), dividing the faint power-law regime from the exponential cutoff.
+- $\Phi^\ast$ - Normalization constant representing the characteristic number density of galaxies per unit volume (units - $\mathrm{Mpc}^{-3}$ or $h^3\,\mathrm{Mpc}^{-3}$).
+- $L^\ast$ - Characteristic luminosity (the "knee" of the distribution), dividing the faint power-law regime from the exponential cutoff.
 - $\alpha$ - Faint-end slope parameter (dimensionless). For typical optical bands in the local universe, $\alpha \approx -1.1$ to $-1.3$.
 
 ---
@@ -29,27 +29,27 @@ Conserving total galaxy number per unit volume across the differential element.
 
 $$|\Phi(M)\, dM| = |\Phi(L)\, dL| \implies \Phi(M) = \Phi(L) \left|\frac{dL}{dM}\right|$$
 
-Step 1 - Compute the derivative of $L(M) = L^* 10^{-0.4(M - M^*)} = L^* \exp[-0.4 \ln(10)(M - M^*)]$.
+Step 1 - Compute the derivative of $L(M) = L^\ast 10^{-0.4(M - M^\ast)} = L^\ast \exp[-0.4 \ln(10)(M - M^\ast)]$.
 
 $$\frac{dL}{dM} = L^* \cdot (-0.4 \ln 10) \cdot 10^{-0.4(M - M^*)}$$
 
 $$\left|\frac{dL}{dM}\right| = 0.4 \ln(10)\, L^*\, 10^{-0.4(M - M^*)}$$
 
-Step 2 - Substitute $L/L^*$ and $|dL/dM|$ into the Schechter formula.
+Step 2 - Substitute $L/L^\ast$ and $|dL/dM|$ into the Schechter formula.
 
 $$\Phi(M) = \left[ \frac{\Phi^*}{L^*} \left(10^{-0.4(M - M^*)}\right)^\alpha \exp\left(-10^{-0.4(M - M^*)}\right) \right] \times \left[ 0.4 \ln(10)\, L^*\, 10^{-0.4(M - M^*)} \right]$$
 
-Notice that $L^*$ cancels completely.
+Notice that $L^\ast$ cancels completely.
 
 $$\Phi(M) = 0.4 \ln(10)\, \Phi^* \left(10^{-0.4(M - M^*)}\right)^{\alpha + 1} \exp\left[-10^{-0.4(M - M^*)}\right]$$
 
-Step 3 - Invert the exponent sign using $-(M - M^*) = M^* - M$.
+Step 3 - Invert the exponent sign using $-(M - M^\ast) = M^\ast - M$.
 
 $$\boxed{\Phi(M)\, dM = 0.4 \ln(10)\, \Phi^*\, 10^{0.4(\alpha+1)(M^* - M)} \exp\left[-10^{0.4(M^* - M)}\right] dM}$$
 
 ### Asymptotic Slopes on the Magnitude Blackboard
-- **Faint End ($M \gg M^*$, $L \ll L^*$) -**
-  The exponential term approaches 1 - $\exp[-10^{0.4(M^* - M)}] \to 1$.
+- **Faint End ($M \gg M^\ast$, $L \ll L^\ast$) -**
+  The exponential term approaches 1 - $\exp[-10^{0.4(M^\ast - M)}] \to 1$.
   Therefore.
   $$\Phi(M) \approx 0.4 \ln(10)\, \Phi^*\, 10^{0.4(\alpha+1)(M^* - M)}$$
   Taking $\log_{10}$ of both sides.
@@ -57,8 +57,8 @@ $$\boxed{\Phi(M)\, dM = 0.4 \ln(10)\, \Phi^*\, 10^{0.4(\alpha+1)(M^* - M)} \exp\
   The logarithmic slope on a plot of $\log_{10}\Phi(M)$ versus $M$ is.
   $$\frac{d\log_{10}\Phi(M)}{dM} = -0.4(\alpha+1)$$
   For a typical slope $\alpha = -1.2$, the slope is $-0.4(-0.2) = +0.08$ (count increases towards fainter magnitudes).
-- **Bright End ($M \ll M^*$, $L \gg L^*$) -**
-  The double-exponential term dominates - $\exp[-10^{0.4(M^* - M)}]$ plunges sharply to zero, creating an exponential cutoff.
+- **Bright End ($M \ll M^\ast$, $L \gg L^\ast$) -**
+  The double-exponential term dominates - $\exp[-10^{0.4(M^\ast - M)}]$ plunges sharply to zero, creating an exponential cutoff.
 
 ---
 
@@ -67,7 +67,7 @@ $$\boxed{\Phi(M)\, dM = 0.4 \ln(10)\, \Phi^*\, 10^{0.4(\alpha+1)(M^* - M)} \exp\
 The Schechter function emerges naturally from the convolution of.
 1. The **halo mass function** $dn/dM_h$ (Press-Schechter 1974; Sheth-Tormen 2001), which exhibits a power law at low halo masses and an exponential cutoff at the high-mass end.
    $$\frac{dn}{dM_h} \propto M_h^{-(1 + \gamma)} \exp\left[-\left(\frac{M_h}{M_*}\right)^\delta\right]$$
-2. The **stellar-to-halo mass relation** $M_*(M_h)$, which peaks at $M_h \approx 10^{12} M_\odot$ with efficiency $\sim 20\%$ and drops sharply at both lower masses (supernova feedback) and higher masses (virial shock heating and AGN radio-mode feedback).
+2. The **stellar-to-halo mass relation** $M_\ast(M_h)$, which peaks at $M_h \approx 10^{12} M_\odot$ with efficiency $\sim 20\%$ and drops sharply at both lower masses (supernova feedback) and higher masses (virial shock heating and AGN radio-mode feedback).
 
 ---
 

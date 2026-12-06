@@ -22,7 +22,7 @@ a central IMBH should produce a **central velocity dispersion cusp**. detected b
 - HST + VLT-MUSE integrated-field spectroscopy of the central few arcsec.
 - proper motions of individual cluster stars from multi-epoch HST.
 
-predicted signature: $\sigma_v(r)$ rises sharply within the BH influence radius $r_h \sim G M_{\rm BH}/\sigma_*^2$.
+predicted signature: $\sigma_v(r)$ rises sharply within the BH influence radius $r_h \sim G M_{\rm BH}/\sigma_\ast^2$.
 
 problem: GCs are crowded, IMBH influence radii are small ($< 1$" for $10^3\,M_\odot$ at $\sim 10$ kpc), and the signal is degenerate with mass-segregated stellar dark remnants.
 

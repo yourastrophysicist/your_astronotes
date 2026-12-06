@@ -21,14 +21,14 @@ where:
 Computed using high-precision JPL DE430 ephemerides via `jplephem` (Eastman et al. 2010).
 
 ## Related Notes
-- [[Malavolta 03 - Science Frame Correction and Error Propagation]]
-- [[Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling]]
+- Malavolta 03 - Science Frame Correction and Error Propagation
+- Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling
 
 
 
 ## Linked References
 
 - [[Laboratory Exercise - Science Frame Reduction and Error Tracking]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

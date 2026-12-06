@@ -64,7 +64,7 @@ the shape fixes nothing about the amplitude, which "has to be fixed by observati
 ## where it goes wrong
 
 - calling the present small-scale slope $n = -1.2$ primordial. it is shaped by the transfer function (growth suppressed in the radiation era) and by non-linear evolution. only the large-scale $n \simeq 1$ is primordial.
-- confusing $n$ (density spectrum, $P \propto k^n$) with the dimensionless curvature spectrum $\mathcal{P}_\mathcal{R} \propto k^{n_s - 1}$. scale invariance means $n_s = 1$ for both, but $\Delta^2$ of the density is $\propto k^4$ on large scales, not flat. see [[Scalar primordial power spectrum and spectral index]].
+- confusing $n$ (density spectrum, $P \propto k^n$) with the dimensionless curvature spectrum $\mathcal{P}_\mathcal{R} \propto k^{n_s - 1}$. scale invariance means $n_s = 1$ for both, but $\Delta^2$ of the density is $\propto k^4$ on large scales, not flat. see Scalar primordial power spectrum and spectral index.
 - the white-noise argument rules out Poisson seeds, not randomness: the primordial field is still a random (Gaussian) field.
 - forgetting that Planck finds $n_s$ slightly below 1 (Wikipedia quotes $0.968 \pm 0.006$): nearly, not exactly, Harrison-Zeldovich.
 
@@ -85,7 +85,7 @@ likely oral questions:
 - [[Large-scale structure of the present-day universe]]
 - [[Power spectrum and correlation function as a Fourier pair]]
 - [[Matter power spectrum and BAO]]
-- [[Scalar primordial power spectrum and spectral index]]
+- Scalar primordial power spectrum and spectral index
 - [[Linear evolution of perturbations in expanding universe]]
 - [[Observational_Cosmology_MOC]]
 

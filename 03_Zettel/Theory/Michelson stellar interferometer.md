@@ -29,7 +29,7 @@ $$\theta_{\text{interf}} \approx 1.22 \frac{\lambda}{B}$$
 according to the **Van Cittert-Zernike theorem**, the complex fringe visibility $\mathcal{V}(\mathbf{u})$ measured by baseline vector $\mathbf{B}$ is the normalized 2D Fourier transform of the source sky brightness distribution $\mathcal{I}(l,m)$.
 
 ### 1. uniform stellar disk model
-For a single star modeled as a uniform bright circular disk of angular diameter $\theta_*$:
+For a single star modeled as a uniform bright circular disk of angular diameter $\theta_\ast$:
 
 $$\mathcal{I}(\theta) = \begin{cases} I_0 & \text{for } \theta \le \theta_*/2 \\ 0 & \text{for } \theta > \theta_*/2 \end{cases}$$
 

@@ -77,18 +77,18 @@ Statistical distribution of galaxy luminosities, selection effects, and SDSS fou
 *Course slides* - `gal_lf1-01..50`, `gal_lf2-01..26`. *Dispensa* - `dispense_LF1_1_eng-1.pdf` (pp. 1-20). *Synthesis* - `Astrophysics_of_Galaxies.tex` (Part I, pp. 4-12). *Textbooks* - Mo, van den Bosch & White Ch. 2 (pp. 83-89). Binney & Merrifield Ch. 4 (pp. 232-246). *Master Derivation* - Schechter Integrals & Divergence Proof. *Master Graph* - SDSS LF Blackboard Sketch.
 
 - [[Luminosity function definition]]  -  differential $\Phi(L) dL$ and cumulative luminosity functions, volume effects, $1/V_{\max}$ Schmidt method, Malmquist bias (`gal_lf1-01..05`, Mo et al. pp. 83-84, Binney & Merrifield pp. 232-234).
-- [[Schechter function]]  -  Paul Schechter (1976) parametric form - $\Phi(L) dL = \frac{\Phi^*}{L^*} \left(\frac{L}{L^*}\right)^\alpha e^{-L/L^*} dL$, physical interpretation of $\Phi^*, L^*, \alpha$ (`gal_lf1-06..10`, `blanton2003_LF_rband.png`, Mo et al. pp. 84-86, `dispense_LF1_1_eng-1.pdf` p. 4).
-- [[Schechter function in magnitudes]]  -  transformation to absolute magnitudes - $\Phi(M) dM = 0.4\ln(10) \Phi^* 10^{0.4(\alpha+1)(M^*-M)} \exp[-10^{0.4(M^*-M)}] dM$, faint-end slope $0.4(\alpha+1)$ (`gal_lf2-01..04`, `blanton2003_LF_ugiz.png`, `dispense_LF1_1_eng-1.pdf` pp. 4-5, 18).
-- [[Integrals of the Schechter function]]  -  number density $n_{\rm tot} = \Phi^* \Gamma(\alpha+1)$ (converges for $\alpha > -1$), luminosity density $j_{\rm tot} = \Phi^* L^* \Gamma(\alpha+2)$ (converges for $\alpha > -2$), incomplete gamma function integrals (`gal_lf1-11..15`, `dispense_LF1_1_eng-1.pdf` pp. 4-5, Master Derivations and Mathematical Rigor).
+- [[Schechter function]]  -  Paul Schechter (1976) parametric form - $\Phi(L) dL = \frac{\Phi^\ast}{L^\ast} \left(\frac{L}{L^\ast}\right)^\alpha e^{-L/L^\ast} dL$, physical interpretation of $\Phi^\ast, L^\ast, \alpha$ (`gal_lf1-06..10`, `blanton2003_LF_rband.png`, Mo et al. pp. 84-86, `dispense_LF1_1_eng-1.pdf` p. 4).
+- [[Schechter function in magnitudes]]  -  transformation to absolute magnitudes - $\Phi(M) dM = 0.4\ln(10) \Phi^\ast 10^{0.4(\alpha+1)(M^\ast-M)} \exp[-10^{0.4(M^\ast-M)}] dM$, faint-end slope $0.4(\alpha+1)$ (`gal_lf2-01..04`, `blanton2003_LF_ugiz.png`, `dispense_LF1_1_eng-1.pdf` pp. 4-5, 18).
+- [[Integrals of the Schechter function]]  -  number density $n_{\rm tot} = \Phi^\ast \Gamma(\alpha+1)$ (converges for $\alpha > -1$), luminosity density $j_{\rm tot} = \Phi^\ast L^\ast \Gamma(\alpha+2)$ (converges for $\alpha > -2$), incomplete gamma function integrals (`gal_lf1-11..15`, `dispense_LF1_1_eng-1.pdf` pp. 4-5, Master Derivations and Mathematical Rigor).
 - [[Double power-law modified Schechter]]  -  deviations at bright/faint ends, high-$z$ quasar and galaxy LFs (`gal_lf1-41..50`, Mo et al. p. 86).
-- [[Petrosian radius]]  -  Petrosian ratio $\eta(r) = I(r)/\langle I\rangle_{<r}$, SDSS Petrosian radius $r_P$ where $\eta(r_P) = 0.2$, cosmological $(1+z)^4$ surface brightness independence (`gal_lf2-05..08`, `dispense_LF1_1_eng-1.pdf` pp. 12-16, `Astrophysics_of_Galaxies.tex` pp. 8-9).
+- [[Petrosian radius]]  -  Petrosian ratio $\eta(r) = I(r)/\langle I\rangle_{< r}$, SDSS Petrosian radius $r_P$ where $\eta(r_P) = 0.2$, cosmological $(1+z)^4$ surface brightness independence (`gal_lf2-05..08`, `dispense_LF1_1_eng-1.pdf` pp. 12-16, `Astrophysics_of_Galaxies.tex` pp. 8-9).
 - [[SDSS overview]]  -  Sloan Digital Sky Survey 2.5m telescope, five-band $ugriz$ filter system, spectroscopic fiber plug plates, K-corrections (`gal_lf2-09..12`, `blanton2003_kcorrection.png`, `dispense_LF1_1_eng-1.pdf` pp. 8-11, `Astrophysics_of_Galaxies.tex` p. 16).
 
 ### Master Derivations & Mathematical Rigor (Block 1)
 1. **Schechter Integrals & Asymptotic Divergence**:
    $$\Phi(L) dL = \phi^* \left(\frac{L}{L^*}\right)^\alpha e^{-L/L^*} \frac{dL}{L^*} \xrightarrow{x \equiv L/L^*} \phi^* x^\alpha e^{-x} dx$$
-   - Total Number Density: $n_{\rm gal} = \phi^* \int_0^\infty x^\alpha e^{-x} dx = \phi^* \Gamma(\alpha+1)$. Converges if and only if $\alpha > -1$. Since observed $\alpha \approx -1.2 \le -1$, $n_{\rm gal}$ diverges at $L \to 0$.
-   - Total Luminosity Density: $j = \phi^* L^* \int_0^\infty x^{\alpha+1} e^{-x} dx = \phi^* L^* \Gamma(\alpha+2)$. Converges if and only if $\alpha > -2$. Since $\alpha \approx -1.2 > -2$, $j$ is finite and dominated by galaxies near $L^*$.
+   - Total Number Density: $n_{\rm gal} = \phi^\ast \int_0^\infty x^\alpha e^{-x} dx = \phi^\ast \Gamma(\alpha+1)$. Converges if and only if $\alpha > -1$. Since observed $\alpha \approx -1.2 \le -1$, $n_{\rm gal}$ diverges at $L \to 0$.
+   - Total Luminosity Density: $j = \phi^\ast L^\ast \int_0^\infty x^{\alpha+1} e^{-x} dx = \phi^\ast L^\ast \Gamma(\alpha+2)$. Converges if and only if $\alpha > -2$. Since $\alpha \approx -1.2 > -2$, $j$ is finite and dominated by galaxies near $L^\ast$.
 2. **Magnitude Transformation**:
    $$M - M^* = -2.5 \log_{10}(L/L^*) \implies L/L^* = 10^{-0.4(M-M^*)}$$
    $$\left|\frac{dL}{dM}\right| = 0.4 \ln(10) L \implies \Phi(M) dM = 0.4 \ln(10) \phi^* 10^{-0.4(\alpha+1)(M-M^*)} \exp\left[-10^{-0.4(M-M^*)}\right] dM$$
@@ -105,13 +105,13 @@ Statistical segregation of galaxies into active and quiescent families.
 *Course slides* - `gal_lf3-01..32`, `gal_morph-40..47`. *Dispensa* - `dispense_LF1_1_eng-1.pdf` (pp. 21-27). *Synthesis* - `Astrophysics_of_Galaxies.tex` (Part I pp. 12-15, Part II pp. 16-26). *Textbooks* - Mo, van den Bosch & White Ch. 2 (pp. 86-89, 94-103). Peter Schneider Ch. 4 & Ch. 6 (pp. 273-285). *Master Graph* - Color Bimodality & CMD, The Madau Plot, and Morphology-Density Relation.
 
 - [[Red sequence and blue cloud]]  -  color-magnitude bimodality, passively evolving red sequence vs star-forming blue cloud (`gal_lf3-01..03`, `baldry2004_CMD.png`, Mo et al. pp. 86-88, `Astrophysics_of_Galaxies.tex` pp. 12-14).
-- [[Color bimodality of galaxies]]  -  Baldry et al. (2004) separate luminosity functions, Strateva et al. (2001) $u-r = 2.22$ boundary, characteristic transition mass $M_* \sim 3 \times 10^{10} M_\odot$ (`gal_lf3-04..05`, `baldry2004_LF_color.png`, `strateva2001_bimodality.png`, `Astrophysics_of_Galaxies.tex` pp. 14-15).
+- [[Color bimodality of galaxies]]  -  Baldry et al. (2004) separate luminosity functions, Strateva et al. (2001) $u-r = 2.22$ boundary, characteristic transition mass $M_\ast \sim 3 \times 10^{10} M_\odot$ (`gal_lf3-04..05`, `baldry2004_LF_color.png`, `strateva2001_bimodality.png`, `Astrophysics_of_Galaxies.tex` pp. 14-15).
 - [[Green valley and quenching tracks]]  -  intermediate underdense valley, fast quenching (mergers, AGN blowout) vs slow quenching (gas starvation, morphological quenching) (`gal_lf3-06..09`, `Astrophysics_of_Galaxies.tex` p. 15).
 - [[Galaxy color, density and morphology]]  -  Dressler (1997) morphology-density relation in clusters, Fasano et al. (2012) morphological fraction evolution (`gal_morph-40..47`, `dressler1997_morph_density.png`, `fasano2012_morph_fractions.png`, `fasano2012_morph_density.png`, `fasano2012_morph_radius.png`, `dispense_LF1_1_eng-1.pdf` pp. 25-26, `Astrophysics_of_Galaxies.tex` pp. 25-26, 40-42).
 - [[CAS galaxy classification]]  -  Concentration $C = 5\log_{10}(r_{80}/r_{20})$, Asymmetry $A = \frac{\sum \lvert I_0 - I_{180}\rvert}{2\sum \lvert I_0\rvert} - B_{180}$, Smoothness/Clumpiness $S = \frac{\sum \lvert I_0 - I_s\rvert}{\sum \lvert I_0\rvert} - B_s$ (Conselice 2003) (`gal_morph-31..39`, `conselice2003_CAS_diagram.png`, `conselice2003_A_vs_S.png`, `conselice2003_C_vs_type.png`, paper `Concentraz_Conselice-1.pdf`, `Astrophysics_of_Galaxies.tex` pp. 27-30).
 - [[Deep-field surveys]]  -  Hubble Ultra Deep Field (HUDF), GOODS, COSMOS, Steidel et al. (1996) Lyman-Break Galaxy (LBG) color selection (`beckwith2006_HUDF.png`, `madau2014_survey_sizes.png`, `steidel1996_LBG_spectra.png`, `Astrophysics_of_Galaxies.tex` pp. 17-19, 34).
 - [[UV luminosity function]]  -  rest-frame UV LF from $z = 0$ to $z = 8$, steep faint-end slope $\alpha \sim -1.7$ to $-2.0$ at high redshift (`madau2014_UV_LF_evol.png`, `bouwens2015_UV_LF.png`, `madau2014_SED_templates.png`, `dispense_LF1_1_eng-1.pdf` pp. 21-22, `Astrophysics_of_Galaxies.tex` pp. 20-22).
-- [[Madau plot]]  -  cosmic star formation rate density $\rho_{\rm SFR}(z)$, cosmic noon peak at $z \approx 1.5 - 2$, stellar mass density growth $\rho_*(z)$ (`madau2014_SFR_history.png`, `bouwens2015_SFR_density.png`, `madau2014_stellar_mass.png`, `dispense_LF1_1_eng-1.pdf` pp. 22-23, `Astrophysics_of_Galaxies.tex` pp. 23-25, Mo et al. pp. 100-103).
+- [[Madau plot]]  -  cosmic star formation rate density $\rho_{\rm SFR}(z)$, cosmic noon peak at $z \approx 1.5 - 2$, stellar mass density growth $\rho_\ast(z)$ (`madau2014_SFR_history.png`, `bouwens2015_SFR_density.png`, `madau2014_stellar_mass.png`, `dispense_LF1_1_eng-1.pdf` pp. 22-23, `Astrophysics_of_Galaxies.tex` pp. 23-25, Mo et al. pp. 100-103).
 
 ### Master Derivations & Mathematical Rigor (Block 2)
 1. **CAS Non-Parametric Metrics**:
@@ -447,8 +447,8 @@ This defense matrix prepares the student for typical examination questions asked
 
 | Topic # & Subject | Typical Exam Question | Key Blackboard Derivations | Trap Points & Crucial Insights | Target Zettel |
 |  - --- |  - --- |  - --- |  - --- |  - --- |
-| **1. Schechter Function** | *"Write down the Schechter luminosity function, explain the physical meaning of its parameters, express it in magnitudes, and derive the total number and luminosity density integrals."* | 1. $\Phi(L)dL = \frac{\Phi^*}{L^*}(L/L^*)^\alpha e^{-L/L^*} dL$.<br>2. In magnitudes - $\Phi(M)dM = 0.4\ln(10)\Phi^* 10^{0.4(\alpha+1)(M^*-M)}\exp[-10^{0.4(M^*-M)}] dM$.<br>3. Total number - $n = \int_0^\infty \Phi(L)dL = \Phi^* \Gamma(\alpha+1)$ (diverges if $\alpha \le -1$).<br>4. Total luminosity - $j = \int_0^\infty L\Phi(L)dL = \Phi^* L^* \Gamma(\alpha+2)$ (converges because $\alpha > -2$, observed $\alpha \approx -1.2$). | Emphasize that while total number density can diverge mathematically for $\alpha \le -1$, total luminosity density is always finite because $\alpha > -2$! Faint galaxies dominate in number, but galaxies around $L^*$ dominate the cosmic luminosity budget. | [[Schechter function]], [[Integrals of the Schechter function]] |
-| **2. Galaxy Bimodality & Quenching** | *"Describe the color bimodality of galaxies in the local universe. What are the characteristics of the Red Sequence and Blue Cloud? How do galaxies transition across the Green Valley?"* | 1. Double Gaussian fit to color distributions at fixed $M_r$.<br>2. Red sequence - early-type, passively evolving, massive, high concentration $C > 2.6$.<br>3. Blue cloud - late-type, star-forming, low concentration $C < 2.6$.<br>4. Quenching pathways - fast quenching (merger $\to$ starburst $\to$ AGN blowout, $\tau < 1$ Gyr) vs slow quenching (halo gas starvation, strangulation, $\tau \sim 2-4$ Gyr). | Mention the characteristic transition stellar mass $M_* \approx 3 \times 10^{10} M_\odot$ (Strateva 2001, Baldry 2004, Kauffmann 2003) where the galaxy population switches from disk/star-forming dominated to spheroid/passive dominated. | [[Red sequence and blue cloud]], [[Color bimodality of galaxies]], [[Green valley and quenching tracks]] |
+| **1. Schechter Function** | *"Write down the Schechter luminosity function, explain the physical meaning of its parameters, express it in magnitudes, and derive the total number and luminosity density integrals."* | 1. $\Phi(L)dL = \frac{\Phi^\ast}{L^\ast}(L/L^\ast)^\alpha e^{-L/L^\ast} dL$.<br>2. In magnitudes - $\Phi(M)dM = 0.4\ln(10)\Phi^\ast 10^{0.4(\alpha+1)(M^\ast-M)}\exp[-10^{0.4(M^\ast-M)}] dM$.<br>3. Total number - $n = \int_0^\infty \Phi(L)dL = \Phi^\ast \Gamma(\alpha+1)$ (diverges if $\alpha \le -1$).<br>4. Total luminosity - $j = \int_0^\infty L\Phi(L)dL = \Phi^\ast L^\ast \Gamma(\alpha+2)$ (converges because $\alpha > -2$, observed $\alpha \approx -1.2$). | Emphasize that while total number density can diverge mathematically for $\alpha \le -1$, total luminosity density is always finite because $\alpha > -2$! Faint galaxies dominate in number, but galaxies around $L^\ast$ dominate the cosmic luminosity budget. | [[Schechter function]], [[Integrals of the Schechter function]] |
+| **2. Galaxy Bimodality & Quenching** | *"Describe the color bimodality of galaxies in the local universe. What are the characteristics of the Red Sequence and Blue Cloud? How do galaxies transition across the Green Valley?"* | 1. Double Gaussian fit to color distributions at fixed $M_r$.<br>2. Red sequence - early-type, passively evolving, massive, high concentration $C > 2.6$.<br>3. Blue cloud - late-type, star-forming, low concentration $C < 2.6$.<br>4. Quenching pathways - fast quenching (merger $\to$ starburst $\to$ AGN blowout, $\tau < 1$ Gyr) vs slow quenching (halo gas starvation, strangulation, $\tau \sim 2-4$ Gyr). | Mention the characteristic transition stellar mass $M_\ast \approx 3 \times 10^{10} M_\odot$ (Strateva 2001, Baldry 2004, Kauffmann 2003) where the galaxy population switches from disk/star-forming dominated to spheroid/passive dominated. | [[Red sequence and blue cloud]], [[Color bimodality of galaxies]], [[Green valley and quenching tracks]] |
 | **3. CAS Morphological Classification** | *"How does the quantitative CAS system work? Define Concentration, Asymmetry, and Smoothness, and show how they separate normal galaxies from interacting/merging systems."* | 1. Concentration - $C = 5\log_{10}(r_{80}/r_{20})$.<br>2. Asymmetry - $A = \frac{\sum \lvert I_0 - I_{180}\rvert}{2\sum \lvert I_0\rvert} - B_{180}$ (rotated by $180^\circ$, normalized and background subtracted).<br>3. Smoothness/Clumpiness - $S = \frac{\sum \lvert I_0 - I_s\rvert}{\sum \lvert I_0\rvert} - B_s$ (smoothed by $\sigma = 0.2 r_{\rm petro}$).<br>4. Mergers occupy a distinct region - $A > 0.35$ and $A > S$. | Crucial detail - always rotate about the central brightness peak that minimizes $A$, not the geometric center! Background subtraction is vital because background noise adds artificially to $A$. | [[CAS galaxy classification]] |
 | **4. PCA of Galaxy Spectra** | *"Explain how Principal Component Analysis (PCA) is applied to galaxy spectra. What do the first two eigenspectra represent physically, and how is the parameter $\eta$ defined?"* | 1. Construct mean-subtracted flux matrix $F_{i\lambda}$.<br>2. Diagonalize covariance matrix $C_{\lambda\lambda'}$ to find eigenvectors (eigenspectra) $e_k(\lambda)$.<br>3. PC1 traces continuum slope, $4000$ Å break, and mean stellar age ($~60-70\%$ of variance).<br>4. PC2 traces emission lines ($H\alpha$, [OII], [OIII]) and current star formation ($~10-15\%$ of variance).<br>5. 2dFGRS classification parameter - $\eta = a_1 \cos\theta + a_2 \sin\theta$ with $\theta \approx -20^\circ$. | $\eta$ correlates strongly with current birthrate parameter $b = \text{SFR}/\langle\text{SFR}\rangle$. It provides an objective classification that bypasses subjective visual morphology and is robust against dust reddening. | [[PCA spectral classification of galaxies]], [[Eigenspectra and spectral types]] |
 | **5. Line-of-Sight Velocity Distribution (LOSVD)** | *"What is the LOSVD? How is it parameterized using Gauss-Hermite moments $h_3$ and $h_4$? What physical orbital structures do $h_3$ and $h_4$ reveal?"* | 1. $f(v) = \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{1}{2}y^2} [1 + h_3 H_3(y) + h_4 H_4(y)]$ with $y = (v-V)/\sigma$.<br>2. $H_3(y) = \frac{1}{\sqrt{6}}(2\sqrt{2}y^3 - 3\sqrt{2}y)$ (asymmetry/skewness).<br>3. $H_4(y) = \frac{1}{\sqrt{24}}(4y^4 - 12y^2 + 3)$ (kurtosis/peakedness).<br>4. $h_3 < 0$ opposite to rotation indicates an embedded stellar disk.<br>5. $h_4 > 0$ (peaked distribution with broad wings) indicates radial stellar orbits. | Emphasize that standard Gaussian fitting underestimates $\sigma$ and misses central black holes! If $h_4 > 0$ (radial orbits), ignoring $h_4$ biases the central velocity dispersion $\sigma$ downward. | [[LOSVD]], [[Stellar kinematics measurements]] |
@@ -496,669 +496,658 @@ $$\boxed{a = \sqrt{a_N a_0} \implies v_{\rm flat} = (G M a_0)^{1/4}} \qquad \tex
 
 | Figure Image | Originating Paper / Source | Physical Topic Illustrated | Host Zettel Note |
 |  - --- |  - --- |  - --- |  - --- |
-| `![baldry2004_CMD.png](../assets/images/baldry2004_CMD.png)` | Baldry et al. (2004) | Color-magnitude bimodality, separate red/blue LFs | [[Color bimodality of galaxies]] |
-| `![baldry2004_LF_color.png](../assets/images/baldry2004_LF_color.png)` | Baldry et al. (2004) | Color-magnitude bimodality, separate red/blue LFs | [[Color bimodality of galaxies]] |
-| `![beckwith2006_HUDF.png](../assets/images/beckwith2006_HUDF.png)` | Beckwith et al. (2006) | Hubble Ultra Deep Field (HUDF) multi-band composite | [[Deep-field surveys]] |
-| `![bentz2009_RL.png](../assets/images/bentz2009_RL.png)` | Bentz et al. (2009, 2010) | Cleaned R_BLR - L relation and velocity-delay maps | [[Reverberation mapping]] |
-| `![bentz2010_RL.png](../assets/images/bentz2010_RL.png)` | Bentz et al. (2009, 2010) | Cleaned R_BLR - L relation and velocity-delay maps | [[Reverberation mapping]] |
-| `![bentz2010_velocitydelay.png](../assets/images/bentz2010_velocitydelay.png)` | Bentz et al. (2009, 2010) | Cleaned R_BLR - L relation and velocity-delay maps | [[Reverberation mapping]] |
-| `![blanton2003_LF_rband.png](../assets/images/blanton2003_LF_rband.png)` | Blanton et al. (2003) | SDSS galaxy luminosity function and K-corrections | [[Schechter function]] |
-| `![blanton2003_LF_ugiz.png](../assets/images/blanton2003_LF_ugiz.png)` | Blanton et al. (2003) | SDSS galaxy luminosity function and K-corrections | [[Schechter function]] |
-| `![blanton2003_kcorrection.png](../assets/images/blanton2003_kcorrection.png)` | Blanton et al. (2003) | SDSS galaxy luminosity function and K-corrections | [[Schechter function]] |
-| `![bouwens2015_SFR_density.png](../assets/images/bouwens2015_SFR_density.png)` | Bouwens et al. (2015) | High-z UV luminosity functions and SFR density | [[UV luminosity function]] |
-| `![bouwens2015_UV_LF.png](../assets/images/bouwens2015_UV_LF.png)` | Bouwens et al. (2015) | High-z UV luminosity functions and SFR density | [[UV luminosity function]] |
-| `![cappellari2002_kinematics.png](../assets/images/cappellari2002_kinematics.png)` | Cappellari et al. (2002) | Stellar kinematics and Gauss-Hermite moments (LOSVD) | [[LOSVD]] |
-| `![cappellari2002_kinematics_fig2.png](../assets/images/cappellari2002_kinematics_fig2.png)` | Cappellari et al. (2002) | Stellar kinematics and Gauss-Hermite moments (LOSVD) | [[LOSVD]] |
-| `![conselice2003_A_vs_S.png](../assets/images/conselice2003_A_vs_S.png)` | Conselice (2003) | CAS morphology parameters (Concentration, Asymmetry, Smoothness) | [[CAS galaxy classification]] |
-| `![conselice2003_CAS_diagram.png](../assets/images/conselice2003_CAS_diagram.png)` | Conselice (2003) | CAS morphology parameters (Concentration, Asymmetry, Smoothness) | [[CAS galaxy classification]] |
-| `![conselice2003_C_vs_type.png](../assets/images/conselice2003_C_vs_type.png)` | Conselice (2003) | CAS morphology parameters (Concentration, Asymmetry, Smoothness) | [[CAS galaxy classification]] |
-| `![dressler1997_cluster_images.png](../assets/images/dressler1997_cluster_images.png)` | Dressler (1997) | Morphology-density relation in galaxy clusters | [[Galaxy color, density and morphology]] |
-| `![dressler1997_morph_density.png](../assets/images/dressler1997_morph_density.png)` | Dressler (1997) | Morphology-density relation in galaxy clusters | [[Galaxy color, density and morphology]] |
-| `![eht2019_M87_image_1.png](../assets/images/eht2019_M87_image_1.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_10.png](../assets/images/eht2019_M87_image_10.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_11.png](../assets/images/eht2019_M87_image_11.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_12.png](../assets/images/eht2019_M87_image_12.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_13.png](../assets/images/eht2019_M87_image_13.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_14.png](../assets/images/eht2019_M87_image_14.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_15.png](../assets/images/eht2019_M87_image_15.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_16.png](../assets/images/eht2019_M87_image_16.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_17.png](../assets/images/eht2019_M87_image_17.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_2.png](../assets/images/eht2019_M87_image_2.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_3.png](../assets/images/eht2019_M87_image_3.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_4.png](../assets/images/eht2019_M87_image_4.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_5.png](../assets/images/eht2019_M87_image_5.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_6.png](../assets/images/eht2019_M87_image_6.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_7.png](../assets/images/eht2019_M87_image_7.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_8.png](../assets/images/eht2019_M87_image_8.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![eht2019_M87_image_9.png](../assets/images/eht2019_M87_image_9.png)` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
-| `![fasano2012_morph_density.png](../assets/images/fasano2012_morph_density.png)` | Fasano et al. (2012) | Morphological fraction evolution in clusters | [[Galaxy color, density and morphology]] |
-| `![fasano2012_morph_fractions.png](../assets/images/fasano2012_morph_fractions.png)` | Fasano et al. (2012) | Morphological fraction evolution in clusters | [[Galaxy color, density and morphology]] |
-| `![fasano2012_morph_radius.png](../assets/images/fasano2012_morph_radius.png)` | Fasano et al. (2012) | Morphological fraction evolution in clusters | [[Galaxy color, density and morphology]] |
-| `![ferrarese2000_Msigma.png](../assets/images/ferrarese2000_Msigma.png)` | Ferrarese & Merritt (2000) | Discovery of the M_BH - sigma relation | [[M sigma relation]] |
-| `![ferrarese2000_Msigma_fig1.png](../assets/images/ferrarese2000_Msigma_fig1.png)` | Ferrarese & Merritt (2000) | Discovery of the M_BH - sigma relation | [[M sigma relation]] |
-| `![gillessen2009_S2_orbit.png](../assets/images/gillessen2009_S2_orbit.png)` | Gillessen et al. (2009) | S2 stellar orbit around Sgr A* and enclosed mass profile | [[Galactic Center Sgr A and S-stars]] |
-| `![gillessen2009_mass_enclosed.png](../assets/images/gillessen2009_mass_enclosed.png)` | Gillessen et al. (2009) | S2 stellar orbit around Sgr A* and enclosed mass profile | [[Galactic Center Sgr A and S-stars]] |
-| `![gillessen2009_stellar_orbits.png](../assets/images/gillessen2009_stellar_orbits.png)` | Gillessen et al. (2009) | S2 stellar orbit around Sgr A* and enclosed mass profile | [[Galactic Center Sgr A and S-stars]] |
-| `![ilbert2005_photoz.png](../assets/images/ilbert2005_photoz.png)` | Ilbert et al. (2005) | Photometric redshift accuracy and outlier fractions | [[Photometric redshifts]] |
-| `![kennicutt1998_SFR_Halpha.png](../assets/images/kennicutt1998_SFR_Halpha.png)` | Kennicutt (1998) | Kennicutt-Schmidt law (SFR density vs gas surface density) | [[Schmidt-Kennicutt law]] |
-| `![kennicutt1998_SFR_density.png](../assets/images/kennicutt1998_SFR_density.png)` | Kennicutt (1998) | Kennicutt-Schmidt law (SFR density vs gas surface density) | [[Schmidt-Kennicutt law]] |
-| `![kormendy2013_ML.png](../assets/images/kormendy2013_ML.png)` | Kormendy & Ho (2013) | Comprehensive M_BH - sigma and M_BH - L scaling relations | [[M sigma relation]] |
-| `![kormendy2013_Msigma.png](../assets/images/kormendy2013_Msigma.png)` | Kormendy & Ho (2013) | Comprehensive M_BH - sigma and M_BH - L scaling relations | [[M sigma relation]] |
-| `![madau2014_SED_templates.png](../assets/images/madau2014_SED_templates.png)` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
-| `![madau2014_SFR_history.png](../assets/images/madau2014_SFR_history.png)` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
-| `![madau2014_UV_LF_evol.png](../assets/images/madau2014_UV_LF_evol.png)` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
-| `![madau2014_stellar_mass.png](../assets/images/madau2014_stellar_mass.png)` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
-| `![madau2014_survey_sizes.png](../assets/images/madau2014_survey_sizes.png)` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
-| `![madgwick2002_PCA_a.png](../assets/images/madgwick2002_PCA_a.png)` | Madgwick et al. (2002) | 2dFGRS spectral classification PCA and eta parameter | [[PCA spectral classification of galaxies]] |
-| `![madgwick2002_PCA_b.png](../assets/images/madgwick2002_PCA_b.png)` | Madgwick et al. (2002) | 2dFGRS spectral classification PCA and eta parameter | [[PCA spectral classification of galaxies]] |
-| `![mcconnell2013_ML.png](../assets/images/mcconnell2013_ML.png)` | McConnell & Ma (2013) | High-mass calibration of M_BH - sigma relation | [[M sigma relation]] |
-| `![mcconnell2013_Msigma.png](../assets/images/mcconnell2013_Msigma.png)` | McConnell & Ma (2013) | High-mass calibration of M_BH - sigma relation | [[M sigma relation]] |
-| `![miyoshi1995_fig1_masers.png](../assets/images/miyoshi1995_fig1_masers.png)` | Miyoshi et al. (1995) | VLBA water maser Keplerian rotation in NGC 4258 | [[Water maser BH masses]] |
-| `![miyoshi1995_fig2_masers.png](../assets/images/miyoshi1995_fig2_masers.png)` | Miyoshi et al. (1995) | VLBA water maser Keplerian rotation in NGC 4258 | [[Water maser BH masses]] |
-| `![peterson2004_RL.png](../assets/images/peterson2004_RL.png)` | Peterson et al. (2004) | Reverberation mapping measurements and R_BLR - L relation | [[Reverberation mapping]] |
-| `![peterson2004_table.png](../assets/images/peterson2004_table.png)` | Peterson et al. (2004) | Reverberation mapping measurements and R_BLR - L relation | [[Reverberation mapping]] |
-| `![saglia2016_Msigma.png](../assets/images/saglia2016_Msigma.png)` | Saglia et al. (2016) | M_BH - sigma across classical bulges vs pseudobulges | [[M sigma relation]] |
-| `![steidel1996_LBG_spectra.png](../assets/images/steidel1996_LBG_spectra.png)` | Steidel et al. (1996) | Lyman-Break Galaxy (LBG) composite rest-frame UV spectra | [[Deep-field surveys]] |
-| `![strateva2001_bimodality.png](../assets/images/strateva2001_bimodality.png)` | Strateva et al. (2001) | Color bimodality and concentration index C | [[Color bimodality of galaxies]] |
-| `![strateva2001_concentration.png](../assets/images/strateva2001_concentration.png)` | Strateva et al. (2001) | Color bimodality and concentration index C | [[Color bimodality of galaxies]] |
+| `baldry2004_CMD.png` | Baldry et al. (2004) | Color-magnitude bimodality, separate red/blue LFs | [[Color bimodality of galaxies]] |
+| `baldry2004_LF_color.png` | Baldry et al. (2004) | Color-magnitude bimodality, separate red/blue LFs | [[Color bimodality of galaxies]] |
+| `beckwith2006_HUDF.png` | Beckwith et al. (2006) | Hubble Ultra Deep Field (HUDF) multi-band composite | [[Deep-field surveys]] |
+| `bentz2009_RL.png` | Bentz et al. (2009, 2010) | Cleaned R_BLR - L relation and velocity-delay maps | [[Reverberation mapping]] |
+| `bentz2010_RL.png` | Bentz et al. (2009, 2010) | Cleaned R_BLR - L relation and velocity-delay maps | [[Reverberation mapping]] |
+| `bentz2010_velocitydelay.png` | Bentz et al. (2009, 2010) | Cleaned R_BLR - L relation and velocity-delay maps | [[Reverberation mapping]] |
+| `blanton2003_LF_rband.png` | Blanton et al. (2003) | SDSS galaxy luminosity function and K-corrections | [[Schechter function]] |
+| `blanton2003_LF_ugiz.png` | Blanton et al. (2003) | SDSS galaxy luminosity function and K-corrections | [[Schechter function]] |
+| `blanton2003_kcorrection.png` | Blanton et al. (2003) | SDSS galaxy luminosity function and K-corrections | [[Schechter function]] |
+| `bouwens2015_SFR_density.png` | Bouwens et al. (2015) | High-z UV luminosity functions and SFR density | [[UV luminosity function]] |
+| `bouwens2015_UV_LF.png` | Bouwens et al. (2015) | High-z UV luminosity functions and SFR density | [[UV luminosity function]] |
+| `cappellari2002_kinematics.png` | Cappellari et al. (2002) | Stellar kinematics and Gauss-Hermite moments (LOSVD) | [[LOSVD]] |
+| `cappellari2002_kinematics_fig2.png` | Cappellari et al. (2002) | Stellar kinematics and Gauss-Hermite moments (LOSVD) | [[LOSVD]] |
+| `conselice2003_A_vs_S.png` | Conselice (2003) | CAS morphology parameters (Concentration, Asymmetry, Smoothness) | [[CAS galaxy classification]] |
+| `conselice2003_CAS_diagram.png` | Conselice (2003) | CAS morphology parameters (Concentration, Asymmetry, Smoothness) | [[CAS galaxy classification]] |
+| `conselice2003_C_vs_type.png` | Conselice (2003) | CAS morphology parameters (Concentration, Asymmetry, Smoothness) | [[CAS galaxy classification]] |
+| `dressler1997_cluster_images.png` | Dressler (1997) | Morphology-density relation in galaxy clusters | [[Galaxy color, density and morphology]] |
+| `dressler1997_morph_density.png` | Dressler (1997) | Morphology-density relation in galaxy clusters | [[Galaxy color, density and morphology]] |
+| `eht2019_M87_image_1.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_10.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_11.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_12.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_13.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_14.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_15.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_16.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_17.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_2.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_3.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_4.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_5.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_6.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_7.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_8.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `eht2019_M87_image_9.png` | EHT Collaboration (2019) | Direct image of black hole shadow in M87* | [[Ionized gas SMBH masses]] |
+| `fasano2012_morph_density.png` | Fasano et al. (2012) | Morphological fraction evolution in clusters | [[Galaxy color, density and morphology]] |
+| `fasano2012_morph_fractions.png` | Fasano et al. (2012) | Morphological fraction evolution in clusters | [[Galaxy color, density and morphology]] |
+| `fasano2012_morph_radius.png` | Fasano et al. (2012) | Morphological fraction evolution in clusters | [[Galaxy color, density and morphology]] |
+| `ferrarese2000_Msigma.png` | Ferrarese & Merritt (2000) | Discovery of the M_BH - sigma relation | [[M sigma relation]] |
+| `ferrarese2000_Msigma_fig1.png` | Ferrarese & Merritt (2000) | Discovery of the M_BH - sigma relation | [[M sigma relation]] |
+| `gillessen2009_S2_orbit.png` | Gillessen et al. (2009) | S2 stellar orbit around Sgr A* and enclosed mass profile | [[Galactic Center Sgr A and S-stars]] |
+| `gillessen2009_mass_enclosed.png` | Gillessen et al. (2009) | S2 stellar orbit around Sgr A* and enclosed mass profile | [[Galactic Center Sgr A and S-stars]] |
+| `gillessen2009_stellar_orbits.png` | Gillessen et al. (2009) | S2 stellar orbit around Sgr A* and enclosed mass profile | [[Galactic Center Sgr A and S-stars]] |
+| `ilbert2005_photoz.png` | Ilbert et al. (2005) | Photometric redshift accuracy and outlier fractions | [[Photometric redshifts]] |
+| `kennicutt1998_SFR_Halpha.png` | Kennicutt (1998) | Kennicutt-Schmidt law (SFR density vs gas surface density) | [[Schmidt-Kennicutt law]] |
+| `kennicutt1998_SFR_density.png` | Kennicutt (1998) | Kennicutt-Schmidt law (SFR density vs gas surface density) | [[Schmidt-Kennicutt law]] |
+| `kormendy2013_ML.png` | Kormendy & Ho (2013) | Comprehensive M_BH - sigma and M_BH - L scaling relations | [[M sigma relation]] |
+| `kormendy2013_Msigma.png` | Kormendy & Ho (2013) | Comprehensive M_BH - sigma and M_BH - L scaling relations | [[M sigma relation]] |
+| `madau2014_SED_templates.png` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
+| `madau2014_SFR_history.png` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
+| `madau2014_UV_LF_evol.png` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
+| `madau2014_stellar_mass.png` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
+| `madau2014_survey_sizes.png` | Madau & Dickinson (2014) | Cosmic star formation history (Madau plot), UV LF evolution | [[Madau plot]] |
+| `madgwick2002_PCA_a.png` | Madgwick et al. (2002) | 2dFGRS spectral classification PCA and eta parameter | [[PCA spectral classification of galaxies]] |
+| `madgwick2002_PCA_b.png` | Madgwick et al. (2002) | 2dFGRS spectral classification PCA and eta parameter | [[PCA spectral classification of galaxies]] |
+| `mcconnell2013_ML.png` | McConnell & Ma (2013) | High-mass calibration of M_BH - sigma relation | [[M sigma relation]] |
+| `mcconnell2013_Msigma.png` | McConnell & Ma (2013) | High-mass calibration of M_BH - sigma relation | [[M sigma relation]] |
+| `miyoshi1995_fig1_masers.png` | Miyoshi et al. (1995) | VLBA water maser Keplerian rotation in NGC 4258 | [[Water maser BH masses]] |
+| `miyoshi1995_fig2_masers.png` | Miyoshi et al. (1995) | VLBA water maser Keplerian rotation in NGC 4258 | [[Water maser BH masses]] |
+| `peterson2004_RL.png` | Peterson et al. (2004) | Reverberation mapping measurements and R_BLR - L relation | [[Reverberation mapping]] |
+| `peterson2004_table.png` | Peterson et al. (2004) | Reverberation mapping measurements and R_BLR - L relation | [[Reverberation mapping]] |
+| `saglia2016_Msigma.png` | Saglia et al. (2016) | M_BH - sigma across classical bulges vs pseudobulges | [[M sigma relation]] |
+| `steidel1996_LBG_spectra.png` | Steidel et al. (1996) | Lyman-Break Galaxy (LBG) composite rest-frame UV spectra | [[Deep-field surveys]] |
+| `strateva2001_bimodality.png` | Strateva et al. (2001) | Color bimodality and concentration index C | [[Color bimodality of galaxies]] |
+| `strateva2001_concentration.png` | Strateva et al. (2001) | Color bimodality and concentration index C | [[Color bimodality of galaxies]] |
 
 ### Part B - Core Lecture Slides (585 Slides Across 13 Decks)
 
 | Slide Image | Originating Lecture Deck | Physical Topic Illustrated | Host Zettel Note |
 |  - --- |  - --- |  - --- |  - --- |
-| `![gal_bh-01.png](../assets/images/gal_bh-01.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-02.png](../assets/images/gal_bh-02.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-03.png](../assets/images/gal_bh-03.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-04.png](../assets/images/gal_bh-04.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-05.png](../assets/images/gal_bh-05.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-06.png](../assets/images/gal_bh-06.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-07.png](../assets/images/gal_bh-07.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-08.png](../assets/images/gal_bh-08.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-09.png](../assets/images/gal_bh-09.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-10.png](../assets/images/gal_bh-10.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-11.png](../assets/images/gal_bh-11.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-12.png](../assets/images/gal_bh-12.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-13.png](../assets/images/gal_bh-13.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-14.png](../assets/images/gal_bh-14.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-15.png](../assets/images/gal_bh-15.png)` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
-| `![gal_bh-16.png](../assets/images/gal_bh-16.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-17.png](../assets/images/gal_bh-17.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-18.png](../assets/images/gal_bh-18.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-19.png](../assets/images/gal_bh-19.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-20.png](../assets/images/gal_bh-20.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-21.png](../assets/images/gal_bh-21.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-22.png](../assets/images/gal_bh-22.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-23.png](../assets/images/gal_bh-23.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-24.png](../assets/images/gal_bh-24.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-25.png](../assets/images/gal_bh-25.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-26.png](../assets/images/gal_bh-26.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-27.png](../assets/images/gal_bh-27.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-28.png](../assets/images/gal_bh-28.png)` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
-| `![gal_bh-29.png](../assets/images/gal_bh-29.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-30.png](../assets/images/gal_bh-30.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-31.png](../assets/images/gal_bh-31.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-32.png](../assets/images/gal_bh-32.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-33.png](../assets/images/gal_bh-33.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-34.png](../assets/images/gal_bh-34.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-35.png](../assets/images/gal_bh-35.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-36.png](../assets/images/gal_bh-36.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-37.png](../assets/images/gal_bh-37.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-38.png](../assets/images/gal_bh-38.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-39.png](../assets/images/gal_bh-39.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-40.png](../assets/images/gal_bh-40.png)` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
-| `![gal_bh-41.png](../assets/images/gal_bh-41.png)` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
-| `![gal_bh-42.png](../assets/images/gal_bh-42.png)` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
-| `![gal_bh-43.png](../assets/images/gal_bh-43.png)` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
-| `![gal_bh-44.png](../assets/images/gal_bh-44.png)` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
-| `![gal_bh-45.png](../assets/images/gal_bh-45.png)` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
-| `![gal_bh-46.png](../assets/images/gal_bh-46.png)` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
-| `![gal_bh-47.png](../assets/images/gal_bh-47.png)` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
-| `![gal_bh-48.png](../assets/images/gal_bh-48.png)` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
-| `![gal_bh-49.png](../assets/images/gal_bh-49.png)` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
-| `![gal_bh-50.png](../assets/images/gal_bh-50.png)` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
-| `![gal_bh-51.png](../assets/images/gal_bh-51.png)` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
-| `![gal_bh-52.png](../assets/images/gal_bh-52.png)` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
-| `![gal_bh-53.png](../assets/images/gal_bh-53.png)` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
-| `![gal_bh-54.png](../assets/images/gal_bh-54.png)` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
-| `![gal_bh-55.png](../assets/images/gal_bh-55.png)` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
-| `![gal_bh-56.png](../assets/images/gal_bh-56.png)` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
-| `![gal_bh-57.png](../assets/images/gal_bh-57.png)` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
-| `![gal_bh-58.png](../assets/images/gal_bh-58.png)` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
-| `![gal_bh-59.png](../assets/images/gal_bh-59.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-60.png](../assets/images/gal_bh-60.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-61.png](../assets/images/gal_bh-61.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-62.png](../assets/images/gal_bh-62.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-63.png](../assets/images/gal_bh-63.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-64.png](../assets/images/gal_bh-64.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-65.png](../assets/images/gal_bh-65.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-66.png](../assets/images/gal_bh-66.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-67.png](../assets/images/gal_bh-67.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-68.png](../assets/images/gal_bh-68.png)` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
-| `![gal_bh-69.png](../assets/images/gal_bh-69.png)` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
-| `![gal_bh-70.png](../assets/images/gal_bh-70.png)` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
-| `![gal_bh-71.png](../assets/images/gal_bh-71.png)` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
-| `![gal_bh-72.png](../assets/images/gal_bh-72.png)` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
-| `![gal_bh-73.png](../assets/images/gal_bh-73.png)` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
-| `![gal_bh-74.png](../assets/images/gal_bh-74.png)` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
-| `![gal_disk-01.png](../assets/images/gal_disk-01.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-02.png](../assets/images/gal_disk-02.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-03.png](../assets/images/gal_disk-03.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-04.png](../assets/images/gal_disk-04.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-05.png](../assets/images/gal_disk-05.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-06.png](../assets/images/gal_disk-06.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-07.png](../assets/images/gal_disk-07.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-08.png](../assets/images/gal_disk-08.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-09.png](../assets/images/gal_disk-09.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-10.png](../assets/images/gal_disk-10.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-11.png](../assets/images/gal_disk-11.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-12.png](../assets/images/gal_disk-12.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-13.png](../assets/images/gal_disk-13.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-14.png](../assets/images/gal_disk-14.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-15.png](../assets/images/gal_disk-15.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-16.png](../assets/images/gal_disk-16.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-17.png](../assets/images/gal_disk-17.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-18.png](../assets/images/gal_disk-18.png)` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_disk-19.png](../assets/images/gal_disk-19.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-20.png](../assets/images/gal_disk-20.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-21.png](../assets/images/gal_disk-21.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-22.png](../assets/images/gal_disk-22.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-23.png](../assets/images/gal_disk-23.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-24.png](../assets/images/gal_disk-24.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-25.png](../assets/images/gal_disk-25.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-26.png](../assets/images/gal_disk-26.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-27.png](../assets/images/gal_disk-27.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-28.png](../assets/images/gal_disk-28.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-29.png](../assets/images/gal_disk-29.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-30.png](../assets/images/gal_disk-30.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-31.png](../assets/images/gal_disk-31.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-32.png](../assets/images/gal_disk-32.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-33.png](../assets/images/gal_disk-33.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_disk-34.png](../assets/images/gal_disk-34.png)` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
-| `![gal_dm-01.png](../assets/images/gal_dm-01.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-02.png](../assets/images/gal_dm-02.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-03.png](../assets/images/gal_dm-03.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-04.png](../assets/images/gal_dm-04.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-05.png](../assets/images/gal_dm-05.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-06.png](../assets/images/gal_dm-06.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-07.png](../assets/images/gal_dm-07.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-08.png](../assets/images/gal_dm-08.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-09.png](../assets/images/gal_dm-09.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-10.png](../assets/images/gal_dm-10.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-11.png](../assets/images/gal_dm-11.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-12.png](../assets/images/gal_dm-12.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-13.png](../assets/images/gal_dm-13.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-14.png](../assets/images/gal_dm-14.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-15.png](../assets/images/gal_dm-15.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-16.png](../assets/images/gal_dm-16.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-17.png](../assets/images/gal_dm-17.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-18.png](../assets/images/gal_dm-18.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-19.png](../assets/images/gal_dm-19.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-20.png](../assets/images/gal_dm-20.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-21.png](../assets/images/gal_dm-21.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-22.png](../assets/images/gal_dm-22.png)` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
-| `![gal_dm-23.png](../assets/images/gal_dm-23.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-24.png](../assets/images/gal_dm-24.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-25.png](../assets/images/gal_dm-25.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-26.png](../assets/images/gal_dm-26.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-27.png](../assets/images/gal_dm-27.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-28.png](../assets/images/gal_dm-28.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-29.png](../assets/images/gal_dm-29.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-30.png](../assets/images/gal_dm-30.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-31.png](../assets/images/gal_dm-31.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-32.png](../assets/images/gal_dm-32.png)` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
-| `![gal_dm-33.png](../assets/images/gal_dm-33.png)` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
-| `![gal_dm-34.png](../assets/images/gal_dm-34.png)` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
-| `![gal_dm-35.png](../assets/images/gal_dm-35.png)` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
-| `![gal_dm-36.png](../assets/images/gal_dm-36.png)` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
-| `![gal_dm-37.png](../assets/images/gal_dm-37.png)` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
-| `![gal_dm-38.png](../assets/images/gal_dm-38.png)` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
-| `![gal_dm-39.png](../assets/images/gal_dm-39.png)` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
-| `![gal_dm-40.png](../assets/images/gal_dm-40.png)` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
-| `![gal_dm-41.png](../assets/images/gal_dm-41.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-42.png](../assets/images/gal_dm-42.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-43.png](../assets/images/gal_dm-43.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-44.png](../assets/images/gal_dm-44.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-45.png](../assets/images/gal_dm-45.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-46.png](../assets/images/gal_dm-46.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-47.png](../assets/images/gal_dm-47.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-48.png](../assets/images/gal_dm-48.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-49.png](../assets/images/gal_dm-49.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-50.png](../assets/images/gal_dm-50.png)` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
-| `![gal_dm-51.png](../assets/images/gal_dm-51.png)` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
-| `![gal_dm-52.png](../assets/images/gal_dm-52.png)` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
-| `![gal_dm-53.png](../assets/images/gal_dm-53.png)` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
-| `![gal_dm-54.png](../assets/images/gal_dm-54.png)` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
-| `![gal_dm-55.png](../assets/images/gal_dm-55.png)` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
-| `![gal_dm-56.png](../assets/images/gal_dm-56.png)` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
-| `![gal_dm-57.png](../assets/images/gal_dm-57.png)` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
-| `![gal_dm-58.png](../assets/images/gal_dm-58.png)` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
-| `![gal_dm-59.png](../assets/images/gal_dm-59.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-60.png](../assets/images/gal_dm-60.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-61.png](../assets/images/gal_dm-61.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-62.png](../assets/images/gal_dm-62.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-63.png](../assets/images/gal_dm-63.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-64.png](../assets/images/gal_dm-64.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-65.png](../assets/images/gal_dm-65.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-66.png](../assets/images/gal_dm-66.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-67.png](../assets/images/gal_dm-67.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-68.png](../assets/images/gal_dm-68.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-69.png](../assets/images/gal_dm-69.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-70.png](../assets/images/gal_dm-70.png)` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
-| `![gal_dm-71.png](../assets/images/gal_dm-71.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-72.png](../assets/images/gal_dm-72.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-73.png](../assets/images/gal_dm-73.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-74.png](../assets/images/gal_dm-74.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-75.png](../assets/images/gal_dm-75.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-76.png](../assets/images/gal_dm-76.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-77.png](../assets/images/gal_dm-77.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-78.png](../assets/images/gal_dm-78.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-79.png](../assets/images/gal_dm-79.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_dm-80.png](../assets/images/gal_dm-80.png)` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
-| `![gal_ell-01.png](../assets/images/gal_ell-01.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-02.png](../assets/images/gal_ell-02.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-03.png](../assets/images/gal_ell-03.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-04.png](../assets/images/gal_ell-04.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-05.png](../assets/images/gal_ell-05.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-06.png](../assets/images/gal_ell-06.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-07.png](../assets/images/gal_ell-07.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-08.png](../assets/images/gal_ell-08.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-09.png](../assets/images/gal_ell-09.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-10.png](../assets/images/gal_ell-10.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-11.png](../assets/images/gal_ell-11.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-12.png](../assets/images/gal_ell-12.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-13.png](../assets/images/gal_ell-13.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-14.png](../assets/images/gal_ell-14.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-15.png](../assets/images/gal_ell-15.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-16.png](../assets/images/gal_ell-16.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-17.png](../assets/images/gal_ell-17.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-18.png](../assets/images/gal_ell-18.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-19.png](../assets/images/gal_ell-19.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-20.png](../assets/images/gal_ell-20.png)` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
-| `![gal_ell-21.png](../assets/images/gal_ell-21.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-22.png](../assets/images/gal_ell-22.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-23.png](../assets/images/gal_ell-23.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-24.png](../assets/images/gal_ell-24.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-25.png](../assets/images/gal_ell-25.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-26.png](../assets/images/gal_ell-26.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-27.png](../assets/images/gal_ell-27.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-28.png](../assets/images/gal_ell-28.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-29.png](../assets/images/gal_ell-29.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-30.png](../assets/images/gal_ell-30.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-31.png](../assets/images/gal_ell-31.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-32.png](../assets/images/gal_ell-32.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-33.png](../assets/images/gal_ell-33.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-34.png](../assets/images/gal_ell-34.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-35.png](../assets/images/gal_ell-35.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-36.png](../assets/images/gal_ell-36.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-37.png](../assets/images/gal_ell-37.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-38.png](../assets/images/gal_ell-38.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-39.png](../assets/images/gal_ell-39.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-40.png](../assets/images/gal_ell-40.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-41.png](../assets/images/gal_ell-41.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-42.png](../assets/images/gal_ell-42.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ell-43.png](../assets/images/gal_ell-43.png)` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
-| `![gal_ism-01.png](../assets/images/gal_ism-01.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-02.png](../assets/images/gal_ism-02.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-03.png](../assets/images/gal_ism-03.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-04.png](../assets/images/gal_ism-04.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-05.png](../assets/images/gal_ism-05.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-06.png](../assets/images/gal_ism-06.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-07.png](../assets/images/gal_ism-07.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-08.png](../assets/images/gal_ism-08.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-09.png](../assets/images/gal_ism-09.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-10.png](../assets/images/gal_ism-10.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-11.png](../assets/images/gal_ism-11.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-12.png](../assets/images/gal_ism-12.png)` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
-| `![gal_ism-13.png](../assets/images/gal_ism-13.png)` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
-| `![gal_ism-14.png](../assets/images/gal_ism-14.png)` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
-| `![gal_ism-15.png](../assets/images/gal_ism-15.png)` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
-| `![gal_ism-16.png](../assets/images/gal_ism-16.png)` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
-| `![gal_ism-17.png](../assets/images/gal_ism-17.png)` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
-| `![gal_ism-18.png](../assets/images/gal_ism-18.png)` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
-| `![gal_ism-19.png](../assets/images/gal_ism-19.png)` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
-| `![gal_ism-20.png](../assets/images/gal_ism-20.png)` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
-| `![gal_ism-21.png](../assets/images/gal_ism-21.png)` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
-| `![gal_ism-22.png](../assets/images/gal_ism-22.png)` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
-| `![gal_ism-23.png](../assets/images/gal_ism-23.png)` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
-| `![gal_ism-24.png](../assets/images/gal_ism-24.png)` | Lecture - Interstellar Medium of Galaxies | Photodissociation Regions (PDRs) at molecular cloud boundaries | [[Photodissociation regions PDRs]] |
-| `![gal_ism-25.png](../assets/images/gal_ism-25.png)` | Lecture - Interstellar Medium of Galaxies | Photodissociation Regions (PDRs) at molecular cloud boundaries | [[Photodissociation regions PDRs]] |
-| `![gal_ism-26.png](../assets/images/gal_ism-26.png)` | Lecture - Interstellar Medium of Galaxies | Photodissociation Regions (PDRs) at molecular cloud boundaries | [[Photodissociation regions PDRs]] |
-| `![gal_ism-27.png](../assets/images/gal_ism-27.png)` | Lecture - Interstellar Medium of Galaxies | Photodissociation Regions (PDRs) at molecular cloud boundaries | [[Photodissociation regions PDRs]] |
-| `![gal_ism-28.png](../assets/images/gal_ism-28.png)` | Lecture - Interstellar Medium of Galaxies | HII region emission line diagnostics and photoionization physics | [[H II region spectroscopy]] |
-| `![gal_ism-29.png](../assets/images/gal_ism-29.png)` | Lecture - Interstellar Medium of Galaxies | HII region emission line diagnostics and photoionization physics | [[H II region spectroscopy]] |
-| `![gal_ism-30.png](../assets/images/gal_ism-30.png)` | Lecture - Interstellar Medium of Galaxies | HII region emission line diagnostics and photoionization physics | [[H II region spectroscopy]] |
-| `![gal_ism-31.png](../assets/images/gal_ism-31.png)` | Lecture - Interstellar Medium of Galaxies | HII region emission line diagnostics and photoionization physics | [[H II region spectroscopy]] |
-| `![gal_lf1-01.png](../assets/images/gal_lf1-01.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-02.png](../assets/images/gal_lf1-02.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-03.png](../assets/images/gal_lf1-03.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-04.png](../assets/images/gal_lf1-04.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-05.png](../assets/images/gal_lf1-05.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-06.png](../assets/images/gal_lf1-06.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-07.png](../assets/images/gal_lf1-07.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-08.png](../assets/images/gal_lf1-08.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-09.png](../assets/images/gal_lf1-09.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-10.png](../assets/images/gal_lf1-10.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-11.png](../assets/images/gal_lf1-11.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-12.png](../assets/images/gal_lf1-12.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-13.png](../assets/images/gal_lf1-13.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-14.png](../assets/images/gal_lf1-14.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-15.png](../assets/images/gal_lf1-15.png)` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
-| `![gal_lf1-16.png](../assets/images/gal_lf1-16.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-17.png](../assets/images/gal_lf1-17.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-18.png](../assets/images/gal_lf1-18.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-19.png](../assets/images/gal_lf1-19.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-20.png](../assets/images/gal_lf1-20.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-21.png](../assets/images/gal_lf1-21.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-22.png](../assets/images/gal_lf1-22.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-23.png](../assets/images/gal_lf1-23.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-24.png](../assets/images/gal_lf1-24.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-25.png](../assets/images/gal_lf1-25.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-26.png](../assets/images/gal_lf1-26.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-27.png](../assets/images/gal_lf1-27.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-28.png](../assets/images/gal_lf1-28.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-29.png](../assets/images/gal_lf1-29.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-30.png](../assets/images/gal_lf1-30.png)` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
-| `![gal_lf1-31.png](../assets/images/gal_lf1-31.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-32.png](../assets/images/gal_lf1-32.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-33.png](../assets/images/gal_lf1-33.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-34.png](../assets/images/gal_lf1-34.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-35.png](../assets/images/gal_lf1-35.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-36.png](../assets/images/gal_lf1-36.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-37.png](../assets/images/gal_lf1-37.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-38.png](../assets/images/gal_lf1-38.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-39.png](../assets/images/gal_lf1-39.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-40.png](../assets/images/gal_lf1-40.png)` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
-| `![gal_lf1-41.png](../assets/images/gal_lf1-41.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-42.png](../assets/images/gal_lf1-42.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-43.png](../assets/images/gal_lf1-43.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-44.png](../assets/images/gal_lf1-44.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-45.png](../assets/images/gal_lf1-45.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-46.png](../assets/images/gal_lf1-46.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-47.png](../assets/images/gal_lf1-47.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-48.png](../assets/images/gal_lf1-48.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-49.png](../assets/images/gal_lf1-49.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf1-50.png](../assets/images/gal_lf1-50.png)` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
-| `![gal_lf2-01.png](../assets/images/gal_lf2-01.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-02.png](../assets/images/gal_lf2-02.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-03.png](../assets/images/gal_lf2-03.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-04.png](../assets/images/gal_lf2-04.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-05.png](../assets/images/gal_lf2-05.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-06.png](../assets/images/gal_lf2-06.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-07.png](../assets/images/gal_lf2-07.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-08.png](../assets/images/gal_lf2-08.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-09.png](../assets/images/gal_lf2-09.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-10.png](../assets/images/gal_lf2-10.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-11.png](../assets/images/gal_lf2-11.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-12.png](../assets/images/gal_lf2-12.png)` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
-| `![gal_lf2-13.png](../assets/images/gal_lf2-13.png)` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
-| `![gal_lf2-14.png](../assets/images/gal_lf2-14.png)` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
-| `![gal_lf2-15.png](../assets/images/gal_lf2-15.png)` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
-| `![gal_lf2-16.png](../assets/images/gal_lf2-16.png)` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
-| `![gal_lf2-17.png](../assets/images/gal_lf2-17.png)` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
-| `![gal_lf2-18.png](../assets/images/gal_lf2-18.png)` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
-| `![gal_lf2-19.png](../assets/images/gal_lf2-19.png)` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
-| `![gal_lf2-20.png](../assets/images/gal_lf2-20.png)` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
-| `![gal_lf2-21.png](../assets/images/gal_lf2-21.png)` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
-| `![gal_lf2-22.png](../assets/images/gal_lf2-22.png)` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
-| `![gal_lf2-23.png](../assets/images/gal_lf2-23.png)` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
-| `![gal_lf2-24.png](../assets/images/gal_lf2-24.png)` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
-| `![gal_lf2-25.png](../assets/images/gal_lf2-25.png)` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
-| `![gal_lf2-26.png](../assets/images/gal_lf2-26.png)` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
-| `![gal_lf3-01.png](../assets/images/gal_lf3-01.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-02.png](../assets/images/gal_lf3-02.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-03.png](../assets/images/gal_lf3-03.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-04.png](../assets/images/gal_lf3-04.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-05.png](../assets/images/gal_lf3-05.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-06.png](../assets/images/gal_lf3-06.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-07.png](../assets/images/gal_lf3-07.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-08.png](../assets/images/gal_lf3-08.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-09.png](../assets/images/gal_lf3-09.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-10.png](../assets/images/gal_lf3-10.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-11.png](../assets/images/gal_lf3-11.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-12.png](../assets/images/gal_lf3-12.png)` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
-| `![gal_lf3-13.png](../assets/images/gal_lf3-13.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-14.png](../assets/images/gal_lf3-14.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-15.png](../assets/images/gal_lf3-15.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-16.png](../assets/images/gal_lf3-16.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-17.png](../assets/images/gal_lf3-17.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-18.png](../assets/images/gal_lf3-18.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-19.png](../assets/images/gal_lf3-19.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-20.png](../assets/images/gal_lf3-20.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-21.png](../assets/images/gal_lf3-21.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-22.png](../assets/images/gal_lf3-22.png)` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
-| `![gal_lf3-23.png](../assets/images/gal_lf3-23.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-24.png](../assets/images/gal_lf3-24.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-25.png](../assets/images/gal_lf3-25.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-26.png](../assets/images/gal_lf3-26.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-27.png](../assets/images/gal_lf3-27.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-28.png](../assets/images/gal_lf3-28.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-29.png](../assets/images/gal_lf3-29.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-30.png](../assets/images/gal_lf3-30.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-31.png](../assets/images/gal_lf3-31.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lf3-32.png](../assets/images/gal_lf3-32.png)` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
-| `![gal_lg-01.png](../assets/images/gal_lg-01.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-02.png](../assets/images/gal_lg-02.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-03.png](../assets/images/gal_lg-03.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-04.png](../assets/images/gal_lg-04.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-05.png](../assets/images/gal_lg-05.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-06.png](../assets/images/gal_lg-06.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-07.png](../assets/images/gal_lg-07.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-08.png](../assets/images/gal_lg-08.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-09.png](../assets/images/gal_lg-09.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-10.png](../assets/images/gal_lg-10.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-11.png](../assets/images/gal_lg-11.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-12.png](../assets/images/gal_lg-12.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-13.png](../assets/images/gal_lg-13.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-14.png](../assets/images/gal_lg-14.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-15.png](../assets/images/gal_lg-15.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-16.png](../assets/images/gal_lg-16.png)` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
-| `![gal_lg-17.png](../assets/images/gal_lg-17.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-18.png](../assets/images/gal_lg-18.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-19.png](../assets/images/gal_lg-19.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-20.png](../assets/images/gal_lg-20.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-21.png](../assets/images/gal_lg-21.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-22.png](../assets/images/gal_lg-22.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-23.png](../assets/images/gal_lg-23.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-24.png](../assets/images/gal_lg-24.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-25.png](../assets/images/gal_lg-25.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-26.png](../assets/images/gal_lg-26.png)` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
-| `![gal_lg-27.png](../assets/images/gal_lg-27.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-28.png](../assets/images/gal_lg-28.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-29.png](../assets/images/gal_lg-29.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-30.png](../assets/images/gal_lg-30.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-31.png](../assets/images/gal_lg-31.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-32.png](../assets/images/gal_lg-32.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-33.png](../assets/images/gal_lg-33.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-34.png](../assets/images/gal_lg-34.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-35.png](../assets/images/gal_lg-35.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-36.png](../assets/images/gal_lg-36.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-37.png](../assets/images/gal_lg-37.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_lg-38.png](../assets/images/gal_lg-38.png)` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
-| `![gal_morph-01.png](../assets/images/gal_morph-01.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-02.png](../assets/images/gal_morph-02.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-03.png](../assets/images/gal_morph-03.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-04.png](../assets/images/gal_morph-04.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-05.png](../assets/images/gal_morph-05.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-06.png](../assets/images/gal_morph-06.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-07.png](../assets/images/gal_morph-07.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-08.png](../assets/images/gal_morph-08.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-09.png](../assets/images/gal_morph-09.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-10.png](../assets/images/gal_morph-10.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-11.png](../assets/images/gal_morph-11.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-12.png](../assets/images/gal_morph-12.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-13.png](../assets/images/gal_morph-13.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-14.png](../assets/images/gal_morph-14.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-15.png](../assets/images/gal_morph-15.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-16.png](../assets/images/gal_morph-16.png)` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
-| `![gal_morph-17.png](../assets/images/gal_morph-17.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-18.png](../assets/images/gal_morph-18.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-19.png](../assets/images/gal_morph-19.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-20.png](../assets/images/gal_morph-20.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-21.png](../assets/images/gal_morph-21.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-22.png](../assets/images/gal_morph-22.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-23.png](../assets/images/gal_morph-23.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-24.png](../assets/images/gal_morph-24.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-25.png](../assets/images/gal_morph-25.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-26.png](../assets/images/gal_morph-26.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-27.png](../assets/images/gal_morph-27.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-28.png](../assets/images/gal_morph-28.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-29.png](../assets/images/gal_morph-29.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-30.png](../assets/images/gal_morph-30.png)` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
-| `![gal_morph-31.png](../assets/images/gal_morph-31.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-32.png](../assets/images/gal_morph-32.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-33.png](../assets/images/gal_morph-33.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-34.png](../assets/images/gal_morph-34.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-35.png](../assets/images/gal_morph-35.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-36.png](../assets/images/gal_morph-36.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-37.png](../assets/images/gal_morph-37.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-38.png](../assets/images/gal_morph-38.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-39.png](../assets/images/gal_morph-39.png)` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
-| `![gal_morph-40.png](../assets/images/gal_morph-40.png)` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
-| `![gal_morph-41.png](../assets/images/gal_morph-41.png)` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
-| `![gal_morph-42.png](../assets/images/gal_morph-42.png)` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
-| `![gal_morph-43.png](../assets/images/gal_morph-43.png)` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
-| `![gal_morph-44.png](../assets/images/gal_morph-44.png)` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
-| `![gal_morph-45.png](../assets/images/gal_morph-45.png)` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
-| `![gal_morph-46.png](../assets/images/gal_morph-46.png)` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
-| `![gal_morph-47.png](../assets/images/gal_morph-47.png)` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
-| `![gal_pca-01.png](../assets/images/gal_pca-01.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-02.png](../assets/images/gal_pca-02.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-03.png](../assets/images/gal_pca-03.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-04.png](../assets/images/gal_pca-04.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-05.png](../assets/images/gal_pca-05.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-06.png](../assets/images/gal_pca-06.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-07.png](../assets/images/gal_pca-07.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-08.png](../assets/images/gal_pca-08.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-09.png](../assets/images/gal_pca-09.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-10.png](../assets/images/gal_pca-10.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-11.png](../assets/images/gal_pca-11.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-12.png](../assets/images/gal_pca-12.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-13.png](../assets/images/gal_pca-13.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-14.png](../assets/images/gal_pca-14.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-15.png](../assets/images/gal_pca-15.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-16.png](../assets/images/gal_pca-16.png)` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
-| `![gal_pca-17.png](../assets/images/gal_pca-17.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-18.png](../assets/images/gal_pca-18.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-19.png](../assets/images/gal_pca-19.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-20.png](../assets/images/gal_pca-20.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-21.png](../assets/images/gal_pca-21.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-22.png](../assets/images/gal_pca-22.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-23.png](../assets/images/gal_pca-23.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-24.png](../assets/images/gal_pca-24.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-25.png](../assets/images/gal_pca-25.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-26.png](../assets/images/gal_pca-26.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-27.png](../assets/images/gal_pca-27.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-28.png](../assets/images/gal_pca-28.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-29.png](../assets/images/gal_pca-29.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-30.png](../assets/images/gal_pca-30.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_pca-31.png](../assets/images/gal_pca-31.png)` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
-| `![gal_sre-01.png](../assets/images/gal_sre-01.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-02.png](../assets/images/gal_sre-02.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-03.png](../assets/images/gal_sre-03.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-04.png](../assets/images/gal_sre-04.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-05.png](../assets/images/gal_sre-05.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-06.png](../assets/images/gal_sre-06.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-07.png](../assets/images/gal_sre-07.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-08.png](../assets/images/gal_sre-08.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-09.png](../assets/images/gal_sre-09.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-10.png](../assets/images/gal_sre-10.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-11.png](../assets/images/gal_sre-11.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-12.png](../assets/images/gal_sre-12.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-13.png](../assets/images/gal_sre-13.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-14.png](../assets/images/gal_sre-14.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-15.png](../assets/images/gal_sre-15.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-16.png](../assets/images/gal_sre-16.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-17.png](../assets/images/gal_sre-17.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-18.png](../assets/images/gal_sre-18.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-19.png](../assets/images/gal_sre-19.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-20.png](../assets/images/gal_sre-20.png)` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
-| `![gal_sre-21.png](../assets/images/gal_sre-21.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-22.png](../assets/images/gal_sre-22.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-23.png](../assets/images/gal_sre-23.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-24.png](../assets/images/gal_sre-24.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-25.png](../assets/images/gal_sre-25.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-26.png](../assets/images/gal_sre-26.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-27.png](../assets/images/gal_sre-27.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-28.png](../assets/images/gal_sre-28.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-29.png](../assets/images/gal_sre-29.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-30.png](../assets/images/gal_sre-30.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-31.png](../assets/images/gal_sre-31.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-32.png](../assets/images/gal_sre-32.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-33.png](../assets/images/gal_sre-33.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-34.png](../assets/images/gal_sre-34.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-35.png](../assets/images/gal_sre-35.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-36.png](../assets/images/gal_sre-36.png)` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
-| `![gal_sre-37.png](../assets/images/gal_sre-37.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-38.png](../assets/images/gal_sre-38.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-39.png](../assets/images/gal_sre-39.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-40.png](../assets/images/gal_sre-40.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-41.png](../assets/images/gal_sre-41.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-42.png](../assets/images/gal_sre-42.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-43.png](../assets/images/gal_sre-43.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-44.png](../assets/images/gal_sre-44.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-45.png](../assets/images/gal_sre-45.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-46.png](../assets/images/gal_sre-46.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-47.png](../assets/images/gal_sre-47.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-48.png](../assets/images/gal_sre-48.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-49.png](../assets/images/gal_sre-49.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-50.png](../assets/images/gal_sre-50.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-51.png](../assets/images/gal_sre-51.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_sre-52.png](../assets/images/gal_sre-52.png)` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
-| `![gal_srs-01.png](../assets/images/gal_srs-01.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-02.png](../assets/images/gal_srs-02.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-03.png](../assets/images/gal_srs-03.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-04.png](../assets/images/gal_srs-04.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-05.png](../assets/images/gal_srs-05.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-06.png](../assets/images/gal_srs-06.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-07.png](../assets/images/gal_srs-07.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-08.png](../assets/images/gal_srs-08.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-09.png](../assets/images/gal_srs-09.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-10.png](../assets/images/gal_srs-10.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-11.png](../assets/images/gal_srs-11.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-12.png](../assets/images/gal_srs-12.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-13.png](../assets/images/gal_srs-13.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-14.png](../assets/images/gal_srs-14.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-15.png](../assets/images/gal_srs-15.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
-| `![gal_srs-16.png](../assets/images/gal_srs-16.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-17.png](../assets/images/gal_srs-17.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-18.png](../assets/images/gal_srs-18.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-19.png](../assets/images/gal_srs-19.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-20.png](../assets/images/gal_srs-20.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-21.png](../assets/images/gal_srs-21.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-22.png](../assets/images/gal_srs-22.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-23.png](../assets/images/gal_srs-23.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-24.png](../assets/images/gal_srs-24.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-25.png](../assets/images/gal_srs-25.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-26.png](../assets/images/gal_srs-26.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-27.png](../assets/images/gal_srs-27.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-28.png](../assets/images/gal_srs-28.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-29.png](../assets/images/gal_srs-29.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-30.png](../assets/images/gal_srs-30.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
-| `![gal_srs-31.png](../assets/images/gal_srs-31.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-32.png](../assets/images/gal_srs-32.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-33.png](../assets/images/gal_srs-33.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-34.png](../assets/images/gal_srs-34.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-35.png](../assets/images/gal_srs-35.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-36.png](../assets/images/gal_srs-36.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-37.png](../assets/images/gal_srs-37.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-38.png](../assets/images/gal_srs-38.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-39.png](../assets/images/gal_srs-39.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-40.png](../assets/images/gal_srs-40.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
-| `![gal_srs-41.png](../assets/images/gal_srs-41.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
-| `![gal_srs-42.png](../assets/images/gal_srs-42.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
-| `![gal_srs-43.png](../assets/images/gal_srs-43.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
-| `![gal_srs-44.png](../assets/images/gal_srs-44.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
-| `![gal_srs-45.png](../assets/images/gal_srs-45.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
-| `![gal_srs-46.png](../assets/images/gal_srs-46.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
-| `![gal_srs-47.png](../assets/images/gal_srs-47.png)` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
-
----
-
-## Dynamic Zettel Index (Dataview)
-
-```dataview
-LIST
-FROM "03_Zettel/Theory"
-WHERE contains(file.outlinks, this.file.link) OR contains(file.inlinks, this.file.link)
-SORT file.name ASC
-```
+| `gal_bh-01.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-02.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-03.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-04.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-05.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-06.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-07.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-08.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-09.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-10.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-11.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-12.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-13.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-14.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-15.png` | Lecture - Supermassive Black Holes | Milky Way Sgr A* - S2 stellar orbit, enclosed mass 4.15 x 10^6 M_Sun | [[Galactic Center Sgr A and S-stars]] |
+| `gal_bh-16.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-17.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-18.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-19.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-20.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-21.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-22.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-23.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-24.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-25.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-26.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-27.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-28.png` | Lecture - Supermassive Black Holes | NGC 4258 water maser disk - VLBA Keplerian rotation curve v(r) ~ r^(-1/2) | [[Water maser BH masses]] |
+| `gal_bh-29.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-30.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-31.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-32.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-33.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-34.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-35.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-36.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-37.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-38.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-39.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-40.png` | Lecture - Supermassive Black Holes | Reverberation mapping - light travel delay tau = R_BLR/c, virial mass formula | [[Reverberation mapping]] |
+| `gal_bh-41.png` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
+| `gal_bh-42.png` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
+| `gal_bh-43.png` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
+| `gal_bh-44.png` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
+| `gal_bh-45.png` | Lecture - Supermassive Black Holes | AGN unified model - Broad-Line Region (BLR), Narrow-Line Region (NLR), obscuring torus | [[AGN spectroscopy]] |
+| `gal_bh-46.png` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
+| `gal_bh-47.png` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
+| `gal_bh-48.png` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
+| `gal_bh-49.png` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
+| `gal_bh-50.png` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
+| `gal_bh-51.png` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
+| `gal_bh-52.png` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
+| `gal_bh-53.png` | Lecture - Supermassive Black Holes | Stellar dynamics SMBH masses - Jeans modeling and Schwarzschild orbit superposition | [[Stellar dynamics SMBH masses]] |
+| `gal_bh-54.png` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
+| `gal_bh-55.png` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
+| `gal_bh-56.png` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
+| `gal_bh-57.png` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
+| `gal_bh-58.png` | Lecture - Supermassive Black Holes | Ionized gas kinematics - nuclear disk rotation, sphere of influence r_infl | [[Ionized gas SMBH masses]] |
+| `gal_bh-59.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-60.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-61.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-62.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-63.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-64.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-65.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-66.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-67.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-68.png` | Lecture - Supermassive Black Holes | M_BH - sigma relation - slope ~ 4.4, tight correlation across bulges | [[M sigma relation]] |
+| `gal_bh-69.png` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
+| `gal_bh-70.png` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
+| `gal_bh-71.png` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
+| `gal_bh-72.png` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
+| `gal_bh-73.png` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
+| `gal_bh-74.png` | Lecture - Supermassive Black Holes | Magorrian relation - M_BH ~ 0.001 - 0.002 M_bulge, co-evolution and AGN feedback | [[Magorrian relation]] |
+| `gal_disk-01.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-02.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-03.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-04.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-05.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-06.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-07.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-08.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-09.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-10.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-11.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-12.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-13.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-14.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-15.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-16.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-17.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-18.png` | Lecture 3 - Disks and Bars | Exponential disk surface brightness profile, scale length h_R, Freeman law | [[De Vaucouleurs and exponential profiles]] |
+| `gal_disk-19.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-20.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-21.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-22.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-23.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-24.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-25.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-26.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-27.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-28.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-29.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-30.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-31.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-32.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-33.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_disk-34.png` | Lecture 3 - Disks and Bars | Stellar bars, peanut/boxy bulges, secular evolution, disk kinematics | [[Galaxy morphology vs physical properties]] |
+| `gal_dm-01.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-02.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-03.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-04.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-05.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-06.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-07.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-08.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-09.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-10.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-11.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-12.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-13.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-14.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-15.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-16.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-17.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-18.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-19.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-20.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-21.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-22.png` | Lecture - Dark Matter in Galaxies | Flat rotation curves in spiral galaxies, mass deconstruction, isothermal halo | [[Dark matter rotation curves]] |
+| `gal_dm-23.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-24.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-25.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-26.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-27.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-28.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-29.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-30.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-31.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-32.png` | Lecture - Dark Matter in Galaxies | Dark matter in elliptical galaxies - X-ray gas hydrostatic equilibrium, GCs, PNe | [[Dark matter in elliptical galaxies]] |
+| `gal_dm-33.png` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
+| `gal_dm-34.png` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
+| `gal_dm-35.png` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
+| `gal_dm-36.png` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
+| `gal_dm-37.png` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
+| `gal_dm-38.png` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
+| `gal_dm-39.png` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
+| `gal_dm-40.png` | Lecture - Dark Matter in Galaxies | Dark matter in dwarf galaxies - extreme M/L ratios, cusp-core problem | [[Dark matter in dwarf galaxies]] |
+| `gal_dm-41.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-42.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-43.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-44.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-45.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-46.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-47.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-48.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-49.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-50.png` | Lecture - Dark Matter in Galaxies | The Bullet Cluster (1E 0657-56) - direct proof of collisionless dark matter | [[Bullet Cluster and dark matter mapping]] |
+| `gal_dm-51.png` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
+| `gal_dm-52.png` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
+| `gal_dm-53.png` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
+| `gal_dm-54.png` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
+| `gal_dm-55.png` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
+| `gal_dm-56.png` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
+| `gal_dm-57.png` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
+| `gal_dm-58.png` | Lecture - Dark Matter in Galaxies | Gravitational lensing as dark matter probe - strong vs weak lensing shear | [[Lensing as a cosmological probe]] |
+| `gal_dm-59.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-60.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-61.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-62.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-63.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-64.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-65.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-66.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-67.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-68.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-69.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-70.png` | Lecture - Dark Matter in Galaxies | Modified Newtonian Dynamics (MOND) - acceleration threshold a_0, Tully-Fisher derivation | [[MOND]] |
+| `gal_dm-71.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-72.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-73.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-74.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-75.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-76.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-77.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-78.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-79.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_dm-80.png` | Lecture - Dark Matter in Galaxies | Relativistic modified gravity theories (TeVeS, MOG) and theoretical challenges | [[Modified gravity alternatives]] |
+| `gal_ell-01.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-02.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-03.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-04.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-05.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-06.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-07.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-08.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-09.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-10.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-11.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-12.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-13.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-14.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-15.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-16.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-17.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-18.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-19.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-20.png` | Lecture 2 - Ellipticals and Bulges | Sersic surface brightness profile I(R), effective radius R_e, index n | [[Sersic profile]] |
+| `gal_ell-21.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-22.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-23.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-24.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-25.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-26.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-27.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-28.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-29.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-30.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-31.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-32.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-33.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-34.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-35.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-36.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-37.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-38.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-39.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-40.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-41.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-42.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ell-43.png` | Lecture 2 - Ellipticals and Bulges | De Vaucouleurs R^(1/4) profile, boxy vs disky isophotes, kinematics | [[De Vaucouleurs and exponential profiles]] |
+| `gal_ism-01.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-02.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-03.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-04.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-05.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-06.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-07.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-08.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-09.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-10.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-11.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-12.png` | Lecture - Interstellar Medium of Galaxies | The Kennicutt-Schmidt law - Sigma_SFR proportional to Sigma_gas^1.4 | [[Schmidt-Kennicutt law]] |
+| `gal_ism-13.png` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
+| `gal_ism-14.png` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
+| `gal_ism-15.png` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
+| `gal_ism-16.png` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
+| `gal_ism-17.png` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
+| `gal_ism-18.png` | Lecture - Interstellar Medium of Galaxies | Giant Molecular Clouds (GMCs), CO emission, CO-to-H2 conversion factor X_CO | [[Molecular clouds]] |
+| `gal_ism-19.png` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
+| `gal_ism-20.png` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
+| `gal_ism-21.png` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
+| `gal_ism-22.png` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
+| `gal_ism-23.png` | Lecture - Interstellar Medium of Galaxies | Neutral atomic hydrogen (HI) 21 cm emission disks and extended gas reservoirs | [[H I regions]] |
+| `gal_ism-24.png` | Lecture - Interstellar Medium of Galaxies | Photodissociation Regions (PDRs) at molecular cloud boundaries | [[Photodissociation regions PDRs]] |
+| `gal_ism-25.png` | Lecture - Interstellar Medium of Galaxies | Photodissociation Regions (PDRs) at molecular cloud boundaries | [[Photodissociation regions PDRs]] |
+| `gal_ism-26.png` | Lecture - Interstellar Medium of Galaxies | Photodissociation Regions (PDRs) at molecular cloud boundaries | [[Photodissociation regions PDRs]] |
+| `gal_ism-27.png` | Lecture - Interstellar Medium of Galaxies | Photodissociation Regions (PDRs) at molecular cloud boundaries | [[Photodissociation regions PDRs]] |
+| `gal_ism-28.png` | Lecture - Interstellar Medium of Galaxies | HII region emission line diagnostics and photoionization physics | [[H II region spectroscopy]] |
+| `gal_ism-29.png` | Lecture - Interstellar Medium of Galaxies | HII region emission line diagnostics and photoionization physics | [[H II region spectroscopy]] |
+| `gal_ism-30.png` | Lecture - Interstellar Medium of Galaxies | HII region emission line diagnostics and photoionization physics | [[H II region spectroscopy]] |
+| `gal_ism-31.png` | Lecture - Interstellar Medium of Galaxies | HII region emission line diagnostics and photoionization physics | [[H II region spectroscopy]] |
+| `gal_lf1-01.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-02.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-03.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-04.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-05.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-06.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-07.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-08.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-09.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-10.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-11.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-12.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-13.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-14.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-15.png` | Lecture - Luminosity Function Part 1 | Luminosity function definition, selection effects, 1/V_max method | [[Luminosity function definition]] |
+| `gal_lf1-16.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-17.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-18.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-19.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-20.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-21.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-22.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-23.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-24.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-25.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-26.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-27.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-28.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-29.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-30.png` | Lecture - Luminosity Function Part 1 | Schechter function definition, parameters (Phi*, L*, alpha) | [[Schechter function]] |
+| `gal_lf1-31.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-32.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-33.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-34.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-35.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-36.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-37.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-38.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-39.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-40.png` | Lecture - Luminosity Function Part 1 | Integrals of the Schechter function - total number and luminosity density | [[Integrals of the Schechter function]] |
+| `gal_lf1-41.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-42.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-43.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-44.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-45.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-46.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-47.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-48.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-49.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf1-50.png` | Lecture - Luminosity Function Part 1 | Modified Schechter functions, double power-laws at high redshift | [[Double power-law modified Schechter]] |
+| `gal_lf2-01.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-02.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-03.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-04.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-05.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-06.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-07.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-08.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-09.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-10.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-11.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-12.png` | Lecture - Luminosity Function Part 2 | Schechter function expressed in absolute magnitudes Phi(M) dM | [[Schechter function in magnitudes]] |
+| `gal_lf2-13.png` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
+| `gal_lf2-14.png` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
+| `gal_lf2-15.png` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
+| `gal_lf2-16.png` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
+| `gal_lf2-17.png` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
+| `gal_lf2-18.png` | Lecture - Luminosity Function Part 2 | Petrosian radius r_P and Petrosian flux measurement in SDSS | [[Petrosian radius]] |
+| `gal_lf2-19.png` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
+| `gal_lf2-20.png` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
+| `gal_lf2-21.png` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
+| `gal_lf2-22.png` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
+| `gal_lf2-23.png` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
+| `gal_lf2-24.png` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
+| `gal_lf2-25.png` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
+| `gal_lf2-26.png` | Lecture - Luminosity Function Part 2 | SDSS survey architecture, photometric passbands, spectroscopic target selection | [[SDSS overview]] |
+| `gal_lf3-01.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-02.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-03.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-04.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-05.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-06.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-07.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-08.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-09.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-10.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-11.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-12.png` | Lecture - Luminosity Function Part 3 | Galaxy color bimodality, Red Sequence vs Blue Cloud populations | [[Red sequence and blue cloud]] |
+| `gal_lf3-13.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-14.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-15.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-16.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-17.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-18.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-19.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-20.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-21.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-22.png` | Lecture - Luminosity Function Part 3 | Double Gaussian decomposition of color distributions, transition mass | [[Color bimodality of galaxies]] |
+| `gal_lf3-23.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-24.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-25.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-26.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-27.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-28.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-29.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-30.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-31.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lf3-32.png` | Lecture - Luminosity Function Part 3 | The Green Valley, quenching mechanisms, transition timescales | [[Green valley and quenching tracks]] |
+| `gal_lg-01.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-02.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-03.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-04.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-05.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-06.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-07.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-08.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-09.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-10.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-11.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-12.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-13.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-14.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-15.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-16.png` | Lecture - Local Group & Clusters | Local Group architecture - MW, M31, M33, dwarf satellites, timing argument | [[Local Group galaxies]] |
+| `gal_lg-17.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-18.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-19.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-20.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-21.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-22.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-23.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-24.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-25.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-26.png` | Lecture - Local Group & Clusters | Virgo cluster properties, sub-structures, intracluster light | [[Virgo cluster]] |
+| `gal_lg-27.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-28.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-29.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-30.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-31.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-32.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-33.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-34.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-35.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-36.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-37.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_lg-38.png` | Lecture - Local Group & Clusters | Coma cluster, rich cluster dynamics, hot ICM X-ray emission | [[Coma cluster]] |
+| `gal_morph-01.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-02.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-03.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-04.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-05.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-06.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-07.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-08.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-09.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-10.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-11.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-12.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-13.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-14.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-15.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-16.png` | Lecture 1 - Morphology Classification | Hubble tuning fork sequence, E0-E7, S0, Sa-Sc, SBa-SBc, Irr | [[Hubble morphological sequence]] |
+| `gal_morph-17.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-18.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-19.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-20.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-21.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-22.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-23.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-24.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-25.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-26.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-27.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-28.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-29.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-30.png` | Lecture 1 - Morphology Classification | Systematic morphological trends, rotation support vs dispersion | [[Galaxy morphology vs physical properties]] |
+| `gal_morph-31.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-32.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-33.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-34.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-35.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-36.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-37.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-38.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-39.png` | Lecture 1 - Morphology Classification | Quantitative morphology - Concentration, Asymmetry, Smoothness (CAS) | [[CAS galaxy classification]] |
+| `gal_morph-40.png` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
+| `gal_morph-41.png` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
+| `gal_morph-42.png` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
+| `gal_morph-43.png` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
+| `gal_morph-44.png` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
+| `gal_morph-45.png` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
+| `gal_morph-46.png` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
+| `gal_morph-47.png` | Lecture 1 - Morphology Classification | Morphology-density relation, environmental segregation in clusters | [[Galaxy color, density and morphology]] |
+| `gal_pca-01.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-02.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-03.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-04.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-05.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-06.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-07.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-08.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-09.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-10.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-11.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-12.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-13.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-14.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-15.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-16.png` | Lecture - Spectral Classification & PCA | Principal Component Analysis (PCA) of galaxy spectra, eigenspectra PC1/PC2 | [[PCA spectral classification of galaxies]] |
+| `gal_pca-17.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-18.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-19.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-20.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-21.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-22.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-23.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-24.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-25.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-26.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-27.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-28.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-29.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-30.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_pca-31.png` | Lecture - Spectral Classification & PCA | The spectral parameter eta, mapping to star formation and morphological type | [[Eigenspectra and spectral types]] |
+| `gal_sre-01.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-02.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-03.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-04.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-05.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-06.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-07.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-08.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-09.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-10.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-11.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-12.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-13.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-14.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-15.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-16.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-17.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-18.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-19.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-20.png` | Lecture - Early-Type Galaxy Stellar Populations | Early-type stellar populations, downsizing, monolithic vs hierarchical formation | [[Early-type galaxy stellar populations]] |
+| `gal_sre-21.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-22.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-23.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-24.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-25.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-26.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-27.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-28.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-29.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-30.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-31.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-32.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-33.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-34.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-35.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-36.png` | Lecture - Early-Type Galaxy Stellar Populations | [alpha/Fe] enhancement as clock for star formation duration (< 1 Gyr) | [[Alpha-Fe enhancement]] |
+| `gal_sre-37.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-38.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-39.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-40.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-41.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-42.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-43.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-44.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-45.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-46.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-47.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-48.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-49.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-50.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-51.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_sre-52.png` | Lecture - Early-Type Galaxy Stellar Populations | Radial color and metallicity gradients in ellipticals, inside-out assembly | [[Color gradients in ellipticals]] |
+| `gal_srs-01.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-02.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-03.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-04.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-05.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-06.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-07.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-08.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-09.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-10.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-11.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-12.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-13.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-14.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-15.png` | Lecture - Scaling Relations in Early-Type Galaxies | Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies | [[Faber-Jackson relation]] |
+| `gal_srs-16.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-17.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-18.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-19.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-20.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-21.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-22.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-23.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-24.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-25.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-26.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-27.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-28.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-29.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-30.png` | Lecture - Scaling Relations in Early-Type Galaxies | Fundamental Plane - log R_e = a log sigma_0 + b log <I>_e + c, tilt origin | [[Fundamental plane of ellipticals]] |
+| `gal_srs-31.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-32.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-33.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-34.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-35.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-36.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-37.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-38.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-39.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-40.png` | Lecture - Scaling Relations in Early-Type Galaxies | Kormendy photometric relation - <mu>_e vs log R_e | [[Kormendy relation]] |
+| `gal_srs-41.png` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
+| `gal_srs-42.png` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
+| `gal_srs-43.png` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
+| `gal_srs-44.png` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
+| `gal_srs-45.png` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
+| `gal_srs-46.png` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |
+| `gal_srs-47.png` | Lecture - Scaling Relations in Early-Type Galaxies | Low Surface Brightness (LSB) galaxies and Ultra-Diffuse Galaxies (UDGs) | [[Low surface brightness galaxies]] |

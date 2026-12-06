@@ -52,7 +52,7 @@ the ratio of neutral hydrogen mass to optical luminosity $M_{\mathrm{HI}} / L_B$
 - Sm/Im irregulars ($T = 9 - 10$) - $M_{\mathrm{HI}} / L_B \approx 1.0 - 5.0 \, M_\odot / L_\odot$.
 
 ### 3. specific star formation rate (sSFR)
-the current star formation rate per unit stellar mass ($\text{sSFR} \equiv \text{SFR} / M_*$) scales directly with gas fraction -
+the current star formation rate per unit stellar mass ($\text{sSFR} \equiv \text{SFR} / M_\ast$) scales directly with gas fraction -
 - ellipticals and S0s - $\text{sSFR} < 10^{-12} \text{ yr}^{-1}$ (quiescent).
 - late spirals and irregulars - $\text{sSFR} \approx 10^{-10} - 10^{-9} \text{ yr}^{-1}$ (doubling stellar mass in a fraction of a Hubble time).
 

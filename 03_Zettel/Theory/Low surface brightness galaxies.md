@@ -79,7 +79,7 @@ Galaxies with central surface brightness $\mu_0 \approx 21.65$ maximize their ap
 
 Modern wide-field digital imaging surveys (SDSS, Dragonfly Telephoto Array, Dark Energy Survey) have established a diverse taxonomy of LSB systems -
 
-1. **Dwarf Spheroidals and Dwarf Irregulars (dSph, dIrr)** - Low stellar mass ($M_* \sim 10^5 - 10^7 M_\odot$) systems with $\mu_{0, V} \sim 23 - 26 \text{ mag arcsec}^{-2}$. They are dynamically cold and dominated by dark matter at all radii.
+1. **Dwarf Spheroidals and Dwarf Irregulars (dSph, dIrr)** - Low stellar mass ($M_\ast \sim 10^5 - 10^7 M_\odot$) systems with $\mu_{0, V} \sim 23 - 26 \text{ mag arcsec}^{-2}$. They are dynamically cold and dominated by dark matter at all radii.
 2. **Classical LSB Spiral Disks** - Disk galaxies with normal total luminosities and rotation velocities ($v_{\mathrm{rot}} \sim 100 - 200\text{ km s}^{-1}$), but with extended exponential scale lengths ($h \sim 5 - 15\text{ kpc}$) and central surface brightnesses $\mu_{0, B} \sim 23 - 25\text{ mag arcsec}^{-2}$ (e.g. UGC 128, F568-3).
 3. **Giant LSB Galaxies (e.g. Malin 1)** - The extreme class of disk galaxies. Malin 1 possesses an enormous gas disk with scale length $h \approx 55\text{ kpc}$ (5 times larger than the Milky Way!), a circular rotation velocity of $v_c \approx 300\text{ km s}^{-1}$, and neutral gas mass $M_{\mathrm{HI}} \approx 5 \times 10^{10} M_\odot$, yet its central disk surface brightness is $\mu_{0, V} \approx 25.5\text{ mag arcsec}^{-2}$.
 4. **Ultra-Diffuse Galaxies (UDGs)** - Discovered predominantly in dense cluster environments (such as Coma and Virgo). UDGs possess effective radii comparable to the Milky Way ($R_e \sim 1.5 - 5\text{ kpc}$) but stellar masses and luminosities comparable to dwarf galaxies ($L_V \sim 10^7 - 10^8 L_\odot$), yielding central surface brightnesses $\mu_{0, g} \sim 24 - 27\text{ mag arcsec}^{-2}$ (e.g. Dragonfly 44).
@@ -102,15 +102,15 @@ Because $\Sigma_{\mathrm{gas}}$ is suppressed while epicyclic frequency $\kappa$
 
 ## 5. Dark Matter Domination and the Core-Cusp Problem
 
-In high surface brightness galaxies, the central gravitational potential is dominated by stars (the "maximum disk" scenario), creating an intractable degeneracy between stellar mass-to-light ratio $(M/L)_*$ and dark matter halo parameters.
-In LSB galaxies, because stellar surface mass density is negligible ($\Sigma_* \ll 100 \, M_\odot \text{ pc}^{-2}$), baryonic mass accounts for less than 10 percent of the total dynamical force at all radii -
+In high surface brightness galaxies, the central gravitational potential is dominated by stars (the "maximum disk" scenario), creating an intractable degeneracy between stellar mass-to-light ratio $(M/L)_\ast$ and dark matter halo parameters.
+In LSB galaxies, because stellar surface mass density is negligible ($\Sigma_\ast \ll 100 \, M_\odot \text{ pc}^{-2}$), baryonic mass accounts for less than 10 percent of the total dynamical force at all radii -
 $$v_{\mathrm{circ}}^2(R) = v_*^2(R) + v_{\mathrm{gas}}^2(R) + v_{\mathrm{DM}}^2(R) \approx v_{\mathrm{DM}}^2(R) = \frac{G M_{\mathrm{DM}}(<R)}{R}$$
 Therefore, LSB rotation curves measure the dark matter halo potential directly without disk-halo degeneracies.
 
 ### Observational Impact on Cosmology
 High-resolution $\text{H}\alpha$ and H I rotation curves of LSB galaxies (de Blok, McGaugh, Pizzella) systematically reveal inner circular velocity curves that rise linearly with radius -
 $$v_{\mathrm{circ}}(R) \propto R \quad (\text{as } R \to 0)$$
-Since $M(<R) \propto R \, v_{\mathrm{circ}}^2 \propto R^3$, the enclosed density is -
+Since $M(< R) \propto R \, v_{\mathrm{circ}}^2 \propto R^3$, the enclosed density is -
 $$\rho(R) \propto \frac{M(<R)}{R^3} \propto R^0 = \text{constant}$$
 This constant-density core ($\rho \propto R^0$, described by Burkert or pseudo-isothermal profiles) directly conflicts with the steep inner density cusp ($\rho \propto R^{-1}$) predicted by cosmological N-body simulations of Cold Dark Matter (the NFW profile), formulating the foundational observational basis of the Core-Cusp Problem.
 

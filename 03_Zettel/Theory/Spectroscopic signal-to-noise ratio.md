@@ -8,7 +8,7 @@ Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 40 to 41).
 
 ## why read noise matters in spectroscopy
 
-compare broadband imaging and spectroscopy for the same ground-based setup (slide 40: $\mu_{\rm sky} = 21.5\text{ mag arcsec}^{-2}$, $m_* = 23\text{ mag}$, $\text{scale} = 0.2''/\text{pix}$, $\mathrm{ZP} = 26$, $N_{\rm pix} = 10$, $\mathrm{Dark} = 0.005\text{ e}^-\text{ s}^{-1}\text{ pix}^{-1}$, $\mathrm{RON} = 3\text{ e}^-$, $t = 1000\text{ s}$):
+compare broadband imaging and spectroscopy for the same ground-based setup (slide 40: $\mu_{\rm sky} = 21.5\text{ mag arcsec}^{-2}$, $m_\ast = 23\text{ mag}$, $\text{scale} = 0.2''/\text{pix}$, $\mathrm{ZP} = 26$, $N_{\rm pix} = 10$, $\mathrm{Dark} = 0.005\text{ e}^-\text{ s}^{-1}\text{ pix}^{-1}$, $\mathrm{RON} = 3\text{ e}^-$, $t = 1000\text{ s}$):
 - **broadband imaging**: the aperture collects $\sim 25\,000\text{ e}^-$ from sky and $\sim 16\,000\text{ e}^-$ from the source. read-noise variance ($10 \times 3^2 = 90\text{ e}^{-2}$) is negligible compared to $25\,000 + 16\,000$.
 - **spectroscopy**: dispersing that signal over $\sim 1000$ wavelength pixels leaves on average only $\sim 25\text{ e}^-$ from sky and $\sim 16\text{ e}^-$ from the source per spectral resolution element. now $\mathrm{RON}^2 = 9\text{ e}^{-2}$ per pixel ($90\text{ e}^{-2}$ summed over 10 spatial pixels) is comparable to or larger than the photon shot noise.
 
@@ -16,7 +16,7 @@ consequence: spectroscopic exposures are far more often read-noise-limited than 
 
 ## emission-line S/N scaling with exposure time
 
-for an emission line of accumulated signal $S_{\rm line}$ sitting on a continuum $S_{\rm cont}$ plus sky background $S_{\rm sky}$, all accumulated counts scale linearly with exposure time $t$ (note: physical flux in $\text{erg cm}^{-2}\text{ s}^{-1}\text{ \AA}^{-1}$ does not grow with $t$; accumulated photoelectrons do).
+for an emission line of accumulated signal $S_{\rm line}$ sitting on a continuum $S_{\rm cont}$ plus sky background $S_{\rm sky}$, all accumulated counts scale linearly with exposure time $t$ (note: physical flux in $\text{erg cm}^{-2}\text{ s}^{-1}\text{Å}^{-1}$ does not grow with $t$; accumulated photoelectrons do).
 
 in the shot-noise-limited regime, the continuum noise is:
 $$\sigma_{\rm cont} = \sqrt{S_{\rm cont} + S_{\rm sky}} \propto \sqrt{t}$$

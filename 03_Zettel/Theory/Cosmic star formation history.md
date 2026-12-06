@@ -18,7 +18,7 @@ Madau & Dickinson (2014) fit the combined UV + IR compilation from $z = 0$ to $z
 $$\psi(z) = 0.015\,\frac{(1+z)^{2.7}}{1 + [(1+z)/2.9]^{5.6}}\ M_\odot\,\text{yr}^{-1}\,\text{Mpc}^{-3}$$
 checks: at $z = 0$, $\psi(0) \approx 0.015$; at $z = 1.9$ (peak), $\psi(1.9) \approx 0.13$ (about $9-10$ times higher, my check). Half of all stars in the universe today formed around cosmic noon ($1 \lesssim z \lesssim 3$), dominated by dust-obscured LIRGs and ULIRGs.
 
-integrating $\rho_{\rm SFR}(z)$ over cosmic time, corrected for the stellar mass fraction $R$ returned to the ISM by winds and supernovae ($R \approx 0.27$ for Salpeter, $R \approx 0.41$ for Chabrier), must reproduce the independently measured cosmic stellar mass density $\rho_*(z)$ (Perez-Gonzalez et al. 2008):
+integrating $\rho_{\rm SFR}(z)$ over cosmic time, corrected for the stellar mass fraction $R$ returned to the ISM by winds and supernovae ($R \approx 0.27$ for Salpeter, $R \approx 0.41$ for Chabrier), must reproduce the independently measured cosmic stellar mass density $\rho_\ast(z)$ (Perez-Gonzalez et al. 2008):
 $$\rho_{\rm SFR}(z) = \frac{1}{1 - R}\,\frac{d\rho_*(t)}{dt}$$
 
 ## three regimes
@@ -30,7 +30,7 @@ $$\rho_{\rm SFR}(z) = \frac{1}{1 - R}\,\frac{d\rho_*(t)}{dt}$$
 ## what the professor stresses
 
 - why both UV and IR tracers are required: at $z \sim 1-2$, $\sim 80\%$ of star formation is dust-obscured and invisible in rest-frame UV alone (Perez-Gonzalez et al. 2005).
-- the consistency check between the time integral of $\rho_{\rm SFR}(z)$ and the observed stellar mass density $\rho_*(z)$, and how the choice of IMF shifts all SFRs and masses together.
+- the consistency check between the time integral of $\rho_{\rm SFR}(z)$ and the observed stellar mass density $\rho_\ast(z)$, and how the choice of IMF shifts all SFRs and masses together.
 - how $\rho_{\rm SFR}(z)$ is built directly from Schechter luminosity function integrals (see [[Integrals of the Schechter function]]).
 
 ## likely oral questions
@@ -41,7 +41,7 @@ $$\rho_{\rm SFR}(z) = \frac{1}{1 - R}\,\frac{d\rho_*(t)}{dt}$$
 ## where it goes wrong
 
 - forgetting dust attenuation corrections when comparing UV-only and IR-derived SFR densities at $z = 1-3$.
-- comparing $\int \rho_{\rm SFR}\,dt$ directly to $\rho_*$ without the $(1 - R)$ stellar return fraction.
+- comparing $\int \rho_{\rm SFR}\,dt$ directly to $\rho_\ast$ without the $(1 - R)$ stellar return fraction.
 
 ## sources
 

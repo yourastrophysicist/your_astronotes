@@ -23,7 +23,7 @@ the state vector is $(\mathbf{r}_i, \mathbf{v}_i)$ for $i = 1, \ldots, N$, total
 
 the N-body system has several Noether-related conservation laws that I exploit as diagnostics:
 
-- **energy** $E = \tfrac12 \sum m_i v_i^2 - G\sum_{i<j} m_i m_j/\lvert \mathbf{r}_i - \mathbf{r}_j\rvert$ (time-translation symmetry)
+- **energy** $E = \tfrac12 \sum m_i v_i^2 - G\sum_{i< j} m_i m_j/\lvert \mathbf{r}_i - \mathbf{r}_j\rvert$ (time-translation symmetry)
 - **linear momentum** $\mathbf{P} = \sum m_i \mathbf{v}_i$ (translation symmetry)
 - **angular momentum** $\mathbf{L} = \sum m_i \mathbf{r}_i \times \mathbf{v}_i$ (rotation symmetry)
 

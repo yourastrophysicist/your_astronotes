@@ -59,7 +59,7 @@ the conversion rate per nucleon is a weak rate, $\Gamma_{np} \sim G_F^2T^5$ (see
 
 ### the expansion rate
 
-$H = 1.66\sqrt{g_*}\,T^2/M_{\rm Pl}$ with $g_* = 10.75$ (photons, $e^\pm$, three neutrinos).
+$H = 1.66\sqrt{g_\ast}\,T^2/M_{\rm Pl}$ with $g_\ast = 10.75$ (photons, $e^\pm$, three neutrinos).
 
 ### the freeze-out temperature
 
@@ -93,11 +93,11 @@ $$\boxed{\, T_{\rm nuc} \approx 0.07\ \text{MeV} \,}$$
 
 the simple estimate $B_D/\ln(1/\eta) = 2.22/21 \approx 0.1$ MeV gets the scale. the extra factor $(T/m_N)^{3/2}$ lowers it to $0.07$ MeV. physically, with $1.6 \times 10^9$ photons per baryon, the tail of the Planck spectrum above $2.22$ MeV dissociates deuterons until $T$ is far below $B_D$.
 
-the time, from [[Temperature time relation]] with $g_* = 3.36$ (after $e^\pm$ annihilation),
+the time, from [[Temperature time relation]] with $g_\ast = 3.36$ (after $e^\pm$ annihilation),
 
 $$t_{\rm nuc} \approx \frac{2.42}{\sqrt{3.36}}\left(\frac{1}{0.07}\right)^2\ \text{s} \approx 270\ \text{s}$$
 
-an estimate, since $g_*$ is changing during this interval. detailed calculations give $t_{\rm nuc} \approx 200$ to $300$ s.
+an estimate, since $g_\ast$ is changing during this interval. detailed calculations give $t_{\rm nuc} \approx 200$ to $300$ s.
 
 ## step 4 - neutron decay during the wait
 
@@ -147,7 +147,7 @@ a concrete picture. out of $16$ nucleons, $2$ are neutrons and $14$ are protons.
 ## what $Y_p$ depends on
 
 - **$\eta$, weakly.** larger $\eta$ opens the bottleneck slightly earlier, fewer neutrons decay, $Y_p$ rises logarithmically. deuterium is far more sensitive ($\text{D/H} \propto \eta^{-1.6}$) and is the baryometer.
-- **$g_*$, that is the number of neutrino species.** larger $g_*$ gives faster expansion, earlier freeze-out at higher $T_f$, larger $(n/p)_f$, more helium. one extra neutrino species raises $Y_p$ by about $0.013$.
+- **$g_\ast$, that is the number of neutrino species.** larger $g_\ast$ gives faster expansion, earlier freeze-out at higher $T_f$, larger $(n/p)_f$, more helium. one extra neutrino species raises $Y_p$ by about $0.013$.
 - **$\tau_n$.** it normalises the weak rate (shorter lifetime, later freeze-out, less helium) and controls the decay in step 4.
 - **$Q$.** enters the exponent in step 1.
 
@@ -164,7 +164,7 @@ a concrete picture. out of $16$ nucleons, $2$ are neutrons and $14$ are protons.
 - *what freezes at $T_f$?* the interconversion by two-body weak reactions. neutron decay continues, since it does not need a collision partner.
 - *why wait until $0.07$ MeV when $B_D = 2.2$ MeV?* the photon-to-baryon ratio. the number of photons above $B_D$ exceeds the number of baryons until $T \approx B_D/30$.
 - *why does everything end up in $^4$He?* highest binding energy among light nuclei, and no stable $A = 5$ or $A = 8$. also the Coulomb barriers rise while $T$ and density fall.
-- *how does BBN count neutrino species?* through $g_*$ in $H$, which shifts $T_f$.
+- *how does BBN count neutrino species?* through $g_\ast$ in $H$, which shifts $T_f$.
 - *does $Y_p$ determine $\eta$?* only weakly. D/H does.
 
 ## board summary (60 seconds)

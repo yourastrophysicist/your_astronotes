@@ -10,7 +10,7 @@ up: [[Pablo_02_Statistical_properties_of_galaxies]] · [[Galaxy number counts N(
 
 starting from a counts function:
 
-- **cumulative**: $N(<m)$, "how many galaxies per square degree are brighter than $m$". in flux units, $N(>S)$, "how many sources per square degree are brighter than flux $S$".
+- **cumulative**: $N(< m)$, "how many galaxies per square degree are brighter than $m$". in flux units, $N(>S)$, "how many sources per square degree are brighter than flux $S$".
 - **differential**: $dN/dm$ (per magnitude bin) or $dN/dS$ (per unit flux), the local density at a given magnitude / flux.
 
 they are derivatives of each other.
@@ -26,7 +26,7 @@ in extragalactic literature, optical/NIR counts are usually plotted **differenti
 
 ## euclidean slopes
 
-if $N(<m) \propto 10^{0.6 m}$, then
+if $N(< m) \propto 10^{0.6 m}$, then
 
 $$\frac{dN}{dm} \propto 10^{0.6 m} \cdot \ln 10 \cdot 0.6$$
 

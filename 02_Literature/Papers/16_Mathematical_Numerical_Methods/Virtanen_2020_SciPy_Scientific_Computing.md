@@ -37,7 +37,7 @@ This paper documents SciPy 1.0, the mature, community-developed Python library p
 ## Observational Data & Methodology
 - **Target / Sample**: N/A — general-purpose scientific computing library.
 - **Instrument Setup**: N/A.
-- **Reduction & Detrending Pipeline**: SciPy routines are embedded, directly or indirectly (via `astropy`, `numpy`-dependent astronomy packages), throughout essentially every computational Zettel and lecture exercise in the [[Computational_Astrophysics_MOC]] and [[Mathematical_Numerical_Methods_MOC]] curricula.
+- **Reduction & Detrending Pipeline**: SciPy routines are embedded, directly or indirectly (via `astropy`, `numpy`-dependent astronomy packages), throughout essentially every computational Zettel and lecture exercise in the Computational Astrophysics and [[Mathematical_Numerical_Methods_MOC]] curricula.
 
 ---
 
@@ -51,4 +51,4 @@ This paper documents SciPy 1.0, the mature, community-developed Python library p
 ## Vault Cross-References
 - Core Theory: [[Marquardt_1963_Levenberg_Marquardt_Algorithm]], [[QR decomposition]], [[Runge-Kutta 4 method]]
 - Related: [[Nested sampling algorithm and Bayesian evidence computation]]
-- Map of Content: [[Mathematical_Numerical_Methods_MOC]], [[Computational_Astrophysics_MOC]]
+- Map of Content: [[Mathematical_Numerical_Methods_MOC]]

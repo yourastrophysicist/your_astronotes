@@ -2,13 +2,13 @@
 layout: "default"
 title: "SED fitting basics"
 ---
-**spectral energy distribution (SED) fitting** is the inverse modeling methodology that extracts physical galaxy parameters—stellar mass $M_*$, star formation rate (SFR), stellar age $\tau$, metallicity $Z$, dust attenuation $A_V$, and redshift $z$—from observed multi-wavelength photometric fluxes and integrated spectra. It links raw telescope observations to theoretical stellar evolution and galaxy formation physics.
+**spectral energy distribution (SED) fitting** is the inverse modeling methodology that extracts physical galaxy parameters—stellar mass $M_\ast$, star formation rate (SFR), stellar age $\tau$, metallicity $Z$, dust attenuation $A_V$, and redshift $z$—from observed multi-wavelength photometric fluxes and integrated spectra. It links raw telescope observations to theoretical stellar evolution and galaxy formation physics.
 
 ---
 
 ### the forward model
 
-the core of SED fitting is a forward model mapping a physical parameter vector $\mathbf{\theta} = \{M_*, \mathrm{SFR}, \tau, Z, A_V, z\}$ into synthetic photometric fluxes.
+the core of SED fitting is a forward model mapping a physical parameter vector $\mathbf{\theta} = \{M_\ast, \mathrm{SFR}, \tau, Z, A_V, z\}$ into synthetic photometric fluxes.
 
 1. **intrinsic composite stellar spectrum**:
    an assumed star formation history $\psi(t)$ and chemical enrichment path $Z(t)$ are convolved with a single stellar population (SSP) library:
@@ -43,7 +43,7 @@ Bayes' theorem yields the posterior probability distribution $p(\mathbf{\theta} 
 $$p(\mathbf{\theta} \mid \mathbf{F}^{\rm obs}) = \frac{\mathcal{L}(\mathbf{F}^{\rm obs} \mid \mathbf{\theta})\,p(\mathbf{\theta})}{\int \mathcal{L}(\mathbf{F}^{\rm obs} \mid \mathbf{\theta})\,p(\mathbf{\theta})\,d\mathbf{\theta}}$$
 
 where $p(\mathbf{\theta})$ incorporates physical priors:
-- $M_*$: flat in $\log M_*$ (or informed by the galaxy stellar mass function).
+- $M_\ast$: flat in $\log M_\ast$ (or informed by the galaxy stellar mass function).
 - age $\tau$: uniform prior over $[1\,{\rm Myr}, t_{\rm Hubble}(z)]$, enforcing that stars cannot be older than the age of the Universe at redshift $z$.
 - $A_V$: positive prior (e.g., exponential $p(A_V) \propto e^{-A_V / \tau_V}$ or uniform $[0, 4]$).
 
@@ -72,7 +72,7 @@ the physical properties extracted from SED fitting exhibit a strict hierarchy of
 
 | physical property | typical precision | physical constraint | primary source of uncertainty |
 |---|---|---|---|
-| **stellar mass ($M_*$)** | $0.1\text{--}0.15$ dex | Normalization of NIR continuum (rest-frame $1\text{--}2\,\mu\mathrm{m}$) | Assumed IMF, TP-AGB prescription |
+| **stellar mass ($M_\ast$)** | $0.1\text{--}0.15$ dex | Normalization of NIR continuum (rest-frame $1\text{--}2\,\mu\mathrm{m}$) | Assumed IMF, TP-AGB prescription |
 | **star formation rate (SFR)** | $0.2\text{--}0.3$ dex | Rest-frame UV continuum + mid/far-IR dust re-emission | Dust attenuation curve shape, SFH model flexibility |
 | **dust attenuation ($A_V$)** | $\sim 0.1\text{--}0.2$ mag | Optical/UV spectral slope $\beta$ | Attenuation curve slope ($R_V$), bump at $2175$ Å |
 | **metallicity ($Z$)** | $0.3\text{--}0.5$ dex | Absorption lines, subtle continuum slope variations | Severe **age-metallicity degeneracy** in broadband filters |

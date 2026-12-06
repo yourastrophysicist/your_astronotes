@@ -57,7 +57,7 @@ flowchart LR
 3. **the initial mass function (IMF)**:
    - dictates the relative number of stars across mass: Salpeter ($\alpha = 2.35$), Kroupa, or Chabrier.
    - massive stars ($M \gtrsim 8\,M_\odot$) dominate the UV continuum and ionizing flux ($Q \propto M^{3.5}$).
-   - low-mass stars ($M \lesssim 0.8\,M_\odot$) contribute negligible light at young ages but dominate the total surviving stellar mass $M_*$ and NIR light in old systems.
+   - low-mass stars ($M \lesssim 0.8\,M_\odot$) contribute negligible light at young ages but dominate the total surviving stellar mass $M_\ast$ and NIR light in old systems.
 
 4. **thermally pulsing AGB (TP-AGB) phase**:
    - during the TP-AGB phase ($\tau \sim 0.2\text{--}2$ Gyr), stars undergo thermal helium shell pulses and third dredge-up.
@@ -95,7 +95,7 @@ two primary methodologies are employed to compare models to observational data:
    - decouples the **age-metallicity degeneracy** and directly measures $[\alpha/\mathrm{Fe}]$ overabundance in early-type galaxies.
 2. **full spectrum / broadband SED fitting**:
    - fits photometric fluxes from UV to far-IR or pixel-by-pixel spectroscopy against SPS grids.
-   - infers simultaneous posterior probability distributions for $M_*$, SFR, age, metallicity $Z$, and dust optical depth $A_V$ (e.g., via MCMC or nested sampling).
+   - infers simultaneous posterior probability distributions for $M_\ast$, SFR, age, metallicity $Z$, and dust optical depth $A_V$ (e.g., via MCMC or nested sampling).
 
 ---
 

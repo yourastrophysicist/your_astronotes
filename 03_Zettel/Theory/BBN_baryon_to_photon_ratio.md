@@ -29,7 +29,7 @@ $$\eta = \frac{n_B}{n_\gamma} \approx 10^{-9} \qquad [5.18]$$
 
 likely oral questions:
 1. *how many photons per baryon, and how do you estimate it?* $\sim 10^9$, from $n_\gamma \approx 411$ cm$^{-3}$ and $n_B \approx 3\times10^{-7}$ cm$^{-3}$.
-2. *why is it called the entropy per baryon?* the photon number density is proportional to the entropy density ($s \approx 7\,n_\gamma$ today with neutrinos included, $s = 1.8\,g_{*s}\,n_\gamma$), so $n_\gamma/n_B$ is entropy per baryon up to a constant.
+2. *why is it called the entropy per baryon?* the photon number density is proportional to the entropy density ($s \approx 7\,n_\gamma$ today with neutrinos included, $s = 1.8\,g_{\ast s}\,n_\gamma$), so $n_\gamma/n_B$ is entropy per baryon up to a constant.
 3. *why is it constant?* both densities dilute as $a^{-3}$, after $e^\pm$ annihilation.
 
 ---
@@ -46,7 +46,7 @@ $$\boxed{\,\eta = \frac{n_N}{n_\gamma} = 2.68 \times 10^{-8}\, (\Omega_{0b} h^2)
 > - $n_\gamma = (2\zeta(3)/\pi^2)(k_B T/\hbar c)^3$ is $410.7$ cm$^{-3}$ at $T_0 = 2.7255$ K (Fixsen 2009) and $421.9$ cm$^{-3}$ at $2.75$ K. So the 422 above belongs to 2.75 K, not 2.725 K.
 > - $n_N = \rho_{c}\,\Omega_{0b}/m = 1.878\times10^{-29}\,h^2\,\Omega_{0b}/m$ g cm$^{-3}$, which is $1.123\times10^{-5}$ with $m_p$ and $1.131\times10^{-5}$ with $m_u$ (in $\Omega_{0b}h^2$ cm$^{-3}$). The $1.38$ above looks like a typo for $1.13$, since $1.38/422$ would give $3.3\times10^{-8}$.
 > - $T_0 = 2.7255$ K with $m_p$ gives $\eta = 2.734\times10^{-8}\,\Omega_{0b}h^2$. $T_0 = 2.75$ K with $m_u$ gives $2.681\times10^{-8}$. Use 2.73 with today's temperature.
-> - Used in [[The Telescope Also Has a Selection Function]].
+> - Used in The Telescope Also Has a Selection Function.
 
 with Planck's $\Omega_b h^2 \approx 0.0224$, this gives
 $$\eta \approx 6 \times 10^{-10}$$
@@ -68,9 +68,9 @@ $$s = 1.8\, g_{*s}(T)\, n_\gamma$$
 the quantity $n_N/s$ is just the *baryon number per comoving volume*, conserved unless something violates baryon number. so:
 $$\eta = \frac{n_N}{n_\gamma} = 1.8\, g_{*s}(T) \cdot \frac{n_N}{s}$$
 
-is **not strictly constant** in time, because $g_{*s}$ changes when species become non-relativistic and dump entropy into the rest of the plasma.
+is **not strictly constant** in time, because $g_{\ast s}$ changes when species become non-relativistic and dump entropy into the rest of the plasma.
 
-it **is** constant after $e^\pm$ annihilation (which transfers $e^\pm$ entropy to photons at $T \sim m_e/3 \sim 0.5$ MeV). after that, $g_{*s} =$ const and $n_\gamma \propto a^{-3}$ rigorously, so $n_N/n_\gamma$ is conserved.
+it **is** constant after $e^\pm$ annihilation (which transfers $e^\pm$ entropy to photons at $T \sim m_e/3 \sim 0.5$ MeV). after that, $g_{\ast s} =$ const and $n_\gamma \propto a^{-3}$ rigorously, so $n_N/n_\gamma$ is conserved.
 
 since BBN happens at $T \sim 0.3$ to $0.1$ MeV (well after $e^\pm$ annihilation), we can treat $\eta$ as a constant equal to its present value during all of BBN.
 

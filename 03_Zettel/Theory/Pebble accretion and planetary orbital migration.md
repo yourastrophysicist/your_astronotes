@@ -35,8 +35,8 @@ gravitational torques exchanged between an embedded planet and the surrounding g
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[21_Protoplanetary_Disks_and_Planet_Formation_Mechanisms]]
+- Exoplanetary Astrophysics
+- 21 Protoplanetary Disks and Planet Formation Mechanisms
 - [[Protoplanetary disk evolution and core accretion paradigm]]
 - [[Exoplanet demographic distributions and survey completeness]]
 
@@ -45,6 +45,6 @@ gravitational torques exchanged between an embedded planet and the surrounding g
 ## Linked References
 
 - [[Protoplanetary disk evolution and core accretion paradigm]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

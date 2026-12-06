@@ -16,7 +16,7 @@ These values serve as informative Gaussian priors in Bayesian transit fitting.
 
 ## Related Notes
 - [[Stellar Limb Darkening Laws]]
-- [[Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling]]
+- Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling
 - [[Prior Probability Distributions in Exoplanet Fitting]]
 
 
@@ -24,7 +24,7 @@ These values serve as informative Gaussian priors in Bayesian transit fitting.
 ## Linked References
 
 - [[Stellar Limb Darkening Laws]]
-- [[Astrophysics_Laboratory_2_MOC]]
-- [[Computational_Astrophysics_MOC]]
+- Astrophysics Laboratory 2
+- Computational Astrophysics
 
 

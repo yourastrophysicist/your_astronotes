@@ -16,8 +16,8 @@ the whole lecture revolves around converting an observable (a flux in some band)
 
 ## the central variables
 
-- **star formation rate** $\psi(t) = dM_*/dt$ in $M_\odot/\text{yr}$. see [[Star formation rate and sSFR]].
-- **specific SFR** $\text{sSFR} = \psi / M_*$, with units of $\text{yr}^{-1}$. measures how fast the galaxy is doubling its stellar mass.
+- **star formation rate** $\psi(t) = dM_\ast/dt$ in $M_\odot/\text{yr}$. see [[Star formation rate and sSFR]].
+- **specific SFR** $\text{sSFR} = \psi / M_\ast$, with units of $\text{yr}^{-1}$. measures how fast the galaxy is doubling its stellar mass.
 - **star formation history** $\psi(t)$, the whole function. see [[Star formation history parametrizations]].
 - **initial mass function** $\xi(M)$, the distribution of stellar masses at formation. see [[Initial mass function]].
 - **chemical evolution** $Z(t)$. see [[Chemical evolution of galaxies]].

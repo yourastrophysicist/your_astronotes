@@ -56,10 +56,10 @@ $$\lambda_{21} = \frac{c}{\nu_{21}} = 21.106114 \text{ cm}$$
 The equivalent excitation temperature is
 $$T_* \equiv \frac{h \nu_{21}}{k_B} \approx 0.06816 \text{ K}$$
 
-Because $T_* \ll T_k$ across all astrophysical ISM phases ($T \ge 50 \text{ K}$), the hyperfine levels are readily populated and thermalized. The relative population defines the spin temperature $T_s$ via the Boltzmann distribution
+Because $T_\ast \ll T_k$ across all astrophysical ISM phases ($T \ge 50 \text{ K}$), the hyperfine levels are readily populated and thermalized. The relative population defines the spin temperature $T_s$ via the Boltzmann distribution
 $$\frac{n_1}{n_0} = \frac{g_1}{g_0} \exp\left(-\frac{h \nu_{21}}{k_B T_s}\right) = 3 \exp\left(-\frac{T_*}{T_s}\right)$$
 
-Expanding to first order in $T_* / T_s \ll 1$
+Expanding to first order in $T_\ast / T_s \ll 1$
 $$\frac{n_1}{n_0} \approx 3 \left(1 - \frac{T_*}{T_s}\right) \approx 3$$
 
 Therefore, exactly three-quarters of all neutral hydrogen atoms reside in the upper $F=1$ hyperfine level

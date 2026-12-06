@@ -38,8 +38,8 @@ implemented in fast modern codes (`batman`, `juliet`, `pytransit`), computing th
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[16_Transit_Light_Curve_Modeling_and_Limb_Darkening]]
+- Exoplanetary Astrophysics
+- 16 Transit Light Curve Modeling and Limb Darkening
 - [[Transit Modeling with batman]]
 - [[Mean stellar density determination from transit observables]]
 - [[Stellar Limb Darkening Laws]]
@@ -53,6 +53,6 @@ implemented in fast modern codes (`batman`, `juliet`, `pytransit`), computing th
 - [[Rossiter-McLaughlin effect and spin-orbit obliquity]]
 - [[Transit false positive vetting and blending validation]]
 - [[Transit timing variations and resonant multi-planet dynamics]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

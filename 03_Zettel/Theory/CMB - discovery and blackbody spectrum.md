@@ -2,7 +2,7 @@
 layout: "default"
 title: "CMB - discovery and blackbody spectrum"
 ---
-the **cosmic microwave background (CMB)** is the thermal relic radiation released at photon decoupling ($z_* \approx 1090$), observed today as a near-perfect blackbody at $T_0 = 2.7255 \pm 0.0006$ K across the entire sky.
+the **cosmic microwave background (CMB)** is the thermal relic radiation released at photon decoupling ($z_\ast \approx 1090$), observed today as a near-perfect blackbody at $T_0 = 2.7255 \pm 0.0006$ K across the entire sky.
 
 ## definition
 

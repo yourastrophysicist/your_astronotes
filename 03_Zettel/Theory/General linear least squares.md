@@ -43,7 +43,7 @@ $$\mathbf{y} = A \boldsymbol\theta + \boldsymbol\epsilon$$
 
 with $\boldsymbol\epsilon$ the noise.
 
-minimize $\chi^2 = \\lvert \mathbf{y} - A\boldsymbol\theta\\rvert^2$. setting the gradient to zero:
+minimize $\chi^2 = \lvert \mathbf{y} - A\boldsymbol\theta\rvert^2$. setting the gradient to zero:
 
 $$A^T A \boldsymbol\theta = A^T \mathbf{y}$$
 

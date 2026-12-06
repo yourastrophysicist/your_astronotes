@@ -140,7 +140,7 @@ rbf = RBFInterpolator(points, values, kernel='thin_plate_spline')
 
 ## astrophysics use cases
 
-- **stellar isochrone tables**: `RegularGridInterpolator` over $(M_*, [\mathrm{Fe/H}], \text{age})$ → photometric magnitudes
+- **stellar isochrone tables**: `RegularGridInterpolator` over $(M_\ast, [\mathrm{Fe/H}], \text{age})$ → photometric magnitudes
 - **opacity / EOS tables**: `RectBivariateSpline` over $(\log T, \log \rho)$
 - **photometric filter responses**: `interp1d` resampling onto a common wavelength grid
 - **CMB temperature maps**: HEALPix-specific, not standard scipy

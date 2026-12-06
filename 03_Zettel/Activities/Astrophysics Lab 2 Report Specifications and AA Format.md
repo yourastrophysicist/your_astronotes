@@ -57,13 +57,13 @@ Summary of empirical measurements and future observational prospects.
 Complete formal citations for literature and all Python packages (`astropy`, `batman-package`, `ldtk`, `emcee`, `corner`, `jplephem`, `scipy`, `numpy`, `matplotlib`).
 
 ## Related Notes
-- [[Lesson 00 - Course Overview and Research Methodology]]
-- [[Laboratory Report Guidelines and Scientific Writing]]
+- Lesson 00 - Course Overview and Research Methodology
+- Laboratory Report Guidelines and Scientific Writing
 
 
 
 ## Linked References
 
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

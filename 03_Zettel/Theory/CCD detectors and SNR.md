@@ -44,14 +44,14 @@ other systematics in the chain:
 
 an exposure produces a count $N$ on a pixel. four independent sources contribute to its variance, all roughly Gaussian (Poisson where appropriate):
 
-1. **photon noise from the source**, $\sigma_*^2 = N_*$. fundamental Poisson fluctuation of the detected source photons.
+1. **photon noise from the source**, $\sigma_\ast^2 = N_\ast$. fundamental Poisson fluctuation of the detected source photons.
 2. **photon noise from the sky**, $\sigma_{\rm sky}^2 = N_{\rm sky}$ per pixel. Poisson on the integrated sky brightness in the aperture.
 3. **dark current**, $\sigma_d^2 = N_d = D \cdot t$ where $D$ is the dark rate (e$^-$/pixel/s) and $t$ is exposure time. thermally generated electrons, suppressed by cooling. at $-100°$C, $D$ is negligible. at room temperature, fatal.
 4. **read noise**, $\sigma_{\rm RN}^2$ per pixel per readout. independent of exposure time.
 
 each source is independent of the others (good approximation), so variances add:
 $$\sigma_{\rm total}^2 = N_* + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)$$
-where $n_{\rm pix}$ is the number of pixels in the source aperture. (the source noise term $N_*$ already integrates over the aperture. the per-pixel terms get multiplied by $n_{\rm pix}$.)
+where $n_{\rm pix}$ is the number of pixels in the source aperture. (the source noise term $N_\ast$ already integrates over the aperture. the per-pixel terms get multiplied by $n_{\rm pix}$.)
 
 ---
 
@@ -61,9 +61,9 @@ signal-to-noise ratio of a source measured in an aperture of $n_{\rm pix}$ pixel
 
 $$\boxed{\, {\rm SNR} = \frac{N_*}{\sqrt{\,N_* + n_{\rm pix}\!\left(N_{\rm sky} + N_d + \sigma_{\rm RN}^2\right)}\,} \,}$$
 
-with $N_* = R_* t$ where $R_*$ is the source count rate (e$^-$/s) and $t$ is the exposure time. similarly $N_{\rm sky} = R_{\rm sky} t$ per pixel, and $N_d = D t$ per pixel.
+with $N_\ast = R_\ast t$ where $R_\ast$ is the source count rate (e$^-$/s) and $t$ is the exposure time. similarly $N_{\rm sky} = R_{\rm sky} t$ per pixel, and $N_d = D t$ per pixel.
 
-this is the most-used equation in observational astronomy. every exposure-time calculator on every observatory's website is doing this calculation under the hood. in Cassata's 2026 deck (slides 25 to 30), residual **spatial pattern noise (SPN)** is added in quadrature as $[\mathrm{SPN}\cdot(n_{\rm pix} N_{\rm sky} + N_*)]^2$, which introduces a fourth asymptotic regime (SPN-limited, $\mathrm{SNR} \to \text{const}$ as $t \to \infty$); see [[Spatial pattern noise and its mitigation]] and [[The CCD equation]].
+this is the most-used equation in observational astronomy. every exposure-time calculator on every observatory's website is doing this calculation under the hood. in Cassata's 2026 deck (slides 25 to 30), residual **spatial pattern noise (SPN)** is added in quadrature as $[\mathrm{SPN}\cdot(n_{\rm pix} N_{\rm sky} + N_\ast)]^2$, which introduces a fourth asymptotic regime (SPN-limited, $\mathrm{SNR} \to \text{const}$ as $t \to \infty$); see [[Spatial pattern noise and its mitigation]] and [[The CCD equation]].
 
 ---
 
@@ -73,13 +73,13 @@ the CCD equation has three asymptotic regimes, each with a different scaling of 
 
 ### source-limited (bright objects)
 
-$N_* \gg n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)$. the source itself dominates the noise.
+$N_\ast \gg n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)$. the source itself dominates the noise.
 $${\rm SNR} \approx \sqrt{N_*} = \sqrt{R_* t}$$
 to double SNR, quadruple exposure time. typical for bright stars, photometric standards.
 
 ### sky-limited (most science)
 
-$N_* \ll n_{\rm pix} N_{\rm sky}$, which is the case for most extragalactic and faint-star science.
+$N_\ast \ll n_{\rm pix} N_{\rm sky}$, which is the case for most extragalactic and faint-star science.
 $${\rm SNR} \approx \frac{N_*}{\sqrt{n_{\rm pix} N_{\rm sky}}} = \frac{R_* t}{\sqrt{n_{\rm pix} R_{\rm sky} t}} \propto \sqrt{t}$$
 SNR still grows as $\sqrt{t}$, but with a worse prefactor than source-limited. you can also improve by reducing $n_{\rm pix}$ (smaller aperture, but then you lose source flux too) or going to a darker site.
 
@@ -95,9 +95,9 @@ which is $\sqrt{K}$ worse than one long exposure of duration $t$. **this is why 
 
 ## a worked example on the board
 
-target: a galaxy with rate $R_* = 5$ e$^-$/s in your aperture, sky $R_{\rm sky} = 10$ e$^-$/s/pixel, dark current $D = 0.01$ e$^-$/s/pixel, read noise $\sigma_{\rm RN} = 5$ e$^-$/pixel, aperture $n_{\rm pix} = 20$, exposure $t = 600$ s.
+target: a galaxy with rate $R_\ast = 5$ e$^-$/s in your aperture, sky $R_{\rm sky} = 10$ e$^-$/s/pixel, dark current $D = 0.01$ e$^-$/s/pixel, read noise $\sigma_{\rm RN} = 5$ e$^-$/pixel, aperture $n_{\rm pix} = 20$, exposure $t = 600$ s.
 
-- $N_* = 5 \cdot 600 = 3000$ e$^-$
+- $N_\ast = 5 \cdot 600 = 3000$ e$^-$
 - $N_{\rm sky} = 10 \cdot 600 = 6000$ e$^-$/pixel
 - $N_d = 0.01 \cdot 600 = 6$ e$^-$/pixel (negligible)
 - $\sigma_{\rm RN}^2 = 25$ e$^-$/pixel (negligible)
@@ -166,8 +166,8 @@ practical exposure planning: keep peak source flux at $\sim 50\%$ of full well t
 the spine of any oral question on CCDs is:
 1. **physics of the pixel**: photon $\to$ electron via silicon photoelectric absorption, stored in MOS well, shifted out and amplified. QE, full well, gain.
 2. **the four noise sources**: source Poisson, sky Poisson, dark Poisson, read noise (Gaussian per readout). independent, variances add.
-3. **write the CCD equation**: SNR $= N_*/\sqrt{N_* + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)}$.
-4. **identify the three regimes**: source-limited (SNR $\propto \sqrt{N_*}$), sky-limited (SNR $\propto N_*/\sqrt{n_{\rm pix} N_{\rm sky}}$, $\propto \sqrt{t}$), read-noise-limited (SNR $\propto N_*/\sigma_{\rm RN}$, $\propto t$, prefer fewer long exposures over many short ones).
+3. **write the CCD equation**: SNR $= N_\ast/\sqrt{N_\ast + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)}$.
+4. **identify the three regimes**: source-limited (SNR $\propto \sqrt{N_\ast}$), sky-limited (SNR $\propto N_\ast/\sqrt{n_{\rm pix} N_{\rm sky}}$, $\propto \sqrt{t}$), read-noise-limited (SNR $\propto N_\ast/\sigma_{\rm RN}$, $\propto t$, prefer fewer long exposures over many short ones).
 5. **calibration sequence**: bias, dark, flat, defects/CRs.
 6. **a worked numerical example** if asked: pick reasonable numbers, identify which regime, compute SNR.
 

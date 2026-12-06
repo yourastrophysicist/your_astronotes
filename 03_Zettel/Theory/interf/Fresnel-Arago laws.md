@@ -31,7 +31,7 @@ natural light is *incoherent* between its two perpendicular polarization states.
 
 ## the physical reason
 
-interference is the cross-term $\langle \mathbf{E}_1^* \cdot \mathbf{E}_2 \rangle$. this dot product picks out only the *parallel* component of the two electric fields. so:
+interference is the cross-term $\langle \mathbf{E}_1^\ast \cdot \mathbf{E}_2 \rangle$. this dot product picks out only the *parallel* component of the two electric fields. so:
 
 - **parallel polarization**: full dot product → strong cross term → fringes
 - **orthogonal polarization**: zero dot product → no cross term → no fringes

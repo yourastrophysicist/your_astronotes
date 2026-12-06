@@ -71,7 +71,7 @@ Sky shot noise dominates by an order of magnitude over source shot noise and by 
 The observation is **sky-background-limited** (sky shot noise provides $90.1\%$ of the total variance).
 
 **c) Scaling with exposure time**
-In the sky-background-limited regime ($N_{\rm pix} S_{\rm sky} t \gg N_*, N_{\rm pix} D t, N_{\rm pix}\mathrm{RON}^2$):
+In the sky-background-limited regime ($N_{\rm pix} S_{\rm sky} t \gg N_\ast, N_{\rm pix} D t, N_{\rm pix}\mathrm{RON}^2$):
 $$\frac{S}{N} \approx \frac{s\,t}{\sqrt{N_{\rm pix}\,S_{\rm sky}\,t}} = \frac{s}{\sqrt{N_{\rm pix}\,S_{\rm sky}}}\,\sqrt{t} \propto \sqrt{t}$$
 Doubling the S/N requires $4\times$ the exposure time, as long as the observation remains in the sky-limited regime (and before SPN becomes important).
 
@@ -93,7 +93,7 @@ $$\sigma_{\rm SPN} = \mathrm{SPN}\cdot(N_* + N_{\rm sky}) = 0.005\,(s + N_{\rm p
 Notice that $s + N_{\rm pix} S_{\rm sky} = 6 + 25 \times 2.5 = 68.5\text{ e}^-\text{ s}^{-1}$.
 
 **a) Single $t = 300\text{ s}$ exposure**
-- Total source + sky electrons: $N_* + N_{\rm sky} = 1800 + 18\,750 = 20\,550\text{ e}^-$.
+- Total source + sky electrons: $N_\ast + N_{\rm sky} = 1800 + 18\,750 = 20\,550\text{ e}^-$.
 - SPN noise: $\sigma_{\rm SPN} = 0.005 \times 20\,550 = 102.75\text{ e}^-$, so $\sigma_{\rm SPN}^2 = 10\,557.56\text{ e}^{-2}$.
 - Total variance:
   $$\sigma_{\rm tot}^2 = 20\,812.5 + 10\,557.5625 = 31\,370.06\text{ e}^{-2}$$
@@ -102,11 +102,11 @@ Notice that $s + N_{\rm pix} S_{\rm sky} = 6 + 25 \times 2.5 = 68.5\text{ e}^-\t
   Even at $300\text{ s}$, SPN already accounts for $33.7\%$ of the total variance and lowers S/N from $12.48$ to $10.16$.
 
 **b) Single $t = 3600\text{ s}$ exposure ($12\times$ longer)**
-- $N_* = 6 \times 3600 = 21\,600\text{ e}^-$
+- $N_\ast = 6 \times 3600 = 21\,600\text{ e}^-$
 - $N_{\rm sky} = 25 \times 2.5 \times 3600 = 225\,000\text{ e}^-$
 - $N_{\rm dark} = 25 \times 0.005 \times 3600 = 450\text{ e}^-$
 - $\sigma_{\rm RON}^2 = 25 \times 3^2 = 225\text{ e}^{-2}$
-- $N_* + N_{\rm sky} = 246\,600\text{ e}^-$
+- $N_\ast + N_{\rm sky} = 246\,600\text{ e}^-$
 - $\sigma_{\rm SPN} = 0.005 \times 246\,600 = 1233.0\text{ e}^-$, so $\sigma_{\rm SPN}^2 = 1\,520\,289.0\text{ e}^{-2}$
 - Total variance:
   $$\sigma_{\rm tot}^2 = 21\,600 + 225\,000 + 450 + 225 + 1\,520\,289 = 1\,767\,564\text{ e}^{-2}$$
@@ -151,7 +151,7 @@ $$N_{*,\text{ADU}} = \frac{N_*}{g} = 720\,000\text{ ADU} = 7.20 \times 10^5\text
 For $N_{\rm exp}$ independent exposures of duration $t_{\rm exp}$ (total time $t_{\rm tot} = N_{\rm exp} t_{\rm exp}$), Poisson terms depend only on $t_{\rm tot}$, while read noise adds in variance over all $N_{\rm exp}$ readouts:
 $$\sigma_{\rm tot}^2 = N_* + N_{\rm pix}\,S_{\rm sky}\,t_{\rm tot} + N_{\rm pix}\,D\,t_{\rm tot} + N_{\rm exp}\,N_{\rm pix}\,\mathrm{RON}^2$$
 Evaluating each term in $\text{e}^{-2}$:
-- Source shot noise: $\sigma_*^2 = 720\,000 = 7.20 \times 10^5\text{ e}^{-2}$
+- Source shot noise: $\sigma_\ast^2 = 720\,000 = 7.20 \times 10^5\text{ e}^{-2}$
 - Sky shot noise: $\sigma_{\rm sky}^2 = 50 \times 1500 \times 800 = 60\,000\,000 = 6.00 \times 10^7\text{ e}^{-2}$
 - Dark current: $\sigma_{\rm dark}^2 = 50 \times 2 \times 800 = 80\,000 = 8.00 \times 10^4\text{ e}^{-2}$
 - Read noise (40 readouts): $\sigma_{\rm RON}^2 = 40 \times 50 \times 5^2 = 50\,000 = 5.00 \times 10^4\text{ e}^{-2}$
@@ -179,9 +179,9 @@ c) Does the limiting magnitude improve with longer exposure times in this ideali
 ### Solution
 
 **a) Derivation of $m_{\rm lim}$**
-Let $F_*$ be the source flux (or count rate) inside the aperture and $I_{\rm sky}$ be the sky surface brightness in flux per $\text{arcsec}^2$, so the integrated sky flux in an aperture of angular area $A$ is:
+Let $F_\ast$ be the source flux (or count rate) inside the aperture and $I_{\rm sky}$ be the sky surface brightness in flux per $\text{arcsec}^2$, so the integrated sky flux in an aperture of angular area $A$ is:
 $$F_{\rm sky} = I_{\rm sky}\left(\frac{A}{1\text{ arcsec}^2}\right)$$
-In the sky-dominated ($F_* \ll F_{\rm sky}$), SPN-limited regime, the $1\sigma$ noise is $\sigma_{\rm SPN} = \mathrm{SPN} \cdot F_{\rm sky}$ (time $t$ cancels between signal $F_* t$ and noise $\mathrm{SPN}\cdot F_{\rm sky} t$):
+In the sky-dominated ($F_\ast \ll F_{\rm sky}$), SPN-limited regime, the $1\sigma$ noise is $\sigma_{\rm SPN} = \mathrm{SPN} \cdot F_{\rm sky}$ (time $t$ cancels between signal $F_\ast t$ and noise $\mathrm{SPN}\cdot F_{\rm sky} t$):
 $$\frac{S}{N} = \frac{F_*}{\mathrm{SPN}\cdot F_{\rm sky}} = \frac{F_*}{\mathrm{SPN}\cdot I_{\rm sky}\,(A / 1\text{ arcsec}^2)}$$
 Solving for the limiting flux $F_{\rm lim}$ at a required detection threshold $\mathrm{S/N}$:
 $$\frac{F_{\rm lim}}{I_{\rm sky}} = (\mathrm{S/N}) \times \mathrm{SPN} \times \left(\frac{A}{1\text{ arcsec}^2}\right)$$

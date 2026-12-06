@@ -44,7 +44,7 @@ both confirmed at $\sim 1\sigma$ precision — the first confirmation of these G
 ## the complete picture
 
 GRAVITY+ measurements of S2 over $> 30$ years (combining old data with new) give:
-- $M_{\rm Sgr A*} = 4.297 \pm 0.012 \times 10^6 M_\odot$
+- $M_{\rm Sgr A\ast} = 4.297 \pm 0.012 \times 10^6 M_\odot$
 - $D_{\rm GC} = 8.277 \pm 0.033$ kpc
 - orbital precession matches GR to within experimental precision
 - redshift matches GR

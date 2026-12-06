@@ -38,8 +38,8 @@ speedup scales linearly with processor count $N$, demonstrating that massive par
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[11_Parallel_Computing_Architectures_and_HPC_Scaling]]
+- Computational Astrophysics
+- 11 Parallel Computing Architectures and HPC Scaling
 - [[MPI distributed memory programming with mpi4py]]
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
 
@@ -50,6 +50,6 @@ speedup scales linearly with processor count $N$, demonstrating that massive par
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
 - [[MPI distributed memory programming with mpi4py]]
 - [[Monte Carlo integration and cursed dimensions]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

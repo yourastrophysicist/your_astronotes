@@ -67,7 +67,7 @@ the wavelength dependence of extinction is characterized by the **normalized ext
 
 ### key features of the extinction curve
 1. **steep UV rise**: extinction climbs steeply in the ultraviolet, making UV astronomy exceedingly sensitive to dust.
-2. **the $2175$ Å bump**: a prominent absorption feature at $\lambda \approx 2175$ Å ($x = 1/\lambda \approx 4.6\,\mu\text{m}^{-1}$), universally attributed to $\pi \to \pi^*$ electronic transitions in aromatic carbon rings (PAHs and graphite grains).
+2. **the $2175$ Å bump**: a prominent absorption feature at $\lambda \approx 2175$ Å ($x = 1/\lambda \approx 4.6\,\mu\text{m}^{-1}$), universally attributed to $\pi \to \pi^\ast$ electronic transitions in aromatic carbon rings (PAHs and graphite grains).
 
 ![radiative-64.png](../../assets/images/radiative-64.png)
 
@@ -118,7 +118,7 @@ toward the Galactic Centre, $A_V \approx 30$ mag, a factor $10^{-12}$. in the K 
 ## high-redshift JWST dust attenuation (Cassata 2026 slides 100-101)
 
 new JWST spectroscopy extends dust attenuation measurements into the reionization epoch:
-- **2175 Å bump at $z \sim 9.3$** (Rodighiero+26c, slide 100): Drude profile fit gives $A_{\lambda,\max} = 0.21 \pm 0.02\text{ mag}$, $\lambda_{\max} = 2132 \pm 17\text{ \AA}$, $\mathrm{FWHM} = 413 \pm 54\text{ \AA}$ ($17.6\sigma$ detection).
+- **2175 Å bump at $z \sim 9.3$** (Rodighiero+26c, slide 100): Drude profile fit gives $A_{\lambda,\max} = 0.21 \pm 0.02\text{ mag}$, $\lambda_{\max} = 2132 \pm 17\text{Å}$, $\mathrm{FWHM} = 413 \pm 54\text{Å}$ ($17.6\sigma$ detection).
 - **average attenuation curve at $2 < z < 7$** (Rodighiero+26b, slide 101): dividing stacked galaxy SEDs across bins of Balmer optical depth yields the selective and average attenuation curve ($f = 3.762^{+0.427}_{-0.212}$).
 
 ![obs26_rad-100.png](../../assets/images/obs26_rad-100.png)

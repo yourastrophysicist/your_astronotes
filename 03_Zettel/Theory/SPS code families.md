@@ -2,7 +2,7 @@
 layout: "default"
 title: "SPS code families"
 ---
-modern **stellar population synthesis (SPS) code families** translate theoretical stellar evolution into observable galaxy spectra. Because different codes make distinct physical assumptions regarding isochrone calculations, stellar atmospheric libraries, post-main sequence evolutionary phases (notably the thermally pulsing AGB), and binary interactions, systematic offsets of $\Delta \log M_* \sim 0.1\text{--}0.3$ dex and $\Delta \log \mathrm{SFR} \sim 0.1\text{--}0.2$ dex naturally arise between codes when fitting the exact same galaxy photometry.
+modern **stellar population synthesis (SPS) code families** translate theoretical stellar evolution into observable galaxy spectra. Because different codes make distinct physical assumptions regarding isochrone calculations, stellar atmospheric libraries, post-main sequence evolutionary phases (notably the thermally pulsing AGB), and binary interactions, systematic offsets of $\Delta \log M_\ast \sim 0.1\text{--}0.3$ dex and $\Delta \log \mathrm{SFR} \sim 0.1\text{--}0.2$ dex naturally arise between codes when fitting the exact same galaxy photometry.
 
 ---
 
@@ -64,7 +64,7 @@ modern **stellar population synthesis (SPS) code families** translate theoretica
 ### systematic impact on inferred galaxy parameters
 
 when identical photometric catalogs are fit with different SPS codes:
-1. **stellar mass ($M_*$)**:
+1. **stellar mass ($M_\ast$)**:
    - M05 yields masses lower by $\sim 0.15\text{--}0.3$ dex relative to BC03 for post-starburst and $z \sim 2$ star-forming systems due to elevated TP-AGB NIR luminosity.
    - BPASS yields slightly lower masses for actively star-forming systems because binary channels provide additional luminosity per unit mass.
 2. **star formation rate (SFR)**:

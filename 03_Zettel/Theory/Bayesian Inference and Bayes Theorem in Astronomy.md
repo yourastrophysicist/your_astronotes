@@ -29,7 +29,7 @@ $$p(\boldsymbol{\theta} \mid \boldsymbol{D}) \propto \mathcal{L}(\boldsymbol{\th
 ## Related Notes
 - [[Prior Probability Distributions in Exoplanet Fitting]]
 - [[Likelihood Function for Photometric Time Series]]
-- [[Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling]]
+- Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling
 
 
 
@@ -37,7 +37,7 @@ $$p(\boldsymbol{\theta} \mid \boldsymbol{D}) \propto \mathcal{L}(\boldsymbol{\th
 
 - [[Likelihood Function for Photometric Time Series]]
 - [[Prior Probability Distributions in Exoplanet Fitting]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
+- Astrophysics Laboratory 2
 
 

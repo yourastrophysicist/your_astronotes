@@ -4,7 +4,7 @@ title: "Newton-Raphson for systems of equations"
 ---
 # Newton-Raphson for systems of equations
 
-the multivariate generalization of [[Newton-Raphson method]]. given a vector function $\mathbf{f}: \mathbb{R}^n \to \mathbb{R}^n$, find $\mathbf{x}^*$ such that $\mathbf{f}(\mathbf{x}^*) = \mathbf{0}$.
+the multivariate generalization of [[Newton-Raphson method]]. given a vector function $\mathbf{f}: \mathbb{R}^n \to \mathbb{R}^n$, find $\mathbf{x}^\ast$ such that $\mathbf{f}(\mathbf{x}^\ast) = \mathbf{0}$.
 
 ## the algorithm
 

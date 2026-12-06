@@ -80,13 +80,13 @@ The angular diffraction resolution of a single telescope aperture of diameter $D
 $$\theta_{\text{single}} \approx 1.22 \frac{\lambda}{D}$$
 For the 100-inch telescope ($D = 2.5\text{ m}$) at $\lambda = 570\text{ nm}$:
 $$\theta_{\text{single}} \approx 1.22 \frac{570 \times 10^{-9}\text{ m}}{2.5\text{ m}} = 2.78 \times 10^{-7}\text{ rad} \approx 0.057''$$
-Because Betelgeuse has an angular diameter $\theta_* \approx 0.047'' < 0.057''$, it appeared as an unresolved point source to the 100-inch dish alone!
+Because Betelgeuse has an angular diameter $\theta_\ast \approx 0.047'' < 0.057''$, it appeared as an unresolved point source to the 100-inch dish alone!
 
 #### Experimental Design
 Michelson placed two outer flat mirrors $M_1$ and $M_4$ separated by baseline $B$ (up to $6\text{ meters}$) on the beam. $M_1$ and $M_4$ reflected light inwards to fixed inner mirrors $M_2$ and $M_3$, which directed two parallel sub-beams down the telescope tube to form an optical interference pattern at the focal eyepiece.
 
 #### Mathematical Derivation of Fringe Visibility & The Zero Condition
-According to the Van Cittert-Zernike theorem, for a circular star modeled as a uniform bright disk of angular diameter $\theta_*$, the complex fringe visibility as a function of baseline $B$ is given by the normalized 2D Fourier transform of a disk (the Airy visibility function):
+According to the Van Cittert-Zernike theorem, for a circular star modeled as a uniform bright disk of angular diameter $\theta_\ast$, the complex fringe visibility as a function of baseline $B$ is given by the normalized 2D Fourier transform of a disk (the Airy visibility function):
 
 $$V(B) = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \left\lvert \frac{2 J_1(x)}{x} \right\rvert, \quad \text{where } x = \frac{\pi \theta_* B}{\lambda}$$
 
@@ -136,7 +136,7 @@ This marked the **first direct measurement of a star's angular diameter in human
 | **Radio Antennas** | $\mathbf{F} = q\mathbf{E} \implies I(t) = \frac{dq}{dt} \propto E(t)$ | EM waves force free electrons in conductor to oscillate, creating AC voltage $V(t)$. |
 | **Feed Horn** | Impedance matching $377\ \Omega \to 50\ \Omega$ | Transducer linking free-space EM wave propagation to coaxial electrical lines. |
 | **Heterodyne Mixing** | $V_{\rm IF} \propto \cos(2\pi(\nu_{\rm RF}-\nu_{\rm LO})t + \phi_{\text{sky}})$ | Downconverts frequency while 100% preserving electric field amplitude & phase. |
-| **Michelson 1920** | $B_{\rm zero} = 1.22 \frac{\lambda}{\theta_*}$ | Extended 100-inch telescope baseline to $6\text{ m}$ to resolve Betelgeuse ($\theta = 0.047''$). |
+| **Michelson 1920** | $B_{\rm zero} = 1.22 \frac{\lambda}{\theta_\ast}$ | Extended 100-inch telescope baseline to $6\text{ m}$ to resolve Betelgeuse ($\theta = 0.047''$). |
 | **Optical vs Radio** | $h\nu \gg k_B T$ vs $h\nu \ll k_B T$ | Optical counts photons (direct detection); Radio processes continuous field currents (heterodyne). |
 
 ---

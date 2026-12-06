@@ -34,8 +34,8 @@ apptainer run --bind /scratch:/scratch daneel_env.sif python run_retrieval.py
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[01_Linux_Containers_and_Docker_Architecture]]
+- Computational Astrophysics
+- 01 Linux Containers and Docker Architecture
 - [[Distributed version control DAG and GitLab workflows]]
 - [[Modular Python packaging and scientific software architecture]]
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
@@ -46,6 +46,6 @@ apptainer run --bind /scratch:/scratch daneel_env.sif python run_retrieval.py
 
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
 - [[Distributed version control DAG and GitLab workflows]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

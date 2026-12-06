@@ -44,12 +44,12 @@ $$\sigma(\log\epsilon_X) \approx \frac{\sigma_{\mathrm{line}}}{\sqrt{N_{\mathrm{
 
 ## Critical Findings & Scientific Impact
 1. Establishes differential spectroscopy as the precision frontier of stellar abundance work, directly enabling detection of subtle (0.02–0.05 dex) abundance signatures such as planet-engulfment or planet-formation depletion patterns.
-2. Methodology directly underlies high-precision chemical-tagging studies of globular cluster multiple populations (see [[Multiple Populations and Chromosome Maps]]), where 1G/2G abundance differences in He, C, N, O, Na, Al must be resolved at the $\lesssim0.1$ dex level.
+2. Methodology directly underlies high-precision chemical-tagging studies of globular cluster multiple populations (see Multiple Populations and Chromosome Maps), where 1G/2G abundance differences in He, C, N, O, Na, Al must be resolved at the $\lesssim0.1$ dex level.
 3. Open problem: extending differential precision to stars with significantly different stellar parameters (e.g. cool dwarfs vs. warm subgiants in the same cluster) remains challenging, motivating continued development of NLTE and 3D-hydrodynamic differential correction grids.
 
 ---
 
 ## Vault Cross-References
 - Core Theory: [[Curve of growth abundance analysis]], [[Voigt profile]]
-- Related: [[Multiple Populations and Chromosome Maps]], [[Age-metallicity degeneracy]]
+- Related: Multiple Populations and Chromosome Maps, [[Age-metallicity degeneracy]]
 - Map of Content: [[Astronomical_Spectroscopy_MOC]], [[Stellar_Astrophysics_MOC]]

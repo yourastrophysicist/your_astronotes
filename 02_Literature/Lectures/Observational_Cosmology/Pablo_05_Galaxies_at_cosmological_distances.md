@@ -212,9 +212,9 @@ this is "anti-hierarchical" in the sense that in a naïve hierarchical model, ma
 
 Pérez-González et al. 2008a produced the definitive plot: the fraction of today's stellar mass density already in place as a function of lookback time, binned by galaxy mass. the result:
 
-- galaxies with $M_* > 10^{12}$ $M_\odot$ had assembled $\sim 50\%$ of their mass by $z \sim 3$ (lookback $\sim 11$ Gyr)
-- galaxies with $M_* \sim 10^{10}$ $M_\odot$ reached $50\%$ only by $z \sim 1$ (lookback $\sim 8$ Gyr)
-- the lowest-mass galaxies ($M_* \sim 10^{9}$ $M_\odot$) are still assembling today
+- galaxies with $M_\ast > 10^{12}$ $M_\odot$ had assembled $\sim 50\%$ of their mass by $z \sim 3$ (lookback $\sim 11$ Gyr)
+- galaxies with $M_\ast \sim 10^{10}$ $M_\odot$ reached $50\%$ only by $z \sim 1$ (lookback $\sim 8$ Gyr)
+- the lowest-mass galaxies ($M_\ast \sim 10^{9}$ $M_\odot$) are still assembling today
 
 this is downsizing measured directly in stellar mass, not just SFR. see Stellar mass assembly history.
 
@@ -224,14 +224,14 @@ Marchesini et al. 2009: the galaxy stellar mass function evolves strongly at the
 
 ### the SFH depends on environment and mass
 
-Thomas et al. 2005: in high-density environments, massive galaxies ($\log M_*/M_\odot \sim 12$) formed all their stars in a short burst at $z \sim 3$–$5$. in low-density environments, the same mass galaxies formed over a longer period, and lower-mass galaxies formed even later and more gradually. the SFH is a function of *both* mass and environment. see Star formation history and environment.
+Thomas et al. 2005: in high-density environments, massive galaxies ($\log M_\ast/M_\odot \sim 12$) formed all their stars in a short burst at $z \sim 3$–$5$. in low-density environments, the same mass galaxies formed over a longer period, and lower-mass galaxies formed even later and more gradually. the SFH is a function of *both* mass and environment. see Star formation history and environment.
 
 ### red and dead galaxies at high $z$
 
 observational confirmation:
 - Yan et al. 2000, Franx et al. 2003, Daddi et al. 2004: imaging of red galaxies at $z > 1.5$
 - Daddi et al. 2005: spectroscopic confirmation — rest-UV spectra of passive galaxies at $z \sim 1.4$–$2.5$ showing strong absorption features and no emission lines
-- these galaxies are already massive ($M_* > 10^{11}$ $M_\odot$) and old, challenging pure hierarchical models
+- these galaxies are already massive ($M_\ast > 10^{11}$ $M_\odot$) and old, challenging pure hierarchical models
 
 see Passive galaxies at high redshift.
 
@@ -271,7 +271,7 @@ Hasinger et al. 2006: the X-ray luminosity function of AGN evolves in a pattern 
 the frontier of the lecture. after recombination ($z \sim 1100$), the universe is neutral and opaque to UV — the Dark Ages. at some point ($z \sim 6$–$15$?), the first stars and galaxies reionize the IGM.
 
 observational probes:
-- **$z_{850}$-dropouts** ($z \sim 7$): Labbé et al. 2006, 2010; Bouwens et al. 2010; Bunker et al. 2010; Finkelstein et al. 2010; Oesch et al. 2010. these are extremely faint ($AB \sim 27$–$29$) with blue UV slopes ($\beta \sim -2.5$ to $-3$), low metallicity, and stellar masses $\log M_*/M_\odot \sim 9$–$10$. surveys: SEDS, CANDELS, SHARDS.
+- **$z_{850}$-dropouts** ($z \sim 7$): Labbé et al. 2006, 2010; Bouwens et al. 2010; Bunker et al. 2010; Finkelstein et al. 2010; Oesch et al. 2010. these are extremely faint ($AB \sim 27$–$29$) with blue UV slopes ($\beta \sim -2.5$ to $-3$), low metallicity, and stellar masses $\log M_\ast/M_\odot \sim 9$–$10$. surveys: SEDS, CANDELS, SHARDS.
 - **Ly$\alpha$ emitter fraction vs $z$** (Rhoads et al. 2003): the neutral fraction of the IGM should suppress Ly$\alpha$ emission. constraints from Fan et al. and Hu et al. suggest the universe is mostly ionized by $z \sim 6$ but with increasing neutral fraction beyond that.
 
 the question "when did reionization complete?" remains open. see Epoch of reionization.

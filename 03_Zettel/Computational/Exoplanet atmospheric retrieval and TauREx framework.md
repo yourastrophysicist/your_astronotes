@@ -39,8 +39,8 @@ $$\ln \mathcal{L}(\boldsymbol{\theta}) = -\frac{1}{2} \sum_{k=1}^{N_{\text{bins}
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx]]
+- Computational Astrophysics
+- 08 Exoplanet Atmospheric Retrieval Frameworks and TauREx
 - [[Atmospheric radiative transfer equation and Voigt profile]]
 - [[Nested sampling algorithm and Bayesian evidence computation]]
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]]
@@ -53,6 +53,6 @@ $$\ln \mathcal{L}(\boldsymbol{\theta}) = -\frac{1}{2} \sum_{k=1}^{N_{\text{bins}
 - [[Deep neural networks and backpropagation for astronomical spectra]]
 - [[Nested sampling algorithm and Bayesian evidence computation]]
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

@@ -52,7 +52,7 @@ $> 90\%$ of local ULIRGs are major mergers (Sanders & Mirabel 1996). the Sanders
 
 at $z \sim 2$ to $3$, LIRGs/ULIRGs dominate the [[Cosmic star formation history]] budget. the Madau-Dickinson peak is powered by IR-luminous objects. but:
 - locally ULIRGs are rare ($< 1$% of galaxies)
-- at $z \sim 2$, they are the **main-sequence typical galaxy** at $M_* > 10^{10.5}\,M_\odot$. not exotic mergers, but normal SF at higher cosmic gas fractions
+- at $z \sim 2$, they are the **main-sequence typical galaxy** at $M_\ast > 10^{10.5}\,M_\odot$. not exotic mergers, but normal SF at higher cosmic gas fractions
 - HyLIRGs at $z > 2$ are lensed systems or extreme sub-mm galaxies (Casey 2014)
 
 ## AGN-SF coexistence

@@ -8,7 +8,7 @@ up: [[Pablo_02_Statistical_properties_of_galaxies]]
 
 ## the simplest extragalactic statistic
 
-count how many galaxies you see brighter than apparent magnitude $m$, per square degree. that gives the **cumulative count** $N(<m)$. its derivative $dN/dm$ is the **differential count** (see [[Differential vs cumulative number counts]]).
+count how many galaxies you see brighter than apparent magnitude $m$, per square degree. that gives the **cumulative count** $N(< m)$. its derivative $dN/dm$ is the **differential count** (see [[Differential vs cumulative number counts]]).
 
 historically this is the very first thing Hubble did in 1934 with $\sim 44{,}000$ galaxies on photographic plates.
 
@@ -44,7 +44,7 @@ cosmological models on top of the observed counts: $\Omega_M=1$ no-$\Lambda$ EdS
 
 ## worked example
 
-in a Euclidean static universe $N(<m) \propto 10^{0.6m}$. one magnitude fainter means four times more galaxies. the observed slope is about 0.45 in $B$ at faint magnitudes, below Euclidean.
+in a Euclidean static universe $N(< m) \propto 10^{0.6m}$. one magnitude fainter means four times more galaxies. the observed slope is about 0.45 in $B$ at faint magnitudes, below Euclidean.
 
 ## where it goes wrong
 

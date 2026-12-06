@@ -41,7 +41,7 @@ $$p = n T \ll \rho$$
 
 ---
 
-## the effective relativistic degrees of freedom $g_*$
+## the effective relativistic degrees of freedom $g_\ast$
 
 summing over all species in equilibrium:
 $$\rho_{\rm rad} = \frac{\pi^2}{30}\, g_*(T)\, T^4$$
@@ -52,7 +52,7 @@ $$g_*(T) = \sum_{\rm bosons} g_i \left(\frac{T_i}{T}\right)^4 + \frac{7}{8}\sum_
 (allowing different species to have different temperatures $T_i$ if they have decoupled.)
 
 example values:
-| epoch | $T$ | $g_*$ |
+| epoch | $T$ | $g_\ast$ |
 |---|---|---|
 | today | $T_0 = 2.725$ K | small (just photons + decoupled $\nu$) |
 | just before $e^\pm$ annihilation | $\sim 1$ MeV | $10.75$ |
@@ -60,11 +60,11 @@ example values:
 | above QCD transition | $\gtrsim 200$ MeV | $\sim 61.75$ |
 | above electroweak transition | $\gtrsim 100$ GeV | $\sim 106.75$ |
 
-each mass threshold (top, $W/Z$, Higgs, etc.) drops $g_*$ by removing dof from the relativistic bath.
+each mass threshold (top, $W/Z$, Higgs, etc.) drops $g_\ast$ by removing dof from the relativistic bath.
 
 ---
 
-## the effective entropy degrees of freedom $g_{*s}$
+## the effective entropy degrees of freedom $g_{\ast s}$
 
 separately useful: the **entropy density**
 $$s = \frac{\rho + p}{T} = \frac{2\pi^2}{45}\, g_{*s}(T)\, T^3$$
@@ -72,7 +72,7 @@ $$s = \frac{\rho + p}{T} = \frac{2\pi^2}{45}\, g_{*s}(T)\, T^3$$
 with
 $$g_{*s}(T) = \sum_{\rm bosons} g_i \left(\frac{T_i}{T}\right)^3 + \frac{7}{8}\sum_{\rm fermions} g_i \left(\frac{T_i}{T}\right)^3$$
 
-note: $g_{*s}$ uses **cubes** of the temperature ratio, $g_*$ uses **fourths**. they coincide when all species share the photon temperature, but differ after neutrino decoupling.
+note: $g_{\ast s}$ uses **cubes** of the temperature ratio, $g_\ast$ uses **fourths**. they coincide when all species share the photon temperature, but differ after neutrino decoupling.
 
 → see [[Conservation of entropy in a comoving volume]].
 

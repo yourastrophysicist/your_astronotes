@@ -8,7 +8,7 @@ title: "Strong vs weak lensing"
 
 Wikipedia: "Strong gravitational lensing is a gravitational lensing effect that is strong enough to produce multiple images", arcs or rings ([Strong gravitational lensing](https://en.wikipedia.org/wiki/Strong_gravitational_lensing)); "weak gravitational lensing is a technique to map the mass distribution of astronomical objects" ([Weak gravitational lensing](https://en.wikipedia.org/wiki/Weak_gravitational_lensing)).
 
-the professor's framing: "Lenses for which $\Sigma > \Sigma^*$ are said to be strong lenses and typically produce multiple images of a source. Weak lenses make the opposite case" (course notes p. 2.10). in terms of convergence, weak lensing is $\kappa < 1$, a one-to-one map that only stretches shapes; a strong extended lens gives an odd number of images, typically 3 or 5, a point lens exactly 2 (p. 2.20). Enia's "zero order definition": strong if multiple images are generated, weak if not (Lesson 2, slide 55).
+the professor's framing: "Lenses for which $\Sigma > \Sigma^\ast$ are said to be strong lenses and typically produce multiple images of a source. Weak lenses make the opposite case" (course notes p. 2.10). in terms of convergence, weak lensing is $\kappa < 1$, a one-to-one map that only stretches shapes; a strong extended lens gives an odd number of images, typically 3 or 5, a point lens exactly 2 (p. 2.20). Enia's "zero order definition": strong if multiple images are generated, weak if not (Lesson 2, slide 55).
 
 ## where the dividing line comes from
 
@@ -16,10 +16,10 @@ course derivation, [2.9bis]-[2.11]:
 
 1. uniform sheet $\Sigma = $ const, so $M(<\xi) = \pi\xi^2\Sigma$ and $\hat\alpha = 4GM/(c^2\xi) = 4\pi G\Sigma\xi/c^2$.
 2. with $\xi = D_D\theta$ and $\alpha = \hat\alpha D_{DS}/D_S$: $\alpha(\theta) = \frac{4\pi G\Sigma}{c^2}D\,\theta$, $D = D_D D_{DS}/D_S$ ([2.10]).
-3. $\alpha = \theta$ for every $\theta$ (all rays focused on the observer, $\beta = 0$, the "perfect lens") when $\Sigma = \Sigma^* = \frac{c^2}{4\pi G D}$ ([2.11]).
+3. $\alpha = \theta$ for every $\theta$ (all rays focused on the observer, $\beta = 0$, the "perfect lens") when $\Sigma = \Sigma^\ast = \frac{c^2}{4\pi G D}$ ([2.11]).
 4. a lens denser than this somewhere can fold the map: multiple images. below it everywhere, the map stays one-to-one.
 
-so $\kappa = \Sigma/\Sigma^*$ is the single number that decides the regime ([[Lensing potential, convergence and shear]]).
+so $\kappa = \Sigma/\Sigma^\ast$ is the single number that decides the regime ([[Lensing potential, convergence and shear]]).
 
 ## strong lensing
 
@@ -89,20 +89,20 @@ both are essential complementary probes.
 
 ## what the professor stresses
 
-- the dividing line is $\Sigma^*$, derived from the uniform "perfect lens" ([2.11], p. 2.10).
+- the dividing line is $\Sigma^\ast$, derived from the uniform "perfect lens" ([2.11], p. 2.10).
 - weak: one-to-one map, stretching and modest amplification, same number of images (p. 2.20).
 - strong: odd number of images for extended lenses, two for a point lens (p. 2.20).
 - cluster lensing combines both: strong in the core, weak outside (p. 2.26).
 
 likely oral questions:
-- *define strong and weak lensing quantitatively.* $\kappa = \Sigma/\Sigma^*$ above or below 1 (somewhere in the lens).
-- *derive $\Sigma^*$.* uniform sheet, $\alpha = \theta$ for all $\theta$.
+- *define strong and weak lensing quantitatively.* $\kappa = \Sigma/\Sigma^\ast$ above or below 1 (somewhere in the lens).
+- *derive $\Sigma^\ast$.* uniform sheet, $\alpha = \theta$ for all $\theta$.
 - *what does each regime measure?* strong: mass inside $\theta_E$, $H_0$ from delays; weak: mass maps and $P_\kappa$, $\sigma_8$, $\Omega_m$.
 
 ## where it goes wrong
 
 - $\kappa > 1$ is sufficient for multiple images but strong lensing is a property of the source position too: a source outside the caustics gets one image even behind a strong lens.
-- $\Sigma^*$ depends on the source redshift through $D$; the same cluster is "stronger" for more distant sources.
+- $\Sigma^\ast$ depends on the source redshift through $D$; the same cluster is "stronger" for more distant sources.
 
 ## sources
 
@@ -127,7 +127,7 @@ likely oral questions:
 
 ## changes 2026-11-29
 
-- added definition, $\Sigma^*$ derivation, figure, exam section; Euclid "launching 2023, all-sky" corrected to launched July 2023, about half the sky; the plain-text intro reference made a working link.
+- added definition, $\Sigma^\ast$ derivation, figure, exam section; Euclid "launching 2023, all-sky" corrected to launched July 2023, about half the sky; the plain-text intro reference made a working link.
 
 
 <!-- sources:wiki-arxiv -->

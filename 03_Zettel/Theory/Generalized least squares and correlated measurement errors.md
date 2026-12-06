@@ -49,8 +49,8 @@ $$\tilde{y} = \tilde{X}\theta + \tilde{\epsilon}, \quad \tilde{\epsilon} \sim \m
 $$\hat{\theta}_{\rm GLS} = (\tilde{X}^T \tilde{X})^{-1} \tilde{X}^T \tilde{y}$$
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[03_Multivariate_Gaussians_Marginalization_Conditioning_and_Linear_Models]]
+- Astro-Statistics_and_Cosmology_MOC
+- 03 Multivariate Gaussians Marginalization Conditioning and Linear Models
 - [[Multivariate Gaussian conditioning and marginalization]]
 - [[Fisher information matrix and Cramer-Rao bound]]
 
@@ -60,6 +60,6 @@ $$\hat{\theta}_{\rm GLS} = (\tilde{X}^T \tilde{X})^{-1} \tilde{X}^T \tilde{y}$$
 
 - [[Bayesian hierarchical modeling for Type Ia supernovae]]
 - [[Multivariate Gaussian conditioning and marginalization]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

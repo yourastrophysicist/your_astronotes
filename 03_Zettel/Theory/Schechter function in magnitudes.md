@@ -22,9 +22,9 @@ By the definition of astronomical absolute magnitudes.
 
 $$M - M^* = -2.5 \log_{10}\left( \frac{L}{L^*} \right)$$
 
-where $M^*$ is the characteristic absolute magnitude corresponding to the transition luminosity $L^*$.
+where $M^\ast$ is the characteristic absolute magnitude corresponding to the transition luminosity $L^\ast$.
 
-Invert this relationship to express the dimensionless luminosity ratio $L/L^*$ as a function of magnitude.
+Invert this relationship to express the dimensionless luminosity ratio $L/L^\ast$ as a function of magnitude.
 
 $$\log_{10}\left( \frac{L}{L^*} \right) = -\frac{M - M^*}{2.5} = -0.4 \, (M - M^*)$$
 
@@ -62,7 +62,7 @@ Substitute $\Phi(L)$ and $|dL/dM|$ into the transformation equation.
 
 $$\Phi(M) = \left[ \frac{\Phi^*}{L^*} \left( 10^{-0.4(M - M^*)} \right)^\alpha \exp\left( -10^{-0.4(M - M^*)} \right) \right] \cdot \left[ 0.4 \ln(10) \, L^* \, 10^{-0.4(M - M^*)} \right]$$
 
-Notice that the dimensional characteristic luminosity $L^*$ in the numerator and denominator **cancels out completely** -
+Notice that the dimensional characteristic luminosity $L^\ast$ in the numerator and denominator **cancels out completely** -
 
 $$\Phi(M) = 0.4 \ln(10) \, \Phi^* \left[ 10^{-0.4(M - M^*)} \right]^\alpha \cdot \left[ 10^{-0.4(M - M^*)} \right]^1 \cdot \exp\left( -10^{-0.4(M - M^*)} \right)$$
 
@@ -78,8 +78,8 @@ $$\Phi(M) \, dM \approx 0.921 \, \Phi^* \, 10^{-0.4(\alpha + 1)(M - M^*)} \exp\l
 
 ## 3. Mathematical Analysis of the Asymptotic Regimes
 
-### 1. The Faint-End Power Law ($M \gg M^*$)
-For galaxies substantially fainter than the characteristic magnitude ($M > M^*$, which means numerically larger magnitudes).
+### 1. The Faint-End Power Law ($M \gg M^\ast$)
+For galaxies substantially fainter than the characteristic magnitude ($M > M^\ast$, which means numerically larger magnitudes).
 
 $$10^{-0.4(M - M^*)} \to 0$$
 
@@ -106,8 +106,8 @@ $$\boxed{\frac{d \log_{10} \Phi(M)}{dM} = -0.4 \, (\alpha + 1)}$$
   The number density $\log_{10}\Phi(M)$ **increases** by $0.08\,\mathrm{dex}$ per magnitude toward fainter galaxies.
 - Contrast with the luminosity form - in $\Phi(L) dL$, the power law is $L^\alpha$; in $\Phi(M) dM$, the logarithmic slope is $-0.4(\alpha + 1)$. This difference of $+1$ in exponent arises directly from the Jacobian $|dL/dM| \propto L \propto 10^{-0.4 M}$.
 
-### 2. The Bright-End Truncation ($M \ll M^*$)
-For galaxies brighter than $M^*$ ($M < M^*$, e.g. $M - M^* = -2.5\,\mathrm{mag}$).
+### 2. The Bright-End Truncation ($M \ll M^\ast$)
+For galaxies brighter than $M^\ast$ ($M < M^\ast$, e.g. $M - M^\ast = -2.5\,\mathrm{mag}$).
 
 $$10^{-0.4(M - M^*)} = 10^{-0.4(-2.5)} = 10^{+1.0} = 10$$
 
@@ -115,7 +115,7 @@ The exponential suppression term becomes.
 
 $$\exp(-10) \approx 4.54 \times 10^{-5}$$
 
-For $M - M^* = -5.0\,\mathrm{mag}$, the term becomes $\exp(-100) \approx 3.7 \times 10^{-44}$.
+For $M - M^\ast = -5.0\,\mathrm{mag}$, the term becomes $\exp(-100) \approx 3.7 \times 10^{-44}$.
 The bright end undergoes an extraordinary **double-exponential drop** -
 
 $$\Phi(M) \propto \exp\left[ -10^{0.4(M^* - M)} \right]$$
@@ -128,7 +128,7 @@ This abrupt truncation physically represents the quenching of star formation by 
 
 In the Sloan Digital Sky Survey (SDSS DR2; Blanton et al. 2003, ApJ, 592, 819), the luminosity function was fit across the five standard passbands at $z = 0.1$ (assuming $H_0 = 100\,h\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$).
 
-| Filter Band | $M^* - 5\log_{10}h$ (AB mag) | $\phi^*$ ($10^{-2} h^3\,\mathrm{Mpc}^{-3}$) | Faint-End Slope $\alpha$ | Faint Slope $d\log\Phi/dM$ |
+| Filter Band | $M^\ast - 5\log_{10}h$ (AB mag) | $\phi^\ast$ ($10^{-2} h^3\,\mathrm{Mpc}^{-3}$) | Faint-End Slope $\alpha$ | Faint Slope $d\log\Phi/dM$ |
 |---|---|---|---|---|
 | $u$ (ultraviolet) | $-17.93 \pm 0.04$ | $3.05 \pm 0.11$ | $-0.92 \pm 0.07$ | $-0.032$ |
 | $g$ (blue-green) | $-19.39 \pm 0.02$ | $2.18 \pm 0.06$ | $-0.89 \pm 0.03$ | $-0.044$ |
@@ -136,7 +136,7 @@ In the Sloan Digital Sky Survey (SDSS DR2; Blanton et al. 2003, ApJ, 592, 819), 
 | $i$ (far red) | $-20.82 \pm 0.02$ | $1.47 \pm 0.04$ | $-1.00 \pm 0.01$ | $0.000$ |
 | $z$ (near-infrared) | $-21.18 \pm 0.03$ | $1.35 \pm 0.05$ | $-1.08 \pm 0.02$ | $+0.032$ |
 
-Notice that $M^*$ brightens systematically from $u$ through $z$ by more than $3.2\,\mathrm{mag}$, reflecting the red optical colors of the stellar populations dominating the cosmic luminosity density.
+Notice that $M^\ast$ brightens systematically from $u$ through $z$ by more than $3.2\,\mathrm{mag}$, reflecting the red optical colors of the stellar populations dominating the cosmic luminosity density.
 
 ---
 
@@ -151,9 +151,9 @@ When sketching the Schechter function in magnitudes on the blackboard.
 ### Key Blackboard Features
 - **Horizontal Axis** - Absolute magnitude $M$ running from bright on the left ($-24$) to faint on the right ($-18$). Emphasize that in magnitude coordinates, bright is to the left.
 - **Vertical Axis** - Logarithmic galaxy space density $\log_{10} \Phi(M)$ in $\mathrm{Mpc^{-3}\,mag^{-1}}$ from $-6.0$ to $-1.0$.
-- **The Characteristic Knee** - Mark the sharp bend at $M^*$. Note that $\Phi(M^*) \approx 0.4 \ln(10) \Phi^* / e \approx 0.339 \Phi^*$.
-- **Bright End Drop** - Draw the steep downward plunge to the left of $M^*$.
-- **Faint End Slope** - Draw the gentle straight line to the right of $M^*$, annotating the slope as $+0.4(-\alpha - 1) = -0.4(\alpha + 1)$.
+- **The Characteristic Knee** - Mark the sharp bend at $M^\ast$. Note that $\Phi(M^\ast) \approx 0.4 \ln(10) \Phi^\ast / e \approx 0.339 \Phi^\ast$.
+- **Bright End Drop** - Draw the steep downward plunge to the left of $M^\ast$.
+- **Faint End Slope** - Draw the gentle straight line to the right of $M^\ast$, annotating the slope as $+0.4(-\alpha - 1) = -0.4(\alpha + 1)$.
 
 ---
 

@@ -64,7 +64,7 @@ each $^4$He has two neutrons and two protons of nearly equal mass, so the helium
 $$Y \equiv X_{\rm He} \simeq 2\times0.12 = 0.24 \qquad [5.38]$$
 and by number $n_{\rm He}/(n_{\rm He} + n_H) \simeq 0.06$. (footnote 6 of the notes works this through: all neutrons sit in helium, which is half neutrons by mass, so $X_{\rm He} = 2X_n$.) check (my check): $0.16\,e^{-200/886} = 0.128$, so $Y \approx 0.25$ before rounding.
 
-observed: helium in hot stars (UV lines) and in HII regions, extrapolated to zero metallicity because stars add helium. Fig. 5 of the notes (Olive 2000) gives $Y = 0.238 \pm 0.005$, "spectacularly consistent". the professor calls it a test with no free parameter, resting only on the CMB photon number and temperature and on laboratory cross sections (notes p. 5.24). method: [[Primordial helium abundance from HII regions]].
+observed: helium in hot stars (UV lines) and in HII regions, extrapolated to zero metallicity because stars add helium. Fig. 5 of the notes (Olive 2000) gives $Y = 0.238 \pm 0.005$, "spectacularly consistent". the professor calls it a test with no free parameter, resting only on the CMB photon number and temperature and on laboratory cross sections (notes p. 5.24). method: Primordial helium abundance from HII regions.
 
 ## the baryometer: D, $^3$He, $^7$Li
 
@@ -103,7 +103,7 @@ possible solutions:
 - **cosmic-ray spallation**: extra production not accounted for.
 - **new physics** beyond standard BBN: e.g. decaying particles, modified gravity.
 
-active area of research. Fields et al. (2020, arXiv:1912.01132) find the problem persists and is sharper now that D/H is so precise. the stellar side is in [[07_Lithium Cosmological Problem]].
+active area of research. Fields et al. (2020, arXiv:1912.01132) find the problem persists and is sharper now that D/H is so precise. the stellar side is in 07_Lithium Cosmological Problem.
 
 ## the constraint on neutrino species
 
@@ -154,9 +154,9 @@ likely oral questions:
 - [[BBN_NSE_initial_conditions]]
 - [[BBN_neutron_proton_ratio]]
 - [[Brief thermal history]]
-- [[Primordial helium abundance from HII regions]]
+- Primordial helium abundance from HII regions
 - [[Recombination]]
-- [[07_Lithium Cosmological Problem]]
+- 07_Lithium Cosmological Problem
 - [[Transition epochs]]
 - [[Decoupling]]
 - [[ΛCDM current parameters]]

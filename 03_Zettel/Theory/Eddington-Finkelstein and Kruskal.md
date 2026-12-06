@@ -14,7 +14,7 @@ but Riemann is finite there (Kretschmann scalar = $48G^2M^2/r^6$, finite at hori
 
 ## Eddington-Finkelstein (EF)
 
-introduce **ingoing** EF coordinate $v = t + r^*$ with the **tortoise coordinate**:
+introduce **ingoing** EF coordinate $v = t + r^\ast$ with the **tortoise coordinate**:
 $$r^* = r + 2GM\ln\lvert r/2GM - 1\rvert$$
 
 the metric becomes:
@@ -22,14 +22,14 @@ $$ds^2 = -\left(1 - \frac{2GM}{r}\right)dv^2 + 2\,dv\,dr + r^2 d\Omega^2$$
 
 properties:
 - **smooth at $r = 2GM$**: no divergence in $g_{vv}$ or $g_{vr}$.
-- **no time-reversal symmetry**: this metric describes ingoing geodesics smoothly. for outgoing, use $u = t - r^*$ instead.
+- **no time-reversal symmetry**: this metric describes ingoing geodesics smoothly. for outgoing, use $u = t - r^\ast$ instead.
 - $v$ is constant along radial null ingoing geodesics. an infalling photon has constant $v$.
 
 so EF is the natural coordinate system for **infalling** matter and light. used heavily in BH formation studies (collapse, accretion).
 
 ## the future + past horizons
 
-Schwarzschild has more than one horizon when extended through the coordinate singularity. EF in $v$ describes the **future horizon** (where the future light cones tilt inward). EF in $u = t - r^*$ describes the **past horizon** (white hole).
+Schwarzschild has more than one horizon when extended through the coordinate singularity. EF in $v$ describes the **future horizon** (where the future light cones tilt inward). EF in $u = t - r^\ast$ describes the **past horizon** (white hole).
 
 ## Kruskal-Szekeres
 

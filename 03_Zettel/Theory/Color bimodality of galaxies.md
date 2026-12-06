@@ -45,14 +45,14 @@ Statistical analysis by Strateva et al. (2001) established optimal boundary crit
 
 ---
 
-## 3. The Characteristic Transition Stellar Mass ($M_* \approx 3 \times 10^{10} M_\odot$)
+## 3. The Characteristic Transition Stellar Mass ($M_\ast \approx 3 \times 10^{10} M_\odot$)
 
 Kauffmann et al. (2003) and Baldry et al. (2004) identified a fundamental transition mass in the galaxy population.
 
 $$M_{\rm trans} \approx 3 \times 10^{10} \, M_\odot \qquad (M_r \approx -20.5)$$
 
-- **Sub-Transition Regime ($M_* < 3 \times 10^{10} M_\odot$)** - The galaxy census is dominated by the blue cloud. Galaxies have low stellar surface mass densities ($\mu_* < 3 \times 10^8 M_\odot\,\mathrm{kpc}^{-2}$), young mean stellar ages ($< 3\,\mathrm{Gyr}$), low concentrations ($C < 2.6$), and high cold-gas fractions.
-- **Super-Transition Regime ($M_* > 3 \times 10^{10} M_\odot$)** - The galaxy census shifts rapidly to the red sequence. Galaxies possess high stellar surface mass densities ($\mu_* > 3 \times 10^8 M_\odot\,\mathrm{kpc}^{-2}$), old stellar populations ($> 8\,\mathrm{Gyr}$), high concentrations ($C > 2.6$), massive spheroidal bulges, and quenched star formation.
+- **Sub-Transition Regime ($M_\ast < 3 \times 10^{10} M_\odot$)** - The galaxy census is dominated by the blue cloud. Galaxies have low stellar surface mass densities ($\mu_\ast < 3 \times 10^8 M_\odot\,\mathrm{kpc}^{-2}$), young mean stellar ages ($< 3\,\mathrm{Gyr}$), low concentrations ($C < 2.6$), and high cold-gas fractions.
+- **Super-Transition Regime ($M_\ast > 3 \times 10^{10} M_\odot$)** - The galaxy census shifts rapidly to the red sequence. Galaxies possess high stellar surface mass densities ($\mu_\ast > 3 \times 10^8 M_\odot\,\mathrm{kpc}^{-2}$), old stellar populations ($> 8\,\mathrm{Gyr}$), high concentrations ($C > 2.6$), massive spheroidal bulges, and quenched star formation.
 
 ---
 

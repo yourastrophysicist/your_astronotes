@@ -64,4 +64,4 @@ $$\mathrm{Cov}(\vec p) \approx \left(J^TJ\right)^{-1}$$
 ## Vault Cross-References
 - Core Theory: [[Linear least squares]], [[General linear least squares]], [[Generalized least squares and correlated measurement errors]]
 - Related: [[Affine-Invariant Ensemble MCMC with emcee]], [[QR decomposition]]
-- Map of Content: [[Mathematical_Numerical_Methods_MOC]], [[Astro-Statistics_and_Cosmology_MOC]]
+- Map of Content: [[Mathematical_Numerical_Methods_MOC]]

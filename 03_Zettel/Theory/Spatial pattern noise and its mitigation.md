@@ -22,7 +22,7 @@ two sub-cases:
 
 ## systematic floor on limiting magnitude
 
-for a faint source ($F_* \ll F_{\rm sky}$) in an aperture of angular area $A$ on a sky of surface brightness $\mu_{\rm sky}$ ($\text{mag arcsec}^{-2}$), setting $\mathrm{S/N} = F_{\rm lim}/(\mathrm{SPN}\,I_{\rm sky}\,A)$ and applying Pogson's law yields a time-independent limiting magnitude:
+for a faint source ($F_\ast \ll F_{\rm sky}$) in an aperture of angular area $A$ on a sky of surface brightness $\mu_{\rm sky}$ ($\text{mag arcsec}^{-2}$), setting $\mathrm{S/N} = F_{\rm lim}/(\mathrm{SPN}\,I_{\rm sky}\,A)$ and applying Pogson's law yields a time-independent limiting magnitude:
 
 $$\boxed{\,m_{\rm lim} = \mu_{\rm sky} - 2.5\log_{10}\!\left[(\mathrm{S/N}) \times \mathrm{SPN} \times \left(\frac{A}{1\text{ arcsec}^2}\right)\right]\,}$$
 

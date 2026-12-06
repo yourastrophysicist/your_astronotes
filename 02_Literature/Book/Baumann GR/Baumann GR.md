@@ -144,7 +144,6 @@ i can use these as flash cards.
 
 - [[General_Relativity_MOC]] (the master map of the course)
 - GR exam rules · GR equation sheet
-- the 20 question walkthroughs in `05_Projects/Exam/First Year/GR Exam 2026/`
 - other recommended books: Carroll, **Spacetime and Geometry**; Hartle, **Gravity**; Schutz, **A First Course in General Relativity**
 
 ---

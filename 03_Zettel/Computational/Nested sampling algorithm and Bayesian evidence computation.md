@@ -48,8 +48,8 @@ implemented in state-of-the-art astrophysical packages:
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[10_Nested_Sampling_and_Evidence_Computation]]
+- Computational Astrophysics
+- 10 Nested Sampling and Evidence Computation
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
 - [[Affine-Invariant Ensemble MCMC with emcee]]
 
@@ -58,6 +58,6 @@ implemented in state-of-the-art astrophysical packages:
 ## Linked References
 
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

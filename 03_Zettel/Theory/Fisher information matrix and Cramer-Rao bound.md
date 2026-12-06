@@ -43,8 +43,8 @@ $$F_{ij} = \frac{\partial \mu^T}{\partial \theta_i} \Sigma^{-1} \frac{\partial \
 - **Second term (covariance variation)**: Dominates in CMB power spectrum analysis and cosmic shear surveys, where cosmological parameters alter the fluctuation spectrum and covariance of the Gaussian random field.
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[06_Fisher_Information_Matrix_Cramer_Rao_Bound_and_Survey_Forecasting]]
+- Astro-Statistics_and_Cosmology_MOC
+- 06 Fisher Information Matrix Cramer Rao Bound and Survey Forecasting
 - [[Marginalized versus conditional parameter errors in Fisher forecasting]]
 - [[Bernstein-von Mises theorem and Bayesian asymptotics]]
 
@@ -58,6 +58,6 @@ $$F_{ij} = \frac{\partial \mu^T}{\partial \theta_i} \Sigma^{-1} \frac{\partial \
 - [[Marginalized versus conditional parameter errors in Fisher forecasting]]
 - [[Maximum likelihood versus maximum a posteriori estimation]]
 - [[Transformation group invariance and Jeffreys prior]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

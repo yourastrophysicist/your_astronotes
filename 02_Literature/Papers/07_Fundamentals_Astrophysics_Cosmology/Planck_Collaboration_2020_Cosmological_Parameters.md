@@ -25,17 +25,17 @@ This paper presents the final cosmological parameter constraints from the full-m
 $$\{\Omega_bh^2,\ \Omega_ch^2,\ 100\theta_*,\ \tau,\ \ln(10^{10}A_s),\ n_s\}$$
 where:
 - $\Omega_bh^2, \Omega_ch^2$ are the physical baryon and cold-dark-matter densities
-- $\theta_*$ is the angular size of the sound horizon at recombination (see [[CMB power spectrum]]), the single most precisely measured CMB observable, fixing the overall acoustic-peak spacing
+- $\theta_\ast$ is the angular size of the sound horizon at recombination (see [[CMB power spectrum]]), the single most precisely measured CMB observable, fixing the overall acoustic-peak spacing
 - $\tau$ is the optical depth to reionization
 - $A_s, n_s$ are the amplitude and spectral index of the primordial scalar power spectrum
 
-**Derived Hubble constant**: within flat $\Lambda$CDM, $H_0$ is not an independent parameter but is derived from the base set via the constraint that the angular sound-horizon scale $\theta_* = r_s(z_*)/D_A(z_*)$ matches its precisely measured value, where $D_A(z_*)$ depends on the full expansion history back to recombination:
+**Derived Hubble constant**: within flat $\Lambda$CDM, $H_0$ is not an independent parameter but is derived from the base set via the constraint that the angular sound-horizon scale $\theta_\ast = r_s(z_\ast)/D_A(z_\ast)$ matches its precisely measured value, where $D_A(z_\ast)$ depends on the full expansion history back to recombination:
 $$D_A(z_*) = \frac{c}{1+z_*}\int_0^{z_*}\frac{dz}{H(z)}, \qquad H(z) = H_0\sqrt{\Omega_m(1+z)^3+\Omega_\Lambda}$$
-This makes the Planck $H_0$ value **model-dependent**: it is the value of $H_0$ required to reproduce the observed $\theta_*$ *given* the assumption of flat $\Lambda$CDM, in contrast to a distance-ladder $H_0$, which is measured essentially model-independently in the late universe (see [[Riess_2022_SH0ES_Hubble_Constant]]) — this distinction is central to interpreting the Hubble tension as a possible signal of physics beyond $\Lambda$CDM rather than a simple measurement error.
+This makes the Planck $H_0$ value **model-dependent**: it is the value of $H_0$ required to reproduce the observed $\theta_\ast$ *given* the assumption of flat $\Lambda$CDM, in contrast to a distance-ladder $H_0$, which is measured essentially model-independently in the late universe (see [[Riess_2022_SH0ES_Hubble_Constant]]) — this distinction is central to interpreting the Hubble tension as a possible signal of physics beyond $\Lambda$CDM rather than a simple measurement error.
 
 **Optical depth and reionization**: $\tau$ enters the polarization spectrum at low multipole, breaking the exact degeneracy between $A_s$ and $\tau$ that would otherwise persist if only temperature data were used, and jointly constraining the epoch of reionization.
 
-**Asymptotic checks**: in the limit of a perfectly measured $\theta_*$ but no external prior on $\Omega_m$, $H_0$ and $\Omega_m$ remain partially degenerate along the CMB "geometric degeneracy" direction; Planck's measurement of the CMB lensing power spectrum (sensitive to the late-time matter distribution independently of the primary anisotropies) partially breaks this degeneracy, tightening the joint constraint beyond what the primary spectra alone would allow.
+**Asymptotic checks**: in the limit of a perfectly measured $\theta_\ast$ but no external prior on $\Omega_m$, $H_0$ and $\Omega_m$ remain partially degenerate along the CMB "geometric degeneracy" direction; Planck's measurement of the CMB lensing power spectrum (sensitive to the late-time matter distribution independently of the primary anisotropies) partially breaks this degeneracy, tightening the joint constraint beyond what the primary spectra alone would allow.
 
 ---
 

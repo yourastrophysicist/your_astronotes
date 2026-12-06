@@ -14,7 +14,7 @@ title: "Paxton et al. (2011, 2019) — Modules for Experiments in Stellar Astrop
 ---
 
 ## Executive Summary
-The MESA instrument papers document an open-source suite of modular numerical libraries for 1D stellar evolution, combining a modern equation of state, opacity tables, nuclear reaction networks, and an adaptive, fully implicit solver capable of following stellar evolution from pre-main-sequence through advanced burning stages (and, with the RSP module introduced in the 2019 paper, non-linear radial pulsation) for stars from very low mass up to massive stars. MESA's open, modular, and continuously validated design made it the field-standard stellar evolution code for the past decade, underlying the vast majority of published theoretical isochrones, asteroseismic forward-modeling grids, and stellar population synthesis inputs (including the PARSEC-adjacent and complementary isochrone families referenced in [[Bressan_et_al_2012_PARSEC\|Bressan et al. 2012]]).
+The MESA instrument papers document an open-source suite of modular numerical libraries for 1D stellar evolution, combining a modern equation of state, opacity tables, nuclear reaction networks, and an adaptive, fully implicit solver capable of following stellar evolution from pre-main-sequence through advanced burning stages (and, with the RSP module introduced in the 2019 paper, non-linear radial pulsation) for stars from very low mass up to massive stars. MESA's open, modular, and continuously validated design made it the field-standard stellar evolution code for the past decade, underlying the vast majority of published theoretical isochrones, asteroseismic forward-modeling grids, and stellar population synthesis inputs (including the PARSEC-adjacent and complementary isochrone families referenced in Bressan et al. 2012).
 
 ---
 
@@ -52,4 +52,4 @@ ensuring that composition changes (nuclear burning, mixing) per timestep remain 
 ## Vault Cross-References
 - Core Theory: [[Stellar structure equations]], [[Chandrasekhar mass limit]]
 - Related: [[Hekker_Christensen-Dalsgaard_2017_Giant_Star_Asteroseismology]]
-- Map of Content: [[Stellar_Astrophysics_MOC]], [[Computational_Astrophysics_MOC]]
+- Map of Content: [[Stellar_Astrophysics_MOC]]

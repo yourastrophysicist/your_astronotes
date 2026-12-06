@@ -45,8 +45,8 @@ evaluated in atmospheric codes (TauREx, petitRADTRANS) via the Faddeeva function
 
 ## see also
 
-- [[Computational_Astrophysics_MOC]]
-- [[07_Atmospheric_Radiative_Transfer_and_Line_Profiles]]
+- Computational Astrophysics
+- 07 Atmospheric Radiative Transfer and Line Profiles
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]]
 
@@ -56,6 +56,6 @@ evaluated in atmospheric codes (TauREx, petitRADTRANS) via the Faddeeva function
 
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]]
-- [[Computational_Astrophysics_MOC]]
+- Computational Astrophysics
 
 

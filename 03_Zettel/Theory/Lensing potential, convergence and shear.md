@@ -2,7 +2,7 @@
 layout: "default"
 title: "Lensing potential, convergence and shear"
 ---
-the **lensing potential** $\psi(\theta)$ is the scaled projection of the Newtonian potential of the lens. its gradient is the reduced deflection angle, its Laplacian is twice the **convergence** $\kappa = \Sigma/\Sigma^*$, and the trace-free part of its Hessian is the **shear** $\gamma$. $\kappa$ magnifies isotropically, $\gamma$ stretches circles into ellipses.
+the **lensing potential** $\psi(\theta)$ is the scaled projection of the Newtonian potential of the lens. its gradient is the reduced deflection angle, its Laplacian is twice the **convergence** $\kappa = \Sigma/\Sigma^\ast$, and the trace-free part of its Hessian is the **shear** $\gamma$. $\kappa$ magnifies isotropically, $\gamma$ stretches circles into ellipses.
 
 ## definition
 
@@ -29,20 +29,20 @@ assumptions: thin lens, weak field, small angles (notes p. 2.7).
 1. **deflection as a line integral**: $\hat\alpha = \frac{2}{c^2}\int\nabla_\perp\Phi\,dl$ ([2.3]); the factor 2 is the GR factor of [[Light deflection]].
 2. **change variables** $\xi = D_D\theta$, so $\nabla_\theta = D_D\nabla_\xi$. applying $\nabla_\theta$ to [2.19] gives $\frac{D_D}{D'}\frac{2}{c^2}\int\nabla_\perp\Phi\,dz = \frac{D_{DS}}{D_S}\hat\alpha = \alpha$ ([2.20]).
 3. **second derivative**: $\nabla_\theta^2\psi = \frac{D_D D_{DS}}{D_S}\frac{2}{c^2}\int\nabla_\perp^2\Phi\,dz$. write $\nabla_\perp^2 = \nabla^2 - \partial_z^2$; the $\partial_z^2$ term integrates to $[\partial_z\Phi]_{-\infty}^{+\infty} = 0$ for a bounded lens (the notes argue by forward-backward symmetry).
-4. **Poisson** $\nabla^2\Phi = 4\pi G\rho$ and $\int\rho\,dz = \Sigma$: $\nabla_\theta^2\psi = \frac{8\pi G D}{c^2}\Sigma = 2\Sigma/\Sigma^*$ ([2.21]-[2.23]). a two-dimensional Poisson equation.
+4. **Poisson** $\nabla^2\Phi = 4\pi G\rho$ and $\int\rho\,dz = \Sigma$: $\nabla_\theta^2\psi = \frac{8\pi G D}{c^2}\Sigma = 2\Sigma/\Sigma^\ast$ ([2.21]-[2.23]). a two-dimensional Poisson equation.
 5. **invert it** with the 2D Green function $\ln|\theta|/2\pi$: $\psi = \frac1\pi\int\kappa(\theta')\ln|\theta-\theta'|\,d^2\theta'$ and $\alpha = \frac1\pi\int\kappa(\theta')\frac{\theta-\theta'}{|\theta-\theta'|^2}d^2\theta'$ ([2.24]). in practice a grid of $\Sigma$ and FFTs (p. 2.18).
 6. **Jacobian**: from $\beta = \theta - \nabla\psi$, $A_{ij} = \delta_{ij} - \psi_{ij}$ ([2.25]). split the symmetric matrix into trace ($\kappa$) and trace-free ($\gamma_1, \gamma_2$) parts ([2.30]-[2.32]).
 7. **circular source of radius $R$** (Enia Lesson 1, slides 48-51): with $\gamma = 0$ the image is a circle of radius $R/(1-\kappa)$; with shear, an ellipse with axes $a = R/(1-\kappa-\gamma)$, $b = R/(1-\kappa+\gamma)$.
 
 checks:
 - $\det A = (1-\kappa)^2 - \gamma^2$, so $\mu = ab/R^2$: consistent with "image area over source area".
-- uniform sheet with $\Sigma = \Sigma^*$: $\kappa = 1$, $\gamma = 0$, $\beta = 0$ for every $\theta$, the "perfect lens" of p. 2.10.
+- uniform sheet with $\Sigma = \Sigma^\ast$: $\kappa = 1$, $\gamma = 0$, $\beta = 0$ for every $\theta$, the "perfect lens" of p. 2.10.
 - point lens outside the mass: $\kappa = 0$, $\gamma = \theta_E^2/\theta^2$ (my check); on the ring $\gamma = 1$ and $\det A = 0$.
 - $\gamma$ is a spin-2 quantity: rotating axes by $\varphi$ rotates $(\gamma_1, \gamma_2)$ by $2\varphi$.
 
 ## worked numbers
 
-$\Sigma^*$ (my check, following Narayan and Bartelmann's scaling): $\Sigma^* = 0.35\ \text{g cm}^{-2}\,(D/1\,\text{Gpc})^{-1}$ with $D = D_D D_{DS}/D_S$, i.e. about $1.7\times10^3\,M_\odot\,\text{pc}^{-2}$ for $D = 1$ Gpc. the notes ([2.12b]) take $D = c/H_0 \approx 4200$ Mpc and get $\approx 0.1$ g cm$^{-2}$ (my check: 0.083).
+$\Sigma^\ast$ (my check, following Narayan and Bartelmann's scaling): $\Sigma^\ast = 0.35\ \text{g cm}^{-2}\,(D/1\,\text{Gpc})^{-1}$ with $D = D_D D_{DS}/D_S$, i.e. about $1.7\times10^3\,M_\odot\,\text{pc}^{-2}$ for $D = 1$ Gpc. the notes ([2.12b]) take $D = c/H_0 \approx 4200$ Mpc and get $\approx 0.1$ g cm$^{-2}$ (my check: 0.083).
 
 ## figures
 
@@ -56,21 +56,21 @@ $\Sigma^*$ (my check, following Narayan and Bartelmann's scaling): $\Sigma^* = 0
 
 - the two "fundamental properties": $\nabla\psi = \alpha$ and $\nabla^2\psi = 2\kappa$ (Enia Lesson 1, slides 43-44; notes [2.20], [2.23]).
 - the Hessian of $\psi$ "describes the deviation of the lens mapping from the identity mapping" (p. 2.18).
-- $\Sigma > \Sigma^*$ defines a strong lens, $\kappa < 1$ weak lensing with a one-to-one map (pp. 2.10, 2.20).
+- $\Sigma > \Sigma^\ast$ defines a strong lens, $\kappa < 1$ weak lensing with a one-to-one map (pp. 2.10, 2.20).
 - the cosmological use is the inverse problem: from observed shapes ($\gamma$) back to $\kappa$, i.e. to mass (p. 2.17).
 
 likely oral questions:
 - *define $\psi$ and show that its gradient is the deflection.* steps 1-2.
 - *show that its Laplacian is $2\kappa$.* steps 3-4.
 - *what do convergence and shear do to a round galaxy?* $\kappa$ enlarges, $\gamma$ makes an ellipse with axis ratio $(1-\kappa-\gamma)/(1-\kappa+\gamma)$.
-- *what is $\Sigma^*$ physically?* the surface density that focuses every ray from the source onto the observer.
+- *what is $\Sigma^\ast$ physically?* the surface density that focuses every ray from the source onto the observer.
 
 ## where it goes wrong
 
 - the printed shear matrix in [2.32] has $\cos\phi$ in both diagonal entries and uses $\phi$ instead of $2\phi$. the trace-free part must be $\begin{pmatrix}\cos2\phi & \sin2\phi\\ \sin2\phi & -\cos2\phi\end{pmatrix}$ (standard form in Bartelmann and Schneider 2001, section 3; my check: otherwise $\mathrm{Tr}A \neq 2(1-\kappa)$).
 - calling $\gamma$ a vector. it transforms as spin 2.
 - the mass-sheet degeneracy: adding a uniform sheet and rescaling, $\kappa \to \lambda\kappa + (1-\lambda)$, leaves image shapes unchanged. shear alone fixes $\kappa$ only up to this.
-- confusing $\Sigma^*$ with the cosmological critical density $\rho_c$ ([[Critical density]]).
+- confusing $\Sigma^\ast$ with the cosmological critical density $\rho_c$ ([[Critical density]]).
 
 ## see also
 

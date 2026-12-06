@@ -43,8 +43,8 @@ Zettels: [[Stellar spectra and spectral classification]] (slides 10 to 15).
 - **Continuum emission mechanisms (slide 16)**: free-free, synchrotron, blackbody.
 - **Blackbody and Planck law (slides 17 to 19)**: cavity in thermal equilibrium at temperature $T$ is a perfect absorber and emitter:
   $$B_\lambda(T) = \frac{2hc^2}{\lambda^5}\frac{1}{e^{hc/(k\lambda T)} - 1}, \qquad B_\nu(T) = \frac{2h\nu^3}{c^2}\frac{1}{e^{h\nu/(kT)} - 1}$$
-  Same units as specific intensity ($\text{erg cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}\text{ \AA}^{-1}$ or $\text{Hz}^{-1}$). Blackbody curves never intersect: a hotter (bluer) star emits more energy per unit area even at red wavelengths.
-- **Wien displacement law (slides 20 to 21)**: $\lambda_{\max} T = \text{const}$ ($2.898 \times 10^{-3}\text{ m K}$). At $T = 10^4\text{ K}$, $\lambda_{\max} = 2900\text{ \AA}$ (UV, blocked by Earth's atmosphere); the human body peaks near $10\,\mu\text{m}$.
+  Same units as specific intensity ($\text{erg cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}\text{Å}^{-1}$ or $\text{Hz}^{-1}$). Blackbody curves never intersect: a hotter (bluer) star emits more energy per unit area even at red wavelengths.
+- **Wien displacement law (slides 20 to 21)**: $\lambda_{\max} T = \text{const}$ ($2.898 \times 10^{-3}\text{ m K}$). At $T = 10^4\text{ K}$, $\lambda_{\max} = 2900\text{Å}$ (UV, blocked by Earth's atmosphere); the human body peaks near $10\,\mu\text{m}$.
 - **Asymptotic regimes (slides 22 to 25)**:
   - **Rayleigh-Jeans ($h\nu \ll kT$)**: $B_\nu^{\rm RJ}(T) = \frac{2\nu^2}{c^2}kT$, $B_\lambda^{\rm RJ}(T) = \frac{2c}{\lambda^4}kT$.
   - **Wien ($h\nu \gg kT$)**: $B_\nu^{\rm W}(T) = \frac{2h\nu^3}{c^2}e^{-h\nu/(kT)}$, $B_\lambda^{\rm W}(T) = \frac{2hc^2}{\lambda^5}e^{-hc/(\lambda kT)}$.
@@ -82,10 +82,10 @@ Zettels: [[Pogson magnitudes and flux relation]] (slides 32 to 40), [[2026_Magni
 - **Johnson UBV and Vega zeropoints (slides 48 to 51)**: mean wavelengths $364\text{ nm}$ ($U$), $442\text{ nm}$ ($B$), $540\text{ nm}$ ($V$). Zero point defined by $\mathrm{ZP} = m_0(\lambda) = m(\lambda) + 2.5\log_{10} F(\lambda) = +2.5\log_{10} F_{\rm Vega}$ for $m \approx 0$ (all negative in 2026). Historical Johnson-Cousins calibration leaves Vega slightly non-zero in individual bands.
 - **AB magnitude system (slides 52 to 54)**: constant reference flux density per unit frequency across all bands:
   $$F_\nu^{\rm AB} = 3.631 \times 10^{-20}\text{ erg s}^{-1}\text{ cm}^{-2}\text{ Hz}^{-1} = 3631\text{ Jy}, \qquad \mathrm{ZP}_{\nu,\rm AB} = 2.5\log_{10} F_\nu^{\rm AB} \simeq -48.60$$
-  Chosen so $m_V^{\rm AB} \approx m_V^{\rm Vega}$ (corresponds to $3.6 \times 10^{-9}\text{ erg s}^{-1}\text{ cm}^{-2}\text{ \AA}^{-1}$ at $5500\text{ \AA}$; slide 52 has a missing minus sign in the exponent). Conversion between systems:
+  Chosen so $m_V^{\rm AB} \approx m_V^{\rm Vega}$ (corresponds to $3.6 \times 10^{-9}\text{ erg s}^{-1}\text{ cm}^{-2}\text{Å}^{-1}$ at $5500\text{Å}$; slide 52 has a missing minus sign in the exponent). Conversion between systems:
   $$m_{\rm AB} - m_{\rm Vega} = 2.5\log_{10}\!\left(\frac{F_{\rm AB}}{F_{\rm Vega}}\right) = \mathrm{ZP}_{\rm AB} - \mathrm{ZP}_{\rm Vega}$$
 
-  | Band | $\lambda_{\rm eff}$ ($\text{\AA}$) | $F_{\lambda,\rm Vega}$ ($\text{erg cm}^{-2}\text{ s}^{-1}\text{ \AA}^{-1}$) | $\mathrm{ZP}_{\lambda,\rm Vega}$ | $F_{\nu,\rm Vega}$ ($\text{erg cm}^{-2}\text{ s}^{-1}\text{ Hz}^{-1}$) | $\mathrm{ZP}_{\nu,\rm Vega}$ | $m_{\rm AB} - m_{\rm Vega}$ (slide 54, $f_\nu$) |
+  | Band | $\lambda_{\rm eff}$ ($\text{Å}$) | $F_{\lambda,\rm Vega}$ ($\text{erg cm}^{-2}\text{ s}^{-1}\text{Å}^{-1}$) | $\mathrm{ZP}_{\lambda,\rm Vega}$ | $F_{\nu,\rm Vega}$ ($\text{erg cm}^{-2}\text{ s}^{-1}\text{ Hz}^{-1}$) | $\mathrm{ZP}_{\nu,\rm Vega}$ | $m_{\rm AB} - m_{\rm Vega}$ (slide 54, $f_\nu$) |
   |---|---|---|---|---|---|---|
   | $U$ | $3735$ | $4.34 \times 10^{-9}$ | $-20.91$ | $2.02 \times 10^{-20}$ | $-49.23$ | $+0.64$ |
   | $B$ | $4443$ | $6.1 \times 10^{-9}$ | $-20.54$ | $4.02 \times 10^{-20}$ | $-48.49$ | $-0.11$ |
@@ -136,7 +136,7 @@ Zettels: [[Distance modulus]] (slides 69 to 72), [[Bolometric correction and eff
 - **Galaxy attenuation laws (slides 96 to 97)**: unresolved galaxies require bulk attenuation models whose curve depends on star-dust geometry (uniform/clumpy screen, scattering slab, internal scattering; Salim & Narayanan 2020).
 - **Balmer decrement (slides 98 to 99)**: recombination cascade predicts intrinsic $F(\mathrm{H}\alpha)/F(\mathrm{H}\beta) = 2.86$ (Case B; slide 98 has a `3.86` typo, while slide 121 writes `2.86`). Excess ratio gives $E(B-V)$ (example: $\mathrm{H}\alpha/\mathrm{H}\beta \simeq 5 \implies E(B-V) \simeq 0.5$). Nebular lines suffer stronger dust attenuation than stellar continuum because O/B stars sit in dustier birth clouds (Tsujita+25; Calzetti+2000 $E(B-V)_{\rm star} / E(B-V)_{\rm neb} = 0.44 \pm 0.03$, slide 99 omits the division slash).
 - **High-redshift JWST dust attenuation (slides 100 to 101, new in 2026)**:
-  - Detection of the $2175\text{ \AA}$ UV dust bump at $z \sim 9.3$ (Rodighiero+26c, slide 100): Drude fit gives $A_{\lambda,\max} = 0.21 \pm 0.02\text{ mag}$, $\lambda_{\max} = 2132 \pm 17\text{ \AA}$, $\mathrm{FWHM} = 413 \pm 54\text{ \AA}$ ($17.6\sigma$ excess).
+  - Detection of the $2175\text{Å}$ UV dust bump at $z \sim 9.3$ (Rodighiero+26c, slide 100): Drude fit gives $A_{\lambda,\max} = 0.21 \pm 0.02\text{ mag}$, $\lambda_{\max} = 2132 \pm 17\text{Å}$, $\mathrm{FWHM} = 413 \pm 54\text{Å}$ ($17.6\sigma$ excess).
   - Average JWST attenuation curve at $2 < z < 7$ (Rodighiero+26b, slide 101): stacking SEDs in bins of Balmer optical depth and taking ratios yields the selective attenuation curve and average attenuation curve ($f = 3.762^{+0.427}_{-0.212}$).
 
 ![obs26_rad-100.png](../../../assets/images/obs26_rad-100.png)
@@ -205,7 +205,7 @@ The 2026 deck expanded from 123 to 134 slides (+11 net slides) and fixed several
 4. **Moved U-band atmospheric cutoff slide (slide 58 vs old slide 123)**: relocated the stray appendix slide on U-band aerosol variability into the atmospheric transmission sequence.
 5. **Fixed color-saturation regime (slide 68 vs old slide 61)**: corrected "high temperatures ($T \ge 4000\text{ K}$) in the Wien regime" to **low temperatures ($T \le 15\,000\text{ K}$) in the Wien regime** for Russell's law, and explicitly identified the high-$T$ saturation limit as the **Rayleigh-Jeans regime**.
 6. **Radiative transfer notation and Balmer decrement typo fix (slides 85 to 89, 98)**: replaced absorption coefficient $k_\nu/\kappa_\nu$ with extinction coefficient $\alpha_\nu$ in the radiative transfer equation; fixed the inverted Balmer example on slide 98 from $\mathrm{H}\beta/\mathrm{H}\alpha \simeq 5$ to $\mathrm{H}\alpha/\mathrm{H}\beta \simeq 5$ (the `3.86` text typo on slide 98 remains, while slide 121 uses the correct `2.86`).
-7. **Two new JWST high-redshift dust slides (slides 100 to 101)**: added the $z \sim 9.3$ $2175\text{ \AA}$ bump (Rodighiero+26c) and $2 < z < 7$ average attenuation curve (Rodighiero+26b).
+7. **Two new JWST high-redshift dust slides (slides 100 to 101)**: added the $z \sim 9.3$ $2175\text{Å}$ bump (Rodighiero+26c) and $2 < z < 7$ average attenuation curve (Rodighiero+26b).
 8. **Three new/expanded metallicity slides (slides 117 to 118, 121 to 123)**: added 2 slides on the 4 challenges of measuring stellar metallicity in distant galaxies (117 to 118), expanded the direct $T_e$ method into a 4-step quantitative pipeline with explicit ion-abundance emissivity equations (new slide 122), and updated slide 123 to Faisst+26 with $n_e$-dependence annotations.
 9. **Fixed photometric color-stretching inequality (slides 129, 131 to 133 vs old 117, 119 to 121)**: corrected slide 131 so $1 + K_V - K_B > 1$ means $B-V$ is **compressed** (not expanded) relative to $b-v$, and $< 1$ means **expanded**; fixed axis/coefficient/title typos on slides 129, 132, 133.
 

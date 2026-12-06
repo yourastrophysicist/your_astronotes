@@ -4,7 +4,7 @@ title: "Element abundance patterns"
 ---
 # element abundance patterns
 
-individual abundances of elements heavier than hydrogen and helium ("metals") are produced by different nucleosynthetic processes: massive-star core-collapse supernovae, type Ia supernovae, AGB winds, neutron-star mergers, etc. each process has its own characteristic timescale and yield pattern. so the **ratios** of element abundances in a star are diagnostic fingerprints of its formation environment. ratios are usually denoted $[\text{X/Y}] = \log_{10}(N_X/N_Y)_* - \log_{10}(N_X/N_Y)_\odot$ (see [[Spectroscopic determination of metallicity]]).
+individual abundances of elements heavier than hydrogen and helium ("metals") are produced by different nucleosynthetic processes: massive-star core-collapse supernovae, type Ia supernovae, AGB winds, neutron-star mergers, etc. each process has its own characteristic timescale and yield pattern. so the **ratios** of element abundances in a star are diagnostic fingerprints of its formation environment. ratios are usually denoted $[\text{X/Y}] = \log_{10}(N_X/N_Y)_\ast - \log_{10}(N_X/N_Y)_\odot$ (see [[Spectroscopic determination of metallicity]]).
 
 ## the alpha-element / Fe ratio - $[\alpha/\text{Fe}]$
 

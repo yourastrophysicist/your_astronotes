@@ -13,7 +13,7 @@ Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 15 to 26). Worked problems: [[2
 incoming source photons are statistically independent, so their detected count follows Poisson statistics:
 $$\sigma_*^2 = N_*$$
 
-irreducible: it is the fundamental quantum-counting noise floor. cannot be lowered without collecting more photons. at SNR $\propto \sqrt{N_*}$, doubling SNR requires $4\times$ photons.
+irreducible: it is the fundamental quantum-counting noise floor. cannot be lowered without collecting more photons. at SNR $\propto \sqrt{N_\ast}$, doubling SNR requires $4\times$ photons.
 
 ### 2. sky photon noise (Poisson)
 
@@ -60,7 +60,7 @@ the ratio $\mathrm{S/N} = \mu_{\rm ADU}/\sigma_{\rm ADU} = \sqrt{\mu_e}$ is inde
 
 ## spatial pattern noise (SPN) and smaller secondary contributions
 
-in Cassata's 2026 lecture (slides 20, 24 to 30), **spatial pattern noise (SPN)** is treated as the fourth major noise source alongside RON, Dark, and Shot noise: its variance $[\mathrm{SPN}\cdot(N_{\rm pix} N_{\rm sky} + N_*)]^2$ grows as $t^2$ and sets a hard ceiling on S/N and limiting magnitude. see [[Spatial pattern noise and its mitigation]].
+in Cassata's 2026 lecture (slides 20, 24 to 30), **spatial pattern noise (SPN)** is treated as the fourth major noise source alongside RON, Dark, and Shot noise: its variance $[\mathrm{SPN}\cdot(N_{\rm pix} N_{\rm sky} + N_\ast)]^2$ grows as $t^2$ and sets a hard ceiling on S/N and limiting magnitude. see [[Spatial pattern noise and its mitigation]].
 
 real CCDs also have additional smaller contributions, usually subdominant but worth knowing:
 - **flat-field error**: imperfect knowledge of pixel-to-pixel response. typical $\sim 0.5\%$ to $1\%$.
@@ -73,9 +73,9 @@ real CCDs also have additional smaller contributions, usually subdominant but wo
 ## the regimes (preview)
 
 depending on which source dominates, SNR scales differently with $t$:
-- **source-limited** ($N_* \gg$ all else): SNR $\propto \sqrt{N_*} \propto \sqrt{t}$.
-- **sky-limited** ($N_{\rm sky}$ dominates): SNR $\propto N_*/\sqrt{N_{\rm sky}} \propto \sqrt{t}$.
-- **read-noise-limited** ($\sigma_{\rm RN}^2$ dominates): SNR $\propto N_*/\sigma_{\rm RN} \propto t$.
+- **source-limited** ($N_\ast \gg$ all else): SNR $\propto \sqrt{N_\ast} \propto \sqrt{t}$.
+- **sky-limited** ($N_{\rm sky}$ dominates): SNR $\propto N_\ast/\sqrt{N_{\rm sky}} \propto \sqrt{t}$.
+- **read-noise-limited** ($\sigma_{\rm RN}^2$ dominates): SNR $\propto N_\ast/\sigma_{\rm RN} \propto t$.
 
 the regime determines whether to take long single exposures or short stacked ones. see [[The CCD equation]] for the full discussion.
 

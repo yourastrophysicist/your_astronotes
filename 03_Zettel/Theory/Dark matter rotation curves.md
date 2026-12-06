@@ -115,13 +115,13 @@ $$\boxed{v_{\rm NFW}^2(r) = 4\pi G \rho_0 r_s^2 \, \frac{\ln(1+x) - \frac{x}{1+x
 ## 3. Observational and Theoretical Dilemmas
 
 ### The Disk-Halo Degeneracy
-When fitting an observed rotation curve, the baryonic surface mass density is calculated from observed surface brightness $\Sigma(R) = (M/L)_* I(R)$.
-Because the stellar mass-to-light ratio $(M/L)_*$ is uncertain, one can fit the same rotation curve by.
-1. Increasing $(M/L)_*$ so the disk accounts for most of the inner rotation (**Maximum Disk**).
-2. Decreasing $(M/L)_*$ so the dark matter halo dominates even in the center (**Sub-Maximum Disk**).
+When fitting an observed rotation curve, the baryonic surface mass density is calculated from observed surface brightness $\Sigma(R) = (M/L)_\ast I(R)$.
+Because the stellar mass-to-light ratio $(M/L)_\ast$ is uncertain, one can fit the same rotation curve by.
+1. Increasing $(M/L)_\ast$ so the disk accounts for most of the inner rotation (**Maximum Disk**).
+2. Decreasing $(M/L)_\ast$ so the dark matter halo dominates even in the center (**Sub-Maximum Disk**).
 
 #### The Maximum Disk Hypothesis (van Albada & Sancisi 1986)
-The maximum disk hypothesis maximizes $(M/L)_*$ subject only to the constraint that $v_{\rm disk}(R)$ never exceeds the total observed rotation curve.
+The maximum disk hypothesis maximizes $(M/L)_\ast$ subject only to the constraint that $v_{\rm disk}(R)$ never exceeds the total observed rotation curve.
 
 $$v_{\rm disk}(2.2 R_d) \approx (0.85 \pm 0.10) \, v_{\rm circ}(2.2 R_d)$$
 

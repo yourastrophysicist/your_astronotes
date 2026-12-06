@@ -36,7 +36,7 @@ via linear regression on $\sigma_{\mathrm{ADU}}^2$ vs. $\bar{S}$, with the read 
 ---
 
 ## Observational Data & Methodology
-- **Target / Sample**: laboratory flat-field calibration frames of any CCD or CMOS science detector — not astrophysical targets, but the universal precursor calibration for every subsequent astronomical CCD measurement (see [[Malavolta 01 - Bias Analysis and Detector Calibration]] and related lab exercises).
+- **Target / Sample**: laboratory flat-field calibration frames of any CCD or CMOS science detector — not astrophysical targets, but the universal precursor calibration for every subsequent astronomical CCD measurement (see Malavolta 01 - Bias Analysis and Detector Calibration and related lab exercises).
 - **Instrument Setup**: uniformly illuminated flat-field source (integrating sphere or dome/twilight flat) at a sequence of increasing exposure levels spanning bias level to full well.
 - **Reduction & Detrending Pipeline**: mean-variance regression across the flat-field sequence, following exactly the calibration chain used in [[Janesick Photon Transfer Method for Gain and Readout Noise]].
 
@@ -51,4 +51,4 @@ via linear regression on $\sigma_{\mathrm{ADU}}^2$ vs. $\bar{S}$, with the read 
 
 ## Vault Cross-References
 - Core Theory: [[Janesick Photon Transfer Method for Gain and Readout Noise]], [[Signal-Noise Ratio]], [[Full Well Capacity and Charge Saturation]], [[Quantum Efficiency in Astronomical Detectors]]
-- Map of Content: [[Observational_Astrophysics_MOC]], [[Astrophysics_Laboratory_2_MOC]]
+- Map of Content: [[Observational_Astrophysics_MOC]]

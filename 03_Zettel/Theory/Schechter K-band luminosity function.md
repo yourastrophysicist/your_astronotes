@@ -12,9 +12,9 @@ Smith, Loveday & Cross 2009 measured the K-band LF using UKIDSS LAS combined wit
 
 | parameter | value | unit |
 |---|---|---|
-| $M^*_K$ | $-23.19 \pm 0.04$ | Vega |
+| $M^\ast_K$ | $-23.19 \pm 0.04$ | Vega |
 | $\alpha$ | $-0.81 \pm 0.04$ | (slope) |
-| $\phi^*$ | $0.0166 \pm 0.0008$ | $h^3\, \text{Mpc}^{-3}$ |
+| $\phi^\ast$ | $0.0166 \pm 0.0008$ | $h^3\, \text{Mpc}^{-3}$ |
 
 these are the numbers pablo wants in the back pocket. they are the *low-$z$ anchor* against which higher-$z$ K-band LFs (Cirasuolo 2010, Mortlock 2017) get compared.
 
@@ -23,15 +23,15 @@ these are the numbers pablo wants in the back pocket. they are the *low-$z$ anch
 K is $2.2$ μm, near the peak of the stellar SED for evolved populations. it is
 
 - relatively immune to dust attenuation (extinction $A_K \approx 0.1\, A_V$)
-- dominated by old stars, so it tracks **stellar mass** with $M_*/L_K$ varying by only a factor of $\sim 2$ across galaxy types (vs a factor of $\sim 10$ in B-band)
+- dominated by old stars, so it tracks **stellar mass** with $M_\ast/L_K$ varying by only a factor of $\sim 2$ across galaxy types (vs a factor of $\sim 10$ in B-band)
 
 so the K-band LF is the best optical/NIR proxy for the underlying [[Stellar mass function]].
 
 ## what these numbers mean
 
-with $M^*_K = -23.19$, the $L^*$ galaxy has $L^*_K \approx 4.5 \times 10^{10}\, L_\odot$, and assuming $M_*/L_K \approx 0.7$, $M^*_* \approx 3 \times 10^{10}\, M_\odot$. so the K-band $L^*$ corresponds to roughly the milky way's stellar mass.
+with $M^\ast_K = -23.19$, the $L^\ast$ galaxy has $L^\ast_K \approx 4.5 \times 10^{10}\, L_\odot$, and assuming $M_\ast/L_K \approx 0.7$, $M^\ast_\ast \approx 3 \times 10^{10}\, M_\odot$. so the K-band $L^\ast$ corresponds to roughly the milky way's stellar mass.
 
-with $\phi^* = 0.0166\, h^3\, \text{Mpc}^{-3}$, the number density of $L^*$ galaxies (within a factor of 2 of $L^*$) is $\sim 10^{-2}\, h^3\,\text{Mpc}^{-3}$. take $h = 0.7$ and you get $\sim 5 \times 10^{-3}\, \text{Mpc}^{-3}$, which is the standard "one $L^*$ galaxy per (5 Mpc)$^3$" estimate.
+with $\phi^\ast = 0.0166\, h^3\, \text{Mpc}^{-3}$, the number density of $L^\ast$ galaxies (within a factor of 2 of $L^\ast$) is $\sim 10^{-2}\, h^3\,\text{Mpc}^{-3}$. take $h = 0.7$ and you get $\sim 5 \times 10^{-3}\, \text{Mpc}^{-3}$, which is the standard "one $L^\ast$ galaxy per (5 Mpc)$^3$" estimate.
 
 ## the k-band lf is shallow
 

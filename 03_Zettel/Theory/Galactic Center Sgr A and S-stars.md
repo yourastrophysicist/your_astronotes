@@ -62,7 +62,7 @@ Expressed as a fraction of the speed of light
 $$\frac{v_p}{c} = \frac{7615 \text{ km s}^{-1}}{299792 \text{ km s}^{-1}} \approx 0.0254 \approx 2.54\%$$
 
 #### Enclosed Mass from Kepler Third Law
-Assuming the mass of the test star is negligible compared to the central black hole ($m_* \ll M_\bullet$), Newton's generalization of Kepler's third law states
+Assuming the mass of the test star is negligible compared to the central black hole ($m_\ast \ll M_\bullet$), Newton's generalization of Kepler's third law states
 $$P^2 = \frac{4\pi^2 a^3}{G M_\bullet}$$
 Solving explicitly for the black hole mass $M_\bullet$
 $$M_\bullet = \frac{4\pi^2 a^3}{G P^2}$$
@@ -164,7 +164,7 @@ The detection definitively confirmed prograde Schwarzschild precession, ruling o
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the astrometric ellipse of S2 in the coordinate plane of Right Ascension and Declination offsets. Clearly place Sgr A* at the primary focus, not at the geometric center of the ellipse.
 2. Mark the pericenter at $r_p \approx 120$ AU and write down the velocity $v_p \approx 7650$ km/s. Note to Prof. Pizzella that $v_p/c \approx 2.5\%$, ensuring that first-order post-Newtonian relativistic effects become detectable.
-3. Draw the enclosed mass profile $M(<r)$ against $\log r$. Emphasize the perfectly flat horizontal shelf between $120$ AU and $0.5$ pc at $M = 4.15 \times 10^6 M_\odot$.
+3. Draw the enclosed mass profile $M(< r)$ against $\log r$. Emphasize the perfectly flat horizontal shelf between $120$ AU and $0.5$ pc at $M = 4.15 \times 10^6 M_\odot$.
 4. Explain that beyond $0.5$ pc (the gravitational sphere of influence $r_{\rm infl} = G M_\bullet / \sigma^2$), the enclosed mass resumes rising due to the stellar cusp ($M \propto r^{1.2}$ to $r^{1.75}$ as predicted by Bahcall & Wolf 1976).
 5. State the three numerical cornerstones from memory - distance $R_0 = 8.27$ kpc, mass $M_\bullet = 4.15 \times 10^6 M_\odot$, pericenter distance $r_p = 120$ AU $= 1400 R_s$.
 

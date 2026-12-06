@@ -8,7 +8,7 @@ up: [[Observational_Cosmology_MOC]] · [[Astrophysics_of_Galaxies_MOC]] · [[Gre
 
 ## the definition of quenching
 
-Quenching is the physical process by which a star-forming galaxy ceases star formation permanently or quasi-permanently, transitioning from the **star-forming main sequence** (SFMS, where $\text{sSFR} \equiv \text{SFR}/M_* \sim 10^{-9} - 10^{-8} \text{ yr}^{-1}$) to the **quiescent sequence** ($\text{sSFR} < 10^{-11} \text{ yr}^{-1}$).
+Quenching is the physical process by which a star-forming galaxy ceases star formation permanently or quasi-permanently, transitioning from the **star-forming main sequence** (SFMS, where $\text{sSFR} \equiv \text{SFR}/M_\ast \sim 10^{-9} - 10^{-8} \text{ yr}^{-1}$) to the **quiescent sequence** ($\text{sSFR} < 10^{-11} \text{ yr}^{-1}$).
 
 ## primary quenching mechanisms
 
@@ -26,7 +26,7 @@ Quenching is the physical process by which a star-forming galaxy ceases star for
 
 ## jwst discoveries of massive quiescent galaxies at z > 3-5
 
-Recent JWST observations have discovered fully quenched, massive ($M_* \gtrsim 10^{10.5} M_\odot$) galaxies at early cosmic epochs:
+Recent JWST observations have discovered fully quenched, massive ($M_\ast \gtrsim 10^{10.5} M_\odot$) galaxies at early cosmic epochs:
 - **ZF-COSMOS-20115** ($z = 3.717$) and **GS-9209** ($z = 4.658$, Carnall et al. 2023): compact, massive quiescent galaxies observed when the universe was only $\sim 1.25$ Gyr old.
 - **RUBIES-EGS-QG-1** ($z = 4.9$): completely passive spectrum with prominent Balmer absorption breaks ($D_n 4000$) and negligible ongoing star formation.
 - **implication**: these systems must have assembled their stellar mass in an extreme starburst (${\rm SFR} \sim 1000 M_\odot/{\rm yr}$) at $z \sim 8 - 10$ and quenched within $\lesssim 200$ Myr, placing tight constraints on the speed of early feedback mechanisms.

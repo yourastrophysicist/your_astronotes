@@ -123,7 +123,7 @@ $$s = 1.8\, g_{*s}(T)\, n_\gamma$$
 the quantity $n_N/s$ is just the baryon number per comoving volume, which is conserved unless something violates baryon number. so
 $$\eta = \frac{n_N}{n_\gamma} = 1.8\, g_{*s}(T) \cdot \frac{n_N}{s}$$
 
-is **not** strictly constant in general, because $g_{*s}$ changes with temperature. it *is* constant after $e^\pm$ annihilation (which transfers $e^\pm$ entropy to photons at $T \sim m_e/3 \sim 0.5$ MeV), because after that $g_{*s}$ is fixed and $n_\gamma \propto a^{-3}$ rigorously.
+is **not** strictly constant in general, because $g_{\ast s}$ changes with temperature. it *is* constant after $e^\pm$ annihilation (which transfers $e^\pm$ entropy to photons at $T \sim m_e/3 \sim 0.5$ MeV), because after that $g_{\ast s}$ is fixed and $n_\gamma \propto a^{-3}$ rigorously.
 
 since BBN happens at $T \sim 0.3$ to $0.1$ MeV (well after $e^\pm$ annihilation), I can treat $\eta$ as a constant equal to its present value.
 
@@ -221,7 +221,7 @@ a small bottleneck due to D (and $^3$He) does exist around $T \sim 0.1$ MeV: the
 
 ### Step 1 - $T \sim 10$ MeV ($t \sim 10^{-2}$ sec)
 
-universe is **radiation-dominated**. relativistic species: photons, $e^\pm$, three light neutrino species, total $g_* = 10.75$ ($T_\nu = T_\gamma$ at this epoch).
+universe is **radiation-dominated**. relativistic species: photons, $e^\pm$, three light neutrino species, total $g_\ast = 10.75$ ($T_\nu = T_\gamma$ at this epoch).
 
 **all weak interactions are efficient**, $\Gamma \gg H$, so $(n/p) = (n/p)_{EQ} \approx 1$ (since $T \gg Q$).
 
@@ -284,7 +284,7 @@ this is the most famous prediction of BBN: roughly a quarter of the universe's b
 
 ### Step 3 - $T \sim 0.3 \to 0.1$ MeV ($t \sim 1$ to 3 minutes)
 
-at this epoch $g_* = 3.36$ (3 light neutrinos + photons, since $e^\pm$ have annihilated). the n/p ratio has slowly decayed to $\sim 1/7$ because of occasional weak processes, mainly free neutron decay.
+at this epoch $g_\ast = 3.36$ (3 light neutrinos + photons, since $e^\pm$ have annihilated). the n/p ratio has slowly decayed to $\sim 1/7$ because of occasional weak processes, mainly free neutron decay.
 
 (an interesting check: at NSE, $T = 0.3$ MeV would give $(n/p)_{EQ} = e^{-Q/T} = e^{-4.31} \sim 1/74$, much smaller than the actual $1/7$. so the n/p ratio has *decoupled from equilibrium*, exactly what we expect from the freeze-out picture.)
 
@@ -333,9 +333,9 @@ an **increase** in $\tau_{1/2}(n)$ (longer-lived neutron) decreases all weak int
 
 ![bbn-32.png](../../assets/images/bbn-32.png)
 
-### 2. cosmological parameters - $g_*(T)$ and $\eta$
+### 2. cosmological parameters - $g_\ast(T)$ and $\eta$
 
-since $H \propto g_*^{1/2} T^2$, an increase in $g_*$ leads to a faster expansion, an earlier freeze-out of n/p, and a higher $^4$He abundance. **this is how BBN constrains the number of light particle species in the universe**. extra neutrino species, or primordial gravitational waves, would all increase $g_*$.
+since $H \propto g_\ast^{1/2} T^2$, an increase in $g_\ast$ leads to a faster expansion, an earlier freeze-out of n/p, and a higher $^4$He abundance. **this is how BBN constrains the number of light particle species in the universe**. extra neutrino species, or primordial gravitational waves, would all increase $g_\ast$.
 
 ![bbn-33.png](../../assets/images/bbn-33.png)
 
@@ -474,7 +474,7 @@ BBN is the moment when:
 
 it depends on:
 - the neutron half-life $\tau_{1/2}(n)$ (lab measurement)
-- the relativistic $g_*(T)$ (and so on the number of neutrino species, gravitational waves, etc.)
+- the relativistic $g_\ast(T)$ (and so on the number of neutrino species, gravitational waves, etc.)
 - the baryon-to-photon ratio $\eta$ (cosmological parameter, equivalently $\Omega_b h^2$)
 
 it predicts:
@@ -537,7 +537,7 @@ $$Y_p = \frac{2\,(n/p)}{1 + n/p} = \frac{2/7}{8/7} = 0.25$$
 - [[Decoupling and freeze-out]]
 - [[Fundamentals_course_intro]]
 - [[Number density and energy density at thermal equilibrium]]
-- [[Primordial helium abundance from HII regions]]
+- Primordial helium abundance from HII regions
 - [[Saha equation and recombination]]
 - [[Stellar nucleosynthesis]]
 - [[Stellar populations I II III]]

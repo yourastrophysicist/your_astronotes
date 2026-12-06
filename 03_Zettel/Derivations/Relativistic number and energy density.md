@@ -86,7 +86,7 @@ for both statistics. this is $w = 1/3$.
 
 $$\frac{\rho_b}{n_b} = \frac{\pi^4}{30\,\zeta(3)}\,T \approx 2.70\,T, \qquad \frac{\rho_f}{n_f} = \frac{7\pi^4}{180\,\zeta(3)}\,T \approx 3.15\,T$$
 
-## defining $g_*$
+## defining $g_\ast$
 
 sum over all relativistic species. species $i$ may have its own temperature $T_i$ if it has decoupled. factor out the photon temperature $T$.
 
@@ -94,7 +94,7 @@ $$\rho_R = \sum_{\rm bosons}\frac{\pi^2}{30}g_iT_i^4 + \sum_{\rm fermions}\frac7
 
 $$\boxed{\, g_*(T) = \sum_{\text{bosons}} g_i \left(\frac{T_i}{T}\right)^4 + \frac{7}{8} \sum_{\text{fermions}} g_i \left(\frac{T_i}{T}\right)^4 \,}$$
 
-only species with $m_i \ll T_i$ are included. a species with $m \gg T$ is suppressed by $e^{-m/T}$ (next section) and drops out, so $g_*$ decreases in steps as the universe cools.
+only species with $m_i \ll T_i$ are included. a species with $m \gg T$ is suppressed by $e^{-m/T}$ (next section) and drops out, so $g_\ast$ decreases in steps as the universe cools.
 
 ### counting $g$
 
@@ -108,9 +108,9 @@ only species with $m_i \ll T_i$ are included. a species with $m \gg T$ is suppre
 | $W^\pm$, $Z$ | $9$ | $3$ particles times $3$ polarisations |
 | Higgs | $1$ | |
 
-### $g_*$ at key epochs
+### $g_\ast$ at key epochs
 
-| temperature | relativistic species | $g_*$ |
+| temperature | relativistic species | $g_\ast$ |
 |---|---|---|
 | $T \gtrsim 200$ GeV | all of the Standard Model, $28$ bosonic and $90$ fermionic states | $28 + \frac78\cdot 90 = 106.75$ |
 | $1$ GeV $\gtrsim T \gtrsim 200$ MeV | $\gamma$, gluons, $u\,d\,s$ quarks, $e^\pm$, $\mu^\pm$, $3\nu$ | $18 + \frac78\cdot 50 = 61.75$ |
@@ -132,13 +132,13 @@ $$\boxed{\, n = g\left(\frac{mT}{2\pi}\right)^{3/2}e^{-(m - \mu)/T}, \qquad \rho
 
 with $\mu = 0$ the abundance is exponentially small. a massive species in equilibrium annihilates away when $T$ falls below $m$, unless it decouples first or carries a conserved asymmetry.
 
-## entropy and $g_{*s}$
+## entropy and $g_{\ast s}$
 
 for a relativistic gas with $\mu = 0$ the entropy density is $s = (\rho + P)/T = 4\rho/(3T)$, proved in [[Entropy conservation cosmology]]. summing over species,
 
 $$s = \frac{2\pi^2}{45}\, g_{*s}(T)\, T^3, \qquad g_{*s}(T) = \sum_{\rm bosons} g_i \left(\frac{T_i}{T}\right)^3 + \frac{7}{8}\sum_{\rm fermions} g_i \left(\frac{T_i}{T}\right)^3$$
 
-the power is $3$ here and $4$ in $g_*$. the two coincide while all species share one temperature and differ after neutrino decoupling, $g_* = 3.36$ against $g_{*s} = 3.91$.
+the power is $3$ here and $4$ in $g_\ast$. the two coincide while all species share one temperature and differ after neutrino decoupling, $g_\ast = 3.36$ against $g_{\ast s} = 3.91$.
 
 ## checks
 
@@ -152,12 +152,12 @@ the power is $3$ here and $4$ in $g_*$. the two coincide while all species share
 - *where do $\zeta$ and $\Gamma$ come from?* from expanding $1/(e^x - 1)$ as a geometric series in $e^{-x}$ and integrating each term.
 - *where does $7/8$ come from?* from $1 - 2^{1-s}$ at $s = 4$, via the identity relating the Fermi and Bose denominators.
 - *why can I set $\mu = 0$?* photons have $\mu = 0$ exactly. for other species $\mu/T$ is of order the particle-antiparticle asymmetry over the photon number, about $10^{-9}$.
-- *do protons and neutrons count in $g_*$ at $1$ MeV?* no. $m_N \approx 940$ MeV $\gg T$, they are non-relativistic and their energy density is negligible next to radiation at that time.
-- *why does $g_*$ multiply $T^4$ with the photon temperature?* convention. the factors $(T_i/T)^4$ absorb the difference.
+- *do protons and neutrons count in $g_\ast$ at $1$ MeV?* no. $m_N \approx 940$ MeV $\gg T$, they are non-relativistic and their energy density is negligible next to radiation at that time.
+- *why does $g_\ast$ multiply $T^4$ with the photon temperature?* convention. the factors $(T_i/T)^4$ absorb the difference.
 
 ## board summary (60 seconds)
 
-$n$ and $\rho$ are moments of $f$. angular integral gives $g/(2\pi^2)\int p^2\ldots dp$. set $E = p$, $\mu = 0$, $x = p/T$. Bose integral is $\Gamma(s)\zeta(s)$ by geometric series, Fermi integral is $(1 - 2^{1-s})$ times that. $s = 3$ for $n$, $s = 4$ for $\rho$. so $\rho_b = (\pi^2/30)gT^4$, fermions get $7/8$, and on $n$ they get $3/4$. $P = \rho/3$. sum over species defines $g_*$.
+$n$ and $\rho$ are moments of $f$. angular integral gives $g/(2\pi^2)\int p^2\ldots dp$. set $E = p$, $\mu = 0$, $x = p/T$. Bose integral is $\Gamma(s)\zeta(s)$ by geometric series, Fermi integral is $(1 - 2^{1-s})$ times that. $s = 3$ for $n$, $s = 4$ for $\rho$. so $\rho_b = (\pi^2/30)gT^4$, fermions get $7/8$, and on $n$ they get $3/4$. $P = \rho/3$. sum over species defines $g_\ast$.
 
 ## see also
 

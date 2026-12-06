@@ -37,7 +37,7 @@ where $z_{\max}(L)$ solves $L = 4 \pi d_L(z_{\max})^2 \cdot S_{\text{lim}} \cdot
 - **bivariate $V_{\max}$**: when you have two flux limits (e.g. K-band and 24 μm) you intersect the two volumes.
 - **photo-z $V_{\max}$**: marginalize over $p(z)$ rather than using a point estimate, otherwise outliers (see [[Photo-z biases and catastrophic outliers]]) bias the LF.
 - **Sandage-Tammann-Yahil 1979 max-likelihood**: an alternative that does not bin in $L$ and is less sensitive to large-scale structure (which can bias 1/Vmax in pencil-beam surveys).
-- **STY likelihood for the Schechter parameters**: fit $\phi^*$, $L^*$, $\alpha$ directly without binning.
+- **STY likelihood for the Schechter parameters**: fit $\phi^\ast$, $L^\ast$, $\alpha$ directly without binning.
 
 ## what i remember
 

@@ -39,9 +39,9 @@ these supplement the [[Fundamentals_Astrophysics_Cosmology_MOC]]. the MOC is the
 
 ### thermal equilibrium
 10. [[Equilibrium distributions]] gives Bose-Einstein, Fermi-Dirac and Maxwell-Boltzmann.
-11. [[Relativistic number and energy density]] gives $n$, $\rho$ for $T \gg m$, and $g_*$.
-12. [[Entropy conservation cosmology]] gives $s = (\rho + P)/T$, $sa^3 = $ const and $T \propto g_{*s}^{-1/3}/a$.
-13. [[Temperature time relation]] gives $H \propto T^2$ and $t \approx 2.4\,g_*^{-1/2}\,(1\,\text{MeV}/T)^2$ s.
+11. [[Relativistic number and energy density]] gives $n$, $\rho$ for $T \gg m$, and $g_\ast$.
+12. [[Entropy conservation cosmology]] gives $s = (\rho + P)/T$, $sa^3 = $ const and $T \propto g_{\ast s}^{-1/3}/a$.
+13. [[Temperature time relation]] gives $H \propto T^2$ and $t \approx 2.4\,g_\ast^{-1/2}\,(1\,\text{MeV}/T)^2$ s.
 
 ### decoupling and the early universe
 14. [[Decoupling Gamma vs H]] says when a species freezes out.

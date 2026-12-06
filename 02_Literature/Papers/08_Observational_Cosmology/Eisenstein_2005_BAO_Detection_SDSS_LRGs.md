@@ -21,7 +21,7 @@ Eisenstein et al. report the first clear detection of the baryon acoustic oscill
 ## Key Equations & Theoretical Framework
 **Fundamental postulate**: prior to recombination, the tightly coupled baryon-photon fluid supports acoustic pressure waves sourced by primordial density perturbations; these waves propagate outward from each initial overdensity until the sound speed drops sharply at recombination (baryons decouple from radiation), freezing a characteristic comoving length scale — the sound horizon — into the late-time baryon (and, via gravitational coupling, dark matter) distribution.
 
-**Sound horizon at the drag epoch** (baryon decoupling), the comoving distance a pressure wave can travel by the time baryons kinematically decouple from photons ($z_d$, close to but not identical to the photon decoupling redshift $z_*$):
+**Sound horizon at the drag epoch** (baryon decoupling), the comoving distance a pressure wave can travel by the time baryons kinematically decouple from photons ($z_d$, close to but not identical to the photon decoupling redshift $z_\ast$):
 $$r_s(z_d) = \int_{z_d}^{\infty}\frac{c_s(z)}{H(z)}\,dz, \qquad c_s(z) = \frac{c}{\sqrt{3\left[1+R_b(z)\right]}}, \quad R_b(z) = \frac{3\rho_b}{4\rho_\gamma}$$
 where $c_s(z)$ is the baryon-photon fluid sound speed and $R_b(z)$ the baryon-to-photon momentum density ratio — for standard $\Omega_bh^2$, $r_s(z_d)\approx147$ Mpc (comoving), setting the predicted BAO peak location.
 
@@ -36,7 +36,7 @@ where $D_M(z)$ is the comoving angular-diameter distance — the ratio $D_V(z)/r
 ---
 
 ## Observational Data & Methodology
-- **Target / Sample**: 46,748 SDSS luminous red galaxies, $0.16<z<0.47$, selected as strongly clustered, highly biased tracers optimal for large-scale structure measurement.
+- **Target / Sample**: 46,748 SDSS luminous red galaxies, $0.16< z<0.47$, selected as strongly clustered, highly biased tracers optimal for large-scale structure measurement.
 - **Instrument Setup**: SDSS 2.5 m telescope, spectroscopic redshift survey.
 - **Reduction & Detrending Pipeline**: two-point correlation function estimation with random-catalog subtraction to control survey geometry/selection effects, compared against $\Lambda$CDM linear-theory correlation function templates with and without the acoustic peak.
 

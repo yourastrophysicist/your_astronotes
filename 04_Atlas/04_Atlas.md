@@ -36,10 +36,10 @@ Welcome to the central cartography of the astrophysics second brain. This direct
 
 | Course | Lecturers | Map of Content | Lecture Notes Directory |
 |---|---|---|---|
-| **Exoplanetary Astrophysics** | Prof. G. Piotto | **[[Exoplanetary_Astrophysics_MOC]]** | 02_Literature/Lectures/Exoplanetary_Astrophysics/ |
-| **Astro-Statistics and Cosmology** | Prof. M. Liguori | **[[Astro-Statistics_and_Cosmology_MOC]]** | 02_Literature/Lectures/Astrostatistics/ |
-| **Astrophysics Laboratory 2** | Prof. L. Malavolta & Prof. G. Piotto | **[[Astrophysics_Laboratory_2_MOC]]** | 02_Literature/Lectures/Astrophysics_Laboratory_2/ |
-| **Computational Astrophysics** | Prof. T. Zingales | **[[Computational_Astrophysics_MOC]]** | 02_Literature/Lectures/Computational_Astrophysics/ |
+| **Exoplanetary Astrophysics** | Prof. G. Piotto | **Exoplanetary Astrophysics** | 02_Literature/Lectures/Exoplanetary_Astrophysics/ |
+| **Astro-Statistics and Cosmology** | Prof. M. Liguori | **Astro-Statistics and Cosmology** | 02_Literature/Lectures/Astrostatistics/ |
+| **Astrophysics Laboratory 2** | Prof. L. Malavolta & Prof. G. Piotto | **Astrophysics Laboratory 2** | 02_Literature/Lectures/Astrophysics_Laboratory_2/ |
+| **Computational Astrophysics** | Prof. T. Zingales | **Computational Astrophysics** | 02_Literature/Lectures/Computational_Astrophysics/ |
 
 ---
 

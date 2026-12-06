@@ -48,7 +48,7 @@ with $\zeta(3) \approx 1.20206$.
 
 ---
 
-## the effective relativistic degrees of freedom $g_*$
+## the effective relativistic degrees of freedom $g_\ast$
 
 summing over all species in equilibrium:
 
@@ -60,15 +60,15 @@ $$g_*(T) = \sum_{\rm bosons} g_i \left(\frac{T_i}{T}\right)^4 + \frac{7}{8}\sum_
 (allowing different species to have different temperatures $T_i$ if they have decoupled.)
 
 example values:
-- **today** ($T = 2.725$ K): only photons + decoupled neutrinos; $g_*(\rm today) = 2 + 0.91 =$ small
+- **today** ($T = 2.725$ K): only photons + decoupled neutrinos; $g_\ast(\rm today) = 2 + 0.91 =$ small
 - **just before $e^\pm$ annihilation** ($T \sim 1$ MeV): photons (2) + electrons (4) + positrons (4) + 3 neutrinos × 2 helicities × 2 (ν+ν̄) = 2 + 7/8(4 + 4 + 6) = 10.75
-- **above the QCD phase transition** ($T \gtrsim 200$ MeV): all SM particles relativistic, $g_* \approx 106.75$
+- **above the QCD phase transition** ($T \gtrsim 200$ MeV): all SM particles relativistic, $g_\ast \approx 106.75$
 
-a sharp drop in $g_*$ happens at every mass threshold (electroweak, QCD, top, etc.).
+a sharp drop in $g_\ast$ happens at every mass threshold (electroweak, QCD, top, etc.).
 
 ---
 
-## entropy density and $g_{*s}$
+## entropy density and $g_{\ast s}$
 
 a separately useful quantity:
 $$s = \frac{\rho + p}{T} = \frac{2\pi^2}{45} g_{*s}(T) T^3$$
@@ -76,7 +76,7 @@ $$s = \frac{\rho + p}{T} = \frac{2\pi^2}{45} g_{*s}(T) T^3$$
 with
 $$g_{*s}(T) = \sum_{\rm bosons} g_i \left(\frac{T_i}{T}\right)^3 + \frac{7}{8}\sum_{\rm fermions} g_i \left(\frac{T_i}{T}\right)^3$$
 
-note the **$T^3$ vs $T^4$**: $g_{*s}$ uses cubes of the temperature ratio, $g_*$ uses fourths. they coincide when all species share the photon temperature, but differ after neutrino decoupling.
+note the **$T^3$ vs $T^4$**: $g_{\ast s}$ uses cubes of the temperature ratio, $g_\ast$ uses fourths. they coincide when all species share the photon temperature, but differ after neutrino decoupling.
 
 → see [[Conservation of entropy in a comoving volume]].
 

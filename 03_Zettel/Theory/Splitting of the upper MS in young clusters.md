@@ -6,7 +6,7 @@ in young ($\sim 50$-$300$ Myr) LMC clusters, deep HST photometry has revealed th
 
 ## the observation
 
-at $M_{\rm F814W} \sim -2$ to $+1$ (i.e., $M_* \sim 3$-$10\,M_\odot$ on the upper MS), the CMD shows two parallel sequences:
+at $M_{\rm F814W} \sim -2$ to $+1$ (i.e., $M_\ast \sim 3$-$10\,M_\odot$ on the upper MS), the CMD shows two parallel sequences:
 
 - **blue branch**: $\sim 30\%$ of upper-MS stars. colour $\sim 0.05$ mag bluer at fixed magnitude.
 - **red branch**: $\sim 70\%$ of upper-MS stars. redder + slightly brighter.

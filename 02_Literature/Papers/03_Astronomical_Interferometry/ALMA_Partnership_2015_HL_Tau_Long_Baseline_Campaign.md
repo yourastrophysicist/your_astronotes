@@ -30,9 +30,9 @@ $$\Delta x = \theta_{\mathrm{res}}\, d \approx 5\,\mathrm{AU}$$
 $$F_\nu(r) \approx \Sigma_{\mathrm{dust}}(r)\,\kappa_\nu\, B_\nu[T_{\mathrm{dust}}(r)]$$
 where $\kappa_\nu$ is the dust mass absorption coefficient at frequency $\nu$ and $B_\nu[T_{\mathrm{dust}}(r)]$ is the Planck function at the local dust temperature — dark gaps in the image therefore indicate either a genuine depletion of $\Sigma_{\mathrm{dust}}(r)$ or a localized drop in $\kappa_\nu$/$T_{\mathrm{dust}}$ (e.g. at an ice line where grain properties change abruptly).
 
-**Gap-opening mass estimate**, using the standard planet-disk torque balance (see [[Planetary Migration Type I and Type II]]) to translate an observed gap width $\Delta r$ into a minimum embedded planet mass $M_p$, via the disk scale height $h=H/r$ and the thermal-to-Hill-radius criterion:
+**Gap-opening mass estimate**, using the standard planet-disk torque balance (see [[Pebble accretion and planetary orbital migration|Planetary Migration Type I and Type II]]) to translate an observed gap width $\Delta r$ into a minimum embedded planet mass $M_p$, via the disk scale height $h=H/r$ and the thermal-to-Hill-radius criterion:
 $$\frac{\Delta r}{r} \sim \left(\frac{M_p}{3M_*}\right)^{1/3} \quad \text{(Hill-radius gap-clearing criterion, order-of-magnitude)}$$
-where $M_*$ is the stellar mass — applied to the observed ring/gap locations, this suggests candidate planet masses ranging from sub-Neptune to super-Jupiter scales at different disk radii, depending on the assumed disk viscosity and gap-opening criterion adopted in follow-up hydrodynamic modeling.
+where $M_\ast$ is the stellar mass — applied to the observed ring/gap locations, this suggests candidate planet masses ranging from sub-Neptune to super-Jupiter scales at different disk radii, depending on the assumed disk viscosity and gap-opening criterion adopted in follow-up hydrodynamic modeling.
 
 **Asymptotic checks**: for $\Delta r/r\to 0$ (no detectable gap), $M_p\to 0$ — consistent with a smooth disk with no embedded perturber; for very wide, deep gaps, the simple Hill-criterion scaling breaks down and full 2D/3D hydrodynamic simulations (with disk viscosity $\alpha$ as in [[Shakura_Sunyaev_1973_Thin_Accretion_Disk_Theory]]) are required to self-consistently relate gap depth/width to planet mass and disk turbulence.
 
@@ -53,6 +53,6 @@ where $M_*$ is the stellar mass — applied to the observed ring/gap locations, 
 ---
 
 ## Vault Cross-References
-- Core Theory: [[Protoplanetary disk evolution and core accretion paradigm]], [[Planetary Migration Type I and Type II]]
+- Core Theory: [[Protoplanetary disk evolution and core accretion paradigm]], [[Pebble accretion and planetary orbital migration|Planetary Migration Type I and Type II]]
 - Related: [[Aperture synthesis principle]], [[Van Cittert-Zernike Theorem]]
-- Map of Content: [[Astronomical_Interferometry_MOC]], [[Exoplanetary_Astrophysics_MOC]]
+- Map of Content: [[Astronomical_Interferometry_MOC]]

@@ -80,7 +80,7 @@ likely oral questions:
 - [[Gravitational lensing - intro]]
 - [[Lens equation and Einstein radius]]
 - [[Critical curves and caustics]]
-- [[Microlensing parallax, the Einstein crossing time and how the lens mass is obtained]]
+- Microlensing parallax, the Einstein crossing time and how the lens mass is obtained
 - [[Microlensing history from Einstein and Eddington to Paczynski 1986 and the dark matter surveys]]
 - [[Surface brightness dimming]]
 - [[Observational_Cosmology_MOC]]

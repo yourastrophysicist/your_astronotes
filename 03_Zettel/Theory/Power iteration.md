@@ -10,7 +10,7 @@ the simplest eigenvalue algorithm. given a square matrix $A$, find the dominant 
 
 start from a random vector $\mathbf{v}^{(0)}$. iterate:
 
-$$\mathbf{v}^{(k+1)} = \frac{A \mathbf{v}^{(k)}}{\\lvert A \mathbf{v}^{(k)}\\rvert}$$
+$$\mathbf{v}^{(k+1)} = \frac{A \mathbf{v}^{(k)}}{\lvert A \mathbf{v}^{(k)}\rvert}$$
 
 the normalization keeps the vector from blowing up or shrinking to zero. as $k \to \infty$, $\mathbf{v}^{(k)} \to \mathbf{v}_1$ (the dominant eigenvector). recover the eigenvalue:
 

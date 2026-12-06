@@ -14,18 +14,18 @@ plotted as $\mathcal{D}_\ell \equiv \ell(\ell+1)C_\ell/(2\pi)$ (in $\mu\text{K}^
 
 ## sound horizon and first acoustic peak
 
-before decoupling, photons and baryons form a tightly coupled fluid with sound speed $c_s(z) = c/\sqrt{3(1+R)}$, where $R = 3\bar\rho_b/(4\bar\rho_\gamma)$. The comoving **sound horizon at last scattering** ($z_* \approx 1090$) is
+before decoupling, photons and baryons form a tightly coupled fluid with sound speed $c_s(z) = c/\sqrt{3(1+R)}$, where $R = 3\bar\rho_b/(4\bar\rho_\gamma)$. The comoving **sound horizon at last scattering** ($z_\ast \approx 1090$) is
 $$r_s(z_*) = \int_{z_*}^\infty \frac{c_s(z)}{H(z)}\,dz \approx 144.4 \pm 0.3\,\text{Mpc}$$
-projected onto the sky today via the transverse comoving distance $d_M(z_*)$ (or proper size $r_s/(1+z_*)$ over $d_A(z_*)$):
+projected onto the sky today via the transverse comoving distance $d_M(z_\ast)$ (or proper size $r_s/(1+z_\ast)$ over $d_A(z_\ast)$):
 $$\theta_* = \frac{r_s(z_*)}{d_M(z_*)} \approx 0.01041\,\text{rad} \approx 0.60^\circ \quad (100\theta_* = 1.0409 \text{ in Planck 2018})$$
-the acoustic spacing is $\ell_A = \pi/\theta_* \approx 302$, and phase-shifting by the gravitational potential puts the **first peak** at $\ell_1 \approx 220$ (first maximum compression), the **second peak** at $\ell_2 \approx 540$ (first rarefaction), and the **third peak** at $\ell_3 \approx 800$ (second compression).
+the acoustic spacing is $\ell_A = \pi/\theta_\ast \approx 302$, and phase-shifting by the gravitational potential puts the **first peak** at $\ell_1 \approx 220$ (first maximum compression), the **second peak** at $\ell_2 \approx 540$ (first rarefaction), and the **third peak** at $\ell_3 \approx 800$ (second compression).
 
 ![obscos_deck_ch6b_s27.png](../../assets/images/obscos_deck_ch6b_s27.png)
-*Dependence of the first acoustic peak multipole $\ell_1$ on geometry and $d_A(z_*)$ across three cosmological models: (a) flat $\Lambda$CDM ($\Omega_m=0.3, \Omega_\Lambda=0.7 \implies \ell \approx 227$), (b) Einstein-de Sitter ($\Omega_m=1, \Omega_\Lambda=0 \implies \ell \approx 100$ in the slide's estimate), and (c) open ($\Omega_m=0.3, \Omega_\Lambda=0 \implies \ell \approx 500$). Note slide label slip: "Einstein-de Sitter" is printed beside row (c) instead of row (b) (Chapter 6-b slides, slide 27).*
+*Dependence of the first acoustic peak multipole $\ell_1$ on geometry and $d_A(z_\ast)$ across three cosmological models: (a) flat $\Lambda$CDM ($\Omega_m=0.3, \Omega_\Lambda=0.7 \implies \ell \approx 227$), (b) Einstein-de Sitter ($\Omega_m=1, \Omega_\Lambda=0 \implies \ell \approx 100$ in the slide's estimate), and (c) open ($\Omega_m=0.3, \Omega_\Lambda=0 \implies \ell \approx 500$). Note slide label slip: "Einstein-de Sitter" is printed beside row (c) instead of row (b) (Chapter 6-b slides, slide 27).*
 
 ## parameter sensitivities (Chapter 6-b, slides 26-28)
 
-- **spatial curvature $\Omega_k$ (first peak position $\ell_1 \approx 220$):** in a closed universe ($k > 0$) geodesics converge, making $\theta_*$ larger and shifting all peaks to *lower* $\ell$; in an open universe ($k < 0$) peaks shift to *higher* $\ell$. Planck constrains $|\Omega_k| < 0.005$.
+- **spatial curvature $\Omega_k$ (first peak position $\ell_1 \approx 220$):** in a closed universe ($k > 0$) geodesics converge, making $\theta_\ast$ larger and shifting all peaks to *lower* $\ell$; in an open universe ($k < 0$) peaks shift to *higher* $\ell$. Planck constrains $|\Omega_k| < 0.005$.
 - **baryon density $\Omega_b h^2$ (odd vs even peak ratio $\ell_1/\ell_2$):** baryons add inertia to the fluid without pressure, deepening potential compressions (odd peaks 1, 3) relative to rarefactions (even peak 2). Planck gives $\Omega_b h^2 = 0.02237 \pm 0.00015$, matching BBN.
 - **cold dark matter density $\Omega_c h^2$ (third peak height and radiation driving):** higher $\Omega_c h^2$ moves matter-radiation equality earlier, shortening potential decay in the radiation era and lowering the overall boost of the first peaks relative to the Sachs-Wolfe plateau while raising the third peak relative to the second.
 - **spectral tilt $n_s$ and amplitude $A_s$:** set the overall slope ($n_s = 0.9649 \pm 0.0042$) and height ($A_s e^{-2\tau}$).
@@ -45,7 +45,7 @@ the acoustic spacing is $\ell_A = \pi/\theta_* \approx 302$, and phase-shifting 
 
 ## likely oral questions
 
-- *how do the CMB peaks tell us the universe is flat?* the sound horizon $r_s(z_*)$ is a known physical ruler; its observed angle $\theta_* = r_s/d_M(z_*)$ fixes $\ell_1 \approx 220$. Open geometry shrinks $\theta_*$ (higher $\ell_1$), closed geometry enlarges it (lower $\ell_1$).
+- *how do the CMB peaks tell us the universe is flat?* the sound horizon $r_s(z_\ast)$ is a known physical ruler; its observed angle $\theta_\ast = r_s/d_M(z_\ast)$ fixes $\ell_1 \approx 220$. Open geometry shrinks $\theta_\ast$ (higher $\ell_1$), closed geometry enlarges it (lower $\ell_1$).
 - *how do baryons change the relative heights of peaks 1 and 2?* baryons add mass (inertia) without pressure, pulling the zero-point of the harmonic oscillator deeper into potential wells; this enhances odd compression peaks (1, 3) and suppresses even rarefaction peaks (2).
 
 ## where it goes wrong

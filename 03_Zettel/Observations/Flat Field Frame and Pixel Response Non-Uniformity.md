@@ -28,7 +28,7 @@ $$I_{\text{flat-corrected}}(x, y) = \frac{I_{\text{raw}}(x, y) - \text{MasterBia
 
 ## Related Notes
 - [[Full Well Capacity and Charge Saturation]]
-- [[Malavolta 02 - Flat Field Analysis and Sensitivity Mapping]]
+- Malavolta 02 - Flat Field Analysis and Sensitivity Mapping
 - [[Laboratory Exercise - Flat Field Processing and PRNU Mapping]]
 
 
@@ -38,6 +38,6 @@ $$I_{\text{flat-corrected}}(x, y) = \frac{I_{\text{raw}}(x, y) - \text{MasterBia
 - [[Laboratory Exercise - Flat Field Processing and PRNU Mapping]]
 - [[Science Frame Calibration and Variance Propagation]]
 - [[Full Well Capacity and Charge Saturation]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

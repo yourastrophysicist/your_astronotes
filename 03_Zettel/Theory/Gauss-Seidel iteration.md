@@ -24,7 +24,7 @@ $$x_i^{(k+1)} = \frac{1}{A_{ii}}\left(b_i - \sum_{j < i} A_{ij} x_j^{(k+1)} - \s
 
 note the *latest* $x_j$ are used: components below $i$ use the new value already computed in this sweep. that is what distinguishes Gauss-Seidel from Jacobi (which uses only old values).
 
-stop when $\\lvert \mathbf{x}^{(k+1)} - \mathbf{x}^{(k)}\\rvert < \epsilon$ for some tolerance.
+stop when $\lvert \mathbf{x}^{(k+1)} - \mathbf{x}^{(k)}\rvert < \epsilon$ for some tolerance.
 
 ## python implementation
 

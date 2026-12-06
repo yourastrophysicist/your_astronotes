@@ -33,7 +33,7 @@ A corner plot (Foreman-Mackey 2016) displays:
 ## Linked References
 
 - [[MCMC Convergence Diagnostics and Autocorrelation Analysis]]
-- [[Astrophysics_Laboratory_2_MOC]]
-- [[Computational_Astrophysics_MOC]]
+- Astrophysics Laboratory 2
+- Computational Astrophysics
 
 

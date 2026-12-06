@@ -38,7 +38,7 @@ $$P_{\rm BZ} \propto \Phi_H^2\,a^2 \quad (a\ll M)$$
 i.e. quadratically in spin at low spin.
 
 **Asymptotic checks**:
-- $a\to0$ (Schwarzschild limit): $\Omega_H\to0$, so $P_{\rm BZ}\to0$ identically — a non-spinning black hole has no rotational energy to extract via this channel, and any observed jet from such a system must derive its power from the accretion disk itself (see [[Blandford_Payne_1982_Jet_Launching_Disk_Wind]]) rather than from the hole.
+- $a\to0$ (Schwarzschild limit): $\Omega_H\to0$, so $P_{\rm BZ}\to0$ identically — a non-spinning black hole has no rotational energy to extract via this channel, and any observed jet from such a system must derive its power from the accretion disk itself (see Blandford Payne 1982 Jet Launching Disk Wind) rather than from the hole.
 - $a\to M$ (extremal Kerr): $\Omega_H\to1/2M$, its maximum possible value (see [[Kerr Metric Horizon and Ergosphere Geometry]]), so $P_{\rm BZ}$ is maximized for fixed $\Phi_H$ — jet power is theoretically maximized for maximally spinning black holes, motivating the observationally tested correlation between radio-loudness and inferred spin in some AGN samples.
 - $\Phi_H\to0$ (unmagnetized horizon): $P_{\rm BZ}\to0$ quadratically — the mechanism strictly requires an externally supplied, disk-anchored magnetic field; a black hole cannot generate its own field from nothing (no "black hole dynamo").
 
@@ -46,14 +46,14 @@ i.e. quadratically in spin at low spin.
 
 ## Observational Diagnostic & Astrophysical Relevance
 
-The Blandford-Znajek mechanism is now the leading explanation for the most powerful relativistic jets in AGN (blazars, radio galaxies, quasars including sources such as 4C 31.61) and some X-ray binaries. It is directly tested by resolved, polarimetric Event Horizon Telescope imaging of the jet-launching region of M87*, whose observed magnetic-field geometry and inferred magnetic flux saturation state (magnetically arrested disk) are broadly consistent with spin-powered, BZ-mechanism jet launching. GRMHD simulations (see [[Porth_2019_EHT_GRMHD_Code_Comparison]]) are the primary tool for quantitatively testing the $\kappa$ coefficient and MAD-state flux saturation predicted by this mechanism.
+The Blandford-Znajek mechanism is now the leading explanation for the most powerful relativistic jets in AGN (blazars, radio galaxies, quasars including sources such as 4C 31.61) and some X-ray binaries. It is directly tested by resolved, polarimetric Event Horizon Telescope imaging of the jet-launching region of M87*, whose observed magnetic-field geometry and inferred magnetic flux saturation state (magnetically arrested disk) are broadly consistent with spin-powered, BZ-mechanism jet launching. GRMHD simulations (see Porth 2019 EHT GRMHD Code Comparison) are the primary tool for quantitatively testing the $\kappa$ coefficient and MAD-state flux saturation predicted by this mechanism.
 
 ---
 
 ## Primary Research & Literature Provenance
 - **Seminal Classical Reference**: Blandford & Znajek (1977), *MNRAS* 179, 433 — the original derivation. Full synthesis: [[Blandford_Znajek_1977_Electromagnetic_Extraction_Kerr_BH]].
 - **Recent arXiv Benchmark**: Blandford, Meier & Readhead (2019), *arXiv:1812.06025* — modern synthesis connecting this mechanism to the full AGN jet population. Full synthesis: [[Blandford_Meier_Readhead_2019_Relativistic_AGN_Jets]].
-- **Simulation Validation**: Porth et al. (2019), *arXiv:1904.04923* — GRMHD code comparison validating the simulation tools used to test this mechanism's MAD-state predictions. Full synthesis: [[Porth_2019_EHT_GRMHD_Code_Comparison]].
+- **Simulation Validation**: Porth et al. (2019), *arXiv:1904.04923* — GRMHD code comparison validating the simulation tools used to test this mechanism's MAD-state predictions. Full synthesis: Porth 2019 EHT GRMHD Code Comparison.
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources

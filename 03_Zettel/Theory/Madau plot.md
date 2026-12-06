@@ -26,11 +26,11 @@ The total comoving UV luminosity density $\rho_{\rm UV}(z)$ (in units of $\mathr
 
 $$\rho_{\rm UV}(z) = \int_0^\infty L \, \Phi(L, z) \, dL = \phi^*(z) L^*(z) \int_0^\infty x^{\alpha(z)+1} e^{-x} \, dx$$
 
-where $x \equiv L / L^*(z)$. Evaluating via the Euler Gamma function.
+where $x \equiv L / L^\ast(z)$. Evaluating via the Euler Gamma function.
 
 $$\rho_{\rm UV}(z) = \phi^*(z) L^*(z) \, \Gamma(\alpha(z) + 2)$$
 
-Because faint-end slopes at high redshift approach $\alpha \approx -1.6$ to $-2.0$, convergence requires integration down to a physical faint-end limit $L_{\rm lim} \sim 0.03 L^*$ to avoid logarithmic divergence when $\alpha \le -2$.
+Because faint-end slopes at high redshift approach $\alpha \approx -1.6$ to $-2.0$, convergence requires integration down to a physical faint-end limit $L_{\rm lim} \sim 0.03 L^\ast$ to avoid logarithmic divergence when $\alpha \le -2$.
 
 ### Step 2 - Dust Attenuation and Infrared Complementarity
 Massive young stars form within dense, dusty giant molecular clouds. Dust grains absorb rest-frame ultraviolet photons and re-radiate the absorbed energy as thermal infrared dust continuum ($8 - 1000\,\mu\mathrm{m}$).
@@ -59,7 +59,7 @@ $$\mathcal{K}_{\rm UV} = 1.15 \times 10^{-28} \, \frac{M_\odot \, \mathrm{yr}^{-
 
 ## 3. Unbroken Mathematical Derivation - Cosmic Stellar Mass Density Growth
 
-The total comoving stellar mass density accumulated in galaxies by redshift $z$, denoted $\rho_*(z)$, is the cumulative time integral of the past star formation rate density, corrected for mass returned to the interstellar medium.
+The total comoving stellar mass density accumulated in galaxies by redshift $z$, denoted $\rho_\ast(z)$, is the cumulative time integral of the past star formation rate density, corrected for mass returned to the interstellar medium.
 
 $$\boxed{\rho_*(z) = (1 - R) \int_z^\infty \rho_{\rm SFR}(z') \, \left| \frac{dt}{dz'} \right| \, dz' = (1 - R) \int_z^\infty \frac{\rho_{\rm SFR}(z')}{(1+z') H(z')} \, dz'}$$
 

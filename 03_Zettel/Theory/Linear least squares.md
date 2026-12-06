@@ -12,7 +12,7 @@ closed-form solution via linear algebra. the workhorse fitting algorithm.
 
 ## the math
 
-let $A$ be the **design matrix** with $A_{ik} = \phi_k(x_i)$ ($N \times M$ where $M$ is the number of parameters). let $\mathbf{y}$ be the data vector. then $\chi^2 = \\lvert \mathbf{y} - A\boldsymbol\theta\\rvert^2$. setting $\partial \chi^2/\partial\theta_k = 0$ gives the **normal equations**:
+let $A$ be the **design matrix** with $A_{ik} = \phi_k(x_i)$ ($N \times M$ where $M$ is the number of parameters). let $\mathbf{y}$ be the data vector. then $\chi^2 = \lvert \mathbf{y} - A\boldsymbol\theta\rvert^2$. setting $\partial \chi^2/\partial\theta_k = 0$ gives the **normal equations**:
 
 $$A^T A \boldsymbol\theta = A^T \mathbf{y}$$
 

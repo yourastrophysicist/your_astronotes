@@ -42,7 +42,7 @@ each $X_k$ is complex: $X_k = \lvert X_k\rvert e^{i\phi_k}$. interpretation:
 - $\lvert X_k\rvert$: amplitude of the $k$-th frequency
 - $\arg X_k$: phase of the $k$-th frequency (where the cosine starts)
 
-for a real signal, $X_k = X_{N-k}^*$, so amplitudes are mirror-symmetric around $k = N/2$ and phases are antisymmetric. this is why we usually only plot the positive-frequency half.
+for a real signal, $X_k = X_{N-k}^\ast$, so amplitudes are mirror-symmetric around $k = N/2$ and phases are antisymmetric. this is why we usually only plot the positive-frequency half.
 
 ## the amplitude of a pure sinusoid
 

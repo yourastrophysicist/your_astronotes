@@ -147,8 +147,8 @@ $$M_{\rm tot} = (3.5 - 5.0) \times 10^{12} M_\odot$$
 
 ### The Unavoidable Dark Matter Conclusion
 Compare this dynamical mass to the total baryonic inventory
-- Stellar mass of Andromeda - $M_{*, \rm M31} \approx 1.0 \times 10^{11} M_\odot$
-- Stellar mass of Milky Way - $M_{*, \rm MW} \approx 6.0 \times 10^{10} M_\odot$
+- Stellar mass of Andromeda - $M_{\ast, \rm M31} \approx 1.0 \times 10^{11} M_\odot$
+- Stellar mass of Milky Way - $M_{\ast, \rm MW} \approx 6.0 \times 10^{10} M_\odot$
 - Cold gas mass ($H\text{ I} + H_2$) - $M_{\rm gas} \approx 1.5 \times 10^{10} M_\odot$
 - Total luminous baryonic mass - $M_{\rm bar} \approx 1.75 \times 10^{11} M_\odot$
 

@@ -2,7 +2,7 @@
 layout: "default"
 title: "Spectral energy distributions"
 ---
-in distant galaxies, telescopes cannot resolve individual stars: we only observe the integrated, composite light of billions of stars blended together. **Stellar Population Synthesis (SPS)** is the powerful theoretical and computational framework that allows astronomers to reconstruct the physical properties of distant galaxies—their **stellar mass $M_*$**, **star formation rate (SFR)**, **mean age**, **metallicity $Z$**, and **dust extinction $A_V$**—by modeling their **Spectral Energy Distributions (SEDs)**.
+in distant galaxies, telescopes cannot resolve individual stars: we only observe the integrated, composite light of billions of stars blended together. **Stellar Population Synthesis (SPS)** is the powerful theoretical and computational framework that allows astronomers to reconstruct the physical properties of distant galaxies—their **stellar mass $M_\ast$**, **star formation rate (SFR)**, **mean age**, **metallicity $Z$**, and **dust extinction $A_V$**—by modeling their **Spectral Energy Distributions (SEDs)**.
 
 ![galaxies-47.png](../../assets/images/galaxies-47.png)
 
@@ -107,7 +107,7 @@ synthetic models project the synthetic SED through the filter response functions
 $$F_i^{\text{model}} = \frac{\int L_\lambda^{\text{gal}} \, S_i(\lambda) \, d\lambda}{4\pi d_L^2 \int S_i(\lambda) \, d\lambda}$$
 
 using $\chi^2$ minimization or Markov Chain Monte Carlo (MCMC) Bayesian inference (codes like **FAST**, **CIGALE**, **Prospector**), the observed photometry is inverted to uniquely determine:
-- **Stellar Mass $M_*$**: accuracy $\sim 0.1-0.2$ dex.
+- **Stellar Mass $M_\ast$**: accuracy $\sim 0.1-0.2$ dex.
 - **Star Formation Rate (SFR)**.
 - **Dust Extinction $A_V$**.
 - **Mean Stellar Age** and **Metallicity $Z$**.

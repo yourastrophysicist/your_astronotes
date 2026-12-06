@@ -39,7 +39,7 @@ with $W$ a window normalised to unit integral, usually a top hat of radius $R$. 
 
 ### step 2 - the variance
 
-with $\langle\delta(\vec k)\delta^*(\vec k')\rangle = (2\pi)^3\delta_D(\vec k - \vec k')P(k)$,
+with $\langle\delta(\vec k)\delta^\ast(\vec k')\rangle = (2\pi)^3\delta_D(\vec k - \vec k')P(k)$,
 
 $$\sigma^2(M) \equiv \langle\delta_M^2\rangle = \int\frac{d^3k}{(2\pi)^3}\,P(k)\,\tilde W^2(kR) = \int_0^\infty\frac{dk}{k}\;\frac{k^3P(k)}{2\pi^2}\;\tilde W^2(kR)$$
 
@@ -104,19 +104,19 @@ all dependence on cosmology, redshift and power spectrum enters through $\nu(M, 
 
 ## shape of the mass function
 
-for a power-law spectrum, $\sigma = \delta_c\,(M/M_*)^{-\alpha}$ with $\alpha = (n + 3)/6$, so $\nu = (M/M_*)^\alpha$ and
+for a power-law spectrum, $\sigma = \delta_c\,(M/M_\ast)^{-\alpha}$ with $\alpha = (n + 3)/6$, so $\nu = (M/M_\ast)^\alpha$ and
 
 $$\frac{dn}{dM} = \sqrt{\frac{2}{\pi}}\;\alpha\;\frac{\bar\rho}{M_*^2}\left(\frac{M}{M_*}\right)^{\alpha - 2}\exp\left[-\frac12\left(\frac{M}{M_*}\right)^{2\alpha}\right]$$
 
-- $M \ll M_*$. a power law, $dn/dM \propto M^{\alpha - 2}$. on galaxy scales $n \approx -2$, $\alpha \approx 1/6$ and the slope is close to $-1.8$. small halos are far more numerous.
-- $M \gg M_*$. an exponential cutoff. these halos are rare peaks of the Gaussian field, $\nu \gg 1$.
-- the characteristic mass $M_*$ is defined by $\sigma(M_*) = \delta_c$, that is $\nu = 1$. today $M_* \sim 10^{13}\,M_\odot$.
+- $M \ll M_\ast$. a power law, $dn/dM \propto M^{\alpha - 2}$. on galaxy scales $n \approx -2$, $\alpha \approx 1/6$ and the slope is close to $-1.8$. small halos are far more numerous.
+- $M \gg M_\ast$. an exponential cutoff. these halos are rare peaks of the Gaussian field, $\nu \gg 1$.
+- the characteristic mass $M_\ast$ is defined by $\sigma(M_\ast) = \delta_c$, that is $\nu = 1$. today $M_\ast \sim 10^{13}\,M_\odot$.
 
 this is the same functional form as the Schechter luminosity function of galaxies, a power law with an exponential cutoff.
 
 ## evolution with redshift
 
-$\sigma(M, z) = \sigma(M, 0)D(z)$ decreases toward the past, so $\nu$ at fixed $M$ increases and $M_*(z)$ decreases. massive halos are exponentially rarer at high redshift. structure forms hierarchically, small objects first, larger ones by merging. because of the exponential, the abundance of massive clusters as a function of redshift is a sensitive probe of $\sigma_8$ and $\Omega_m$.
+$\sigma(M, z) = \sigma(M, 0)D(z)$ decreases toward the past, so $\nu$ at fixed $M$ increases and $M_\ast(z)$ decreases. massive halos are exponentially rarer at high redshift. structure forms hierarchically, small objects first, larger ones by merging. because of the exponential, the abundance of massive clusters as a function of redshift is a sensitive probe of $\sigma_8$ and $\Omega_m$.
 
 ## checks
 
@@ -126,7 +126,7 @@ $\sigma(M, z) = \sigma(M, 0)D(z)$ decreases toward the past, so $\nu$ at fixed $
 
 ## where it works and where it fails
 
-it gives the right shape and the right order of magnitude, with no free parameter, from the linear power spectrum alone. compared with N-body simulations it predicts too many halos below $M_*$ and too few of the rarest massive ones, by factors up to a few.
+it gives the right shape and the right order of magnitude, with no free parameter, from the linear power spectrum alone. compared with N-body simulations it predicts too many halos below $M_\ast$ and too few of the rarest massive ones, by factors up to a few.
 
 the main reason is that real collapse is ellipsoidal, not spherical. the Sheth-Tormen form,
 
@@ -145,7 +145,7 @@ corrects this and reduces to Press-Schechter for $a = 1$, $p = 0$, $A = 1/2$. pr
 
 ## board summary (60 seconds)
 
-Gaussian linear field, smooth on mass $M$, variance $\sigma^2(M) = \int\frac{dk}{k}\frac{k^3P}{2\pi^2}\tilde W^2(kR)$. probability above threshold $\frac12\text{erfc}(\nu/\sqrt2)$, $\nu = \delta_c/\sigma$. times $2$ for cloud-in-cloud, $F(>M) = \text{erfc}(\nu/\sqrt2)$. $dn/dM = (\bar\rho/M)|dF/dM|$, with $dF/d\nu = -\sqrt{2/\pi}\,e^{-\nu^2/2}$ and $d\nu/dM = -(\nu/M)\,d\ln\sigma/d\ln M$. result $dn/dM = \sqrt{2/\pi}\,(\bar\rho/M^2)\,\nu\,|d\ln\sigma/d\ln M|\,e^{-\nu^2/2}$. power law at low mass, exponential cutoff above $M_*$ where $\sigma = \delta_c$.
+Gaussian linear field, smooth on mass $M$, variance $\sigma^2(M) = \int\frac{dk}{k}\frac{k^3P}{2\pi^2}\tilde W^2(kR)$. probability above threshold $\frac12\text{erfc}(\nu/\sqrt2)$, $\nu = \delta_c/\sigma$. times $2$ for cloud-in-cloud, $F(>M) = \text{erfc}(\nu/\sqrt2)$. $dn/dM = (\bar\rho/M)|dF/dM|$, with $dF/d\nu = -\sqrt{2/\pi}\,e^{-\nu^2/2}$ and $d\nu/dM = -(\nu/M)\,d\ln\sigma/d\ln M$. result $dn/dM = \sqrt{2/\pi}\,(\bar\rho/M^2)\,\nu\,|d\ln\sigma/d\ln M|\,e^{-\nu^2/2}$. power law at low mass, exponential cutoff above $M_\ast$ where $\sigma = \delta_c$.
 
 ## see also
 

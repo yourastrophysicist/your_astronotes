@@ -139,7 +139,7 @@ In early-type lens galaxies from the SLACS survey (Bolton et al. 2008, Treu et a
 1. The Einstein radius $\theta_{\rm Einst}$ directly yields the total projected 2D mass inside the cylinder of radius $R_{\rm Einst} \sim 1 - 2 R_e$.
    $$M_{\rm Einst} = \frac{c^2 \theta_{\rm Einst}^2}{4 G} \frac{D_S D_L}{D_{LS}}$$
 2. Combining strong lensing with stellar kinematics breaks the IMF-dark matter degeneracy.
-3. Results confirm that the dark matter fraction inside the effective radius is $f_{\rm DM}(<R_e) \approx 20\% - 40\%$, rising monotonically to exceed $80\%$ at $5 R_e$.
+3. Results confirm that the dark matter fraction inside the effective radius is $f_{\rm DM}(< R_e) \approx 20\% - 40\%$, rising monotonically to exceed $80\%$ at $5 R_e$.
 
 ---
 
@@ -152,7 +152,7 @@ When sketching dark matter in elliptical galaxies on the blackboard.
 *Spherical Jeans models computed here. Left, enclosed mass of a Hernquist stellar body (2×10¹¹ M☉, R_e = 5 kpc) alone and with an NFW halo (M₂₀₀ = 2×10¹³ M☉, c = 7). Right, projected dispersion: the halo keeps σ_los nearly flat, while a falling profile appears without dark matter, and falls further if the orbits are radial (β = 0.5). This is the mass-anisotropy degeneracy.*
 
 ### Key Blackboard Features
-- **Top Panel (Enclosed Mass)** - Show stellar mass $M_*(r)$ rising from zero and flattening at $r \ge 2 R_e$. Show total mass $M_{\rm tot}(r)$ continuing to rise linearly with slope $d\ln M/d\ln r \approx 1$, proving the presence of an extended dark matter halo.
+- **Top Panel (Enclosed Mass)** - Show stellar mass $M_\ast(r)$ rising from zero and flattening at $r \ge 2 R_e$. Show total mass $M_{\rm tot}(r)$ continuing to rise linearly with slope $d\ln M/d\ln r \approx 1$, proving the presence of an extended dark matter halo.
 - **Bottom Panel (Velocity Dispersion and Anisotropy)** - Draw the isotropic case ($\beta = 0$) where $\sigma_{\rm LOS}$ remains flat. Draw the radially biased case ($\beta > 0$) showing the apparent decline that tripped up Romanowsky et al.
 - **Write the X-ray Equation** - Write $M(r) = -\frac{k_B T r}{G \mu m_p} [ \frac{d\ln\rho_g}{d\ln r} + \frac{d\ln T}{d\ln r} ]$ prominently on the board.
 

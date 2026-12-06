@@ -119,6 +119,6 @@ see [[Cosmic eras]].
 - [[Matter radiation equality]]
 - [[Radial comoving distance]]
 - [[Spatial curvature parameter k]]
-- [[Cosmology_of_the_Early_Universe_MOC]]
+- Cosmology of the Early Universe
 - [[General_Relativity_MOC]]
 

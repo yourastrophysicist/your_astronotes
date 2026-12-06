@@ -20,7 +20,7 @@ where $R = \lambda/\Delta\lambda$ is the spectral resolution. high-resolution ec
 
 **cross-correlation.** the standard technique (Tonry & Davis 1979). compute
 $$C(v) = \int F_*(\lambda)\,T(\lambda(1+v/c))\,d\lambda,$$
-where $T$ is a template (a synthetic spectrum or a high-S/N reference star) and $F_*$ is the observation. the peak position of $C(v)$ is the RV. uncertainties come from the width and noise of the peak.
+where $T$ is a template (a synthetic spectrum or a high-S/N reference star) and $F_\ast$ is the observation. the peak position of $C(v)$ is the RV. uncertainties come from the width and noise of the peak.
 
 **least-squares deconvolution / matched filter.** uses many lines simultaneously, equivalent to a weighted cross-correlation in line space.
 

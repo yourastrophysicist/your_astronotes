@@ -93,7 +93,7 @@ The parameter $\lambda$ is an adjustable penalty factor.
 In integral field spectroscopy (IFS, e.g. SAURON, ATLAS3D, CALIFA, MUSE, SAMI), the surface brightness of a galaxy drops precipitously with increasing radius. In the outer regions, individual spaxels have inadequate signal-to-noise ratios ($S/N < 5$). To extract reliable stellar kinematics, the 2D spaxels are spatially co-added using Voronoi 2D adaptive binning (Cappellari and Copin 2003) to achieve a uniform target $S/N$ (typically $S/N \approx 40$ per bin across the entire field of view).
 
 ### Instrumental Resolution Correction
-The observed spectral line width $\sigma_{\mathrm{obs}}$ is a quadratic convolution of the intrinsic stellar velocity dispersion $\sigma_*$ and the spectrograph Line Spread Function (LSF) $\sigma_{\mathrm{inst}}$ -
+The observed spectral line width $\sigma_{\mathrm{obs}}$ is a quadratic convolution of the intrinsic stellar velocity dispersion $\sigma_\ast$ and the spectrograph Line Spread Function (LSF) $\sigma_{\mathrm{inst}}$ -
 $$\sigma_{\mathrm{obs}}^2 \approx \sigma_*^2 + \sigma_{\mathrm{inst}}^2$$
 In pPXF, this correction is performed rigorously by convolving the high-resolution template spectra with the difference kernel $\Delta \sigma_{\mathrm{LSF}} = \sqrt{\sigma_{\mathrm{inst}}^2 - \sigma_{\mathrm{temp}}^2}$ before fitting.
 

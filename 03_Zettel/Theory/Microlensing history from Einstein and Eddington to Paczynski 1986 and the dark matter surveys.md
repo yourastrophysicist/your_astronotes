@@ -84,4 +84,4 @@ sources for this section: course notes Section 2, pp. 2.39-2.45, eqs. [2.55]-[2.
 
 - **Prof source**: lecture_EP_26_10_2026.pdf, slide 15
 - [[Gravitational microlensing of planetary systems]]
-- [[Free-floating planets found by microlensing]]
+- Free-floating planets found by microlensing

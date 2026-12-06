@@ -55,7 +55,7 @@ $$\boxed{\,\Omega_\nu h^2 < 0.0012\,(95\%\,\text{CL})\,}$$
 
 (Planck 2018 + lensing + BAO.)
 
-three light neutrino species are assumed (the standard model count). additional sterile neutrino species would change $g_*$ during BBN and the CMB era, providing complementary constraints, see [[BBN_predictions]].
+three light neutrino species are assumed (the standard model count). additional sterile neutrino species would change $g_\ast$ during BBN and the CMB era, providing complementary constraints, see [[BBN_predictions]].
 
 ---
 
@@ -64,7 +64,7 @@ three light neutrino species are assumed (the standard model count). additional 
 even though their contribution to $\Omega$ is small, neutrinos:
 - imprint a specific fingerprint on the **CMB damping tail** (high-$\ell$ region of the power spectrum)
 - suppress power on scales smaller than their **free-streaming length**, leaving a measurable feature in the matter power spectrum
-- contribute to $g_*$ during BBN, thereby influencing the n/p freeze-out and primordial $^4$He abundance (see [[BBN_predictions]])
+- contribute to $g_\ast$ during BBN, thereby influencing the n/p freeze-out and primordial $^4$He abundance (see [[BBN_predictions]])
 - if any single neutrino is heavier than $\sim 0.1$ eV, it is non-relativistic today and contributes to $\Omega_m$
 
 upcoming experiments (CMB-S4, Euclid, DESI, LiteBIRD) aim to push the bound on $\sum m_\nu$ down to $\sim 0.02$ eV, which would actually *measure* the neutrino mass scale (since the inverted hierarchy demands $\sum m_\nu \gtrsim 0.1$ eV). this is one of the most exciting cosmological measurements coming in the next decade.

@@ -27,8 +27,8 @@ residual optical aberrations on the telescope mirrors create coherent interferen
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[08_Direct_Imaging_Instrumentation_and_Astrometric_Synergies]]
+- Exoplanetary Astrophysics
+- 08 Direct Imaging Instrumentation and Astrometric Synergies
 - [[High-contrast direct imaging and extreme adaptive optics]]
 - [[Astrometric exoplanet detection and Gaia astrometry]]
 
@@ -37,6 +37,6 @@ residual optical aberrations on the telescope mirrors create coherent interferen
 ## Linked References
 
 - [[High-contrast direct imaging and extreme adaptive optics]]
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

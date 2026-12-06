@@ -11,9 +11,9 @@ up: [[Pablo_02_Statistical_properties_of_galaxies]]
 overplot, in the same axes:
 
 - the **halo mass function (HMF)** $n(M_h)\, dM_h$, predicted from Press-Schechter or measured in N-body simulations
-- the **galaxy stellar mass function (SMF)** $\phi(M_*)\, dM_*$ (see [[Stellar mass function]])
+- the **galaxy stellar mass function (SMF)** $\phi(M_\ast)\, dM_\ast$ (see [[Stellar mass function]])
 
-to make them comparable, multiply each halo mass by the cosmic baryon fraction $f_b = \Omega_b/\Omega_m \approx 0.16$ to get a "maximum possible stellar mass": $M_{*,\max} = f_b\, M_h$.
+to make them comparable, multiply each halo mass by the cosmic baryon fraction $f_b = \Omega_b/\Omega_m \approx 0.16$ to get a "maximum possible stellar mass": $M_{\ast,\max} = f_b\, M_h$.
 
 even after that correction, the two curves do *not* match. the HMF predicts way more low-mass and way more high-mass systems than the SMF actually contains. the **factor-of-six gap**: at the SMF peak, the actual stellar mass is only $\sim 1/6$ of $f_b\, M_h$.
 
@@ -22,14 +22,14 @@ even after that correction, the two curves do *not* match. the HMF predicts way 
 | feature | HMF | SMF | reason |
 |---|---|---|---|
 | faint-end slope | $\alpha \approx -1.9$ | $\alpha \approx -1.2$ | low-mass halos can not retain gas (SN feedback) |
-| knee position | $M_h^* \sim 10^{14}\,M_\odot$ | $M_*^* \sim 6 \times 10^{10}\,M_\odot$ | high-mass halos can not cool (AGN feedback, virial shock) |
+| knee position | $M_h^\ast \sim 10^{14}\,M_\odot$ | $M_\ast^\ast \sim 6 \times 10^{10}\,M_\odot$ | high-mass halos can not cool (AGN feedback, virial shock) |
 | total integrated $M$ | huge | smaller by $\sim 6\times$ at peak | overall inefficiency of star formation |
 
 so the "shape mismatch" is itself a clue: galaxy formation is inefficient *everywhere*, but it is *least* inefficient at one specific halo mass.
 
 ## the meeting point
 
-the two curves are *closest* at $M_h \sim 10^{12}\,M_\odot$, which corresponds to $M_* \sim 5 \times 10^{10}\,M_\odot$. this is roughly the milky way's halo mass. it is also the [[Stellar-to-halo mass ratio]] peak.
+the two curves are *closest* at $M_h \sim 10^{12}\,M_\odot$, which corresponds to $M_\ast \sim 5 \times 10^{10}\,M_\odot$. this is roughly the milky way's halo mass. it is also the [[Stellar-to-halo mass ratio]] peak.
 
 ## what this implies
 

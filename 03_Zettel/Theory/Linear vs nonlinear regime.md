@@ -14,7 +14,7 @@ the **nonlinear scale** $k_{\rm nl}(z)$ is defined where $\Delta^2(k_{\rm nl}, z
 
 ## comparison of regimes
 
-| property | linear regime ($|\delta| \ll 1$) | nonlinear regime ($\delta \gtrsim 1$) |
+| property | linear regime ($\lvert \delta \rvert \ll 1$) | nonlinear regime ($\delta \gtrsim 1$) |
 |---|---|---|
 | Fourier modes | evolve independently ($\Delta_k \propto D(z)$) | strong mode-mode coupling; $P(k)$ boosted above linear |
 | symmetry | overdensities and underdensities symmetric | asymmetric: halos reach $\delta \sim 10^2-10^6$, voids bounded by $\delta \ge -1$ |

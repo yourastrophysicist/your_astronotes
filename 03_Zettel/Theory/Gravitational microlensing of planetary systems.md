@@ -31,8 +31,8 @@ the determinant of the Jacobian $\det J = 0$ defines closed curves in the source
 
 ## see also
 
-- [[Exoplanetary_Astrophysics_MOC]]
-- [[05_Gravitational_Microlensing_Principles_and_Light_Curves]]
+- Exoplanetary Astrophysics
+- 05 Gravitational Microlensing Principles and Light Curves
 - [[Exoplanet demographic distributions and survey completeness]]
 - [[General_Relativity_MOC]]
 
@@ -40,6 +40,6 @@ the determinant of the Jacobian $\det J = 0$ defines closed curves in the source
 
 ## Linked References
 
-- [[Exoplanetary_Astrophysics_MOC]]
+- Exoplanetary Astrophysics
 
 

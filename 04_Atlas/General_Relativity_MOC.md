@@ -216,7 +216,7 @@ a fifth prediction: there is an **event horizon** at $r = 2GM$, a one-way membra
 - [[Light deflection]] the $1.75''$
 - [[Eddington-Finkelstein and Kruskal]] coordinates that pass through the horizon smoothly
 
-beyond this course's syllabus (not examined here, but the natural rotating generalization, used heavily in [[Lab_High-Energy_MOC]]): [[Kerr Metric Horizon and Ergosphere Geometry]] and [[Innermost Stable Circular Orbit ISCO]] generalize the $r=6GM$ Schwarzschild ISCO above to a spin-dependent $r_{\rm ISCO}(a_*)$ ranging from $M$ to $9M$.
+beyond this course's syllabus (not examined here, but the natural rotating generalization, used heavily in [[Lab_High-Energy_MOC]]): [[Kerr Metric Horizon and Ergosphere Geometry]] and [[Innermost Stable Circular Orbit ISCO]] generalize the $r=6GM$ Schwarzschild ISCO above to a spin-dependent $r_{\rm ISCO}(a_\ast)$ ranging from $M$ to $9M$.
 
 questions in this block: Q11 - selected Schwarzschild Christoffels, Q12 - circular orbits and orbital frequency, Q13 - radial infall and proper time, Q14 - photon trajectory and impact parameter.
 
@@ -397,39 +397,39 @@ Every single oral question solution card, Cambridge lecture diagram, and blackbo
 
 | Image Asset | Diagnostic Category & Physics | Primary Zettel Note |
 |---|---|---|
-| `![baumann_fig01_p1.png](../assets/images/baumann_fig01_p1.png)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Geodesic deviation and tidal forces]] |
-| `![baumann_fig02_p44.png](../assets/images/baumann_fig02_p44.png)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Parallel transport and holonomy]] |
-| `![baumann_fig03_p44.png](../assets/images/baumann_fig03_p44.png)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Counting Riemann components]] |
-| `![baumann_fig04_p47.png](../assets/images/baumann_fig04_p47.png)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Gravitational redshift and time dilation]] |
-| `![baumann_fig05_p74.png](../assets/images/baumann_fig05_p74.png)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Schwarzschild metric]] |
-| `![baumann_fig06_p110.jpeg](../assets/images/baumann_fig06_p110.jpeg)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Circular orbits in Schwarzschild]] |
-| `![baumann_fig07_p112.png](../assets/images/baumann_fig07_p112.png)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Light deflection in Schwarzschild]] |
-| `![baumann_fig08_p140.jpeg](../assets/images/baumann_fig08_p140.jpeg)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Gravitational waves in General Relativity]] |
-| `![baumann_fig09_p151.png](../assets/images/baumann_fig09_p151.png)` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Cosmological perturbation theory in General Relativity]] |
-| `![gr_q01_solution.png](../assets/images/gr_q01_solution.png)` | Question 1 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Coordinate transformations and tensors]] |
-| `![gr_q02_solution.png](../assets/images/gr_q02_solution.png)` | Question 2 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Geodesic equation]] |
-| `![gr_q03_solution.png](../assets/images/gr_q03_solution.png)` | Question 3 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Killing vectors and symmetries]] |
-| `![gr_q04_solution.png](../assets/images/gr_q04_solution.png)` | Question 4 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Christoffel symbols]] |
-| `![gr_q05_solution.png](../assets/images/gr_q05_solution.png)` | Question 5 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Equivalence principle]] |
-| `![gr_q06_solution.png](../assets/images/gr_q06_solution.png)` | Question 6 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Counting Riemann components]] |
-| `![gr_q07_solution.png](../assets/images/gr_q07_solution.png)` | Question 7 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Parallel transport and holonomy]] |
-| `![gr_q08_solution.png](../assets/images/gr_q08_solution.png)` | Question 8 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Bianchi identities]] |
-| `![gr_q09_solution.png](../assets/images/gr_q09_solution.png)` | Question 9 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Light deflection in Schwarzschild]] |
-| `![gr_q10_solution.png](../assets/images/gr_q10_solution.png)` | Question 10 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Schwarzschild metric]] |
-| `![gr_q11_solution.png](../assets/images/gr_q11_solution.png)` | Question 11 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Circular orbits in Schwarzschild]] |
-| `![gr_q12_solution.png](../assets/images/gr_q12_solution.png)` | Question 12 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Eddington-Finkelstein and Kruskal]] |
-| `![gr_q13_solution.png](../assets/images/gr_q13_solution.png)` | Question 13 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Light deflection in Schwarzschild]] |
-| `![gr_q14_solution.png](../assets/images/gr_q14_solution.png)` | Question 14 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Perihelion precession of Mercury]] |
-| `![gr_q15_solution.png](../assets/images/gr_q15_solution.png)` | Question 15 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Linearized gravity and gravitational waves]] |
-| `![gr_q16_solution.png](../assets/images/gr_q16_solution.png)` | Question 16 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Gravitational waves in General Relativity]] |
-| `![gr_q17_solution.png](../assets/images/gr_q17_solution.png)` | Question 17 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Gravitational waves in General Relativity]] |
-| `![gr_q18_solution.png](../assets/images/gr_q18_solution.png)` | Question 18 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Friedmann equations]] |
-| `![gr_q19_solution.png](../assets/images/gr_q19_solution.png)` | Question 19 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Equation of state and density scaling]] |
-| `![gr_q20_solution.png](../assets/images/gr_q20_solution.png)` | Question 20 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Cosmological constant]] |
-| `![lez04_equivalence_principle.png](../assets/images/lez04_equivalence_principle.png)` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Equivalence principle]] |
-| `![lez05_four_velocity_acceleration.png](../assets/images/lez05_four_velocity_acceleration.png)` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Four-velocity and four-momentum]] |
-| `![lez07_energy_momentum_tensor.png](../assets/images/lez07_energy_momentum_tensor.png)` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Continuity equation]] |
-| `![lez10_curvilinear_coordinates.png](../assets/images/lez10_curvilinear_coordinates.png)` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Coordinate transformations and tensors]] |
+| `baumann_fig01_p1.png` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Geodesic deviation and tidal forces]] |
+| `baumann_fig02_p44.png` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Parallel transport and holonomy]] |
+| `baumann_fig03_p44.png` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Counting Riemann components]] |
+| `baumann_fig04_p47.png` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Gravitational redshift and time dilation]] |
+| `baumann_fig05_p74.png` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Schwarzschild metric]] |
+| `baumann_fig06_p110.jpeg` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Circular orbits in Schwarzschild]] |
+| `baumann_fig07_p112.png` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Light deflection in Schwarzschild]] |
+| `baumann_fig08_p140.jpeg` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Gravitational waves in General Relativity]] |
+| `baumann_fig09_p151.png` | Cambridge Part III General Relativity diagram (Prof. Daniel Baumann): Geometric spacetime curvature, null cones, or orbits | [[Cosmological perturbation theory in General Relativity]] |
+| `gr_q01_solution.png` | Question 1 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Coordinate transformations and tensors]] |
+| `gr_q02_solution.png` | Question 2 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Geodesic equation]] |
+| `gr_q03_solution.png` | Question 3 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Killing vectors and symmetries]] |
+| `gr_q04_solution.png` | Question 4 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Christoffel symbols]] |
+| `gr_q05_solution.png` | Question 5 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Equivalence principle]] |
+| `gr_q06_solution.png` | Question 6 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Counting Riemann components]] |
+| `gr_q07_solution.png` | Question 7 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Parallel transport and holonomy]] |
+| `gr_q08_solution.png` | Question 8 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Bianchi identities]] |
+| `gr_q09_solution.png` | Question 9 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Light deflection in Schwarzschild]] |
+| `gr_q10_solution.png` | Question 10 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Schwarzschild metric]] |
+| `gr_q11_solution.png` | Question 11 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Circular orbits in Schwarzschild]] |
+| `gr_q12_solution.png` | Question 12 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Eddington-Finkelstein and Kruskal]] |
+| `gr_q13_solution.png` | Question 13 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Light deflection in Schwarzschild]] |
+| `gr_q14_solution.png` | Question 14 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Perihelion precession of Mercury]] |
+| `gr_q15_solution.png` | Question 15 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Linearized gravity and gravitational waves]] |
+| `gr_q16_solution.png` | Question 16 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Gravitational waves in General Relativity]] |
+| `gr_q17_solution.png` | Question 17 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Gravitational waves in General Relativity]] |
+| `gr_q18_solution.png` | Question 18 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Friedmann equations]] |
+| `gr_q19_solution.png` | Question 19 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Equation of state and density scaling]] |
+| `gr_q20_solution.png` | Question 20 Oral Exam Model Solution Card: Blackboard mathematical derivation and key physical result | [[Cosmological constant]] |
+| `lez04_equivalence_principle.png` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Equivalence principle]] |
+| `lez05_four_velocity_acceleration.png` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Four-velocity and four-momentum]] |
+| `lez07_energy_momentum_tensor.png` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Continuity equation]] |
+| `lez10_curvilinear_coordinates.png` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Coordinate transformations and tensors]] |
 
 ---
 
@@ -438,7 +438,7 @@ Every single oral question solution card, Cambridge lecture diagram, and blackbo
 The oral examination for General Relativity draws directly from a published bank of 20 core mathematical problems. The following defense matrix details the exact question, starting formula, rigorous blackboard derivation steps, and key trap points for all 20 questions:
 
 ### Question 01 - Flat 2D Euclidean Metric in Cartesian vs Polar Coordinates
-- **Official Exam Question & Figure Asset**: `![gr_q01_solution.png](../assets/images/gr_q01_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q01_solution.png`
 - **Starting Formula**: $$ds^2 = dx^2 + dy^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. In Cartesian coordinates, $g_{ij} = \delta_{ij} = {\rm diag}(1,1)$, so $\partial_k g_{ij} = 0$ everywhere, implying all Christoffel symbols $\Gamma^k_{ij} = 0$.
@@ -447,7 +447,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Confusing non-zero Christoffel symbols with intrinsic curvature. Christoffel symbols depend on coordinate choice, Riemann tensor $R^i{}_{jkl} = 0$ proves the manifold is intrinsically flat!*
 
 ### Question 02 - Geodesic Equations in 2D Polar Coordinates via Euler-Lagrange
-- **Official Exam Question & Figure Asset**: `![gr_q02_solution.png](../assets/images/gr_q02_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q02_solution.png`
 - **Starting Formula**: $$L = \frac{1}{2} g_{\mu\nu} \dot{x}^\mu \dot{x}^\nu = \frac{1}{2}(\dot{r}^2 + r^2 \dot{\phi}^2)$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Apply the Euler-Lagrange equations $\frac{d}{d\lambda}\left(\frac{\partial L}{\partial \dot{x}^i}\right) - \frac{\partial L}{\partial x^i} = 0$.
@@ -457,7 +457,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting the symmetry factor 2 when matching $\Gamma^\phi_{r\phi}$ in $\ddot{x}^i + \Gamma^i_{jk}\dot{x}^j\dot{x}^k = 0$ because $\dot{r}\dot{\phi}$ appears twice!*
 
 ### Question 03 - 2D Spacetime Symmetries and Killing Vectors
-- **Official Exam Question & Figure Asset**: `![gr_q03_solution.png](../assets/images/gr_q03_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q03_solution.png`
 - **Starting Formula**: $$ds^2 = -(1+x^2)dt^2 + dx^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. The metric components are independent of time coordinate $t$: $\partial_t g_{\mu\nu} = 0$. Therefore, $\xi^\mu = \delta^\mu_t = (1, 0)$ is an exact timelike Killing vector.
@@ -466,7 +466,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Thinking $x$ provides a second Killing vector. The metric depends explicitly on $x$, so $\partial_x$ is NOT a Killing vector!*
 
 ### Question 04 - Christoffel Symbols and Riemann Curvature of 2D Metric
-- **Official Exam Question & Figure Asset**: `![gr_q04_solution.png](../assets/images/gr_q04_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q04_solution.png`
 - **Starting Formula**: $$ds^2 = (1+x^2)dx^2 + (1+y^2)dy^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Metric is diagonal: $g_{xx} = 1+x^2, g_{yy} = 1+y^2$, inverses $g^{xx} = (1+x^2)^{-1}, g^{yy} = (1+y^2)^{-1}$.
@@ -476,7 +476,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Performing tedious algebra on Riemann without recognizing that a diagonal metric whose components depend only on their own coordinates ($g_{11}(x^1), g_{22}(x^2)$) can always be transformed to flat space by simple 1D coordinate changes!*
 
 ### Question 05 - Weak-Field Metric Outside Earth and Clock Rates
-- **Official Exam Question & Figure Asset**: `![gr_q05_solution.png](../assets/images/gr_q05_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q05_solution.png`
 - **Starting Formula**: $$ds^2 = -(1+2\Phi)dt^2 + (1-2\Phi)dr^2 + r^2 d\Omega^2, \quad \Phi = -\frac{GM}{r}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. For a clock at rest at radius $r$: $dr = d\theta = d\phi = 0$, so proper time is $d\tau = \sqrt{-ds^2} = \sqrt{1 + 2\Phi}\,dt \approx (1 + \Phi)\,dt$.
@@ -485,7 +485,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting that $\Phi < 0$ for attractive Newtonian gravity, which flips the sign if not tracked carefully!*
 
 ### Question 06 - Christoffel and Curvature of Unit 2-Sphere $S^2$
-- **Official Exam Question & Figure Asset**: `![gr_q06_solution.png](../assets/images/gr_q06_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q06_solution.png`
 - **Starting Formula**: $$ds^2 = d\theta^2 + \sin^2\theta d\phi^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Metric: $g_{\theta\theta} = 1, g_{\phi\phi} = \sin^2\theta$. Non-zero Christoffel symbols: $\Gamma^\theta_{\phi\phi} = -\sin\theta\cos\theta$, $\Gamma^\phi_{\theta\phi} = \Gamma^\phi_{\phi\theta} = \cot\theta$.
@@ -495,7 +495,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting that $R_{\phi\phi} = \sin^2\theta$, so the contracted scalar $R = g^{\theta\theta}R_{\theta\theta} + g^{\phi\phi}R_{\phi\phi} = 1 + 1 = 2$, NOT 1!*
 
 ### Question 07 - Parallel Transport on 2-Sphere and Holonomy Angle
-- **Official Exam Question & Figure Asset**: `![gr_q07_solution.png](../assets/images/gr_q07_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q07_solution.png`
 - **Starting Formula**: $$\nabla_{\dot{\gamma}} V^\mu = 0 \implies \frac{dV^\mu}{d\lambda} + \Gamma^\mu_{\alpha\beta} V^\alpha \frac{dx^\beta}{d\lambda} = 0$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Consider parallel transporting a vector along a latitude circle $\theta = \theta_0$ parameterized by $\phi \in [0, 2\pi]$. Here $\dot{\theta} = 0, \dot{\phi} = 1$.
@@ -506,7 +506,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Stating that the vector returns unchanged. On a curved manifold, parallel transport around a closed loop rotates the vector by an angle equal to the integrated curvature!*
 
 ### Question 08 - Commutator of Covariant Derivatives and Bianchi Identity
-- **Official Exam Question & Figure Asset**: `![gr_q08_solution.png](../assets/images/gr_q08_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q08_solution.png`
 - **Starting Formula**: $$[\nabla_\mu, \nabla_\nu] W^{\alpha\beta} = R^\alpha{}_{\lambda\mu\nu} W^{\lambda\beta} + R^\beta{}_{\lambda\mu\nu} W^{\alpha\lambda}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. For an arbitrary $(2,0)$ tensor $W^{\mu\nu}$, the commutator of covariant derivatives generates Riemann curvature terms for each index.
@@ -516,7 +516,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Assuming $[\nabla_\mu, \nabla_\nu] W^{\mu\nu} = 0$ holds for any tensor. If $W^{\mu\nu}$ has an antisymmetric part $A^{\mu\nu}$, the contraction yields $2 R_{\mu\nu} A^{\mu\nu} \ne 0$!*
 
 ### Question 09 - Photon Trajectory and Coordinate Speed of Light in 2D
-- **Official Exam Question & Figure Asset**: `![gr_q09_solution.png](../assets/images/gr_q09_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q09_solution.png`
 - **Starting Formula**: $$ds^2 = -(1 + x^2/\ell^2)dt^2 + dx^2 = 0$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Photons travel along null geodesics ($ds^2 = 0$). Setting $ds^2 = 0$ gives $\left(\frac{dx}{dt}\right)^2 = 1 + \frac{x^2}{\ell^2}$.
@@ -526,7 +526,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Confusing coordinate velocity $\frac{dx}{dt}$ with locally measured physical velocity $\frac{dx^{\hat{1}}}{dt^{\hat{0}}}$. Local velocity of light is ALWAYS $c$!*
 
 ### Question 10 - Schwarzschild Christoffel Symbols $\Gamma^r_{rr}$ and $\Gamma^r_{\phi\phi}$
-- **Official Exam Question & Figure Asset**: `![gr_q10_solution.png](../assets/images/gr_q10_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q10_solution.png`
 - **Starting Formula**: $$ds^2 = -\left(1 - \frac{2GM}{r}\right)dt^2 + \left(1 - \frac{2GM}{r}\right)^{-1}dr^2 + r^2(d\theta^2 + \sin^2\theta d\phi^2)$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Let $f(r) = 1 - \frac{2GM}{r}$. Then $g_{rr} = f(r)^{-1}$, so $\partial_r g_{rr} = -f(r)^{-2}f'(r) = -f^{-2}\frac{2GM}{r^2}$.
@@ -536,7 +536,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Missing the negative sign in $\Gamma^r_{\phi\phi} = -\frac{1}{2}g^{rr}\partial_r g_{\phi\phi}$ which comes from the Euler-Lagrange kinetic term $-\frac{\partial L}{\partial r}$!*
 
 ### Question 11 - Effective Potential and Circular Orbits in Schwarzschild
-- **Official Exam Question & Figure Asset**: `![gr_q11_solution.png](../assets/images/gr_q11_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q11_solution.png`
 - **Starting Formula**: $$\frac{1}{2}\left(\frac{dr}{d\lambda}\right)^2 + V_{\rm eff}(r) = \frac{E^2 - 1}{2}, \quad V_{\rm eff}(r) = -\frac{GM}{r} + \frac{L^2}{2r^2} - \frac{GML^2}{r^3}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Circular orbits require $\frac{dr}{d\lambda} = 0$ and $\frac{dV_{\rm eff}}{dr} = 0$.
@@ -547,7 +547,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting the relativistic term $-GML^2/r^3$ in the effective potential, which has no Newtonian analog and is responsible for orbital instability and ISCO!*
 
 ### Question 12 - Radial Free-Fall Infall Proper Time vs Coordinate Time
-- **Official Exam Question & Figure Asset**: `![gr_q12_solution.png](../assets/images/gr_q12_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q12_solution.png`
 - **Starting Formula**: $$\left(\frac{dr}{d\tau}\right)^2 = \frac{2GM}{r} \quad \text{(released from rest at } r_0 \to \infty \text{)}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. For particle released from rest at $r_0$, energy parameter is $E = \sqrt{1 - 2GM/r_0} \le 1$. Take $r_0 \gg 2GM$ so $E \approx 1$.
@@ -558,7 +558,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Stating that the astronaut cannot cross the horizon because $t \to \infty$. Coordinate time $t$ is pathological at $r = 2GM$, proper time $\tau$ is the physical invariant!*
 
 ### Question 13 - Photon Sphere and Weak Light Deflection
-- **Official Exam Question & Figure Asset**: `![gr_q13_solution.png](../assets/images/gr_q13_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q13_solution.png`
 - **Starting Formula**: $$\left(\frac{dr}{d\lambda}\right)^2 + V_{\rm eff}^{\rm null}(r) = \frac{1}{b^2}, \quad V_{\rm eff}^{\rm null}(r) = \frac{1}{r^2}\left(1 - \frac{2GM}{r}\right)$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. For null geodesics, circular photon orbit requires $\frac{dV_{\rm eff}^{\rm null}}{dr} = 0$: $-\frac{2}{r^3} + \frac{6GM}{r^4} = 0 \implies r_{\rm ph} = 3GM = 1.5 R_s$.
@@ -569,7 +569,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Mixing up the Newtonian deflection $\Delta\phi_{\rm Newton} = \frac{2GM}{c^2 b}$ with Einstein's GR deflection $\frac{4GM}{c^2 b}$. Space curvature doubles the Newtonian prediction!*
 
 ### Question 14 - Perihelion Precession of Mercury
-- **Official Exam Question & Figure Asset**: `![gr_q14_solution.png](../assets/images/gr_q14_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q14_solution.png`
 - **Starting Formula**: $$\frac{d^2 u}{d\phi^2} + u = \frac{GM}{L^2} + 3GM u^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. In Newtonian gravity, $\frac{d^2 u}{d\phi^2} + u = \frac{GM}{L^2}$ gives unclosed Keplerian ellipse $u_0(\phi) = \frac{1}{p}(1 + e\cos\phi)$, where $p = a(1-e^2)$.
@@ -582,7 +582,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Dropping the factor of 3 in the relativistic term $3GM u^2$ or failing to identify the secular resonance term $\phi\sin\phi$!*
 
 ### Question 15 - Linearized Gravity and Gauge Invariance
-- **Official Exam Question & Figure Asset**: `![gr_q15_solution.png](../assets/images/gr_q15_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q15_solution.png`
 - **Starting Formula**: $$g_{\mu\nu} = \eta_{\mu\nu} + h_{\mu\nu}, \quad \lvert h_{\mu\nu}\rvert \ll 1$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Under coordinate transformation $x^\mu \to x'^\mu = x^\mu + \xi^\mu(x)$ with $\lvert\partial_\mu \xi_\nu\rvert \sim \mathcal{O}(h)$, the metric perturbation transforms as: $h_{\mu\nu} \to h'_{\mu\nu} = h_{\mu\nu} - \partial_\mu \xi_\nu - \partial_\nu \xi_\mu$.
@@ -593,7 +593,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting to trace-reverse $h_{\mu\nu}$. In terms of unreversed $h_{\mu\nu}$, the equations contain extra trace terms that do not decouple cleanly into wave equations!*
 
 ### Question 16 - Transverse-Traceless (TT) Gauge for Gravitational Waves
-- **Official Exam Question & Figure Asset**: `![gr_q16_solution.png](../assets/images/gr_q16_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q16_solution.png`
 - **Starting Formula**: $$\Box h_{ij}^{\rm TT} = 0, \quad h_{0\mu}^{\rm TT} = 0, \quad h^i{}_i^{\rm TT} = 0, \quad \partial^j h_{ij}^{\rm TT} = 0$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. In vacuum ($T_{\mu\nu} = 0$), residual gauge freedom remains: $\Box \xi^\mu = 0$.
@@ -604,7 +604,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Believing gravitational waves carry scalar or longitudinal modes in General Relativity. In GR, gravitational waves are strictly transverse and quadrupolar (spin-2)!*
 
 ### Question 17 - Gravitational Wave Effect on Ring of Test Particles
-- **Official Exam Question & Figure Asset**: `![gr_q17_solution.png](../assets/images/gr_q17_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q17_solution.png`
 - **Starting Formula**: $$\frac{D^2 \xi^i}{dt^2} = R^i{}_{0j0} \xi^j = -\frac{1}{2}\ddot{h}_{ij}^{\rm TT}\xi^j$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Consider a ring of freely falling test masses in the $x-y$ plane at rest before the wave arrives, with initial positions $(x_0, y_0) = (r_0\cos\theta, r_0\sin\theta)$.
@@ -615,7 +615,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Confusing coordinate motion with physical separation. In TT coordinates, the coordinate positions of the masses are constant ($\ddot{x}^i = 0$), but proper distance $d = \sqrt{g_{ij}\Delta x^i \Delta x^j}$ oscillates!*
 
 ### Question 18 - Friedmann and Fluid Equations - Acceleration and Deceleration
-- **Official Exam Question & Figure Asset**: `![gr_q18_solution.png](../assets/images/gr_q18_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q18_solution.png`
 - **Starting Formula**: $$H^2 = \frac{8\pi G}{3}\rho - \frac{k}{a^2}, \quad \dot{\rho} + 3H(\rho + p) = 0$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Differentiate the Friedmann equation with respect to cosmic time $t$: $2H\dot{H} = \frac{8\pi G}{3}\dot{\rho} + \frac{2k\dot{a}}{a^3}$.
@@ -628,7 +628,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting the $+3p$ term in $(\rho + 3p)$. In General Relativity, pressure gravitates! Positive pressure enhances deceleration, negative pressure ($p = -\rho$) drives cosmic acceleration.*
 
 ### Question 19 - Expansion of Flat Universe with Single Fluid $p = w\rho$
-- **Official Exam Question & Figure Asset**: `![gr_q19_solution.png](../assets/images/gr_q19_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q19_solution.png`
 - **Starting Formula**: $$\dot{\rho} + 3\frac{\dot{a}}{a}(1+w)\rho = 0 \implies \rho(a) = \rho_0 a^{-3(1+w)}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. For flat universe ($k=0$): $H^2 = \left(\frac{\dot{a}}{a}\right)^2 = \frac{8\pi G}{3}\rho_0 a^{-3(1+w)}$.
@@ -644,7 +644,7 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Integrating with $w=-1$ using the power law formula. When $w=-1$, the exponent has $1+w=0$ in the denominator, the integral yields $\ln a = H t \implies a(t) \propto e^{Ht}$!*
 
 ### Question 20 - Exact Solution for Flat $\Lambda$CDM Universe
-- **Official Exam Question & Figure Asset**: `![gr_q20_solution.png](../assets/images/gr_q20_solution.png)`
+- **Official Exam Question & Figure Asset**: `gr_q20_solution.png`
 - **Starting Formula**: $$H^2 = \left(\frac{\dot{a}}{a}\right)^2 = H_0^2\left[\Omega_m a^{-3} + \Omega_\Lambda\right]$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Separate variables: $\frac{da}{a\sqrt{\Omega_m a^{-3} + \Omega_\Lambda}} = H_0 dt \implies \frac{\sqrt{a}\,da}{\sqrt{\Omega_m + \Omega_\Lambda a^3}} = H_0 dt$.

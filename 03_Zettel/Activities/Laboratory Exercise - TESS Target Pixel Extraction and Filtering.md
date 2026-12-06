@@ -74,6 +74,6 @@ flat_err = err_clean / trend
 
 ## Linked References
 
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

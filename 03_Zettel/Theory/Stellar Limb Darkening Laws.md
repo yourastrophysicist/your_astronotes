@@ -31,7 +31,7 @@ $$\frac{I(\mu)}{I(1)} = 1 - \sum_{k=1}^4 c_k (1 - \mu^{k/2})$$
 
 ## Related Notes
 - [[Limb Darkening Computation with ldtk]]
-- [[Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling]]
+- Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling
 
 
 
@@ -42,6 +42,6 @@ $$\frac{I(\mu)}{I(1)} = 1 - \sum_{k=1}^4 c_k (1 - \mu^{k/2})$$
 - [[Exoplanet Transit Geometry and Impact Parameter]]
 - [[Mandel-Agol analytical transit light curve model]]
 - [[Transit Depth and Ingress-Egress Timescales]]
-- [[Astrophysics_Laboratory_2_MOC]]
+- Astrophysics Laboratory 2
 
 

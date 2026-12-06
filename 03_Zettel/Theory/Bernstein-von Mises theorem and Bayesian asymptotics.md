@@ -15,13 +15,13 @@ Let $D = \{x_1, x_2, \dots, x_N\}$ be independent and identically distributed ob
 4. The prior $p(\theta)$ is continuous and strictly positive at $\theta_0$ ($p(\theta_0) > 0$).
 
 Then the posterior distribution satisfies:
-$$\lim_{N\to\infty} \left\\lvert  p(\theta \mid D) - \mathcal{N}\left( \hat{\theta}_{\rm MLE}, F_N^{-1} \right) \right\\rvert_{\rm TV} = 0$$
-where $F_N = N I(\theta_0)$ is the total Fisher Information Matrix, and $\\lvert \cdot\\rvert_{\rm TV}$ denotes total variation distance.
+$$\lim_{N\to\infty} \left\lvert  p(\theta \mid D) - \mathcal{N}\left( \hat{\theta}_{\rm MLE}, F_N^{-1} \right) \right\\rvert_{\rm TV} = 0$$
+where $F_N = N I(\theta_0)$ is the total Fisher Information Matrix, and $\lvert \cdot\\rvert_{\rm TV}$ denotes total variation distance.
 
 ## Taylor Expansion Proof Sketch
 
 Expanding the log-posterior around the MLE $\hat{\theta}$:
-$$\ln p(\theta \mid D) = \ln p(D \mid \hat{\theta}) + \nabla_\theta \ln p(D \mid \hat{\theta})^T (\theta - \hat{\theta}) + \frac{1}{2}(\theta - \hat{\theta})^T \left[\nabla_\theta^2 \ln p(D \mid \hat{\theta})\right] (\theta - \hat{\theta}) + \ln p(\hat{\theta}) + \mathcal{O}(\\lvert \theta - \hat{\theta}\\rvert^3)$$
+$$\ln p(\theta \mid D) = \ln p(D \mid \hat{\theta}) + \nabla_\theta \ln p(D \mid \hat{\theta})^T (\theta - \hat{\theta}) + \frac{1}{2}(\theta - \hat{\theta})^T \left[\nabla_\theta^2 \ln p(D \mid \hat{\theta})\right] (\theta - \hat{\theta}) + \ln p(\hat{\theta}) + \mathcal{O}(\lvert \theta - \hat{\theta}\rvert^3)$$
 
 By definition of the MLE, the first-order gradient vanishes: $\nabla_\theta \ln p(D \mid \hat{\theta}) = 0$.
 
@@ -38,8 +38,8 @@ $$p(\theta \mid D) \propto \exp\left[ -\frac{1}{2} (\theta - \hat{\theta})^T F_N
 3. **Breakdown regimes**: The theorem fails in singular models (e.g. vanishing amplitudes at boundary $A=0$), non-identifiable parameters, infinite-dimensional nonparametric inference, and small sample regimes (such as rare gravitational wave events or early exoplanet direct imaging).
 
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
-- [[02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals]]
+- Astro-Statistics_and_Cosmology_MOC
+- 02 Parameter Estimation Gaussian Noise and Credible Intervals
 - [[Fisher information matrix and Cramer-Rao bound]]
 - [[Frequentist confidence intervals versus Bayesian credible regions]]
 
@@ -49,6 +49,6 @@ $$p(\theta \mid D) \propto \exp\left[ -\frac{1}{2} (\theta - \hat{\theta})^T F_N
 
 - [[Fisher information matrix and Cramer-Rao bound]]
 - [[Maximum likelihood versus maximum a posteriori estimation]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
+- Astro-Statistics_and_Cosmology_MOC
 
 

@@ -40,7 +40,7 @@ the canonical nearby starburst. at $d = 3.5$ Mpc:
 ## feedback - superwinds, SSCs, shocks
 
 intense SF drives:
-- **superstar clusters (SSCs)**: compact $M_* \gtrsim 10^5\,M_\odot$ clusters at ages $< 10$ Myr. ionized bubbles around them. NGC 5461 example in Pablo's slide
+- **superstar clusters (SSCs)**: compact $M_\ast \gtrsim 10^5\,M_\odot$ clusters at ages $< 10$ Myr. ionized bubbles around them. NGC 5461 example in Pablo's slide
 - **bubbles and superwinds**: blown by cumulative SNII energy, escaping the disk. can remove a large fraction of ISM
 - **propagating SF**: shock fronts from SNe compress nearby gas, triggering the next generation
 

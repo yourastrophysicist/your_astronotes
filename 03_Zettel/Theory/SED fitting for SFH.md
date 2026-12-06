@@ -10,7 +10,7 @@ up: [[Pablo_03_Star_formation_in_galaxies]]
 
 beyond the Local Group we cannot resolve individual stars (see [[SFH from resolved CMDs]]). the only accessible observable is the integrated SED. the goal of SED fitting is:
 
-**given multi-band photometry of a galaxy, recover $\psi(t)$, $Z(t)$, $A_V$, $M_*$, and $z$.**
+**given multi-band photometry of a galaxy, recover $\psi(t)$, $Z(t)$, $A_V$, $M_\ast$, and $z$.**
 
 this is the workhorse of modern extragalactic work from $z = 0$ to $z = 15$. every mass function, SFR density, or main-sequence paper uses it.
 
@@ -56,9 +56,9 @@ in order of reliability:
 
 ## known biases
 
-- **outshining**: a small recent burst dominates UV/optical flux, hiding the older population. biases $M_*$ low by factor $\sim 1.5$ to $2$. solved by adding NIR data sensitive to old stars
+- **outshining**: a small recent burst dominates UV/optical flux, hiding the older population. biases $M_\ast$ low by factor $\sim 1.5$ to $2$. solved by adding NIR data sensitive to old stars
 - **AGN**: contaminates UV/MIR. missing an AGN component biases SFR high
-- **metallicity priors**: most codes fix or weakly constrain $Z$. if $Z$ is wrong, $M_*$ shifts
+- **metallicity priors**: most codes fix or weakly constrain $Z$. if $Z$ is wrong, $M_\ast$ shifts
 
 ## where it goes wrong
 

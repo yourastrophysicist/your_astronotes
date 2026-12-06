@@ -107,7 +107,7 @@ $$\boxed{\,\mathcal{L} = -g_{\mu\nu}\, \frac{dx^\mu}{d\lambda}\frac{dx^\nu}{d\la
 
 ### the magic of cyclic coordinates
 
-if a coordinate $x^{\alpha_*}$ does not appear in the metric (it is a **cyclic** or **ignorable** coordinate), then the Lagrangian doesn't depend on $x^{\alpha_*}$ either. by Euler-Lagrange,
+if a coordinate $x^{\alpha_\ast}$ does not appear in the metric (it is a **cyclic** or **ignorable** coordinate), then the Lagrangian doesn't depend on $x^{\alpha_\ast}$ either. by Euler-Lagrange,
 
 $$\frac{d}{d\lambda}\left(\frac{\partial \mathcal{L}}{\partial \dot x^{\alpha_*}}\right) = 0 \quad\Rightarrow\quad p_{\alpha_*} \equiv g_{\alpha_* \nu}\, \frac{dx^\nu}{d\lambda} = \text{const}$$
 

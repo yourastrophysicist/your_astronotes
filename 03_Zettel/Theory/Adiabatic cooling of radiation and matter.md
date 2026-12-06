@@ -80,6 +80,6 @@ likely oral questions:
 - [[Recombination]]
 - [[Decoupling]]
 - [[CMB - discovery and blackbody spectrum]]
-- [[Spin temperature and 21 cm radiative transfer]]
+- Spin temperature and 21 cm radiative transfer
 - [[Reionization]]
 - [[Observational_Cosmology_MOC]]

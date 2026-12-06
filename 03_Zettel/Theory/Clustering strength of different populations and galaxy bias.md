@@ -32,10 +32,10 @@ notes §1.1.4, p. 1.14 to 1.15, following Kaiser (1984):
 1. **hierarchy.** luminous sources form inside dark-matter halos. galaxies, groups, poor clusters, rich clusters correspond to "increasingly higher and rarer peaks in the density field".
 2. **peaks form first.** the highest peaks collapse first, on the free-fall time $t_{ff} \sim (G\rho)^{-1/2}$, shorter for denser regions.
 3. **older means more correlated.** structures that started to interact gravitationally earlier have a higher correlation strength than those that separated from the background later.
-4. **thresholding.** slide 60 shows the picture: a Gaussian field with long and short waves; objects form only where the field exceeds a threshold $\rho_*$. the regions above threshold sit preferentially on the crests of the long waves, so they are more clustered than the field itself. for rare peaks the effect is larger: $b$ grows with peak height.
+4. **thresholding.** slide 60 shows the picture: a Gaussian field with long and short waves; objects form only where the field exceeds a threshold $\rho_\ast$. the regions above threshold sit preferentially on the crests of the long waves, so they are more clustered than the field itself. for rare peaks the effect is larger: $b$ grows with peak height.
 
 ![obscos_deck_ch1_s60.png](../../assets/images/obscos_deck_ch1_s60.png)
-*"Clustering of different structures": more massive systems cluster more strongly because they are higher, rarer peaks of the density field. the sketch shows a fluctuating density field with mean $\langle\rho\rangle$ and a threshold $\rho_*$; only the shaded peaks above $\rho_*$ form objects, and they cluster on the long-wavelength crests (Rodighiero slides, Chapter 1, slide 60).*
+*"Clustering of different structures": more massive systems cluster more strongly because they are higher, rarer peaks of the density field. the sketch shows a fluctuating density field with mean $\langle\rho\rangle$ and a threshold $\rho_\ast$; only the shaded peaks above $\rho_\ast$ form objects, and they cluster on the long-wavelength crests (Rodighiero slides, Chapter 1, slide 60).*
 
 ## evolution with redshift
 
@@ -56,7 +56,7 @@ observations:
 *Comoving correlation length of optical quasars against redshift from several surveys (SDSS DR5, SDSS photo-z, DEEP2, XMM-COSMOS, CDF-N/S, 2dF): roughly constant around $r_0 \sim 7$ to $10\,h^{-1}$ Mpc at $z < 1.5$, rising beyond. Fig. 10 of the notes, from Ross et al. 2009 (Rodighiero slides, Chapter 1, slide 34).*
 
 ![obscos_deck_ch1_s35.png](../../assets/images/obscos_deck_ch1_s35.png)
-*$r_0$ against $z$ for B3 and B2 samples, LBGs, $L^*$ galaxies, EROs, clusters, SMGs, radio AGN and QSOs. grey lines: halos of fixed mass ($10^{12}$, $10^{13}$, $10^{14}\,M_\odot$); shaded bands: evolution of the B3 and B2 clustering under the stable and linear models of [1.15]. Fig. 11 of the notes, from Farrah et al. 2006 (Rodighiero slides, Chapter 1, slide 35).*
+*$r_0$ against $z$ for B3 and B2 samples, LBGs, $L^\ast$ galaxies, EROs, clusters, SMGs, radio AGN and QSOs. grey lines: halos of fixed mass ($10^{12}$, $10^{13}$, $10^{14}\,M_\odot$); shaded bands: evolution of the B3 and B2 clustering under the stable and linear models of [1.15]. Fig. 11 of the notes, from Farrah et al. 2006 (Rodighiero slides, Chapter 1, slide 35).*
 
 ## worked numbers
 

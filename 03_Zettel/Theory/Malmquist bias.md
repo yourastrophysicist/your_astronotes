@@ -31,7 +31,7 @@ at the sample boundary. it grows worse as you get closer to the limit.
 if you do not correct for Malmquist:
 
 - mean galaxy luminosity rises with $z$ → fake luminosity evolution
-- the [[Schechter function]] $L^*$ moves to higher luminosity at high $z$ → fake $L^*$ evolution
+- the [[Schechter function]] $L^\ast$ moves to higher luminosity at high $z$ → fake $L^\ast$ evolution
 - standard candles get *brighter* at large distance → biased $H_0$ if uncorrected
 
 most modern analyses use [[1Vmax estimator]] or maximum-likelihood (Sandage-Tammann-Yahil 1979) techniques to invert the bias rather than trying to apply a correction. the principle is the same: weight each source by the inverse volume in which it could have been detected.

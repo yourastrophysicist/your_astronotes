@@ -18,11 +18,11 @@ the **specific SFR** normalizes by current stellar mass:
 
 $$\text{sSFR}(t) = \frac{\psi(t)}{M_*(t)}\;\; [\text{yr}^{-1}]$$
 
-its inverse $\tau_{SF} \equiv 1/\text{sSFR}$ is the "stellar-mass doubling time". for the Milky Way: $M_* \sim 5 \times 10^{10}\,M_\odot$, $\psi \sim 1\,M_\odot/\text{yr}$, so $\text{sSFR}_{MW} \sim 2 \times 10^{-11}\,\text{yr}^{-1}$, doubling time $\sim 50$ Gyr. so the Milky Way is *not* actively growing its stellar mass.
+its inverse $\tau_{SF} \equiv 1/\text{sSFR}$ is the "stellar-mass doubling time". for the Milky Way: $M_\ast \sim 5 \times 10^{10}\,M_\odot$, $\psi \sim 1\,M_\odot/\text{yr}$, so $\text{sSFR}_{MW} \sim 2 \times 10^{-11}\,\text{yr}^{-1}$, doubling time $\sim 50$ Gyr. so the Milky Way is *not* actively growing its stellar mass.
 
 ## example galaxies (Pablo's slide)
 
-- **M82** (starburst): $\psi \sim 10\,M_\odot/\text{yr}$, $M_* \sim 10^{10}\,M_\odot$, sSFR $\sim 10^{-9}\,\text{yr}^{-1}$
+- **M82** (starburst): $\psi \sim 10\,M_\odot/\text{yr}$, $M_\ast \sim 10^{10}\,M_\odot$, sSFR $\sim 10^{-9}\,\text{yr}^{-1}$
 - **M31** (Andromeda, normal spiral): $\psi \sim 1\,M_\odot/\text{yr}$, sSFR $\sim 10^{-11}\,\text{yr}^{-1}$
 - **M87** (giant elliptical): $\psi \lesssim 0.1\,M_\odot/\text{yr}$, sSFR $< 10^{-12}\,\text{yr}^{-1}$, essentially passive
 
@@ -30,12 +30,12 @@ these three examples span almost 4 orders of magnitude in sSFR, and correspond c
 
 ## why sSFR matters more than SFR
 
-absolute SFR scales with galaxy size. sSFR removes that trivial dependence and asks *how star-forming for its mass* a galaxy is. this is why the [[Galaxy main sequence of star formation]] is typically plotted as $\psi$ vs $M_*$ in log-log: on that plane the main sequence is a line with slope $\sim 0.7$ to $1$, and its vertical offset directly measures sSFR.
+absolute SFR scales with galaxy size. sSFR removes that trivial dependence and asks *how star-forming for its mass* a galaxy is. this is why the [[Galaxy main sequence of star formation]] is typically plotted as $\psi$ vs $M_\ast$ in log-log: on that plane the main sequence is a line with slope $\sim 0.7$ to $1$, and its vertical offset directly measures sSFR.
 
 ## the characteristic sSFR evolves with redshift
 
 at $z = 0$: star-forming galaxies sit near sSFR $\sim 10^{-10}\,\text{yr}^{-1}$.
-at $z = 2$: the typical main-sequence galaxy at $M_* = 10^{10}\,M_\odot$ has sSFR $\sim 10^{-9}\,\text{yr}^{-1}$, a factor $\sim 20$ higher.
+at $z = 2$: the typical main-sequence galaxy at $M_\ast = 10^{10}\,M_\odot$ has sSFR $\sim 10^{-9}\,\text{yr}^{-1}$, a factor $\sim 20$ higher.
 
 this is the same phenomenon as the [[Cosmic star formation history]] peak at $z \sim 2$: the universe was churning out stars more efficiently, *per unit existing stellar mass*, in its youth.
 

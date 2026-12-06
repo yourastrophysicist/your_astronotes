@@ -39,8 +39,8 @@ $$\frac{L}{L^*} = 10^{-0.4(M_{\rm UV} - M^*)}$$
 Applying the Jacobian transformation $dL / dM = -0.4 \ln(10) L$, the differential Schechter function in magnitudes is
 $$\Phi(M) dM = 0.4 \ln(10) \Phi^* 10^{0.4(\alpha+1)(M^* - M)} \exp\left[-10^{0.4(M^* - M)}\right] dM$$
 The three fundamental free parameters are
-1. Characteristic magnitude $M^*$ - The absolute magnitude marking the transition between the faint-end power law and the bright-end exponential cutoff.
-2. Normalization $\Phi^*$ - The characteristic volume number density of galaxies at $M^*$, in units of $\text{Mpc}^{-3} \text{ mag}^{-1}$.
+1. Characteristic magnitude $M^\ast$ - The absolute magnitude marking the transition between the faint-end power law and the bright-end exponential cutoff.
+2. Normalization $\Phi^\ast$ - The characteristic volume number density of galaxies at $M^\ast$, in units of $\text{Mpc}^{-3} \text{ mag}^{-1}$.
 3. Faint-end slope $\alpha$ - The power-law exponent describing the relative abundance of faint dwarf galaxies.
 
 ---
@@ -49,7 +49,7 @@ The three fundamental free parameters are
 
 Extensive compilations from HST deep fields (Bouwens et al. 2015, 2021; Finkelstein et al. 2016) and JWST surveys (Donnan et al. 2023, Robertson et al. 2023) reveal a dramatic, monotonic evolutionary trend across cosmic time.
 
-| Redshift | Lookback time | $M^*_{\rm UV}$ (AB) | $\Phi^*$ ($10^{-3}$ Mpc⁻³) | Faint-end slope $\alpha$ |
+| Redshift | Lookback time | $M^\ast_{\rm UV}$ (AB) | $\Phi^\ast$ ($10^{-3}$ Mpc⁻³) | Faint-end slope $\alpha$ |
 | :--- | :--- | :--- | :--- | :--- |
 | 0.0 | 0.0 Gyr | −18.0 | 4.5 | −1.22 ± 0.05 |
 | 2.0 | 10.3 Gyr | −20.6 | 2.8 | −1.50 ± 0.06 |
@@ -62,10 +62,10 @@ Extensive compilations from HST deep fields (Bouwens et al. 2015, 2021; Finkelst
 1. Steepening of the Faint-End Slope $\alpha(z)$
    At $z = 0$, the slope is relatively shallow ($\alpha \approx -1.2$). With increasing redshift, the slope steepens progressively, crossing $\alpha \approx -1.6$ at $z = 4$, reaching $\alpha \approx -1.9$ at $z = 6$, and steepening to $\alpha \le -2.0$ at $z \ge 7 - 8$.
    Physical reason - In the early universe, dark matter halos follow the steep halo mass function predicted by hierarchical structure formation ($dn/dM_h \propto M_h^{-2}$). Supernova feedback and photoheating had not yet had sufficient time to evacuate gas from low-mass halos, permitting faint dwarf galaxies to form stars efficiently in direct proportion to dark matter accretion.
-2. Evolution of Characteristic Luminosity $M^*$
-   $M^*$ brightens from $M^* \approx -18$ at $z = 0$ to a maximum brightness of $M^* \approx -21$ at Cosmic Noon ($z \sim 2 - 3$), reflecting the peak efficiency of gas accretion onto massive halos. Beyond $z \sim 4$, $M^*$ dims slowly as cosmic time becomes too brief to assemble extremely massive stellar systems.
-3. Rapid Decline in Normalization $\Phi^*$
-   $\Phi^*$ drops by more than two orders of magnitude between $z = 2$ and $z = 10$, reflecting the rapid decrease in the cosmic abundance of collapsed dark matter halos capable of hosting star-forming galaxies at early epochs.
+2. Evolution of Characteristic Luminosity $M^\ast$
+   $M^\ast$ brightens from $M^\ast \approx -18$ at $z = 0$ to a maximum brightness of $M^\ast \approx -21$ at Cosmic Noon ($z \sim 2 - 3$), reflecting the peak efficiency of gas accretion onto massive halos. Beyond $z \sim 4$, $M^\ast$ dims slowly as cosmic time becomes too brief to assemble extremely massive stellar systems.
+3. Rapid Decline in Normalization $\Phi^\ast$
+   $\Phi^\ast$ drops by more than two orders of magnitude between $z = 2$ and $z = 10$, reflecting the rapid decrease in the cosmic abundance of collapsed dark matter halos capable of hosting star-forming galaxies at early epochs.
 
 ---
 
@@ -74,11 +74,11 @@ Extensive compilations from HST deep fields (Bouwens et al. 2015, 2021; Finkelst
 ### Unbroken Integration for Total Cosmic Luminosity Density
 The total ultraviolet luminosity density $\rho_{\rm UV}$ per comoving cubic megaparsec is obtained by integrating the product of luminosity and number density from a faint integration limit $L_{\rm lim}$ to infinity
 $$\rho_{\rm UV} = \int_{L_{\rm lim}}^\infty L \Phi(L) dL$$
-Substituting the Schechter function $\Phi(L) dL = \frac{\Phi^*}{L^*} \left(\frac{L}{L^*}\right)^\alpha e^{-L/L^*} dL$
+Substituting the Schechter function $\Phi(L) dL = \frac{\Phi^\ast}{L^\ast} \left(\frac{L}{L^\ast}\right)^\alpha e^{-L/L^\ast} dL$
 $$\rho_{\rm UV} = \frac{\Phi^*}{L^*} \int_{L_{\rm lim}}^\infty L \left(\frac{L}{L^*}\right)^\alpha e^{-L/L^*} dL$$
 Introducing the dimensionless variable substitution
 $$x \equiv \frac{L}{L^*} \implies L = L^* x \implies dL = L^* dx$$
-The lower integration limit transforms to $x_{\rm lim} = L_{\rm lim} / L^*$, while the upper limit remains $\infty$. Substituting into the integral
+The lower integration limit transforms to $x_{\rm lim} = L_{\rm lim} / L^\ast$, while the upper limit remains $\infty$. Substituting into the integral
 $$\rho_{\rm UV} = \frac{\Phi^*}{L^*} \int_{x_{\rm lim}}^\infty (L^* x) x^\alpha e^{-x} (L^* dx) = \Phi^* L^* \int_{x_{\rm lim}}^\infty x^{\alpha + 1} e^{-x} dx$$
 Recall the definition of the upper incomplete Gamma function
 $$\Gamma(s, x_{\rm lim}) \equiv \int_{x_{\rm lim}}^\infty t^{s - 1} e^{-t} dt$$
@@ -91,7 +91,7 @@ Near $x \to 0$, the exponential term approaches unity ($e^{-x} \approx 1$). The 
 $$\int_{x_{\rm lim}}^1 x^{\alpha + 1} dx = \left[ \frac{x^{\alpha + 2}}{\alpha + 2} \right]_{x_{\rm lim}}^1 = \frac{1 - x_{\rm lim}^{\alpha + 2}}{\alpha + 2}$$
 
 Three distinct mathematical and physical cases emerge
-1. Shallow slope ($\alpha > -2$) - The exponent $\alpha + 2 > 0$. As $x_{\rm lim} \to 0$, $x_{\rm lim}^{\alpha + 2} \to 0$. The integral converges cleanly to the complete Gamma function $\Gamma(\alpha + 2)$. The cosmic luminosity budget is dominated by galaxies around $L^*$ (characteristic galaxies). Faint dwarfs contribute negligible total light.
+1. Shallow slope ($\alpha > -2$) - The exponent $\alpha + 2 > 0$. As $x_{\rm lim} \to 0$, $x_{\rm lim}^{\alpha + 2} \to 0$. The integral converges cleanly to the complete Gamma function $\Gamma(\alpha + 2)$. The cosmic luminosity budget is dominated by galaxies around $L^\ast$ (characteristic galaxies). Faint dwarfs contribute negligible total light.
 2. Critical logarithmic divergence ($\alpha = -2.0$) - The integral becomes
 $$\int_{x_{\rm lim}}^1 x^{-1} dx = \ln\left(\frac{1}{x_{\rm lim}}\right) = 0.4 \ln(10) (M_{\rm lim} - M^*)$$
 The total luminosity diverges logarithmically as $M_{\rm lim} \to \infty$. Every decade of lower galaxy luminosity contributes an identical amount of UV photons to the universe!
@@ -137,8 +137,8 @@ This proves that star-forming dwarf galaxies alone produced sufficient Lyman con
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the UV luminosity function plot with absolute magnitude $M_{\rm UV}$ on the horizontal axis (running from bright $-23$ on the left to faint $-15$ on the right) and $\log_{10} \Phi$ on the vertical axis.
 2. Draw the three curves for $z = 0$, $z = 4$, and $z = 8$. Explicitly write the slopes on the blackboard - $\alpha \approx -1.2$ at $z = 0$, $\alpha \approx -1.6$ at $z = 4$, and $\alpha \approx -2.0$ at $z = 8$.
-3. Show the bright-end exponential cutoffs and explain that $M^*$ stays relatively constant around $-21$ between $z = 2$ and $z = 4$ before fading at higher $z$.
-4. Perform the mathematical proof of divergence - write down $\rho_{\rm UV} = \Phi^* L^* \int_{x_{\rm lim}}^\infty x^{\alpha + 1} e^{-x} dx$. Show that for $x \to 0$, the integral converges if $\alpha > -2$, but diverges logarithmically if $\alpha = -2$ and as a power law if $\alpha < -2$.
+3. Show the bright-end exponential cutoffs and explain that $M^\ast$ stays relatively constant around $-21$ between $z = 2$ and $z = 4$ before fading at higher $z$.
+4. Perform the mathematical proof of divergence - write down $\rho_{\rm UV} = \Phi^\ast L^\ast \int_{x_{\rm lim}}^\infty x^{\alpha + 1} e^{-x} dx$. Show that for $x \to 0$, the integral converges if $\alpha > -2$, but diverges logarithmically if $\alpha = -2$ and as a power law if $\alpha < -2$.
 5. Connect this directly to the Epoch of Reionization - explain that because $\alpha \le -2$ at $z \ge 7$, ultra-faint dwarf galaxies dominate the total photon budget. State the required ionizing emission rate $\dot{N}_{\rm ion} \approx 10^{50} \text{ photons s}^{-1} \text{ Mpc}^{-3}$ and show that integrating down to $M_{\rm UV} \approx -13$ satisfies the condition with escape fraction $f_{\rm esc} \approx 15\%$.
 
 ---
