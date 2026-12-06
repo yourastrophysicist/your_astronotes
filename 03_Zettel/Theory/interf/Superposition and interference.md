@@ -68,7 +68,7 @@ this is exactly Michelson's method for measuring stellar diameters in 1920.
 
 interference requires the phase difference between the two paths to be **stable** over the integration time. if some external effect (atmospheric turbulence, mirror vibrations, thermal expansion of an arm) randomizes $\Delta\phi$ on timescales shorter than the integration, the cosine term averages to zero and fringes vanish.
 
-this is why optical interferometry is hard: atmospheric phase fluctuations are $\gg 2\pi$ on $\sim$ ms timescales. either fringes are tracked actively, or the integration is short enough to freeze the atmosphere ([[Speckle interferometry\|speckle interferometry]]).
+this is why optical interferometry is hard: atmospheric phase fluctuations are $\gg 2\pi$ on $\sim$ ms timescales. either fringes are tracked actively, or the integration is short enough to freeze the atmosphere ([[Speckle interferometry|speckle interferometry]]).
 
 radio interferometry has it easier because the wavelengths are longer and the atmosphere is "smoother" (in units of $\lambda$).
 
@@ -80,19 +80,11 @@ this is the central quantum-classical correspondence underlying every interferom
 
 ## scientific figure
 
-![07_Images/Interferometry/young_double_slit_interference.svg](../../../assets/images/young_double_slit_interference.svg)
+![young_double_slit_interference.svg](../../../assets/images/young_double_slit_interference.svg)
 
 reading cue: interference is not an abstract word here. it is literally wave amplitudes adding with a phase difference, producing bright and dark fringes when the path difference changes by fractions of a wavelength.
 
 source: local study diagram generated from the standard Young/Fraunhofer geometry.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Superposition principle**. "The superposition principle, also known as superposition property, states that, for all linear systems, the net response caused by two or more stimuli is the sum of the responses that would have been caused by each stimulus individually. So that if input A produces response X, and input B produces response Y, then input (A + B) produces response (X + Y)." ([Wikipedia](https://en.wikipedia.org/wiki/Superposition_principle))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -104,7 +96,13 @@ source: local study diagram generated from the standard Young/Fraunhofer geometr
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Superposition principle**. "The superposition principle, also known as superposition property, states that, for all linear systems, the net response caused by two or more stimuli is the sum of the responses that would have been caused by each stimulus individually. So that if input A produces response X, and input B produces response Y, then input (A + B) produces response (X + Y)." ([Wikipedia](https://en.wikipedia.org/wiki/Superposition_principle))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Figure bank - interferometry]]
@@ -115,5 +113,4 @@ source: local study diagram generated from the standard Young/Fraunhofer geometr
 - [[Young experiment as a stellar interferometer]]
 - [[Electromagnetic waves and photons]]
 - [[Astronomical_Interferometry_MOC]]
-
 

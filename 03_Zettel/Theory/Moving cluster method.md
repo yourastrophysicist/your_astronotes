@@ -35,25 +35,11 @@ modern Gaia parallaxes confirm the moving-cluster distance to better than $1\%$,
 - breaks down for distant clusters where proper motions are too small.
 - **internal velocity dispersion** in the cluster broadens the convergent point, limiting precision.
 
-## the modern parallel - parallax-fitting
+## the modern parallel: parallax-fitting
 
 with Gaia, distance to a cluster is now obtained by **inverting parallaxes** of cluster members and averaging (with proper Bayesian treatment of the asymmetry in $1/p$ for noisy $p$). still uses cluster membership criteria from proper motions + radial velocities. effectively the same idea: many stars constraining the same distance jointly beat the single-star precision.
 
-## worked example
-
-for the Hyades, the convergent point is $\theta = 30^\circ$ from a member with $\mu = 0.11''$/yr and $v_r = 39$ km/s. the tangential velocity is $v_t = v_r\tan\theta = 22.5$ km/s, and
-
-$$d = \frac{v_t}{4.74\,\mu} = \frac{22.5}{4.74 \times 0.11} = 43\ \text{pc}$$
-
-Gaia gives 47 pc for the centre.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Moving-cluster method**. "In astrometry, the moving-cluster method and the closely related convergent point method are means, primarily of historical interest, for determining the distance to star clusters. They were used on several nearby clusters in the first half of the 1900s to determine distance. The moving-cluster method is now largely superseded by other, usually more accurate distance measures." ([Wikipedia](https://en.wikipedia.org/wiki/Moving-cluster_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+Source 2026: [[2026_Distance_ladder]] (not covered in Cassata's 2026 distance ladder deck; for cluster geometric methods in the deck, see [[Dynamic parallax and eclipsing binaries]] slides 30-31).
 
 ## see also
 
@@ -80,9 +66,14 @@ Gaia gives 47 pc for the centre.
 *Distance formula: d = v_r * tan theta / (4.74 * mu).*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Moving-cluster method**. "In astrometry, the moving-cluster method and the closely related convergent point method are means, primarily of historical interest, for determining the distance to star clusters. They were used on several nearby clusters in the first half of the 1900s to determine distance. The moving-cluster method is now largely superseded by other, usually more accurate distance measures." ([Wikipedia](https://en.wikipedia.org/wiki/Moving-cluster_method))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Astrophysics_MOC]]
-
 

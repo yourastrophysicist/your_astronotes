@@ -171,31 +171,16 @@ so the "small" $\Omega_{0\gamma}$ is the dilution of a once-dominant fluid by $1
 
 ## the conceptual diagram
 
-```
-                Planck distribution f(ν) = 1/(e^{hν/kT}-1)
-                                |
-              g=2 polarisations + 4πp²dp/(2πℏ)³
-                                |
-                                v
-                  number spectrum dn/dν
-              /                        \
-       integrate                   weight by hν, integrate
-            |                              |
-            v                              v
-   n_γ = (2ζ(3)/π²)(kT/ℏc)³        ρ_γ = (π²/15)(kT)⁴/(ℏc)³
-            |                              |
-       T = 2.725 K                   T = 2.725 K
-            |                              |
-            v                              v
-       411 cm⁻³                       4.18e-13 erg/cm³
-                                          |
-                                    /ρ_crit, h²
-                                          v
-                              Ω_{0γ} = 2.47e-5 h⁻²
-                                          |
-                                      vs Ω_m
-                                          v
-                                  z_eq ≈ 3300
+```mermaid
+flowchart TD
+    A["Planck occupation f = 1/(e^(hν/kT) − 1)"] --> B["g = 2 polarisations × 4πp²dp/(2πħ)³"]
+    B --> C["number spectrum dn/dν"]
+    C -- "integrate" --> D["n_γ = (2ζ(3)/π²)(kT/ħc)³"]
+    C -- "weight by hν, integrate" --> E["ρ_γ = (π²/15)(kT)⁴/(ħc)³"]
+    D -- "T = 2.725 K" --> F["n_γ ≈ 411 cm⁻³"]
+    E -- "T = 2.725 K" --> G["ρ_γ ≈ 4.18×10⁻¹³ erg cm⁻³"]
+    G -- "divide by ρ_crit" --> H["Ω_γ h² ≈ 2.47×10⁻⁵"]
+    H -- "compare with Ω_m" --> I["z_eq ≈ 3300"]
 ```
 
 ---
@@ -207,18 +192,6 @@ a Bose-Einstein gas with two polarisations and zero chemical potential at $T = 2
 every line of the photon-budget result comes from two ingredients: the Planck shape (set by equilibrium thermodynamics in the first months), and the temperature today (set by FIRAS in $1990$). everything else is bookkeeping.
 
 ---
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Cosmic microwave background|500](https://commons.wikimedia.org/wiki/Special:FilePath/Cosmic_Microwave_Background_%28CMB%29.jpeg?width=600)
-*This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature fluctuations that correspond to regions of slightly different densities* ([Commons file page](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_%28CMB%29.jpeg), ESA and the Planck Collaboration, CC BY 4.0, as used on the Wikipedia article [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-
-- **Cosmic microwave background**. "The cosmic microwave background (CMB, CMBR), or relic radiation, is microwave radiation that fills all space in the observable universe. With a standard optical telescope, the background space between stars and galaxies is almost completely dark. However, a sufficiently sensitive radio telescope detects a faint background glow that is almost uniform and is not associated with any star, galaxy, or other object." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -234,7 +207,17 @@ every line of the photon-budget result comes from two ingredients: the Planck sh
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Cosmic microwave background|500](https://commons.wikimedia.org/wiki/Special:FilePath/Cosmic_Microwave_Background_%28CMB%29.jpeg?width=600)
+*This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature fluctuations that correspond to regions of slightly different densities* ([Commons file page](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_%28CMB%29.jpeg), ESA and the Planck Collaboration, CC BY 4.0, as used on the Wikipedia article [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
+
+- **Cosmic microwave background**. "The cosmic microwave background (CMB, CMBR), or relic radiation, is microwave radiation that fills all space in the observable universe. With a standard optical telescope, the background space between stars and galaxies is almost completely dark. However, a sufficiently sensitive radio telescope detects a faint background glow that is almost uniform and is not associated with any star, galaxy, or other object." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
+- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CMB - discovery and blackbody spectrum]]
@@ -242,5 +225,4 @@ every line of the photon-budget result comes from two ingredients: the Planck sh
 - [[Cosmic_inventory_photons]]
 - [[Distance ladder derivations]]
 - [[Planck law Wien Stefan-Boltzmann]]
-
 

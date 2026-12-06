@@ -37,7 +37,7 @@ instead, choose any affine parameter $\lambda$ such that the geodesic equation h
 several conveniences:
 1. the **inner product** $g_{\mu\nu}\dot x^\mu \dot x^\nu$ is constant along the geodesic: $\frac{d}{d\lambda}(g\dot x \dot x) = 2g_{\mu\nu}\dot x^\mu (\dot x^\nu \nabla \dot x^\nu) = 0$ if $\nabla\dot x = 0$. so timelike $\to$ stays timelike. null $\to$ stays null.
 2. the geodesic equation is the simplest form $\ddot x + \Gamma\dot x\dot x = 0$.
-3. **conservation laws** from Killing vectors give $\xi_\mu\dot x^\mu = $ const. this constant has clean physical meaning (energy, angular momentum) only with affine $\lambda$.
+3. **conservation laws** from Killing vectors give $\xi_\mu\dot x^\mu =$ const. this constant has clean physical meaning (energy, angular momentum) only with affine $\lambda$.
 4. the **affine parameter is unique** up to $\lambda \to a\lambda + b$, so up to physical scaling.
 
 ## non-affine parameterisations
@@ -45,18 +45,6 @@ several conveniences:
 sometimes useful to use a different parameter. for example, in computing photon paths, you might use the radial coordinate $r$ as the parameter, getting $r(\phi)$ rather than $r(\lambda)$. this gives a non-affine parametrization, and the geodesic equation has extra terms.
 
 practical: convert to an affine parameter when doing physics. convert back when comparing to coordinate-based observation.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Affine connection|500](https://commons.wikimedia.org/wiki/Special:FilePath/Parallel_transport_sphere.svg?width=600)
-*An affine connection on the sphere rolls the affine tangent plane from one point to another. As it does so, the point of contact traces out a curve in the plane: the development* ([Commons file page](https://commons.wikimedia.org/wiki/File:Parallel_transport_sphere.svg), Silly rabbit at English Wikipedia, CC BY-SA 3.0, as used on the Wikipedia article [Affine connection](https://en.wikipedia.org/wiki/Affine_connection))
-
-- **Affine connection**. "In differential geometry, an affine connection is a geometric object on a smooth manifold which connects nearby tangent spaces, so it permits tangent vector fields to be differentiated as if they were functions on the manifold with values in a fixed vector space. Connections are among the simplest methods of defining differentiation of the sections of vector bundles." ([Wikipedia](https://en.wikipedia.org/wiki/Affine_connection))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -69,12 +57,21 @@ practical: convert to an affine parameter when doing physics. convert back when 
 - [[Ch 3 - A First Look at Geodesics]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Affine connection|500](https://commons.wikimedia.org/wiki/Special:FilePath/Parallel_transport_sphere.svg?width=600)
+*An affine connection on the sphere rolls the affine tangent plane from one point to another. As it does so, the point of contact traces out a curve in the plane: the development* ([Commons file page](https://commons.wikimedia.org/wiki/File:Parallel_transport_sphere.svg), Silly rabbit at English Wikipedia, CC BY-SA 3.0, as used on the Wikipedia article [Affine connection](https://en.wikipedia.org/wiki/Affine_connection))
+
+- **Affine connection**. "In differential geometry, an affine connection is a geometric object on a smooth manifold which connects nearby tangent spaces, so it permits tangent vector fields to be differentiated as if they were functions on the manifold with values in a fixed vector space. Connections are among the simplest methods of defining differentiation of the sections of vector bundles." ([Wikipedia](https://en.wikipedia.org/wiki/Affine_connection))
+- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Geodesic equation]]
 - [[Killing vectors and conserved quantities]]
 - [[Timelike vs null vs spacelike]]
 - [[General_Relativity_MOC]]
-
 

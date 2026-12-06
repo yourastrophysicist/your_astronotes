@@ -39,18 +39,6 @@ the 2G fraction averages ~65% across the survey, increases with cluster mass, + 
 
 this is the central problem of Stellar Astrophysics today: GCs are not SSPs, the Na-O anti-correlation reflects hot proton-capture nucleosynthesis, + something polluted the cluster gas before the 2G formed. who the polluter was remains the open question (see [[Polluter scenarios for second-generation GC stars]]).
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Globular cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Globular_Cluster_M2.jpg?width=600)
-*Lead figure of the Wikipedia article Globular cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Globular_Cluster_M2.jpg), NASA Hubble, CC BY 2.0, as used on the Wikipedia article [Globular cluster](https://en.wikipedia.org/wiki/Globular_cluster))
-
-- **Globular cluster**. "A globular cluster is a spheroidal conglomeration of stars that is bound together by gravity, with a higher concentration of stars towards its center. It can contain anywhere from tens of thousands to many millions of member stars, all orbiting in a stable, compact formation. This contrasts with open clusters, where the stars are only loosely bound and more easily disrupted." ([Wikipedia](https://en.wikipedia.org/wiki/Globular_cluster))
-- **Multiple populations in globular clusters. Lessons learned from the Milky Way globular clusters**. "Recent progress in studies of globular clusters has shown that they are not simple stellar populations, being rather made of multiple generations. Evidence stems both from photometry and spectroscopy. A new paradigm is then arising for the formation of massive star clusters, which includes several episodes of star formation." ([arXiv:1201.6526](https://arxiv.org/abs/1201.6526))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Na O anticorrelation]]
@@ -67,104 +55,114 @@ this is the central problem of Stellar Astrophysics today: GCs are not SSPs, the
 
 ---
 
-## Complete Lecture Slide Panels & Observational Evidence (Lecture 15 - Multiple Stellar Populations I - Discovery & Light Elements)
+## Complete Lecture Slide Panels & Observational Evidence (Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements)
 
 > **Context**: *Spectroscopic Na-O and Mg-Al anticorrelations, high-temperature CNO/NeNa/MgAl burning cycles, and HST UV filter sensitivity to C, N, O molecular bands.*
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
 ![L15_p05_chromosome_map_intro-05.png](../../assets/images/L15_p05_chromosome_map_intro-05.png)
-*Figure P15-01: L15_p05_chromosome_map_intro-05.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-01: L15_p05_chromosome_map_intro-05.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_01.png](../../assets/images/LAntonino_p15_01.png)
-*Figure P15-02: LAntonino_p15_01.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-02: LAntonino_p15_01.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_02.png](../../assets/images/LAntonino_p15_02.png)
-*Figure P15-03: LAntonino_p15_02.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-03: LAntonino_p15_02.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_03.png](../../assets/images/LAntonino_p15_03.png)
-*Figure P15-04: LAntonino_p15_03.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-04: LAntonino_p15_03.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_04.png](../../assets/images/LAntonino_p15_04.png)
-*Figure P15-05: LAntonino_p15_04.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-05: LAntonino_p15_04.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_05.png](../../assets/images/LAntonino_p15_05.png)
-*Figure P15-06: LAntonino_p15_05.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-06: LAntonino_p15_05.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_06.png](../../assets/images/LAntonino_p15_06.png)
-*Figure P15-07: LAntonino_p15_06.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-07: LAntonino_p15_06.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_07.png](../../assets/images/LAntonino_p15_07.png)
-*Figure P15-08: LAntonino_p15_07.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-08: LAntonino_p15_07.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_08.png](../../assets/images/LAntonino_p15_08.png)
-*Figure P15-09: LAntonino_p15_08.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-09: LAntonino_p15_08.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_09.png](../../assets/images/LAntonino_p15_09.png)
-*Figure P15-10: LAntonino_p15_09.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-10: LAntonino_p15_09.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_10.png](../../assets/images/LAntonino_p15_10.png)
-*Figure P15-11: LAntonino_p15_10.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-11: LAntonino_p15_10.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_11.png](../../assets/images/LAntonino_p15_11.png)
-*Figure P15-12: LAntonino_p15_11.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-12: LAntonino_p15_11.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_12.png](../../assets/images/LAntonino_p15_12.png)
-*Figure P15-13: LAntonino_p15_12.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-13: LAntonino_p15_12.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_13.png](../../assets/images/LAntonino_p15_13.png)
-*Figure P15-14: LAntonino_p15_13.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-14: LAntonino_p15_13.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_14.png](../../assets/images/LAntonino_p15_14.png)
-*Figure P15-15: LAntonino_p15_14.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-15: LAntonino_p15_14.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_15.png](../../assets/images/LAntonino_p15_15.png)
-*Figure P15-16: LAntonino_p15_15.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-16: LAntonino_p15_15.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_16.png](../../assets/images/LAntonino_p15_16.png)
-*Figure P15-17: LAntonino_p15_16.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-17: LAntonino_p15_16.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_17.png](../../assets/images/LAntonino_p15_17.png)
-*Figure P15-18: LAntonino_p15_17.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-18: LAntonino_p15_17.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_18.png](../../assets/images/LAntonino_p15_18.png)
-*Figure P15-19: LAntonino_p15_18.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-19: LAntonino_p15_18.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_19.png](../../assets/images/LAntonino_p15_19.png)
-*Figure P15-20: LAntonino_p15_19.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-20: LAntonino_p15_19.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_20.png](../../assets/images/LAntonino_p15_20.png)
-*Figure P15-21: LAntonino_p15_20.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-21: LAntonino_p15_20.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_21.png](../../assets/images/LAntonino_p15_21.png)
-*Figure P15-22: LAntonino_p15_21.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-22: LAntonino_p15_21.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_22.png](../../assets/images/LAntonino_p15_22.png)
-*Figure P15-23: LAntonino_p15_22.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-23: LAntonino_p15_22.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_23.png](../../assets/images/LAntonino_p15_23.png)
-*Figure P15-24: LAntonino_p15_23.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-24: LAntonino_p15_23.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_24.png](../../assets/images/LAntonino_p15_24.png)
-*Figure P15-25: LAntonino_p15_24.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-25: LAntonino_p15_24.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![LAntonino_p15_25.png](../../assets/images/LAntonino_p15_25.png)
-*Figure P15-26: LAntonino_p15_25.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-26: LAntonino_p15_25.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![Lecture15_p15-15.png](../../assets/images/Lecture15_p15-15.png)
-*Figure P15-27: Lecture15_p15-15.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-27: Lecture15_p15-15.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![Lecture15_p25-25.png](../../assets/images/Lecture15_p25-25.png)
-*Figure P15-28: Lecture15_p25-25.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-28: Lecture15_p25-25.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![Lecture15_p35-35.png](../../assets/images/Lecture15_p35-35.png)
-*Figure P15-29: Lecture15_p35-35.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-29: Lecture15_p35-35.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 ![Lecture15_p5-05.png](../../assets/images/Lecture15_p5-05.png)
-*Figure P15-30: Lecture15_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 15 - Multiple Stellar Populations I: Discovery & Light Elements.*
+*Figure P15-30: Lecture15_p5-05.png — Observational data, CMD morphology, and diagnostics from Lecture 15 — Multiple Stellar Populations I: Discovery & Light Elements.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Globular cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Globular_Cluster_M2.jpg?width=600)
+*Lead figure of the Wikipedia article Globular cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Globular_Cluster_M2.jpg), NASA Hubble, CC BY 2.0, as used on the Wikipedia article [Globular cluster](https://en.wikipedia.org/wiki/Globular_cluster))
+
+- **Globular cluster**. "A globular cluster is a spheroidal conglomeration of stars that is bound together by gravity, with a higher concentration of stars towards its center. It can contain anywhere from tens of thousands to many millions of member stars, all orbiting in a stable, compact formation. This contrasts with open clusters, where the stars are only loosely bound and more easily disrupted." ([Wikipedia](https://en.wikipedia.org/wiki/Globular_cluster))
+- **Multiple populations in globular clusters. Lessons learned from the Milky Way globular clusters**. "Recent progress in studies of globular clusters has shown that they are not simple stellar populations, being rather made of multiple generations. Evidence stems both from photometry and spectroscopy. A new paradigm is then arising for the formation of massive star clusters, which includes several episodes of star formation." ([arXiv:1201.6526](https://arxiv.org/abs/1201.6526))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bulge CMD complications]]
@@ -188,5 +186,4 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Type I and Type II GCs]]
 - [[eMSTO and multiple populations connection]]
 - [[Stellar_Astrophysics_MOC]]
-
 

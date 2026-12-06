@@ -2,88 +2,86 @@
 layout: "default"
 title: "Cosmological evolution of perturbations in the cosmic fluid"
 ---
-in the early universe, small density perturbations evolved according to **gravitational instability** in an expanding background. their **linear growth** is the core of cosmological perturbation theory + the basis for predicting CMB anisotropies + LSS today.
+small density perturbations in an expanding Friedmann universe evolve under the competition between self-gravity, pressure support, and Hubble expansion, providing the linear foundation for both CMB anisotropies and large-scale structure.
 
-## the perturbed fluid
+## definition
 
-write the cosmic density as $\rho(\vec x, t) = \bar\rho(t)[1 + \delta(\vec x, t)]$ with $\delta$ the **density contrast**. in the linear regime $\lvert \delta\rvert \ll 1$, evolution follows linear ODEs.
+Wikipedia ([Cosmological perturbation theory](https://en.wikipedia.org/wiki/Cosmological_perturbation_theory)): cosmological perturbation theory describes the evolution of small inhomogeneities around a homogeneous and isotropic Friedmann-Lemaitre-Robertson-Walker background metric.
 
-multiple fluids (photons, baryons, dark matter, neutrinos) couple via gravity + radiation pressure (for charged species).
+the professor (course notes, Section 3, pp. 3.1-3.10; Cassata slides, Topic 1, slides 1-35): write the perturbed cosmic fluid as $\rho(\vec r, t) = \bar\rho(t)[1 + \Delta(\vec r, t)]$, $\vec v = H\vec r + \vec u$, and $\Phi = \bar\Phi + \phi$, where $\Delta$ (or $\delta$) is the dimensionless density contrast and $\vec u$ is the peculiar velocity. Inside the horizon ($\lambda \ll c/H$) and for non-relativistic matter, Newtonian fluid mechanics in comoving coordinates $\vec x = \vec r/a(t)$ is valid.
 
-## the linear evolution
+## the linear fluid equations (notes pp. 3.3-3.10)
 
-key linear equations:
-- **continuity**: $\dot\delta = -\theta + 3\dot\Phi$ ($\theta$ = velocity divergence, $\Phi$ = gravitational potential).
-- **Euler**: $\dot\theta = -H\theta + \nabla^2 \Phi/a^2 - \nabla^2 P/(\rho a^2)$ (with $P$ pressure).
-- **Poisson** (in expanding background): $\nabla^2\Phi/a^2 = 4\pi G\bar\rho\,\delta$.
+assumptions: sub-horizon scales ($\lambda \ll c/H$), non-relativistic fluid ($P \ll \rho c^2$), linear regime ($|\Delta| \ll 1$, products of first-order quantities dropped), adiabatic (isentropic) perturbations ($\delta P = c_s^2 \bar\rho \Delta$).
 
-closure: equation of state $P = w\rho$ + entropy generation specifies the fluid.
+1. **continuity equation** (mass conservation in comoving coordinates, notes eq. 3.10):
+   $$\dot\Delta + \frac{1}{a}\nabla\cdot\vec u = 0$$
+2. **Euler equation** (momentum conservation with Hubble drag $H\vec u$, notes eq. 3.14):
+   $$\dot{\vec u} + H\vec u = -\frac{1}{a}\nabla\phi - \frac{c_s^2}{a}\nabla\Delta$$
+3. **Poisson equation** (self-gravity of the perturbation):
+   $$\nabla^2\phi = 4\pi G \bar\rho a^2 \Delta$$
 
-## the species
+differentiating continuity in time, substituting $\nabla\cdot\dot{\vec u}$ from Euler, and using Poisson gives the master linear perturbation equation in Fourier space ($\nabla^2 \to -k^2$):
+$$\ddot\Delta_k + 2H\dot\Delta_k + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho\right)\Delta_k = 0$$
 
-different cosmic species evolve differently:
+checks: in the static limit ($H = 0$, $a = 1$) this reduces to the classical Jeans equation with exponential collapse above $\lambda_J$. In an expanding universe, the $2H\dot\Delta_k$ Hubble friction turns exponential collapse into power-law growth ($\Delta \propto a$ in a matter-dominated universe).
 
-### dark matter
-collisionless, pressureless ($w = 0$). evolves only by gravity. perturbations grow as:
-- **radiation era**: $\delta_{\rm DM} \propto \log a$ (Meszaros effect).
-- **matter era**: $\delta_{\rm DM} \propto a$.
+## evolution by species and regime
 
-### baryons
-coupled to photons via Compton scattering until decoupling ($z \sim 1100$). before decoupling: oscillate as photon-baryon fluid (acoustic oscillations).
+- **cold dark matter ($c_s \approx 0$):** pressureless, so all scales are Jeans-unstable. On sub-horizon scales during radiation domination, Hubble drag from radiation stalls CDM growth to $\Delta_{\rm DM} \propto \ln a$ (the Meszaros effect, exact solution $D(y) = 1 + \frac{3}{2}y$ with $y = a/a_{\rm eq}$). After matter-radiation equality ($z_{\rm eq} \approx 3400$), $\Delta_{\rm DM} \propto a$.
+- **baryons:** tightly coupled to photons by Thomson scattering until recombination ($z \approx 1100$), with sound speed $c_s \approx c/\sqrt{3}$. Baryon perturbations oscillate as acoustic waves before decoupling, then fall rapidly into pre-existing dark-matter potential wells once photon pressure drops away.
+- **photons ($w = 1/3$):** oscillate in the photon-baryon fluid before decoupling, then free-stream as the CMB.
+- **neutrinos:** free-stream after $T \sim 1$ MeV, damping small-scale perturbations below their free-streaming length.
 
-after decoupling: baryons fall into pre-existing dark-matter potentials. baryon perturbations rapidly catch up with DM.
+## transfer function and Meszaros turnover
 
-### photons
-$w = 1/3$, pressure-supported. perturbations propagate as **sound waves** in the photon-baryon fluid before decoupling. after decoupling: free-stream.
-
-### neutrinos
-free-streaming after $z \sim 10^{10}$. damp small-scale perturbations.
-
-## the regimes
-
-### super-horizon ($\lambda > c/H$)
-gravity-dominated, no pressure response (causality). perturbations grow following gauge-invariant equations.
-
-### sub-horizon, radiation era
-pressure dominates, growth suppressed. dark-matter perturbations grow logarithmically.
-
-### sub-horizon, matter era
-gravity dominates, growth as $\delta \propto a$. structures form.
-
-## the Meszaros effect
-
-before matter-radiation equality, radiation pressure prevents matter perturbations from growing efficiently. result: scales that entered the horizon during the radiation era are **suppressed** relative to scales that entered after.
-
-this gives a **break in the matter power spectrum** at the equality scale $k_{\rm eq}$. observable in galaxy surveys.
-
-## the transfer function
-
-start with primordial inflationary spectrum $P_{\rm prim}(k) \propto k^{n_s - 1}$ (slightly tilted $n_s = 0.965$). multiply by a **transfer function** $T^2(k)$ encoding evolution:
+modes that enter the horizon before matter-radiation equality ($k > k_{\rm eq} = a_{\rm eq} H_{\rm eq}/c \approx 0.015\,h\,\text{Mpc}^{-1}$) suffer Meszaros stagnation during the radiation era, suppressing their amplitude by $(k_{\rm eq}/k)^2$ relative to super-horizon modes. The late-time linear power spectrum is
 $$P(k, z) = P_{\rm prim}(k)\,T^2(k)\,D^2(z)$$
+with $T(k) \approx 1$ for $k \ll k_{\rm eq}$ and $T(k) \propto k^{-2}\ln(k/k_{\rm eq})$ for $k \gg k_{\rm eq}$, producing the turnover peak in $P(k)$ at $k_{\rm eq}$ (see [[Matter power spectrum and BAO]]).
 
-with $D(z)$ the linear growth factor. $T(k)$:
-- $T \approx 1$ for $k < k_{\rm eq}$ (matter-era growth, undamped).
-- $T \propto k^{-2}$ for $k > k_{\rm eq}$ (radiation-era suppression).
+![obscos_notes_s3_p151.png](../../assets/images/obscos_notes_s3_p151.png)
+*Evolution of the linear density contrast $\log \Delta(a)$ against $\log a$ for open matter-only models ($\Omega_\Lambda = 0$, $\Omega_0 = 1, 0.3, 0.1, 0.01$), normalised to $\Delta = 10^{-3}$ at $z = 1000$; growth freezes once $1+z \lesssim \Omega_m^{-1}$ (course notes, Section 3, Fig. 3.1, p. 3.18).*
 
-$P(k)$ peaks at $k_{\rm eq} \sim 0.01\,h\,$Mpc$^{-1}$. observed in SDSS, BOSS, eBOSS, DESI.
+## what the professor stresses
 
-## the BAO + acoustic peaks
+- the exact algebra moving from physical coordinates $\vec r$ to comoving coordinates $\vec x = \vec r/a$ (Cassata slides, Topic 1, appendix slides 50-60; notes pp. 3.4-3.9).
+- the physical meaning of the $2H\dot\Delta$ Hubble-friction term and why expansion changes exponential growth into power-law growth $\Delta \propto t^{2/3} \propto a$ (notes pp. 3.13-3.15).
+- adiabatic (isentropic) vs isocurvature perturbations (notes pp. 3.10, 3.23); CMB observations favour adiabatic initial conditions.
+- why baryons alone cannot form galaxies by $z = 0$ starting from $\Delta \sim 10^{-5}$ at $z = 1100$, requiring cold dark matter to grow earlier.
 
-before recombination, the photon-baryon fluid oscillates. the sound horizon at recombination $r_s \sim 150$ Mpc imprints:
-- the **CMB acoustic peaks**.
-- a **bump** in the matter correlation function at $r_s$, the **BAO**.
+## likely oral questions
 
-both observed, both consistent with $\Lambda$CDM.
-
-## the non-linear regime
-
-once $\delta \gtrsim 1$, the linear theory breaks down. perturbations collapse into halos via **spherical collapse** (when $\delta_c = 1.686$ at the linear level) + go non-linear. structure formation continues hierarchically.
-
-see [[Spherical collapse]] + [[Press-Schechter halo mass function]] + [[N-body simulations]].
+- *derive the linear perturbation equation from continuity, Euler, and Poisson.* state comoving coordinates, differentiate continuity, insert divergence of Euler and Poisson, Fourier transform.
+- *why does a dark-matter perturbation stall in the radiation era?* radiation drives $H^2 \gg 4\pi G\bar\rho_m$, so the gravity source term is negligible compared to Hubble drag, giving $\ddot\Delta + \dot\Delta/t = 0 \implies \Delta \propto \ln t$ (Meszaros effect).
+- *when does Newtonian perturbation theory fail?* on super-horizon scales ($\lambda > c/H$), where gauge choices (synchronous vs conformal Newtonian) and general relativity are required, and in the nonlinear regime ($\Delta \gtrsim 1$).
 
 ## where it goes wrong
 
-- Newtonian perturbation theory is valid only inside the horizon.
+- forgetting the factor of $2$ in the Hubble friction term $2H\dot\Delta$ (one $H$ comes from differentiating $1/a$ in continuity, the second from Hubble drag $H\vec u$ in Euler).
+- applying Newtonian perturbation equations outside the Hubble horizon ($\lambda > c/H$) or when $\Delta \gtrsim 1$.
+
+## sources
+
+- course notes, Section 3, pp. 3.1-3.28, Fig. 3.1 (p. 3.18), Fig. 3.2 (p. 3.21), Appendix A3 (pp. 3.29-3.36)
+- Cassata slides, `Evolution of density perturbations in the cosmic fluid.pdf`, slides 1-60
+- Wikipedia, [Cosmological perturbation theory](https://en.wikipedia.org/wiki/Cosmological_perturbation_theory)
+- Peebles 1980, *The Large-Scale Structure of the Universe* (Princeton University Press)
+- Meszaros 1974, A&A 37, 225
+
+## changes 2026-11-29
+
+- replaced four mislinked Enia lensing slides (`obscos_lesson2_p10/25/40/55`) with the actual Section 3 course-notes figure (`obscos_notes_s3_p151.png`), added Wikipedia definition, professor equation references, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Jeans analysis in expanding universe]]
+- [[Growth factor D(z)]]
+- [[Peculiar velocities of galaxies and structures]]
+- [[Matter power spectrum and BAO]]
+- [[Spherical collapse]]
+- [[Press-Schechter formalism]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -93,47 +91,8 @@ see [[Spherical collapse]] + [[Press-Schechter halo mass function]] + [[N-body s
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Linear evolution of perturbations in expanding universe]]
-- [[Linear vs nonlinear regime]]
-- [[Jeans analysis in expanding universe]]
-- [[Growth factor D(z)]]
-- [[Spherical collapse]]
-- [[Press-Schechter halo mass function]]
-- [[Matter power spectrum and BAO]]
-- [[CMB power spectrum]]
-- [[Matter radiation equality]]
-- [[Inflation overview]]
-- [[N-body simulations]]
-- [[Observational_Cosmology_MOC]]
-
----
-
-### Observational Cosmology Data Panels & Visual Evidence
-
-![obscos_lesson2_p10.png](../../assets/images/obscos_lesson2_p10.png)
-*Relativistic perturbation gauge choices: Synchronous gauge vs Conformal Newtonian (longitudinal) gauge.*
-
-
-![obscos_lesson2_p25.png](../../assets/images/obscos_lesson2_p25.png)
-*Bardeen gauge-invariant potentials $\Phi$ and $\Psi$, and Einstein field equations for scalar perturbations.*
-
-
-![obscos_lesson2_p40.png](../../assets/images/obscos_lesson2_p40.png)
-*Transfer function $T(k)$: suppression of small-scale power $k > k_{\rm eq}$ by $(k/k_{\rm eq})^{-2}$.*
-
-
-![obscos_lesson2_p55.png](../../assets/images/obscos_lesson2_p55.png)
-*Non-linear collapse: spherical top-hat model, turnaround at $\delta_{\rm lin} = 1.06$, virialization at $\Delta_{\rm vir} \approx 178$.*
-
-
-
 ## Linked References
 
 - [[Linear vs nonlinear regime]]
 - [[Perturbations in an expanding universe]]
 - [[Observational_Cosmology_MOC]]
-
-

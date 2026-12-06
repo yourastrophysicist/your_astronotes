@@ -55,7 +55,6 @@ where
 - $\lambda$ is the **mean free path**, that is the average distance traveled in the absorber before an interaction takes place
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -66,12 +65,10 @@ where
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Compton Telescope]]
 - [[Photoelectric absorption]]
 - [[Processes of photon-matter interaction]]
 - [[Lab_High-Energy_MOC]]
-
 

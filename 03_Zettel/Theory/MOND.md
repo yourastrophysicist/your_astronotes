@@ -8,14 +8,14 @@ Parent [[Astrophysics_of_Galaxies_MOC]] · [[Dark matter rotation curves]] · [[
 
 ## 1. Physical Motivation and Fundamental Acceleration Scale
 
-Modified Newtonian Dynamics (MOND) was formulated by Mordehai Milgrom in 1983 as an alternative hypothesis to non-baryonic dark matter. Rather than postulating large halos of undetected collisionless particles, MOND posits that the laws of gravitation or inertia deviate from standard Newtonian physics in the regime of extremely low accelerations.
+Modified Newtonian Dynamics (MOND) was formulated by Mordehai Milgrom in 1983 as an alternative hypothesis to non-baryonic dark matter. Rather than postulating vast halos of undetected collisionless particles, MOND posits that the laws of gravitation or inertia deviate from standard Newtonian physics in the regime of extremely low accelerations.
 
 ### The Universal Acceleration Scale $a_0$
 
 Milgrom recognized that the mass discrepancy in galaxies appears not at a characteristic spatial scale, but whenever the gravitational acceleration falls below a universal threshold
-$$a_0 \approx 1.2 \times 10^{-10} \text{ m s}^{-2} = 1.2 \text{ \AA} \text{ s}^{-2}$$
+$$a_0 \approx 1.2 \times 10^{-10} \text{ m s}^{-2} = 1.2 \text{ Å} \text{ s}^{-2}$$
 
-Cosmological coincidence - This empirical acceleration constant is very close to cosmic acceleration scales formed by the speed of light $c$ and the Hubble constant $H_0$ or the cosmological constant $\Lambda$
+Cosmological coincidence - This empirical acceleration constant is remarkably close to cosmic acceleration scales formed by the speed of light $c$ and the Hubble constant $H_0$ or the cosmological constant $\Lambda$
 $$a_0 \approx \frac{c H_0}{6} \approx \frac{c \sqrt{\Lambda / 3}}{2\pi}$$
 
 In the Solar System and high-surface-brightness stellar cores, gravitational accelerations are orders of magnitude greater than $a_0$ ($g_{\text{Earth}} \approx 9.8 \text{ m s}^{-2} \sim 10^{11} a_0$, at Pluto's orbit $g \sim 10^4 a_0$), ensuring that all classical tests of General Relativity and Newtonian mechanics are preserved.
@@ -134,21 +134,9 @@ This empirical relation demonstrates that the local acceleration in galaxies is 
 
 ### Graph 1. The Radial Acceleration Relation (RAR)
 
-```
-  log10 g_obs (m/s^2)
-     ^
- -8  |                                      / / 1-to-1 Newtonian Line (g_obs = g_bar)
-     |                                    / /   (High surface brightness cores)
- -9  |                                  / /
-     |                                / /
--10  |  . . . . . . . . . . . . . . / / . . . . a_0 ~ 1.2 x 10^(-10) m/s^2
-     |                            / /
--11  |                          / /  <=== Deep-MOND Regime -
-     |                        / /         Slope = 0.5 (g_obs = sqrt(a_0 * g_bar))
--12  |                      / /           (Low surface brightness, dwarfs)
-     +=========================================================================>
-      -13     -12     -11     -10     -9      -8      -7   log10 g_bar (m/s^2)
-```
+![mcgaugh_2016_radial_acceleration_relation.png](../../assets/images/mcgaugh_2016_radial_acceleration_relation.png)
+
+*Radial acceleration relation, McGaugh, Lelli & Schombert (2016): g_obs = g_bar / [1 − exp(−√(g_bar/g†))] with g† = 1.20×10⁻¹⁰ m s⁻². It follows Newton (1:1) at high acceleration and √(g† g_bar) at low acceleration. [arXiv:1609.05917](https://arxiv.org/abs/1609.05917).*
 
 Blackboard presentation notes
 - At high accelerations ($g_{\text{bar}} \gg a_0$) - Data points lie tightly on the 1-to-1 line ($g_{\text{obs}} = g_{\text{bar}}$). No dark matter is needed in the inner regions of bright spirals.
@@ -156,23 +144,11 @@ Blackboard presentation notes
 
 ### Graph 2. The Baryonic Tully-Fisher Relation (BTFR)
 
-```
-  log10 M_baryon (Solar Masses)
-     ^
-12.0 |                                                * (Giant spirals)
-     |                                         *     *
-11.0 |                                  *     *
-     |                           *     *
-10.0 |                    *     *  Unbroken slope = 4.0
-     |             *     *         M_b = v_flat^4 / (G * a_0)
- 9.0 |      *     *
-     |  *  *  (Gas-dominated dwarf irregulars)
- 8.0 +=========================================================================>
-       1.2     1.4     1.6     1.8     2.0     2.2     2.4   log10 v_flat (km/s)
-      (16)    (25)    (40)    (63)   (100)   (158)   (250)   [v_flat in km/s]
-```
+![mcgaugh_2012_baryonic_tully_fisher.png](../../assets/images/mcgaugh_2012_baryonic_tully_fisher.png)
 
-Key points for the blackboard
+*Baryonic Tully-Fisher relation, M_b = 47 V_f⁴ M☉ with V_f in km/s (McGaugh 2012, [arXiv:1107.2934](https://arxiv.org/abs/1107.2934)), against the MOND prediction V_f⁴/(G a₀) for a₀ = 1.2×10⁻¹⁰ m s⁻².*
+
+Key takeaways for the blackboard
 - Range - Extends over 5 orders of magnitude in baryonic mass ($10^7$ to $10^{12} M_\odot$).
 - Gas dwarfs - In faint galaxies ($v_{\text{flat}} < 50 \text{ km s}^{-1}$), gas mass exceeds stellar mass by factors of 10. Even here, galaxies follow the exact same $v^4$ relation, proving that the scaling is with total baryonic mass, not stellar luminosity.
 
@@ -248,7 +224,6 @@ Key points for the blackboard
 ![gal_dm-70.png](../../assets/images/gal_dm-70.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -257,12 +232,10 @@ Key points for the blackboard
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
 - [[Dark matter in dwarf galaxies]]
 - [[Dark matter rotation curves]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

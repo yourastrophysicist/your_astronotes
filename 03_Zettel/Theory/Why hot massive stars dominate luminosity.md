@@ -4,6 +4,8 @@ title: "Why hot massive stars dominate luminosity"
 ---
 a key qualitative result that comes up repeatedly: even though massive stars are rare in number, they dominate the **integrated luminosity** at almost every wavelength shortward of their peak. answer to obs3.pdf in spoken form.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 19-20), 30-31 (non-intersecting Planck curves: more red energy per unit area from a blue star; Wien peak shifting to $2900\text{ \AA}$ at $T = 10^4\text{ K}$; Stefan-Boltzmann $L = 4\pi R^2 \sigma T^4$).
+
 ## the Stefan-Boltzmann scaling
 
 for a star approximated as a blackbody:
@@ -40,7 +42,7 @@ at any wavelength $\lambda$ shortward of the peak of a star's blackbody spectrum
 - **optical** ($400$ to $700$ nm): contributions from F, G, K, and earlier types.
 - **NIR** (J, H, K): K and M giants, also red supergiants.
 
-this is why **UV emission traces young (massive) stars** and is a clean SFR tracer for $\tau \sim 100$ Myr. while **NIR traces old stellar populations** (the integrated mass).
+this is why **UV emission traces young (massive) stars** and is a clean SFR tracer for $\tau \sim 100$ Myr; while **NIR traces old stellar populations** (the integrated mass).
 
 ## consequence for galaxy spectra
 
@@ -50,26 +52,6 @@ the SED of a galaxy at any moment is the **superposition** of contributions from
 - NIR ($\lambda > 1\,\mu$m) traces the integral of past star formation, i.e. the stellar mass.
 
 this is the spectral basis for population-synthesis SED fitting (see [[Stellar population synthesis]] and `obs5.pdf`/`obs7.pdf`).
-
-## worked example
-
-with $L \propto M^{3.5}$, one star of $10\,M_\odot$ shines like $10^{3.5} \approx 3200$ Suns. the Salpeter mass function gives $10^{-2.35} = 0.0045$ such stars for each solar-mass star, per unit mass interval. the light per mass interval is then $0.0045 \times 3200 \approx 14$ times larger at $10\,M_\odot$ than at $1\,M_\odot$.
-
-so the light of a young population comes from the few massive stars, while the mass is in the many small ones.
-
-## where it goes wrong
-
-- this holds only while the massive stars are alive. a $10\,M_\odot$ star lasts $10\ \text{Gyr} \times 10^{-2.5} \approx 30$ Myr.
-- ultraviolet light measures recent star formation, not stellar mass.
-- the mass-to-light ratio of a population rises steadily as it ages, by a factor of ten or more in the optical.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Mass–luminosity relation**. "In astrophysics, the mass–luminosity relation is an empirical and theoretical relationship between a star's mass and its luminosity The relationship is represented by the equation: L L ⊙ = ( M M ⊙ ) a ${\frac {L}{L_{\odot }}}=\left({\frac {M}{M_{\odot }}}\right)^{a}$ where L☉ and M☉ are the luminosity and mass of the Sun and 1 < a < 6. The value a = 3.5 is commonly used for main-sequence stars." ([Wikipedia](https://en.wikipedia.org/wiki/Mass%E2%80%93luminosity_relation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -100,11 +82,16 @@ so the light of a young population comes from the few massive stars, while the m
 *Time evolution: rapid death of massive stars leads to drastic UV drop in stellar populations.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Mass–luminosity relation**. "In astrophysics, the mass–luminosity relation is an empirical and theoretical relationship between a star's mass and its luminosity The relationship is represented by the equation: L L ⊙ = ( M M ⊙ ) a ${\frac {L}{L_{\odot }}}=\left({\frac {M}{M_{\odot }}}\right)^{a}$ where L☉ and M☉ are the luminosity and mass of the Sun and 1 < a < 6. The value a = 3.5 is commonly used for main-sequence stars." ([Wikipedia](https://en.wikipedia.org/wiki/Mass%E2%80%93luminosity_relation))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Mass-luminosity relation]]
 - [[Planck law Wien Stefan-Boltzmann]]
 - [[Observational_Astrophysics_MOC]]
-
 

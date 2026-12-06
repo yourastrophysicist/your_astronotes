@@ -63,6 +63,15 @@ recent observations have located most of them in **diffuse gas in filaments** co
 - the missing baryons were not missing from the budget, only from the count. they were in warm-hot gas.
 - $\Omega_b$ alone depends on $H_0$.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Cosmic_inventory_overview]]
+- [[BBN_overview]]
+- [[Cosmic_inventory_photons]]
+- [[Cosmic_inventory_dark_matter]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -73,17 +82,6 @@ recent observations have located most of them in **diffuse gas in filaments** co
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Cosmic_inventory_overview]]
-- [[BBN_overview]]
-- [[Cosmic_inventory_photons]]
-- [[Cosmic_inventory_dark_matter]]
-
-
-
 ## Linked References
 
 - [[BBN_baryon_to_photon_ratio]]
@@ -99,5 +97,4 @@ recent observations have located most of them in **diffuse gas in filaments** co
 - [[Missing baryons]]
 - [[Reionization]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

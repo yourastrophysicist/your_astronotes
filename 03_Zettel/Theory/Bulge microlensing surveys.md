@@ -72,6 +72,16 @@ the issue remains an active research question. see [[The Galactic Bulge]].
 - **Sumi et al. 2003** (MOA), **Udalski 1992** (OGLE).
 - **Clarkson et al. 2008**: HST proper-motion bulge CMD age $\sim 11$ Gyr (alternative to microlensing).
 
+## see also
+
+- [[The Galactic Bulge]]
+- [[Bulge CMD complications]]
+- [[Age-metallicity relation of Galactic GCs]]
+- [[Atmospheric parameters Teff log g feh vmicro]]
+- [[Spectroscopic determination of metallicity]]
+- [[Stellar_Astrophysics_MOC]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -83,23 +93,10 @@ the issue remains an active research question. see [[The Galactic Bulge]].
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[The Galactic Bulge]]
-- [[Bulge CMD complications]]
-- [[Age-metallicity relation of Galactic GCs]]
-- [[Atmospheric parameters Teff log g feh vmicro]]
-- [[Spectroscopic determination of metallicity]]
-- [[Stellar_Astrophysics_MOC]]
-
-
-
 ## Linked References
 
 - [[Bulge CMD complications]]
 - [[Stellar Astrophysics research citations index]]
 - [[The Galactic Bulge]]
 - [[Stellar_Astrophysics_MOC]]
-
 

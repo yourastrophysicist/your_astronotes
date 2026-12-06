@@ -112,19 +112,11 @@ these are better for some sources (very extended, complex) but CLEAN remains the
 
 ## scientific figure
 
-![07_Images/Interferometry/nrao_snapshot_dirty_image.jpg](../../../assets/images/nrao_snapshot_dirty_image.jpg)
+![nrao_snapshot_dirty_image.jpg](../../../assets/images/nrao_snapshot_dirty_image.jpg)
 
 reading cue: CLEAN starts from a dirty image like this: real sky convolved with the dirty beam. the algorithm removes scaled dirty-beam copies from the brightest residuals, then restores the model with a clean Gaussian beam.
 
 source: S. T. Myers, NRAO Synthesis Imaging Summer School page on snapshot imaging.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **CLEAN (algorithm)**. "The CLEAN algorithm is a computational algorithm to perform a deconvolution on images created in radio astronomy. It was published by Jan Högbom in 1974 and several variations have been proposed since then. The algorithm assumes that the image consists of a number of point sources." ([Wikipedia](https://en.wikipedia.org/wiki/CLEAN_%28algorithm%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -135,7 +127,13 @@ source: S. T. Myers, NRAO Synthesis Imaging Summer School page on snapshot imagi
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **CLEAN (algorithm)**. "The CLEAN algorithm is a computational algorithm to perform a deconvolution on images created in radio astronomy. It was published by Jan Högbom in 1974 and several variations have been proposed since then. The algorithm assumes that the image consists of a number of point sources." ([Wikipedia](https://en.wikipedia.org/wiki/CLEAN_%28algorithm%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aperture synthesis principle]]
@@ -155,5 +153,4 @@ source: S. T. Myers, NRAO Synthesis Imaging Summer School page on snapshot imagi
 - [[Point spread function]]
 - [[Two-element correlator]]
 - [[Astronomical_Interferometry_MOC]]
-
 

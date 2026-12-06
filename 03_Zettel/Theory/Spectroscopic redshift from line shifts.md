@@ -41,7 +41,7 @@ modern redshift codes (RVSAO, redrock, marz) use cross-correlation with a librar
 - **at high $z$ ($z > 5$)**: Ly$\alpha$ is in optical, IGM absorption blueward (Gunn-Peterson trough).
 
 ### stars
-- **radial velocity** rather than redshift. $v_r = c\Delta\lambda/\lambda_{\rm rest}$. typical $\lvert v_r\rvert \lesssim 100$ km/s for Galactic stars.
+- **radial velocity** rather than redshift; $v_r = c\Delta\lambda/\lambda_{\rm rest}$. typical $\lvert v_r\rvert \lesssim 100$ km/s for Galactic stars.
 
 ## the role of $[OIII]\,\lambda 5007$
 
@@ -61,16 +61,12 @@ systematic errors that limit precision:
 
 precision-RV applications (exoplanet detection): $\delta v \sim 0.1$ to $1$ m/s requires $\delta\lambda/\lambda \sim 10^{-9}$, well-controlled echelle spectrograph.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
+<!-- spec-figures -->
+## Figures
 
-![Redshift|500](https://commons.wikimedia.org/wiki/Special:FilePath/Redshift.svg?width=600)
-*Absorption lines in the optical spectrum of a supercluster of distant galaxies (BAS11) (right), as compared to those in the optical spectrum of the Sun (left). Arrows indicating Redshift* ([Commons file page](https://commons.wikimedia.org/wiki/File:Redshift.svg), Georg Wiora (Dr. Schorsch) created this image from the original JPG. Derivative work:Kes47 (talk), CC BY-SA 3.0, as used on the Wikipedia article [Redshift](https://en.wikipedia.org/wiki/Redshift))
-
-- **Redshift**. "In physics, a redshift is an increase in the wavelength, or equivalently, a decrease in the frequency, of electromagnetic radiation (such as light). The opposite change, a decrease in wavelength and increase in frequency and energy, is known as a blueshift." ([Wikipedia](https://en.wikipedia.org/wiki/Redshift))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+![wiki_Redshift.png](../../assets/images/wiki_Redshift.png)
+*lead figure of the Wikipedia article [Redshift](https://en.wikipedia.org/wiki/Redshift). [Redshift.svg](https://commons.wikimedia.org/wiki/File:Redshift.svg), Georg Wiora (Dr. Schorsch) created this image from the original JPG. Derivative , CC BY-SA 3.0, via Wikimedia Commons.*
+<!-- /spec-figures -->
 
 ## see also
 
@@ -81,11 +77,24 @@ precision-RV applications (exoplanet detection): $\delta v \sim 0.1$ to $1$ m/s 
 - [[Stellar velocity from Doppler shift]]
 - [[Hydrogen spectral series]]
 - [[Calcium and CaII H+K]]
-- [[Photometric redshifts]] - cheaper alternative
+- [[Photometric redshifts]] — cheaper alternative
 - [[Multi-object spectroscopy MOS]]
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Redshift|500](https://commons.wikimedia.org/wiki/Special:FilePath/Redshift.svg?width=600)
+*Absorption lines in the optical spectrum of a supercluster of distant galaxies (BAS11) (right), as compared to those in the optical spectrum of the Sun (left). Arrows indicating Redshift* ([Commons file page](https://commons.wikimedia.org/wiki/File:Redshift.svg), Georg Wiora (Dr. Schorsch) created this image from the original JPG. Derivative work:Kes47 (talk), CC BY-SA 3.0, as used on the Wikipedia article [Redshift](https://en.wikipedia.org/wiki/Redshift))
+
+- **Redshift**. "In physics, a redshift is an increase in the wavelength, or equivalently, a decrease in the frequency, of electromagnetic radiation (such as light). The opposite change, a decrease in wavelength and increase in frequency and energy, is known as a blueshift." ([Wikipedia](https://en.wikipedia.org/wiki/Redshift))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Calcium and CaII H+K]]
@@ -93,5 +102,4 @@ precision-RV applications (exoplanet detection): $\delta v \sim 0.1$ to $1$ m/s 
 - [[Stellar velocity from Doppler shift]]
 - [[Wavelength calibration]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

@@ -12,7 +12,6 @@ title: "Killing vectors and symmetries"
 *Question 3 Oral Exam Model Solution: Symmetries and Killing vectors in 2D spacetime $ds^2 = -(1+x^2)dt^2 + dx^2$, Killing equation $\nabla_\mu \xi_\nu + \nabla_\nu \xi_\mu = 0$, and conserved quantities along geodesics.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -21,9 +20,7 @@ title: "Killing vectors and symmetries"
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[General_Relativity_MOC]]
-
 

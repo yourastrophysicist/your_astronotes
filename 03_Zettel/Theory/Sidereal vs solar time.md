@@ -10,7 +10,7 @@ two natural ways to define a "day," and they are not the same.
 
 the **sidereal day** is the interval after which the stars return to the same position in the sky.
 
-equivalently: one full rotation of the Earth with respect to the fixed stars, i.e. with respect to the $\gamma$ point.
+equivalently: one full rotation of the Earth with respect to the fixed stars — i.e. with respect to the $\gamma$ point.
 
 duration: $23$ h $56$ m $4$ s of solar time.
 
@@ -26,18 +26,18 @@ duration: $24$ h, by definition.
 
 ## why the two differ
 
-while the Earth spins on its axis, it is *also* moving around the Sun. so to bring the Sun back to the same apparent position requires the Earth to rotate slightly more than one full sidereal turn, by an extra $\sim 1°$ per day, since Earth advances about $1°$ in its orbit each day ($360°/365.25 \approx 0.986°$).
+while the Earth spins on its axis, it is *also* moving around the Sun. so to bring the Sun back to the same apparent position requires the Earth to rotate slightly more than one full sidereal turn — by an extra $\sim 1°$ per day, since Earth advances about $1°$ in its orbit each day ($360°/365.25 \approx 0.986°$).
 
 that extra little rotation takes about $4$ minutes:
 $$\text{solar day} - \text{sidereal day} \approx 3\,\text{m}\,56\,\text{s}$$
 
-so **sidereal time runs about 4 minutes faster per day than solar time**. over a year (365.25 solar days), this offset accumulates to exactly $24$ h, which is why the night sky on a given solar date repeats year after year.
+so **sidereal time runs about 4 minutes faster per day than solar time**. over a year (365.25 solar days), this offset accumulates to exactly $24$ h — which is why the night sky on a given solar date repeats year after year.
 
 ---
 
 ## time units for $\alpha$ and $h$
 
-both sidereal time and the hour angle $h$ change at the same rate. that's the whole point of measuring along the celestial equator. it is convenient to express them, and right ascension $\alpha$, in **time units**:
+both sidereal time and the hour angle $h$ change at the same rate — that's the whole point of measuring along the celestial equator. it is convenient to express them, and right ascension $\alpha$, in **time units**:
 
 $$24\,\text{h} \leftrightarrow 360°, \qquad 1\,\text{h} \leftrightarrow 15°, \qquad 1\,\text{m} \leftrightarrow 15', \qquad 1\,\text{s} \leftrightarrow 15''$$
 
@@ -53,32 +53,35 @@ point the telescope at a star of known $(\alpha, \delta)$. read the hour angle $
 $$\Theta = h + \alpha$$
 gives the local sidereal time at that instant.
 
-a sidereal clock at the observatory then keeps track of $\Theta$ continuously. solar clocks are no good for astronomy because they drift by 4 minutes a day.
+a sidereal clock at the observatory then keeps track of $\Theta$ continuously. solar clocks are no good for astronomy because they drift by 4 minutes a day. precise work also distinguishes **apparent sidereal time** (referred to the true equinox) from **mean sidereal time** (referred to the mean equinox, removing short-period nutation).
 
 ---
 
-## worked example
+## mean solar time, equation of time, and the analemma
 
-the sidereal day is shorter by $3^{\rm m}56^{\rm s}$. after 30 days the stars rise $30 \times 3.94 = 118$ minutes earlier, about two hours per month and 24 hours per year.
+apparent solar time does not run uniformly for two reasons: (1) Earth's elliptical orbit varies its orbital speed (Kepler's second law), and (2) the Sun moves along the ecliptic rather than the celestial equator, so uniform motion in $\lambda$ does not give uniform motion in $\alpha$.
 
-a rule for planning: at the March equinox the Sun has $\alpha = 0^{\rm h}$, so at local midnight $\Theta = 12^{\rm h}$. each month adds two hours. in mid November, almost 8 months later, the sidereal time at midnight is about $12 + 16 - 24 = 4^{\rm h}$, so objects with $\alpha \approx 4^{\rm h}$ culminate at midnight.
+we therefore define a fictitious **mean Sun** moving at constant angular speed along the celestial equator over one tropical year ($365\text{ d }5\text{ h }48\text{ m }46\text{ s}$):
+$$T_M = h_M + 12^{\rm h}, \qquad T = h_\odot + 12^{\rm h}$$
+where the $12^{\rm h}$ offset starts the civil day at midnight. the **equation of time** is:
+$$E.T. = T - T_M$$
+- positive $E.T.$: true Sun is ahead of mean Sun; negative $E.T.$: true Sun is behind.
+- extrema: $\approx +16$ min in early November, $\approx -14$ min in mid-February.
+- four zero crossings: around 15 April, 13 June, 1 September, and 25 December (not at the equinoxes or solstices; at the vernal equinox $E.T. \approx -7.5$ min, at the autumnal equinox $\approx +7.5$ min).
 
-## where it goes wrong
+photographing the Sun at the same mean solar time over a year traces the **analemma** (a figure-eight): its north-south height comes from $\delta_\odot \in [-\varepsilon, +\varepsilon]$, its east-west width is the equation of time, and its two lobes are unequal because of orbital eccentricity. civil clocks use **zonal time** (standardized time zones), which generally matches neither local mean nor apparent solar time.
 
-- a year has 365.24 solar days but 366.24 sidereal days. the extra turn is the orbit itself.
-- the true Sun does not move uniformly. apparent and mean solar time differ by up to 16 minutes, the equation of time.
-- sidereal time is local. two observatories at different longitudes read different values at the same instant.
+---
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
+## midnight-culminating right ascension
 
-![Sidereal time|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sidereal_Day_poster_%28simple%29.png?width=600)
-*This (somewhat low-res) poster is adapted from James O'Donoghue's amazing animation at File:Sidereal Day versus Solar Day.webm. Any efforts to vectorize this picture is highly appreciated* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sidereal_Day_poster_%28simple%29.png), Dr. James O'Donoghue under YouTube alias "Interplanetary", CC BY 3.0, as used on the Wikipedia article [Sidereal time](https://en.wikipedia.org/wiki/Sidereal_time))
+at local apparent solar midnight ($h_\odot = 12^{\rm h}$), $\Theta_{\rm midnight} \approx \alpha_\odot + 12^{\rm h} \pmod{24^{\rm h}}$. since a star culminates when $\alpha = \Theta$, the right ascension crossing the meridian at local solar midnight is:
+$$\alpha_{\rm midnight} \approx \alpha_\odot + 12^{\rm h} \pmod{24^{\rm h}}$$
+this advances by $\approx 3^{\rm m}56^{\rm s}$/day ($\approx 2^{\rm h}$/month): $0^{\rm h}$ at the autumnal equinox, $6^{\rm h}$ at winter solstice, $12^{\rm h}$ at vernal equinox, $18^{\rm h}$ at summer solstice (see [[Observing windows airmass and dark time]]).
 
-- **Sidereal time**. "Sidereal time ("sidereal" pronounced sy-DEER-ee-əl, sə-) is a system of timekeeping used especially by astronomers. Using sidereal time and the celestial coordinate system, it is easy to locate the positions of celestial objects in the night sky. Sidereal time is a "time scale that is based on Earth's rate of rotation measured relative to the fixed stars"." ([Wikipedia](https://en.wikipedia.org/wiki/Sidereal_time))
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 6; 1.1 slide 22; 1.2 slides 9-17.
 
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+---
 
 ## see also
 
@@ -125,12 +128,20 @@ a rule for planning: at the March equinox the Sun has $\alpha = 0^{\rm h}$, so a
 *Summary of time systems in observational astronomy.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Sidereal time|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sidereal_Day_poster_%28simple%29.png?width=600)
+*This (somewhat low-res) poster is adapted from James O'Donoghue's amazing animation at File:Sidereal Day versus Solar Day.webm. Any efforts to vectorize this picture is highly appreciated* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sidereal_Day_poster_%28simple%29.png), Dr. James O'Donoghue under YouTube alias "Interplanetary", CC BY 3.0, as used on the Wikipedia article [Sidereal time](https://en.wikipedia.org/wiki/Sidereal_time))
+
+- **Sidereal time**. "Sidereal time ("sidereal" pronounced sy-DEER-ee-əl, sə-) is a system of timekeeping used especially by astronomers. Using sidereal time and the celestial coordinate system, it is easy to locate the positions of celestial objects in the night sky. Sidereal time is a "time scale that is based on Earth's rate of rotation measured relative to the fixed stars"." ([Wikipedia](https://en.wikipedia.org/wiki/Sidereal_time))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Equatorial system]]
 - [[Time keeping in astronomy]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

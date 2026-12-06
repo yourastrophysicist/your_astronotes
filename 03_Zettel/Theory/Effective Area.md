@@ -5,7 +5,7 @@ title: "Effective Area"
 In optical telescopes, mirrors are perpendicular to the optical axis, and fully oriented toward the source, the effective area equals the geometric aperture area
 In X-ray telescopes, mirrors are **cylinders** inclined at grazing angles, the consequence of grazing incidence is a strong reduction in collecting efficiency
 
-![580](../../assets/images/Screenshot%202026-04-07%20at%2001.09.09.png)
+![Screenshot 2026-04-07 at 01.09.09.png](../../assets/images/Screenshot%202026-04-07%20at%2001.09.09.png)
 <font color="#bfbfbf">Comparison between an optical telescope (left) and an X-ray telescope (right). The optical mirror uses its full circular area. the X-ray mirror only uses a thin annular ring.</font>
 
 ---
@@ -37,7 +37,7 @@ where
 
 ## Wolter I telescope - analytic formula
 
-For a single [[Wolter Telescope\|Wolter I]] shell with focal length $f$, mirror length $L$, grazing angle $\theta$, reflectivity $R(E)$:
+For a single [[Wolter Telescope|Wolter I]] shell with focal length $f$, mirror length $L$, grazing angle $\theta$, reflectivity $R(E)$:
 $$A_{eff}(E) = 8\pi f L \theta^2(E) \cdot R^2(E)$$
 
 where the factor $R^2$ accounts for **two reflections** (paraboloid + hyperboloid), each with reflectivity $R$, and the factor $\theta^2$ comes from the annular geometry in terms of grazing angle
@@ -102,10 +102,8 @@ where $\mathcal{F}(E) = F_E/E$ is the photon spectral flux, to recover $F$ from 
 ![xray_detector_p4_img2.png](../../assets/images/xray_detector_p4_img2.png)
 *Effective area $A_{\rm eff}(E) = A_{\rm geo} \times R_1(E) R_2(E) \times T_{\rm filter}(E) \times {\rm QE}(E)$ energy curve showing Au/Ir M-edges.*
 
-
 ![xray_detector_p4_img3.png](../../assets/images/xray_detector_p4_img3.png)
 *Comparison of effective area curves across major X-ray missions: Chandra HRMA, XMM-Newton EPIC, Swift XRT, and NuSTAR.*
-
 
 
 <!-- sources:wiki-arxiv -->
@@ -115,9 +113,7 @@ where $\mathcal{F}(E) = F_E/E$ is the photon spectral flux, to recover $F$ from 
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Lab_High-Energy_MOC]]
-
 

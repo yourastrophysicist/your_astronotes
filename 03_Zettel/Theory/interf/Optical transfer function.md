@@ -98,19 +98,11 @@ CLEAN-deconvolved imaging effectively *invents* a more uniform OTF (the clean be
 
 ## scientific figure
 
-![07_Images/Interferometry/abbe_fourier_optics_orders.svg](../../../assets/images/abbe_fourier_optics_orders.svg)
+![abbe_fourier_optics_orders.svg](../../../assets/images/abbe_fourier_optics_orders.svg)
 
 reading cue: the OTF tells me which spatial frequencies survive the optical system. Abbe's picture makes this visual: the aperture passes or blocks diffraction orders, so resolution is a bandwidth limit.
 
 source: local study diagram generated from the Abbe/Fourier-optics interpretation of image formation.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Optical transfer function**. "The optical transfer function (OTF) of an optical system such as a camera, microscope, human eye, or projector is a scale-dependent description of their imaging contrast." ([Wikipedia](https://en.wikipedia.org/wiki/Optical_transfer_function))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -122,7 +114,13 @@ source: local study diagram generated from the Abbe/Fourier-optics interpretatio
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Optical transfer function**. "The optical transfer function (OTF) of an optical system such as a camera, microscope, human eye, or projector is a scale-dependent description of their imaging contrast." ([Wikipedia](https://en.wikipedia.org/wiki/Optical_transfer_function))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Abbe experiment and Fourier optics]]
@@ -132,5 +130,4 @@ source: local study diagram generated from the Abbe/Fourier-optics interpretatio
 - [[Fraunhofer diffraction]]
 - [[Point spread function]]
 - [[Astronomical_Interferometry_MOC]]
-
 

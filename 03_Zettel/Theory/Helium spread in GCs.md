@@ -10,7 +10,7 @@ helium lines (He I $\lambda 5876, 4471, 10830$) are excitable only in stars with
 - hot horizontal branch stars (where measured He shows complex behaviour from gravitational settling + radiative levitation, not the photospheric birth value)
 - blue hook stars in extreme HBs
 
-so the inference for cool stars is **structural**: how does adding helium change the star's interior + therefore its position in the [[Color-magnitude diagrams of clusters\|CMD]]?
+so the inference for cool stars is **structural**: how does adding helium change the star's interior + therefore its position in the [[Color-magnitude diagrams of clusters|CMD]]?
 
 ## structural effects of enhanced Y
 
@@ -50,7 +50,7 @@ in [[Photometric chromosome maps]] the $\Delta_{F275W, F814W}$ axis is essential
 
 ## why He enhancement is unavoidable
 
-any nuclear polluter that produces Na-O, CN, or MgAl signatures must by stoichiometry also produce $^4\text{He}$. the question is not whether 2G is He-rich but how rich. the observed magnitude of $\Delta Y \sim 0.10$-$0.15$ is one of the tightest constraints on [[Polluter scenarios for second-generation GC stars\|polluter scenarios]]:
+any nuclear polluter that produces Na-O, CN, or MgAl signatures must by stoichiometry also produce $^4\text{He}$. the question is not whether 2G is He-rich but how rich. the observed magnitude of $\Delta Y \sim 0.10$-$0.15$ is one of the tightest constraints on [[Polluter scenarios for second-generation GC stars|polluter scenarios]]:
 - AGB hot bottom burning naturally produces $Y \sim 0.36$-$0.38$ in ejecta, marginally enough
 - fast-rotating massive stars can reach $Y \sim 0.40$ but with chemistry mismatches
 - supermassive stars ($> 10^4\, M_\odot$) reach $Y \sim 0.4$-$0.5$ trivially
@@ -63,18 +63,6 @@ the helium constraint, combined with the mass budget, is the single hardest test
 - NGC 2808: classic three-MS cluster, $\Delta Y \sim 0.15$
 - NGC 6441 + NGC 6388: metal-rich but with extended blue HBs implying $\Delta Y \sim 0.05$-$0.07$ despite high [Fe/H]
 - 47 Tuc: modest $\Delta Y \sim 0.03$, consistent with mild Na-O extension
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Globular cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Globular_Cluster_M2.jpg?width=600)
-*Lead figure of the Wikipedia article Globular cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Globular_Cluster_M2.jpg), NASA Hubble, CC BY 2.0, as used on the Wikipedia article [Globular cluster](https://en.wikipedia.org/wiki/Globular_cluster))
-
-- **Globular cluster**. "A globular cluster is a spheroidal conglomeration of stars that is bound together by gravity, with a higher concentration of stars towards its center. It can contain anywhere from tens of thousands to many millions of member stars, all orbiting in a stable, compact formation. This contrasts with open clusters, where the stars are only loosely bound and more easily disrupted." ([Wikipedia](https://en.wikipedia.org/wiki/Globular_cluster))
-- **Multiple populations in globular clusters. Lessons learned from the Milky Way globular clusters**. "Recent progress in studies of globular clusters has shown that they are not simple stellar populations, being rather made of multiple generations. Evidence stems both from photometry and spectroscopy. A new paradigm is then arising for the formation of massive star clusters, which includes several episodes of star formation." ([arXiv:1201.6526](https://arxiv.org/abs/1201.6526))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -174,7 +162,17 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 *Figure P16-25: LAntonino_p16_25.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Globular cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Globular_Cluster_M2.jpg?width=600)
+*Lead figure of the Wikipedia article Globular cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Globular_Cluster_M2.jpg), NASA Hubble, CC BY 2.0, as used on the Wikipedia article [Globular cluster](https://en.wikipedia.org/wiki/Globular_cluster))
+
+- **Globular cluster**. "A globular cluster is a spheroidal conglomeration of stars that is bound together by gravity, with a higher concentration of stars towards its center. It can contain anywhere from tens of thousands to many millions of member stars, all orbiting in a stable, compact formation. This contrasts with open clusters, where the stars are only loosely bound and more easily disrupted." ([Wikipedia](https://en.wikipedia.org/wiki/Globular_cluster))
+- **Multiple populations in globular clusters. Lessons learned from the Milky Way globular clusters**. "Recent progress in studies of globular clusters has shown that they are not simple stellar populations, being rather made of multiple generations. Evidence stems both from photometry and spectroscopy. A new paradigm is then arising for the formation of massive star clusters, which includes several episodes of star formation." ([arXiv:1201.6526](https://arxiv.org/abs/1201.6526))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CN CH MgAl anticorrelations]]
@@ -192,5 +190,4 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Type I and Type II GCs]]
 - [[eMSTO and multiple populations connection]]
 - [[Stellar_Astrophysics_MOC]]
-
 

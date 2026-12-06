@@ -138,22 +138,9 @@ Proposed resolutions include a lower total Milky Way halo mass ($M_{\text{MW}} \
 
 ### Graph 1. The Wolf Radius $r_{1/2}$ and the Mass-Anisotropy Convergence
 
-```
-  Enclosed Mass M(r)
-     ^
-     |                                    / / / Radially anisotropic (beta = 0.5)
-     |                                  / / /
-     |                                / / /
-     |                              / / /
-M_1/2|........................... x ................. Tangentially biased (beta = -1)
-     |                          / | \
-     |                        /   |   \
-     |                      /     |     \
-     |                    /       |       \
- 0.0 +====================+=======+========+==================================>
-     0                   r_1/2    r_1/2   r_1/2                       Radius r
-                        (Isotropic)
-```
+![paper_wolf2010_fig1.png](../../assets/images/paper_wolf2010_fig1.png)
+
+*Why the half-light radius is special. Left, mass profiles of the Carina dSph from Jeans models with different constant anisotropy β: they all cross near r₁/₂ (arrow). Right, the marginalised mass profile, tightest at r₁/₂. Wolf et al. (2010), Fig. 1, [arXiv:0908.2995](https://arxiv.org/abs/0908.2995).*
 
 Blackboard presentation notes
 - Notice how all curves for different velocity anisotropies $\beta$ intersect at the single deprojected half-light radius $r_{1/2}$.
@@ -161,21 +148,9 @@ Blackboard presentation notes
 
 ### Graph 2. The Cusp-Core Discrepancy in Dwarf Density Profiles
 
-```
-  log10 rho (Dark Matter Density)
-     ^
- 8.0 |  \
-     |    \  NFW Cusp - rho propto r^(-1) (Simulation prediction)
- 7.0 |      \
-     |        \
- 6.0 |          *======================\ Cored Profile - rho propto r^0 (Observed)
-     |          |                       \
- 5.0 |          |   Core Radius r_c      \
-     +==========+=============================================================>
-       -1.0    0.0                     +1.0                     +2.0
-              (0.1 kpc)                (1.0 kpc)                (10 kpc)
-                                  log10 Radius (kpc)
-```
+![cusp_core_nfw_burkert.png](../../assets/images/cusp_core_nfw_burkert.png)
+
+*Cusp against core. NFW, ρ ∝ r⁻¹ inside r_s (r_s = 2 kpc), against a Burkert core (r₀ = 1 kpc), normalised to the same density at 3 kpc. Observed dwarf rotation curves prefer the cored shape.*
 
 Key points for the oral exam
 - Cusp slope - $d\ln\rho / d\ln r = -1$ as $r \to 0$ in CDM-only simulations.
@@ -228,7 +203,6 @@ Key points for the oral exam
 ![gal_dm-40.png](../../assets/images/gal_dm-40.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -240,7 +214,6 @@ Key points for the oral exam
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
@@ -250,5 +223,4 @@ Key points for the oral exam
 - [[Low surface brightness galaxies]]
 - [[MOND]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

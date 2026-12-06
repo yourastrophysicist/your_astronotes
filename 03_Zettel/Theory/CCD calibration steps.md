@@ -4,6 +4,8 @@ title: "CCD calibration steps"
 ---
 raw CCD frames are not science-ready. five calibration steps remove instrumental signatures so the resulting image is a faithful flux map.
 
+Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 31 to 33).
+
 ## the steps in order
 
 ### 1. bias subtraction
@@ -31,7 +33,7 @@ types of flats:
 - **sky flats**: median-combined science exposures, dithered to remove sources. matches all conditions but requires many science frames.
 - **lamp flats** for spectrographs: continuum lamps for wavelength-independent throughput.
 
-flats correct **multiplicative** systematics (per-pixel QE, vignetting). bias and dark correct **additive** systematics.
+flats correct **multiplicative** systematics (per-pixel QE, vignetting). bias and dark correct **additive** systematics. per Leach et al. (1980) and [[2026_CCD_and_SNR]] slides 31 to 33, flat-fielding alone rarely reduces residual spatial pattern noise below $\sim 0.1\%$ (and $\sim 1\%$ on large spatial scales); pushing further requires drift scanning, dithering, or defocusing (see [[Spatial pattern noise and its mitigation]]).
 
 ### 4. fringing correction (NIR/red only)
 
@@ -89,17 +91,6 @@ the calibration frames have noise too. a master bias from 25 frames with 5 e$^-$
 - twilight, dome and night-sky flats have different colours, and the flat depends on the colour of the light.
 - few calibration frames add their noise to every science image.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Flat-field correction|500](https://commons.wikimedia.org/wiki/Special:FilePath/Woy_Woy_Channel_-_Vignetted.jpg?width=600)
-*Woy Woy Channel with post-shoot vignetting* ([Commons file page](https://commons.wikimedia.org/wiki/File:Woy_Woy_Channel_-_Vignetted.jpg), TheDefiniteArticle, CC BY-SA 4.0, as used on the Wikipedia article [Flat-field correction](https://en.wikipedia.org/wiki/Flat-field_correction))
-
-- **Flat-field correction**. "Flat-field correction (FFC) is a digital imaging technique to mitigate pixel-to-pixel differences in the photodetector sensitivity and distortions in the optical path. It is a standard calibration procedure in everything from personal digital cameras to large telescopes." ([Wikipedia](https://en.wikipedia.org/wiki/Flat-field_correction))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[CCD basics]]
@@ -115,13 +106,22 @@ the calibration frames have noise too. a master bias from 25 frames with 5 e$^-$
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
 ![obs_ccd-35.png](../../assets/images/obs_ccd-35.png)
-*Calibration equation: I_cal = (I_raw - Bias - Dark) / Flat_norm.*
+*2025 deck slide 35: S/N in spectroscopy: light spread over about 1000 spectral pixels, RON becomes a factor (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-36.png](../../assets/images/obs_ccd-36.png)
-*Master bias, master dark, and dome/twilight flat-field creation.*
+*2025 deck slide 36: S/N of a spectral line and its sqrt(2) gain when the time is doubled (Cassata, Observational Astrophysics 2025).*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Flat-field correction|500](https://commons.wikimedia.org/wiki/Special:FilePath/Woy_Woy_Channel_-_Vignetted.jpg?width=600)
+*Woy Woy Channel with post-shoot vignetting* ([Commons file page](https://commons.wikimedia.org/wiki/File:Woy_Woy_Channel_-_Vignetted.jpg), TheDefiniteArticle, CC BY-SA 4.0, as used on the Wikipedia article [Flat-field correction](https://en.wikipedia.org/wiki/Flat-field_correction))
+
+- **Flat-field correction**. "Flat-field correction (FFC) is a digital imaging technique to mitigate pixel-to-pixel differences in the photodetector sensitivity and distortions in the optical path. It is a standard calibration procedure in everything from personal digital cameras to large telescopes." ([Wikipedia](https://en.wikipedia.org/wiki/Flat-field_correction))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aperture photometry]]
@@ -134,5 +134,4 @@ the calibration frames have noise too. a master bias from 25 frames with 5 e$^-$
 - [[Python and IRAF tools for photometry]]
 - [[Spectrum reduction pipeline]]
 - [[Observational_Astrophysics_MOC]]
-
 

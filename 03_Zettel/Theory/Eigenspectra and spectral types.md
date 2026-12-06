@@ -34,10 +34,10 @@ $$a_{ik} = \sum_{j=1}^M \left[ f_i(\lambda_j) - \bar{f}(\lambda_j) \right] e_k(\
 
 ## 2. Physical Interpretation of the Primary Eigenspectra
 
-In the 2dFGRS analysis of over 170,000 galaxy spectra in the rest-frame wavelength interval $3700 - 4150$ \AA\ (Madgwick et al. 2002), the first two eigenspectra account for over 61% of the total spectral variance -
+In the 2dFGRS analysis of over 170,000 galaxy spectra in the rest-frame wavelength interval $3700 - 4150$ Å (Madgwick et al. 2002), the first two eigenspectra account for over 61% of the total spectral variance -
 
 ### Eigenspectrum 1 ($e_1(\lambda)$, 49.6% of Variance) - Mean Stellar Age
-- **Mathematical Form** - A smooth, monotonically sloping continuum curve with a sharp discontinuity across the 4000 \AA\ break ($D_n 4000$).
+- **Mathematical Form** - A smooth, monotonically sloping continuum curve with a sharp discontinuity across the 4000 Å\ break ($D_n 4000$).
 - **Astrophysical Meaning** - Represents the continuum color and stellar age. A positive coefficient $a_1 > 0$ indicates a red continuum with strong metal absorption lines (Ca II H and K, G-band), characteristic of old, passively evolving stellar populations. A negative $a_1 < 0$ indicates a hot blue continuum dominated by young OB stars.
 
 ### Eigenspectrum 2 ($e_2(\lambda)$, 11.6% of Variance) - Current Star Formation
@@ -57,7 +57,7 @@ Based on the distribution of $\eta$, galaxies are classified into four discrete,
 
 | Spectral Class | $\eta$ Range | Dominant Morphology | Physical Characteristics |
 |---|---|---|---|
-| **Type 1** | $\eta < -1.4$ | Elliptical (E) and Lenticular (S0) | Passive, old stellar populations, zero emission lines, strong Ca II and 4000 \AA\ break. |
+| **Type 1** | $\eta < -1.4$ | Elliptical (E) and Lenticular (S0) | Passive, old stellar populations, zero emission lines, strong Ca II and 4000 Å\ break. |
 | **Type 2** | $-1.4 \le \eta < 1.1$ | Early-type Spirals (Sa / Sb) | Intermediate star formation, weak $[\text{O II}]$ and $\text{H}\alpha$ emission. |
 | **Type 3** | $1.1 \le \eta < 3.5$ | Late-type Spirals (Sc / Sd) | Active star formation, prominent Balmer and forbidden emission lines. |
 | **Type 4** | $\eta \ge 3.5$ | Starburst Galaxies and Irregulars | Extreme starbursting systems, high emission-line equivalent widths. |
@@ -73,26 +73,9 @@ $$\ln b \approx 0.74 \, \eta - 0.88$$
 ## 4. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - The PCA Spectral Plane $(a_1, a_2)$ and the Rotated $\eta$ Classification
-```text
-  Principal Component a_2 (Emission Line Strength)
-   +2.0 +----------------------------------------------------------------+
-        |                                                                |
-   +1.5 |                                      Type 4 (Starburst)        |
-        |                                            * * *               |
-   +1.0 |                                       * * * * *                |
-        |                           Type 3    * * * *                    |
-   +0.5 |                         (Late-Type) * *                        |
-        |                       * * * * *   /                            |
-    0.0 |           Type 2    * * * * *    /                             |
-        |         (Early-Type) * * *      /                              |
-   -0.5 |               * * *            /  Rotated eta Axis             |
-        |    Type 1   * * *             /   (theta = -20 deg)            |
-   -1.0 |   (Passive) *                /                                 |
-        |     * *                     /                                  |
-   -1.5 +----------------------------+-----------------------------------+
-       -2.0        -1.0             0.0            +1.0            +2.0
-              Principal Component a_1 (Continuum Redness / Age)
-```
+![paper_connolly1995_fig6.png](../../assets/images/paper_connolly1995_fig6.png)
+
+*The original eigenspectrum classification. Galaxy SEDs projected onto the first eigenspectra, (a) and (b) in the planes of the expansion coefficients, (c) the mixing angles: types from E and S0 through Sa, Sb, Sc to starbursts lie along a one-parameter sequence. Connolly et al. (1995), Fig. 6, [arXiv:astro-ph/9411044](https://arxiv.org/abs/astro-ph/9411044).*
 
 ---
 
@@ -105,7 +88,7 @@ When asked by Prof. Pizzella - *"How do we classify galaxy spectra using Princip
    - Explain - *"Diagonalizing the spectral covariance matrix yields orthonormal eigenspectra $e_k(\lambda)$. Any galaxy spectrum is expanded as $f(\lambda) = \bar{f}(\lambda) + \sum a_k e_k(\lambda)$."*
 
 2. **Describe the physical meaning of the first two components** -
-   - Explain - *"Eigenspectrum 1 accounts for ~50% of the variance and traces the 4000 \AA\ break and continuum slope, measuring mean stellar age. Eigenspectrum 2 accounts for ~12% of the variance and features emission lines ($[\text{O II}], \text{H}\beta$), measuring current star formation rate."*
+   - Explain - *"Eigenspectrum 1 accounts for ~50% of the variance and traces the 4000 Å\ break and continuum slope, measuring mean stellar age. Eigenspectrum 2 accounts for ~12% of the variance and features emission lines ($[\text{O II}], \text{H}\beta$), measuring current star formation rate."*
 
 3. **Define the $\eta$ parameter on the blackboard** -
    - Write - $\eta \equiv a_1 \cos(-20^\circ) + a_2 \sin(-20^\circ) \approx 0.94 a_1 - 0.34 a_2$.
@@ -137,7 +120,6 @@ When asked by Prof. Pizzella - *"How do we classify galaxy spectra using Princip
 - [[Galaxy color, density and morphology]] - Environmental variation of spectral types in clusters.
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -148,10 +130,8 @@ When asked by Prof. Pizzella - *"How do we classify galaxy spectra using Princip
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Quenching and passive galaxies at high z]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

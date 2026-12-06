@@ -22,12 +22,9 @@ $$\sin a = \cos\delta\cos\phi + \sin\delta\sin\phi = \cos(\phi - \delta) = \sin(
 equivalently $= \cos(\delta - \phi) = \sin(90° - \delta + \phi)$.
 
 so:
-$$a_{\max} = \begin{cases} 90° - \phi + \delta & \text{star culminates south of zenith} \\ 90° + \phi - \delta & \text{star culminates north of zenith} \end{cases}$$
+$$a_{\max} = 90^\circ - |\phi - \delta| = \begin{cases} 90^\circ - \phi + \delta & \text{if } \delta < \phi \text{ (culminates south of zenith)} \\ 90^\circ + \phi - \delta & \text{if } \delta > \phi \text{ (culminates north of zenith)} \end{cases}$$
 
-condition for the star to be visible at all: $a_{\max} > 0$, i.e.
-$$\delta > \phi - 90°$$
-
-stars with $\delta < \phi - 90°$ are **never visible** from latitude $\phi$.
+condition for the star to be visible at all ($a_{\max} > 0$): in the northern hemisphere $\delta > \phi - 90^\circ$ (stars with $\delta < \phi - 90^\circ$ never rise); in the southern hemisphere $\delta < \phi + 90^\circ$ (stars with $\delta > \phi + 90^\circ$ never rise).
 
 ![sphereastro-28.png](../../assets/images/sphereastro-28.png)
 
@@ -41,10 +38,9 @@ $$\sin a = -\cos\delta\cos\phi + \sin\delta\sin\phi = -\cos(\phi + \delta) = \si
 equivalently $= -\cos(-\phi - \delta) = \sin(-\phi - \delta - 90°)$.
 
 so:
-$$a_{\min} = \begin{cases} \phi + \delta - 90° & \text{anti-culmination north of zenith} \\ -\phi - \delta - 90° & \text{anti-culmination south of zenith} \end{cases}$$
+$$a_{\min} = |\phi + \delta| - 90^\circ = \begin{cases} \phi + \delta - 90^\circ & \text{anti-culmination north of zenith} \\ -\phi - \delta - 90^\circ & \text{anti-culmination south of zenith} \end{cases}$$
 
-condition for the star to be **circumpolar** (i.e. anti-culmination still above the horizon): $a_{\min} > 0$, which gives
-$$\delta + \phi > 90°$$
+condition for the star to be **circumpolar** (i.e. anti-culmination still above the horizon, $a_{\min} > 0$): $\delta > 90^\circ - \phi$ in the northern hemisphere, or $\delta < -90^\circ - \phi$ in the southern hemisphere.
 
 ![sphereastro-29.png](../../assets/images/sphereastro-29.png)
 
@@ -58,8 +54,9 @@ $$a_{\min} = \phi + \delta - 90°, \qquad a_{\max} = 90° + \phi - \delta$$
 solving:
 $$\delta = \tfrac12 (a_{\min} - a_{\max}) + 90°, \qquad \phi = \tfrac12 (a_{\min} + a_{\max})$$
 
-for a circumpolar star culminating *south* of the zenith:
-$$\delta = \tfrac12 (a_{\min} + a_{\max})$$
+for a northern circumpolar star culminating *south* of the zenith ($a_{\max} = 90^\circ - \phi + \delta$, $a_{\min} = \phi + \delta - 90^\circ$):
+$$\delta = \frac{a_{\max} + a_{\min}}{2}, \qquad \phi = 90^\circ - \frac{a_{\max} - a_{\min}}{2}$$
+and at upper-meridian transit ($h = 0$), $\alpha = \Theta$.
 
 once you have the latitude and the position of the celestial pole pinned down this way, the celestial equator is fixed, and you can take **the point where the Sun crosses the equator from south to north** as the zero of right ascension. this is where the $\gamma$ point comes from operationally.
 
@@ -73,7 +70,11 @@ setting $a = 0$ in the third equation:
 $$0 = \cos h_{s,t}\cos\delta\cos\phi + \sin\delta\sin\phi$$
 $$\Rightarrow \boxed{\,\cos h_{s,t} = -\tan\delta\tan\phi\,}$$
 
-the local sidereal time at rise/set follows from $\Theta_{s,t} = h_{s,t} + \alpha$. the star is above the horizon for $2 \lvert h_{s,t}\rvert$ hours.
+defining $H_0 = \arccos(-\tan\delta\tan\phi) \in [0^\circ, 180^\circ]$, the horizon crossings occur at $h_{\rm rise} = -H_0$ (east of meridian, $h < 0$) and $h_{\rm set} = +H_0$ (west of meridian, $h > 0$). the corresponding local sidereal times are $\Theta_{\rm rise} = \alpha - H_0$ and $\Theta_{\rm set} = \alpha + H_0 \pmod{24^{\rm h}}$, and the star is above the horizon for $2 H_0 / (15^\circ\,\text{h}^{-1})$ sidereal hours.
+
+for time spent above a non-zero altitude threshold $a_0$ (airmass limit), see [[Observing windows airmass and dark time]].
+
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 4; 1.1 slides 33-39, 53.
 
 note: this calculation **does not include atmospheric refraction**, which lifts apparent positions of objects near the horizon by about $34'$. this means the Sun rises a few minutes earlier and sets a few minutes later than the geometric formula predicts. for precise sunrise/sunset times you need to subtract that.
 
@@ -81,7 +82,7 @@ note: this calculation **does not include atmospheric refraction**, which lifts 
 
 ---
 
-## worked examples (Padova, $\phi = 40°$ N)
+## worked examples (latitude $\phi = 40°$ N, the case of Fig. 10 in the 2026 notes; Padova is at $45.4°$)
 
 a quick set of cases to feel out the formula:
 
@@ -110,17 +111,6 @@ $\cos h = 0$, $h = \pm 90° = \pm 6$ h. star above horizon for exactly 12 h, ris
 - the condition $\cos h = -\tan\phi\tan\delta$ is geometric. real sunrise uses $a = -50'$, which adds refraction ($34'$) and the solar radius ($16'$).
 - a star is circumpolar when $\delta > 90^\circ - \phi$ and never rises when $\delta < \phi - 90^\circ$, for a northern observer.
 - upper culmination is south of the zenith when $\delta < \phi$ and north of it when $\delta > \phi$.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Culmination|500](https://commons.wikimedia.org/wiki/Special:FilePath/Observers_Sky.png?width=600)
-*Shows some important circles like the meridian, the sphere of sky, the horizon; the observer ("Beobachter"), and some important points:* ([Commons file page](https://commons.wikimedia.org/wiki/File:Observers_Sky.png), User:Mathematicus, CC BY-SA 3.0, as used on the Wikipedia article [Culmination](https://en.wikipedia.org/wiki/Culmination))
-
-- **Culmination**. "In observational astronomy, culmination is the passage of a celestial object (such as the Sun, the Moon, a planet, a star, constellation or a deep-sky object) across the observer's local meridian. These events are also known as meridian transits, used in timekeeping and navigation, and measured precisely using a transit telescope." ([Wikipedia](https://en.wikipedia.org/wiki/Culmination))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -158,10 +148,18 @@ $\cos h = 0$, $h = \pm 90° = \pm 6$ h. star above horizon for exactly 12 h, ris
 *Duration of visibility above the mathematical horizon.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Culmination|500](https://commons.wikimedia.org/wiki/Special:FilePath/Observers_Sky.png?width=600)
+*Shows some important circles like the meridian, the sphere of sky, the horizon; the observer ("Beobachter"), and some important points:* ([Commons file page](https://commons.wikimedia.org/wiki/File:Observers_Sky.png), User:Mathematicus, CC BY-SA 3.0, as used on the Wikipedia article [Culmination](https://en.wikipedia.org/wiki/Culmination))
+
+- **Culmination**. "In observational astronomy, culmination is the passage of a celestial object (such as the Sun, the Moon, a planet, a star, constellation or a deep-sky object) across the observer's local meridian. These events are also known as meridian transits, used in timekeeping and navigation, and measured precisely using a transit telescope." ([Wikipedia](https://en.wikipedia.org/wiki/Culmination))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

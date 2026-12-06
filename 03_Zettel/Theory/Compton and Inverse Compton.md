@@ -123,7 +123,6 @@ For $\gamma \sim 1000$:
 - a visible photon ($\nu_0 = 4.8 \cdot 10^{14}~\text{Hz}$) $\rightarrow$ $\gamma$-ray photon ($2~\text{MeV}$)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -134,12 +133,10 @@ For $\gamma \sim 1000$:
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Cooling curve]]
 - [[Radiative Processes]]
 - [[Synchrotron continuum]]
 - [[Lab_High-Energy_MOC]]
-
 

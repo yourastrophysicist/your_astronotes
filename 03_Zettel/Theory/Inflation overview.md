@@ -16,7 +16,7 @@ $$\ddot a > 0 \qquad \Leftrightarrow \qquad p < -\frac{\rho}{3}$$
 i.e. a phase with negative pressure satisfying $w < -1/3$. typically driven by a scalar field $\phi$ (the **inflaton**) with potential $V(\phi)$ that dominates over the kinetic energy:
 $$\rho_\phi \approx V(\phi), \quad p_\phi \approx -V(\phi) \quad \Rightarrow \quad w \approx -1$$
 
-→ **near-de Sitter expansion**, $a(t) \propto e^{H t}$, with $H \approx $ const.
+→ **near-de Sitter expansion**, $a(t) \propto e^{H t}$, with $H \approx$ const.
 
 ---
 
@@ -99,15 +99,6 @@ $N = 60$ e-folds stretch a length by $e^{60} = 1.1 \times 10^{26}$. a region of 
 - inflation is a framework with many models, not one theory.
 - it does not explain the origin of the universe. it explains its initial conditions.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Cosmic inflation**. "In physical cosmology, cosmic inflation, cosmological inflation, or just inflation, is a theory of exponential expansion of space in the very early universe. This enormous expansion supercooled the universe and ended when the energy content of the field driving inflation condensed into hot, dense particles, a process called reheating." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_inflation))
-- **TASI Lectures on Inflation**. "In a series of five lectures I review inflationary cosmology. I begin with a description of the initial conditions problems of the Friedmann-Robertson-Walker (FRW) cosmology and then explain how inflation, an early period of accelerated expansion, solves these problems." ([arXiv:0907.5424](https://arxiv.org/abs/0907.5424))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -119,7 +110,14 @@ $N = 60$ e-folds stretch a length by $e^{60} = 1.1 \times 10^{26}$. a region of 
 - [[Baumann_reference]] - chapter 2 is the rigorous treatment
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Cosmic inflation**. "In physical cosmology, cosmic inflation, cosmological inflation, or just inflation, is a theory of exponential expansion of space in the very early universe. This enormous expansion supercooled the universe and ended when the energy content of the field driving inflation condensed into hot, dense particles, a process called reheating." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_inflation))
+- **TASI Lectures on Inflation**. "In a series of five lectures I review inflationary cosmology. I begin with a description of the initial conditions problems of the Friedmann-Robertson-Walker (FRW) cosmology and then explain how inflation, an early period of accelerated expansion, solves these problems." ([arXiv:0907.5424](https://arxiv.org/abs/0907.5424))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Baryogenesis]]
@@ -143,5 +141,4 @@ $N = 60$ e-folds stretch a length by $e^{60} = 1.1 \times 10^{26}$. a region of 
 - [[Spatial curvature parameter k]]
 - [[Standard model problems]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

@@ -72,32 +72,14 @@ the ratio of ordered circular rotation velocity $V$ to random velocity dispersio
 ## 3. observational graph literacy and ASCII blueprints
 
 ### diagram 1 - physical parameters versus de Vaucouleurs stage T
-```text
-  (B - V) Color [mag]                   Neutral Gas Fraction M_HI / L_B [M_sun/L_sun]
-  1.0 +-----------------------+         2.0 +-----------------------+
-      | \                         |             |                        /  |
-  0.8 |  \                        |         1.0 |                       /   |
-      |   \                       |             |                      /    |
-  0.6 |    \                      |         0.5 |                     /     |
-      |     \                     |             |                    /      |
-  0.4 |      \                    |         0.1 |          .--------'       |
-      |       \__________         |             | --------'                 |
-  0.2 +-----------------------+         0.0 +-----------------------+
-      -5    0    +5   +10                       -5    0    +5   +10
-          T-Stage                                   T-Stage
+| Property against de Vaucouleurs stage T (−5 to +10) | Early types (T ≈ −5) | Late types (T ≈ +10) | Trend |
+| :--- | :--- | :--- | :--- |
+| $(B-V)$ colour | about 0.95 | about 0.3 to 0.4 | bluer with T |
+| Neutral gas $M_{\rm HI}/L_B$ | below 0.1 | about 1 to 2 | rises with T |
+| Concentration $C = r_{90}/r_{50}$ | about 3.3 | about 2.0 to 2.3 | falls with T; Strateva divider at 2.6 |
+| Kinematic ratio $V/\sigma$ | below 1 | about 10 to 20 | rises with T |
 
-  Concentration Index C = r90/r50       Kinematic Ratio V / sigma
-  3.5 +-----------------------+          20 +-----------------------+
-      | \                         |             |                        /  |
-  3.0 |  \                        |          15 |                       /   |
-  2.6 |---\-------------------| Strateva    10 |                      /    |
-  2.3 |    \                      |           5 |            .-------'      |
-  2.0 |     \__________           |             |  .--------'               |
-      |                           |           0 +-----------------------+
-      +-----------------------+                 -5    0    +5   +10
-      -5    0    +5   +10                           T-Stage
-          T-Stage
-```
+The trends follow Roberts & Haynes (1994, ARA&A 32, 115), "Physical parameters along the Hubble sequence". 
 
 ---
 
@@ -144,25 +126,11 @@ when asked by Prof. Pizzella - *"How do physical properties correlate with galax
 - [[Schmidt-Kennicutt law]] - star formation rate surface density relations.
 - [[Sersic profile]] - the master mathematical law describing radial light concentration.
 
-
-
 ## where it goes wrong
 
 - correlation is not cause. ellipticals are red because they stopped forming stars, not because they are round.
 - dusty edge-on spirals can be as red as ellipticals.
 - the bimodality is clearer in colour than in morphology. many red galaxies have disks.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Galaxy morphological classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_Tuning_Fork_diagram.svg?width=600)
-*Lead figure of the Wikipedia article Galaxy morphological classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hubble_Tuning_Fork_diagram.svg), Cosmogoblin, CC0, as used on the Wikipedia article [Galaxy morphological classification](https://en.wikipedia.org/wiki/Galaxy_morphological_classification))
-
-- **Galaxy morphological classification**. "Galaxy morphological classification is a system used by astronomers to divide galaxies into groups based on their visual appearance, shape, structure, and distribution of light. There are several schemes in use by which galaxies can be classified according to their morphologies, the most famous being the Hubble sequence, devised by Edwin Hubble and later expanded by Gérard de Vaucouleurs and Allan Sandage." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_morphological_classification))
-- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## linked references
 
@@ -176,4 +144,14 @@ when asked by Prof. Pizzella - *"How do physical properties correlate with galax
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Cosmology_MOC]]
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Galaxy morphological classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_Tuning_Fork_diagram.svg?width=600)
+*Lead figure of the Wikipedia article Galaxy morphological classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hubble_Tuning_Fork_diagram.svg), Cosmogoblin, CC0, as used on the Wikipedia article [Galaxy morphological classification](https://en.wikipedia.org/wiki/Galaxy_morphological_classification))
+
+- **Galaxy morphological classification**. "Galaxy morphological classification is a system used by astronomers to divide galaxies into groups based on their visual appearance, shape, structure, and distribution of light. There are several schemes in use by which galaxies can be classified according to their morphologies, the most famous being the Hubble sequence, devised by Edwin Hubble and later expanded by Gérard de Vaucouleurs and Allan Sandage." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_morphological_classification))
+- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->

@@ -42,7 +42,7 @@ then the universe just contains "matter + radiation + vacuum," all with the same
 the equation-of-state parameter $w = p/(\rho c^2)$:
 - non-relativistic matter: $w = 0$ → $\rho \propto a^{-3}$
 - radiation: $w = 1/3$ → $\rho \propto a^{-4}$
-- cosmological constant: $w = -1$ → $\rho = $ const
+- cosmological constant: $w = -1$ → $\rho =$ const
 - generic dark energy: $w \approx -1$, possibly time-dependent
 
 ---
@@ -52,13 +52,13 @@ the equation-of-state parameter $w = p/(\rho c^2)$:
 a third equation, the conservation of the stress-energy tensor $\nabla_\mu T^{\mu\nu} = 0$:
 $$\dot\rho + 3 H(\rho + p/c^2) = 0$$
 
-this is the **continuity equation** in cosmology. it follows from the Friedmann + acceleration equations (only two of the three are independent). useful form for a fluid with $w = $ const:
+this is the **continuity equation** in cosmology. it follows from the Friedmann + acceleration equations (only two of the three are independent). useful form for a fluid with $w =$ const:
 $$\rho \propto a^{-3(1+w)}$$
 
 so:
 - matter ($w = 0$): $\rho \propto a^{-3}$
 - radiation ($w = 1/3$): $\rho \propto a^{-4}$
-- $\Lambda$ ($w = -1$): $\rho = $ const (does not dilute)
+- $\Lambda$ ($w = -1$): $\rho =$ const (does not dilute)
 
 ---
 
@@ -97,14 +97,6 @@ the static Einstein universe needs $\ddot a = 0$ and $\dot a = 0$ with dust. the
 - $\Lambda$ can be written as a fluid with $p = -\rho c^2$, or kept on the geometric side. the physics is the same.
 - the units. in $\Lambda c^2/3$, $\Lambda$ is in m$^{-2}$.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -117,9 +109,14 @@ the static Einstein universe needs $\ddot a = 0$ and $\dot a = 0$ with dust. the
 - [[Baumann_reference]] - chapter 1.3 has the full GR derivation
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

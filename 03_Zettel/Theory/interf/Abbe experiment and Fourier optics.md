@@ -72,19 +72,11 @@ Abbe's experiment shows that image detail is spatial-frequency content. interfer
 
 ## scientific figure
 
-![07_Images/Interferometry/abbe_fourier_optics_orders.svg](../../../assets/images/abbe_fourier_optics_orders.svg)
+![abbe_fourier_optics_orders.svg](../../../assets/images/abbe_fourier_optics_orders.svg)
 
 reading cue: this is the optical cousin of aperture synthesis. the object is decomposed into spatial-frequency orders; the lens/aperture decides which orders reach the image.
 
 source: local study diagram generated from the Abbe/Fourier-optics interpretation of image formation.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Fourier optics**. "Fourier optics is the study of classical optics using Fourier transforms (FTs), in which the waveform being considered is regarded as made up of a combination, or superposition, of plane waves. It has some parallels to the Huygens–Fresnel principle, in which the wavefront is regarded as being made up of a combination of spherical wavefronts (also called phasefronts) whose sum is the wavefront being studied." ([Wikipedia](https://en.wikipedia.org/wiki/Fourier_optics))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -95,11 +87,16 @@ source: local study diagram generated from the Abbe/Fourier-optics interpretatio
 - [[The (u, v) plane]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Fourier optics**. "Fourier optics is the study of classical optics using Fourier transforms (FTs), in which the waveform being considered is regarded as made up of a combination, or superposition, of plane waves. It has some parallels to the Huygens–Fresnel principle, in which the wavefront is regarded as being made up of a combination of spherical wavefronts (also called phasefronts) whose sum is the wavefront being studied." ([Wikipedia](https://en.wikipedia.org/wiki/Fourier_optics))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Figure bank - interferometry]]
 - [[Optical transfer function]]
 - [[Astronomical_Interferometry_MOC]]
-
 

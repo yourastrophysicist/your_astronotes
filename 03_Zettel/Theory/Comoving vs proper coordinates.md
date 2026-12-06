@@ -2,63 +2,107 @@
 layout: "default"
 title: "Comoving vs proper coordinates"
 ---
-in cosmology, two distance concepts coexist: **comoving** (fixed, "co-moving with the cosmic flow") and **proper** (instantaneous physical distance). distinguishing them is essential for any cosmological calculation.
+in cosmology two distance concepts coexist: **comoving** (fixed labels that move with the cosmic flow) and **proper** (the instantaneous physical distance at a given cosmic time). every cosmological calculation needs to know which one it is using.
+
+## definition
+
+Wikipedia ([Comoving and proper distances](https://en.wikipedia.org/wiki/Comoving_and_proper_distances)): "Comoving distance factors out the expansion of the universe, giving a distance that does not change in time except due to local factors". "Proper distance roughly corresponds to where a distant object would be at a specific moment of cosmic time". "Comoving distance and proper distance are defined to be equal at the present time."
+
+the professor (notes Section 0, p. 0.8; Rodighiero slides, Chapter 0, slide 11): the radial and angular coordinates of the RW metric are in **comoving units**, "a time invariant coordinate grid to identify cosmic objects at a given time, typically the present time $t_0$". "the radial comoving coordinate should coincide with the proper coordinate distance at the present time". proper (physical) coordinates, "those that would be measured in a reference frame at time $t$", are
+
+$$d = a(t)\cdot r$$
+
+![obscos_deck_ch0_s11.png](../../assets/images/obscos_deck_ch0_s11.png)
+*Comoving grid at two times: the coordinate labels of the two galaxies stay fixed while the physical separation grows as $R(t)$; the metric coordinates are comoving and $d = a(t)\,r$ (Rodighiero slides, Chapter 0, slide 11).*
 
 ## the definitions
 
-write the FLRW metric as $ds^2 = -dt^2 + a(t)^2\,\gamma_{ij}\,dx^i\,dx^j$ with comoving coordinates $x^i$ and scale factor $a(t)$.
+write the RW metric (eq. 0.1 in the notes) with comoving $r, \vartheta, \varphi$ and scale factor $a(t) = R(t)/R_0$, $a(t_0) = 1$.
 
-- **comoving coordinate** $x^i$: a label that **doesn't change** as the universe expands. galaxies in the smooth Hubble flow stay at fixed $x^i$.
-- **proper distance** $d_p(t) = a(t)\,r$: the **instantaneous physical distance**. grows with $a(t)$.
+- **comoving coordinate** $r$: a label that **does not change** as the universe expands. galaxies in the smooth Hubble flow stay at fixed $r$.
+- **proper distance** $d(t) = a(t)\,r$: the instantaneous physical distance. grows with $a(t)$.
 
-so two galaxies at fixed comoving separation $\Delta x = r$ have proper separation $a(t)\,r$ today, smaller in the past, larger in the future.
+two galaxies at fixed comoving separation $r$ have proper separation $r$ today, $r/(1+z)$ at the epoch of redshift $z$.
 
 ## the Hubble flow
 
-a galaxy at fixed comoving coordinate $x^i$ has proper distance $d = a(t)\,x$. its proper-distance time derivative:
-$$\dot d = \dot a(t)\,x = \frac{\dot a}{a}\cdot d = H(t)\,d$$
+a galaxy at fixed $r$:
+$$\dot d = \dot a\,r = \frac{\dot a}{a}\, d = H(t)\,d$$
 
-this is **Hubble's law** $\dot d = Hd$ with the Hubble parameter $H = \dot a/a$. so the Hubble flow is just the natural motion of comoving galaxies due to expansion.
+this is the [[Hubble law]] with $H = \dot a/a$, exact for proper quantities.
 
-at the present, $\dot d = H_0\,d$. at earlier times, $H$ was bigger (rapid expansion).
+## proper radial increment
+
+along a light ray the notes define (p. 0.20) the **proper radial increment** at the epoch of emission
+
+$$dx = \frac{dr}{1+z} = -c\,\frac{dt}{dz}\,dz$$
+
+so $dx = c\,|dt|$: summed along the ray it gives the light-travel distance $c\,t_{\rm lookback}$, not $d_C$ (see [[Cosmic look-back time]]).
 
 ## peculiar velocity
 
-galaxies don't only follow the Hubble flow. they also have **peculiar velocities** $v_{\rm pec}$ relative to the local Hubble flow. observed velocity is:
+galaxies also have **peculiar velocities** relative to the local Hubble flow:
 $$v_{\rm obs} = H_0\,d + v_{\rm pec}$$
 
-typical $v_{\rm pec} \sim 300$ km/s in nearby clusters, up to $\sim 600$ km/s for Virgo infall. for $z \lesssim 0.01$, peculiar velocity dominates and Hubble distance becomes unreliable.
-
-at high $z$, $H_0 d \gg v_{\rm pec}$ and the Hubble law approximation works well.
+typical $v_{\rm pec} \sim 300$ km/s, up to $\sim 600$ km/s near Virgo. for $z \lesssim 0.01$ the peculiar term is comparable to the Hubble term.
 
 ## comoving volume
 
-if a region has comoving radius $r$, its **comoving volume** $V_c = (4\pi/3)r^3$ is constant. its **proper volume** at time $t$ is $V_p = a(t)^3\,V_c$.
+a region of comoving radius $r$ has **comoving volume** $V_c = (4\pi/3)r^3$, constant. its **proper volume** is $V_p = a^3 V_c$. so number densities of conserved objects scale as $n \propto a^{-3}$, which is $\rho_m \propto a^{-3}$ in the Friedmann equations (notes p. 0.15).
 
-so number density of conserved objects (e.g. galaxies, conserved baryons in the smooth Hubble flow) scales as:
-$$n(t) = N_{\rm in\,V_c}/V_p = N/(a^3 V_c) \propto a^{-3}$$
+## the distances built on these
 
-so number density of conserved species dilutes as $a^{-3}$, just from volume. this is what gives matter $\rho_m \propto a^{-3}$ in the Friedmann equations.
+- **comoving distance** $d_C(z) = c\int_0^z dz'/H(z')$: proper distance today.
+- **proper distance at emission** $d_C/(1+z)$, equal to $d_A$ in a flat universe.
+- **angular diameter distance** $d_A = d_M/(1+z)$.
+- **luminosity distance** $d_L = d_M(1+z)$.
 
-## comoving distance vs proper distance vs angular diameter distance
-
-at high $z$, the situation gets richer. several distance concepts diverge:
-- **comoving distance** $d_C(z) = c\int_0^z dz'/H(z')$. coordinate distance scaled to today's units.
-- **proper distance at emission** $d_C/(1+z)$: physical distance "back then."
-- **proper distance today** $d_C$: same as above × $(1+z)$.
-- **angular diameter distance** $d_A = d_C/(1+z)$.
-- **luminosity distance** $d_L = d_C(1+z)$.
-
-at low $z$ all coincide. at high $z$ they diverge dramatically. see 03_Zettel/Theory/Cosmological distances.
+at low $z$ all coincide. see [[Radial comoving distance]].
 
 ## worked example
 
-a galaxy at comoving distance 3.3 Gpc ($z = 1$). when the light left it, the proper distance was $3.3/2 = 1.65$ Gpc. today it is 3.3 Gpc, and it recedes at $H_0d = 67.4 \times 3300 = 222\,000$ km/s, $0.74\,c$.
+a galaxy at $z = 1$ in Planck 2018 $\Lambda$CDM: $d_C = 3.40$ Gpc. when the light left, the proper distance was $1.70$ Gpc. today it recedes at $H_0 d_C = 67.7 \times 3396 \approx 2.30\times10^5$ km/s, $0.77\,c$ (my check, astropy Planck18). recession faster than light is allowed for proper velocities beyond the Hubble radius; nothing moves through space faster than $c$.
+
+## what the professor stresses
+
+- comoving coordinates are a time-invariant grid; proper ones are scaled by $a(t)$ (p. 0.8, slide 11).
+- the two coincide today because $a(t_0) = 1$.
+- the comoving radial distance "has purely a theoretical significance, because it cannot be measured with observations" (p. 0.23).
+
+## likely oral questions
+
+- *difference between comoving and proper distance?* labels vs physical separation; $d = a r$.
+- *how does a number density of conserved objects evolve?* $\propto a^{-3} = (1+z)^3$.
+- *can a galaxy recede faster than light?* yes, in proper velocity $H d$ beyond $c/H$; it is the space between that grows.
 
 ## where it goes wrong
 
 - comoving distances do not change in a perfect Hubble flow. proper distances do.
-- bound objects like galaxies do not expand with the universe.
+- bound objects like galaxies and clusters do not expand with the universe.
+- the proper radial increment $dx$ integrates to a light-travel distance, which is not any of $d_C$, $d_A$, $d_L$.
+
+## sources
+
+- course notes, Section 0, pp. 0.8, 0.20, 0.23
+- Rodighiero slides, Chapter 0, slide 11
+- Wikipedia, [Comoving and proper distances](https://en.wikipedia.org/wiki/Comoving_and_proper_distances)
+- Hogg 1999, Distance measures in cosmology, [arXiv:astro-ph/9905116](https://arxiv.org/abs/astro-ph/9905116)
+
+## see also
+
+- [[FLRW metric]]
+- [[Hubble law]]
+- [[Radial comoving distance]]
+- [[Angular diameter distance]]
+- [[Luminosity distance]]
+- [[Cosmological redshift]]
+- [[Peculiar velocities of galaxies and structures]]
+- [[Observational_Cosmology_MOC]]
+
+## changes 2026-11-29
+
+- worked example recomputed with one consistent cosmology (old one mixed $d_C$ for $H_0 = 70$ with $H_0 = 67.4$); added the notes' proper radial increment, figure, sources.
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -67,26 +111,9 @@ a galaxy at comoving distance 3.3 Gpc ($z = 1$). when the light left it, the pro
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[FLRW metric]]
-- [[Hubble law]]
-- 03_Zettel/Theory/Cosmological distances
-- [[Radial comoving distance]]
-- [[Angular diameter distance]]
-- [[Luminosity distance]]
-- [[Cosmological redshift]]
-- [[Peculiar velocities of galaxies and structures]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[Cosmological redshift]]
 - [[Peculiar velocities of galaxies and structures]]
 - [[Radial comoving distance]]
 - [[Observational_Cosmology_MOC]]
-
-

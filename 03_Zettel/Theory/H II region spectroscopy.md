@@ -11,7 +11,7 @@ H II regions are photoionized nebulae of warm ($T_e \sim 8000 - 15000$ K), low-d
 ## 1. Astrophysical Context and Phenomenological Overview
 
 ### Formation of Photoionized Nebulae
-Massive OB stars emit copious fluxes of Lyman continuum ultraviolet photons with energies exceeding the ionization potential of neutral hydrogen ($h\nu \ge h\nu_0 = 13.6$ eV, or wavelengths $\lambda \le 912$ \AA). When these extreme ultraviolet (EUV) photons propagate into the surrounding neutral interstellar medium, they photoionize neutral hydrogen atoms ($H^0 + h\nu \to H^+ + e^-$). The photoelectrons are ejected with excess kinetic energy $E_{\rm kin} = h\nu - 13.6 \text{ eV}$ and rapidly thermalize with ambient electrons through Coulomb collisions on timescales of days, establishing a Maxwell-Boltzmann velocity distribution characterized by electron temperature $T_e \sim 10^4$ K.
+Massive OB stars emit copious fluxes of Lyman continuum ultraviolet photons with energies exceeding the ionization potential of neutral hydrogen ($h\nu \ge h\nu_0 = 13.6$ eV, or wavelengths $\lambda \le 912$ Å). When these extreme ultraviolet (EUV) photons propagate into the surrounding neutral interstellar medium, they photoionize neutral hydrogen atoms ($H^0 + h\nu \to H^+ + e^-$). The photoelectrons are ejected with excess kinetic energy $E_{\rm kin} = h\nu - 13.6 \text{ eV}$ and rapidly thermalize with ambient electrons through Coulomb collisions on timescales of days, establishing a Maxwell-Boltzmann velocity distribution characterized by electron temperature $T_e \sim 10^4$ K.
 Because the mean free path of a Lyman continuum photon in neutral hydrogen is exceptionally short (typically $\lambda_{\rm mfp} = 1 / (n_H \sigma_0) \sim 0.05$ pc for $n_H \sim 10 \text{ cm}^{-3}$ and threshold photoionization cross section $\sigma_0 \approx 6.30 \times 10^{-18} \text{ cm}^2$), the transition zone between the fully ionized nebula ($H^+$) and the surrounding neutral gas ($H^0$) is very thin ($\Delta r / R_S \sim 0.01$). This sharp ionization front encloses a well-defined ionization bubble known as a Strömgren sphere.
 
 ---
@@ -132,7 +132,7 @@ The standard optical BPT diagram plots
 - Horizontal axis $x = \log_{10}([\text{N II}]\,\lambda 6584 / H\alpha)$
 - Vertical axis $y = \log_{10}([\text{O III}]\,\lambda 5007 / H\beta)$
 
-These specific line pairs are chosen because each pair consists of two lines with very small wavelength separation ($[\text{N II}]$ and $H\alpha$ at $\sim 6570$ \AA, $[\text{O III}]$ and $H\beta$ at $\sim 4950$ \AA). Consequently, the ratios are virtually insensitive to dust reddening and absolute spectrophotometric calibration errors.
+These specific line pairs are chosen because each pair consists of two lines with very small wavelength separation ($[\text{N II}]$ and $H\alpha$ at $\sim 6570$ Å, $[\text{O III}]$ and $H\beta$ at $\sim 4950$ Å). Consequently, the ratios are virtually insensitive to dust reddening and absolute spectrophotometric calibration errors.
 
 Two fundamental demarcation curves divide the BPT plane
 1. Theoretical Maximum Starburst Line (Kewley et al. 2001)
@@ -165,7 +165,7 @@ Galaxies between the two curves are called composite, a mix of star formation an
 The radial structure of the ionised sphere around the star is shown by Ciroi's photoionisation models below. The gas stays almost fully ionised out to the Strömgren radius ($R_S \sim 15$ pc for an O7 V star at $n_H \sim 10$ cm$^{-3}$) and then becomes neutral within a thin ionisation front, $\Delta r \sim 0.1$ pc, about one photon mean free path. Inside, $T_e \sim 10^4$ K and $n_e \simeq n_p \simeq n_H$. Outside lies the neutral envelope at $T \sim 100$ K.
 
 ![spec_notes_fig8-01_the_ionization_degree_as_a_function.png](../../assets/images/spec_notes_fig8-01_the_ionization_degree_as_a_function.png)
-*Figure 8.1 of Ciroi's notes: ionisation degree against distance for an O5 V and a B0 V star, CLOUDY models.* (Ciroi's notes, p. 104)
+*Figure 8.1 of Ciroi's notes: ionisation degree against distance for an O5 V and a B0 V star, CLOUDY models.* (notes p. 104)
 
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the Strömgren sphere radial diagram first. Mark the central O-star, the interior $H^+$ zone with temperature $T_e \approx 10^4$ K, and the extremely sharp ionization front where neutral hydrogen jumps from 0 to 1 over $\Delta r \ll R_S$.
@@ -217,12 +217,18 @@ The radial structure of the ionised sphere around the star is shown by Ciroi's p
 
 ![gal_ism-30.png](../../assets/images/gal_ism-30.png)
 *Figure 3 - The BPT diagram separating star-forming galaxies, composites, Seyferts, and LINERs.*
+
 <!-- spec-figures -->
 ## Figures
 
 ![spec_slide33_example_of_planetary_nebula_m57.png](../../assets/images/spec_slide33_example_of_planetary_nebula_m57.png)
-*Planetary nebula M57 and H II regions, Ciroi's slides* (Ciroi's slides, slide 33)
+*Planetary nebula M57 and H II regions, Ciroi's slides* (slide 33)
 <!-- /spec-figures -->
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 104 and intro_spec.pdf, slide 33
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -235,7 +241,6 @@ The radial structure of the ionised sphere around the star is shown by Ciroi's p
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[BPT diagram]]
@@ -258,5 +263,4 @@ The radial structure of the ionised sphere around the star is shown by Ciroi's p
 - [[Two-photon emission]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

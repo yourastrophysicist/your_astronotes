@@ -95,14 +95,6 @@ the energy diagnostic: total energy should stay constant within the integrator's
 - **TreePM hybrid**: tree for short range, mesh for long range
 - **Fast Multipole Method (FMM)**: $O(N)$, the asymptotic king for large $N$
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **N-body problem**. "In physics, the n-body problem is the problem of predicting the individual motions of a group of celestial objects interacting with each other gravitationally. Solving this problem has been motivated by the desire to understand the motions of the Sun, Moon, planets, and visible stars." ([Wikipedia](https://en.wikipedia.org/wiki/N-body_problem))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Energy conservation as a diagnostic]]
@@ -119,32 +111,32 @@ the energy diagnostic: total energy should stay constant within the integrator's
 ![mnm_artemis_trajectory.png](../../assets/images/mnm_artemis_trajectory.png)
 *Artemis orbital trajectory simulation in the Earth-Moon rotating frame, integrating gravitational forces of Earth and Moon using RK4/Leapfrog.*
 
-
 ![mnm_artemis_distances.png](../../assets/images/mnm_artemis_distances.png)
 *Distance profile of Artemis spacecraft from Earth and Moon as a function of mission elapsed time, resolving close lunar flyby pericenter.*
-
 
 ![mnm_solution_p4_nbody.png](../../assets/images/mnm_solution_p4_nbody.png)
 *Exam Model Solution: Direct summation N-body acceleration loop with Plummer softening parameter $\epsilon$ preventing divergence during close encounters: $\vec{a}_i = \sum_{j \ne i} \frac{G m_j (\vec{r}_j - \vec{r}_i)}{(\lvert \vec{r}_j - \vec{r}_i\rvert^2 + \epsilon^2)^{3/2}}$.*
 
-
-![mapelli_fig06_p55.png](../../assets/images/mapelli_fig06_p16.png)
+![mapelli_fig06_p16.png](../../assets/images/mapelli_fig06_p16.png)
 *Two-body Kepler problem orbit integration and phase-space trajectory.*
 
-
-![mapelli_fig07_p72.png](../../assets/images/mapelli_fig07_p47.png)
+![mapelli_fig07_p47.png](../../assets/images/mapelli_fig07_p47.png)
 *Close binary encounter softening and regularized coordinates (Kustaanheimo-Stiefel).*
 
-
-![mapelli_fig25_p245.png](../../assets/images/mapelli_fig25_p77.png)
+![mapelli_fig25_p77.png](../../assets/images/mapelli_fig25_p77.png)
 *Smoothed Particle Hydrodynamics (SPH) kernel function $W(r, h)$ and smoothing length $h$.*
 
-
-![mapelli_fig26_p255.png](../../assets/images/mapelli_fig26_p86.png)
+![mapelli_fig26_p86.png](../../assets/images/mapelli_fig26_p86.png)
 *SPH density summation over neighboring particles: $\rho_i = \sum_j m_j W(\vec{r}_i - \vec{r}_j, h)$.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **N-body problem**. "In physics, the n-body problem is the problem of predicting the individual motions of a group of celestial objects interacting with each other gravitationally. Solving this problem has been motivated by the desire to understand the motions of the Sun, Moon, planets, and visible stars." ([Wikipedia](https://en.wikipedia.org/wiki/N-body_problem))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Adaptive step size control]]
@@ -160,5 +152,4 @@ the energy diagnostic: total energy should stay constant within the integrator's
 - [[Systems of ODEs and higher-order ODEs]]
 - [[The Pythagorean three-body problem]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

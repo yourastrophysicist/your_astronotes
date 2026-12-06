@@ -103,11 +103,20 @@ radiation mechanisms explain what emitted the light; interferometry explains whe
 
 ## scientific figure
 
-![07_Images/Interferometry/radiation_mechanisms_spectra.png](../../../assets/images/radiation_mechanisms_spectra.png)
+![radiation_mechanisms_spectra.png](../../../assets/images/radiation_mechanisms_spectra.png)
 
 reading cue: before asking what structure the interferometer resolves, ask what physical emission made the photons. thermal dust, free-free, synchrotron, lines, and masers have different spectral fingerprints.
 
 source: local schematic plot generated from standard qualitative spectral scalings.
+
+## see also
+
+- [[Radio astronomy basics]]
+- [[Polarization in interferometry]]
+- [[Young stellar object disks]]
+- [[AGN and supermassive black holes]]
+- [[Cosmological masers]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -119,21 +128,9 @@ source: local schematic plot generated from standard qualitative spectral scalin
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Radio astronomy basics]]
-- [[Polarization in interferometry]]
-- [[Young stellar object disks]]
-- [[AGN and supermassive black holes]]
-- [[Cosmological masers]]
-
-
-
 ## Linked References
 
 - [[Figure bank - interferometry]]
 - [[Polarization in interferometry]]
 - [[Astronomical_Interferometry_MOC]]
-
 

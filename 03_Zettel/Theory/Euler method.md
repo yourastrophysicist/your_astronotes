@@ -74,17 +74,6 @@ note the order: $\mathbf{p}$ first (using current $\mathbf{q}$), then $\mathbf{q
 
 semi-implicit Euler is the simplest symplectic integrator, and the conceptual ancestor of [[Leapfrog integrator]].
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Euler method|500](https://commons.wikimedia.org/wiki/Special:FilePath/Euler_method.svg?width=600)
-*Lead figure of the Wikipedia article Euler method* ([Commons file page](https://commons.wikimedia.org/wiki/File:Euler_method.svg), see file page, Public domain, as used on the Wikipedia article [Euler method](https://en.wikipedia.org/wiki/Euler_method))
-
-- **Euler method**. "In mathematics and computational science, the Euler method (also called the forward Euler method) is a first-order numerical procedure for solving ordinary differential equations (ODEs) with a given initial value. It is the most basic explicit method for numerical integration of ordinary differential equations and is the simplest Runge–Kutta method." ([Wikipedia](https://en.wikipedia.org/wiki/Euler_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Runge-Kutta 2 midpoint method]] - $O(h^2)$ at twice the cost
@@ -100,16 +89,23 @@ semi-implicit Euler is the simplest symplectic integrator, and the conceptual an
 ![mnm_solution_p1_euler_rk.png](../../assets/images/mnm_solution_p1_euler_rk.png)
 *Exam Model Solution: Comparison of Forward Euler (first-order global error $\mathcal{O}(\Delta t)$, unconditional instability for harmonic oscillators) vs RK4.*
 
-
 ![mnm_exam_2021_01_25_p1.png](../../assets/images/mnm_exam_2021_01_25_p1.png)
 *Official Exam Paper (25 Jan 2021): Problem on ODE integration of orbital motion and energy drift comparison between Euler and Runge-Kutta algorithms.*
 
-
-![mapelli_fig03_p28.png](../../assets/images/mapelli_fig03_p8.png)
+![mapelli_fig03_p8.png](../../assets/images/mapelli_fig03_p8.png)
 *Numerical stability regions for explicit vs implicit ODE integrators.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Euler method|500](https://commons.wikimedia.org/wiki/Special:FilePath/Euler_method.svg?width=600)
+*Lead figure of the Wikipedia article Euler method* ([Commons file page](https://commons.wikimedia.org/wiki/File:Euler_method.svg), see file page, Public domain, as used on the Wikipedia article [Euler method](https://en.wikipedia.org/wiki/Euler_method))
+
+- **Euler method**. "In mathematics and computational science, the Euler method (also called the forward Euler method) is a first-order numerical procedure for solving ordinary differential equations (ODEs) with a given initial value. It is the most basic explicit method for numerical integration of ordinary differential equations and is the simplest Runge–Kutta method." ([Wikipedia](https://en.wikipedia.org/wiki/Euler_method))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Leapfrog integrator]]
@@ -118,5 +114,4 @@ semi-implicit Euler is the simplest symplectic integrator, and the conceptual an
 - [[Runge-Kutta 4 method]]
 - [[Systems of ODEs and higher-order ODEs]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

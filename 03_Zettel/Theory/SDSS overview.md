@@ -5,7 +5,7 @@ tags: ""
 ---
 # Sloan Digital Sky Survey (SDSS) Overview
 
-The Sloan Digital Sky Survey (SDSS) represents the wide-field astronomical survey that established precision statistical galaxy science. Operating primarily from the dedicated 2.5-meter telescope at Apache Point Observatory (APO), New Mexico, SDSS mapped over one-third of the celestial sphere in five optical passbands ($u, g, r, i, z$) and accumulated millions of optical spectra. The resulting datasets established the benchmark empirical foundations for the local galaxy luminosity function, color bimodality, large-scale cosmological clustering, and morphological classifications.
+The Sloan Digital Sky Survey (SDSS) represents the foundational wide-field astronomical survey that established precision statistical galaxy science. Operating primarily from the dedicated 2.5-meter telescope at Apache Point Observatory (APO), New Mexico, SDSS mapped over one-third of the celestial sphere in five optical passbands ($u, g, r, i, z$) and accumulated millions of optical spectra. The resulting datasets established the benchmark empirical foundations for the local galaxy luminosity function, color bimodality, large-scale cosmological clustering, and morphological classifications.
 
 ---
 
@@ -27,14 +27,14 @@ The imaging survey operated in drift-scanning mode. Instead of tracking the sky 
 
 ## 2. The SDSS Five-Band Photometric System (ugriz)
 
-The SDSS filter system was designed to optimize stellar and extragalactic spectral characterization, dividing the optical spectrum from the atmospheric ultraviolet cutoff ($\sim 3000$ \AA) to the silicon CCD cutoff ($\sim 10000$ \AA) into five broad passbands.
+The SDSS filter system was designed to optimize stellar and extragalactic spectral characterization, dividing the optical spectrum from the atmospheric ultraviolet cutoff ($\sim 3000$ Å) to the silicon CCD cutoff ($\sim 10000$ Å) into five broad passbands.
 
 ### Filter Parameters and Wavelength Coverage
-1. **$u$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 3551$ \AA, FWHM $\Delta \lambda \approx 570$ \AA. Positioned below the Balmer jump ($3646$ \AA) and the 4000 \AA\ break ($D_n 4000$), measuring young star formation and hot white dwarfs.
-2. **$g$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 4686$ \AA, FWHM $\Delta \lambda \approx 1390$ \AA. Covers blue stellar continuum, spanning the region between the 4000 \AA\ break and $\text{H}\beta$.
-3. **$r$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 6165$ \AA, FWHM $\Delta \lambda \approx 1370$ \AA. High throughput filter positioned in low night-sky background. Serves as the primary reference passband for SDSS galaxy targeting and Petrosian photometry.
-4. **$i$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 7481$ \AA, FWHM $\Delta \lambda \approx 1530$ \AA. Covers the near-infrared red giant continuum.
-5. **$z$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 8931$ \AA, FWHM $\Delta \lambda \approx 950$ \AA. Extends out to the atmospheric water vapor absorption and CCD sensitivity limit.
+1. **$u$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 3551$ Å, FWHM $\Delta \lambda \approx 570$ Å. Positioned below the Balmer jump ($3646$ Å) and the 4000 Å\ break ($D_n 4000$), measuring young star formation and hot white dwarfs.
+2. **$g$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 4686$ Å, FWHM $\Delta \lambda \approx 1390$ Å. Covers blue stellar continuum, spanning the region between the 4000 Å\ break and $\text{H}\beta$.
+3. **$r$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 6165$ Å, FWHM $\Delta \lambda \approx 1370$ Å. High throughput filter positioned in low night-sky background. Serves as the primary reference passband for SDSS galaxy targeting and Petrosian photometry.
+4. **$i$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 7481$ Å, FWHM $\Delta \lambda \approx 1530$ Å. Covers the near-infrared red giant continuum.
+5. **$z$-band** - Effective wavelength $\lambda_{\mathrm{eff}} \approx 8931$ Å, FWHM $\Delta \lambda \approx 950$ Å. Extends out to the atmospheric water vapor absorption and CCD sensitivity limit.
 
 ### Magnitude System Definition
 SDSS calibrated photometry on the AB magnitude system (Oke and Gunn 1983), where an object with flat spectral energy distribution per unit frequency $f_\nu$ has zero color -
@@ -49,13 +49,13 @@ where $1 \text{ Jy} = 10^{-23} \text{ erg s}^{-1} \text{ cm}^{-2} \text{ Hz}^{-1
 SDSS utilized two identical multi-fiber spectrographs fed by optical fibers plugged by hand into pre-drilled aluminum plates positioned at the focal plane.
 - **SDSS-I and SDSS-II** - 640 fibers per plate, fiber core diameter $3.0$ arcseconds ($\sim 5.5$ kpc physical aperture at median redshift $z \sim 0.1$).
 - **SDSS-III (BOSS) and SDSS-IV (eBOSS)** - 1000 fibers per plate, fiber core diameter $2.0$ arcseconds.
-- Spectral coverage - Continuous wavelength range $3800 - 9200$ \AA\ at resolving power $R \equiv \lambda / \Delta \lambda \approx 1800 - 2200$.
+- Spectral coverage - Continuous wavelength range $3800 - 9200$ Å\ at resolving power $R \equiv \lambda / \Delta \lambda \approx 1800 - 2200$.
 
 ### Algorithmic Target Selection Samples
 1. **Main Galaxy Sample (MGS)** - Strictly flux-limited galaxy sample defined by Petrosian $r$-band magnitude -
    $$r_{\mathrm{Petro}} \le 17.77 \text{ mag}$$
    with mean surface brightness cut $\mu_{r, 50} \le 24.5 \text{ mag arcsec}^{-2}$. Yielded over 700,000 galaxy spectra with median redshift $z \approx 0.104$, achieving completeness greater than 99 percent across the survey area.
-2. **Luminous Red Galaxy (LRG) Sample** - Targeted massive early-type galaxies with prominent 4000 \AA\ breaks up to $z \sim 0.5$ using color-magnitude cuts in the $(g-r)$ versus $(r-i)$ diagram to isolate the redshifted break.
+2. **Luminous Red Galaxy (LRG) Sample** - Targeted massive early-type galaxies with prominent 4000 Å\ breaks up to $z \sim 0.5$ using color-magnitude cuts in the $(g-r)$ versus $(r-i)$ diagram to isolate the redshifted break.
 3. **Quasar Survey** - Automated color-color selection in multi-dimensional $u-g, g-r, r-i, i-z$ space to identify point sources with colors deviating from the stellar locus, producing the largest uniform quasar catalog in astronomy ($z = 0.1 - 5.5$).
 
 ---
@@ -85,42 +85,14 @@ In SDSS publications, absolute magnitudes are conventionally K-corrected to rest
 ## 5. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - SDSS ugriz Filter Response Curves and Spectral Energy Distribution
-```text
-  Relative Transmission T(lambda)
-  1.0 +----------------------------------------------------------------+
-      |       u          g            r            i            z      |
-  0.8 |     /---\     /-----\     /-----\     /-----\     /-----\    |
-      |    /     \   /       \   /       \   /       \   /       \   |
-  0.6 |   /       \ /         \ /         \ /         \ /         \  |
-      |  /         X           X           X           X           \ |
-  0.4 | /         / \         / \         / \         / \         / |
-      |/         /   \       /   \       /   \       /   \       /  |
-  0.2 |         /     \     /     \     /     \     /     \     /   |
-      |        | 4000 A|   |       |   |       |   |       |   |    |
-  0.0 +--------+-------+---+-------+---+-------+---+-------+---+----+--+
-     3000     3550    4000 4680        6160        7480        8930
-                           Wavelength lambda [Angstroms]
-```
+![sdss_ugriz_filter_curves.png](../../assets/images/sdss_ugriz_filter_curves.png)
+
+*The real SDSS ugriz response curves (quantum efficiency times transmission, point source at airmass 1.3), plotted from the SDSS filter files (Fukugita et al. 1996; Doi et al. 2010, [arXiv:1002.3701](https://arxiv.org/abs/1002.3701)).*
 
 ### Diagram 2 - SDSS Main Galaxy Sample Completeness and Redshift Histogram
-```text
-  Number of Galaxies dN/dz [x 10^3]
-   30 +----------------------------------------------------------------+
-      |                           ^                                    |
-   25 |                          / \                                  |
-      |                         /   \                                 |
-   20 |                        /     \                                |
-      |                       /   |   \    Median z = 0.104            |
-   15 |                      /    |    \                               |
-      |                     /     |     \                              |
-   10 |                    /      |      \                             |
-      |                   /       |       \                            |
-    5 |                  /        |        \                           |
-      |        ........-/         |         \-..........               |
-    0 +-------+---------+---------+----------+----------+--------------+
-     0.00      0.04      0.08      0.12       0.16       0.20     0.24
-                               Redshift z
-```
+![sdss_main_sample_nz_model.png](../../assets/images/sdss_main_sample_nz_model.png)
+
+*Expected redshift distribution of a flux-limited sample with 14.5 < r < 17.77, computed from the Blanton et al. (2003) luminosity function (h = 0.7) and the comoving volume of flat ΛCDM, without K-corrections. The model median is z = 0.096; the measured median of the SDSS main galaxy sample is 0.104 (Strauss et al. 2002, [arXiv:astro-ph/0206225](https://arxiv.org/abs/astro-ph/0206225)).*
 
 ---
 
@@ -134,7 +106,7 @@ When asked by Prof. Pizzella - *"What is the SDSS, how did its photometric and s
 
 2. **Describe the filter system and AB magnitudes** -
    - Draw the 5 filter bands.
-   - Explain - *"The filters span 3000 to 10000 \AA\ on the AB system ($m_{\mathrm{AB}} = -2.5 \log_{10} f_\nu - 48.60$). The $u$ and $g$ bands bracket the 4000 \AA\ break, enabling robust stellar population diagnostics and photometric redshifts."*
+   - Explain - *"The filters span 3000 to 10000 Å\ on the AB system ($m_{\mathrm{AB}} = -2.5 \log_{10} f_\nu - 48.60$). The $u$ and $g$ bands bracket the 4000 Å\ break, enabling robust stellar population diagnostics and photometric redshifts."*
 
 3. **Derive the K-correction on the blackboard** -
    - Write the relation - $m_R = M_Q + 5\log_{10}(d_L/10\text{ pc}) + K_{QR}(z)$.
@@ -166,7 +138,6 @@ When asked by Prof. Pizzella - *"What is the SDSS, how did its photometric and s
 - [[CAS galaxy classification]] - Quantitative structural parameters measured for SDSS galaxies.
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -177,7 +148,6 @@ When asked by Prof. Pizzella - *"What is the SDSS, how did its photometric and s
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Color bimodality of galaxies]]
@@ -189,5 +159,4 @@ When asked by Prof. Pizzella - *"What is the SDSS, how did its photometric and s
 - [[Red sequence and blue cloud]]
 - [[Schechter function in magnitudes]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

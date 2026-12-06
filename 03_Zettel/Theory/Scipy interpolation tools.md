@@ -127,31 +127,16 @@ rbf = RBFInterpolator(points, values, kernel='thin_plate_spline')
 
 ## decision tree
 
-```
-1D, smooth data, small (< 100 points), need exact pass-through:
-  → CubicSpline or interp1d(kind='cubic')
-
-1D, monotonic data, no overshoot allowed:
-  → PchipInterpolator
-
-1D, noisy data:
-  → UnivariateSpline (smoothing) or fit a parametric model
-
-1D, just need linear:
-  → np.interp
-
-2D regular grid, linear:
-  → RegularGridInterpolator (also for 3D, 4D, ...)
-
-2D regular grid, smooth:
-  → RectBivariateSpline
-
-2D scattered:
-  → griddata (one-shot) or LinearNDInterpolator (repeated queries)
-
-2D scattered, very smooth needed:
-  → RBFInterpolator
-```
+| Situation | Use |
+| :--- | :--- |
+| 1D, smooth, small (below about 100 points), exact pass-through | `CubicSpline` or `interp1d(kind='cubic')` |
+| 1D, monotonic data, no overshoot allowed | `PchipInterpolator` |
+| 1D, noisy data | `UnivariateSpline` (smoothing) or fit a parametric model |
+| 1D, linear is enough | `np.interp` |
+| 2D (or nD) regular grid, linear | `RegularGridInterpolator` |
+| 2D regular grid, smooth | `RectBivariateSpline` |
+| 2D scattered | `griddata` (one shot) or `LinearNDInterpolator` (repeated queries) |
+| 2D scattered, very smooth | `RBFInterpolator` |
 
 ## astrophysics use cases
 
@@ -163,18 +148,10 @@ rbf = RBFInterpolator(points, values, kernel='thin_plate_spline')
 
 ## the gotchas
 
-- **extrapolation outside the data range** is rarely correct. always set `bounds_error=True` or check ranges
-- **CubicSpline bc_type matters** for tasks near the boundary. Default `'not-a-knot'` is usually best
-- **scattered data outside the convex hull** of the input gives NaN with `method='cubic'`. nearest-neighbor extrapolation if `method='nearest'`
-- **periodic data** - use `bc_type='periodic'` in CubicSpline, or pre-replicate the data
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Interpolation**. "In the mathematical field of numerical analysis, interpolation is a type of estimation, a method of constructing (finding) new data points based on the range of a discrete set of known data points. In engineering and science, one often has a number of data points, obtained by sampling or experimentation, which represent the values of a function for a limited number of values of the independent variable." ([Wikipedia](https://en.wikipedia.org/wiki/Interpolation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+- **extrapolation outside the data range** is rarely correct; always set `bounds_error=True` or check ranges
+- **CubicSpline bc_type matters** for tasks near the boundary; default `'not-a-knot'` is usually best
+- **scattered data outside the convex hull** of the input gives NaN with `method='cubic'`; nearest-neighbor extrapolation if `method='nearest'`
+- **periodic data** — use `bc_type='periodic'` in CubicSpline, or pre-replicate the data
 
 ## see also
 
@@ -185,10 +162,15 @@ rbf = RBFInterpolator(points, values, kernel='thin_plate_spline')
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Interpolation**. "In the mathematical field of numerical analysis, interpolation is a type of estimation, a method of constructing (finding) new data points based on the range of a discrete set of known data points. In engineering and science, one often has a number of data points, obtained by sampling or experimentation, which represent the values of a function for a limited number of values of the independent variable." ([Wikipedia](https://en.wikipedia.org/wiki/Interpolation))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Two-dimensional interpolation]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

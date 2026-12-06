@@ -4,7 +4,7 @@ title: "General linear least squares"
 ---
 # General linear least squares
 
-generalization of [[Linear least squares\|simple linear LSQ]] to fitting models that are linear in the parameters but use *arbitrary* basis functions of the independent variable. the workhorse for fitting any function that can be written as a sum of known shapes.
+generalization of [[Linear least squares|simple linear LSQ]] to fitting models that are linear in the parameters but use *arbitrary* basis functions of the independent variable. the workhorse for fitting any function that can be written as a sum of known shapes.
 
 ## the model
 
@@ -16,8 +16,8 @@ with **known** basis functions $\phi_k(x)$ and **unknown** parameters $\theta_k$
 - $\phi_k(x) = e^{i k\omega t}$: harmonic decomposition (Fourier series)
 - $\phi_k(x) = \sin(k\pi x/L)$: Fourier sine series
 - $\phi_k(x) = e^{-(x - x_k)^2/2\sigma^2}$: Gaussian basis
-- $\phi_k(x) = $ orthogonal polynomials (Legendre, Chebyshev, Hermite)
-- $\phi_k(x) = $ output of a precomputed simulation grid
+- $\phi_k(x) =$ orthogonal polynomials (Legendre, Chebyshev, Hermite)
+- $\phi_k(x) =$ output of a precomputed simulation grid
 
 note that $\phi_k$ themselves can be highly non-linear in $x$. the *linearity* refers only to how the parameters enter.
 
@@ -29,7 +29,7 @@ models with parameters appearing nonlinearly:
 - $y = A \sin(\omega x + \phi)$: nonlinear in $\omega$ and $\phi$
 - $y = a/(1 + b x)$: nonlinear in $b$
 
-these need [[Non-linear fitting with scipy\|nonlinear LSQ]] (Levenberg-Marquardt etc.).
+these need [[Non-linear fitting with scipy|nonlinear LSQ]] (Levenberg-Marquardt etc.).
 
 ## the design matrix
 
@@ -122,14 +122,6 @@ for polynomial fitting on $[0, L]$, the design matrix with $\phi_k(x) = x^k$ is 
 - **PSF fitting**: model an image as a sum of pre-computed PSF templates
 - **photometric calibration**: relate measured fluxes to standard fluxes via a linear color term
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Linear least squares**. "Linear least squares (LLS) is the least squares approximation of linear functions to data. It is a set of formulations for solving statistical problems involved in linear regression, including variants for ordinary (unweighted), weighted, and generalized (correlated) residuals. Numerical methods for linear least squares include inverting the matrix of the normal equations and orthogonal decomposition methods." ([Wikipedia](https://en.wikipedia.org/wiki/Linear_least_squares))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Linear least squares]]
@@ -140,7 +132,13 @@ for polynomial fitting on $[0, L]$, the design matrix with $\phi_k(x) = x^k$ is 
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Linear least squares**. "Linear least squares (LLS) is the least squares approximation of linear functions to data. It is a set of formulations for solving statistical problems involved in linear regression, including variants for ordinary (unweighted), weighted, and generalized (correlated) residuals. Numerical methods for linear least squares include inverting the matrix of the normal equations and orthogonal decomposition methods." ([Wikipedia](https://en.wikipedia.org/wiki/Linear_least_squares))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Fitting practical recipe]]
@@ -149,5 +147,4 @@ for polynomial fitting on $[0, L]$, the design matrix with $\phi_k(x) = x^k$ is 
 - [[Polynomial fitting]]
 - [[Weighted least squares]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

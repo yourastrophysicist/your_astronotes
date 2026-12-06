@@ -4,7 +4,10 @@ title: "Astrophysics_of_Galaxies_MOC"
 ---
 # Astrophysics of Galaxies  -  Map of Content
 
-A.Y. 2025/2026, second semester at the University of Padova. Complete lecture material from `C -\Users\snupido\Documents\1_PROJECTS\2nd_Semester\Astrophysics of Galaxies` (13 core lecture decks with 585 slides, plus 65 publication figures from `figures/` and `smbh_figures/` extracted to `07_Images/Astrophysics_of_Galaxies/`), complemented by the student's master LaTeX synthesis documents `Astrophysics_of_Galaxies.tex` and `SMBH_in_Galaxies.tex`.
+> **Oral Exam Scheduled** - **Deferred to Winter Session (January / February 2027)**, Aula A, Ex Rizzato (Examiner - **Prof. Alessandro Pizzella**).
+> See master exam protocols - Master Derivations and Mathematical Rigor, Master Observational Graphs and Blackboard Fluency, and Lesson Learned - Mathematical Rigor and Observational Graph Fluency.
+
+A.Y. 2025/2026, second semester at the University of Padova. Complete lecture material from the Padova course decks (13 core lecture decks with 585 slides, plus 65 publication figures from the Padova course decks and `smbh_figures/` extracted to `07_Images/Astrophysics_of_Galaxies/`), complemented by the student's master LaTeX synthesis documents `Astrophysics_of_Galaxies.tex` and `SMBH_in_Galaxies.tex`.
 
 This course extends [[Observational_Cosmology_MOC]] and [[Fundamentals_Astrophysics_Cosmology_MOC]] into the full physical anatomy of **galaxies** - how they are measured, morphologically classified, spectrally dissected, kinematically modeled, and used to constrain dark matter and black hole co-evolution.
 
@@ -57,9 +60,8 @@ All core textbooks, lecture dispensas, and student synthesis documents reside lo
    - `SMBH_in_Galaxies.tex` / `SMBH_in_Galaxies.pdf` (26 pp.)  -  Direct Evidence (Sgr A*, EHT, NGC 4258), Kinematical Modeling (Gas STIS, Spherical Jeans, JAM), Reverberation Mapping & Velocity-Delay Maps, SMBH Scaling Relations ($M-\sigma$, Magorrian).
 
 7. **Master Exam Protocols & Blackboard Blueprints**
-   - [[Astrophysics of Galaxies derivations]]  -  Step-by-step mathematical proofs with zero intermediate steps skipped.
+   - Master Derivations and Mathematical Rigor  -  Step-by-step mathematical proofs with zero intermediate steps skipped.
    - Master Observational Graphs and Blackboard Fluency  -  Blackboard sketch anatomy, axes, slopes, turnovers, and physical mechanics.
-   - Lesson Learned - Mathematical Rigor and Observational Graph Fluency  -  Postmortem exam strategy and oral defense rules.
 
 ---
 
@@ -359,10 +361,10 @@ Empirical relations revealing virial equilibrium, homology, and star formation e
 
 Canonical and modern arXiv astro-ph.GA/HE benchmark papers underlying the dark-matter halo, luminosity-function, and SMBH-scaling-relation physics above.
 
-- [[Navarro_Frenk_White_1997_NFW_Universal_Density_Profile\|Navarro, Frenk & White (1997) - A Universal Density Profile]] - NFW profile, enclosed mass, mass-concentration relation
-- [[Schechter_1976_Galaxy_Luminosity_Function\|Schechter (1976) - An Analytic Expression for the Luminosity Function of Galaxies]] - Schechter function, faint-end slope, bright-end cutoff
-- [[Kormendy_Ho_2013_SMBH_Host_Galaxy_Coevolution\|Kormendy & Ho (2013) - Coevolution of SMBHs and Host Galaxies]] - $M_\bullet$-$\sigma$ relation, classical bulge vs. pseudobulge
-- [[Peterson_2014_SMBH_Reverberation_Mapping\|Peterson (2014) - Measuring the Masses of Supermassive Black Holes]] - reverberation mapping, virial mass estimator, radius-luminosity relation
+- [[Navarro_Frenk_White_1997_NFW_Universal_Density_Profile|Navarro, Frenk & White (1997) - A Universal Density Profile]] - NFW profile, enclosed mass, mass-concentration relation
+- [[Schechter_1976_Galaxy_Luminosity_Function|Schechter (1976) - An Analytic Expression for the Luminosity Function of Galaxies]] - Schechter function, faint-end slope, bright-end cutoff
+- [[Kormendy_Ho_2013_SMBH_Host_Galaxy_Coevolution|Kormendy & Ho (2013) - Coevolution of SMBHs and Host Galaxies]] - $M_\bullet$-$\sigma$ relation, classical bulge vs. pseudobulge
+- [[Peterson_2014_SMBH_Reverberation_Mapping|Peterson (2014) - Measuring the Masses of Supermassive Black Holes]] - reverberation mapping, virial mass estimator, radius-luminosity relation
 
 ---
 
@@ -377,7 +379,7 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[Alpha-Fe enhancement]] | [Alpha process](https://en.wikipedia.org/wiki/Alpha_process) |  | Commons |
 | [[Bullet Cluster and dark matter mapping]] | [Bullet Cluster](https://en.wikipedia.org/wiki/Bullet_Cluster) | [arXiv:hep-ph/0404175](https://arxiv.org/abs/hep-ph/0404175) | Commons |
 | [[CAS galaxy classification]] | [Galaxy morphological classification](https://en.wikipedia.org/wiki/Galaxy_morphological_classification) | [arXiv:1403.2783](https://arxiv.org/abs/1403.2783) | Commons |
-| [[Color bimodality of galaxies]] | [Galaxy color–magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram) |  | Commons |
+| [[Color bimodality of galaxies]] | [Galaxy color-magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram) |  | Commons |
 | [[Color gradients in ellipticals]] | [Elliptical galaxy](https://en.wikipedia.org/wiki/Elliptical_galaxy) | [arXiv:1602.04267](https://arxiv.org/abs/1602.04267) | Commons |
 | [[Coma cluster]] | [Coma Cluster](https://en.wikipedia.org/wiki/Coma_Cluster) |  | Commons |
 | [[Dark matter in dwarf galaxies]] | [Dwarf galaxy](https://en.wikipedia.org/wiki/Dwarf_galaxy) | [arXiv:1901.05465](https://arxiv.org/abs/1901.05465) | Commons |
@@ -390,12 +392,12 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[Double power-law modified Schechter]] | [Luminosity function (astronomy)](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29) | [arXiv:1106.2039](https://arxiv.org/abs/1106.2039) |  |
 | [[Early-type galaxy stellar populations]] | [Elliptical galaxy](https://en.wikipedia.org/wiki/Elliptical_galaxy) | [arXiv:1602.04267](https://arxiv.org/abs/1602.04267) | Commons |
 | [[Eigenspectra and spectral types]] | [Principal component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis) |  | Commons |
-| [[Faber-Jackson relation]] | [Faber–Jackson relation](https://en.wikipedia.org/wiki/Faber%E2%80%93Jackson_relation) | [arXiv:1602.04267](https://arxiv.org/abs/1602.04267) |  |
+| [[Faber-Jackson relation]] | [Faber-Jackson relation](https://en.wikipedia.org/wiki/Faber%E2%80%93Jackson_relation) | [arXiv:1602.04267](https://arxiv.org/abs/1602.04267) |  |
 | [[Fundamental plane of ellipticals]] | [Fundamental plane (elliptical galaxies)](https://en.wikipedia.org/wiki/Fundamental_plane_%28elliptical_galaxies%29) | [arXiv:1602.04267](https://arxiv.org/abs/1602.04267) |  |
 | [[Galactic Center Sgr A and S-stars]] | [Sagittarius A*](https://en.wikipedia.org/wiki/Sagittarius_A*) |  |  |
 | [[Galaxy color, density and morphology]] | [Galaxy morphological classification](https://en.wikipedia.org/wiki/Galaxy_morphological_classification) | [arXiv:1403.2783](https://arxiv.org/abs/1403.2783) | Commons |
 | [[Galaxy morphology vs physical properties]] | [Galaxy morphological classification](https://en.wikipedia.org/wiki/Galaxy_morphological_classification) | [arXiv:1403.2783](https://arxiv.org/abs/1403.2783) | Commons |
-| [[Green valley and quenching tracks]] | [Galaxy color–magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram) |  | Commons |
+| [[Green valley and quenching tracks]] | [Galaxy color-magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram) |  | Commons |
 | [[H I regions]] | [H I region](https://en.wikipedia.org/wiki/H_I_region) |  | Commons |
 | [[H II region spectroscopy]] | [H II region](https://en.wikipedia.org/wiki/H_II_region) | [arXiv:1910.09730](https://arxiv.org/abs/1910.09730) | Commons |
 | [[Hubble morphological sequence]] | [Hubble sequence](https://en.wikipedia.org/wiki/Hubble_sequence) | [arXiv:1403.2783](https://arxiv.org/abs/1403.2783) | Commons |
@@ -409,9 +411,9 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[LOSVD]] | [Stellar kinematics](https://en.wikipedia.org/wiki/Stellar_kinematics) | [arXiv:1602.04267](https://arxiv.org/abs/1602.04267) | Commons |
 | [[Low surface brightness galaxies]] | [Low surface brightness galaxy](https://en.wikipedia.org/wiki/Low_surface_brightness_galaxy) |  | Commons |
 | [[Luminosity function definition]] | [Luminosity function (astronomy)](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29) | [arXiv:1106.2039](https://arxiv.org/abs/1106.2039) |  |
-| [[M sigma relation]] | [M–sigma relation](https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation) | [arXiv:1304.7762](https://arxiv.org/abs/1304.7762) | Commons |
+| [[M sigma relation]] | [M-sigma relation](https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation) | [arXiv:1304.7762](https://arxiv.org/abs/1304.7762) | Commons |
 | [[Madau plot]] | [Star formation](https://en.wikipedia.org/wiki/Star_formation) | [arXiv:1403.0007](https://arxiv.org/abs/1403.0007) |  |
-| [[Magorrian relation]] | [M–sigma relation](https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation) | [arXiv:1304.7762](https://arxiv.org/abs/1304.7762) | Commons |
+| [[Magorrian relation]] | [M-sigma relation](https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation) | [arXiv:1304.7762](https://arxiv.org/abs/1304.7762) | Commons |
 | [[MaNGA survey]] | [Sloan Digital Sky Survey](https://en.wikipedia.org/wiki/Sloan_Digital_Sky_Survey) |  | Commons |
 | [[Modified gravity alternatives]] | [Alternatives to general relativity](https://en.wikipedia.org/wiki/Alternatives_to_general_relativity) | [arXiv:1112.3960](https://arxiv.org/abs/1112.3960) |  |
 | [[Molecular clouds]] | [Molecular cloud](https://en.wikipedia.org/wiki/Molecular_cloud) | [arXiv:1204.3552](https://arxiv.org/abs/1204.3552) | Commons |
@@ -420,19 +422,19 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[PCA spectral classification of galaxies]] | [Principal component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis) |  | Commons |
 | [[Photodissociation regions PDRs]] | [Photodissociation region](https://en.wikipedia.org/wiki/Photodissociation_region) |  | Commons |
 | [[Photometric redshifts]] | [Photometric redshift](https://en.wikipedia.org/wiki/Photometric_redshift) | [arXiv:1805.12574](https://arxiv.org/abs/1805.12574) |  |
-| [[Red sequence and blue cloud]] | [Galaxy color–magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram) |  | Commons |
+| [[Red sequence and blue cloud]] | [Galaxy color-magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram) |  | Commons |
 | [[Reverberation mapping]] | [Reverberation mapping](https://en.wikipedia.org/wiki/Reverberation_mapping) | [arXiv:1304.7762](https://arxiv.org/abs/1304.7762) |  |
 | [[Rotation curves]] | [Galaxy rotation curve](https://en.wikipedia.org/wiki/Galaxy_rotation_curve) | [arXiv:astro-ph/0010594](https://arxiv.org/abs/astro-ph/0010594) | Commons |
 | [[Schechter function in magnitudes]] | [Luminosity function (astronomy)](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29) | [arXiv:1106.2039](https://arxiv.org/abs/1106.2039) |  |
 | [[Schechter function]] | [Luminosity function (astronomy)](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29) | [arXiv:1106.2039](https://arxiv.org/abs/1106.2039) |  |
-| [[Schmidt-Kennicutt law]] | [Kennicutt–Schmidt law](https://en.wikipedia.org/wiki/Kennicutt%E2%80%93Schmidt_law) | [arXiv:1204.3552](https://arxiv.org/abs/1204.3552) |  |
+| [[Schmidt-Kennicutt law]] | [Kennicutt-Schmidt law](https://en.wikipedia.org/wiki/Kennicutt%E2%80%93Schmidt_law) | [arXiv:1204.3552](https://arxiv.org/abs/1204.3552) |  |
 | [[SDSS overview]] | [Sloan Digital Sky Survey](https://en.wikipedia.org/wiki/Sloan_Digital_Sky_Survey) |  | Commons |
 | [[Sersic profile]] | [Sérsic profile](https://en.wikipedia.org/wiki/S%C3%A9rsic_profile) | [arXiv:1403.2783](https://arxiv.org/abs/1403.2783) | Commons |
 | [[Spectrograph design]] | [Optical spectrometer](https://en.wikipedia.org/wiki/Optical_spectrometer) |  | Commons |
 | [[Spectrograph types]] | [Optical spectrometer](https://en.wikipedia.org/wiki/Optical_spectrometer) |  | Commons |
 | [[Stellar dynamics SMBH masses]] | [Supermassive black hole](https://en.wikipedia.org/wiki/Supermassive_black_hole) | [arXiv:1304.7762](https://arxiv.org/abs/1304.7762) | Commons |
 | [[Stellar kinematics measurements]] | [Stellar kinematics](https://en.wikipedia.org/wiki/Stellar_kinematics) | [arXiv:1602.04267](https://arxiv.org/abs/1602.04267) | Commons |
-| [[Tully-Fisher relation]] | [Tully–Fisher relation](https://en.wikipedia.org/wiki/Tully%E2%80%93Fisher_relation) |  | Commons |
+| [[Tully-Fisher relation]] | [Tully-Fisher relation](https://en.wikipedia.org/wiki/Tully%E2%80%93Fisher_relation) |  | Commons |
 | [[UV luminosity function]] | [Luminosity function (astronomy)](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29) | [arXiv:1106.2039](https://arxiv.org/abs/1106.2039) |  |
 | [[Virgo cluster]] | [Virgo Cluster](https://en.wikipedia.org/wiki/Virgo_Cluster) |  | Commons |
 | [[Water maser BH masses]] | [Astrophysical maser](https://en.wikipedia.org/wiki/Astrophysical_maser) |  |  |
@@ -462,7 +464,7 @@ This defense matrix prepares the student for typical examination questions asked
 
 $$\boxed{\Phi(L) dL = \frac{\Phi^*}{L^*}\left(\frac{L}{L^*}\right)^\alpha e^{-L/L^*} dL} \qquad \text{(Schechter Luminosity Function)}$$
 
-$$\boxed{n_{\rm tot} = \Phi^*\Gamma(\alpha+1), \quad j_{\rm tot} = \Phi^* L^*\Gamma(\alpha+2)} \qquad \text{(Total Number & Luminosity Density)}$$
+$$\boxed{n_{\rm tot} = \Phi^*\Gamma(\alpha+1), \quad j_{\rm tot} = \Phi^* L^*\Gamma(\alpha+2)} \qquad \text{(Total Number \& Luminosity Density)}$$
 
 $$\boxed{\eta(r) = \frac{I(r)}{\langle I\rangle_{<r}}, \quad \eta(r_P) = 0.2} \qquad \text{(Petrosian Aperture)}$$
 
@@ -478,7 +480,7 @@ $$\boxed{r_{\rm infl} = \frac{G M_\bullet}{\sigma^2}} \qquad \text{(Black Hole S
 
 $$\boxed{M_\bullet = f\frac{c\tau \Delta V^2}{G}} \qquad \text{(Reverberation Mapping Virial Mass)}$$
 
-$$\boxed{M_\bullet \propto \sigma^{4.4}, \quad M_\bullet \approx 10^{-3} M_{\rm bulge}} \qquad \text{(M-\sigma & \textMagorrian Relations)}$$
+$$\boxed{M_\bullet \propto \sigma^{4.4}, \quad M_\bullet \approx 10^{-3} M_{\rm bulge}} \qquad \text{(}M\text{--}\sigma\text{ \& Magorrian Relations)}$$
 
 $$\boxed{\Sigma_{\rm SFR} \propto \Sigma_{\rm gas}^{1.4}} \qquad \text{(Kennicutt-Schmidt Star Formation Law)}$$
 

@@ -22,8 +22,7 @@ where $B$ is the longest baseline. a few useful values:
 
 ## Young's fringes
 
-![Fundamental geometry of two-slit wave interference relating baseline $d$, wavelength $\lambda$, and fringe spacing $\Delta\theta = \lambda/d$.](../../assets/images/Interferometry_equation_sheet.svg)
-
+![Interferometry_equation_sheet.svg](../../assets/images/Interferometry_equation_sheet.svg)
 
 fringe spacing on a screen at distance $L$ from a slit pair separated by $d$:
 $$\Delta y = \frac{\lambda L}{d}$$
@@ -88,7 +87,7 @@ $$\Phi_{ijk} = \phi_{ij} + \phi_{jk} + \phi_{ki}$$
 atmospheric phase contributions cancel because each appears with opposite signs in two terms. closure phase is **atmosphere-independent**, the basis for optical imaging.
 
 closure amplitude (4 baselines):
-$$A_{ijkl} = \frac{\lvert V_{ij}\lvert  \rvertV_{kl}\lvert }{\rvertV_{ik}\lvert  \rvertV_{jl}\rvert}$$
+$$A_{ijkl} = \frac{\lvert V_{ij}\rvert \lvert V_{kl}\rvert}{\lvert V_{ik}\rvert \lvert V_{jl}\rvert}$$
 
 gain-independent.
 

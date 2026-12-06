@@ -4,6 +4,14 @@ title: "Atmospheric seeing"
 ---
 seeing is the **spatial blurring** of astronomical images caused by atmospheric turbulence. it is the single biggest practical limitation on ground-based optical resolution, and the reason every big optical telescope today either uses adaptive optics or accepts a $\sim 0.5''$ FWHM.
 
+Source 2026: [[2026_Earth_atmosphere]] (Deck 2 slides 43-45) / notes sec. 6. Related problems: [[2026_Earth_atmosphere_problems]] (Problems 17, 18).
+
+## why the atmosphere is turbulent: Reynolds number
+
+the Reynolds number compares inertial and viscous forces in a fluid:
+$$\mathrm{Re} = \frac{U L}{\nu}$$
+where $U$ is flow speed, $L$ is obstacle scale, and $\nu$ is kinematic viscosity. turbulence develops for $\mathrm{Re} > 2000$. in air ($U = 1\ \mathrm{m\,s^{-1}}$, $\nu = 1.5 \times 10^{-5}\ \mathrm{m^2\,s^{-1}}$, $L = 15\ \mathrm{m}$), $\mathrm{Re} = 10^6 \gg 2000$, so wind shear, convection, terrain, and telescope domes readily inject turbulence across a cascade of spatial scales.
+
 ## the physical picture
 
 a plane wave from a distant star arriving at the top of the atmosphere is essentially flat. on the way down through 100 km of turbulent air, refractive-index fluctuations distort the wavefront into a wrinkled surface. by the time it reaches the telescope, it is no longer a plane wave. the focal-plane image is no longer a diffraction-limited Airy disk. instead it is a smeared blob.
@@ -24,11 +32,12 @@ at K-band ($2.2\,\mu$m), $r_0$ is $\sim 5$ times larger than in the visible.
 
 ## the seeing FWHM
 
-the resulting image FWHM is:
-$$\theta_{\rm seeing} \approx \frac{\lambda}{r_0} \propto \lambda^{-1/5}$$
+for Kolmogorov turbulence, the resulting long-exposure image FWHM is:
+$$\theta_{\rm seeing} \approx 0.98\,\frac{\lambda}{r_0} \propto \lambda^{-1/5}$$
 
 so the FWHM has only weak wavelength dependence (much weaker than $r_0$ itself). for $r_0 = 15$ cm at $500$ nm:
-$$\theta_{\rm seeing} \approx 0.7''$$
+$$\theta_{\rm seeing} \approx 0.67''$$
+(and $r_0 = 10$ cm at $500$ nm gives $\theta_{\rm seeing} \approx 1.0''$).
 
 typical site values:
 - median good site: $\theta_{\rm seeing} \sim 1''$.

@@ -58,8 +58,8 @@ solve for $u_{i,j}^{n+1}$ explicitly. each timestep is a single matrix-vector mu
 
 three standard types:
 
-- **Dirichlet** ($u = $ given): set $u_{0,j}, u_{N-1,j}$ etc. to the prescribed value, never update them
-- **Neumann** ($\partial_n u = $ given): use a "ghost cell" $u_{-1,j}$ chosen so that $(u_{1,j} - u_{-1,j})/(2\Delta x) = $ flux. solve for the boundary $u_{0,j}$
+- **Dirichlet** ($u =$ given): set $u_{0,j}, u_{N-1,j}$ etc. to the prescribed value, never update them
+- **Neumann** ($\partial_n u =$ given): use a "ghost cell" $u_{-1,j}$ chosen so that $(u_{1,j} - u_{-1,j})/(2\Delta x) =$ flux. solve for the boundary $u_{0,j}$
 - **periodic**: $u_{N, j} = u_{0, j}$, $u_{-1, j} = u_{N-1, j}$. the stencil wraps around
 
 implementing boundary conditions correctly is half the bug-finding work in a real PDE solver.
@@ -86,14 +86,6 @@ these come at the cost of more complex stencil definitions (the simple "$u_{i+1}
 - **cosmological N-body**: density field discretized for FFT-based force computation
 - **ice giant atmosphere modeling**: energy and momentum equations on a stretched grid
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Finite difference method**. "In numerical analysis, finite-difference methods (FDM) are a class of numerical techniques for solving differential equations by approximating derivatives with finite differences." ([Wikipedia](https://en.wikipedia.org/wiki/Finite_difference_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Forward backward and central differences]]
@@ -104,7 +96,13 @@ these come at the cost of more complex stencil definitions (the simple "$u_{i+1}
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Finite difference method**. "In numerical analysis, finite-difference methods (FDM) are a class of numerical techniques for solving differential equations by approximating derivatives with finite differences." ([Wikipedia](https://en.wikipedia.org/wiki/Finite_difference_method))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Boundary value PDEs and iteration]]
@@ -113,5 +111,4 @@ these come at the cost of more complex stencil definitions (the simple "$u_{i+1}
 - [[Stability and the Courant condition]]
 - [[When to use implicit schemes]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

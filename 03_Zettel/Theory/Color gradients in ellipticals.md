@@ -21,7 +21,7 @@ Extensive photometric surveys of nearby early-type galaxies (Peletier et al. 199
 - $\nabla_{(B - R)} \approx -0.09 \pm 0.02 \text{ mag decade}^{-1}$
 - $\nabla_{(V - K)} \approx -0.16 \pm 0.03 \text{ mag decade}^{-1}$
 
-The negative sign indicates that the galaxy center is redder, and the stellar population becomes bluer toward the outskirts. The gradient steepness correlates with the wavelength separation of the filter pair, being largest for color indices that span the $4000$ \AA\ Balmer break (e.g. $U - R$).
+The negative sign indicates that the galaxy center is redder, and the stellar population becomes bluer toward the outskirts. The gradient steepness correlates with the wavelength separation of the filter pair, being largest for color indices that span the $4000$ Å\ Balmer break (e.g. $U - R$).
 
 ---
 
@@ -58,15 +58,11 @@ Physical consequence - A typical giant elliptical galaxy drops in stellar metall
 
 The quantitative value of $\nabla_{[Z/H]}$ serves as a useful test between competing models of galaxy formation.
 
-```
-+========================================================================================+
-| Formation Model             | Predicted Metallicity Gradient | Physical Mixing Mechanism |
-+========================================================================================+
-| 1. Pure Monolithic Collapse | Steep - d[Z/H]/dlog r ~ -0.5 to -1.0 | Dissipative inward gas flow|
-| 2. Major Dry Mergers (E+E)  | Flattened - d[Z/H]/dlog r ~ -0.1     | Violent relaxation mixing  |
-| 3. Modern Two-Phase Assembly| Intermediate - d[Z/H]/dlog r ~ -0.3  | Dense core + dry accretion |
-+========================================================================================+
-```
+| Formation model | Predicted $d[Z/H]/d\log r$ | Mixing mechanism |
+| :--- | :--- | :--- |
+| 1. Pure monolithic collapse | steep, $-0.5$ to $-1.0$ | dissipative inward gas flow |
+| 2. Major dry mergers (E + E) | flattened, about $-0.1$ | violent relaxation |
+| 3. Two-phase assembly | intermediate, about $-0.3$ | dense core plus dry accretion |
 
 ### Model 1 - Pure Monolithic Dissipative Collapse
 In Larson's (1974) and Carlberg's (1984) models, an isolated giant gas cloud collapses under self-gravity. Star formation occurs during the collapse, but enriched gas is funneled toward the deepest central potential well by dissipation. Galactic winds terminate star formation earlier in the outer, lower-density regions.
@@ -89,41 +85,11 @@ The observed intermediate slope ($\nabla_{[Z/H]} \approx -0.3$) is the natural s
 
 ## 4. Blackboard Blueprint and Observational Graph Literacy
 
-```
-             RADIAL SURFACE PHOTOMETRY AND COLOR GRADIENT IN ELLIPTICALS
-   mu_B - mu_R (Color mag)
-     +1.8 +
-          |   (Red Core - [Z/H] ~ +0.3)
-     +1.7 +---[ * ]
-          |        \
-     +1.6 +         \   Linear Gradient - d(B-R)/dlog r ~ -0.10 mag/decade
-          |          \
-     +1.5 +           \
-          |            \
-     +1.4 +             \
-          |              \
-     +1.3 +               \   (Bluer Outskirts - [Z/H] ~ -0.2)
-          |                \----------------[ * ]
-     +1.2 +
-          +===+===========+==============+==============+==============+
-             0.1         0.2            0.5            1.0            2.0
-                                  Radius r / R_e
+![early_type_population_gradients.png](../../assets/images/early_type_population_gradients.png)
 
-             MULTI-COLOR DECOUPLING - (V - K) VS (B - R)
-   (V - K) (mag)
-     +3.5 +                                    [Age = 12 Gyr]
-          |                              .====*=====*=====* [Z/H] = +0.4
-     +3.2 +                        .===='    /     /     /
-          |                  .===='         /     /     /
-     +2.9 +            .===='              /     /     /  [Z/H] = 0.0
-          |      .===='                   /     /     /
-     +2.6 +====='                        /     /     /
-          |                             *=====*=====* [Z/H] = -0.4
-     +2.3 +                        [Age = 3 Gyr]
-          +===+===========+==============+==============+==============+
-             1.2         1.4            1.6            1.8            2.0
-                                    (B - R) (mag)
-```
+*Gradients quoted in this note, drawn to scale. Left, [Z/H] falls by about 0.3 dex per decade in radius while age and [α/Fe] stay flat. Right, B − R becomes about 0.10 mag bluer per decade in radius: a red core and bluer outskirts.*
+
+Optical colours alone cannot separate age from metallicity, because both redden a population in almost the same way. Adding an optical-infrared colour such as $V-K$, which is more sensitive to metallicity, against $B-R$ partly breaks the degeneracy: lines of constant age and constant [Z/H] cross at a useful angle in that plane.
 
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the radial color profile $\mu_B - \mu_R$ versus $\log(r/R_e)$ on the blackboard. Show that it is linear over the range $0.1 R_e \le r \le 2 R_e$ with a negative slope $\Delta(B-R)/\Delta\log r \approx -0.09$ mag/decade.
@@ -173,7 +139,6 @@ The observed intermediate slope ($\nabla_{[Z/H]} \approx -0.3$) is the natural s
 *Figure 3 - Simulation of gradient flattening during major and minor merger encounters.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -185,11 +150,9 @@ The observed intermediate slope ($\nabla_{[Z/H]} \approx -0.3$) is the natural s
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
 - [[Early-type galaxy stellar populations]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

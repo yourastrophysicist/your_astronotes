@@ -4,6 +4,8 @@ title: "Filter systems and bandpasses"
 ---
 photometry is always done **through a filter**: a bandpass $T(\lambda)$ that selects which photons reach the detector. different surveys use different filter sets ("photometric systems"), and switching between them is non-trivial.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 43-48), 55-59 (system throughput $T(\lambda) = R^n(\lambda)\,\mathrm{QE}(\lambda)\,S(\lambda)$, Johnson UBV, NIR windows, U-band atmospheric cutoff on slide 58, filter shape differences on slide 59).
+
 ## what a filter does
 
 the integrated flux measured through filter $T(\lambda)$ from a source with flux density $F_\lambda$:
@@ -100,15 +102,7 @@ before any loss in the atmosphere, the optics or the detector.
 
 - the effective wavelength of a filter depends on the spectrum of the source. it is not one fixed number.
 - names repeat between systems. Johnson R, Cousins R and SDSS r are three different bands.
-- the bandpass that matters is the product of filter, optics, detector and atmosphere, not the filter alone.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Photometric system**. "In astronomy, a photometric system is a set of well-defined passbands (or optical filters), with a known sensitivity to incident radiation. The sensitivity usually depends on the optical system, detectors and filters used. For each photometric system a set of primary standard stars is provided." ([Wikipedia](https://en.wikipedia.org/wiki/Photometric_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+- the bandpass that matters is the product of filter, optics, detector and atmosphere, not the filter alone. in particular, the blue cutoff of the ground-based $U$ filter is set purely by atmospheric transmission; because aerosol content varies nightly and even hourly, $U$-band photometric calibration must be repeated every night or multiple times per night (Cassata 2026 slide 58).
 
 ## see also
 
@@ -137,7 +131,13 @@ before any loss in the atmosphere, the optics or the detector.
 *Filter transmission curves and detector quantum efficiency convolution.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Photometric system**. "In astronomy, a photometric system is a set of well-defined passbands (or optical filters), with a known sensitivity to incident radiation. The sensitivity usually depends on the optical system, detectors and filters used. For each photometric system a set of primary standard stars is provided." ([Wikipedia](https://en.wikipedia.org/wiki/Photometric_system))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric dispersion]]
@@ -152,5 +152,4 @@ before any loss in the atmosphere, the optics or the detector.
 - [[Survey resources for Obs Astro]]
 - [[Useful constants and conversions]]
 - [[Observational_Astrophysics_MOC]]
-
 

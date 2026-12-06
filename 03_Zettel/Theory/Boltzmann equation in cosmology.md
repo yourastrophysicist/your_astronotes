@@ -85,7 +85,7 @@ $$\frac{dX_e}{dt} = ...$$
 the Boltzmann equation gives us a **single unified language** for all out-of-equilibrium processes in cosmology:
 - a species in thermal equilibrium: $C[f] \approx 0$, $f = f_{\rm EQ}$
 - a species at decoupling: $\Gamma \sim H$, $n$ deviates from $n_{\rm EQ}$ by a calculable amount
-- a frozen-out relic: $C[f] \to 0$, $n a^3 = $ const
+- a frozen-out relic: $C[f] \to 0$, $n a^3 =$ const
 
 so once you have the cross-sections and masses, you can in principle compute the abundance of any thermal species at any time. this is the engine that generates all the predictions of standard cosmology beyond the equilibrium era.
 
@@ -95,17 +95,6 @@ so once you have the cross-sections and masses, you can in principle compute the
 
 - the collision term is where the physics is. the left side only carries the dilution.
 - the equation is written for $na^3$ to remove the trivial dilution.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Boltzmann equation|500](https://commons.wikimedia.org/wiki/Special:FilePath/StairsOfReduction.svg?width=600)
-*Stairs of model reduction from microscopic dynamics to macroscopic continuum dynamics* ([Commons file page](https://commons.wikimedia.org/wiki/File:StairsOfReduction.svg), Jarash The copyright holder of this file, User:Agor153, allows anyone to use it for any purpose, provided that the copyr, CC BY-SA 3.0, as used on the Wikipedia article [Boltzmann equation](https://en.wikipedia.org/wiki/Boltzmann_equation))
-
-- **Boltzmann equation**. "The Boltzmann equation or Boltzmann transport equation (BTE) describes the statistical behaviour of a thermodynamic system not in a state of equilibrium; it was devised by Ludwig Boltzmann in 1872. The classic example of such a system is a fluid with temperature gradients in space causing heat to flow from hotter regions to colder ones, by the random but biased transport of the particles making up that fluid." ([Wikipedia](https://en.wikipedia.org/wiki/Boltzmann_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -119,7 +108,16 @@ so once you have the cross-sections and masses, you can in principle compute the
 - [[Baumann_reference]] - chapter 3.3.1 has the rigorous derivation
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Boltzmann equation|500](https://commons.wikimedia.org/wiki/Special:FilePath/StairsOfReduction.svg?width=600)
+*Stairs of model reduction from microscopic dynamics to macroscopic continuum dynamics* ([Commons file page](https://commons.wikimedia.org/wiki/File:StairsOfReduction.svg), Jarash The copyright holder of this file, User:Agor153, allows anyone to use it for any purpose, provided that the copyr, CC BY-SA 3.0, as used on the Wikipedia article [Boltzmann equation](https://en.wikipedia.org/wiki/Boltzmann_equation))
+
+- **Boltzmann equation**. "The Boltzmann equation or Boltzmann transport equation (BTE) describes the statistical behaviour of a thermodynamic system not in a state of equilibrium; it was devised by Ludwig Boltzmann in 1872. The classic example of such a system is a fluid with temperature gradients in space causing heat to flow from hotter regions to colder ones, by the random but biased transport of the particles making up that fluid." ([Wikipedia](https://en.wikipedia.org/wiki/Boltzmann_equation))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Baumann_reference]]
@@ -129,5 +127,4 @@ so once you have the cross-sections and masses, you can in principle compute the
 - [[Saha equation and recombination]]
 - [[Thermal equilibrium in the early universe]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

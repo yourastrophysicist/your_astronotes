@@ -34,29 +34,24 @@ $$F_\nu^{\rm obs}(\nu_{\rm obs}) = \frac{1+z}{4\pi d_L^2} \left[ L_{\nu_{\rm res
 
 any SPS code relies on four interdependent modular components:
 
-```
-[ Stellar Evolution (Isochrones) ]  --> (T_eff, log g, L_bol)
-                                            |
-[ Stellar Spectral Libraries ]     -->  f_lambda(T_eff, log g, Z)
-                                            |
-[ Initial Mass Function (IMF) ]    -->  dN/dM weighting
-                                            |
-                                            v
-                                 [ SSP Grid L_lambda(tau, Z) ]
-                                            |
-[ SFH psi(t) + Chemical Z(t) ]   -->  Convolution
-                                            |
-[ Dust Attenuation + Nebular ]    -->  Emergent Galaxy SED
+```mermaid
+flowchart LR
+    A["stellar evolution: isochrones (T_eff, log g, L)"] --> D["SSP grid L_λ(τ, Z)"]
+    B["stellar spectral libraries f_λ(T_eff, log g, Z)"] --> D
+    C["IMF: dN/dM weighting"] --> D
+    D --> E["convolve with SFH ψ(t) and Z(t)"]
+    E --> F["add dust attenuation and nebular emission"]
+    F --> G["emergent galaxy SED"]
 ```
 
 1. **stellar evolutionary tracks and isochrones**:
    - map initial mass $M$ and age $\tau$ into physical surface parameters $(T_{\rm eff}, \log g, L_{\rm bol})$.
-   - major grids: **Padova / PARSEC** (Bressan et al. 2012), **MIST / MESA** (Choi et al. 2016), **BaSTI** (Pietrinferni et al. 2004), and **Geneva** (Ekström et al. 2012, including rotation).
+   - major grids: **Padova / PARSEC** (Bressan et al. 2012), **MIST / MESA** (Choi et al. 2016), **BaSTI** (Pietrinferni et al. 2004), and **Geneva** (Ekström et al. 2012; including rotation).
    - critical uncertainties: convective core overshooting, mass-loss rates on the RGB and AGB, rotational mixing, and boundary conditions of stellar interiors.
 
 2. **stellar atmospheric spectral libraries**:
    - convert physical parameters $(T_{\rm eff}, \log g, Z)$ into monochromatic flux $f_\lambda$.
-   - **empirical libraries**: observed spectra of real Milky Way stars (e.g., **STELIB** $R \approx 2000$, **MILES** $R \approx 2000$, **Indo-U.S.**, **X-shooter**). Advantage: contains real, unapproximated stellar physics and molecular lines. Disadvantage: biased to solar-neighborhood abundance ratios ($[\alpha/\mathrm{Fe}] \approx 0$ at solar $Z$) and incomplete coverage in $T_{\rm eff}$ to $\log g$ parameter space.
+   - **empirical libraries**: observed spectra of real Milky Way stars (e.g., **STELIB** $R \approx 2000$, **MILES** $R \approx 2000$, **Indo-U.S.**, **X-shooter**). Advantage: contains real, unapproximated stellar physics and molecular lines. Disadvantage: biased to solar-neighborhood abundance ratios ($[\alpha/\mathrm{Fe}] \approx 0$ at solar $Z$) and incomplete coverage in $T_{\rm eff}$–$\log g$ parameter space.
    - **synthetic libraries**: calculated from model atmospheres and radiative transfer codes (e.g., **Kurucz / ATLAS9**, **PHOENIX**, **MARCS**). Advantage: arbitrary chemical compositions, coverage of rare extreme phases, infinite spectral resolution. Disadvantage: incomplete atomic/molecular line lists, 1D LTE approximations.
 
 3. **the initial mass function (IMF)**:
@@ -90,7 +85,7 @@ an instantaneous burst evolves across distinct, chronologically ordered regimes:
 
 ---
 
-### diagnostic approaches - lick indices vs full SED fitting
+### diagnostic approaches: lick indices vs full SED fitting
 
 two primary methodologies are employed to compare models to observational data:
 
@@ -111,30 +106,6 @@ two primary methodologies are employed to compare models to observational data:
 - **dust-geometry degeneracies**: the spatial distribution of dust relative to young vs old stars (Charlot & Fall 2000 two-component model) heavily modulates the inferred UV slope $\beta$ and stellar mass.
 
 ---
-
-## worked example
-
-a single-age population fades roughly as $L_V \propto t^{-0.9}$. between 1 and 10 Gyr that is a factor of 8, about 2.2 mag, with no change in mass. the mass-to-light ratio in V therefore rises by almost a factor of ten, from about 0.5 to about 4 in solar units.
-
-this is why the same stellar mass can look bright or faint, and why an age is needed before a luminosity becomes a mass.
-
-## where it goes wrong
-
-- the result is only as good as the ingredients. the uncertain ones are the late phases (thermally pulsing AGB), the mass function and binaries.
-- going from a spectrum back to a history has no unique answer. different combinations of age, metallicity and dust give the same colours.
-- models give the mass ever formed or the mass still in stars and remnants. I check which one before comparing numbers.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
-
-- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
-- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -193,7 +164,17 @@ this is why the same stellar mass can look bright or faint, and why an age is ne
 *Panchromatic galaxy SED: stellar continuum, dust absorption, nebular emission lines, FIR emission.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
+*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
+
+- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
+- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -218,5 +199,4 @@ this is why the same stellar mass can look bright or faint, and why an age is ne
 - [[Why hot massive stars dominate luminosity]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

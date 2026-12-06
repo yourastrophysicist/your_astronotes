@@ -6,7 +6,7 @@ title: "Magorrian relation"
 
 ## 1. Empirical Definition and Scaling
 
-The **Magorrian relation** (Magorrian et al. 1998, Marconi & Hunt 2003, Häring & Rix 2004, Kormendy & Ho 2013) describes the fundamental empirical correlation between the mass of a central supermassive black hole $M_\bullet$ and the stellar mass of its host galaxy spheroidal component $M_{\rm bulge}$.
+The **Magorrian relation** (Magorrian et al. 1998; Marconi & Hunt 2003; Häring & Rix 2004; Kormendy & Ho 2013) describes the fundamental empirical correlation between the mass of a central supermassive black hole $M_\bullet$ and the stellar mass of its host galaxy spheroidal component $M_{\rm bulge}$.
 
 $$M_\bullet \approx 1.4 \times 10^{-3} \, M_{\rm bulge}$$
 
@@ -39,7 +39,7 @@ Only a small fraction $f_{\rm acc}$ of this radiated energy couples hydrodynamic
 
 $$E_{\rm feedback} = f_{\rm acc} E_{\rm acc} = f_{\rm acc} \eta M_\bullet c^2$$
 
-In the energy-driven feedback regime (Silk & Rees 1998, King 2003, 2005), the expanding shocked outflow sweeps up the interstellar gas until the feedback energy equals or exceeds the gravitational binding energy of the gas.
+In the energy-driven feedback regime (Silk & Rees 1998; King 2003, 2005), the expanding shocked outflow sweeps up the interstellar gas until the feedback energy equals or exceeds the gravitational binding energy of the gas.
 
 $$E_{\rm feedback} \ge E_{\rm bind}$$
 
@@ -100,23 +100,9 @@ Observational analyses (Kormendy & Ho 2013) demonstrate that the Magorrian relat
 
 When sketching the Magorrian relation during the oral examination.
 
-```text
-  log10(M_BH / M_sun)
-       |
-    10 |                                   / (M87, NGC 4889)
-       |                                 /
-     9 |                               /   <=== Classical Bulges & Ellipticals
-       |                             /         Slope beta ~ 1.0
-     8 |                           /   (Milky Way Bulge)
-       |                         /
-     7 |                       /
-       |                     /     *  *  (Pseudobulges fall below)
-     6 |                   /    *    *
-       |                 /
-     5 +===============+===============+===============+===============+
-       8               9              10              11              12
-                                     log10(M_bulge / M_sun)
-```
+![kormendy_ho_2013_mbh_mbulge.png](../../assets/images/kormendy_ho_2013_mbh_mbulge.png)
+
+*Black hole mass against bulge mass, Kormendy & Ho (2013) eq. 10: M•/10⁹ M☉ = 0.49 (M_bulge/10¹¹ M☉)^1.17, intrinsic scatter 0.28 dex, fitted to classical bulges and ellipticals. Pseudobulges do not follow it. [arXiv:1304.7762](https://arxiv.org/abs/1304.7762).*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Bulge stellar mass $\log_{10}(M_{\rm bulge} / M_\odot)$ ranging from $8.0$ to $12.5$
@@ -187,11 +173,6 @@ When sketching the Magorrian relation during the oral examination.
 ![gal_bh-74.png](../../assets/images/gal_bh-74.png)
 
 
-
-## where it goes wrong
-
-- the relation is with the bulge, not the total galaxy. disks without bulges do not follow it.
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -203,7 +184,6 @@ When sketching the Magorrian relation during the oral examination.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Faber-Jackson relation]]
@@ -216,5 +196,4 @@ When sketching the Magorrian relation during the oral examination.
 - [[Water maser BH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

@@ -130,22 +130,9 @@ This demonstrates that black hole growth and galaxy bulge assembly are coupled t
 
 When sketching the Faber-Jackson relation on the blackboard.
 
-```text
-       log10(L / L_sun)
-         ^
-    12.0 |                                       / (Giant Ellipticals like M87)
-         |                                     /
-    11.0 |                                   /   Slope gamma ~ 4.0
-         |                                 /     (M_B ~ -10 log sigma)
-    10.0 |                               /
-         |                             /   Scatter ~ 0.5 dex
-     9.0 |                           /     (Driven by surface brightness spread)
-         |                         /
-     8.0 |                       / (Dwarf Spheroids flatten to gamma ~ 2)
-         +=========+=========+=========+=========+======-===> log10(sigma / [km/s])
-                  1.6       1.8       2.0       2.2       2.4
-                 (40)      (63)      (100)     (160)     (250 km/s)
-```
+![faber_jackson_slopes.png](../../assets/images/faber_jackson_slopes.png)
+
+*Faber-Jackson slopes: L ∝ σ⁴ for giant ellipticals (Faber & Jackson 1976), flattening to about L ∝ σ^2.4 for faint ellipticals (Davies et al. 1983). Normalised to σ = 200 km/s; the observed scatter is about 0.5 dex in L.*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Logarithmic velocity dispersion $\log_{10}(\sigma / \mathrm{km\,s^{-1}})$ from $1.5$ ($30\,\mathrm{km\,s^{-1}}$) to $2.5$ ($300\,\mathrm{km\,s^{-1}}$).
@@ -230,7 +217,6 @@ When sketching the Faber-Jackson relation on the blackboard.
 ![gal_srs-15.png](../../assets/images/gal_srs-15.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -239,7 +225,6 @@ When sketching the Faber-Jackson relation on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -252,5 +237,4 @@ When sketching the Faber-Jackson relation on the blackboard.
 - [[Magorrian relation]]
 - [[Red sequence and blue cloud]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

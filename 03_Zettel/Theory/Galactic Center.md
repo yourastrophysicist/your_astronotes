@@ -73,6 +73,15 @@ $$M = \frac{a^3}{P^2} = \frac{1025^3}{16.0^2} = 4.2 \times 10^6\,M_\odot$$
 
 the pericentre is 120 AU. no cluster of stars that massive can fit into that volume and stay stable.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Milky Way structure]]
+- [[Supernovae and compact remnants]]
+- [[AGN and supermassive black holes]]
+- [[Interstellar absorption]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -84,17 +93,6 @@ the pericentre is 120 AU. no cluster of stars that massive can fit into that vol
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Milky Way structure]]
-- [[Supernovae and compact remnants]]
-- [[AGN and supermassive black holes]]
-- [[Interstellar absorption]]
-
-
-
 ## Linked References
 
 - [[AGN spectroscopy]]
@@ -103,5 +101,4 @@ the pericentre is 120 AU. no cluster of stars that massive can fit into that vol
 - [[Supernovae and compact remnants]]
 - [[Velocity dispersion from line width]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

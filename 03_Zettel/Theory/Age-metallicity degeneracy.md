@@ -91,18 +91,6 @@ that is, with $Z = 2.1\,Z_\odot$.
 - it is broken by comparing a Balmer line, which follows age, with metal lines.
 - dust is a third way to be red. near-infrared data help to separate it.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Metallicity|500](https://commons.wikimedia.org/wiki/Special:FilePath/A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg?width=600)
-*Lead figure of the Wikipedia article Metallicity* ([Commons file page](https://commons.wikimedia.org/wiki/File:A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg), NASA, The Hubble Heritage Team, STScI, AURA, Public domain, as used on the Wikipedia article [Metallicity](https://en.wikipedia.org/wiki/Metallicity))
-
-- **Metallicity**. "In astronomy, metallicity is the abundance of elements present in an object that are heavier than hydrogen and helium. Most of the normal currently detectable (i.e. non-dark) matter in the universe is either hydrogen or helium, and astronomers use the word metals as convenient shorthand for all elements except hydrogen and helium." ([Wikipedia](https://en.wikipedia.org/wiki/Metallicity))
-- **Modelling the chemical evolution of the Milky Way**. "In this review I will discuss the comparison between model results and observational data for the Milky Way, the predictive power of such models as well as their limits." ([arXiv:2106.13145](https://arxiv.org/abs/2106.13145))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Observational_Astrophysics_MOC]]
@@ -229,7 +217,17 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 *Figure P03-29: Lecture03_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 03 - Reading the CMD III: Metallicity & Horizontal Branch.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Metallicity|500](https://commons.wikimedia.org/wiki/Special:FilePath/A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg?width=600)
+*Lead figure of the Wikipedia article Metallicity* ([Commons file page](https://commons.wikimedia.org/wiki/File:A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg), NASA, The Hubble Heritage Team, STScI, AURA, Public domain, as used on the Wikipedia article [Metallicity](https://en.wikipedia.org/wiki/Metallicity))
+
+- **Metallicity**. "In astronomy, metallicity is the abundance of elements present in an object that are heavier than hydrogen and helium. Most of the normal currently detectable (i.e. non-dark) matter in the universe is either hydrogen or helium, and astronomers use the word metals as convenient shorthand for all elements except hydrogen and helium." ([Wikipedia](https://en.wikipedia.org/wiki/Metallicity))
+- **Modelling the chemical evolution of the Milky Way**. "In this review I will discuss the comparison between model results and observational data for the Milky Way, the predictive power of such models as well as their limits." ([arXiv:2106.13145](https://arxiv.org/abs/2106.13145))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -246,5 +244,4 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[White dwarf cooling sequence on the CMD]]
 - [[Observational_Astrophysics_MOC]]
 - [[Stellar_Astrophysics_MOC]]
-
 

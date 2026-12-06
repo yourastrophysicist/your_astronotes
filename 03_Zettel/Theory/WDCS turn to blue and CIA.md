@@ -20,9 +20,18 @@ the photosphere becomes nearly opaque in the infrared while remaining relatively
 
 ## why it matters
 
-the blue turn is set by a **specific combination of $T_{\rm eff}$, $\log g$, and atmospheric composition**, and atmosphere models (e.g. Hansen et al. 2007) reproduce it quantitatively. since cooler WDs are older, the blue turn corresponds to a definite age. clusters that show a clear hook are old enough that the oldest WDs have cooled into the CIA regime. clusters that don't reach the hook are too young or too distant. the position of the hook in absolute magnitude is therefore one of the cleanest age estimators available, with little dependence on metallicity (see [[White dwarf cooling theory]] for why WDCS ages are metallicity-insensitive in general).
+the blue turn is set by a **specific combination of $T_{\rm eff}$, $\log g$, and atmospheric composition**, and atmosphere models (e.g. Hansen et al. 2007) reproduce it quantitatively. since cooler WDs are older, the blue turn corresponds to a definite age. clusters that show a clear hook are old enough that the oldest WDs have cooled into the CIA regime; clusters that don't reach the hook are too young or too distant. the position of the hook in absolute magnitude is therefore one of the cleanest age estimators available, with little dependence on metallicity (see [[White dwarf cooling theory]] for why WDCS ages are metallicity-insensitive in general).
 
 it is one of the few places in stellar astrophysics where molecular physics in a strange regime (dense H$_2$ at $\rho \gtrsim 0.1$ g cm$^{-3}$) directly maps onto a measurable colour-magnitude feature used to date the Galaxy.
+
+## see also
+- [[White dwarf cooling theory]]
+- [[Age dating from the WD luminosity function]]
+- [[Color-magnitude diagrams of clusters]]
+- [[Continuum opacity sources]]
+- [[White dwarf overview]]
+- [[Stellar_Astrophysics_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -35,17 +44,6 @@ it is one of the few places in stellar astrophysics where molecular physics in a
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-- [[White dwarf cooling theory]]
-- [[Age dating from the WD luminosity function]]
-- [[Color-magnitude diagrams of clusters]]
-- [[Continuum opacity sources]]
-- [[White dwarf overview]]
-- [[Stellar_Astrophysics_MOC]]
-
-
-
 ## Linked References
 
 - [[Age dating from the WD luminosity function]]
@@ -54,5 +52,4 @@ it is one of the few places in stellar astrophysics where molecular physics in a
 - [[White dwarf cooling theory]]
 - [[White dwarf overview]]
 - [[Stellar_Astrophysics_MOC]]
-
 

@@ -12,7 +12,6 @@ title: "Four-velocity and four-momentum"
 *Lecture 05 Blackboard Derivation: Four-velocity $u^\mu = dx^\mu/d\tau$, normalization $u^\mu u_\mu = -c^2$, four-acceleration $a^\mu = D u^\mu / d\tau$, and orthogonality $u^\mu a_\mu = 0$.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -21,9 +20,7 @@ title: "Four-velocity and four-momentum"
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[General_Relativity_MOC]]
-
 

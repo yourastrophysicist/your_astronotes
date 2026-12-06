@@ -111,24 +111,15 @@ this is what GRAVITY does for the Galactic Center S-stars: each frame gives only
 
 ## scientific figures
 
-![07_Images/Interferometry/uv_coverage_dirty_beam_demo.png](../../../assets/images/uv_coverage_dirty_beam_demo.png)
+![uv_coverage_dirty_beam_demo.png](../../../assets/images/uv_coverage_dirty_beam_demo.png)
 
 reading cue: the dirty beam is not a mysterious artifact; it is the Fourier transform of the sampling mask. this is why the same source can look different under different array configurations.
 
-![07_Images/Interferometry/nrao_snapshot_dirty_beam.jpg](../../../assets/images/nrao_snapshot_dirty_beam.jpg)
+![nrao_snapshot_dirty_beam.jpg](../../../assets/images/nrao_snapshot_dirty_beam.jpg)
 
-![07_Images/Interferometry/nrao_snapshot_dirty_image.jpg](../../../assets/images/nrao_snapshot_dirty_image.jpg)
+![nrao_snapshot_dirty_image.jpg](../../../assets/images/nrao_snapshot_dirty_image.jpg)
 
 source: first figure is a local synthetic demo; NRAO figures are from S. T. Myers, NRAO Synthesis Imaging Summer School page on a 30 s VLA A-configuration snapshot.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Aperture synthesis**. "Aperture synthesis or synthesis imaging is a type of interferometry that mixes signals from a collection of telescopes to produce images having the same angular resolution as an instrument the size of the entire collection." ([Wikipedia](https://en.wikipedia.org/wiki/Aperture_synthesis))
-- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -140,7 +131,14 @@ source: first figure is a local synthetic demo; NRAO figures are from S. T. Myer
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Aperture synthesis**. "Aperture synthesis or synthesis imaging is a type of interferometry that mixes signals from a collection of telescopes to produce images having the same angular resolution as an instrument the size of the entire collection." ([Wikipedia](https://en.wikipedia.org/wiki/Aperture_synthesis))
+- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aperture synthesis principle]]
@@ -157,5 +155,4 @@ source: first figure is a local synthetic demo; NRAO figures are from S. T. Myer
 - [[The (u, v) plane]]
 - [[Van Cittert-Zernike theorem]]
 - [[Astronomical_Interferometry_MOC]]
-
 

@@ -28,11 +28,11 @@ units: with $\chi$ in erg, $T$ in K, $n$ in cm$^{-3}$. all quantities in cgs.
 ## the structure of the equation
 
 at low $T$: $e^{-\chi/k_BT} \to 0$, so $n_{i+1}/n_i \to 0$. all atoms neutral.
-at high $T$: $e^{-\chi/k_BT} \to 1$, but the prefactor doesn't suppress. ionisation dominates.
+at high $T$: $e^{-\chi/k_BT} \to 1$, but the prefactor doesn't suppress; ionisation dominates.
 
 the **transition** between the two regimes is sharp around $k_BT \sim \chi/10$ to $\chi/30$ (the exponential factor stays small until $k_BT$ is a fair fraction of $\chi$).
 
-## numerical example - H ionisation
+## numerical example: H ionisation
 
 $\chi_{\rm H} = 13.6$ eV. at $T = 5800$ K (solar), $k_BT = 0.5$ eV:
 $$\frac{n_{\rm H II}\,n_e}{n_{\rm H I}} = \frac{2 \cdot 1}{2}\,\left(\frac{m_e \cdot 0.5\,\text{eV}/k_B}{h^2/2\pi}\right)^{3/2}\,e^{-13.6/0.5}$$
@@ -58,21 +58,13 @@ at recombination of the early universe ($z \sim 1100$, $T \sim 3000$ K), the sam
 ## Figures
 
 ![spec_notes_fig2-03_on_the_left_the_ratio_between.png](../../assets/images/spec_notes_fig2-03_on_the_left_the_ratio_between.png)
-*Figure 2.3 of Ciroi's notes: On the left the ratio between the number density of ionized H atoms and neutral H atoms. On the right the ratio between the number density of ionized H atoms and the total H atoms (ionized plus neutral).* (Ciroi's notes, p. 24)
+*Figure 2.3 of Ciroi's notes: On the left the ratio between the number density of ionized H atoms and neutral H atoms. On the right the ratio between the number density of ionized H atoms and the total H atoms (ionized plus neutral).* (notes p. 24)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Saha ionization equation**. "In physics, the Saha ionization equation is an expression that relates the ionization state of a gas in thermal equilibrium to the temperature and pressure. The equation is a result of combining ideas of quantum mechanics and statistical mechanics and is used to explain the spectral classification of stars. The expression was developed by physicist Meghnad Saha in 1920." ([Wikipedia](https://en.wikipedia.org/wiki/Saha_ionization_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
 - [[Boltzmann equation in spectroscopy]]
-- [[Saha equation and recombination]] - cosmological analogue
+- [[Saha equation and recombination]] — cosmological analogue
 - [[Statistical weight g]]
 - [[Partition function]]
 - [[Population of excited levels]]
@@ -82,8 +74,18 @@ at recombination of the early universe ($z \sim 1100$, $T \sim 3000$ K), the sam
 - [[MK luminosity classes]]
 - [[Photoionisation balance]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 22, 23, 24, 26
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Saha ionization equation**. "In physics, the Saha ionization equation is an expression that relates the ionization state of a gas in thermal equilibrium to the temperature and pressure. The equation is a result of combining ideas of quantum mechanics and statistical mechanics and is used to explain the spectral classification of stars. The expression was developed by physicist Meghnad Saha in 1920." ([Wikipedia](https://en.wikipedia.org/wiki/Saha_ionization_equation))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric parameters Teff log g feh vmicro]]
@@ -110,5 +112,4 @@ at recombination of the early universe ($z \sim 1100$, $T \sim 3000$ K), the sam
 - [[Why the Sequence OBAFGKM]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Stellar_Astrophysics_MOC]]
-
 

@@ -19,8 +19,7 @@ physics is the same, phase, coherence, Van Cittert-Zernike, but the engineering 
 
 ## who teaches it
 
-![Schematic of an astronomical optical interferometer combining signals from separated telescopes via delay lines.](../../assets/images/Interferometry_course_intro.jpg)
-
+![Interferometry_course_intro.jpg](../../assets/images/Interferometry_course_intro.jpg)
 
 **Mauro D'Onofrio** is a Padova astrophysicist with research interests spanning galaxy structure, scaling relations, and observational cosmology. for interferometry he supervises a course built around the Labeyrie textbook (which translates between the optical and radio formalisms) and a set of Italian "Lezione 1-7" + English "Lecture 8-10" slides.
 
@@ -65,7 +64,6 @@ each step is one block of [[Astronomical_Interferometry_MOC]]:
 
 - **MOC** at `04_Atlas/Astronomical_Interferometry_MOC.md` - the spine
 - **zettels** at `03_Zettel/Theory/` - one concept per file
-- **exam project** at `05_Projects/Interferometry Exam 2026/` - study plan, problem-class taxonomy, code patterns
 - **APSYNSIM** at `Documents/2/interferometry/apsynsim/` - interactive simulator. **single most useful tool** for understanding (u, v) coverage and dirty images. play with it before reading more theory
 
 ## see also

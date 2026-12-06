@@ -158,6 +158,8 @@ This method was used to detect peculiar velocity flows across the local universe
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
+Source 2026: [[2026_Distance_ladder]] (not covered in Cassata's 2026 distance ladder deck).
+
 ![obs_dist-43.png](../../assets/images/obs_dist-43.png)
 *Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies.*
 
@@ -215,7 +217,6 @@ This method was used to detect peculiar velocity flows across the local universe
 ![gal_srs-30.png](../../assets/images/gal_srs-30.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -224,7 +225,6 @@ This method was used to detect peculiar velocity flows across the local universe
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -245,5 +245,4 @@ This method was used to detect peculiar velocity flows across the local universe
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

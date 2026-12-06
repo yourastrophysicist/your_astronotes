@@ -185,7 +185,6 @@ Thus, approximately one-third of the entire starlight in the universe is produce
 ![gal_lf1-40.png](../../assets/images/gal_lf1-40.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -194,7 +193,6 @@ Thus, approximately one-third of the entire starlight in the universe is produce
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Cosmic star formation history]]
@@ -206,5 +204,4 @@ Thus, approximately one-third of the entire starlight in the universe is produce
 - [[UV luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

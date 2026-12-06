@@ -12,18 +12,14 @@ The Local Group is the gravitationally bound, sparse collection of galaxies comp
 
 The Local Group serves as our primary observational anchor for galactic astrophysics, enabling resolved stellar population studies down to individual white dwarfs, planetary nebulae, and stellar streams.
 
-```
-+========================================================================================+
-| Galaxy Name      | Morphological Type | Distance from MW | Stellar Mass M_* | Total Halo Mass |
-+========================================================================================+
-| Andromeda (M31)  | SA(s)b Spiral      | 780 kpc          | 1.0 x 10^11 Msun | ~ 1.5-2.0 x 10^12|
-| Milky Way        | SB(rs)bc Spiral    | 0 kpc            | 6.0 x 10^10 Msun | ~ 1.0-1.5 x 10^12|
-| Triangulum (M33) | SA(s)cd Spiral     | 850 kpc          | 4.5 x 10^9 Msun  | ~ 2.0 x 10^11 Msun|
-| Large Magellanic | SB(s)m Irregular   | 50 kpc           | 3.0 x 10^9 Msun  | ~ 1.5 x 10^11 Msun|
-| Small Magellanic | SB(s)m pec Irr     | 62 kpc           | 1.0 x 10^9 Msun  | ~ 2.0 x 10^10 Msun|
-| Dwarf Spheroids  | dSph (Fornax, etc) | 25 - 250 kpc     | 10^3 - 10^7 Msun | Extreme M/L > 100|
-+========================================================================================+
-```
+| Galaxy | Type | Distance from the MW | Stellar mass | Total halo mass |
+| :--- | :--- | :--- | :--- | :--- |
+| Andromeda (M31) | SA(s)b spiral | 780 kpc | $1.0\times10^{11}$ M☉ | about $1.5$ to $2.0\times10^{12}$ M☉ |
+| Milky Way | SB(rs)bc spiral | 0 | $6.0\times10^{10}$ M☉ | about $1.0$ to $1.5\times10^{12}$ M☉ |
+| Triangulum (M33) | SA(s)cd spiral | 850 kpc | $4.5\times10^{9}$ M☉ | about $2.0\times10^{11}$ M☉ |
+| Large Magellanic Cloud | SB(s)m irregular | 50 kpc | $3.0\times10^{9}$ M☉ | about $1.5\times10^{11}$ M☉ |
+| Small Magellanic Cloud | SB(s)m pec irregular | 62 kpc | $1.0\times10^{9}$ M☉ | about $2.0\times10^{10}$ M☉ |
+| Dwarf spheroidals (Fornax and others) | dSph | 25 to 250 kpc | $10^{3}$ to $10^{7}$ M☉ | $M/L$ above 100 |
 
 ### Key Spatial Substructures
 1. The Two Gravitational Sub-Centers - The Local Group is strongly bimodal, organized into two primary gravitational potential wells
@@ -35,7 +31,7 @@ The Local Group serves as our primary observational anchor for galactic astrophy
 
 ## 2. The Kahn-Woltjer (1959) Timing Argument - Complete Mathematical Derivation
 
-The Kahn-Woltjer timing argument remains one of the most analytical derivations in physical cosmology.
+The Kahn-Woltjer timing argument remains one of the most elegant analytical derivations in physical cosmology.
 
 ### Physical Model Assumptions
 1. The Milky Way and Andromeda were created at the Big Bang ($t = 0$) at zero physical separation ($r = 0$).
@@ -91,7 +87,7 @@ $$v(\eta) = \frac{dr/d\eta}{dt/d\eta} = \frac{a \sin\eta}{\sqrt{\frac{a^3}{G M_{
 ### The Dimensionless Timing Equation
 Combining the expressions for separation $r(\eta)$, velocity $v(\eta)$, and cosmic time $t(\eta)$
 $$\frac{v t}{r} = \frac{\left[\sqrt{\frac{G M_{\rm tot}}{a}} \frac{\sin\eta}{1 - \cos\eta}\right] \times \left[\sqrt{\frac{a^3}{G M_{\rm tot}}} (\eta - \sin\eta)\right]}{a (1 - \cos\eta)} = \frac{\sin\eta (\eta - \sin\eta)}{(1 - \cos\eta)^2}$$
-Notice that this dimensionless ratio depends purely on the development angle $\eta$, independent of $a$, $G$, or $M_{\rm tot}$!
+Notice that this remarkable dimensionless ratio depends purely on the development angle $\eta$, independent of $a$, $G$, or $M_{\rm tot}$!
 
 ### Observational Input Parameters
 From modern space astrometry and radial velocity spectroscopy (van der Marel et al. 2012, 2019)
@@ -164,26 +160,9 @@ This requires that $96\%$ of the total mass of the Local Group consists of non-l
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-```
-               THE LOCAL GROUP TIMING ARGUMENT CYCLOID TRAJECTORY
-   Separation r(t) (Mpc)
-      1.2 +                              TURNAROUND
-          |                             r_max ~ 1.1 Mpc
-      1.0 +                               .-----.
-          |                            .-'       '-.
-      0.8 +--------- CURRENT EPOCH --.'             '.
-          |          r = 780 kpc    /                 \\
-      0.6 +          v = -123 km/s /                   \\
-          |                       /                     \\
-      0.4 +                      /                       \\
-          |                     /                         \\
-      0.2 +                    /                           \\
-          |                   /                             \\
-      0.0 +===*==============+===============+===============+===========+
-             t=0            4.0             8.3             13.8        20.0
-           Big Bang                     Turnaround       Present      Time (Gyr)
-                                        t_turn ~ 8 Gyr     (t_0)
-```
+![local_group_timing_argument.png](../../assets/images/local_group_timing_argument.png)
+
+*Timing argument computed here (Kahn & Woltjer 1959): a radial Kepler orbit r = a(1 − cos η), t = √(a³/GM)(η − sin η) that starts at r = 0 at the Big Bang and passes through today's r = 780 kpc and v = −123 km/s at t₀ = 13.8 Gyr. Solution: M_MW+M31 = 4.9×10¹² M☉, turnaround at 8.4 Gyr and 1.08 Mpc.*
 
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the cycloid trajectory $r(t)$ as a function of cosmic time on the blackboard. Mark the Big Bang at $t = 0, r = 0$.
@@ -236,7 +215,6 @@ This requires that $96\%$ of the total mass of the Local Group consists of non-l
 *Figure 3 - The Kahn-Woltjer timing argument cycloid trajectory.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -247,12 +225,10 @@ This requires that $96\%$ of the total mass of the Local Group consists of non-l
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Coma cluster]]
 - [[Dark matter in dwarf galaxies]]
 - [[Virgo cluster]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

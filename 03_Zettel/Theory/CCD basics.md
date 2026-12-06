@@ -4,6 +4,8 @@ title: "CCD basics"
 ---
 a CCD (charge-coupled device) is the workhorse imaging detector of optical astronomy. it converts photons into countable electrons in a pixel array, with high quantum efficiency, low noise, and clean linear response.
 
+Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 2 to 14).
+
 ## the pixel as a MOS capacitor
 
 each pixel is a **metal-oxide-semiconductor capacitor**: silicon substrate, SiO$_2$ insulating layer, polysilicon gate on top. positive bias on the gate creates a depletion region in the silicon, a potential well that traps electrons.
@@ -21,15 +23,16 @@ modern back-illuminated, thinned, anti-reflection-coated science CCDs: $\eta > 0
 
 QE curve has hard cutoffs:
 - **blue edge**: limited by gate / window absorption.
-- **red edge** ($> 900$ nm): silicon becomes transparent, photon depth $> $ pixel depth. sometimes recovered by **deep depletion** CCDs.
+- **red edge** ($> 900$ nm): silicon becomes transparent, photon depth $>$ pixel depth. sometimes recovered by **deep depletion** CCDs.
 
 ## key per-pixel parameters
 
-- **full well capacity**: typically $10^5$ to $10^6$ electrons. above this the well saturates and overflows (blooming).
-- **pixel size**: typically $10$ to $20\,\mu$m. matched to seeing-disk via plate scale (typical: $0.2$ to $0.5''$/pix, several pixels per FWHM for Nyquist sampling).
+- **full well capacity**: $100$ to $200\text{ ke}^-$ for scientific CCDs ($30$ to $80\text{ ke}^-$ for modern sCMOS, Cassata 2026 slide 8). above this the well saturates and overflows (blooming).
+- **pixel size**: typically $10$ to $15\,\mu$m for scientific CCDs ($6$ to $11\,\mu$m for sCMOS). matched to seeing-disk via plate scale (typical: $0.2$ to $0.5''$/pix, several pixels per FWHM for Nyquist sampling).
 - **pixel count**: from $4 \times 10^6$ (small science CCDs) to $\sim 10^9$ (DECam, LSST focal plane mosaics).
 - **thickness**: $15\,\mu$m for thinned, $\sim 100\,\mu$m for deep-depletion (for red-sensitive applications).
-- **fill factor**: fraction of pixel area sensitive to light, close to 1 for back-illuminated.
+- **fill factor**: fraction of pixel area sensitive to light, close to 1 for back-illuminated CCDs (single piece of silicon, no interpixel gaps, uniform subpixel response; slide 3).
+- **fat pixel effect**: while full-field linearity is excellent, single-pixel linearity departs due to charge migration between adjacent pixels (Mellier et al. 1986; slide 11).
 
 ## readout architectures
 
@@ -60,17 +63,6 @@ a full well of $100\,000$ e$^-$ with a gain of $1.5$ e$^-$/ADU fills a 16-bit co
 - when a pixel overflows, the charge bleeds along the column. this is blooming.
 - thin chips show fringes in the red, from interference of sky lines inside the silicon.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Charge-coupled device|500](https://commons.wikimedia.org/wiki/Special:FilePath/Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg?width=600)
-*Lead figure of the Wikipedia article Charge-coupled device* ([Commons file page](https://commons.wikimedia.org/wiki/File:Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg), see file page, Public domain, as used on the Wikipedia article [Charge-coupled device](https://en.wikipedia.org/wiki/Charge-coupled_device))
-
-- **Charge-coupled device**. "A charge-coupled device (CCD) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor. CCD sensors are a major technology used in digital imaging." ([Wikipedia](https://en.wikipedia.org/wiki/Charge-coupled_device))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[CCD detectors and SNR]]
@@ -88,25 +80,34 @@ a full well of $100\,000$ e$^-$ with a gain of $1.5$ e$^-$/ADU fills a 16-bit co
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
 ![obs_ccd-01.png](../../assets/images/obs_ccd-01.png)
-*CCD architecture: two-dimensional array of pixel potential wells.*
+*2025 deck slide 1: title slide, Detectors and S/N, Topic 4 (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-04.png](../../assets/images/obs_ccd-04.png)
-*Photoelectric effect in silicon: electron-hole pair generation.*
+*2025 deck slide 4: CCD vs CMOS non-uniformity (Peng Qiu et al. 2013): CMOS 0.95%, EMCCD 0.81%, FFCCD 0.52% (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-05.png](../../assets/images/obs_ccd-05.png)
-*Gate electrodes and electrostatic potential distribution.*
+*2025 deck slide 5: CCD vs CMOS: basic design and readout concept (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-06.png](../../assets/images/obs_ccd-06.png)
-*Pixel saturation and blooming along columns when full well is exceeded.*
+*2025 deck slide 6: CCD vs CMOS: consequences of design (speed, read noise, uniformity, dark current, PRNU) (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-07.png](../../assets/images/obs_ccd-07.png)
-*Quantum efficiency curve eta(lambda) of modern astronomical detectors.*
+*2025 deck slide 7: CCD vs CMOS: applications in astronomy (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-08.png](../../assets/images/obs_ccd-08.png)
-*Anti-reflective coatings on silicon surfaces.*
+*2025 deck slide 8: CCD vs CMOS: some numbers (pixel size, read noise, dark current, full well, QE, frame rate) (Cassata, Observational Astrophysics 2025).*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Charge-coupled device|500](https://commons.wikimedia.org/wiki/Special:FilePath/Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg?width=600)
+*Lead figure of the Wikipedia article Charge-coupled device* ([Commons file page](https://commons.wikimedia.org/wiki/File:Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg), see file page, Public domain, as used on the Wikipedia article [Charge-coupled device](https://en.wikipedia.org/wiki/Charge-coupled_device))
+
+- **Charge-coupled device**. "A charge-coupled device (CCD) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor. CCD sensors are a major technology used in digital imaging." ([Wikipedia](https://en.wikipedia.org/wiki/Charge-coupled_device))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD calibration steps]]
@@ -117,5 +118,4 @@ a full well of $100\,000$ e$^-$ with a gain of $1.5$ e$^-$/ADU fills a 16-bit co
 - [[Other detectors]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
-
 

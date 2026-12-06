@@ -6,6 +6,12 @@ title: "Decoupling"
 
 (companion: [[Photon decoupling and CMB]] + [[Decoupling and freeze-out]].)
 
+## definition
+
+Wikipedia: in cosmology, "decoupling is a period in the development of the universe when different types of particles fall out of thermal equilibrium" with each other, because the expansion makes their interactions less and less frequent ([Decoupling (cosmology)](https://en.wikipedia.org/wiki/Decoupling_(cosmology))).
+
+the professor uses "decoupling" for the physical separation of matter and photons at recombination (course notes, Section 5, p. 5.8), and for neutrinos at $T \simeq 10^{10}$ K (p. 5.21; Rodighiero slides, Chapter 5, slide 38).
+
 ## the criterion
 
 a species **decouples** when its interaction rate $\Gamma$ falls below the Hubble expansion rate $H$:
@@ -26,6 +32,17 @@ while $X_e \sim 1$ (full ionisation), $n_e$ is high + $\Gamma \gg H$. tightly co
 once recombination depletes $n_e$ by $\sim 10^4$ (electrons bound in atoms), $\Gamma$ drops below $H$. photons decouple.
 
 happens around $z \sim 1100$, $T \sim 0.26$ eV.
+
+## the professor's argument: equilibrium held at all earlier times
+
+the notes (pp. 5.18-5.19) show that the perfect CMB blackbody at $z_{\rm rec}$ implies equilibrium at every earlier epoch, by comparing two timescales in the radiation era.
+
+1. **expansion time.** $\tau_{\rm dyn} \sim (G\rho)^{-1/2}$ with $\rho \propto a^{-4}$ and $a \propto t^{1/2}$ gives $\tau_{\rm dyn} \propto a^2 \propto t$; equivalently $\tau_H = H^{-1} = a/\dot a = 2t \propto a^2$.
+2. **collision time.** $\tau_{\rm coll} = 1/(n\sigma c)$ with $n \propto a^{-3}$ and $\sigma \simeq \sigma_T$ gives $\tau_{\rm coll} \propto a^3 \propto t^{1.5}$.
+3. **ratio.** $\tau_{\rm coll}/\tau_H \propto t^{1.5}/t = t^{0.5} \propto a$. the ratio grows with time.
+4. **conclusion.** since $\tau_{\rm coll} \ll \tau_H$ at recombination (the blackbody proves it), $\tau_{\rm coll} \ll \tau_H$ held at every $t < t_{\rm rec}$.
+
+this is the justification for treating the whole pre-recombination universe as a fluid in thermodynamic equilibrium, which the notes then use for nucleosynthesis.
 
 ## photon free streaming
 
@@ -85,15 +102,21 @@ each leaves a frozen relic abundance, observable today (CMB, $C\nu B$, dark matt
 ## where it goes wrong
 
 - decoupling is about the photons. recombination is about the gas.
+- the professor's 5.8 uses "recombination" and "decoupling" as synonyms; in a precise answer, recombination ($x_e$ drops) comes slightly before photon decoupling ($\Gamma_T < H$), and the gas temperature stays coupled to the CMB through residual electrons even longer.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
+## what the professor stresses
 
-- **Decoupling (cosmology)**. "In cosmology, decoupling is a period in the development of the universe when different types of particles fall out of thermal equilibrium with each other. This occurs as a result of the expansion of the universe, as their interaction rates decrease (and mean free paths increase) up to this critical point." ([Wikipedia](https://en.wikipedia.org/wiki/Decoupling_%28cosmology%29))
-- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
+- before recombination, collisions are so frequent that matter and radiation are in complete thermodynamic equilibrium, "demonstrated by the perfect Planck spectrum of the CMB" (slide 16).
+- $\tau_{\rm coll}/\tau_H$ grows with time, so equilibrium at $z_{\rm rec}$ means equilibrium before (notes p. 5.19).
+- neutrinos decouple when the weak rate drops below the expansion rate, and their background ends colder than the CMB (slide 38).
 
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+likely oral question: *how do you know the early universe was in thermal equilibrium?* the CMB is a blackbody at $z_{\rm rec}$, and $\tau_{\rm coll}/\tau_H$ was smaller at all earlier times.
+
+## sources
+
+- course notes, Section 5, pp. 5.8, 5.18-5.19, 5.21.
+- Rodighiero slides, Chapter 5, slides 15-16, 38.
+- Wikipedia, [Decoupling (cosmology)](https://en.wikipedia.org/wiki/Decoupling_(cosmology)).
 
 ## see also
 
@@ -103,19 +126,26 @@ each leaves a frozen relic abundance, observable today (CMB, $C\nu B$, dark matt
 - [[Saha equation and recombination]]
 - [[Brief thermal history]]
 - [[Transition epochs]]
-- CMB, discovery and blackbody spectrum
+- [[CMB - discovery and blackbody spectrum]]
+- [[Adiabatic cooling of radiation and matter]]
 - Dark matter relics, WIMP miracle
 - [[Cosmic_inventory_neutrinos]]
 - Q19 - radiation universe
 - [[Observational_Cosmology_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Decoupling (cosmology)**. "In cosmology, decoupling is a period in the development of the universe when different types of particles fall out of thermal equilibrium with each other. This occurs as a result of the expansion of the universe, as their interaction rates decrease (and mean free paths increase) up to this critical point." ([Wikipedia](https://en.wikipedia.org/wiki/Decoupling_%28cosmology%29))
+- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Big Bang nucleosynthesis]]
 - [[Phase transitions]]
 - [[Recombination]]
 - [[Observational_Cosmology_MOC]]
-
 

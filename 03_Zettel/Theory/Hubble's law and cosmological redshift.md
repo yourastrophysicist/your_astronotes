@@ -89,18 +89,6 @@ the Hubble time is $1/H_0 = 977.8/70 = 14.0$ Gyr. the light from $d = 86$ Mpc tr
 - the law applies to the smooth flow. nearby galaxies like Andromeda have blueshifts from their own motion.
 - Hubble's own value was 500 km/s/Mpc, because his Cepheid calibration was wrong.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Hubble's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Raisinbread.gif?width=600)
-*raisin bread model of the universe* ([Commons file page](https://commons.wikimedia.org/wiki/File:Raisinbread.gif), w:en:User:ScienceApologist, Public domain, as used on the Wikipedia article [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law))
-
-- **Hubble's law**. "Hubble's law, officially the Hubble–Lemaître law, is the observation in physical cosmology that galaxies are moving away from Earth at speeds proportional to their distance. Thus, the farther a galaxy is from the Earth, the faster it moves away. A galaxy's recessional velocity is typically determined by measuring its redshift, a shift in the frequency of light emitted by the galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble%27s_law))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -112,7 +100,17 @@ the Hubble time is $1/H_0 = 977.8/70 = 14.0$ Gyr. the light from $d = 86$ Mpc tr
 - [[Cosmic_inventory_overview]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Hubble's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Raisinbread.gif?width=600)
+*raisin bread model of the universe* ([Commons file page](https://commons.wikimedia.org/wiki/File:Raisinbread.gif), w:en:User:ScienceApologist, Public domain, as used on the Wikipedia article [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law))
+
+- **Hubble's law**. "Hubble's law, officially the Hubble–Lemaître law, is the observation in physical cosmology that galaxies are moving away from Earth at speeds proportional to their distance. Thus, the farther a galaxy is from the Earth, the faster it moves away. A galaxy's recessional velocity is typically determined by measuring its redshift, a shift in the frequency of light emitted by the galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble%27s_law))
+- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cepheid period-luminosity relation]]
@@ -124,5 +122,4 @@ the Hubble time is $1/H_0 = 977.8/70 = 14.0$ Gyr. the light from $d = 86$ Mpc tr
 - [[Spectroscopic redshift from line shifts]]
 - [[Type Ia supernovae as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

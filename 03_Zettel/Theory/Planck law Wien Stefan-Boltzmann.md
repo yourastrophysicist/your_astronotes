@@ -4,6 +4,8 @@ title: "Planck law Wien Stefan-Boltzmann"
 ---
 three forms of the same physics: the Planck law for blackbody spectral radiance, Wien's displacement law for its peak, and Stefan-Boltzmann for its integrated power. answer to the obs3 exam-answer draft.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 17-31) (including photon form $N_\lambda, N_\nu$ on slide 26 and greybody $G_\lambda = \epsilon(\lambda) B_\lambda(T)$ on slide 27).
+
 ## the Planck law
 
 the spectral radiance of a blackbody at temperature $T$:
@@ -27,7 +29,7 @@ these were the original 19th-century formulae, each correct in its limit but fai
 
 ## Wien's displacement law
 
-the peak of $B_\nu(T)$ at frequency $\nu_{\rm max}$ satisfies $\nu_{\rm max}/T = $ const, and similarly for $\lambda_{\rm max}$:
+the peak of $B_\nu(T)$ at frequency $\nu_{\rm max}$ satisfies $\nu_{\rm max}/T =$ const, and similarly for $\lambda_{\rm max}$:
 $$\boxed{\, \lambda_{\rm max} T = b = 2.898 \times 10^{-3}\,\text{m K}\,}$$
 
 so increasing $T$ shifts the peak to **shorter wavelengths**. examples:
@@ -36,7 +38,7 @@ so increasing $T$ shifts the peak to **shorter wavelengths**. examples:
 - $T = 6000$ K (Sun): $\lambda_{\rm max} = 480$ nm (visible peak, why our eyes evolved here).
 - $T = 30\,000$ K (O star): $\lambda_{\rm max} = 100$ nm (deep UV).
 
-the peak in $\nu$ vs in $\lambda$ corresponds to slightly different temperatures (different definitions of "peak"). the constant differs by a factor.
+the peak in $\nu$ vs in $\lambda$ corresponds to slightly different temperatures (different definitions of "peak"); the constant differs by a factor.
 
 ## Stefan-Boltzmann
 
@@ -67,35 +69,10 @@ quantitative example for a Salpeter IMF in an SSP:
 
 this is the answer to obs3.pdf and the foundation of UV-based SFR tracers (see [[UV SFR tracer]]).
 
-## worked example
-
-the Sun, $T_{\rm eff} = 5772$ K and $R_\odot = 6.957 \times 10^8$ m:
-
-- Wien: $\lambda_{\max} = 2.898 \times 10^{-3}/5772 = 502$ nm
-- surface flux: $\sigma T^4 = 5.67 \times 10^{-8} \times 1.110 \times 10^{15} = 6.29 \times 10^7$ W/m$^2$
-- luminosity: $L = 4\pi R_\odot^2\,\sigma T^4 = 6.08 \times 10^{18} \times 6.29 \times 10^7 = 3.83 \times 10^{26}$ W
-
-## where it goes wrong
-
-- the flux from a blackbody surface is $\pi B$, not $B$. integrating the Planck function over frequency gives $\sigma T^4/\pi$.
-- doubling the temperature multiplies the luminosity by 16 at fixed radius. small errors in $T$ are large errors in $L$.
-- the Wien peak in frequency is at $\nu_{\max} = 5.88 \times 10^{10}\,T$ Hz, which is not $c/\lambda_{\max}$.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Planck's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Black_body.svg?width=600)
-*Black body spectral radiance curves for various temperatures after Planck, and comparison with the classical theory of Rayleigh-Jeans (in cgs units)* ([Commons file page](https://commons.wikimedia.org/wiki/File:Black_body.svg), Darth Kule, Public domain, as used on the Wikipedia article [Planck's law](https://en.wikipedia.org/wiki/Planck%27s_law))
-
-- **Planck's law**. "In physics, Planck's law (also Planck radiation law) describes the spectral density of electromagnetic radiation emitted by a black body in thermal equilibrium at a given temperature T, when there is no net flow of matter or energy between the body and its environment." ([Wikipedia](https://en.wikipedia.org/wiki/Planck%27s_law))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Blackbody radiation and Stefan-Boltzmann]]
-- [[Cosmic_inventory_photons_derivation]] - full derivation of $\rho_\gamma$ and $n_\gamma$
+- [[Cosmic_inventory_photons_derivation]] — full derivation of $\rho_\gamma$ and $n_\gamma$
 - [[Why hot massive stars dominate luminosity]]
 - [[Initial mass function]]
 - [[Stellar scaling relations]]
@@ -125,12 +102,20 @@ the Sun, $T_{\rm eff} = 5772$ K and $R_\odot = 6.957 \times 10^8$ m:
 *Summary of thermal radiation laws.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Planck's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Black_body.svg?width=600)
+*Black body spectral radiance curves for various temperatures after Planck, and comparison with the classical theory of Rayleigh-Jeans (in cgs units)* ([Commons file page](https://commons.wikimedia.org/wiki/File:Black_body.svg), Darth Kule, Public domain, as used on the Wikipedia article [Planck's law](https://en.wikipedia.org/wiki/Planck%27s_law))
+
+- **Planck's law**. "In physics, Planck's law (also Planck radiation law) describes the spectral density of electromagnetic radiation emitted by a black body in thermal equilibrium at a given temperature T, when there is no net flow of matter or energy between the body and its environment." ([Wikipedia](https://en.wikipedia.org/wiki/Planck%27s_law))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bolometric correction and effective temperature]]
 - [[Thermal continuum from stellar photosphere]]
 - [[Why hot massive stars dominate luminosity]]
 - [[Observational_Astrophysics_MOC]]
-
 

@@ -136,23 +136,9 @@ To reconstruct the environmental history and infall trajectory of individual gal
 
 ### Graph 1. The Dressler (1980) Morphology-Density Relation
 
-```
-  Morphological Fraction f
-    1.0 +
-        |
-    0.8 |  \======\ (Spirals + Irregulars)
-        |          \
-    0.6 |           \
-        |            \
-    0.4 |             \                 /======/ (Lenticulars S0)
-        |              \======\        /
-    0.2 |                      \======/======/ (Ellipticals E)
-        |      /======/===============/
-    0.0 +============================================================>
-        -1.0         0.0         +1.0        +2.0        +3.0
-        (Field)                (Groups)              (Cluster Cores)
-                         log10 Sigma_10 (galaxies / Mpc^2)
-```
+![paper_goto2003_fig12.png](../../assets/images/paper_goto2003_fig12.png)
+
+*Morphology-density relation from SDSS: fractions of early-type, intermediate-type, early-disc and late-disc galaxies against local galaxy density. Early types rise and late discs fall above about 1 galaxy Mpc⁻². Goto et al. (2003), Fig. 12, [arXiv:astro-ph/0312043](https://arxiv.org/abs/astro-ph/0312043). The original relation is Dressler (1980).*
 
 Blackboard presentation notes
 - Field limit ($\log_{10}\Sigma_{10} < 0$) - Spirals dominate ($f_{\text{Sp}} \approx 80\%$), while E and S0 make up only $\approx 10\%$ each.
@@ -161,18 +147,9 @@ Blackboard presentation notes
 
 ### Graph 2. Projected Phase-Space Diagram of a Rich Galaxy Cluster
 
-```
-  |Delta v| / sigma_cl
-     ^
- 3.0 |          * *  (Recent Infall - Blue spirals on radial plunging orbits)
-     |        *     *
- 2.0 |  \   *         *   *
-     |   \ *                 *    Stripping Boundary (P_ram > 2 pi G Sigma_* Sigma_g)
- 1.0 |    (  Virialized Core   )  . . . . . . . . . . . . . . . . . . . . . . . . . .
-     |    (  Red E + S0        )              ( Backsplash - Quenched at apocenter )
- 0.0 +==============================================================================>
-     0.0             0.5             1.0             1.5             2.0  R / R_200
-```
+![cluster_projected_phase_space.png](../../assets/images/cluster_projected_phase_space.png)
+
+*Projected phase space, |Δv|/σ_cl against R/R₂₀₀, with the NFW escape-velocity caustic (c = 5) computed here. Virialised early types sit at small R and small |Δv|. Recent infallers lie near the caustic, and backsplash galaxies at low |Δv| outside R₂₀₀. Regions are schematic.*
 
 Key quantitative points for the blackboard
 - Inside $R / R_{200} \le 0.5$ - Virialized trumpet, ancient residents, 100% processed.
@@ -260,7 +237,6 @@ Key quantitative points for the blackboard
 ![dressler1997_cluster_images.png](../../assets/images/dressler1997_cluster_images.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -272,7 +248,6 @@ Key quantitative points for the blackboard
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -290,5 +265,4 @@ Key quantitative points for the blackboard
 - [[Virgo cluster]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

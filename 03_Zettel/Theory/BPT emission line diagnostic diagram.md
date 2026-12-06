@@ -12,7 +12,7 @@ $$\text{Vertical axis}: \log_{10}\left( \frac{[\text{O III}] \,\lambda 5007}{\te
 $$\text{Horizontal axis}: \log_{10}\left( \frac{[\text{N II}] \,\lambda 6584}{\text{H}\alpha} \right)$$
 
 ### advantages of line selection
-- $[\text{O III}] / \text{H}\beta$ and $[\text{N II}] / \text{H}\alpha$ line pairs have very small wavelength separations ($147\text{ \AA}$ and $21\text{ \AA}$ respectively), making the ratios insensitive to interstellar dust reddening and flux calibration errors.
+- $[\text{O III}] / \text{H}\beta$ and $[\text{N II}] / \text{H}\alpha$ line pairs have very small wavelength separations ($147\text{ Å}$ and $21\text{ Å}$ respectively), making the ratios insensitive to interstellar dust reddening and flux calibration errors.
 - $[\text{O III}]$ (ionization potential $35.1\text{ eV}$) traces ionization hardness.
 - $[\text{N II}]$ (ionization potential $14.5\text{ eV}$) traces low-ionization gas, electron temperature, and gas-phase metallicity.
 
@@ -37,6 +37,14 @@ galaxies separate into distinct branches:
 
 - shocks and old stars (LINERs) can also produce AGN-like ratios.
 
+## see also
+
+- [[Observational_Cosmology_MOC]]
+- [[Pablo_04_Nuclear_activity_in_galaxies]]
+- [[AGN taxonomy unified model and feedback]]
+- [[Forbidden line diagnostics of electron temperature and density]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -48,19 +56,8 @@ galaxies separate into distinct branches:
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Observational_Cosmology_MOC]]
-- [[Pablo_04_Nuclear_activity_in_galaxies]]
-- [[AGN taxonomy unified model and feedback]]
-- Forbidden line diagnostics of electron temperature and density
-
-
-
 ## Linked References
 
 - [[AGN taxonomy unified model and feedback]]
 - [[Observational_Cosmology_MOC]]
-
 

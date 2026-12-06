@@ -44,11 +44,11 @@ $$\delta G^\mu_\nu = 8\pi G\, \delta T^\mu_\nu$$
 
 ## connections & zettel links
 
-* parent moc: Cosmology_of_the_Early_Universe_MOC
+* parent moc: [[Cosmology_of_the_Early_Universe_MOC]]
 * related zettels:
-  - Gauge transformations and Bardeen potentials
-  - Gauge-invariant density perturbation and relativistic Poisson equation
-  - Part5_GR_Cosmological_Perturbation_Theory
+  - [[Gauge transformations and Bardeen potentials]]
+  - [[Gauge-invariant density perturbation and relativistic Poisson equation]]
+  - [[Part5_GR_Cosmological_Perturbation_Theory]]
 
 ---
 
@@ -56,7 +56,6 @@ $$\delta G^\mu_\nu = 8\pi G\, \delta T^\mu_\nu$$
 
 ![baumann_fig09_p151.png](../../assets/images/baumann_fig09_p151.png)
 *Cambridge Lecture Diagram: Cosmological horizon entry and conformal spacetime diagram for primordial perturbations.*
-
 
 
 <!-- sources:wiki-arxiv -->
@@ -67,13 +66,11 @@ $$\delta G^\mu_\nu = 8\pi G\, \delta T^\mu_\nu$$
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
-- Curvature perturbation R and zeta
-- Gauge transformations and Bardeen potentials
-- Gauge-invariant density perturbation and relativistic Poisson equation
-- Cosmology_of_the_Early_Universe_MOC
+- [[Curvature perturbation R and zeta]]
+- [[Gauge transformations and Bardeen potentials]]
+- [[Gauge-invariant density perturbation and relativistic Poisson equation]]
+- [[Cosmology_of_the_Early_Universe_MOC]]
 - [[General_Relativity_MOC]]
-
 

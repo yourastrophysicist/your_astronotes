@@ -14,7 +14,7 @@ $$\phi_{\rm rot}(v) = \frac{2}{\pi v\sin i}\sqrt{1 - (v/v\sin i)^2} \cdot (1 - \
 
 ## why two-horned
 
-at the limbs, the integrated line of sight has a full velocity span. at disk centre, much less. the cross-section through the disk produces a $1/\sqrt{1 - (v/v\sin i)^2}$ density of velocities at $\lvert v\rvert < v\sin i$, with sharp edges at $\pm v\sin i$.
+at the limbs, the integrated line of sight has a full velocity span; at disk centre, much less. the cross-section through the disk produces a $1/\sqrt{1 - (v/v\sin i)^2}$ density of velocities at $\lvert v\rvert < v\sin i$, with sharp edges at $\pm v\sin i$.
 
 with limb darkening, the horns are blunted and the profile looks more bell-like.
 
@@ -22,7 +22,7 @@ with limb darkening, the horns are blunted and the profile looks more bell-like.
 
 at high spectral resolution, the **edges of the rotational profile** are sharp and locate $\pm v\sin i$ directly. methods:
 - **single-line fitting**: fit a rotational profile + macroturbulence to a clean line.
-- **cross-correlation method** (Tonry-Davis): cross-correlate observed spectrum with a template. the width of the CCF gives $v\sin i$.
+- **cross-correlation method** (Tonry-Davis): cross-correlate observed spectrum with a template; the width of the CCF gives $v\sin i$.
 - **Fourier transform method** (Carroll 1933, Gray 2008): the rotational profile has zeros in Fourier space at predictable locations.
 
 typical precision: $\sim 1$ km/s with $R \gtrsim 30\,000$.
@@ -38,7 +38,7 @@ typical precision: $\sim 1$ km/s with $R \gtrsim 30\,000$.
 | K5 V | $\sim 1$ to $5$ km/s |
 | M dwarf | $\sim 1$ to $10$ km/s, slowdown with age |
 
-so massive stars rotate fast (up to break-up). main-sequence cool dwarfs lose angular momentum via magnetic braking and slow down over $\sim$Gyr.
+so massive stars rotate fast (up to break-up); main-sequence cool dwarfs lose angular momentum via magnetic braking and slow down over $\sim$Gyr.
 
 ## the $\sin i$ ambiguity
 
@@ -64,22 +64,11 @@ a planet transiting in front of a rotating star occults different velocity compo
 ## Figures
 
 ![spec_notes_fig4-03_p_and_q_are_the_poles.png](../../assets/images/spec_notes_fig4-03_p_and_q_are_the_poles.png)
-*Figure 4.3 of Ciroi's notes: P and Q are the poles, AB is the stellar diameter, $R_\star$ is the stellar radius, CD is the diameter of a parallel at latitude $\vartheta$ and X is a point over this parallel with circular velocity $\vec{v}_X$.* (Ciroi's notes, p. 50)
+*Figure 4.3 of Ciroi's notes: P and Q are the poles, AB is the stellar diameter, $R_\star$ is the stellar radius, CD is the diameter of a parallel at latitude $\vartheta$ and X is a point over this parallel with circular velocity $\vec{v}_X$.* (notes p. 50)
 
 ![spec_notes_fig4-04_on_the_left_the_stellar_disk.png](../../assets/images/spec_notes_fig4-04_on_the_left_the_stellar_disk.png)
-*Figure 4.4 of Ciroi's notes: On the left: the stellar disk projected on the sky. On the right: the pole P view of the star.* (Ciroi's notes, p. 50)
+*Figure 4.4 of Ciroi's notes: On the left: the stellar disk projected on the sky. On the right: the pole P view of the star.* (notes p. 50)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar rotation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Achernar.svg?width=600)
-*Shape of w:en:Achernar. there is a disk of gas near equator* ([Commons file page](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iThe source code of this SVG is valid. This vector image was created with Adobe Illustrator by v., CC BY-SA 4.0, as used on the Wikipedia article [Stellar rotation](https://en.wikipedia.org/wiki/Stellar_rotation))
-
-- **Stellar rotation**. "Stellar rotation is the angular motion of a star about its axis. The rate of rotation can be measured from the spectrum of the star, or by timing the movements of active features on the surface. The rotation of a star produces an equatorial bulge due to centrifugal force." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_rotation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -92,8 +81,21 @@ a planet transiting in front of a rotating star occults different velocity compo
 - [[Stellar velocity from Doppler shift]]
 - [[Emission line stars]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 48, 49, 51, 52
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Stellar rotation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Achernar.svg?width=600)
+*Shape of w:en:Achernar. there is a disk of gas near equator* ([Commons file page](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iThe source code of this SVG is valid. This vector image was created with Adobe Illustrator by v., CC BY-SA 4.0, as used on the Wikipedia article [Stellar rotation](https://en.wikipedia.org/wiki/Stellar_rotation))
+
+- **Stellar rotation**. "Stellar rotation is the angular motion of a star about its axis. The rate of rotation can be measured from the spectrum of the star, or by timing the movements of active features on the surface. The rotation of a star produces an equatorial bulge due to centrifugal force." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_rotation))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Emission line stars]]
@@ -104,5 +106,4 @@ a planet transiting in front of a rotating star occults different velocity compo
 - [[Velocity dispersion from line width]]
 - [[Voigt profile]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

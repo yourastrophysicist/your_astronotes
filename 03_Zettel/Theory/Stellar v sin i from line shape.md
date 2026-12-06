@@ -21,14 +21,14 @@ the rotational profile has zeros in Fourier space at predictable locations. meas
 modern method of choice for high-precision $v\sin i$ in echelle spectra.
 
 ### profile-shape fitting
-fit a parameterised rotational + macroturbulence + Gaussian (for thermal + microturbulence) convolution model to a clean line. several parameters. degeneracies.
+fit a parameterised rotational + macroturbulence + Gaussian (for thermal + microturbulence) convolution model to a clean line. several parameters; degeneracies.
 
 ### cross-correlation function (CCF) width
-cross-correlate observed spectrum with a template. CCF width $\propto v\sin i$ (after subtracting other broadening contributions). simpler, less precise.
+cross-correlate observed spectrum with a template; CCF width $\propto v\sin i$ (after subtracting other broadening contributions). simpler, less precise.
 
 ## requirements
 
-- **high resolution**: $R \gtrsim 30\,000$ for $v\sin i = 5$ km/s. $R \gtrsim 100\,000$ for $v\sin i \lesssim 1$ km/s.
+- **high resolution**: $R \gtrsim 30\,000$ for $v\sin i = 5$ km/s; $R \gtrsim 100\,000$ for $v\sin i \lesssim 1$ km/s.
 - **sharp lines**: choose lines with low Doppler + microturbulence widths. metal lines in cool stars work well.
 - **isolated lines**: avoid blends.
 
@@ -77,19 +77,11 @@ extreme rotators near critical breakup. used to identify rapidly rotating binari
 ## Figures
 
 ![spec_notes_fig4-04_on_the_left_the_stellar_disk.png](../../assets/images/spec_notes_fig4-04_on_the_left_the_stellar_disk.png)
-*Figure 4.4 of Ciroi's notes: On the left: the stellar disk projected on the sky. On the right: the pole P view of the star.* (Ciroi's notes, p. 50)
+*Figure 4.4 of Ciroi's notes: On the left: the stellar disk projected on the sky. On the right: the pole P view of the star.* (notes p. 50)
+
+![wiki_Achernar.png](../../assets/images/wiki_Achernar.png)
+*lead figure of the Wikipedia article [Be star](https://en.wikipedia.org/wiki/Be_star). [Achernar.svg](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar rotation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Achernar.svg?width=600)
-*Shape of w:en:Achernar. there is a disk of gas near equator* ([Commons file page](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iThe source code of this SVG is valid. This vector image was created with Adobe Illustrator by v., CC BY-SA 4.0, as used on the Wikipedia article [Stellar rotation](https://en.wikipedia.org/wiki/Stellar_rotation))
-
-- **Stellar rotation**. "Stellar rotation is the angular motion of a star about its axis. The rate of rotation can be measured from the spectrum of the star, or by timing the movements of active features on the surface. The rotation of a star produces an equatorial bulge due to centrifugal force." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_rotation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -102,8 +94,21 @@ extreme rotators near critical breakup. used to identify rapidly rotating binari
 - [[Voigt profile]]
 - [[Emission line stars]]
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Stellar rotation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Achernar.svg?width=600)
+*Shape of w:en:Achernar. there is a disk of gas near equator* ([Commons file page](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iThe source code of this SVG is valid. This vector image was created with Adobe Illustrator by v., CC BY-SA 4.0, as used on the Wikipedia article [Stellar rotation](https://en.wikipedia.org/wiki/Stellar_rotation))
+
+- **Stellar rotation**. "Stellar rotation is the angular motion of a star about its axis. The rate of rotation can be measured from the spectrum of the star, or by timing the movements of active features on the surface. The rotation of a star produces an equatorial bulge due to centrifugal force." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_rotation))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Echelle spectroscopy]]
@@ -113,5 +118,4 @@ extreme rotators near critical breakup. used to identify rapidly rotating binari
 - [[Thermal Doppler broadening]]
 - [[Velocity dispersion from line width]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

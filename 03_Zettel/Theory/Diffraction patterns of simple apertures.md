@@ -117,7 +117,7 @@ these are the "elementary functions" in interferometric design and analysis.
 
 ## scientific figure
 
-![07_Images/Interferometry/airy_pattern_generated.png](../../assets/images/airy_pattern_generated.png)
+![airy_pattern_generated.png](../../assets/images/airy_pattern_generated.png)
 
 reading cue: the circular-aperture case is the one to keep in memory. the central lobe is the diffraction-limited core. the rings are sidelobes from the hard edge of the aperture.
 

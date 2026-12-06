@@ -4,6 +4,8 @@ title: "Atmospheric scintillation"
 ---
 scintillation is the **temporal flickering** of point-source intensity caused by interference of light paths through density fluctuations in the atmosphere. it is the same physics that makes stars "twinkle" but planets do not. for high-precision time-series photometry it is a real noise floor.
 
+Source 2026: [[2026_Earth_atmosphere]] (Deck 2 slides 43-45) / notes sec. 6 (turbulent refractive-index fluctuations; scintillation itself is supplementary to the 2026 deck).
+
 ## the physical picture
 
 turbulent cells in the atmosphere have small refractive-index variations $\delta n / n \sim 10^{-6}$. on the way down, the wavefront from a star is split into many parallel paths through these cells. they recombine at the telescope with relative phase shifts that vary on the turbulent crossing time, $\sim 1$ to $100$ ms.

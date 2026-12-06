@@ -4,7 +4,7 @@ title: "Bispectrum and triple correlation"
 ---
 # Bispectrum and triple correlation
 
-the *single-aperture* analog of [[Phase closure\|phase closure]]. a third-order quantity that is *atmosphere-independent* and recovers the full phase structure of a source despite seeing or instrument errors.
+the *single-aperture* analog of [[Phase closure|phase closure]]. a third-order quantity that is *atmosphere-independent* and recovers the full phase structure of a source despite seeing or instrument errors.
 
 ## definition
 
@@ -22,8 +22,7 @@ a third-order autocorrelation. by a Fourier-pair theorem, the triple correlation
 
 ## the atmosphere-immune property
 
-![Bispectrum triple correlation $\langle I(u_1)I(u_2)I^*(u_1+u_2)\rangle$ extracting turbulence-free object phase information.](../../assets/images/Bispectrum_and_triple_correlation.jpg)
-
+![Bispectrum_and_triple_correlation.jpg](../../assets/images/Bispectrum_and_triple_correlation.jpg)
 
 write $\tilde I_n(\mathbf u) = \tilde O(\mathbf u) \tilde S_n(\mathbf u)$ where $\tilde S_n$ is the random PSF Fourier transform:
 
@@ -86,6 +85,10 @@ at each frequency channel. lets us image the spatial structure at each emission 
 
 introduced by **Lohmann, Weigelt, and Wirnitzer** (1983), the "Erlangen group" in Germany. they showed that speckle data, processed via the bispectrum, recovered images with full asymmetric structure. the technique has been the standard for high-resolution single-aperture imaging since.
 
+## not to be confused with the LSS bispectrum
+
+in cosmology the same triple product of Fourier modes is applied to the density field: the bispectrum is the Fourier transform of the reduced 3-point correlation function, "useful for looking for non-Gaussian fluctuation signatures" (Observational Cosmology notes, Section 1, p. 1.33). there the point is non-Gaussianity of the field, not phase recovery through the atmosphere. see [[Higher-order correlation functions]] and [[Primordial non-Gaussianity and bispectrum shapes]].
+
 ## see also
 
 - [[Speckle interferometry]]
@@ -95,3 +98,7 @@ introduced by **Lohmann, Weigelt, and Wirnitzer** (1983), the "Erlangen group" i
 - [[Phase closure]]
 - [[Closure amplitude]]
 - [[Astronomical_Interferometry_MOC]]
+
+## changes 2026-11-29
+
+- added a short pointer to the cosmological (LSS) bispectrum. nothing else changed.

@@ -26,17 +26,16 @@ I don't know $V_{ij,\rm true}$ exactly — that's what I'm trying to recover. bu
 
 ## the iteration
 
-```
-  initial calibration  →
-  CLEAN  →  initial CLEAN model
-  ↓
-  loop:
-      use CLEAN model to predict V_pred(u, v)
-      solve for g_i from V_meas / V_pred
-      apply g_i corrections to V_meas
-      re-CLEAN  →  new CLEAN model
-  
-  until: model converges (residuals below noise threshold)
+```mermaid
+flowchart TD
+    A["initial calibration"] --> B["CLEAN: initial model"]
+    B --> C["predict V_pred(u,v) from the model"]
+    C --> D["solve antenna gains g_i from V_meas / V_pred"]
+    D --> E["apply the g_i corrections to V_meas"]
+    E --> F["re-CLEAN: new model"]
+    F --> G{"residuals below the noise?"}
+    G -- no --> C
+    G -- yes --> H["final image"]
 ```
 
 each iteration:
@@ -111,15 +110,6 @@ EHT data go through *intense* self-calibration: dozens of iterations on increasi
 
 EHT's M87 image is the result of massive self-calibration combined with multiple imaging algorithms.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Closure phase**. "The closure phase is an observable quantity in imaging astronomical interferometry, which allowed the use of interferometry with very long baselines. It forms the basis of the self-calibration approach to interferometric imaging. The observable which is usually used in most "closure phase" observations is actually the complex quantity called the triple product (or bispectrum)." ([Wikipedia](https://en.wikipedia.org/wiki/Closure_phase))
-- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Calibration overview]]
@@ -129,7 +119,14 @@ EHT's M87 image is the result of massive self-calibration combined with multiple
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Closure phase**. "The closure phase is an observable quantity in imaging astronomical interferometry, which allowed the use of interferometry with very long baselines. It forms the basis of the self-calibration approach to interferometric imaging. The observable which is usually used in most "closure phase" observations is actually the complex quantity called the triple product (or bispectrum)." ([Wikipedia](https://en.wikipedia.org/wiki/Closure_phase))
+- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bandpass calibration]]
@@ -143,5 +140,4 @@ EHT's M87 image is the result of massive self-calibration combined with multiple
 - [[Steps in radio interferometric observations]]
 - [[The phase problem in interferometry]]
 - [[Astronomical_Interferometry_MOC]]
-
 

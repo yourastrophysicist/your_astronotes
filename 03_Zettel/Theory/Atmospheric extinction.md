@@ -4,6 +4,8 @@ title: "Atmospheric extinction"
 ---
 at all transparent wavelengths the atmosphere still **dims** the light in a wavelength-dependent way. the dimming follows Beer-Lambert and grows with the path length through the atmosphere. it is the thing every photometric measurement must correct for.
 
+Source 2026: [[2026_Earth_atmosphere]] (Deck 2 slides 29-34) / notes sec. 5. Related problems: [[2026_Earth_atmosphere_problems]] (Problems 12, 13, 14, 20).
+
 ## the geometry - airmass
 
 the "amount of atmosphere" along a line of sight at zenith distance $z$ is parameterised by the **airmass** $X$:
@@ -16,23 +18,29 @@ or Young 1994. for percent-level photometry above $z = 60°$, use one of these.
 
 ## Beer-Lambert and the extinction coefficient
 
-the observed magnitude in band $\lambda$ at airmass $X$ is
-$$\boxed{\, m_{\rm obs}(\lambda) = m_0(\lambda) + k(\lambda)\, X \,}$$
-where $m_0$ is the magnitude above the atmosphere and $k(\lambda)$ is the **extinction coefficient** for that band on that night, in mag per airmass.
+from the vertical optical depth $\tau_i(\lambda, z_0) = \int_{z_0}^\infty r_i(z)\rho_0(z)\kappa_i(\lambda)\,dz$ summed over species $i$, the flux at airmass $X$ is $F_\nu(X) = F_{\nu,0}\,e^{-\tau_{\nu,0} X}$. converting to instrumental magnitude $m_{\rm inst} = \mathrm{ZP} - 2.5\log_{10} F_\nu(X)$ gives
+$$\boxed{\, m_{\rm obs}(\lambda) = m_0(\lambda) + k(\lambda)\, X, \qquad k(\lambda) = \frac{2.5}{\ln 10}\,\tau_0(\lambda) \approx 1.086\,\tau_0(\lambda) \,}$$
+where $m_0$ is the magnitude above the atmosphere (or $m_{\rm inst,0}$ in the instrumental system) and $k(\lambda)$ is the **extinction coefficient** for that band on that night, in mag per airmass.
 
-typical values at a good site:
+typical values at a good site (and Cassata 2026 slide 32 representative optical values in parentheses):
 | band | $k$ (mag/airmass) |
 |---|---|
-| U | $\sim 0.5$ |
-| B | $\sim 0.25$ |
-| V | $\sim 0.15$ |
-| R | $\sim 0.10$ |
-| I | $\sim 0.07$ |
+| U | $\sim 0.5$ ($0.60$) |
+| B | $\sim 0.25$ ($0.40$) |
+| V | $\sim 0.15$ ($0.20$) |
+| R | $\sim 0.10$ ($0.10$) |
+| I | $\sim 0.07$ ($0.08$) |
 | J | $\sim 0.10$ |
 | H | $\sim 0.06$ |
 | K | $\sim 0.10$ |
 
-values are wavelength-dependent and night-dependent (aerosols, humidity).
+values are wavelength-dependent and night-dependent (aerosols, humidity). long-term monitoring at Roque de los Muchachos (La Palma) shows an irreducible Rayleigh lower envelope of $\sim 0.10$-$0.15$ mag/airmass ($\sim 10$-$13\%$ flux loss even at zenith) plus variable aerosol spikes, including multi-year stratospheric enhancements after major eruptions such as El Chichon (1984) and Mount Pinatubo (1991).
+
+![obs26_atm-31.png](../../assets/images/obs26_atm-31.png)
+*Worked Bouguer-line example relating slope $k$, vertical optical depth $\tau_{\nu,0}$, and fractional flux loss (Cassata, Observational Astrophysics 2026, slide 31).*
+
+![obs26_atm-32.png](../../assets/images/obs26_atm-32.png)
+*Wavelength dependence of extinction $k(\lambda)$ and U- vs V-band Bouguer lines (Cassata, Observational Astrophysics 2026, slide 32).*
 
 ## the physical breakdown
 

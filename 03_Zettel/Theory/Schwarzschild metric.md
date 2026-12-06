@@ -21,15 +21,15 @@ setting $r_s = 2GM$ (the **Schwarzschild radius**), the coefficient becomes $1 -
 
 ## the assumptions (Birkhoff theorem)
 
-Schwarzschild is the **unique** spherically-symmetric vacuum solution. **Birkhoff's theorem**: any spherically symmetric vacuum solution is asymptotically flat, static, and Schwarzschild. so a pulsating spherical star produces no GW outside it. The exterior is Schwarzschild at all times.
+Schwarzschild is the **unique** spherically-symmetric vacuum solution. **Birkhoff's theorem**: any spherically symmetric vacuum solution is asymptotically flat, static, and Schwarzschild. so a pulsating spherical star produces no GW outside it; the exterior is Schwarzschild at all times.
 
 ## physical predictions (all confirmed)
 
 1. **gravitational redshift**: a photon climbing out of the gravitational well has its frequency reduced by factor $\sqrt{1 - 2GM/r_{\rm emit}}/\sqrt{1 - 2GM/r_{\rm obs}}$. measured in the Pound-Rebka experiment 1959 + GPS satellites + Mercury surface.
 2. **perihelion precession** of Mercury: $43''$/century, the missing piece in Newtonian theory.
 3. **light deflection**: $1.75''$ at the solar limb. confirmed by Eddington 1919.
-4. **innermost stable circular orbit (ISCO)** at $r = 6GM$. inner edge of accretion disks. observable.
-5. **photon sphere** at $r = 3GM$. unstable circular photon orbit. the bright ring in EHT images.
+4. **innermost stable circular orbit (ISCO)** at $r = 6GM$. inner edge of accretion disks; observable.
+5. **photon sphere** at $r = 3GM$. unstable circular photon orbit; the bright ring in EHT images.
 6. **event horizon** at $r = 2GM$. one-way membrane.
 
 ## limits
@@ -48,15 +48,6 @@ for typical objects (with $r_s = 2GM$):
 - **stellar BH** ($10\,M_\odot$): $r_s = 30$ km.
 - **galactic centre BH** (Sgr A$^\star$, $4 \times 10^6\,M_\odot$): $r_s = 1.2 \times 10^7$ km, slightly bigger than the Sun.
 - **supermassive BH** (e.g. M87, $6.5\times 10^9\,M_\odot$): $r_s = 2 \times 10^{10}$ km, ~$120$ AU.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Schwarzschild metric**. "In Einstein's theory of general relativity, the Schwarzschild metric (also known as the Schwarzschild solution) is an exact solution to the Einstein field equations that describes the gravitational field outside a spherical mass, on the assumption that the electric charge of the mass, angular momentum of the mass, and universal cosmological constant are all zero." ([Wikipedia](https://en.wikipedia.org/wiki/Schwarzschild_metric))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -86,12 +77,18 @@ for typical objects (with $r_s = 2GM$):
 ![gr_q10_solution.png](../../assets/images/gr_q10_solution.png)
 *Question 10 Oral Exam Model Solution: Schwarzschild metric in standard coordinates, explicit calculation of Christoffel symbols $\Gamma^r_{rr} = -\frac{GM}{r^2(1 - 2GM/r)}$ and $\Gamma^r_{\phi\phi} = -r(1 - 2GM/r)\sin^2\theta$.*
 
-
 ![baumann_fig05_p74.png](../../assets/images/baumann_fig05_p74.png)
 *Cambridge Lecture Diagram: Flamm paraboloid spatial embedding of the Schwarzschild geometry exterior to the event horizon.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Schwarzschild metric**. "In Einstein's theory of general relativity, the Schwarzschild metric (also known as the Schwarzschild solution) is an exact solution to the Einstein field equations that describes the gravitational field outside a spherical mass, on the assumption that the electric charge of the mass, angular momentum of the mass, and universal cosmological constant are all zero." ([Wikipedia](https://en.wikipedia.org/wiki/Schwarzschild_metric))
+- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Birkhoff theorem]]
@@ -113,5 +110,4 @@ for typical objects (with $r_s = 2GM$):
 - [[Schwarzschild horizon]]
 - [[Trace-reversed Einstein equations]]
 - [[General_Relativity_MOC]]
-
 

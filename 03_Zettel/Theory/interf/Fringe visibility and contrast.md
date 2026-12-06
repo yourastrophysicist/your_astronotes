@@ -28,13 +28,13 @@ $$\mathcal V = \lvert \mathcal V\rvert \, e^{i\phi_V}$$
 - $\lvert \mathcal V\rvert$: the contrast (the magnitude in the formula above)
 - $\phi_V$: the *phase*, which encodes where the fringe pattern is positioned
 
-an interferometer measures both, in principle. in practice, atmospheric turbulence corrupts the phase, leaving only $\lvert \mathcal V\rvert$ measurable directly. the phase must be recovered with [[Phase closure\|phase closure]] or similar techniques.
+an interferometer measures both, in principle. in practice, atmospheric turbulence corrupts the phase, leaving only $\lvert \mathcal V\rvert$ measurable directly. the phase must be recovered with [[Phase closure|phase closure]] or similar techniques.
 
 ## the link to coherence
 
 visibility = the magnitude of the **mutual coherence function** between the two telescopes' wavefronts:
 
-$$\mathcal V = \frac{\langle E_1^* E_2 \rangle}{\sqrt{\langle \vertE_1\vert ^2 \rangle \langle   \vertE_2\vert ^2 \rangle}} = \gamma_{12}$$
+$$\mathcal V = \frac{\langle E_1^* E_2 \rangle}{\sqrt{\langle \lvert E_1\rvert^2 \rangle \langle \lvert E_2\rvert^2 \rangle}} = \gamma_{12}$$
 
 where $E_1, E_2$ are the electric fields at the two telescopes. this is the **complex degree of coherence**.
 
@@ -101,14 +101,6 @@ three issues:
 
 all three set the practical sensitivity floor. modern instruments (GRAVITY, MATISSE) achieve $V$ measurements to $\sim 1$% at H/K-band on bright sources.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Interferometric visibility**. "The interferometric visibility (also known as interference visibility and fringe visibility, or just visibility when in context) is a measure of the contrast of interference in any system subject to wave superposition. Examples include as optics, quantum mechanics, water waves, sound waves, or electrical signals." ([Wikipedia](https://en.wikipedia.org/wiki/Interferometric_visibility))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Coherence function and visibility]]
@@ -118,7 +110,13 @@ all three set the practical sensitivity floor. modern instruments (GRAVITY, MATI
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Interferometric visibility**. "The interferometric visibility (also known as interference visibility and fringe visibility, or just visibility when in context) is a measure of the contrast of interference in any system subject to wave superposition. Examples include as optics, quantum mechanics, water waves, sound waves, or electrical signals." ([Wikipedia](https://en.wikipedia.org/wiki/Interferometric_visibility))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Coherence function and visibility]]
@@ -129,5 +127,4 @@ all three set the practical sensitivity floor. modern instruments (GRAVITY, MATI
 - [[Van Cittert-Zernike theorem]]
 - [[Young experiment as a stellar interferometer]]
 - [[Astronomical_Interferometry_MOC]]
-
 

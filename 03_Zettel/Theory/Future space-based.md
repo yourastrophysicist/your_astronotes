@@ -42,8 +42,7 @@ ambitious concept for 5-10 m baseline, $10^{12}$ contrast for direct *imaging* o
 
 ## the technical challenges
 
-![Space Interferometry Mission (SIM) concept for micro-arcsecond optical astrometry from space.](../../assets/images/Future_space-based.jpg)
-
+![Future_space-based.jpg](../../assets/images/Future_space-based.jpg)
 
 three:
 

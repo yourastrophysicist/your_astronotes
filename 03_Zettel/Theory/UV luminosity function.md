@@ -4,15 +4,15 @@ title: "UV luminosity function"
 ---
 # UV luminosity function
 
-The rest-frame ultraviolet luminosity function $\Phi(L_{\rm UV})\,dL_{\rm UV}$ (evaluated at $\lambda \approx 1500$ \AA) quantifies the comoving volume number density of star-forming galaxies as a function of their non-ionizing ultraviolet luminosity. Because continuum emission at $1500$ \AA\ is produced almost exclusively by short-lived, massive O and early B-type stars ($M \ge 5 - 10 M_\odot$, lifetimes $\tau_{\rm MS} \sim 10 - 100$ Myr), the rest-frame UV luminosity serves as a direct linear tracer of the instantaneous star formation rate (SFR) in galaxies. Measuring the evolution of the UV luminosity function from $z = 0$ to $z > 10$ using deep optical, near-infrared space surveys (Hubble Ultra Deep Field, CANDELS, and JWST JADES) provides the primary empirical foundation for mapping the cosmic star formation history (the Madau-Dickinson plot). The faint-end logarithmic slope $\alpha$ steepens systematically from $\alpha \approx -1.2$ at $z = 0$ to the critical divergence boundary $\alpha \le -2.0$ at $z \ge 7$. This steep faint-end slope mathematically proves that the cosmic ionizing photon budget during the Epoch of Reionization was dominated not by luminous galaxies, but by abundant, ultra-faint dwarf galaxies.
+The rest-frame ultraviolet luminosity function $\Phi(L_{\rm UV})\,dL_{\rm UV}$ (evaluated at $\lambda \approx 1500$ Å) quantifies the comoving volume number density of star-forming galaxies as a function of their non-ionizing ultraviolet luminosity. Because continuum emission at $1500$ Å\ is produced almost exclusively by short-lived, massive O and early B-type stars ($M \ge 5 - 10 M_\odot$, lifetimes $\tau_{\rm MS} \sim 10 - 100$ Myr), the rest-frame UV luminosity serves as a direct linear tracer of the instantaneous star formation rate (SFR) in galaxies. Measuring the evolution of the UV luminosity function from $z = 0$ to $z > 10$ using deep optical, near-infrared space surveys (Hubble Ultra Deep Field, CANDELS, and JWST JADES) provides the primary empirical foundation for mapping the cosmic star formation history (the Madau-Dickinson plot). Crucially, the faint-end logarithmic slope $\alpha$ steepens systematically from $\alpha \approx -1.2$ at $z = 0$ to the critical divergence boundary $\alpha \le -2.0$ at $z \ge 7$. This steep faint-end slope mathematically proves that the cosmic ionizing photon budget during the Epoch of Reionization was dominated not by luminous galaxies, but by abundant, ultra-faint dwarf galaxies.
 
 ---
 
 ## 1. Astrophysical Context and Connection to Star Formation Rates
 
 ### Ultraviolet Emission as an Instantaneous SFR Tracer
-In any stellar population with continuous star formation over timescales longer than $\sim 100$ Myr, the birth rate of massive OB stars balances their death rate via core-collapse supernovae. The ultraviolet continuum between $1500$ \AA\ and $2800$ \AA\ is dominated by the photospheres of these massive stars, while low-mass stars contribute negligibly to this spectral region.
-The conversion between monochromatic UV luminosity $L_\nu$ (evaluated at $\lambda = 1500$ \AA) and star formation rate is derived using stellar population synthesis models (Bruzual & Charlot 2003) assuming a standard initial mass function (IMF).
+In any stellar population with continuous star formation over timescales longer than $\sim 100$ Myr, the birth rate of massive OB stars balances their death rate via core-collapse supernovae. The ultraviolet continuum between $1500$ Å\ and $2800$ Å\ is dominated by the photospheres of these massive stars, while low-mass stars contribute negligibly to this spectral region.
+The conversion between monochromatic UV luminosity $L_\nu$ (evaluated at $\lambda = 1500$ Å) and star formation rate is derived using stellar population synthesis models (Bruzual & Charlot 2003) assuming a standard initial mass function (IMF).
 
 #### Kennicutt & Madau Calibration
 For a Salpeter (1955) IMF with mass limits $0.1 M_\odot \le M \le 100 M_\odot$ and solar metallicity, the conversion factor is (Kennicutt 1998, Madau & Dickinson 2014)
@@ -20,7 +20,7 @@ $$\text{SFR} = \mathcal{K}_{\rm UV} \times L_{\nu, {\rm UV}}$$
 $$\mathcal{K}_{\rm UV} = 1.15 \times 10^{-28} M_\odot \text{ yr}^{-1} / (\text{erg s}^{-1} \text{ Hz}^{-1})$$
 If expressed in terms of a Chabrier (2003) or Kroupa (2001) IMF, which accounts for the flattening of the mass distribution below $0.5 M_\odot$, the required SFR is reduced by a factor of 1.58 (0.2 dex)
 $$\mathcal{K}_{\rm UV, Chabrier} = 0.72 \times 10^{-28} M_\odot \text{ yr}^{-1} / (\text{erg s}^{-1} \text{ Hz}^{-1})$$
-In terms of bolometric integrated UV luminosity $L_{\rm UV} \equiv \nu L_\nu$ at $\lambda = 1500$ \AA\ ($\nu = 2.0 \times 10^{15}$ Hz)
+In terms of bolometric integrated UV luminosity $L_{\rm UV} \equiv \nu L_\nu$ at $\lambda = 1500$ Å ($\nu = 2.0 \times 10^{15}$ Hz)
 $$\text{SFR} [M_\odot \text{ yr}^{-1}] \approx 2.5 \times 10^{-44} L_{\rm UV} [\text{erg s}^{-1}]$$
 Therefore, integrating the UV luminosity function across all galaxies directly yields the cosmic star formation rate density $\rho_{\rm SFR}(z)$.
 
@@ -47,20 +47,16 @@ The three fundamental free parameters are
 
 ## 3. Systematic Redshift Evolution of Schechter Parameters ($z = 0$ to $z = 10$)
 
-Extensive compilations from HST deep fields (Bouwens et al. 2015, 2021, Finkelstein et al. 2016) and JWST surveys (Donnan et al. 2023, Robertson et al. 2023) reveal a dramatic, monotonic evolutionary trend across cosmic time.
+Extensive compilations from HST deep fields (Bouwens et al. 2015, 2021; Finkelstein et al. 2016) and JWST surveys (Donnan et al. 2023, Robertson et al. 2023) reveal a dramatic, monotonic evolutionary trend across cosmic time.
 
-```
-+========================================================================================+
-| Redshift z  | Lookback Time | M*_UV (AB mag) | Phi* (10^-3 Mpc^-3) | Faint-end Slope alpha |
-+========================================================================================+
-| z = 0.0     | 0.0 Gyr       | -18.0          | 4.5                 | -1.22 +/- 0.05        |
-| z = 2.0     | 10.3 Gyr      | -20.6          | 2.8                 | -1.50 +/- 0.06        |
-| z = 4.0     | 12.1 Gyr      | -20.9          | 1.3                 | -1.64 +/- 0.04        |
-| z = 6.0     | 12.8 Gyr      | -20.9          | 0.5                 | -1.87 +/- 0.08        |
-| z = 8.0     | 13.1 Gyr      | -20.5          | 0.15                | -2.02 +/- 0.11        |
-| z = 10.0    | 13.2 Gyr      | -20.1          | 0.04                | -2.20 +/- 0.18        |
-+========================================================================================+
-```
+| Redshift | Lookback time | $M^*_{\rm UV}$ (AB) | $\Phi^*$ ($10^{-3}$ Mpc⁻³) | Faint-end slope $\alpha$ |
+| :--- | :--- | :--- | :--- | :--- |
+| 0.0 | 0.0 Gyr | −18.0 | 4.5 | −1.22 ± 0.05 |
+| 2.0 | 10.3 Gyr | −20.6 | 2.8 | −1.50 ± 0.06 |
+| 4.0 | 12.1 Gyr | −20.9 | 1.3 | −1.64 ± 0.04 |
+| 6.0 | 12.8 Gyr | −20.9 | 0.5 | −1.87 ± 0.08 |
+| 8.0 | 13.1 Gyr | −20.5 | 0.15 | −2.02 ± 0.11 |
+| 10.0 | 13.2 Gyr | −20.1 | 0.04 | −2.20 ± 0.18 |
 
 ### Physical Drivers of Evolution
 1. Steepening of the Faint-End Slope $\alpha(z)$
@@ -130,43 +126,13 @@ This proves that star-forming dwarf galaxies alone produced sufficient Lyman con
 
 ## 6. Blackboard Blueprint and Observational Graph Literacy
 
-```
-             REST-FRAME UV LUMINOSITY FUNCTION EVOLUTION (z=0 TO z=8)
-   log10 Phi(M) (Mpc^-3 mag^-1)
-      +1 +
-         |                                                 .==== z = 8 (alpha ~ -2.0)
-       0 +                                            .---'
-         |                                       .---'      .--- z = 4 (alpha ~ -1.6)
-      -1 +                                  .---'      .---'
-         |                             .---'      .---'     .--- z = 0 (alpha ~ -1.2)
-      -2 +                        .---'      .---'     .---'
-         |                   .---'      .---'     .---'
-      -3 +              .---'      .---'     .---'
-         |         .---'      .---'     .---'
-      -4 +    .---'      .---'     .---'
-         |   /          /         /
-      -5 +  /          /         /      Bright-end exponential dropoffs
-         +-+----------+---------+--------------------+----------------+
-          -23        -21       -19                  -17              -15
-           <=== Bright                             Faint ===>   M_UV (mag)
+![uv_luminosity_function_evolution.png](../../assets/images/uv_luminosity_function_evolution.png)
 
-             LYMAN BREAK (DROPOUT) PHOTOMETRIC SELECTION (SED SKETCH)
-   Flux F_lambda
-       ^
-       |                        Rest-frame UV continuum
-       |                        (Flat in F_nu, F_lambda ~ lambda^-2)
-       |                            .---------------------------------------
-       |                           /
-       |                          /  Lyman-alpha forest attenuation
-       |                         /   (GP optical depth tau_eff)
-       |   Lyman Limit (912 A)  /
-       |   Photoelectric drop  /
-       |           |          /
-       |   0.00    |         /
-       +===========+========+===============================================>
-                  912 A    1216 A                                 Wavelength
-               (DROPOUT)  (Ly-alpha)
-```
+*Schechter fits to the rest-UV luminosity function: z ≈ 0 from GALEX (Arnouts et al. 2005; M* = −18.05, Φ* = 4.07×10⁻³, α = −1.21) and z ≈ 4, 6, 8 from Bouwens et al. (2015) [arXiv:1403.4295](https://arxiv.org/abs/1403.4295). Note: Bouwens et al. give Φ* = 1.97×10⁻³ at z ≈ 4, higher than the 1.3 in the table above. The faint end steepens with redshift.*
+
+![lyman_break_selection.png](../../assets/images/lyman_break_selection.png)
+
+*Lyman-break selection computed here. Left, a galaxy with a flat f_ν continuum at z = 3, absorbed by the Lyα forest (Madau 1995 optical depth, τ = 0.0036(λ/1216 Å)^3.46) and with no flux below rest 912 Å, seen through approximate U_n, G, R filters: it drops out of U_n. Right, the Steidel et al. (2003) colour cuts U_n − G ≥ G − R + 1.0 and G − R ≤ 1.2 [arXiv:astro-ph/0305378](https://arxiv.org/abs/astro-ph/0305378).*
 
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the UV luminosity function plot with absolute magnitude $M_{\rm UV}$ on the horizontal axis (running from bright $-23$ on the left to faint $-15$ on the right) and $\log_{10} \Phi$ on the vertical axis.
@@ -218,7 +184,6 @@ This proves that star-forming dwarf galaxies alone produced sufficient Lyman con
 *Figure 3 - Synthetic star-forming galaxy SED templates demonstrating the Lyman break at 912 A and Lyman-alpha drop.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -227,12 +192,10 @@ This proves that star-forming dwarf galaxies alone produced sufficient Lyman con
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Deep-field surveys]]
 - [[Double power-law modified Schechter]]
 - [[Madau plot]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

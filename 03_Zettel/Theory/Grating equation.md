@@ -54,28 +54,17 @@ the diffraction efficiency peaks where the grating's single-slit envelope is cen
 ## Figures
 
 ![spec_slide06_d_sin_m_m_0.png](../../assets/images/spec_slide06_d_sin_m_m_0.png)
-*Orders m = 0, 1, 2 for one line, Ciroi's slides* (Ciroi's slides, slide 6)
+*Orders m = 0, 1, 2 for one line, Ciroi's slides* (slide 6)
 
 ![spec_slide08_4400_5500_6500_4400_5500.png](../../assets/images/spec_slide08_4400_5500_6500_4400_5500.png)
-*Orders for three wavelengths, overlap, Ciroi's slides* (Ciroi's slides, slide 8)
+*Orders for three wavelengths, overlap, Ciroi's slides* (slide 8)
 
 ![spec_slide09_grating_orders.png](../../assets/images/spec_slide09_grating_orders.png)
-*Grating orders -2 to +2, Ciroi's slides* (Ciroi's slides, slide 9)
+*Grating orders -2 to +2, Ciroi's slides* (slide 9)
 
 ![spec_slide10_density_of_grating_lines_inclination.png](../../assets/images/spec_slide10_density_of_grating_lines_inclination.png)
-*Grating equation, groove density and incidence angle, Ciroi's slides* (Ciroi's slides, slide 10)
+*Grating equation, groove density and incidence angle, Ciroi's slides* (slide 10)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Diffraction grating|500](https://commons.wikimedia.org/wiki/Special:FilePath/Diffraction_grating.jpg?width=600)
-*World's largest multilayer dielectric diffraction grating in 2005* ([Commons file page](https://commons.wikimedia.org/wiki/File:Diffraction_grating.jpg), The original uploader was Deglr6328 at English Wikipedia., Public domain, as used on the Wikipedia article [Diffraction grating](https://en.wikipedia.org/wiki/Diffraction_grating))
-
-- **Diffraction grating**. "In optics, a diffraction grating is a grating with a periodic structure of appropriate scale so as to diffract light, or another type of electromagnetic radiation, into several beams traveling in different directions (i.e., different diffraction angles) known as diffracted orders. The emerging coloration is a form of structural coloration." ([Wikipedia](https://en.wikipedia.org/wiki/Diffraction_grating))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -93,12 +82,24 @@ the diffraction efficiency peaks where the grating's single-slit envelope is cen
 ![spec_optics_p03.png](../../assets/images/spec_optics_p03.png)
 *Diffraction grating geometry: optical path difference $\Delta = d(\sin\alpha + \sin\beta) = m\lambda$ between adjacent grooves of spacing $d$.*
 
-
 ![spec_optics_p08.png](../../assets/images/spec_optics_p08.png)
 *Angular dispersion $\frac{d\beta}{d\lambda} = \frac{m}{d\cos\beta}$ and linear reciprocal dispersion $P = \frac{d\lambda}{dx} = \frac{d\cos\beta}{m f_{\rm cam}}$ at the detector plane.*
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slides 6, 8, 9, 10
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Diffraction grating|500](https://commons.wikimedia.org/wiki/Special:FilePath/Diffraction_grating.jpg?width=600)
+*World's largest multilayer dielectric diffraction grating in 2005* ([Commons file page](https://commons.wikimedia.org/wiki/File:Diffraction_grating.jpg), The original uploader was Deglr6328 at English Wikipedia., Public domain, as used on the Wikipedia article [Diffraction grating](https://en.wikipedia.org/wiki/Diffraction_grating))
+
+- **Diffraction grating**. "In optics, a diffraction grating is a grating with a periodic structure of appropriate scale so as to diffract light, or another type of electromagnetic radiation, into several beams traveling in different directions (i.e., different diffraction angles) known as diffracted orders. The emerging coloration is a form of structural coloration." ([Wikipedia](https://en.wikipedia.org/wiki/Diffraction_grating))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Blazed gratings]]
@@ -109,5 +110,4 @@ the diffraction efficiency peaks where the grating's single-slit envelope is cen
 - [[Spectrograph design]]
 - [[Spectrograph types]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

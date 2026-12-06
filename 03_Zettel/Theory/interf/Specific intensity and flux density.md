@@ -75,19 +75,11 @@ specific intensity is the directional brightness of the sky, while flux density 
 
 ## scientific figure
 
-![07_Images/Interferometry/specific_intensity_flux_beam.svg](../../../assets/images/specific_intensity_flux_beam.svg)
+![specific_intensity_flux_beam.svg](../../../assets/images/specific_intensity_flux_beam.svg)
 
 reading cue: $I_\nu$ lives on the sky direction by direction; $S_\nu$ is what I get after integrating brightness through the telescope beam. this is why flux density always quietly depends on the beam/source geometry.
 
 source: local study diagram generated from $S_\nu=\int I_\nu P\,d\Omega$.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Spectral flux density**. "In spectroscopy, spectral flux density is the quantity that describes the rate at which energy is transferred by electromagnetic radiation through a real or virtual surface, per unit surface area and per unit wavelength (or, equivalently, per unit frequency). It is a radiometric rather than a photometric measure." ([Wikipedia](https://en.wikipedia.org/wiki/Spectral_flux_density))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -97,11 +89,16 @@ source: local study diagram generated from $S_\nu=\int I_\nu P\,d\Omega$.
 - [[Interferometry equation sheet]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Spectral flux density**. "In spectroscopy, spectral flux density is the quantity that describes the rate at which energy is transferred by electromagnetic radiation through a real or virtual surface, per unit surface area and per unit wavelength (or, equivalently, per unit frequency). It is a radiometric rather than a photometric measure." ([Wikipedia](https://en.wikipedia.org/wiki/Spectral_flux_density))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Figure bank - interferometry]]
 - [[Radio astronomy basics]]
 - [[Astronomical_Interferometry_MOC]]
-
 

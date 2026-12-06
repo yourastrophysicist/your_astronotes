@@ -17,8 +17,7 @@ a small but historically important interferometer at Cambridge's Mullard Radio A
 
 ## the historical importance
 
-![Cambridge Optical Aperture Synthesis Telescope (COAST): historical pioneer of optical aperture synthesis image reconstruction.](../../assets/images/COAST_Cambridge_Optical_Aperture_Synthesis_Telescope.jpg)
-
+![COAST_Cambridge_Optical_Aperture_Synthesis_Telescope.jpg](../../assets/images/COAST_Cambridge_Optical_Aperture_Synthesis_Telescope.jpg)
 
 before COAST, optical interferometers had measured visibility curves (showing source diameters) but had not produced *images*. radio interferometers had been making images for decades using closure phases.
 

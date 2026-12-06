@@ -4,7 +4,7 @@ title: "Fundamentals_Astrophysics_Cosmology_MOC"
 ---
 # Fundamentals of Astrophysics and Cosmology - Map of Content
 
-A.Y. 2025/2026, **Prof. Nicola Bartolo** (cosmology block) and **Prof. Giulia Rodighiero** (astrophysics / observations block), with tutor Dr. Ripalta Amoruso. University of Padova.
+A.Y. 2025/2026 - **Prof. Nicola Bartolo** (cosmology block) and **Prof. Giulia Rodighiero** (astrophysics / observations block), with tutor Dr. Ripalta Amoruso. University of Padova.
 
 This is the first-semester foundation course. It sits underneath everything else: it teaches the *language* in which the rest of my degree is written. spherical astronomy gives me the coordinates to point at the sky. radiative mechanisms give me the photons. stellar evolution and the Milky Way give me the actors. external galaxies and the distance scale give me the stage. and then cosmology comes in and asks the dangerous question, *what is the stage made of, and why is it expanding?*
 
@@ -15,18 +15,17 @@ Every later course (Observational Cosmology, High Energy Instrumentation, GR) is
 
 ---
 
+
 ## Derivations, step by step
 
 The 25 derivations of the course, from the Robertson-Walker metric to the Press-Schechter mass function, are written out one per file in [[Fundamentals Derivations]]. Each one lists its symbols and assumptions, names the operation in every step, and ends with checks and a short board summary.
-
----
 
 ## Reference texts and course materials
 
 - **Karttunen, Oja, Poutanen, Donner**, *Fundamental Astronomy* - the spherical astronomy, radiative processes, and stellar evolution backbone (Chapters 2, 4, 5, 9, 11, 12, 15).
 - **Bennett, Donahue, Schneider, Voit**, *The Cosmic Perspective* - accessible companion for celestial mechanics, Milky Way, distance scale, and external galaxies (Chapters 2, S1, 19, 20).
 - **Schneider**, *Extragalactic Astronomy and Cosmology*, 2nd ed. - galaxies, distance scale, and cosmology rigorous treatment (Chapters 2 and 3).
-- **Tissino, Mentasti, Vanzan**, *Astrophysics and Cosmology Notes* (Padova, 154 pp.) - the authoritative student transcription notes directly following Prof. Nicola Bartolo's cosmology lectures (`Fundamentals_astrophysics_cosmology copy.pdf`).
+- **Tissino, Mentasti, Vanzan**, *Astrophysics and Cosmology Notes* (Padova, 154 pp.) - the student transcription notes directly following Prof. Nicola Bartolo's cosmology lectures (`Fundamentals_astrophysics_cosmology copy.pdf`).
 - **Baumann**, *Cosmology* (Part III Cambridge lecture notes, 189 pp., see [[Baumann_reference]]) - modern, clean derivations, the back-up text kept open while reading the slides (`baumann.pdf`).
 - **Coles & Lucchin**, *Cosmology: The Origin and Evolution of Cosmic Structure* (Wiley 2002) - the European standard for structure formation.
 - **Kolb & Turner**, *The Early Universe* (Addison-Wesley 1990) - the standard reference for thermal history, freeze-out, and BBN.
@@ -37,6 +36,7 @@ The 25 derivations of the course, from the Robertson-Walker metric to the Press-
 ## Block 0 - Course frame
 
 - [[Fundamentals_course_intro]] - what this course is, who teaches it, complete syllabus breakdown, e-learning materials, and how the program connects to the later MOCs (contains `sphereastro-01` to `05`, `sphereastro2-01`, `intro-01`, `05`).
+- [[Spectroscopy_course_intro]] - course frame of a branch that builds on Block 2 and links back here (see [[Astronomical_Spectroscopy_MOC]]).
 
 ---
 
@@ -51,14 +51,16 @@ Before any astrophysics, just *how do we point at the sky*. this block is geomet
 - [[Horizontal alt-azimuth system]] - zenith, nadir, vertical circles, azimuth $A \in [0^\circ, 360^\circ]$, altitude / height $a \in [-90^\circ, +90^\circ]$, zenith distance $z = 90^\circ - a$, time- and location-dependent (`sphereastro-20` to `23`).
 - [[Equatorial system]] - celestial equator and pole, vernal equinox $\gamma$, right ascension $\alpha$, declination $\delta$, hour angle $h$, sidereal time $\Theta = h + \alpha$, independent of observer location, catalogable standard epochs (J2000.0) (`sphereastro-24` to `29`).
 - [[Sidereal vs solar time]] - sidereal day ($23^{\rm h}56^{\rm m}04^{\rm s}$) vs solar day ($24^{\rm h}00^{\rm m}00^{\rm s}$), Earth's orbital revolution causes sidereal time to gain $\sim 3^{\rm m}56^{\rm s}$ per day (`sphereastro-28`).
-- [[Alt-azimuth ↔ equatorial transformations]] - direct and inverse conversion formulas: $\sin h \cos\delta = \sin A \cos a$, $\cos h \cos\delta = \cos A \cos a \sin\phi + \sin a \cos\phi$, $\sin\delta = -\cos A \cos a \cos\phi + \sin a \sin\phi$ (`sphereastro-30` to `32`).
-- [[Culmination and rise-set\|Culmination and rise/set]] - upper culmination $a_{\text{max}}$, lower culmination $a_{\text{min}}$, rise/set condition $\cos h_{s,t} = -\tan\delta\tan\phi$, circumpolar condition $\delta + \phi > 90^\circ$, never visible condition $\delta < \phi - 90^\circ$.
+- [[Alt-azimuth ↔ equatorial transformations]] - direct and inverse conversion formulas: $\sin h \cos\delta = \sin A \cos a$, $\cos h \cos\delta = \cos A \cos a \sin\phi + \sin a \cos\phi$, $\sin\delta = -\cos A \cos a \cos\phi + \sin a \sin\phi$ (`sphereastro-30` to `32`). ASCII-named copy: [[Alt-azimuth equatorial transformations]].
+- [[Culmination and rise-set|Culmination and rise/set]] - upper culmination $a_{\text{max}}$, lower culmination $a_{\text{min}}$, rise/set condition $\cos h_{s,t} = -\tan\delta\tan\phi$, circumpolar condition $\delta + \phi > 90^\circ$, never visible condition $\delta < \phi - 90^\circ$.
+- [[Spherical_astronomy_complete]] - the whole of Part 1 as one continuous walk-through: celestial sphere, spherical triangles, coordinate rotation, Earth, horizontal and equatorial systems, sidereal time, alt-azimuth ↔ equatorial transformations, culmination, rise and set, with worked examples (Helsinki to La Palma, Padova) (`sphereastro-06` to `32`).
 
 ### Part 2 - Ecliptic, Galactic frames, and astrometric corrections (Slides `sphereastro2-01` to `27`)
 - [[Ecliptic system]] - Earth's orbital plane, obliquity $\varepsilon \approx 23^\circ 27'$, ecliptic longitude $\lambda$, ecliptic latitude $\beta$, equinoxes, solstices, annual solar motion, zodiacal light (`sphereastro2-02` to `04`).
 - [[Galactic coordinate system]] - symmetry plane of the Milky Way, Galactic longitude $l \in [0^\circ, 360^\circ)$, latitude $b \in [-90^\circ, +90^\circ]$, Galactic Center at $(0^\circ, 0^\circ)$ in Sagittarius (Sgr A*), North Galactic Pole in Coma Berenices, Zone of Avoidance ($\lvert b\rvert < 10^\circ$) vs extragalactic windows ($\lvert b\rvert > 30^\circ$) (`sphereastro2-05` to `07`).
 - [[Precession and nutation]] - luni-solar gravitational torque on Earth's equatorial bulge, 25,770-year precession cone around NEP, drift of the North Celestial Pole (Polaris $\to$ Vega), catalog epochs (B1950 $\to$ J2000.0), 18.6-year lunar nodal nutation ellipse ($9.2'' \times 17.2''$) (`sphereastro2-08` to `13`).
 - [[Atmospheric refraction]] - Snell's law in spherical atmosphere, apparent altitude higher than geometric altitude: $R = z_{\text{true}} - z_{\text{app}} \approx 1'\tan z_{\text{app}}$, horizon refraction $R(90^\circ) \approx 35'$ (setting Sun is already geometrically below horizon!), vertical flattening of Sun/Moon, chromatic atmospheric dispersion (`sphereastro2-14` to `17`).
+- [[Earth atmosphere for observations]] - companion from the Observational Astrophysics course (Lecture 2): the atmosphere as a stack of layers, transparency windows, extinction and the Bouguer line, scintillation, seeing and its two regimes, adaptive optics, sky brightness, refraction and dispersion.
 - [[Aberration of light]] - James Bradley 1728, finite speed of light $c$ + Earth's orbital velocity $v \approx 30$ km/s, aberration constant $\kappa = v/c \approx 20.5''$, annual aberration ellipse, fundamental distinctions between aberration and parallax (`sphereastro2-18` to `20`).
 - [[Annual stellar parallax]] - 2 AU orbital baseline, definition of the parsec $d(\text{pc}) = 1/p(\text{arcsec})$, Bessel 1838 ($61$ Cygni), Proxima Centauri ($0.77''$), parallactic ellipse, ESA Hipparcos and Gaia astrometry (`sphereastro2-21` to `24`).
 - [[Proper motion and stellar kinematics]] - space velocity vector $\vec{v} = \vec{v}_r + \vec{v}_t$, radial velocity from Doppler shift $v_r = c(\Delta\lambda/\lambda_0)$, proper motion $\mu$, tangential velocity $v_t = 4.74 \, d(\text{pc}) \, \mu(''/\text{yr})$, Barnard's star ($10.36''$/yr), kinematics of Population I vs II stars (`sphereastro2-25` to `27`).
@@ -116,7 +118,7 @@ Taxonomy of external galaxies, physical correlations across morphology, multi-wa
 - [[Galaxies in the local universe]] - Hubble eXtreme Deep Field (XDF), galaxy diversity, primary local families: Spirals, Barred Spirals (bars as gas funnels), Ellipticals, Lenticulars (S0/SB0), Irregulars (`galaxies-01` to `11`).
 - [[Hubble morphological sequence]] - Hubble Tuning Fork diagram, Elliptical sequence E0-E7 ($n = 10(1-b/a)$), normal (S) and barred (SB) spiral branches, Sa-Sc progression (decreasing bulge-to-disk ratio $B/T$, unwinding of arms, increasing resolution into HII knots), S0 junction, early-type vs late-type historical terminology vs modern hierarchical merger reality (`galaxies-12` to `16`).
 - [[Galaxy morphology vs physical properties]] - bimodal galaxy color distribution: Red Sequence (passive, early-type, old stars, gas-poor) vs Blue Cloud (active, late-type, star-forming, gas-rich), Green Valley quenching, kinematic support: pressure-supported ellipticals ($V/\sigma < 1$, velocity anisotropy, Faber-Jackson $L \propto \sigma^4$, Fundamental Plane) vs rotation-supported spiral disks ($V_{\text{rot}}/\sigma \gg 1$, Tully-Fisher $L \propto V_{\text{max}}^4$) (`galaxies-17` to `25`).
-- [[Galaxies across wavelengths]] - full multi-wavelength tour of the Whirlpool Galaxy (M51): X-rays (Chandra: $10^7$ K gas, X-ray binaries), UV (GALEX: massive young O/B stars, recent SFR), Optical (intermediate stars, dust lanes), $H\alpha$ $656.3$ nm (HII regions, instantaneous SFR), Near-IR (low-mass K/M giants, master tracer of stellar mass $M_*$), Mid/Far-IR (Spitzer/Herschel: thermal dust re-emission, obscured SFR), Radio continuum (VLA: supernova synchrotron and free-free), 21 cm HI (neutral gas reservoir, extended tidal bridges to NGC 5195), panchromatic integrated galaxy SED (`galaxies-26` to `46`).
+- [[Galaxies across wavelengths]] - multi-wavelength tour of the Whirlpool Galaxy (M51): X-rays (Chandra: $10^7$ K gas, X-ray binaries), UV (GALEX: massive young O/B stars, recent SFR), Optical (intermediate stars, dust lanes), $H\alpha$ $656.3$ nm (HII regions, instantaneous SFR), Near-IR (low-mass K/M giants, master tracer of stellar mass $M_*$), Mid/Far-IR (Spitzer/Herschel: thermal dust re-emission, obscured SFR), Radio continuum (VLA: supernova synchrotron and free-free), 21 cm HI (neutral gas reservoir, extended tidal bridges to NGC 5195), panchromatic integrated galaxy SED (`galaxies-26` to `46`).
 - [[Spectral energy distributions]] - Stellar Population Synthesis (SPS), light of galaxies as integrated sum of stars (Tinsley 1978), Initial Mass Function (IMF: Salpeter, Kroupa, Chabrier), Simple Stellar Population (SSP) evolutionary synthesis, isochrones, composite stellar populations via Star Formation History $\text{SFR}(t)$ convolution, dust attenuation (Calzetti law), multi-band photometric SED fitting (determining $M_*$, SFR, age, $A_V$, $Z$), Ultra-Luminous Infrared Galaxies (ULIRGs, $L_{\text{IR}} > 10^{12} L_\odot$), galaxy emission-line diagnostics and the BPT diagram (`galaxies-47` to `64`).
 - [[Galaxy clusters and overview of evolution]] - virial mass, cluster scaling, intracluster medium (ICM), environmental effects (ram pressure stripping, tidal harassment).
 
@@ -130,6 +132,7 @@ Constructing the Cosmic Distance Ladder, standard candles, and the discovery of 
 - [[Cepheids and supernovae]] - pulsating supergiant standard candles, Henrietta Leavitt's Period-Luminosity relation $M_V \approx -2.8\log P - 4.1$, thermodynamic $\kappa$-mechanism in the $He^{++}$ partial ionization zone, acoustic pulsation timescale $P \propto 1/\sqrt{G\bar\rho} \propto R^{3/2}/M^{1/2}$, Edwin Hubble's 1923 discovery of Cepheid V1 in M31 proving the island universe hypothesis, HST Key Project measuring $H_0$ to $10\%$ (`distancescale-08` to `14`).
 - [[Type Ia supernovae as standard candles]] - thermonuclear detonation of accreting carbon-oxygen white dwarfs approaching the Chandrasekhar limit ($1.44 M_\odot$), uniform peak absolute magnitude $M_B \approx -19.3$ mag ($L \approx 4 \times 10^9 L_\odot$), the Phillips luminosity-width relation $\Delta m_{15}(B)$ standardizing SNe Ia to $\sigma_M \approx 0.12$ mag, 1998 discovery of cosmic acceleration and Dark Energy ($\Lambda$) by Perlmutter, Schmidt, and Riess (2011 Nobel Prize) (`distancescale-15` to `18`).
 - [[Hubble's law and cosmological redshift]] - Edwin Hubble 1929 empirical relation $v = H_0 d$, modern $H_0$ determinations and the Hubble tension ($67.4$ km/s/Mpc Planck vs $73.0$ km/s/Mpc SH0ES), physical interpretation as metric expansion of space $\vec{r}(t) = a(t)\vec{x} \implies v = \dot{a}/a \, r = H(t) r$, Hubble time $t_H = 1/H_0 \sim 14$ Gyr as evidence for the Big Bang, cosmological redshift as photon wavelength stretching $1+z = \lambda_{\text{obs}}/\lambda_{\text{emit}} = 1/a(t_{\text{emit}})$, complete master summary table of the distance ladder (`distancescale-19` to `23`).
+- [[Distance ladder derivations]] - every rung derived with its geometry: the AU from the Earth-Venus radar distance plus Kepler's third law, annual parallax and the parsec, distance modulus with dust correction and standard candles, the Hubble flow $d \approx cz/H_0$ with its caveats at $z \gtrsim 0.1$, the $H_0$ tension (companion from the Observational Astrophysics course, Lecture 5).
 
 ---
 
@@ -138,7 +141,10 @@ Constructing the Cosmic Distance Ladder, standard candles, and the discovery of 
 The homogeneous, isotropic universe, cosmic inventory, and the geometry and dynamics of expanding spacetime (Slides `intro-01` to `41`, Tissino et al. Ch 1-2, Baumann Ch 1).
 
 - [[Cosmic_inventory_overview]] - the master cosmic inventory: photons, baryons, dark matter, neutrinos, dark energy, critical density $\rho_c = 3H_0^2/8\pi G$, $\Omega_m \approx 0.315$, $\Omega_\Lambda \approx 0.685$, $\Omega_b h^2 = 0.0224$, $\Omega_{dm} h^2 = 0.120$, the 3 observational pillars of the Hot Big Bang model (`intro-01`, `05`, `22`, `40`).
+- [[ΛCDM current parameters]] - the six Planck 2018 base parameters ($\Omega_b h^2$, $\Omega_c h^2$, $100\,\theta_{\rm MC}$, $\tau$, $n_s$, $\ln(10^{10} A_s)$), derived values $H_0 = 67.36$ km s$^{-1}$ Mpc$^{-1}$, $\Omega_m = 0.3153$, $\Omega_\Lambda = 0.6847$, $\sigma_8 = 0.8111$, $r_d = 147.09$ Mpc, $t_0 = 13.787$ Gyr, and the Hubble tension with SH0ES ($73.04 \pm 1.04$). ASCII-named copy: [[LambdaCDM current parameters]].
 - [[Cosmic_inventory_photons]] - CMB blackbody at $T_0 = 2.7255$ K, photon number density $n_\gamma = \frac{2\zeta(3)}{\pi^2} T^3 \simeq 411$ cm$^{-3}$, radiation density parameter $\Omega_{0\gamma} = 2.47 \times 10^{-5} h^{-2}$, COBE/FIRAS perfect blackbody, spectral distortions ($y$ and $\mu$ distortions).
+- [[Cosmic_inventory_photons_derivation]] - every step behind the photon inventory: Bose-Einstein gas with two polarisations and $\mu = 0$, phase-space integrals for $n_\gamma$ and $\rho_\gamma$, Stefan-Boltzmann sanity check, restoring units at $T_0$, $\Omega_{0\gamma}$, the baryon-to-photon ratio, scaling with redshift and matter-radiation equality.
+- [[CMB Spectral Distortions - What They Are and Where They Come From]] - why the CMB is a blackbody and how it can fail to be one: number-changing freeze-out at $z_{\rm therm} \approx 2 \times 10^6$ and Compton freeze-out at $z_K \approx 5 \times 10^4$, the $\mu$-distortion ($\mu/T \approx 1.4\,\Delta\rho/\rho$), the $y$-distortion from the Kompaneets equation ($y \approx \Delta\rho/4\rho$), FIRAS bounds and the $\Lambda$CDM floor $\mu/T \sim 2 \times 10^{-8}$.
 - [[Cosmic_inventory_baryons]] - four independent ways to weigh baryons (stars/gas in galaxies, Ly$\alpha$ forest, BBN D/H abundance, CMB acoustic peaks), the missing baryon problem resolved in the warm-hot intergalactic medium (WHIM), $\Omega_b h^2 = 0.0224 \pm 0.0001$, baryon-to-photon ratio $\eta \approx 6 \times 10^{-10}$ (`intro-14`, `15`, `39`).
 - [[Cosmic_inventory_dark_matter]] - evidence for non-baryonic cold dark matter: flat galaxy rotation curves, cluster velocity dispersions (Zwicky 1933), gravitational lensing, the Bullet Cluster (separation of collisionless dark matter from X-ray gas), baryon acoustic oscillations (BAO), CMB temperature power spectrum ($\Omega_{dm} h^2 = 0.120$).
 - [[Cosmic_inventory_neutrinos]] - cosmic neutrino background (C$\nu$B), relativistic decoupling at $T \sim 1$ MeV, neutrino temperature $T_\nu = (4/11)^{1/3} T_\gamma \approx 1.95$ K, effective number of relativistic species $N_{\text{eff}} = 3.046$, cosmological bound on neutrino mass sum $\sum m_\nu < 0.12$ eV.
@@ -149,12 +155,15 @@ The homogeneous, isotropic universe, cosmic inventory, and the geometry and dyna
 - [[Curvature parameter k]] - spatial geometry: $k = 0$ (flat Euclidean $\mathbb{R}^3$), $k = +1$ (closed 3-sphere $S^3$), $k = -1$ (open hyperbolic 3-space $H^3$).
 - [[Hubble constant and deceleration parameter]] - current expansion rate $H_0$, deceleration parameter $q_0 \equiv -\frac{\ddot{a} a}{\dot{a}^2} = \frac{1}{2}\Omega_m - \Omega_\Lambda$, negative $q_0$ confirms accelerating expansion.
 - [[Cosmological distances]] - comoving distance $\chi(z) = \int_0^z \frac{c \, dz'}{H(z')}$, proper distance, angular diameter distance $d_A = \frac{S_k(\chi)}{1+z}$, luminosity distance $d_L = (1+z) S_k(\chi) = (1+z)^2 d_A$ (Etherington reciprocity relation).
+- [[Cosmology calculator - how to use H0 Omega_m Omega_Lambda to get dL dA t_lookback|Cosmology calculator recipes]] - from $(H_0, \Omega_m, \Omega_\Lambda)$ to numbers: $E(z)$, Hubble distance $D_H = c/H_0$, and the six recipes $d_C$, $d_M$, $d_A$, $d_L$, lookback time $t_{\rm lb}$, differential comoving volume $dV_C$.
+- [[Time-redshift relation]] - $dt = -\frac{dz}{H_0 (1+z) E(z)}$ from $a = (1+z)^{-1}$, lookback time, age of the universe: $t_0 = \frac{2}{3H_0}$ in Einstein-de Sitter, $t_0 = \frac{2}{3 H_0 \sqrt{\Omega_\Lambda}}\,\text{arcsinh}\sqrt{\Omega_\Lambda/\Omega_m} \approx 13.8$ Gyr in flat $\Lambda$CDM.
 - [[Newtonian Friedmann derivation]] - expanding spherical mass shell argument, total energy conservation, kinetic energy vs gravitational potential energy, deriving $\dot{a}^2 = \frac{8\pi G\rho_0}{3} a^{-1} - k c^2$.
-- [[Friedmann equations with Lambda\|Friedmann equations with Λ]] - full relativistic Einstein field equations with cosmological constant $G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$ applied to perfect fluid $T^\mu_\nu = \text{diag}(\rho c^2, -P, -P, -P)$:
+- [[Friedmann equations with Lambda|Friedmann equations with Λ]] - full relativistic Einstein field equations with cosmological constant $G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$ applied to perfect fluid $T^\mu_\nu = \text{diag}(\rho c^2, -P, -P, -P)$:
   $$\boxed{\, H^2 = \left(\frac{\dot{a}}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{k c^2}{a^2} + \frac{\Lambda c^2}{3} \,}$$
   $$\boxed{\, \frac{\ddot{a}}{a} = -\frac{4\pi G}{3}\left(\rho + \frac{3P}{c^2}\right) + \frac{\Lambda c^2}{3} \,}$$
 - [[Friedmann models]] - fluid continuity equation $\dot\rho + 3H(\rho + P/c^2) = 0$, scaling laws: radiation $\rho_r \propto a^{-4}$, matter $\rho_m \propto a^{-3}$, vacuum energy $\rho_\Lambda = \text{const}$, analytic solutions (Einstein-de Sitter, radiation-dominated, de Sitter exponential expansion).
 - [[Density parameters and flatness]] - $\Omega_m(t)$, $\Omega_r(t)$, $\Omega_\Lambda(t)$, $\Omega_k \equiv -\frac{kc^2}{a^2 H^2}$, condition $\Omega_m + \Omega_r + \Omega_\Lambda + \Omega_k = 1$, Planck observational measurement $\Omega_k = 0.001 \pm 0.002$ establishing spatial flatness ($k=0$).
+- [[Hubble law derivation low-z]] - $\dot d_{\rm phys} = \dot a\, r = H d_{\rm phys} \implies v = H_0 d$ for comoving observers, $z \simeq v/c$ from expanding $a(t_e)$ to first order, why the linear form only holds for $z \ll 1$, measuring $H_0$ at low $z$ (`intro-30`, `32`).
 - [[Hubble law exact form]] - exact luminosity distance relation $d_L(z) = \frac{c}{H_0}\left[z + \frac{1}{2}(1 - q_0)z^2 + \mathcal{O}(z^3)\right]$, breakdown of linear Hubble law at $z > 0.1$.
 
 ---
@@ -176,7 +185,7 @@ Thermodynamics of expanding plasma, decoupling, Big Bang Nucleosynthesis, and re
 - [[Decoupling and freeze-out]] - interaction rate $\Gamma = n\langle\sigma v\rangle$ versus Hubble expansion rate $H(t)$, while $\Gamma \gg H$, species remains in local thermal equilibrium, when $\Gamma \lesssim H$, reactions freeze out and species decouples.
 - [[BBN_overview]] - Big Bang Nucleosynthesis master synthesis: $T \sim 1 \to 0.08$ MeV, forging $^4$He ($Y_p \approx 0.245$), Deuterium ($D/H \sim 2.5 \times 10^{-5}$), $^3$He, and $^7$Li, absence of stable $A=5$ and $A=8$ nuclei prevents synthesis of heavier elements (`bbn-01` to `50`).
 - [[BBN_NSE_initial_conditions]] - nuclear statistical equilibrium (NSE), chemical potential balance $\mu_A = Z\mu_p + (A-Z)\mu_n$, master abundance equation $n_A = g_A A^{3/2} 2^{-A} n_p^Z n_n^{A-Z} (2\pi/m_N T)^{3(A-1)/2} e^{B_A/T}$, mass fractions $X_A$ (`bbn-06` to `11`).
-- [[BBN_baryon_to_photon_ratio]] - $\eta = n_b/n_\gamma = 2.68 \times 10^{-8} (\Omega_b h^2)$, why the colossal photon entropy ($n_\gamma / n_b \sim 10^9$) delays nuclear synthesis down to $T \sim 0.08$ MeV despite nuclear binding energies being several MeV (`bbn-12` to `15`).
+- [[BBN_baryon_to_photon_ratio]] - $\eta = n_b/n_\gamma = 2.68 \times 10^{-8} (\Omega_b h^2)$, why the huge photon entropy ($n_\gamma / n_b \sim 10^9$) delays nuclear synthesis down to $T \sim 0.08$ MeV despite nuclear binding energies being several MeV (`bbn-12` to `15`).
 - [[BBN_neutron_proton_ratio]] - weak interaction equilibrium $p + e^- \rightleftharpoons n + \nu_e$ and $n + e^+ \rightleftharpoons p + \bar\nu_e$, mass difference $Q = (m_n - m_p)c^2 = 1.293$ MeV, equilibrium ratio $(n/p)_{\text{eq}} = e^{-Q/k_B T}$, weak freeze-out at $T_{\text{freeze}} \approx 0.8$ MeV where $\Gamma_w \approx H$, yielding $(n/p)_{\text{freeze}} \approx e^{-1.293/0.8} \approx 1/6$, free neutron beta decay ($n \to p + e^- + \bar\nu_e$, $\tau_n \approx 879.4$ s) during the wait until $T \approx 0.08$ MeV shifts ratio to $(n/p) \to 1/7$ (`bbn-16` to `22`).
 - [[BBN_three_steps]] - the 3 chronological phases: Step 1 ($T \sim 10$ MeV, full NSE, light element mass fractions negligible), Step 2 ($T \sim 1$ MeV, $n/p$ freeze-out, $e^+ e^-$ annihilation), Step 3 ($T \sim 0.3 \to 0.08$ MeV, Deuterium bottleneck overcome, avalanche synthesis of $^4$He: $Y_p \approx \frac{2(n/p)}{1 + n/p} \approx \frac{2(1/7)}{1 + 1/7} = \frac{2}{8} = 0.25$) (`bbn-23` to `31`).
 - [[BBN_predictions]] - primordial abundance curves as functions of $\eta$ and $\Omega_b h^2$, sensitivity to number of neutrino families $N_\nu$ and neutron lifetime $\tau_n$ (`bbn-32` to `37`).
@@ -186,7 +195,7 @@ Thermodynamics of expanding plasma, decoupling, Big Bang Nucleosynthesis, and re
 - [[Photon decoupling and CMB]] - Thomson scattering optical depth $\tau(t) = \int \sigma_T n_e c \, dt$, scattering rate drops below expansion rate $\Gamma_T \approx H$ at $z_{\text{dec}} \approx 1100$, last scattering surface (LSS), photons free-stream across expanding universe, cooled by redshift to $T_0 = T_{\text{dec}} / (1 + z) = 3000\text{ K} / 1100 = 2.725$ K today.
 - [[Boltzmann equation in cosmology]] - classical and relativistic Boltzmann equation $L[f] = C[f]$, Liouville operator in FRW spacetime, collision terms, applications to particle freeze-out, relic abundance calculations, and recombination.
 - [[Hot vs cold dark matter]] - relativistic at freeze-out (Hot Dark Matter, HDM: neutrinos, free-streaming damping wiping out small-scale structures, top-down scenario ruled out by observations) vs non-relativistic at freeze-out (Cold Dark Matter, CDM: WIMPs, axions, hierarchical bottom-up structure formation).
-- [[Dark matter relics - WIMP miracle\|Dark matter relics - WIMP miracle]] - thermal freeze-out calculation for weakly interacting massive particles, relic density $\Omega_\chi h^2 \approx \frac{3 \times 10^{-27} \text{ cm}^3\text{ s}^{-1}}{\langle\sigma v\rangle}$, typical electroweak cross section naturally yields $\Omega_{\text{dm}} h^2 \sim 0.12$.
+- [[Dark matter relics - WIMP miracle]] - thermal freeze-out calculation for weakly interacting massive particles, relic density $\Omega_\chi h^2 \approx \frac{3 \times 10^{-27} \text{ cm}^3\text{ s}^{-1}}{\langle\sigma v\rangle}$, typical electroweak cross section naturally yields $\Omega_{\text{dm}} h^2 \sim 0.12$.
 
 ---
 
@@ -202,14 +211,58 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 
 ---
 
+## Derivation deck for the retake
+
+- [[00 index]] - the spine in board order, the units used, and the chains of dependence between files.
+
+### Geometry and kinematics (Block 7)
+2. [[Cosmological redshift derivation]] - $1 + z = \lambda_o/\lambda_e = a(t_o)/a(t_e)$ from a null geodesic with two crests. Zettel: [[Hubble's law and cosmological redshift]].
+3. [[Hubble law derivation]] - the three statements called Hubble's law kept apart: exact $v_p = H d_p$, the low-redshift law $cz \approx H_0 d$, and $d_L$ to second order. Zettels: [[Hubble law derivation low-z]], [[Hubble law exact form]].
+
+### Dynamics (Block 7)
+5. [[Friedmann equation Newtonian shell]] - $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$ from energy conservation of a shell. This is the September exam question, with the three rigor points marked. Zettel: [[Newtonian Friedmann derivation]].
+6. [[Friedmann equation General Relativity FLRW]] - both Friedmann equations and continuity from the Einstein equations. Zettel: [[Friedmann equations with Lambda|Friedmann equations with Λ]].
+7. [[Continuity equation cosmology]] - $\dot\rho + 3H(\rho + p/c^2) = 0$ and $\rho \propto a^{-3(1+w)}$. Zettel: [[Friedmann models]].
+8. [[Acceleration equation]] - $\ddot a/a = -\frac{4\pi G}{3}(\rho + 3p/c^2) + \frac{\Lambda c^2}{3}$, pressure gravitates. Zettel: [[Friedmann equations with Lambda|Friedmann equations with Λ]].
+9. [[Critical density and density parameters]] - $\rho_c = 3H^2/8\pi G$, the $\Omega_i$, the sum rule and $H(z)$. Zettel: [[Density parameters and flatness]].
+
+### Thermal equilibrium (Block 8)
+10. [[Equilibrium distributions]] - Bose-Einstein, Fermi-Dirac and the Maxwell-Boltzmann limit. Zettel: [[Thermal equilibrium in the early universe]].
+11. [[Relativistic number and energy density]] - $n$ and $\rho$ for $T \gg m$, the $3/4$ and $7/8$ fermion factors, $g_*$. Zettel: [[Number density and energy density at thermal equilibrium]].
+12. [[Entropy conservation cosmology]] - $s = (\rho + P)/T$, $s a^3 =$ const, $T \propto g_{*s}^{-1/3}/a$. Zettel: [[Conservation of entropy in a comoving volume]].
+13. [[Temperature time relation]] - $H = 1.66\sqrt{g_*}\,T^2/M_{\rm Pl}$ and $t \approx 2.42\,g_*^{-1/2}\,(1\,\text{MeV}/T)^2$ s. Zettel: [[Temperature-time relation]].
+
+### Decoupling and the early universe (Block 8)
+14. [[Decoupling Gamma vs H]] - the criterion $\Gamma \gtrsim H$, neutrino decoupling at $T_d \sim 1$ MeV, photon decoupling. Zettel: [[Decoupling and freeze-out]].
+15. [[Neutrino temperature ratio]] - $T_\nu/T_\gamma = (4/11)^{1/3}$, so $T_{\nu,0} = 1.945$ K. Zettel: [[Cosmic_inventory_neutrinos]].
+16. [[Saha equation derivation]] - $X_e^2/(1 - X_e)$ and recombination at $T_{\rm rec} \approx 0.32$ eV. Zettel: [[Saha equation and recombination]].
+17. [[BBN helium fraction]] - $n/p$ equilibrium, freeze-out, the decay window, $Y_p \approx 1/4$. Zettels: [[BBN_neutron_proton_ratio]], [[BBN_three_steps]].
+18. [[Baryon to photon ratio]] - $\eta = 2.73 \times 10^{-8}\,\Omega_b h^2 \approx 6.1 \times 10^{-10}$. Zettel: [[BBN_baryon_to_photon_ratio]].
+19. [[Slow roll inflation]] - $\rho_\phi$, $p_\phi$, the equation of motion, the slow-roll parameters and the number of e-folds. Zettels: [[Inflaton scalar field dynamics]], [[Old vs new vs chaotic inflation, slow-roll]].
+
+### Structure formation (Block 9)
+20. [[Linear perturbation master equation]] - $\ddot\delta_k + 2H\dot\delta_k + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho\right)\delta_k = 0$. Zettel: [[Linear evolution of perturbations in expanding universe]].
+21. [[Jeans length derivation]] - $\lambda_J = c_s\sqrt{\pi/G\bar\rho}$, the scale dividing collapse from oscillation. Zettel: [[Jeans analysis in expanding universe]].
+22. [[Growth factor matter era]] - $\delta \propto a$ in Einstein-de Sitter, with the decaying mode $a^{-3/2}$. Zettel: [[Growth factor D(z)]].
+23. [[Meszaros suppression]] - logarithmic growth in the radiation era, $\delta_m \propto 1 + \frac{3}{2}\,a/a_{\rm eq}$, the turnover of $P(k)$. Zettel: [[Matter power spectrum and BAO]].
+24. [[Spherical collapse delta_c]] - the cycloid solution, $\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686$, $\Delta_{\rm vir} = 18\pi^2$. Zettel: [[Spherical collapse]].
+25. [[Press Schechter mass function]] - the halo abundance from a Gaussian field, with the factor of 2. Zettel: [[Press-Schechter halo mass function]].
+
+### Around the deck
+- [[derivations blocks 7 8 9]] - the original combined file, kept for one-glance review.
+- [[practice_questions]] - practice questions for the oral.
+- [[Study plan freeform]] - the study plan I follow on Freeform.
+
+---
+
 ## Literature & Primary Sources
 
 Canonical and modern arXiv astro-ph.CO benchmark papers underlying the thermal-history and distance-ladder physics above.
 
-- [[Peebles_1968_Recombination_of_the_Primeval_Plasma\|Peebles (1968) - Recombination of the Primeval Plasma]] - non-equilibrium recombination, the Peebles $C$-factor and $2s$-$1s$ bottleneck
-- [[Fields_Molaro_Sarkar_2020_BBN_After_Planck\|Fields, Molaro & Sarkar (2020) - BBN After Planck]] - parameter-free BBN test, the persistent lithium problem
-- [[Planck_Collaboration_2020_Cosmological_Parameters\|Planck Collaboration (2020) - Planck 2018 VI: Cosmological Parameters]] - base $\Lambda$CDM parameters, model-dependent $H_0$
-- [[Riess_2022_SH0ES_Hubble_Constant\|Riess et al. (2022) - SH0ES $H_0$ Measurement]] - distance-ladder $H_0$, the $5\sigma$ Hubble tension
+- [[Peebles_1968_Recombination_of_the_Primeval_Plasma|Peebles (1968) - Recombination of the Primeval Plasma]] - non-equilibrium recombination, the Peebles $C$-factor and $2s$-$1s$ bottleneck
+- [[Fields_Molaro_Sarkar_2020_BBN_After_Planck|Fields, Molaro & Sarkar (2020) - BBN After Planck]] - parameter-free BBN test, the persistent lithium problem
+- [[Planck_Collaboration_2020_Cosmological_Parameters|Planck Collaboration (2020) - Planck 2018 VI: Cosmological Parameters]] - base $\Lambda$CDM parameters, model-dependent $H_0$
+- [[Riess_2022_SH0ES_Hubble_Constant|Riess et al. (2022) - SH0ES $H_0$ Measurement]] - distance-ladder $H_0$, the $5\sigma$ Hubble tension
 
 ---
 
@@ -219,14 +272,14 @@ all **433 lecture slide figures** from the 9 official course PDFs live in `07_Im
 
 | series prefix | slide deck | slide count | hosting zettel notes |
 |---|---|---|---|
-| `sphereastro-XX.png` | `1.1 Astronomia sferica parte_EN copy.pdf` | **32** (01 to 32) | [[Fundamentals_course_intro]], [[Celestial sphere and great circles]], [[Spherical trigonometry]], [[Earth coordinates]], [[Horizontal alt-azimuth system]], [[Equatorial system]], [[Sidereal vs solar time]], [[Alt-azimuth ↔ equatorial transformations]] |
+| `sphereastro-XX.png` | `1.1 Astronomia sferica parte_EN copy.pdf` | **32** (01 to 32) | [[Fundamentals_course_intro]], [[Celestial sphere and great circles]], [[Spherical trigonometry]], [[Earth coordinates]], [[Horizontal alt-azimuth system]], [[Equatorial system]], [[Sidereal vs solar time]], [[Alt-azimuth ↔ equatorial transformations]], [[Spherical_astronomy_complete]] |
 | `sphereastro2-XX.png` | `1.2 Astronomia sferica parte 2 _EN copy.pdf` | **27** (01 to 27) | [[Fundamentals_course_intro]], [[Ecliptic system]], [[Galactic coordinate system]], [[Precession and nutation]], [[Atmospheric refraction]], [[Aberration of light]], [[Annual stellar parallax]], [[Proper motion and stellar kinematics]] |
 | `radiative-XX.png` | `3. Radiative processes- magnitudes revamp.pdf` | **68** (01 to 68) | [[Electromagnetic radiation basics]], [[Radiation quantities and inverse square law]], [[Blackbody radiation and Stefan-Boltzmann]], [[Stellar spectra and spectral classification]], [[Magnitudes and photometric systems]], [[Interstellar absorption]] |
 | `stellar-XX.png` | `5. Stelle e evoluzione stellare_EN.pdf` | **87** (01 to 87) | [[Stellar scaling relations]], [[HR diagram]], [[Main sequence, giants, supergiants, white dwarfs]], [[Stellar structure equations]], [[Radiative transport]], [[Stellar nucleosynthesis]], [[Stellar evolution timescales]], [[Jeans theory and protostellar formation]], [[Pre-main sequence evolution and protostars]], [[Solar evolution and final stages]], [[Cluster ages from CMD turnoff]], [[Binary star evolution and mass transfer]], [[Supernovae and compact remnants]] |
 | `milkyway-XX.png` | `6. La nostra galassia e il mezzo interstellare copyEN.pdf` | **41** (01 to 41) | [[Milky Way structure]], [[Stellar populations I II III]], [[Interstellar medium components and gas cycle]], [[Spiral arm kinematics]], [[Dark matter on galactic scales]], [[Galactic Center]] |
 | `distancescale-XX.png` | `7. La scala delle distanze.pdf` | **23** (01 to 23) | [[Parallax and standard candles]], [[Cepheids and supernovae]], [[Type Ia supernovae as standard candles]], [[Hubble's law and cosmological redshift]] |
 | `galaxies-XX.png` | `8. Le altre galassie copyEN.pdf` | **64** (01 to 64) | [[Galaxies in the local universe]], [[Hubble morphological sequence]], [[Galaxy morphology vs physical properties]], [[Galaxies across wavelengths]], [[Spectral energy distributions]] |
-| `intro-XX.png` | `Introduction_fundamentals_2025_2026 copy.pdf` | **41** (01 to 41) | [[Fundamentals_course_intro]], [[Cosmological principle]], [[Cosmic_inventory_overview]], [[Cosmic_inventory_photons]], [[Cosmic_inventory_baryons]], [[Cosmic_inventory_dark_matter]], [[Cosmic_inventory_dark_energy]] |
+| `intro-XX.png` | `Introduction_fundamentals_2025_2026 copy.pdf` | **41** (01 to 41) | [[Fundamentals_course_intro]], [[Cosmological principle]], [[Cosmic_inventory_overview]], [[Cosmic_inventory_photons]], [[Cosmic_inventory_baryons]], [[Cosmic_inventory_dark_matter]], [[Cosmic_inventory_dark_energy]], [[Hubble law derivation low-z]] |
 | `bbn-XX.png` | `BBN.pdf` | **50** (01 to 50) | [[BBN_overview]], [[BBN_NSE_initial_conditions]], [[BBN_baryon_to_photon_ratio]], [[BBN_neutron_proton_ratio]], [[BBN_three_steps]], [[BBN_predictions]], [[BBN_observations]], [[BBN_concordance_with_CMB]] |
 | **TOTAL** | **9 Slide Decks** | **433** | **100% Fully Referenced and Embedded** |
 
@@ -254,7 +307,7 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[BBN_predictions]] | [Big Bang nucleosynthesis](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis) | [arXiv:1505.01076](https://arxiv.org/abs/1505.01076) |  |
 | [[BBN_three_steps]] | [Big Bang nucleosynthesis](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis) | [arXiv:1505.01076](https://arxiv.org/abs/1505.01076) |  |
 | [[Binary star evolution and mass transfer]] | [Binary star](https://en.wikipedia.org/wiki/Binary_star) |  | Commons |
-| [[Blackbody radiation and Stefan-Boltzmann]] | [Stefan–Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law) |  | Commons |
+| [[Blackbody radiation and Stefan-Boltzmann]] | [Stefan-Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law) |  | Commons |
 | [[Boltzmann equation in cosmology]] | [Boltzmann equation](https://en.wikipedia.org/wiki/Boltzmann_equation) |  | Commons |
 | [[Brief thermal history]] | [Chronology of the universe](https://en.wikipedia.org/wiki/Chronology_of_the_universe) |  |  |
 | [[Celestial sphere and great circles]] | [Celestial sphere](https://en.wikipedia.org/wiki/Celestial_sphere) |  | Commons |
@@ -285,7 +338,7 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[Electromagnetic radiation basics]] | [Electromagnetic radiation](https://en.wikipedia.org/wiki/Electromagnetic_radiation) |  | Commons |
 | [[Equatorial system]] | [Equatorial coordinate system](https://en.wikipedia.org/wiki/Equatorial_coordinate_system) |  | Commons |
 | [[Friedmann equations with Lambda]] | [Friedmann equations](https://en.wikipedia.org/wiki/Friedmann_equations) |  |  |
-| [[Friedmann models]] | [Friedmann–Lemaître–Robertson–Walker metric](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric) |  |  |
+| [[Friedmann models]] | [Friedmann-Lemaître-Robertson-Walker metric](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric) |  |  |
 | [[Galactic Center]] | [Galactic Center](https://en.wikipedia.org/wiki/Galactic_Center) | [arXiv:1602.07702](https://arxiv.org/abs/1602.07702) | Commons |
 | [[Galactic coordinate system]] | [Galactic coordinate system](https://en.wikipedia.org/wiki/Galactic_coordinate_system) |  | Commons |
 | [[Galaxies across wavelengths]] | [Observational astronomy](https://en.wikipedia.org/wiki/Observational_astronomy) |  | Commons |
@@ -295,7 +348,7 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[Growth factor D(z)]] | [Structure formation](https://en.wikipedia.org/wiki/Structure_formation) | [arXiv:0809.4944](https://arxiv.org/abs/0809.4944) |  |
 | [[Horizontal alt-azimuth system]] | [Horizontal coordinate system](https://en.wikipedia.org/wiki/Horizontal_coordinate_system) |  | Commons |
 | [[Hot vs cold dark matter]] | [Hot dark matter](https://en.wikipedia.org/wiki/Hot_dark_matter) | [arXiv:hep-ph/0404175](https://arxiv.org/abs/hep-ph/0404175) |  |
-| [[HR diagram]] | [Hertzsprung–Russell diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram) |  | Commons |
+| [[HR diagram]] | [Hertzsprung-Russell diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram) |  | Commons |
 | [[Hubble constant and deceleration parameter]] | [Deceleration parameter](https://en.wikipedia.org/wiki/Deceleration_parameter) |  |  |
 | [[Hubble law derivation low-z]] | [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law) | [arXiv:1004.1856](https://arxiv.org/abs/1004.1856) | Commons |
 | [[Hubble law exact form]] | [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law) | [arXiv:1004.1856](https://arxiv.org/abs/1004.1856) | Commons |
@@ -314,17 +367,17 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[Matter power spectrum and BAO]] | [Baryon acoustic oscillations](https://en.wikipedia.org/wiki/Baryon_acoustic_oscillations) | [arXiv:1201.2434](https://arxiv.org/abs/1201.2434) |  |
 | [[Milky Way structure]] | [Milky Way](https://en.wikipedia.org/wiki/Milky_Way) | [arXiv:1602.07702](https://arxiv.org/abs/1602.07702) | Commons |
 | [[Newtonian Friedmann derivation]] | [Friedmann equations](https://en.wikipedia.org/wiki/Friedmann_equations) |  |  |
-| [[Number density and energy density at thermal equilibrium]] | [Maxwell–Boltzmann statistics](https://en.wikipedia.org/wiki/Maxwell%E2%80%93Boltzmann_statistics) |  | Commons |
+| [[Number density and energy density at thermal equilibrium]] | [Maxwell-Boltzmann statistics](https://en.wikipedia.org/wiki/Maxwell%E2%80%93Boltzmann_statistics) |  | Commons |
 | [[Old vs new vs chaotic inflation, slow-roll]] | [Eternal inflation](https://en.wikipedia.org/wiki/Eternal_inflation) |  |  |
 | [[Parallax and standard candles]] | [Cosmic distance ladder](https://en.wikipedia.org/wiki/Cosmic_distance_ladder) | [arXiv:1004.1856](https://arxiv.org/abs/1004.1856) | Commons |
 | [[Photon decoupling and CMB]] | [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background) | [arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414) | Commons |
 | [[Pre-main sequence evolution and protostars]] | [Pre-main-sequence star](https://en.wikipedia.org/wiki/Pre-main-sequence_star) |  | Commons |
 | [[Precession and nutation]] | [Axial precession](https://en.wikipedia.org/wiki/Axial_precession) |  | Commons |
-| [[Press-Schechter halo mass function]] | [Press–Schechter formalism](https://en.wikipedia.org/wiki/Press%E2%80%93Schechter_formalism) | [arXiv:astro-ph/0611454](https://arxiv.org/abs/astro-ph/0611454) |  |
+| [[Press-Schechter halo mass function]] | [Press-Schechter formalism](https://en.wikipedia.org/wiki/Press%E2%80%93Schechter_formalism) | [arXiv:astro-ph/0611454](https://arxiv.org/abs/astro-ph/0611454) |  |
 | [[Proper motion and stellar kinematics]] | [Proper motion](https://en.wikipedia.org/wiki/Proper_motion) |  | Commons |
 | [[Radiation quantities and inverse square law]] | [Inverse-square law](https://en.wikipedia.org/wiki/Inverse-square_law) |  | Commons |
 | [[Radiative transport]] | [Radiative transfer](https://en.wikipedia.org/wiki/Radiative_transfer) |  |  |
-| [[Robertson-Walker metric]] | [Friedmann–Lemaître–Robertson–Walker metric](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric) |  |  |
+| [[Robertson-Walker metric]] | [Friedmann-Lemaître-Robertson-Walker metric](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric) |  |  |
 | [[Saha equation and recombination]] | [Saha ionization equation](https://en.wikipedia.org/wiki/Saha_ionization_equation) |  |  |
 | [[Sidereal vs solar time]] | [Sidereal time](https://en.wikipedia.org/wiki/Sidereal_time) |  | Commons |
 | [[Solar evolution and final stages]] | [Sun](https://en.wikipedia.org/wiki/Sun) |  | Commons |
@@ -337,7 +390,7 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[Stellar evolution timescales]] | [Stellar evolution](https://en.wikipedia.org/wiki/Stellar_evolution) |  | Commons |
 | [[Stellar nucleosynthesis]] | [Stellar nucleosynthesis](https://en.wikipedia.org/wiki/Stellar_nucleosynthesis) |  | Commons |
 | [[Stellar populations I II III]] | [Stellar population](https://en.wikipedia.org/wiki/Stellar_population) | [arXiv:1301.7095](https://arxiv.org/abs/1301.7095) | Commons |
-| [[Stellar scaling relations]] | [Mass–luminosity relation](https://en.wikipedia.org/wiki/Mass%E2%80%93luminosity_relation) |  |  |
+| [[Stellar scaling relations]] | [Mass-luminosity relation](https://en.wikipedia.org/wiki/Mass%E2%80%93luminosity_relation) |  |  |
 | [[Stellar spectra and spectral classification]] | [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification) |  | Commons |
 | [[Stellar structure equations]] | [Stellar structure](https://en.wikipedia.org/wiki/Stellar_structure) |  | Commons |
 | [[Supernovae and compact remnants]] | [Supernova](https://en.wikipedia.org/wiki/Supernova) |  | Commons |
@@ -364,10 +417,9 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 8. **Stellar Population Synthesis**: Explain how an SSP is synthesized from an IMF (Salpeter/Chabrier) and isochrones. Explain multi-band SED fitting for $M_*$, SFR, and $A_V$.
 
 ### Prof. Nicola Bartolo's favorite blackboard topics (Cosmology)
-1. **Cosmic Inventory**: State the current $\Lambda$CDM budget ($\Omega_b h^2 = 0.0224$, $\Omega_{dm} h^2 = 0.120$, $\Omega_\Lambda = 0.685$, $\Omega_k \approx 0$, $H_0 = 67.4$). List the 4 ways to weigh baryons and the missing baryon resolution (WHIM).
-2. **Newtonian & Relativistic Friedmann Equations**: Derive the 1st Friedmann equation from a Newtonian expanding sphere. Write both Friedmann equations with $\Lambda$. Show density scaling: $\rho_r \propto a^{-4}$, $\rho_m \propto a^{-3}$, $\rho_\Lambda = \text{const}$.
-3. **Cosmological Redshift & Distances**: Prove $1+z = a_0/a(t)$. Derive the relationship between luminosity distance $d_L$ and angular diameter distance $d_A = d_L / (1+z)^2$.
-4. **Thermal History & Freeze-out**: Explain the decoupling condition $\Gamma \sim H$. Derive $n \propto T^3$ and $\rho \propto T^4$. Explain why entropy conservation $s a^3 = \text{const}$ heats photons to $T_\gamma = (11/4)^{1/3}T_\nu$ during $e^+ e^-$ annihilation.
+1. **Cosmic Inventory**: State the current $\Lambda$CDM budget ($\Omega_b h^2 = 0.0224$, $\Omega_{dm} h^2 = 0.120$, $\Omega_\Lambda = 0.685$, $\Omega_k \approx 0$, $H_0 = 67.4$). List the 4 ways to weigh baryons and the missing baryon resolution (WHIM). Deck: [[Critical density and density parameters]], [[Baryon to photon ratio]].
+2. **Newtonian & Relativistic Friedmann Equations**: Derive the 1st Friedmann equation from a Newtonian expanding sphere. Write both Friedmann equations with $\Lambda$. Show density scaling: $\rho_r \propto a^{-4}$, $\rho_m \propto a^{-3}$, $\rho_\Lambda = \text{const}$. Deck: [[Friedmann equation Newtonian shell]], [[Friedmann equation General Relativity FLRW]], [[Continuity equation cosmology]], [[Acceleration equation]].
+4. **Thermal History & Freeze-out**: Explain the decoupling condition $\Gamma \sim H$. Derive $n \propto T^3$ and $\rho \propto T^4$. Explain why entropy conservation $s a^3 = \text{const}$ heats photons to $T_\gamma = (11/4)^{1/3}T_\nu$ during $e^+ e^-$ annihilation. Deck: [[Decoupling Gamma vs H]], [[Equilibrium distributions]], [[Relativistic number and energy density]], [[Entropy conservation cosmology]], [[Neutrino temperature ratio]], [[Temperature time relation]].
 5. **Big Bang Nucleosynthesis**:
    - Write the NSE equation for $n_A$.
    - Calculate $(n/p)_{\text{eq}} = e^{-Q/T}$ ($Q = 1.293$ MeV).
@@ -375,8 +427,9 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
    - Account for neutron decay during the Deuterium bottleneck down to $T \sim 0.08$ MeV giving $n/p \approx 1/7$.
    - Derive the helium mass fraction formula $Y_p = \frac{2(n/p)}{1 + n/p} \approx 0.25$.
    - Discuss the BBN-CMB concordance and the Lithium problem.
-6. **Recombination vs Saha Equation**: Explain why hydrogen recombines at $T \sim 0.3$ eV ($z \sim 1100$) instead of $13.6$ eV (entropy effect $\eta \sim 10^{-9}$).
-7. **Cosmic Perturbations & Structure Growth**: Derive $\ddot\delta + 2H\dot\delta - 4\pi G \bar\rho \delta = 0$. Solve for matter-dominated universe ($\delta \propto a$) and explain why dark energy freezes growth.
+   - Deck: [[BBN helium fraction]], [[Baryon to photon ratio]].
+6. **Recombination vs Saha Equation**: Explain why hydrogen recombines at $T \sim 0.3$ eV ($z \sim 1100$) instead of $13.6$ eV (entropy effect $\eta \sim 10^{-9}$). Deck: [[Saha equation derivation]].
+7. **Cosmic Perturbations & Structure Growth**: Derive $\ddot\delta + 2H\dot\delta - 4\pi G \bar\rho \delta = 0$. Solve for matter-dominated universe ($\delta \propto a$) and explain why dark energy freezes growth. Deck: [[Linear perturbation master equation]], [[Jeans length derivation]], [[Growth factor matter era]], [[Meszaros suppression]], [[Spherical collapse delta_c]], [[Press Schechter mass function]].
 
 ---
 
@@ -405,6 +458,13 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 | **BBN Frozen Helium Mass Fraction** | $Y_p = \frac{2(n/p)}{1 + n/p} \approx 0.25$ | primordial light element synthesis |
 | **Baryon-to-Photon Ratio** | $\eta = 2.68 \times 10^{-8} (\Omega_b h^2) \approx 6 \times 10^{-10}$ | BBN and CMB peak loading |
 | **Linear Perturbation Growth Equation** | $\ddot\delta + 2H\dot\delta - 4\pi G\bar\rho\delta = 0$ | cosmic structure formation |
+| **Fluid Continuity Equation** | $\dot\rho + 3H\left(\rho + \frac{p}{c^2}\right) = 0 \implies \rho \propto a^{-3(1+w)}$ | scaling of radiation, matter, $\Lambda$ |
+| **Acceleration Equation** | $\frac{\ddot a}{a} = -\frac{4\pi G}{3}\left(\rho + \frac{3p}{c^2}\right) + \frac{\Lambda c^2}{3}$ | deceleration vs acceleration |
+| **Critical Density** | $\rho_c = \frac{3H^2}{8\pi G}, \quad \Omega_i = \frac{\rho_i}{\rho_c}$ | cosmic inventory, flatness |
+| **Entropy Conservation** | $s = \frac{\rho + P}{T}, \quad s\,a^3 = \text{const}$ | $T \propto g_{*s}^{-1/3}/a$ |
+| **Neutrino Temperature Ratio** | $\frac{T_\nu}{T_\gamma} = \left(\frac{4}{11}\right)^{1/3}$ | cosmic neutrino background at $1.945$ K |
+| **Temperature-Time Relation** | $t \approx \frac{2.42}{\sqrt{g_*}}\left(\frac{1\ \text{MeV}}{T}\right)^2$ s | timing of freeze-out and BBN |
+| **Spherical Collapse Threshold** | $\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686$ | Press-Schechter halo abundance |
 
 ---
 

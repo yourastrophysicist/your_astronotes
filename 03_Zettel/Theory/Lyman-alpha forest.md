@@ -2,69 +2,65 @@
 layout: "default"
 title: "Lyman-alpha forest"
 ---
-the **Lyman-α forest** is a forest of narrow Lyman-α absorption lines in the spectra of high-$z$ quasars, produced by neutral H clouds + IGM along the line of sight. one of the most useful probes of the IGM + LSS at $z = 2$ to $5$.
+the **Lyman-$\alpha$ forest** is the dense series of narrow H I Ly$\alpha$ ($1215.67\,\text{Å}$) absorption lines seen blueward of a high-redshift quasar's Ly$\alpha$ emission, tracing residual neutral hydrogen ($x_{\rm HI} \sim 10^{-5}$) in filaments of the post-reionisation intergalactic medium.
 
-## the basic picture
+## definition
 
-a quasar at $z_{\rm QSO}$ emits a continuum spectrum + Ly-α emission line at $1216$ Å rest-frame. the photons travel through the IGM. each cloud of neutral H along the way absorbs photons that are at the cloud's local Ly-α wavelength: $1216(1 + z_{\rm cloud})$ Å observed.
+Wikipedia ([Lyman-alpha forest](https://en.wikipedia.org/wiki/Lyman-alpha_forest)): in astronomical spectroscopy, the Lyman-alpha forest is a sum of absorption lines arising from the Lyman-alpha transition of neutral hydrogen in the spectra of distant galaxies and quasars.
 
-so as the photons climb through the IGM, they pass through many H clouds at decreasing $z$. each absorbs at a slightly different observed wavelength. the result: a **forest** of absorption lines blueward of the QSO's Ly-α emission line.
+the professor (course notes, Section 9, Section 9.3, pp. 9.17-9.30): each intervening neutral hydrogen cloud at $z_{\rm abs} < z_{\rm QSO}$ absorbs continuum photons at observed wavelength $\lambda_{\rm obs} = 1215.67(1 + z_{\rm abs})\,\text{Å}$, turning a single quasar sightline into a 1D core sample of cosmic structure from $z \sim 2$ to $z \sim 5$.
 
-## the spectrum
+## column-density classes and distribution (notes Section 9.3.2, pp. 9.21-9.25)
 
-a Ly-α forest spectrum looks like:
-- broad QSO emission features at $z_{\rm QSO}$ rest-frame.
-- a forest of narrow absorption lines at $\lambda < 1216(1 + z_{\rm QSO})$ Å observed, corresponding to clouds at $z_{\rm cloud} < z_{\rm QSO}$.
-- redward of the Ly-α emission, the spectrum is clear (no Ly-α absorbers redward).
+absorbers follow an approximate power-law column-density distribution $f(N_{\rm HI}) \propto N_{\rm HI}^{-\beta}$ ($\beta \approx 1.5$) across ten orders of magnitude, split into three physical regimes:
 
-each absorption line gives a **column density** $N_{\rm HI}$ + **redshift** $z_{\rm cloud}$ + **velocity width** $b$.
+| class | $N_{\rm HI}$ (cm$^{-2}$) | optical depth & profile | physical environment |
+|---|---|---|---|
+| **Ly$\alpha$ forest** | $10^{12} - 10^{17}$ | optically thin to continuum; narrow Voigt/Doppler cores ($b \sim 20-30$ km/s $\implies T \sim 10^4$ K) | diffuse photoionised IGM filaments |
+| **Lyman-limit systems (LLS)** | $10^{17} - 2\times 10^{20}$ | optically thick to ionising continuum ($\lambda < 912\,\text{Å}$, $\tau_{\rm LL} > 1$) | self-shielded circumgalactic gas, cold streams |
+| **Damped Ly$\alpha$ systems (DLAs)** | $> 2\times 10^{20}$ | strong Lorentzian radiation-damping wings | neutral gas disks of proto-galaxies (dominates cosmic H I mass) |
 
-## the column-density distribution
+## cosmological probes and the proximity effect
 
-absorbers come in three populations:
-- **Ly-α forest**: $N_{\rm HI} = 10^{12}$ to $10^{17}$ cm$^{-2}$. the bulk. trace IGM.
-- **Lyman-limit systems (LLS)**: $N_{\rm HI} = 10^{17}$ to $10^{20}$ cm$^{-2}$. dense knots + galactic-scale absorbers. self-shielded.
-- **Damped Lyman alpha (DLA)**: $N_{\rm HI} > 10^{20}$ cm$^{-2}$. galaxy-scale neutral H, e.g. proto-disks.
+- **small-scale matter power spectrum:** Ly$\alpha$ flux fluctuations probe $P(k)$ on small scales ($k \sim 1-10$ Mpc$^{-1}$) at $z \sim 2-5$, setting tight upper limits on neutrino mass $\sum m_\nu$ and warm dark matter free-streaming.
+- **high-$z$ BAO:** BOSS, eBOSS, and DESI detect the baryon acoustic oscillation peak at $z \approx 2.3-2.4$ in the 3D auto-correlation of the Ly$\alpha$ forest and cross-correlation with quasars.
+- **UV background (UVB) and proximity effect** (notes pp. 9.26-9.30): close to the quasar ($z_{\rm abs} \approx z_{\rm QSO}$), the quasar's own ionising radiation exceeds the cosmic UV background, suppressing the number density of Ly$\alpha$ lines (the proximity effect) and allowing direct measurement of the UVB intensity $J_{\rm HI}$.
+- **metal-line forest (C IV, Mg II, O VI):** tracks chemical enrichment of the IGM/CGM by galactic outflows.
 
-the **column density distribution** $f(N_{\rm HI}) \propto N_{\rm HI}^{-1.5}$ approximately. consistent with cosmological simulations + structure formation.
+## what the professor stresses
 
-## what the forest teaches
+- the three $N_{\rm HI}$ regimes (forest, LLS, DLA) and why DLAs dominate the neutral H I mass budget despite being rare (notes pp. 9.18-9.25).
+- thermal broadening ($b = \sqrt{2 k_B T / m_p} \sim 20-30$ km/s $\implies T \sim 10^4$ K photoionisation equilibrium, notes p. 9.20).
+- the proximity effect as a direct probe of the cosmic UV background (notes p. 9.30).
 
-### IGM ionisation
-ratio of neutral to ionised H along sight lines: $n_{\rm HI}/n_{\rm tot} \sim 10^{-5}$ at $z \sim 3$, increasing toward $z = 6$. signs the universe is mostly ionised at $z < 6$ but transitions to neutral at $z \sim 6$ (Gunn-Peterson trough).
+## likely oral questions
 
-### IGM temperature
-voigt profiles of Ly-α lines give the **velocity width** $b \sim 20$ to $30$ km/s, dominated by **thermal broadening** at $T \sim 10^4$ K, the photoionisation-equilibrium temperature.
-
-### IGM density distribution
-at $z \sim 2$ to $5$, the IGM is structured: density fluctuations + filaments. the forest's **transmission flux fluctuations** trace IGM density.
-
-### cosmological constraints
-small-scale matter power spectrum at $z \sim 2$ to $5$, $k \sim 1$ to $10$ Mpc$^{-1}$. constraint on neutrino mass + warm dark matter (which suppress small-scale power).
-
-### the BAO at $z \sim 2$
-BOSS + eBOSS used Ly-α correlations to detect the BAO peak in the IGM at $z \approx 2.4$. independent confirmation of $\Lambda$CDM at high $z$.
-
-## the Gunn-Peterson trough
-
-at $z \gtrsim 6$, the universe was substantially neutral. the Ly-α optical depth becomes $\tau \gg 1$, completely blocking the spectrum blueward of $1216$ Å rest-frame. observed in QSOs at $z > 6$ (SDSS, ULAS): $> 99\%$ absorption.
-
-so the Gunn-Peterson trough marks the **end of the reionisation epoch**.
-
-## the metal-line forest
-
-besides Ly-α, the IGM clouds have metal absorption lines (C IV, Mg II, O VI). these:
-- track **chemical enrichment** of the IGM by galactic outflows.
-- provide ionisation diagnostics (different ions in different temperature regimes).
-- map circumgalactic medium (CGM) around foreground galaxies.
-
-## worked example
-
-$\tau_{\rm GP} \simeq 4.9 \times 10^5\,x_{\rm HI}\,[(1+z)/7]^{3/2}$. a neutral fraction of $10^{-4}$ at $z = 6$ already gives $\tau \approx 50$, complete absorption.
+- *why do all Ly$\alpha$ forest lines appear blueward of the quasar's Ly$\alpha$ emission line?* every intervening cloud has $z_{\rm abs} < z_{\rm QSO}$, so its absorption wavelength $1216(1+z_{\rm abs})\,\text{Å}$ is strictly shorter (bluer) than $1216(1+z_{\rm QSO})\,\text{Å}$.
+- *what distinguishes a Lyman-limit system from a Damped Ly$\alpha$ system?* LLS ($10^{17}-2\times 10^{20}$ cm$^{-2}$) produce a sharp continuum break at $912(1+z)\,\text{Å}$ because $\sigma_{912} \approx 6.3\times 10^{-18}$ cm$^2$; DLAs ($> 2\times 10^{20}$ cm$^{-2}$) develop broad Lorentzian damping wings in the Ly$\alpha$ line profile itself.
 
 ## where it goes wrong
 
-- the forest absorbers are not galaxies. most are fluctuations in the IGM.
+- assuming Ly$\alpha$ forest clouds are neutral: they are $> 99.99\%$ ionised ($x_{\rm HI} \sim 10^{-5}$), and only appear as absorption lines because of the huge Ly$\alpha$ cross-section.
+
+## sources
+
+- course notes, Section 9, Section 9.3, pp. 9.17-9.30
+- Wikipedia, [Lyman-alpha forest](https://en.wikipedia.org/wiki/Lyman-alpha_forest)
+- Rauch 1998, ARA&A 36, 267, [arXiv:astro-ph/9806286](https://arxiv.org/abs/astro-ph/9806286)
+- DESI Collaboration 2024 IV (Ly$\alpha$ BAO), [arXiv:2404.03001](https://arxiv.org/abs/2404.03001)
+
+## changes 2026-11-29
+
+- enriched from Section 9 course notes (Section 9.3, pp. 9.17-9.30), added column-density table, proximity effect and UVB measurement, Wikipedia definition, verified Rauch 1998 and DESI 2024 arXiv IDs, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Reionization]]
+- [[Missing baryons]]
+- [[Intergalactic medium]]
+- [[Matter power spectrum and BAO]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -77,23 +73,6 @@ $\tau_{\rm GP} \simeq 4.9 \times 10^5\,x_{\rm HI}\,[(1+z)/7]^{3/2}$. a neutral f
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Reionization]]
-- [[Intergalactic medium]]
-- [[Damping wings]]
-- [[Hydrogen spectral series]]
-- [[Voigt profile]]
-- [[Photoionisation balance]]
-- [[Cosmic_inventory_baryons]]
-- [[ΛCDM current parameters]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]
-
-

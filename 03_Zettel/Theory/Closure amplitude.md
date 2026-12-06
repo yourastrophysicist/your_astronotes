@@ -4,13 +4,13 @@ title: "Closure amplitude"
 ---
 # Closure amplitude
 
-the amplitude analog of [[Phase closure\|phase closure]]. for **four** stations, a particular ratio of visibility amplitudes is **gain-independent**: it depends only on the source. closure amplitudes complement closure phases for the four-or-more-station case, providing additional gain-immune observables.
+the amplitude analog of [[Phase closure|phase closure]]. for **four** stations, a particular ratio of visibility amplitudes is **gain-independent**: it depends only on the source. closure amplitudes complement closure phases for the four-or-more-station case, providing additional gain-immune observables.
 
 ## the formula
 
 four stations $i, j, k, l$. define:
 
-$$A_{ijkl} = \frac{\lvert V_{ij}\lvert  \cdot \rvertV_{kl}\lvert }{\rvertV_{ik}\lvert  \cdot \rvertV_{jl}\rvert}$$
+$$A_{ijkl} = \frac{\lvert V_{ij}\rvert \cdot \lvert V_{kl}\rvert}{\lvert V_{ik}\rvert \cdot \lvert V_{jl}\rvert}$$
 
 with $\lvert V\rvert$ the visibility amplitudes.
 
@@ -20,14 +20,13 @@ $$\lvert V_{ij,\rm meas}\rvert = g_i \cdot g_j \cdot \lvert V_{ij,\rm true}\rver
 
 substituting:
 
-$$A_{ijkl,\rm meas} = \frac{g_i g_j \lvert V_{ij,\rm true}\lvert  \cdot g_k g_l \rvertV_{kl,\rm true}\lvert }{g_i g_k \rvertV_{ik,\rm true}\lvert  \cdot g_j g_l \rvertV_{jl,\rm true}\rvert} = \frac{\lvert V_{ij,\rm true}\lvert  \cdot \rvertV_{kl,\rm true}\lvert }{\rvertV_{ik,\rm true}\lvert  \cdot \rvertV_{jl,\rm true}\rvert}$$
+$$A_{ijkl,\rm meas} = \frac{g_i g_j \lvert V_{ij,\rm true}\rvert \cdot g_k g_l \lvert V_{kl,\rm true}\rvert}{g_i g_k \lvert V_{ik,\rm true}\rvert \cdot g_j g_l \lvert V_{jl,\rm true}\rvert} = \frac{\lvert V_{ij,\rm true}\rvert \cdot \lvert V_{kl,\rm true}\rvert}{\lvert V_{ik,\rm true}\rvert \cdot \lvert V_{jl,\rm true}\rvert}$$
 
 **the gains cancel**.
 
 ## why four stations?
 
-![Closure amplitude: ratio of visibility amplitudes across 4 telescopes removing station-dependent receiver gain errors.](../../assets/images/Closure_amplitude.jpg)
-
+![Closure_amplitude.jpg](../../assets/images/Closure_amplitude.jpg)
 
 with three stations there are 3 baselines and 3 amplitudes. their product (or any ratio thereof) involves powers of every gain. closure happens only if I can construct a *ratio* whose gain dependence vanishes, and that requires 4 distinct stations.
 

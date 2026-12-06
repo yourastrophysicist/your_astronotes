@@ -79,6 +79,16 @@ inconsistent at $\sim 5\sigma$ with the CMB-anchored value $67.4 \pm 0.5$. this 
 - $v = H_0d$ is exact for proper distance and its rate of change. $cz = H_0d$ is the approximation.
 - the derivation assumes comoving observers. peculiar velocities add on top.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- 03_Zettel/Theory/Robertson-Walker metric
+- [[Hubble constant and deceleration parameter]]
+- [[Hubble law exact form]]
+- 03_Zettel/Theory/Cosmological distances
+- [[Cepheids and supernovae]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -90,18 +100,6 @@ inconsistent at $\sim 5\sigma$ with the CMB-anchored value $67.4 \pm 0.5$. this 
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- 03_Zettel/Theory/Robertson-Walker metric
-- [[Hubble constant and deceleration parameter]]
-- [[Hubble law exact form]]
-- 03_Zettel/Theory/Cosmological distances
-- [[Cepheids and supernovae]]
-
-
-
 ## Linked References
 
 - [[Baumann_reference]]
@@ -109,5 +107,4 @@ inconsistent at $\sim 5\sigma$ with the CMB-anchored value $67.4 \pm 0.5$. this 
 - [[Hubble flow distances]]
 - [[Hubble law exact form]]
 - [[Hubble law]]
-
 

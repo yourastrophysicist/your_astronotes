@@ -76,22 +76,11 @@ for images, you need many baselines covering many spatial frequencies — see [[
 
 ## scientific figure
 
-![07_Images/Interferometry/young_double_slit_interference.svg](../../../assets/images/young_double_slit_interference.svg)
+![young_double_slit_interference.svg](../../../assets/images/young_double_slit_interference.svg)
 
 reading cue: the two slits are the baby version of two telescope apertures. the baseline replaces the slit separation, and the fringe contrast becomes the observable that tells me about angular size.
 
 source: local study diagram generated from the standard Young/Fraunhofer geometry, $\Delta=m\lambda$ and $\Delta y\simeq \lambda L/d$.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Double-slit experiment|500](https://commons.wikimedia.org/wiki/Special:FilePath/Double-slit.svg?width=600)
-*An illustration of the 'Double-slit experiment' in physics* ([Commons file page](https://commons.wikimedia.org/wiki/File:Double-slit.svg), Original: NekoJaNekoJa Vector: Johannes Kalliauer, CC BY-SA 4.0, as used on the Wikipedia article [Double-slit experiment](https://en.wikipedia.org/wiki/Double-slit_experiment))
-
-- **Double-slit experiment**. "In modern physics, the double-slit experiment demonstrates that light and matter can exhibit behavior associated with both classical particles and classical waves. This type of experiment was first described by Thomas Young in 1801 when making his case for the wave behavior of visible light." ([Wikipedia](https://en.wikipedia.org/wiki/Double-slit_experiment))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -103,7 +92,16 @@ source: local study diagram generated from the standard Young/Fraunhofer geometr
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Double-slit experiment|500](https://commons.wikimedia.org/wiki/Special:FilePath/Double-slit.svg?width=600)
+*An illustration of the 'Double-slit experiment' in physics* ([Commons file page](https://commons.wikimedia.org/wiki/File:Double-slit.svg), Original: NekoJaNekoJa Vector: Johannes Kalliauer, CC BY-SA 4.0, as used on the Wikipedia article [Double-slit experiment](https://en.wikipedia.org/wiki/Double-slit_experiment))
+
+- **Double-slit experiment**. "In modern physics, the double-slit experiment demonstrates that light and matter can exhibit behavior associated with both classical particles and classical waves. This type of experiment was first described by Thomas Young in 1801 when making his case for the wave behavior of visible light." ([Wikipedia](https://en.wikipedia.org/wiki/Double-slit_experiment))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Figure bank - interferometry]]
@@ -115,5 +113,4 @@ source: local study diagram generated from the standard Young/Fraunhofer geometr
 - [[Wavefront-division interferometers]]
 - [[Plane waves and Huygens principle]]
 - [[Astronomical_Interferometry_MOC]]
-
 

@@ -24,8 +24,7 @@ so the nuller acts as a *band-pass filter* on the sky: rejects on-axis sources, 
 
 ## the transmission pattern
 
-![Bracewell nulling setup: introducing a $\pi$ phase shift to cancel bright central starlight and resolve faint companions.](../../assets/images/Bracewell_nuller.svg)
-
+![Bracewell_nuller.svg](../../assets/images/Bracewell_nuller.svg)
 
 for the simplest two-element Bracewell:
 $$T(\theta) = \sin^2(\pi B \theta/\lambda)$$
@@ -63,7 +62,7 @@ the $\pi$ phase must be exact to $\sim \lambda/10000$ for $10^9$ contrast. for $
 
 ### 2. amplitude mismatch
 
-if arms have $5\%$ amplitude difference, the null is only $\lvert 1 - 1.05\rvert = 0.05$ → $0.05^2 = 0.0025 = $ 1/400 contrast. for $10^9$, amplitudes must match to $\sim 10^{-5}$. extreme requirement.
+if arms have $5\%$ amplitude difference, the null is only $\lvert 1 - 1.05\rvert = 0.05$ → $0.05^2 = 0.0025 =$ 1/400 contrast. for $10^9$, amplitudes must match to $\sim 10^{-5}$. extreme requirement.
 
 ### 3. broadband
 

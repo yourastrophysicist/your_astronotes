@@ -2,7 +2,9 @@
 layout: "default"
 title: "CCD noise sources"
 ---
-an exposure produces a count $N$ on a pixel. **four independent sources** contribute to its variance, each Poisson or Gaussian. they are independent, so variances add. understanding which dominates determines exposure planning.
+an exposure produces a count $N$ on a pixel. **four independent sources** contribute to its random variance, each Poisson or Gaussian, plus **spatial pattern noise (SPN)** as a multiplicative systematic floor in Cassata's 2026 taxonomy (RON, Dark, Shot noise, SPN). they are independent, so variances add. understanding which dominates determines exposure planning.
+
+Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 15 to 26). Worked problems: [[2026_Detectors_SNR_problems]] (Problems 1 to 4).
 
 ## the four sources
 
@@ -44,9 +46,23 @@ $$\sigma_{\rm total} = \sqrt{N_* + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm R
 
 dividing the source signal by this gives the SNR formula (see [[The CCD equation]]).
 
-## smaller secondary contributions
+## electrons vs ADU (Poisson trap)
 
-real CCDs have additional small noise contributions, usually subdominant but worth knowing:
+Poisson statistics apply strictly to **photoelectrons**, not ADU ([[2026_CCD_and_SNR]] slides 15 to 19). with gain $g = \text{e}^-/\text{ADU}$:
+$$\mu_{\rm ADU} = \frac{\mu_e}{g}, \qquad \sigma_{\rm ADU} = \frac{\sqrt{\mu_e}}{g} = \sqrt{\frac{\mu_{\rm ADU}}{g}}, \qquad \sigma_{\rm ADU}^2 = \frac{\mu_{\rm ADU}}{g} \neq \mu_{\rm ADU}$$
+the ratio $\mathrm{S/N} = \mu_{\rm ADU}/\sigma_{\rm ADU} = \sqrt{\mu_e}$ is independent of gain, but taking $\sqrt{\mu_{\rm ADU}}$ directly is wrong whenever $g \neq 1$ (e.g. for $1000\text{ e}^-$ and $g = 2\text{ e}^-/\text{ADU}$, $\mu_{\rm ADU} = 500$, $\sigma_{\rm ADU} = 15.81$, whereas $\sqrt{500} = 22.36$ is wrong).
+
+![obs26_ccd-17.png](../../assets/images/obs26_ccd-17.png)
+*Poisson histograms across four orders of magnitude in exposure time at fixed photoelectron rate (Cassata, Observational Astrophysics 2026, slide 17).*
+
+![obs26_ccd-18.png](../../assets/images/obs26_ccd-18.png)
+*Gain conversion from electrons to ADU and proof that ADU counts do not follow Poisson statistics (Cassata, Observational Astrophysics 2026, slide 18).*
+
+## spatial pattern noise (SPN) and smaller secondary contributions
+
+in Cassata's 2026 lecture (slides 20, 24 to 30), **spatial pattern noise (SPN)** is treated as the fourth major noise source alongside RON, Dark, and Shot noise: its variance $[\mathrm{SPN}\cdot(N_{\rm pix} N_{\rm sky} + N_*)]^2$ grows as $t^2$ and sets a hard ceiling on S/N and limiting magnitude. see [[Spatial pattern noise and its mitigation]].
+
+real CCDs also have additional smaller contributions, usually subdominant but worth knowing:
 - **flat-field error**: imperfect knowledge of pixel-to-pixel response. typical $\sim 0.5\%$ to $1\%$.
 - **digitisation noise**: $\sigma_{\rm dig}^2 \approx (g/\sqrt{12})^2$ from the ADC. usually $\ll \sigma_{\rm RN}$.
 - **shot noise on calibration frames**: bias and dark frames themselves have noise, propagated via subtraction. mitigated by averaging many calibration frames.
@@ -77,14 +93,6 @@ the photons of the star alone would give $\mathrm{SNR} = 100$.
 - flat-field errors are multiplicative. they do not average down with exposure time and set a floor on the precision.
 - subtracting the sky adds the noise of the sky estimate, which matters when the sky annulus is small.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Dark current (physics)**. "In physics and in electronic engineering, dark current is the relatively small electric current that flows through photosensitive devices such as a photomultiplier tube, photodiode, or charge-coupled device even when no photons enter the device; it consists of the charges generated in the detector when no outside radiation is entering the detector." ([Wikipedia](https://en.wikipedia.org/wiki/Dark_current_%28physics%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[CCD detectors and SNR]]
@@ -99,36 +107,41 @@ the photons of the star alone would give $\mathrm{SNR} = 100$.
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
 ![obs_ccd-17.png](../../assets/images/obs_ccd-17.png)
-*Classification of noise sources: Poisson shot noise vs Gaussian detector noise.*
+*2025 deck slide 17: shot noise: sky brightness by environment, S/N = (s/sqrt(SKY)) sqrt(t) when SKY >> s (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-18.png](../../assets/images/obs_ccd-18.png)
-*Source photon shot noise: sigma_* = sqrt(N_*) electrons.*
+*2025 deck slide 18: shot noise example: s = 5, SKY = 100, t = 1000 s, S/N about 16 (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-19.png](../../assets/images/obs_ccd-19.png)
-*Sky background shot noise: sigma_sky = sqrt(n_pix * N_sky) electrons.*
+*2025 deck slide 19: can the S/N increase indefinitely with time? (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-20.png](../../assets/images/obs_ccd-20.png)
-*Thermal dark current generation: cooling CCDs with liquid nitrogen or Peltier coolers (-100 C).*
+*2025 deck slide 20: spatial pattern noise: total noise equation with the SPN term (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-21.png](../../assets/images/obs_ccd-21.png)
-*Dark current shot noise: sigma_d = sqrt(n_pix * N_d) electrons.*
+*2025 deck slide 21: general case: sky per pixel from mu_SKY, ZP and pixel scale, space vs ground (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-22.png](../../assets/images/obs_ccd-22.png)
-*Readout noise sigma_RN: reset noise, FET Johnson noise, 1/f noise (typically 2-5 e- RMS).*
+*2025 deck slide 22: SPN example 1, HST: S/N saturates near 1/SPN (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-23.png](../../assets/images/obs_ccd-23.png)
-*Correlated Double Sampling (CDS) to eliminate output node reset noise.*
+*2025 deck slide 23: SPN example 2, ground, m = 23: S/N saturates near 120 (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-24.png](../../assets/images/obs_ccd-24.png)
-*Digitization / quantization noise: sigma_q = g / sqrt(12).*
+*2025 deck slide 24: SPN example 3, ground, m = 26: S/N saturates near 13 (Cassata, Observational Astrophysics 2025).*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Dark current (physics)**. "In physics and in electronic engineering, dark current is the relatively small electric current that flows through photosensitive devices such as a photomultiplier tube, photodiode, or charge-coupled device even when no photons enter the device; it consists of the charges generated in the detector when no outside radiation is entering the detector." ([Wikipedia](https://en.wikipedia.org/wiki/Dark_current_%28physics%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD basics]]
 - [[CCD readout chain]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
-
 

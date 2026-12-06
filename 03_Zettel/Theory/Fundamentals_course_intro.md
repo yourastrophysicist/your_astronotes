@@ -142,11 +142,8 @@ every later course (Observational Cosmology, High Energy Instrumentation, GR) is
 - [[BBN_overview]]
 - [[Baumann_reference]]
 
-
-
 ## Linked References
 
 - [[Obs_astro_course_intro]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

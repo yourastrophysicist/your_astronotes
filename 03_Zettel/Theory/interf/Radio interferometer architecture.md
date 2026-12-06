@@ -8,14 +8,14 @@ the typical signal chain of a radio interferometer, from sky to image. very diff
 
 ## the chain
 
-```
-SOURCE →
-  ANTENNA →
-  RECEIVER (LNA, mixer, IF amplifier) →
-  DIGITIZER (ADC) →
-  CORRELATOR (multiply pairs of streams, integrate) →
-  CALIBRATOR (apply gain/phase corrections) →
-  IMAGER (CLEAN, deconvolve)
+```mermaid
+flowchart LR
+    A["source"] --> B["antenna"]
+    B --> C["receiver: LNA, mixer, IF amplifier"]
+    C --> D["digitiser (ADC)"]
+    D --> E["correlator: multiply pairs of streams, integrate"]
+    E --> F["calibration: gain and phase corrections"]
+    F --> G["imaging: CLEAN, deconvolution"]
 ```
 
 each stage is its own engineering art.
@@ -124,24 +124,13 @@ see also [[Downconversion of signals in radio interferometers]], [[Digitization 
 
 ## scientific figures
 
-![07_Images/Interferometry/alma_signal_path_official.gif](../../../assets/images/alma_signal_path_official.gif)
+![alma_signal_path_official.gif](../../../assets/images/alma_signal_path_official.gif)
 
 reading cue: ALMA's official signal path shows the whole radio chain: antenna collection, cold front end, back-end digitization, fiber transmission, and central correlation.
 
-![07_Images/Interferometry/radio_interferometer_signal_chain.svg](../../../assets/images/radio_interferometer_signal_chain.svg)
+![radio_interferometer_signal_chain.svg](../../../assets/images/radio_interferometer_signal_chain.svg)
 
 source: first figure from ALMA Observatory, "How ALMA Works"; second figure is a local study diagram of the same conceptual chain.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Radio telescope|500](https://commons.wikimedia.org/wiki/Special:FilePath/CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg?width=600)
-*Lead figure of the Wikipedia article Radio telescope* ([Commons file page](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg), division, CSIRO, CC BY 3.0, as used on the Wikipedia article [Radio telescope](https://en.wikipedia.org/wiki/Radio_telescope))
-
-- **Radio telescope**. "A radio telescope is a specialized antenna and radio receiver used to detect radio waves from astronomical radio sources in the sky. Radio telescopes are the main observing instrument used in radio astronomy, which studies the radio frequency portion of the electromagnetic spectrum, just as optical telescopes are used to make observations in the visible portion of the spectrum in traditional optical astronomy." ([Wikipedia](https://en.wikipedia.org/wiki/Radio_telescope))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -153,7 +142,16 @@ source: first figure from ALMA Observatory, "How ALMA Works"; second figure is a
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Radio telescope|500](https://commons.wikimedia.org/wiki/Special:FilePath/CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg?width=600)
+*Lead figure of the Wikipedia article Radio telescope* ([Commons file page](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg), division, CSIRO, CC BY 3.0, as used on the Wikipedia article [Radio telescope](https://en.wikipedia.org/wiki/Radio_telescope))
+
+- **Radio telescope**. "A radio telescope is a specialized antenna and radio receiver used to detect radio waves from astronomical radio sources in the sky. Radio telescopes are the main observing instrument used in radio astronomy, which studies the radio frequency portion of the electromagnetic spectrum, just as optical telescopes are used to make observations in the visible portion of the spectrum in traditional optical astronomy." ([Wikipedia](https://en.wikipedia.org/wiki/Radio_telescope))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[ALMA exposure time calculator and sensitivity]]
@@ -167,5 +165,4 @@ source: first figure from ALMA Observatory, "How ALMA Works"; second figure is a
 - [[Wiener-Khinchin theorem]]
 - [[Heterodyne vs direct detection]]
 - [[Astronomical_Interferometry_MOC]]
-
 

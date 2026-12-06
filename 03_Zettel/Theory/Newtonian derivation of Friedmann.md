@@ -2,67 +2,104 @@
 layout: "default"
 title: "Newtonian derivation of Friedmann"
 ---
-a **Newtonian-only argument** that gives the same Friedmann equation as full GR. uses a uniform self-gravitating sphere + energy conservation. the standard pedagogical introduction. companion: [[Newtonian Friedmann derivation]] for the explicit physics.
+a **Newtonian argument** that gives the same Friedmann equation as general relativity for pressureless matter: a uniform self-gravitating sphere, Gauss's theorem, mass conservation. it is how the course first approaches cosmic dynamics (notes section 0.3). companion: [[Newtonian Friedmann derivation]].
 
-## the setup
+## definition
 
-consider a homogeneous + isotropic universe. by the cosmological principle, every point sees the same expansion. pick a comoving sphere of radius $R(t) = a(t)\,r_0$ centred on us. mass enclosed:
-$$M = \frac{4\pi}{3}\rho(t)\,R^3(t)$$
+Wikipedia ([Friedmann equations](https://en.wikipedia.org/wiki/Friedmann_equations)): "The Friedmann equations ... are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." the Newtonian route reproduces their form for dust; GR is needed for pressure and $\Lambda$ (see [[GR Friedmann with Lambda]]).
 
-a test particle of mass $m$ at the surface feels gravitational attraction from the enclosed mass (Birkhoff theorem in Newton: shells outside contribute nothing).
+the professor (notes Section 0, pp. 0.10-0.11; Rodighiero slides, Chapter 0, slide 15) calls it "a heuristic approach of using a simple Newtonian treatment", the answer to "how to constrain the evolution of $a(t)$?"
 
-## energy conservation
+![obscos_deck_ch0_s15.png](../../assets/images/obscos_deck_ch0_s15.png)
+*The Newtonian scheme: a shell of particles at proper distance x from an arbitrary observer O feels only the mass inside x; force law, mass conservation, and the dynamical equation (Rodighiero slides, Chapter 0, slide 15; notes pp. 0.10-0.11).*
 
-write the kinetic + potential energy of the test particle:
-$$E = \frac{1}{2}m\dot R^2 - \frac{GMm}{R}$$
+## the derivation as in the notes (force route)
 
-substituting $M = (4\pi/3)\rho R^3$:
-$$E = \frac{1}{2}m\dot R^2 - \frac{4\pi}{3}G\rho R^2 m$$
+assumptions: homogeneous dust of density $\rho(t)$; an observer O taken as origin ("this is very arbitrary"); a shell of test particles at proper distance $x = a(t)\,r$, $r$ comoving.
 
-## divide by $\frac{1}{2}m R^2$
+1. **Gauss's theorem.** the shell feels only the mass inside $x$, "will not be affected by all the rest of the surrounding universe":
+$$\mathbf F = m\ddot{\mathbf x} = -\frac{G m \rho V\,\mathbf x}{x^3} = -\frac{4\pi G m\rho\,\mathbf x}{3}$$
+2. **comoving coordinates**, $\mathbf x = a\,\mathbf r$ with $\mathbf r$ fixed:
+$$\ddot a(t)\,\mathbf r = -\frac{4\pi G\rho(t)\,a(t)\,\mathbf r}{3}$$
+3. **mass conservation**, $\rho(t) = \rho_0\,a(t)^{-3}$:
+$$\ddot a(t) = -\frac{4\pi G\rho(t)a(t)}{3} = -\frac{4\pi}{3}G\rho_0\,a(t)^{-2}$$
+the "dynamical equation" of slide 15.
+4. **first integral** (multiply by $2\dot a$ and integrate in time; this step is implicit in the notes):
+$$\frac{d}{dt}\dot a^2 = -\frac{8\pi}{3}G\rho_0\,\frac{\dot a}{a^2} = \frac{d}{dt}\left(\frac{8\pi}{3}\frac{G\rho_0}{a}\right)$$
+5. **the Friedmann law**, with $-kc^2$ the integration constant:
+$$\boxed{\,\dot a^2(t) = \frac{8\pi}{3}G\rho_0\,a(t)^{-1} - k c^2\,}$$
 
-$$\frac{\dot R^2}{R^2} = \frac{8\pi G}{3}\rho + \frac{2E}{mR^2}$$
+dividing by $a^2$ and using $\rho = \rho_0 a^{-3}$ it is the familiar $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$. slide 16 labels it "energy conservation".
 
-substituting $R = a\,r_0$ + identifying the constant $-2E/(mr_0^2) = kc^2$:
-$$\boxed{\, \left(\frac{\dot a}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2} \,}$$
+## the same result from energy
 
-the **Friedmann equation**. derived without GR, using only Newton + the cosmological principle.
+for a test mass $m$ on a comoving sphere of radius $R = a\,r_0$, enclosing $M = \frac{4\pi}{3}\rho R^3$:
+$$E = \frac{1}{2}m\dot R^2 - \frac{GMm}{R} = \frac{1}{2}m\dot R^2 - \frac{4\pi}{3}G\rho R^2 m$$
+
+dividing by $\frac{1}{2}mR^2$ and identifying $-2E/(m r_0^2) = kc^2$:
+$$\left(\frac{\dot a}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$$
 
 ## the constant $k$
 
-the integration constant $E$ becomes the **spatial curvature parameter** $k$:
-- $E < 0$ ($k > 0$): bound system, will eventually recollapse. closed universe.
-- $E = 0$ ($k = 0$): marginally bound. flat universe.
-- $E > 0$ ($k < 0$): unbound, expands forever. open universe.
+the integration constant becomes the curvature constant of the RW metric:
+- $E < 0$ ($k > 0$): bound, recollapses (if $\Lambda = 0$). closed.
+- $E = 0$ ($k = 0$): marginally bound. flat.
+- $E > 0$ ($k < 0$): unbound, expands forever. open.
 
-so the energy of a test particle in a comoving frame **is** the curvature of the universe, in the Newtonian picture.
+in Newton $k$ is just energy; only GR says it is the spatial curvature (see [[Curvature parameter k]]).
 
-## what the Newtonian derivation gets right
+**checks.** $k = 0$: $\dot a^2 \propto a^{-1}$ gives $a \propto t^{2/3}$, the Einstein-de Sitter model (notes p. 0.12). $\rho_0 = 0$, $k = -1$: $\dot a = c$, the Milne model $R \propto t$ (p. 0.11). see [[Friedmann solutions]].
 
-- the **Friedmann equation form**: $H^2 \propto \rho - k/a^2$.
-- **density evolution** $\rho \propto a^{-3}$ for matter.
-- **expansion dynamics**: $a(t) \propto t^{2/3}$ for matter, $t^{1/2}$ for radiation in flat universes.
-- **critical density** $\rho_c = 3H_0^2/(8\pi G)$ as the marginal value separating bound / unbound.
+## why it is not enough (notes section 0.5)
 
-## what the Newtonian derivation gets wrong
+the notes list the problems (p. 0.13, slide 19):
+- it "cannot include into the analysis the relativistic particle components" (photons): **pressure** gravitates in GR, $\rho + 3p/c^2$ in the acceleration equation.
+- in Newton "the gravitational information travels at infinite speed", so local dynamics would feel events at infinite distance; in GR the finite speed of light limits the sphere of influence.
+- $\Lambda$ has no natural place.
 
-- **pressure**: doesn't appear in the Newtonian derivation (mass is the only source). but in GR, pressure also gravitates: $\rho + 3p$ in the acceleration equation. so radiation ($p = \rho/3$) decelerates more strongly than the Newtonian expectation.
-- **cosmological constant $\Lambda$**: needs to be added by hand in Newton, with no clear physical interpretation. in GR it's a natural conserved tensor.
-- **light bending + redshift**: needs GR.
+historically the order is the reverse: Friedmann (1922) got the equations from GR, and Milne and McCrea (1934) later showed the Newtonian shortcut.
 
-## the conceptual punchline
+the notes also stress that the GR equations (0.2) "without the relativistic terms $p$ and $\Lambda$ are perfectly consistent with what we previously found by simple application of the Newtonian gravity theory" (p. 0.14).
 
-the Friedmann equation is **Newtonian energy conservation in disguise**. the spatial curvature parameter $k$ is just the Newtonian energy of a comoving test particle. this is one of the most surprising connections between GR + Newtonian gravity.
+## what the professor stresses
 
-historically: Friedmann (1922) derived these equations from GR. McCrea + Milne (1934) showed the Newtonian shortcut. modern cosmology textbooks usually start with the Newtonian version + then upgrade to GR for pressure + lensing.
+- Gauss's theorem: only the interior mass matters (p. 0.11).
+- the chain force, comoving coordinates, mass conservation, integral (slide 15).
+- the two reasons GR is needed: relativistic components and finite signal speed (p. 0.13).
 
-## worked example
+## likely oral questions
 
-the escape condition for a shell of radius $R$ is $\dot R^2 = 2GM/R$. with $M = \frac{4\pi}{3}\rho R^3$ and $\dot R = HR$:
+- *derive the Friedmann equation in Newtonian physics.* steps 1-5.
+- *what is $k$ in the Newtonian picture?* the (scaled) total energy of a comoving shell.
+- *what does Newton miss?* pressure as a source of gravity, $\Lambda$, causal structure.
 
-$$H^2 = \frac{8\pi G}{3}\rho \quad\Longrightarrow\quad \rho_c = \frac{3H^2}{8\pi G}$$
+## where it goes wrong
 
-the critical density is the density at which the shell has exactly the escape velocity.
+- choosing a centre seems to break homogeneity. it works because any point can be the centre and the result is the same.
+- the acceleration equation with pressure, $\ddot a/a = -\frac{4\pi G}{3}(\rho + 3p/c^2)$, cannot come from Newton.
+
+## sources
+
+- course notes, Section 0, pp. 0.10-0.14
+- Rodighiero slides, Chapter 0, slides 15-16, 19
+- Wikipedia, [Friedmann equations](https://en.wikipedia.org/wiki/Friedmann_equations)
+
+## see also
+
+- [[Newtonian Friedmann derivation]]
+- [[Friedmann equations]]
+- [[GR Friedmann with Lambda]]
+- [[Friedmann solutions]]
+- [[Friedmann models]]
+- [[Curvature parameter k]]
+- [[Cosmological principle]]
+- [[Density parameters]]
+- [[Observational_Cosmology_MOC]]
+
+## changes 2026-11-29
+
+- added the notes' force-route derivation (Gauss, mass conservation, first integral), the professor's reasons for GR, figure, sources.
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -71,23 +108,6 @@ the critical density is the density at which the shell has exactly the escape ve
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Newtonian Friedmann derivation]]
-- [[Friedmann equations]]
-- Friedmann equations with Λ
-- [[Friedmann models]]
-- [[Spatial curvature parameter k]]
-- [[Cosmological principle]]
-- [[Density parameters]]
-- Q18 - derive the acceleration equation
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]
-
-

@@ -49,7 +49,7 @@ Law 3 follows because natural light's perpendicular polarization components orig
 
 traditional Young's double-slit masks with polarizers lose $>95\%$ of light intensity. a modern, high-efficiency setup by Ivković, Jovanović, and Obradović (*Eur. J. Phys.* **45** 035303, 2024) uses an **Iceland spar (calcite $\text{CaCO}_3$) crystal** and a **diverging lens**.
 
-![../../07_Images/Interferometry/ivkovic_2024_fig2.png](../../assets/images/ivkovic_2024_fig2.png)
+![ivkovic_2024_fig2.png](../../assets/images/ivkovic_2024_fig2.png)
 *Figure 2: schematic of the experimental setup with calcite crystal and diverging lens for red (a) and green (b) lasers.*
 
 ### what makes it work - the diverging lens
@@ -58,30 +58,30 @@ placing a negative (diverging) lens after the calcite crystal rapidly expands th
 
 changing the distance of the lens from the calcite crystal alters the degree of spot overlap and fringe period $\Delta x$:
 
-![../../07_Images/Interferometry/ivkovic_2024_fig4_rg.png](../../assets/images/ivkovic_2024_fig4_rg.png)
+![ivkovic_2024_fig4_rg.png](../../assets/images/ivkovic_2024_fig4_rg.png)
 *Figure 4: greater spot overlap photos. (a, b) without analyzer: no fringes (Law 1). (c, d) with analyzer: sharp fringes appear (Law 4).*
 
-![../../07_Images/Interferometry/ivkovic_2024_fig5_rg.png](../../assets/images/ivkovic_2024_fig5_rg.png)
+![ivkovic_2024_fig5_rg.png](../../assets/images/ivkovic_2024_fig5_rg.png)
 *Figure 5: less spot overlap photos on screen without (a, b) and with (c, d) analyzer.*
 
 ### 1D intensity distributions
 
 processing smartphone photos in quantitative image software (ImageJ/SciPy) yields 1D spatial intensity curves $I(x)$:
 
-![../../07_Images/Interferometry/ivkovic_2024_fig6_rg.png](../../assets/images/ivkovic_2024_fig6_rg.png)
+![ivkovic_2024_fig6_rg.png](../../assets/images/ivkovic_2024_fig6_rg.png)
 *Figure 6: greater overlap cropped fringe photos (a, b) and extracted 1D intensity curves (c, d) for red and green light.*
 
-![../../07_Images/Interferometry/ivkovic_2024_fig7.png](../../assets/images/ivkovic_2024_fig7.png)
+![ivkovic_2024_fig7.png](../../assets/images/ivkovic_2024_fig7.png)
 *Figure 7: less overlap cropped fringe photos (a, b) and extracted 1D intensity curves (c, d).*
 
 ## the wire experiment reconstruction
 
 the same setup allows reconstructing Fresnel and Arago's original 1819 experiment with a thin metal wire ($\varnothing \approx 0.2-0.5\text{ mm}$):
 
-![../../07_Images/Interferometry/ivkovic_2024_fig1_rg.webp](../../assets/images/ivkovic_2024_fig1_rg.webp)
+![ivkovic_2024_fig1_rg.webp](../../assets/images/ivkovic_2024_fig1_rg.webp)
 *Figure 1: schematic diagrams of the wire experiment setup for red (a) and green (b) lasers.*
 
-![../../07_Images/Interferometry/ivkovic_2024_fig3_rg.png](../../assets/images/ivkovic_2024_fig3_rg.png)
+![ivkovic_2024_fig3_rg.png](../../assets/images/ivkovic_2024_fig3_rg.png)
 *Figure 3: wire experiment photos. (a, b) without analyzer: no fringes inside geometric shadow (Law 1). (c, d) with analyzer: sharp interference fringes appear in shadow (Law 4).*
 
 ## mathematical formulation and measurement
@@ -92,7 +92,7 @@ $$\Delta x = \lambda \cdot \frac{L}{d \cdot u} \implies \lambda = \frac{\Delta x
 
 where $u = d_S / d_L$ is the lens magnification (ratio of screen spot separation $d_S$ to lens position spot separation $d_L$), and $d$ is the calcite spot separation:
 
-![../../07_Images/Interferometry/ivkovic_2024_fig8.png](../../assets/images/ivkovic_2024_fig8.png)
+![ivkovic_2024_fig8.png](../../assets/images/ivkovic_2024_fig8.png)
 *Figure 8: calcite exit surface spots on graph paper ($d = 1.144\text{ mm}$ red, $d = 1.209\text{ mm}$ green).*
 
 ### experimental measurement table (Ivković et al. 2024)

@@ -4,7 +4,7 @@ title: "Photoelectric absorption"
 ---
 # X-ray Photoelectric Absorption
 
-In the complex [[Grazing incidence\|refractive index]] of a material:
+In the complex [[Grazing incidence|refractive index]] of a material:
 $$n = 1 - \delta + i\beta$$
 the imaginary part $\beta$ is directly related to **photoelectric absorption**.  
 It describes how X-ray photons are attenuated as they travel through matter.
@@ -27,7 +27,7 @@ $$E_{ph} \geq E_{bind}$$
 
 The photoelectric absorption cross-section depends strongly on photon energy and atomic number:
 $$\sigma_{ph} \propto \frac{Z^n}{E^3}$$
-with $n \approx 4$ to $5$.
+with $n \approx 4$–$5$.
 
 Key implications:
 - **Low energy** → absorption is very strong (high $\sigma$)
@@ -40,7 +40,7 @@ This is why **soft X-rays** ($\lesssim 1$ keV) are almost completely absorbed by
 
 ## Absorption Edges
 
-The cross-section is **not smooth**. It shows sharp discontinuities called **absorption edges** at energies corresponding to the binding energies of each electron shell.
+The cross-section is **not smooth** — it shows sharp discontinuities called **absorption edges** at energies corresponding to the binding energies of each electron shell.
 
 - Just **below** the edge: photon energy is insufficient to eject the electron → low absorption
 - Just **above** the edge: photoionization becomes possible → cross-section jumps up
@@ -67,7 +67,7 @@ $$\mu = n_{atoms} \cdot \sigma_{ph}$$
 Because photoelectric absorption is dominant at low X-ray energies:
 - Mirror coatings (e.g. Au, Ir, Pt) are chosen for **low $\beta$** to minimize absorption and maximize reflectivity
 - The **critical angle** $\theta_c \approx \sqrt{2\delta}$ sets the grazing incidence limit, but $\beta$ determines how much intensity is lost even below $\theta_c$
-- Detectors like [[CCDs for X-rays\|CCDs]] exploit photoelectric absorption: the incoming photon liberates a charge cloud proportional to $E_{ph}$
+- Detectors like [[CCDs for X-rays|CCDs]] exploit photoelectric absorption: the incoming photon liberates a charge cloud proportional to $E_{ph}$
 
 ---
 
@@ -83,7 +83,6 @@ Because photoelectric absorption is dominant at low X-ray energies:
 > **Exam tip:** photoelectric absorption is the *dominant* photon-matter interaction at X-ray energies below ~100 keV, above which Compton scattering takes over. See [[Compton scattering and pair production]].
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -94,7 +93,6 @@ Because photoelectric absorption is dominant at low X-ray energies:
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Atmospheric transmission]]
@@ -107,5 +105,4 @@ Because photoelectric absorption is dominant at low X-ray energies:
 - [[Photoionization rate]]
 - [[Processes of photon-matter interaction]]
 - [[Lab_High-Energy_MOC]]
-
 

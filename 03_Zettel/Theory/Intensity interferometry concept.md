@@ -18,8 +18,7 @@ this is sensitive to **second-order coherence**, bunching of photons due to ther
 
 ## why it works
 
-![Intensity interferometry setup correlating detector current fluctuations $\langle I_1 I_2\rangle$ from two separate light collectors.](../../assets/images/Intensity_interferometry_concept.svg)
-
+![Intensity_interferometry_concept.svg](../../assets/images/Intensity_interferometry_concept.svg)
 
 Hanbury Brown and Twiss (1956) showed that for a thermal source (any star), the intensity fluctuations at two separated points are *correlated* with magnitude:
 
@@ -117,22 +116,17 @@ intensity interferometers calibrate by measuring an unresolved (or known-diamete
 ![Sensitivity_and_modern_revival.jpeg](../../assets/images/Sensitivity_and_modern_revival.jpeg)
 *Sensitivity comparison and modern revival of stellar intensity interferometry using fast single-photon avalanche photodiodes (SPADs) and Cherenkov telescope arrays (CTA).*
 
-
 ![ivkovic_2024_fig1.png](../../assets/images/ivkovic_2024_fig1.png)
 *Ivkovic et al. (2024) Figure 1: Second-order intensity correlation $g^{(2)}(\tau)$ measurement setup and photon arrival time statistics.*
-
 
 ![ivkovic_2024_fig3.png](../../assets/images/ivkovic_2024_fig3.png)
 *Ivkovic et al. (2024) Figure 3: Optical telescope array geometry and baseline distribution for stellar angular diameter measurements.*
 
-
 ![ivkovic_2024_fig4.png](../../assets/images/ivkovic_2024_fig4.png)
 *Ivkovic et al. (2024) Figure 4: Spatial coherence function $\lvert g^{(2)}(d) - 1\rvert$ as a function of baseline separation for resolved stellar disks.*
 
-
 ![ivkovic_2024_fig5.png](../../assets/images/ivkovic_2024_fig5.png)
 *Ivkovic et al. (2024) Figure 5: Signal-to-noise ratio scaling of intensity interferometers vs photon flux and detector time resolution $\Delta t$.*
-
 
 ![ivkovic_2024_fig6.png](../../assets/images/ivkovic_2024_fig6.png)
 *Ivkovic et al. (2024) Figure 6: Reconstructed stellar surface brightness profile and limb-darkening constraints from intensity interferometry.*

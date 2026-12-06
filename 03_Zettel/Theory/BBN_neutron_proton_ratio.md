@@ -110,6 +110,28 @@ increasing $g_*$ (e.g. extra neutrino species, primordial gravitational waves) w
 
 ---
 
+## the professor's version (Observational Cosmology, Section 5)
+
+the course notes (Section 5, pp. 5.20-5.23; Rodighiero slides, Chapter 5, slides 36-37, 44) do the same physics with round numbers and temperatures in kelvin.
+
+1. **equilibrium** through the weak reactions [5.34], with the Boltzmann ratio
+$$N_n/N_p = \exp(-\Delta m\,c^2/kT) = \exp(-1.5\times10^{10}\,{\rm K}/T) \qquad [5.35]$$
+($\Delta m\,c^2 = 1.3$ MeV $\leftrightarrow 1.5\times10^{10}$ K).
+2. **freeze-out** at the end of the leptonic era, when neutrinos decouple and the leptons that drive [5.34] disappear (between $10^{10}$ K and $5\times10^9$ K, 1 to 4 s). the notes take $T = 10^{10}$ K:
+$$N_n/N_p = \exp(-1.5) \simeq 0.2, \qquad \frac{N_n}{N_n + N_p} = \frac{0.2}{1.2} \simeq 0.16$$
+3. **free decay** with the lifetime used in the notes, 886 s:
+$$\frac{N_n}{N_n + N_p} \simeq 0.16\,\exp(-t/886\ {\rm s}) \qquad [5.36]$$
+"the neutrons at this point are at risk to disappear completely in a time of fifteen minutes".
+4. **rescue** by nuclear burning at $T \simeq 10^9$ K, about 3 min, after the deuterium bottleneck. at $t \simeq 200$ s, $X_n \simeq 0.12$ and $Y = 2X_n \simeq 0.24$ [5.38]. see [[Big Bang nucleosynthesis]].
+
+the professor's 0.2 at $10^{10}$ K (0.86 MeV) is the same number as the $1/5$ from $T_F \approx 0.8$ MeV below. the notes' $\tau_n = 886$ s is an older value; the worked example below uses 879 s.
+
+likely oral questions:
+1. *why are there fewer neutrons than protons?* $m_n - m_p = 1.29$ MeV, so the Boltzmann factor favours protons once $kT \lesssim 1$ MeV, and after freeze-out neutrons also decay.
+2. *what fixes the freeze-out temperature?* the weak rate $\Gamma_w \propto T^5$ against $H \propto g_*^{1/2}T^2$; more relativistic species mean earlier freeze-out and more helium.
+
+sources for this section: course notes, Section 5, pp. 5.20-5.24, eqs. [5.34]-[5.38]; Rodighiero slides, Chapter 5, slides 36-37, 44; Wikipedia, [Big Bang nucleosynthesis](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis) (which names the neutron-proton ratio as one of the two cosmological inputs, with the baryon-to-photon ratio).
+
 ## worked example
 
 at freeze-out $T_F = 0.8$ MeV:
@@ -123,15 +145,6 @@ over the next three minutes free decay ($\tau_n = 879$ s) reduces it to $0.20 \t
 - the freeze-out temperature depends on $g_*$, so extra relativistic species raise $n/p$ and $Y_p$.
 - the neutron lifetime enters directly. its experimental value is still debated at the level of 10 s.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -141,9 +154,19 @@ over the next three minutes free decay ($\tau_n = 879$ s) reduces it to $0.20 \t
 - [[BBN_three_steps]]
 - [[BBN_predictions]]
 - [[Decoupling and freeze-out]]
+- [[Big Bang nucleosynthesis]]
+- [[Brief thermal history]]
+- [[Observational_Cosmology_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
+- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_NSE_initial_conditions]]
@@ -153,5 +176,4 @@ over the next three minutes free decay ($\tau_n = 879$ s) reduces it to $0.20 \t
 - [[Decoupling and freeze-out]]
 - [[Pop III remnants in UFDGs]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

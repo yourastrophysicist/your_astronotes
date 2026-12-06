@@ -22,7 +22,7 @@ $$G(x) = \int_{-\infty}^\infty T(x - s) \, \mathcal{L}(c \cdot s) \, ds$$
 
 ## 2. Unbroken Mathematical Formulation - The Gauss-Hermite Series Expansion
 
-Real galaxies rarely possess purely Gaussian velocity distributions due to orbital anisotropy, rotating disks, triaxiality, and central mass concentrations. To quantify subtle non-Gaussian shapes, the LOSVD is expanded as a Gauss-Hermite series (van der Marel & Franx 1993, Gerhard 1993).
+Real galaxies rarely possess purely Gaussian velocity distributions due to orbital anisotropy, rotating disks, triaxiality, and central mass concentrations. To quantify subtle non-Gaussian shapes, the LOSVD is expanded as a Gauss-Hermite series (van der Marel & Franx 1993; Gerhard 1993).
 
 $$\boxed{\mathcal{L}(v) = \frac{\gamma}{\sqrt{2\pi}\sigma} \exp\left(-\frac{y^2}{2}\right) \left[ 1 + \sum_{m=3}^M h_m H_m(y) \right]}$$
 
@@ -87,7 +87,7 @@ If a galaxy profile exhibits positive kurtosis ($h_4 > 0$), fitting a single sim
 
 ## 4. Extraction Technique - Penalized Pixel-Fitting (pPXF)
 
-Modern stellar kinematics are extracted from galaxy spectra using the **pPXF** method (Cappellari & Emsellem 2004, Cappellari 2017).
+Modern stellar kinematics are extracted from galaxy spectra using the **pPXF** method (Cappellari & Emsellem 2004; Cappellari 2017).
 1. A linear combination of optimal stellar population templates is constructed to eliminate template mismatch.
 2. The templates are convolved with a Gauss-Hermite parameterized LOSVD.
 3. The fit minimizes a penalized chi-squared.
@@ -100,33 +100,15 @@ Modern stellar kinematics are extracted from galaxy spectra using the **pPXF** m
 
 When illustrating LOSVD profiles on the blackboard.
 
-```text
-       L(v)
-        |
-        |              *             === Pure Gaussian (h3=0, h4=0)
-        |             / \            ... Leptokurtic (h4 > 0). Sharp peak + broad wings
-        |            /   \           === Platykurtic (h4 < 0). Flat top + steep cutoff
-        |           /  |  \
-        |          /   |   \
-        |         /    |    \
-        +========+=====+=====+=========> v
-                 -1    0    +1
-                       y = (v - V)/sigma
+![losvd_gauss_hermite.png](../../assets/images/losvd_gauss_hermite.png)
 
-   Asymmetric Skewness (h3).
-        |             *
-        |            / \
-        |           /   \
-        |          /     \.......    h3 > 0 - High-velocity tail extends to the right
-        +=========+======-+======+=====> v
-                 -1       0     +1
-```
+*Gauss-Hermite LOSVDs computed from van der Marel & Franx (1993): L(y) = G(y)[1 + h₃H₃(y) + h₄H₄(y)], y = (v − V)/σ. Left, h₃ = ±0.1 skews the profile toward one side. Right, h₄ > 0 is peaked with broad wings (leptokurtic), h₄ < 0 flat-topped (platykurtic).*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Dimensionless velocity $y = (v - V)/\sigma$ centered at $0$
 - **Vertical Axis** - Probability density $\mathcal{L}(v)$
 - **Gaussian Comparison** - Draw the standard bell curve ($h_3 = 0, h_4 = 0$) as reference
-- **Kurtosis Features** - Draw $h_4 > 0$ with a sharper central peak and higher tails at $|y| > 2$. Draw $h_4 < 0$ with a rounded/flattened top and rapid decay
+- **Kurtosis Features** - Draw $h_4 > 0$ with a sharper central peak and higher tails at $|y| > 2$; draw $h_4 < 0$ with a rounded/flattened top and rapid decay
 - **Skewness Features** - Draw $h_3 > 0$ with a steep left edge and a long right-hand trailing wing
 
 ---
@@ -173,7 +155,6 @@ When illustrating LOSVD profiles on the blackboard.
 *Line-of-Sight Velocity Distribution (LOSVD) definition - probability density of stellar velocities along line of sight.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -185,7 +166,6 @@ When illustrating LOSVD profiles on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Dark matter in elliptical galaxies]]
@@ -195,5 +175,4 @@ When illustrating LOSVD profiles on the blackboard.
 - [[Stellar dynamics SMBH masses]]
 - [[Stellar kinematics measurements]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

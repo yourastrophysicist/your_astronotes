@@ -31,7 +31,7 @@ each transition can have multiple physical channels:
 
 modern codes (Cloudy, MAPPINGS, MOCASSIN) include all of these and solve the full SE for tens to hundreds of levels per ion.
 
-## simplification - two-level atom
+## simplification: two-level atom
 
 for many practical questions (forbidden line emission, single-doublet ratios), the **two-level atom** approximation (one ground + one excited) gives a useful closed-form solution. see [[Two-level atom]] for the full derivation.
 
@@ -47,8 +47,8 @@ $$j_\nu = n_u\,A_{ul}\,h\nu_{ul} \cdot \phi(\nu)/(4\pi)$$
 so to predict line strengths in non-LTE, you **must** solve SE rather than just use Boltzmann.
 
 key examples:
-- **forbidden lines** in HII regions: $A_{ul}$ is small, so the upper level is depopulated only by collisional de-excitation. SE links the population to $T_e$ and $n_e$.
-- **chromospheric lines** in cool stars: radiation pumping competes with collisions. explicit NLTE.
+- **forbidden lines** in HII regions: $A_{ul}$ is small, so the upper level is depopulated only by collisional de-excitation; SE links the population to $T_e$ and $n_e$.
+- **chromospheric lines** in cool stars: radiation pumping competes with collisions; explicit NLTE.
 - **stellar wind lines**: photon-driven, strongly NLTE.
 
 ## the SE algorithm in nebular codes
@@ -67,16 +67,8 @@ this is the photoionisation equilibrium calculation (Cloudy, MAPPINGS V).
 ## Figures
 
 ![spec_notes_fig5-05_scheme_of_a_3_level_atom.png](../../assets/images/spec_notes_fig5-05_scheme_of_a_3_level_atom.png)
-*Figure 5.5 of Ciroi's notes: Scheme of a 3–level atom: electrons at level 3 decay to level 2 and 1, electrons at level 2 decay to level 1.* (Ciroi's notes, p. 69)
+*Figure 5.5 of Ciroi's notes: Scheme of a 3–level atom: electrons at level 3 decay to level 2 and 1, electrons at level 2 decay to level 1.* (notes p. 69)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Detailed balance**. "In thermodynamics, the principle of detailed balance says that every process of energy transfer in one direction must also allow energy transfer in the opposite direction, and in equilibrium, the flux in both directions must be equal. For example, the principle can be used in kinetic systems which are decomposed into elementary processes (collisions, or steps, or elementary reactions)." ([Wikipedia](https://en.wikipedia.org/wiki/Detailed_balance))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -90,8 +82,18 @@ this is the photoionisation equilibrium calculation (Cloudy, MAPPINGS V).
 - [[Photoionisation balance]]
 - [[Source function]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 59, 60, 61, 64
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Detailed balance**. "In thermodynamics, the principle of detailed balance says that every process of energy transfer in one direction must also allow energy transfer in the opposite direction, and in equilibrium, the flux in both directions must be equal. For example, the principle can be used in kinetic systems which are decomposed into elementary processes (collisions, or steps, or elementary reactions)." ([Wikipedia](https://en.wikipedia.org/wiki/Detailed_balance))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional excitation rate]]
@@ -103,5 +105,4 @@ this is the photoionisation equilibrium calculation (Cloudy, MAPPINGS V).
 - [[Source function]]
 - [[Two-level atom]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

@@ -2,83 +2,72 @@
 layout: "default"
 title: "Protocluster detection techniques"
 ---
-**protoclusters** are the high-redshift progenitors of today's galaxy clusters. caught in the act of assembling at $z = 2$ to $7$, they're the **birth sites** of the most massive structures in the universe. detecting them requires specialised techniques because they're rare + their members are typical galaxies (not dramatically brighter).
+**protoclusters** are the unvirialised high-redshift ($z \gtrsim 2$) progenitors of today's galaxy clusters ($M_{z=0} \gtrsim 10^{14}\,M_\odot$), spread over $10-30$ comoving Mpc and detected via galaxy overdensities, biased tracers, sub-mm starbursts, and IGM tomography rather than X-ray or SZ emission.
 
-## what is a protocluster
+## definition
 
-a region in the early universe ($z \gtrsim 2$) that **will collapse** into a galaxy cluster ($M \gtrsim 10^{14}\,M_\odot$) by $z = 0$. at high $z$:
-- the structure is still **forming**.
-- mass is distributed across $\sim 10$ to $30$ Mpc comoving (Chiang et al. 2013).
-- contains **overdensities** of typical galaxies, not yet a virialised cluster.
+Wikipedia ([Galaxy cluster](https://en.wikipedia.org/wiki/Galaxy_cluster)): a protocluster is a high-redshift overdense region of galaxies and dark matter that has not yet virialised but will gravitationally collapse into a bound galaxy cluster by the present epoch ($z = 0$).
 
-so protoclusters are **diffuse, large, hard to find**, but central to understanding cluster formation.
+the professor (Protocluster Lecture 1, `O.C. Protocluster - lecture 1.pdf`, slides 1-42; Lecture 2, `O.C. Protocluster -lecture 2.pdf`, slides 1-92; Overzier 2016; Chiang et al. 2013, 2017): in AY 2024/2025 protoclusters replace original Section 7 (primordial universe). Traditional cluster finders (X-ray, SZ, red sequence) fail above $z \sim 2$ for both technical ($(1+z)^{-4}$ surface-brightness dimming) and astrophysical reasons (no hot virialised ICM yet, and the universe at $z = 2.5$ is only $\sim 2.6$ Gyr old, leaving little time to build a red sequence).
 
-## detection techniques
+![obscos_deck_ch7a_s12.png](../../assets/images/obscos_deck_ch7a_s12.png)
+*Summary of why classical cluster searches (X-ray, SZ, red sequence, photo-$z$) struggle at $z \gtrsim 2$, alongside Wang et al. (2016/2018) at $z=2.5$ and Muldrew et al. (2015) showing a $10^{14.8}\,h^{-1}\,M_\odot$ cluster collapsing from $\sim 30\,h^{-1}$ Mpc at $z=2$ to a compact core at $z=0$ (Protocluster Lecture 1, slide 12).*
 
-### 1. Lyman-alpha emitters (LAEs) overdensities
+## relating galaxy overdensity to descendant mass
 
-**narrow-band imaging** at the redshifted Ly-α wavelength reveals galaxies with strong Ly-α emission. count them in narrow $z$-slices. overdensities of LAEs trace protoclusters.
+from a measured galaxy overdensity $\delta_g = (\rho_g - \bar\rho_g)/\bar\rho_g$ in a comoving volume $V$ using tracers of linear bias $b$, the estimated $z = 0$ cluster mass is
+$$M_{z=0} = \bar\rho_{m,0}\,V\left(1 + \frac{\delta_g}{b}\right)$$
+with $\bar\rho_{m,0} \approx 4.0\times 10^{10}\,M_\odot\,\text{Mpc}^{-3}$ (Planck18, my check), a $(15\,\text{Mpc})^3$ volume with $\delta_m = \delta_g/b \approx 1$ collapses to $M_{z=0} \approx 2.7\times 10^{14}\,M_\odot$ (my check). Simulations (Chiang et al. 2013; Muldrew et al. 2015; Lovell et al. 2018) calibrate $M_{z=0}$ against $\delta_g$ across $z = 2-5$, showing a trade-off: higher $\delta_g$ thresholds give lower contamination (higher purity) at the cost of higher incompleteness.
 
-example: Ouchi et al. SSA22 protocluster at $z = 3.1$. imaged in narrow band at $\lambda = 4977$ Å. shows clear LAE overdensity (factor $\sim 3$ above average).
+![obscos_deck_ch7b_s06.png](../../assets/images/obscos_deck_ch7b_s06.png)
+*Simulated relation between present-day descendant cluster mass $\log(M_{z=0}/M_\odot)$ and galaxy overdensity $\delta_{\rm gal}$ at $z = 2.1, 3.1, 4.0, 5.0$ (Lovell+18, Chiang+13, Muldrew+15, Wang+21; Protocluster Lecture 2, slide 6).*
 
-### 2. Lyman-break galaxies (LBGs) overdensities
+## the six observational detection techniques
 
-LBGs are galaxies identified by their Lyman-break dropout in broadband colors. select LBGs in a narrow $z$ slice + look for overdensities.
+1. **biased tracers (HzRGs and QSOs):** targeted imaging around high-$z$ radio galaxies and luminous quasars that sit in massive halos. Canonical example: the Spiderweb Galaxy (MRC 1138-262 at $z = 2.16$). High hit rate, but biased toward AGN-hosting environments.
+2. **narrow-band Lyman-$\alpha$ emitter (LAE) overdensities:** narrow-band filters ($\Delta\lambda \sim 50-100\,\text{Å}$) tuned to $1216(1+z)\,\text{Å}$ isolate thin redshift slices ($\Delta z \sim 0.05$), beating projection noise. Example: SSA22 at $z = 3.09$ ($\delta \sim 3-6$). Misses dusty and quiescent members.
+3. **broadband LBG and photo-$z$ overdensities:** wide-field surveys (COSMOS, VIPERS, VUDS; e.g. PClJ0227-0421 at $z = 3.3$, Lemaux et al. 2014; Hyperion at $z = 2.45$). Less biased, but photo-$z$ errors ($\Delta z \sim 0.1-0.3$) dilute overdensity contrast.
+4. **sub-mm / IR dusty starburst overdensities:** Herschel/Planck cold spots followed up with ALMA/SCUBA-2 exploit the negative $K$-correction in the sub-mm. Example: SPT2349-56 at $z = 4.3$ ($\ge 14$ dusty galaxies inside $\sim 130$ kpc).
+5. **Lyman-$\alpha$ tomography (IGM absorption):** 3D maps of neutral H absorption against dense background galaxies (CLAMATO, LATIS at $z \sim 2.3-2.5$) trace the dark-matter potential directly without galaxy-bias dependence.
+6. **spectroscopic and IFU confirmation:** multi-object spectroscopy (VLT/VIMOS, Keck, JWST/NIRSpec) and IFUs (MUSE, KCWI) confirm physical association ($\Delta v \lesssim 1000$ km/s); JWST now confirms protoclusters out to $z = 7-10$.
 
-protoclusters at $z = 3$ to $6$ identified this way. Pérez-González et al. + Overzier reviews.
+## what the professor stresses
 
-### 3. IR / sub-mm-selected protoclusters
+- why X-ray, SZ, and red-sequence methods fail at $z > 2$ (Lecture 1, slide 12; Lecture 2, slide 4).
+- the reversal (or flattening) of the star-formation-density relation at high $z$: unlike local clusters (quenched red sequence), high-$z$ protoclusters are sites of intense star formation contributing $20\%-50\%$ of cosmic SFRD at $z > 2$ (Lecture 1, slides 7-9; Chiang et al. 2017).
+- the purity vs completeness trade-off when selecting by $\delta_{\rm gal}$ and the necessity of large spectroscopic surveys (VIPERS, VUDS) or Ly$\alpha$ tomography (Lecture 2, slides 6, 20-24).
 
-dusty star-forming galaxies cluster at high $z$. **sub-mm number-density overdensities** in deep ALMA / Herschel maps reveal protoclusters.
+## likely oral questions
 
-example: SPT2349 protocluster at $z = 4.3$, $\sim 14$ massive dusty galaxies in $\sim 100$ kpc, found by SPT.
-
-### 4. radio galaxy / AGN tracers
-
-**high-$z$ radio galaxies (HzRGs)** + **QSOs** sit at the centres of massive overdensities. selecting around them reveals protoclusters.
-
-example: Spider Web Galaxy MRC 1138-262 at $z = 2.16$, surrounded by an overdensity of star-forming + dusty galaxies.
-
-### 5. spectroscopic confirmation
-
-regardless of selection technique, **spectroscopy** confirms membership. measure $z$ for tens of candidate galaxies in the patch + check that they sit in a narrow $\Delta z$ slice.
-
-modern: VIMOS, MOSDEF, KMOS surveys + JWST NIRSpec.
-
-### 6. IFU mapping (JWST era)
-
-JWST + KCWI + MUSE provide IFU spectra of large fields. simultaneously identify $z$ + properties of $\sim 100$s of galaxies per field. accelerated protocluster identification.
-
-## the protocluster reviews
-
-key papers:
-- **Overzier 2016** (A&A Rev): full review of protocluster detection + properties.
-- **Chiang et al. 2013, 2017**: simulations + theoretical mass estimates for protoclusters.
-
-## the link to today's clusters
-
-each protocluster will form a present-day rich cluster:
-- $z = 2$ protoclusters $\to$ Virgo-Coma-class clusters.
-- $z = 3$ protoclusters $\to$ same.
-- $z = 6+$ protoclusters $\to$ richest clusters.
-
-abundance + properties of $z \sim 2$ protoclusters constrain $\sigma_8$ + dark-energy equation of state.
-
-## the science
-
-protoclusters reveal:
-- **galaxy formation in dense environments** at the peak of cosmic SF.
-- **early quenching mechanisms**: ram-pressure stripping, harassment, virial heating.
-- **AGN feedback** on protogalaxies.
-- **BCG progenitors**: how today's brightest cluster galaxies formed.
-- **mass assembly history**: progenitor-descendant matching with simulations.
-
-JWST is currently changing this field with **spectroscopically confirmed protoclusters at $z = 7$ to $10$**.
+- *why can we not find protoclusters at $z = 4$ with X-rays or SZ?* surface-brightness dimming $(1+z)^{-4}$ kills X-ray flux, and more fundamentally the protocluster is not yet virialised so it lacks a shock-heated $10^7-10^8$ K ICM needed for both X-ray bremsstrahlung and thermal SZ.
+- *why is narrow-band LAE selection better than broadband photo-$z$ for contrast, and what is its bias?* narrow-band filters slice $\Delta z \sim 0.05$ instead of $\sim 0.2$, minimising foreground/background projection dilution, but LAEs miss dusty star-forming galaxies and quiescent members.
 
 ## where it goes wrong
 
-- an overdensity in projection is not a bound structure. spectroscopic redshifts are needed.
-- protoclusters are not virialized, so no X-ray emission is expected.
+- assuming a $z = 3$ protocluster is $1-2$ Mpc across like Coma; its Lagrangian footprint is $10-30$ comoving Mpc (Muldrew et al. 2015).
+- claiming a photo-$z$ overdensity is a confirmed protocluster without spectroscopic redshift confirmation.
+
+## sources
+
+- Protocluster Lecture 1 (`O.C. Protocluster - lecture 1.pdf`, slides 1-42) and Lecture 2 (`O.C. Protocluster -lecture 2.pdf`, slides 1-92)
+- Overzier 2016, A&ARv 24, 14, [arXiv:1610.05201](https://arxiv.org/abs/1610.05201)
+- Chiang, Overzier & Gebhardt 2013, ApJ 779, 127, [arXiv:1310.2938](https://arxiv.org/abs/1310.2938)
+- Chiang et al. 2017, ApJL 844, L23, [arXiv:1705.01634](https://arxiv.org/abs/1705.01634)
+- Wikipedia, [Galaxy cluster](https://en.wikipedia.org/wiki/Galaxy_cluster)
+
+## changes 2026-11-29
+
+- enriched from Protocluster Lectures 1 and 2, embedded slides 12 (L1) and 6 (L2), added descendant-mass formula, verified Overzier 2016 and Chiang 2013/2017 arXiv IDs, Wikipedia definition, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Spherical collapse]]
+- [[Press-Schechter formalism]]
+- [[Cosmic star formation history]]
+- [[High-redshift galaxy selection and Lyman break technique]]
+- [[Cosmic dawn and high-redshift galaxies with JWST]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -91,24 +80,6 @@ JWST is currently changing this field with **spectroscopically confirmed protocl
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Galaxy clusters and overview of evolution]]
-- [[Lyman alpha SFR tracer]]
-- [[Photometric redshifts]]
-- [[Deep-field surveys]]
-- [[Cosmic star formation history]]
-- [[Madau plot]]
-- [[Spherical collapse]]
-- [[Press-Schechter halo mass function]]
-- [[High-z galaxies with JWST]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]
-
-

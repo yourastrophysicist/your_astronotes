@@ -2,7 +2,7 @@
 layout: "default"
 title: "Color-magnitude diagrams of clusters"
 ---
-![](../../assets/images/Pasted%2520image%252020260914195153.png)
+![Pasted image 20260914195153.png](../../assets/images/Pasted%20image%2020260914195153.png)
 a **color-magnitude diagram** (CMD) is the observational version of the [[HR diagram]]: $M_V$ (or $M_X$) vs a color (e.g. $B-V$, $g-r$, or $V-I$). for stellar **clusters** specifically, all stars share the same age, metallicity, and distance, so a cluster CMD is a direct diagnostic of all four parameters: age, $Z$, distance modulus, and reddening. milone et al. 2025 (A&A 696, 221) provides the modern reference CMD for NGC 6397 ($\sim 13.5$ Gyr), used as the canonical example throughout the course.
 
 ## why clusters
@@ -94,17 +94,6 @@ mixed-age, metal-poor populations. CMDs show extended MS + RGB + multiple turnof
 - dust that varies across the cluster broadens all the sequences along the reddening vector.
 - equal-mass binaries form a second sequence $0.75$ mag above the main sequence.
 - in an isochrone fit, distance, reddening, age and metallicity are partly degenerate. I fix what I can from independent data.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Hertzsprung–Russell diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/HRDiagram.png?width=600)
-*Lead figure of the Wikipedia article Hertzsprung–Russell diagram* ([Commons file page](https://commons.wikimedia.org/wiki/File:HRDiagram.png), Richard Powell, CC BY-SA 2.5, as used on the Wikipedia article [Hertzsprung–Russell diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
-
-- **Hertzsprung–Russell diagram**. "A Hertzsprung–Russell diagram (abbreviated as H–R diagram, HR diagram or HRD) is a scatter plot of stars showing the relationship between the stars' absolute magnitudes or luminosities and their stellar classifications or effective temperatures. It is also sometimes called a color magnitude diagram." ([Wikipedia](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -227,7 +216,16 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 *Figure P01-27: LAntonino_p01_25.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Hertzsprung–Russell diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/HRDiagram.png?width=600)
+*Lead figure of the Wikipedia article Hertzsprung–Russell diagram* ([Commons file page](https://commons.wikimedia.org/wiki/File:HRDiagram.png), Richard Powell, CC BY-SA 2.5, as used on the Wikipedia article [Hertzsprung–Russell diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
+
+- **Hertzsprung–Russell diagram**. "A Hertzsprung–Russell diagram (abbreviated as H–R diagram, HR diagram or HRD) is a scatter plot of stars showing the relationship between the stars' absolute magnitudes or luminosities and their stellar classifications or effective temperatures. It is also sometimes called a color magnitude diagram." ([Wikipedia](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age dating from the WD luminosity function]]
@@ -283,5 +281,4 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Yellow stragglers and sub-subgiants]]
 - [[Observational_Astrophysics_MOC]]
 - [[Stellar_Astrophysics_MOC]]
-
 

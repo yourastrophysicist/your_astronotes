@@ -46,14 +46,18 @@ then $a$ is in radians, and the surface distance is $d = a R_\oplus$ with $R_\op
 
 ### worked example - Helsinki to La Palma
 
-with $\phi_1 = 60°, \lambda_1 = 25°$ (Helsinki) and $\phi_2 = 28.7°, \lambda_2 = -17.5°$ (La Palma):
+with $\phi_1 = 60.0°, \lambda_1 = 25.0°$ (Helsinki) and $\phi_2 = 28.7°, \lambda_2 = -17.9°$ (La Palma):
 
-$A = \lambda_1 - \lambda_2 = 42.5°$
+$\Delta\lambda = \lambda_1 - \lambda_2 = 42.9°$
 
-substituting (numbers from the slides): $\cos a = 0.732 \cdot 0.5 \cdot 0.877 + 0.866 \cdot 0.48 = 0.32 + 0.416 = 0.72$
+substituting into the spherical cosine rule:
+$$\cos\theta = \sin 60.0^\circ\sin 28.7^\circ + \cos 60.0^\circ\cos 28.7^\circ\cos 42.9^\circ \approx 0.7372$$
 
-so $a = 42.5° = 0.74$ rad, and
-$$d = a \cdot R_\oplus = 0.74 \cdot 6400 = 4748~\text{km}$$
+so $\theta \approx 42.51^\circ \approx 0.7419$ rad, and
+$$d = R_\oplus \theta \approx 6400 \times 0.7419 \approx 4748~\text{km}$$
+using the mean Earth radius $R = 6371$ km gives $d \approx 4727$ km (on a spherical Earth; precise geodesy uses an oblate reference ellipsoid).
+
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 1; 1.1 slides 12-14.
 
 ![sphereastro-18.png](../../assets/images/sphereastro-18.png)
 
@@ -72,17 +76,6 @@ so by measuring how high Polaris sits above the northern horizon, I directly rea
 - one arcminute of latitude is one nautical mile, 1.852 km, everywhere. one degree of longitude shrinks as $\cos\phi$.
 - geodetic and geocentric latitude differ by up to $11.5'$ because the Earth is flattened.
 - the sign convention of longitude. east positive is the modern standard, but older tables use west positive.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Geographic coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/FedStats_Lat_long.svg?width=600)
-*A simple figure explaining latitude and longitude* ([Commons file page](https://commons.wikimedia.org/wiki/File:FedStats_Lat_long.svg), Unknown authorUnknown author, Public domain, as used on the Wikipedia article [Geographic coordinate system](https://en.wikipedia.org/wiki/Geographic_coordinate_system))
-
-- **Geographic coordinate system**. "A geographic coordinate system (GCS) is a spherical or geodetic coordinate system for measuring and communicating positions directly on Earth as latitude and longitude. It is the simplest, oldest, and most widely used type of the various spatial reference systems that are in use, and forms the basis for most others." ([Wikipedia](https://en.wikipedia.org/wiki/Geographic_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -109,7 +102,16 @@ so by measuring how high Polaris sits above the northern horizon, I directly rea
 *Application of spherical cosine law to terrestrial navigation.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Geographic coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/FedStats_Lat_long.svg?width=600)
+*A simple figure explaining latitude and longitude* ([Commons file page](https://commons.wikimedia.org/wiki/File:FedStats_Lat_long.svg), Unknown authorUnknown author, Public domain, as used on the Wikipedia article [Geographic coordinate system](https://en.wikipedia.org/wiki/Geographic_coordinate_system))
+
+- **Geographic coordinate system**. "A geographic coordinate system (GCS) is a spherical or geodetic coordinate system for measuring and communicating positions directly on Earth as latitude and longitude. It is the simplest, oldest, and most widely used type of the various spatial reference systems that are in use, and forms the basis for most others." ([Wikipedia](https://en.wikipedia.org/wiki/Geographic_coordinate_system))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -121,5 +123,4 @@ so by measuring how high Polaris sits above the northern horizon, I directly rea
 - [[Time keeping in astronomy]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

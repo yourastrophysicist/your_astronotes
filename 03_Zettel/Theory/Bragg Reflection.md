@@ -93,7 +93,6 @@ The same physics, Bragg diffraction, is used in **X-ray crystal spectrometers**:
 - different wavelengths are diffracted at different angles → natural spectrometer, used in solar X-ray spectrometers and some lab instruments, but not in modern large-area X-ray telescopes (replaced by gratings for spectroscopy)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -101,10 +100,8 @@ The same physics, Bragg diffraction, is used in **X-ray crystal spectrometers**:
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[A Brief History of X-ray and Gamma-ray Missions]]
 - [[Lab_High-Energy_MOC]]
-
 

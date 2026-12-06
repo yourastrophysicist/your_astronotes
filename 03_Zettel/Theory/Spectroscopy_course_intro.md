@@ -23,7 +23,7 @@ every diagnostic in this course lives in one of two regimes:
 - **`intro_spec.pdf`**: instrumentation focus. diffraction $\to$ gratings $\to$ spectrographs $\to$ stellar classification $\to$ object catalogue.
 - **`notes_28Jul2021.pdf`**: theory focus. atomic spectroscopy $\to$ level populations $\to$ radiative transport $\to$ line physics $\to$ photoionisation equilibrium $\to$ thermal balance.
 
-read together: the theory volume tells you *why* a line forms. the instrumentation volume tells you *how* you measure it.
+read together: the theory volume tells you *why* a line forms; the instrumentation volume tells you *how* you measure it.
 
 ## the seven examinable categories of diagnostic
 
@@ -40,10 +40,10 @@ oral exam questions almost always sit in one of these:
 ## Figures
 
 ![spec_slide20_stellar_spectra_n_m_e.png](../../assets/images/spec_slide20_stellar_spectra_n_m_e.png)
-*Stellar spectra, absorption from level n to m, Na I lines, Ciroi's slides* (Ciroi's slides, slide 20)
+*Stellar spectra, absorption from level n to m, Na I lines, Ciroi's slides* (slide 20)
 
 ![spec_slide21_25000_50000_k_9000_10000.png](../../assets/images/spec_slide21_25000_50000_k_9000_10000.png)
-*Spectra from 25000 to 3000 K, Ciroi's slides* (Ciroi's slides, slide 21)
+*Spectra from 25000 to 3000 K, Ciroi's slides* (slide 21)
 <!-- /spec-figures -->
 
 ## see also
@@ -53,10 +53,11 @@ oral exam questions almost always sit in one of these:
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - Exams summer 2026 master plan
 
+## Vault Connections
 
+- **Prof source**: intro_spec.pdf (37 slides) and notes_28Jul2021.pdf (119 pp.)
 
 ## Linked References
 
 - [[Astronomical_Spectroscopy_MOC]]
-
 

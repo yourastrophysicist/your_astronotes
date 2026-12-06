@@ -153,42 +153,13 @@ The detection definitively confirmed prograde Schwarzschild precession, ruling o
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-```
-        S2 ASTROMETRIC ORBIT AROUND SGR A* (RA - DEC PLANE)
-   Dec Offset (arcsec)
-      +0.2 +                                .--.
-           |                             .-'    '-.  Apocenter (r_a ~ 1960 AU)
-           |                           .'          '.
-      +0.1 +                          /              \
-           |                         |                |
-           |                         |                |  Major axis ~ 0.25"
-       0.0 +---------(Sgr A*)-------|----------------|------------------
-           |           *             \                /
-           |         Pericenter       '.            .'
-      -0.1 +       (r_p ~ 120 AU)       '-.      .-'
-           |      v_p ~ 7650 km/s          '----'
-      -0.2 +
-           +===+===========+===========+===========+===========+
-             +0.2        +0.1         0.0        -0.1        -0.2
-                                RA Offset (arcsec)
+![paper_gravity2018_fig2.png](../../assets/images/paper_gravity2018_fig2.png)
 
-        ENCLOSED MASS M(<r) VERSUS RADIUS (BLACKBOARD GRAPH)
-   log10 M(<r) / M_sun
-       8 +
-         |                                           Stellar Cluster
-       7 +                                           M(<r) ~ r^1.2
-         |                      PLATFORM OF SGR A*
-       6 +======[=================================]...................
-         |      | M_BH = 4.15 x 10^6 M_sun         - 
-       5 +      |                                  - 
-         |      | (Flat Keplerian shelf)           - 
-       4 +      |                                  - 
-         |      |                                  - 
-       3 +      |                                  - 
-         +======+=================================+===================+
-               10^2                             10^5                10^7
-             r_p (120 AU)                   0.5 pc (r_infl)        r (AU)
-```
+*The S2 orbit around Sgr A*, 1992 to 2018. Left, the projected orbit (SHARP, NACO, GRAVITY astrometry); top right, radial velocity (NIRC2, SINFONI); bottom right, the 2018 pericentre passage. GRAVITY Collaboration (2018), Fig. 2, [arXiv:1807.09409](https://arxiv.org/abs/1807.09409).*
+
+![paper_genzel2010_fig5_1_1.png](../../assets/images/paper_genzel2010_fig5_1_1.png)
+
+*Enclosed mass against radius in the central parsecs (R₀ = 8.3 kpc): S2, the S-stars, the clockwise disk and the circumnuclear disk all sit on a flat line, a point mass of about 4×10⁶ M☉. The stellar cluster only adds mass beyond about 1 pc. Genzel, Eisenhauer & Gillessen (2010), Fig. 5.1.1, [arXiv:1006.0064](https://arxiv.org/abs/1006.0064).*
 
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the astrometric ellipse of S2 in the coordinate plane of Right Ascension and Declination offsets. Clearly place Sgr A* at the primary focus, not at the geometric center of the ellipse.

@@ -18,7 +18,7 @@ Because maser amplification is exponential along lines of sight with constant ve
 
 ## 2. Geometry of the Circum-Nuclear Disk in NGC 4258
 
-The prototype and standard is the active galaxy **NGC 4258** (M106, Miyoshi et al. 1995, Herrnstein et al. 1999, Humphreys et al. 2013, Reid et al. 2019), observed with the Very Long Baseline Array (VLBA) at sub-milliarcsecond angular resolution ($\theta_{\rm beam} \sim 0.2\,\mathrm{mas}$).
+The prototype and gold standard is the active galaxy **NGC 4258** (M106, Miyoshi et al. 1995; Herrnstein et al. 1999; Humphreys et al. 2013; Reid et al. 2019), observed with the Very Long Baseline Array (VLBA) at sub-milliarcsecond angular resolution ($\theta_{\rm beam} \sim 0.2\,\mathrm{mas}$).
 
 The observations reveal a razor-thin, slightly warped edge-on accretion disk (inclination $i \approx 82^\circ - 83^\circ$) spanning radii from.
 
@@ -116,24 +116,9 @@ Both timescales are orders of magnitude smaller than the age of the galaxy ($\si
 
 When sketching water maser kinematics on the blackboard.
 
-```text
-  Position-Velocity Diagram (P-V Diagram)
+![ngc4258_maser_position_velocity.png](../../assets/images/ngc4258_maser_position_velocity.png)
 
-  v_LOS (km/s)
-       |
-  1500 |             Blue Tangential Masers -       Red Tangential Masers.
-       |             v ~ r^(-1/2)                  v ~ r^(-1/2)
-  1000 |             *                                                    *
-       |                *                                              *
-   500 |                   *       Systemic Masers -                 *
-       |                           dv/dt = 9.5 km/s/yr
-   470 +=================================|||==============================+ (v_sys)
-       |                           (slope dv/dx)
-       |
-     0 +===============+===============+===+===+===============+===============+
-      -8              -6              -4   0  +4              +6              +8
-                          Projected Distance x (milliarcsec)
-```
+*Position-velocity diagram of the NGC 4258 maser disk, computed for M• = 4.0×10⁷ M☉ at D = 7.6 Mpc and v_sys = 474 km/s (Humphreys et al. 2013, [arXiv:1307.6031](https://arxiv.org/abs/1307.6031)). The high-velocity masers trace a Keplerian v ∝ r^(−1/2) on both sides. The systemic masers on the near side of the disk show a linear gradient, and they drift at about 9.5 km/s per year.*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Projected angular separation $x$ from the center in milliarcseconds ($-10\,\mathrm{mas}$ to $+10\,\mathrm{mas}$)
@@ -219,7 +204,6 @@ When sketching water maser kinematics on the blackboard.
 ![gal_bh-28.png](../../assets/images/gal_bh-28.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -227,7 +211,6 @@ When sketching water maser kinematics on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Galactic Center Sgr A and S-stars]]
@@ -237,5 +220,4 @@ When sketching water maser kinematics on the blackboard.
 - [[Reverberation mapping]]
 - [[Stellar dynamics SMBH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

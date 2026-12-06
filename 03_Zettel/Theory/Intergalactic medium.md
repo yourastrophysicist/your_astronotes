@@ -2,78 +2,58 @@
 layout: "default"
 title: "Intergalactic medium"
 ---
-the **intergalactic medium (IGM)** is the diffuse gas that fills the space between galaxies, containing most of the cosmic baryons. tracks the cosmological structure formation + reionisation history. observable through quasar absorption spectra.
+the **intergalactic medium (IGM)** is the diffuse, mostly ionised hydrogen-helium plasma filling the space between galaxies, containing $\sim 80\%-90\%$ of all baryons in the universe and serving as both the fuel reservoir for galaxy formation and a sensitive probe of cosmic reionisation and large-scale structure.
 
-## the components
+## definition
 
-the IGM is a multi-phase medium:
-- **photoionised** (warm, $\sim 10^4$ K): the bulk at $z = 0$ to $5$. ionised by UV background.
-- **shock-heated** (warm-hot, $\sim 10^5$ to $10^7$ K): the **WHIM**, hosting the missing baryons.
-- **dense filaments** (cold, $\sim 10^4$ K, but with embedded clumps): trace LSS.
-- **voids** (very low density, $\sim 10^{-7}$ cm$^{-3}$ baryons).
+Wikipedia ([Intergalactic space](https://en.wikipedia.org/wiki/Intergalactic_space)): the intergalactic medium is a rarefied plasma consisting mostly of ionized hydrogen (equal numbers of electrons and protons) occupying the space between galaxies, organized into a cosmic web of filaments and voids.
 
-at $z \gtrsim 6$: significant **neutral H** (pre-reionisation).
+the professor (course notes, Section 9, pp. 9.1-9.32): the IGM is tracked across four epochs: neutral Dark Ages ($z \sim 20-1100$, probed by 21 cm), Epoch of Reionisation ($z \sim 6-15$, probed by Gunn-Peterson troughs and CMB $\tau$), photoionised Ly$\alpha$ forest ($z \sim 2-5$, $T \sim 10^4$ K), and shock-heated Warm-Hot IGM ($z \lesssim 1$, $T \sim 10^5-10^7$ K, resolving the missing baryons).
 
-## the baryon census
+## thermal and ionisation physics (notes Section 9.3)
 
-| component | fraction of $\Omega_b$ |
-|---|---|
-| stars | $\sim 7\%$ |
-| ICM (cluster gas) | $\sim 4\%$ |
-| WHIM | $\sim 50\%$ |
-| photoionised IGM | $\sim 30\%$ |
-| neutral hydrogen + cold molecular | $\sim 10\%$ |
+in the post-reionisation photoionised IGM ($z \sim 2-5$), photoionisation heating by the cosmic UV background balances adiabatic cooling from cosmic expansion, producing a tight **temperature-density relation**:
+$$T(\Delta) = T_0\,\Delta^{\gamma - 1}$$
+with $T_0 \approx 10^4$ K at mean density ($\Delta = \rho/\bar\rho = 1$) and slope $\gamma - 1 \approx 0.3-0.6$ (steepening after H I and He II reionisation). At low redshift ($z < 2$), gravitational infall onto cosmic-web filaments drives accretion shocks that heat half of the IGM into the $10^5-10^7$ K WHIM (see [[Missing baryons]]).
 
-so most baryons are **in the IGM**, not in galaxies. this distribution is a major prediction of cosmological simulations.
+## main observational probes
 
-## the photoionised IGM
+- **Lyman-$\alpha$ forest, LLS, and DLAs:** absorption against background quasars maps $N_{\rm HI} = 10^{12}$ to $>10^{20}$ cm$^{-2}$ (see [[Lyman-alpha forest]]).
+- **Gunn-Peterson trough:** complete Ly$\alpha$ blackout at $z > 6$ (see [[Reionization]]).
+- **21 cm hyperfine line:** traces neutral H I during Dark Ages and Cosmic Dawn ($z \sim 6-30$).
+- **metal absorption (C IV, O VI, O VII/O VIII), SZ effect, and FRB dispersion measures:** map IGM enrichment and the hot ionised WHIM at $z < 1$.
 
-at $z = 0$ to $5$: most of the IGM is photoionised by the **UV background** from galaxies + AGN. equilibrium $T \sim 10^4$ K from photoionisation heating + collisional cooling.
+## what the professor stresses
 
-observable through:
-- **Lyman-α forest** in QSO sight lines: residual neutral H absorption tracks IGM density + temperature.
-- **higher Lyman lines**: Ly-β, Ly-γ.
-- **metal absorption lines**: C IV, Mg II, O VI tracers.
+- the IGM holds the vast majority of cosmic baryons (stars are only $\sim 7\%$ of $\Omega_b$, notes pp. 9.31-9.32).
+- the balance between photoionisation heating (UVB from galaxies and quasars) and adiabatic expansion cooling that sets $T \sim 10^4$ K.
 
-see Lyman-α forest.
+## likely oral questions
 
-## the WHIM (warm-hot intergalactic medium)
-
-at $T \sim 10^5$ to $10^7$ K, hosted in **filaments connecting galaxies**, the WHIM is the "missing baryon" reservoir. observable through:
-- **soft X-ray absorption** lines (O VII, O VIII, Ne IX) in QSO + AGN spectra.
-- **SZ effect** integrated along sight lines.
-- **redshift-space + Tracking IGM by tomography** in galaxy surveys.
-
-XMM-Newton + Chandra detected hints. **eROSITA** + future X-ray missions (Athena) will map systematically.
-
-see [[Missing baryons]].
-
-## the cosmic web
-
-the IGM is structured as a **cosmic web**: filaments connecting galaxy clusters, with large voids in between. simulations (Millennium, IllustrisTNG) reproduce this structure from $\Lambda$CDM initial conditions.
-
-filament gas: warm, low-density, contributes most of the IGM mass. cluster cores: hot, dense, contributes most of the X-ray emission.
-
-## the chemical evolution
-
-IGM metallicity at low $z$: $Z \sim 0.1\,Z_\odot$ near galaxies, much lower in voids. enriched by galactic outflows.
-
-at high $z$: IGM is much more pristine, $Z \sim 10^{-3}\,Z_\odot$ at $z \sim 6$, primordial at $z \gtrsim 10$.
-
-so the IGM has a strong **metallicity gradient** with redshift, tracking the rate of chemical enrichment by stellar nucleosynthesis + galactic feedback.
-
-## observational tools
-
-major IGM probes:
-- **QSO absorption spectroscopy**: SDSS, BOSS, eBOSS, DESI. Ly-α forest + metal lines.
-- **diffuse X-ray emission**: from cluster ICM + WHIM.
-- **galaxy-IGM cross-correlations**: track the gas around galaxies.
-- **21 cm tomography** (future): Nabokov + SKA. trace neutral H at high $z$.
-- **fast radio bursts (FRBs)**: dispersion measure probes electron column density along sight lines.
+- *why does the post-reionisation IGM sit near $T \sim 10^4$ K?* photoionisation by UV photons above $13.6$ eV injects a few eV of excess kinetic energy per ionisation, balanced by adiabatic expansion cooling and Compton/recombination cooling.
+- *how do we observe an IGM that is $99.999\%$ ionised?* via the tiny residual $10^{-5}$ neutral fraction in Ly$\alpha$ absorption (huge cross-section), soft X-ray oxygen absorption, SZ inverse-Compton scattering, and FRB plasma dispersion.
 
 ## where it goes wrong
 
-- the IGM is mostly ionized since $z \approx 6$. the Lyman alpha forest traces its small neutral fraction.
+- thinking the IGM is empty or negligible: it contains roughly ten times more baryonic mass than all stars in all galaxies combined.
+
+## sources
+
+- course notes, Section 9, pp. 9.1-9.32
+- Wikipedia, [Intergalactic space](https://en.wikipedia.org/wiki/Intergalactic_space)
+- McQuinn 2016, ARA&A 54, 313, [arXiv:1512.00086](https://arxiv.org/abs/1512.00086)
+
+## changes 2026-11-29
+
+- enriched from Section 9 course notes, added temperature-density relation $T = T_0\Delta^{\gamma-1}$, Wikipedia definition, verified McQuinn 2016 arXiv ID, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Reionization]]
+- [[Lyman-alpha forest]]
+- [[Missing baryons]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -86,26 +66,9 @@ major IGM probes:
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Reionization]]
-- Lyman-α forest
-- [[Missing baryons]]
-- [[Cosmic_inventory_baryons]]
-- [[Cosmic_inventory_overview]]
-- [[ΛCDM current parameters]]
-- [[H I regions]]
-- [[Photodissociation regions PDRs]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[Lyman-alpha forest]]
 - [[Missing baryons]]
 - [[Reionization]]
 - [[Observational_Cosmology_MOC]]
-
-

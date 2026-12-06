@@ -54,14 +54,6 @@ mathematically, the Bianchi identities are the GR statement of "exterior derivat
 
 physically: they encode the **diffeomorphism invariance** of the theory. coordinate freedom in GR is a gauge symmetry, and Bianchi expresses the constraint that this gauge be consistent.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Curvature form**. "In differential geometry, the curvature form describes curvature of a connection on a principal bundle. The Riemann curvature tensor in Riemannian geometry can be considered as a special case." ([Wikipedia](https://en.wikipedia.org/wiki/Curvature_form))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Riemann tensor]]
@@ -82,7 +74,13 @@ physically: they encode the **diffeomorphism invariance** of the theory. coordin
 *Question 8 Oral Exam Model Solution: Commutator of covariant derivatives $[\nabla_\mu, \nabla_\nu] W^{\mu\nu}$, Ricci identity for higher-rank tensors, and contraction leading to the divergence-free Einstein tensor $\nabla_\mu G^{\mu\nu} = 0$.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Curvature form**. "In differential geometry, the curvature form describes curvature of a connection on a principal bundle. The Riemann curvature tensor in Riemannian geometry can be considered as a special case." ([Wikipedia](https://en.wikipedia.org/wiki/Curvature_form))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Einstein equations]]
@@ -91,5 +89,4 @@ physically: they encode the **diffeomorphism invariance** of the theory. coordin
 - [[Riemann tensor symmetries]]
 - [[Riemann tensor]]
 - [[General_Relativity_MOC]]
-
 

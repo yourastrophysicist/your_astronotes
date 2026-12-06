@@ -65,14 +65,6 @@ so 0.3 mmag. this is the floor for bright stars from the ground, and it is why t
 - scintillation comes mostly from high layers. seeing comes from all of them. a site can be good in one and poor in the other.
 - for faint stars photon and sky noise dominate, and scintillation does not matter.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Twinkling**. "Twinkling, also called scintillation, is a generic term for variations in apparent brightness, colour, or position of a distant luminous object viewed through a medium. If the object lies outside the Earth's atmosphere, as in the case of stars and planets, the phenomenon is termed astronomical scintillation; for objects within the atmosphere, the phenomenon is termed terrestrial scintillation." ([Wikipedia](https://en.wikipedia.org/wiki/Twinkling))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Earth atmosphere for observations]]
@@ -98,8 +90,15 @@ so 0.3 mmag. this is the floor for bright stars from the ground, and it is why t
 *Scintillation noise limit in high-precision exoplanet transit photometry.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Twinkling**. "Twinkling, also called scintillation, is a generic term for variations in apparent brightness, colour, or position of a distant luminous object viewed through a medium. If the object lies outside the Earth's atmosphere, as in the case of stars and planets, the phenomenon is termed astronomical scintillation; for objects within the atmosphere, the phenomenon is termed terrestrial scintillation." ([Wikipedia](https://en.wikipedia.org/wiki/Twinkling))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric seeing]]
 - [[Observational_Astrophysics_MOC]]
+

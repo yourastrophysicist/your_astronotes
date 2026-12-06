@@ -105,65 +105,19 @@ If a single stellar template of incorrect spectral type or metallicity is used, 
 ## 5. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - pPXF Pixel-Fitting Spectrum and Residuals
-```text
-  Relative Flux F_lambda
-   3.0 +----------------------------------------------------------------+
-       |                                                                |
-   2.5 |     Galaxy Spectrum G(lambda) [Grey dots]                      |
-       |     pPXF Best-Fit Model M(lambda) [Solid line]                 |
-   2.0 |         H-beta       Mg b triplet         Fe 5270   Fe 5335    |
-       |         (Masked)      |     |             |         |          |
-   1.5 |          \            |     |             |         |          |
-       |           |           |  |  |             |         |          |
-   1.0 |           v           v  v  v             v         v          |
-       |  /\      /\_         /\_/\_/\            /\_       /\_         |
-   0.5 | /  \    /   \       /        \          /   \     /   \        |
-       |/    \__/     \_____/          \________/     \___/     \_______|
-   0.0 +----------------------------------------------------------------+
-  Res  | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -|
-  Fit  | ^/\_v_/\_/\_v_/\_v_/\_/\_v_/\_v_/\_/\_v_/\_v_/\_/\_v_/\_v_/\_  | Residuals Delta G
-       +----------------------------------------------------------------+
-      4800          4900          5000          5100          5200     5300
-                               Wavelength lambda [Angstroms]
-```
+![paper_cappellari2017_fig1.png](../../assets/images/paper_cappellari2017_fig1.png)
+
+*A real pPXF fit: solar spectrum (Kurucz 2005) with added gas emission lines, best-fit stellar plus gas model and residuals. Cappellari (2017), Fig. 1, [arXiv:1607.08538](https://arxiv.org/abs/1607.08538).*
 
 ### Diagram 2 - LOSVD Gauss-Hermite Perturbations
-```text
-  L(v) Probability Density
-   0.5 +----------------------------------------------------------------+
-       |                           ^                                    |
-   0.4 |                          / \                                  |
-       |                         /   \                                 |
-   0.3 |                        /     \     --- Standard Gaussian      |
-       |                       /   |   \    ... h3 > 0 (Asymmetric)    |
-   0.2 |             . . .    /    |    \   === h4 > 0 (Leptokurtic)   |
-       |           .         /     |     \                             |
-   0.1 |         .          /      |      \                            |
-       |       .           /       |       \=                          |
-   0.0 +------------------+--------+--------+---------------------------+
-      -3                  -1       0        +1                          +3
-                          Normalized Velocity y = (v - V) / sigma
-```
+![losvd_gauss_hermite.png](../../assets/images/losvd_gauss_hermite.png)
+
+*Gauss-Hermite LOSVDs computed from van der Marel & Franx (1993): L(y) = G(y)[1 + h₃H₃(y) + h₄H₄(y)]. h₃ skews the profile; h₄ > 0 gives a peaked profile with broad wings, h₄ < 0 a flat top.*
 
 ### Diagram 3 - Fast-Rotator Kinematic Radial Profiles
-```text
-  Velocity V [km/s]                      Velocity Dispersion sigma [km/s]
-  +150 |       /````````````             250 | \                        /
-       |      /                              |  \                      /
-     0 |-----+------ (v_sys)                 150 |   \________________/
-       |    /                                    |
-  -150 |___/                                  50 +-----------------------
-       +--------------------                     +-----------------------
-       -Re         0        +Re                  -Re         0        +Re
-            Radius R                                  Radius R
+![fast_rotator_kinematic_profiles.png](../../assets/images/fast_rotator_kinematic_profiles.png)
 
-  Skewness h3                            Kurtosis h4
-  +0.1 | \                               +0.1 |    /       |  \                                   |   /     0.0 |---\--------- (Anti-correlated)   0.0 |--/----\------------------
-       |    \                                 | /        -0.1 |     \                           -0.1 |/        \________________
-       +--------------------                  +-----------------------
-       -Re         0        +Re               -Re         0        +Re
-            Radius R                               Radius R
-```
+*Typical major-axis profiles of a fast rotator (illustrative): V rises to a plateau, σ peaks at the centre, h₃ is anti-correlated with V, h₄ is small and positive.*
 
 ---
 
@@ -223,7 +177,6 @@ When asked by Prof. Pizzella - *"How do we extract stellar kinematics from galax
 - [[M sigma relation]] - The tight co-evolution relation between central SMBH mass and stellar velocity dispersion.
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -235,7 +188,6 @@ When asked by Prof. Pizzella - *"How do we extract stellar kinematics from galax
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Datacube redshift measurement]]
@@ -248,5 +200,4 @@ When asked by Prof. Pizzella - *"How do we extract stellar kinematics from galax
 - [[Rotation curves]]
 - [[Stellar dynamics SMBH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

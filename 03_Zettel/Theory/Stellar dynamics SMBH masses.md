@@ -144,12 +144,12 @@ Measuring $h_4(R)$ alongside $\sigma(R)$ provides the mathematical leverage to s
 
 ### Advance 2. Schwarzschild's Orbit Superposition Method
 
-Schwarzschild's (1979) method represents the standard for stellar dynamical mass determination. It does not rely on ad-hoc assumptions about the velocity anisotropy $\beta(r)$.
+Schwarzschild's (1979) method represents the gold standard for stellar dynamical mass determination. It does not rely on ad-hoc assumptions about the velocity anisotropy $\beta(r)$.
 
 The step-by-step Schwarzschild procedure operates as follows
 1. Deproject the surface brightness - Construct an axisymmetric or triaxial 3D stellar luminosity density $\nu(\mathbf{r})$ from high-resolution HST and ground-based imaging.
 2. Formulate the trial gravitational potential - Compute the total potential $\Phi(\mathbf{r}) = (M/L)_* \Phi_*(\mathbf{r}) + \Phi_{\text{DM}}(\mathbf{r}) - G M_{\text{BH}} / r$ for fixed trial values of $(M_{\text{BH}}, (M/L)_*)$.
-3. Integrate the orbit library - Numerically integrate a full library of tens of thousands of individual stellar orbits (spanning box orbits, tube orbits, and chaotic orbits) in the trial potential over thousands of orbital periods.
+3. Integrate the orbit library - Numerically integrate a comprehensive library of tens of thousands of individual stellar orbits (spanning box orbits, tube orbits, and chaotic orbits) in the trial potential over thousands of orbital periods.
 4. Calculate orbital observables - For each orbit $k$, determine the fraction of time spent in each spatial grid cell $i$ and each line-of-sight velocity bin $j$, generating the orbital kinematic matrix $B_{ijk}$.
 5. Solve for non-negative weights - Find non-negative orbital weights $w_k \ge 0$ that reproduce both the stellar density and the observed kinematic observables ($V, \sigma, h_3, h_4$) by minimizing
 $$\chi^2 = \sum_{\text{apertures}} \left[ \frac{\text{Data} - \sum_k w_k \text{Model}_k}{\text{Error}} \right]^2$$
@@ -166,24 +166,9 @@ JAM provides rapid, robust modeling of two-dimensional integral-field unit (IFU)
 
 ### Graph 1. Central Velocity Dispersion Profile and the Anisotropy Dilemma
 
-```
-  sigma_LOS (km/s)
-     ^
- 450 |            *  *
-     |          *        *   True SMBH Model (M_BH = 5 x 10^9 M_sun, beta = 0)
- 400 |        *            * [Keplerian rise inside r_infl - sigma propto r^(-1/2)]
-     |       *               *
- 350 |      * . . . . . . . . . * Degenerate Model (M_BH = 0, beta_radial > 0)
-     |     *                     *
- 300 |    *                       *
-     |   *                         *==========================================
- 250 |  *                           Flat stellar velocity dispersion of bulge
-     +========================================================================>
-       0.01          0.1           1.0            10            100  R (arcsec)
-                      ^
-                      |
-              r_infl ~ 1.5'' (M87)
-```
+![smbh_stellar_dispersion_profiles.png](../../assets/images/smbh_stellar_dispersion_profiles.png)
+
+*Spherical Jeans models computed here for a Hernquist galaxy (5×10¹¹ M☉, R_e = 8 kpc) at 16.8 Mpc, without PSF. A 5×10⁹ M☉ black hole raises σ inside the sphere of influence r_infl = GM•/σ². Without a black hole, radial anisotropy can also raise the central σ: the mass-anisotropy degeneracy.*
 
 Blackboard presentation notes
 - Inside $r_{\text{infl}}$ - The Keplerian point-mass potential accelerates stars, driving a steep rise $\sigma(r) \propto r^{-1/2}$.
@@ -192,22 +177,11 @@ Blackboard presentation notes
 
 ### Graph 2. The $\chi^2$ Parameter Space Ellipse Breaking the Degeneracy
 
-```
-   M_BH (10^9 M_sun)
-       ^
-   8.0 |                . - - - - .
-       |            . '             ' .
-   6.5 |           (     x  Best Fit   )   <=== 2D IFU data (Schwarzschild / JAM)
-       |            . '             ' .         Tight closed 1-sigma contour
-   5.0 |                ' - - - - '
-       |
-       |      / / / / / / / / / / / / / / / / /   <=== 1D Long-slit data
-   0.0 |=====/================================/===     Degenerate banana extending
-       +=========================================>     all the way to M_BH = 0
-       4.0          5.0          6.0         7.0   (M/L)* (Solar units)
-```
+![smbh_ml_degeneracy_contours.png](../../assets/images/smbh_ml_degeneracy_contours.png)
 
-Key quantitative points for the blackboard
+*Illustrative Δχ² = 2.3 and 6.2 contours. Long-slit data leave a valley along M• − (M/L)* that reaches M• = 0; two-dimensional IFU kinematics (Schwarzschild or JAM modelling) close the contours.*
+
+Key quantitative takeaways for the blackboard
 - Long-slit spectroscopy yields open, elongated banana contours where $(M/L)_*$ trades off directly against $M_{\text{BH}}$, often consistent with $M_{\text{BH}} = 0$ within 2 sigma.
 - Two-dimensional IFU stellar kinematics from adaptive optics tightly constrain $(M/L)_*$ at large radii while isolating $M_{\text{BH}}$ within $r_{\text{infl}}$, generating closed, compact $\chi^2$ confidence ellipses.
 
@@ -260,7 +234,6 @@ Key quantitative points for the blackboard
 ![gal_bh-53.png](../../assets/images/gal_bh-53.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -272,7 +245,6 @@ Key quantitative points for the blackboard
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Galactic Center Sgr A and S-stars]]
@@ -284,5 +256,4 @@ Key quantitative points for the blackboard
 - [[Stellar kinematics measurements]]
 - [[Water maser BH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

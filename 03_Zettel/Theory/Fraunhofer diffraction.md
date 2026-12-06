@@ -68,7 +68,7 @@ a sinc envelope ("single-slit diffraction") modulating cosine fringes ("two-slit
 
 ### circular aperture, diameter $D$
 
-$A(\xi, \eta) = $ disk of radius $D/2$.
+$A(\xi, \eta) =$ disk of radius $D/2$.
 
 $\tilde A(u, v) = \pi (D/2)^2 \cdot \frac{2 J_1(\pi D \sqrt{u^2 + v^2})}{\pi D \sqrt{u^2 + v^2}}$
 
@@ -112,7 +112,7 @@ free-space propagation = Fourier transform = aperture function → diffraction p
 
 ## scientific figure
 
-![07_Images/Interferometry/airy_pattern_generated.png](../../assets/images/airy_pattern_generated.png)
+![airy_pattern_generated.png](../../assets/images/airy_pattern_generated.png)
 
 reading cue: Fraunhofer diffraction means the far-field pattern is the Fourier transform of the aperture. for a circular aperture this gives the Airy pattern, with the first zero setting the familiar $1.22\lambda/D$ scale.
 

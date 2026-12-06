@@ -4,7 +4,7 @@ title: "Non-linear fitting with scipy"
 ---
 # Non-linear fitting with scipy
 
-when the model has parameters appearing *nonlinearly*, linear LSQ does not apply. instead, iterative algorithms, usually Levenberg-Marquardt, minimize $\chi^2$ in parameter space. `scipy.optimize.curve_fit` is the standard tool.
+when the model has parameters appearing *nonlinearly*, linear LSQ does not apply. instead, iterative algorithms — usually Levenberg-Marquardt — minimize $\chi^2$ in parameter space. `scipy.optimize.curve_fit` is the standard tool.
 
 ## the problem
 
@@ -16,7 +16,7 @@ over the parameters $\boldsymbol\theta$ when $f$ depends nonlinearly on $\boldsy
 - $f = A \sin(\omega x + \phi) + C$
 - $f = A/(1 + (x/x_0)^\alpha)$
 
-## the algorithm - Levenberg-Marquardt
+## the algorithm: Levenberg-Marquardt
 
 a hybrid of Gauss-Newton (good when close to the minimum) and steepest descent (good when far). at each iteration:
 
@@ -48,10 +48,10 @@ sigma_p = np.sqrt(np.diag(pcov))    # parameter uncertainties
 
 key arguments:
 
-- **`p0`**: initial guess. **critical**, bad guesses cause divergence or convergence to wrong minima. for any real fit, start with a good guess from physics intuition or a simpler fit
+- **`p0`**: initial guess. **critical** — bad guesses cause divergence or convergence to wrong minima. for any real fit, start with a good guess from physics intuition or a simpler fit
 - **`sigma`**: per-point uncertainty. without it, every point is weighted equally
 - **`absolute_sigma=True`**: trust `sigma` as absolute. without this, scipy rescales by $\chi^2_\nu$, which can hide model problems
-- **`bounds`**: tuple of (lower, upper) per parameter. LM with bounds uses a trust-region reflective algorithm
+- **`bounds`**: tuple of (lower, upper) per parameter; LM with bounds uses a trust-region reflective algorithm
 - **`maxfev`**: maximum number of function evaluations (default 800 × number of parameters)
 
 ## scipy.optimize.least_squares
@@ -104,7 +104,7 @@ popt, pcov = curve_fit(model, x, y, p0=p0, jac=jacobian)
 
 ## common pitfalls
 
-- **bad initial guess**: LM is local. start near the right answer. for a Gaussian fit, start with $\mu = $ data mean, $\sigma = $ data std, $A = $ data height
+- **bad initial guess**: LM is local. start near the right answer. for a Gaussian fit, start with $\mu =$ data mean, $\sigma =$ data std, $A =$ data height
 - **flat $\chi^2$ landscape**: data does not constrain the parameter. either get more data or fix the parameter
 - **multimodal $\chi^2$**: multiple local minima. LM will find the nearest, may not be the global. use a global optimizer first (`scipy.optimize.differential_evolution`), then refine with LM
 - **scaling**: parameters with very different magnitudes ($A \sim 10^6$, $\lambda \sim 10^{-3}$) cause conditioning problems. rescale to dimensionless
@@ -121,15 +121,7 @@ popt, pcov = curve_fit(model, x, y, p0=p0, jac=jacobian)
 
 - **many parameters with strong correlations**: use MCMC (`emcee`, `dynesty`)
 - **complicated likelihood (non-Gaussian)**: use MCMC or nested sampling
-- **discrete parameters**: LM cannot handle integers. use specialized algorithms
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Non-linear least squares**. "Non-linear least squares is the form of least squares analysis used to fit a set of m observations with a model that is non-linear in n unknown parameters (m ≥ n). It is used in some forms of nonlinear regression. The basis of the method is to approximate the model by a linear one and to refine the parameters by successive iterations." ([Wikipedia](https://en.wikipedia.org/wiki/Non-linear_least_squares))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+- **discrete parameters**: LM cannot handle integers; use specialized algorithms
 
 ## see also
 
@@ -141,12 +133,17 @@ popt, pcov = curve_fit(model, x, y, p0=p0, jac=jacobian)
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Non-linear least squares**. "Non-linear least squares is the form of least squares analysis used to fit a set of m observations with a model that is non-linear in n unknown parameters (m ≥ n). It is used in some forms of nonlinear regression. The basis of the method is to approximate the model by a linear one and to refine the parameters by successive iterations." ([Wikipedia](https://en.wikipedia.org/wiki/Non-linear_least_squares))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Fitting practical recipe]]
 - [[General linear least squares]]
 - [[What is machine learning]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

@@ -25,7 +25,7 @@ most of the standard model evolution conserves entropy precisely.
 
 ## practical use
 
-since $s = (2\pi^2/45) g_{*s}(T) T^3$ and $s a^3 = $ const:
+since $s = (2\pi^2/45) g_{*s}(T) T^3$ and $s a^3 =$ const:
 $$g_{*s}(T)\, T^3\, a^3 = \text{const}$$
 
 so:
@@ -82,14 +82,6 @@ after $e^\pm$ annihilation (everything settled), $g_{*s}$ is constant and $\eta$
 - it is $g_{*s}$, not $g_*$, that enters entropy conservation. they differ once neutrinos decouple.
 - entropy is conserved only when no out-of-equilibrium process adds heat.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Entropy (statistical thermodynamics)**. "The concept entropy was first developed by German physicist Rudolf Clausius in the mid-nineteenth century as a thermodynamic property that predicts that certain spontaneous processes are irreversible or impossible. In statistical mechanics, entropy is formulated as a statistical property using probability theory." ([Wikipedia](https://en.wikipedia.org/wiki/Entropy_%28statistical_thermodynamics%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -101,7 +93,13 @@ after $e^\pm$ annihilation (everything settled), $g_{*s}$ is constant and $\eta$
 - [[Baumann_reference]] - chapter 3.2.3 has the rigorous treatment
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Entropy (statistical thermodynamics)**. "The concept entropy was first developed by German physicist Rudolf Clausius in the mid-nineteenth century as a thermodynamic property that predicts that certain spontaneous processes are irreversible or impossible. In statistical mechanics, entropy is formulated as a statistical property using probability theory." ([Wikipedia](https://en.wikipedia.org/wiki/Entropy_%28statistical_thermodynamics%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_baryon_to_photon_ratio]]
@@ -114,5 +112,4 @@ after $e^\pm$ annihilation (everything settled), $g_{*s}$ is constant and $\eta$
 - [[Temperature-time relation]]
 - [[Thermal equilibrium in the early universe]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

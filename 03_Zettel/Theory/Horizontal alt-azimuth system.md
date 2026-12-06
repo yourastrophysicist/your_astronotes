@@ -22,8 +22,11 @@ reference plane: the plane tangent to the Earth that passes through the observer
 
 ## the two coordinates
 
-**azimuth** $A$: the angle along the horizon, measured **clockwise from the south cardinal point** to the foot of the body's vertical circle. (some textbooks measure from N instead, so convention matters!)
-- $A \in [0°, 360°]$
+**azimuth** $A$: in Cassata's notes, the angle along the horizon measured **clockwise from the south cardinal point** to the foot of the body's vertical circle, $A_S \in [0^\circ, 360^\circ)$. many modern software packages instead measure azimuth eastward from North ($A_N$); the conversion is:
+$$A_N = (A_S + 180^\circ) \bmod 360^\circ$$
+a formula for azimuth is meaningless unless its zero point and positive direction are stated.
+
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 2; 1.1 slides 15-16, 52 (see also [[Telescope mounts tracking and active optics]]).
 
 **altitude** (height) $a$: the angle between the horizon and the body, measured along the body's vertical circle.
 - $a \in [-90°, +90°]$
@@ -75,17 +78,6 @@ from Padova, $\phi = 45.4^\circ$:
 - the airmass uses the zenith distance $z = 90^\circ - a$, not the altitude.
 - refraction raises every object, so the observed altitude is larger than the geometric one.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Horizontal coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Azimuth-Altitude_schematic.svg?width=600)
-*A schematic diagram of the terms "Azimuth" and "Altitude" as they relate to the viewing of celestial objects* ([Commons file page](https://commons.wikimedia.org/wiki/File:Azimuth-Altitude_schematic.svg), TWCarlson, CC BY-SA 3.0, as used on the Wikipedia article [Horizontal coordinate system](https://en.wikipedia.org/wiki/Horizontal_coordinate_system))
-
-- **Horizontal coordinate system**. "The horizontal coordinate system is a celestial coordinate system that uses the observer's local horizon as the fundamental plane to define two angles of a spherical coordinate system: altitude and azimuth. Therefore, the horizontal coordinate system is sometimes called the az/el system, the alt/az system, or the alt-azimuth system, among others." ([Wikipedia](https://en.wikipedia.org/wiki/Horizontal_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -111,7 +103,16 @@ from Padova, $\phi = 45.4^\circ$:
 *Alt-azimuth telescope mounts and field rotation.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Horizontal coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Azimuth-Altitude_schematic.svg?width=600)
+*A schematic diagram of the terms "Azimuth" and "Altitude" as they relate to the viewing of celestial objects* ([Commons file page](https://commons.wikimedia.org/wiki/File:Azimuth-Altitude_schematic.svg), TWCarlson, CC BY-SA 3.0, as used on the Wikipedia article [Horizontal coordinate system](https://en.wikipedia.org/wiki/Horizontal_coordinate_system))
+
+- **Horizontal coordinate system**. "The horizontal coordinate system is a celestial coordinate system that uses the observer's local horizon as the fundamental plane to define two angles of a spherical coordinate system: altitude and azimuth. Therefore, the horizontal coordinate system is sometimes called the az/el system, the alt/az system, or the alt-azimuth system, among others." ([Wikipedia](https://en.wikipedia.org/wiki/Horizontal_coordinate_system))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alt-azimuth equatorial transformations]]
@@ -120,5 +121,4 @@ from Padova, $\phi = 45.4^\circ$:
 - [[Spherical_astronomy_complete]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

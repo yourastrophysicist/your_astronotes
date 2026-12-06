@@ -14,8 +14,7 @@ VLTI/GRAVITY and the historical PIONIER instrument are the workhorses. CHARA con
 
 ## what is a YSO disk
 
-![ALMA 1.3 mm continuum image of concentric dust rings and gaps in the protoplanetary disk surrounding HL Tauri.](../../assets/images/Young_stellar_object_disks.jpg)
-
+![Young_stellar_object_disks.jpg](../../assets/images/Young_stellar_object_disks.jpg)
 
 a young star (T Tauri, Herbig Ae/Be) of age $< 10$ Myr has a circumstellar disk of gas and dust. the disk:
 - accretes onto the star (~$10^{-8}$ M_⊙/yr typical)
@@ -103,7 +102,7 @@ result: a model-fit description of the inner disk geometry plus uncertainty boun
 
 ## the interplay with ALMA
 
-ALMA images the *outer* disk (10-100 AU). GRAVITY/VLTI images the *inner* disk (0.1-10 AU). together they give a complete picture.
+ALMA images the *outer* disk (10-100 AU); GRAVITY/VLTI images the *inner* disk (0.1-10 AU). together they give a complete picture.
 
 YSO surveys often combine both: ALMA for outer-disk gas/dust, VLTI/CHARA for inner-disk structure. modern science papers routinely fuse these data.
 

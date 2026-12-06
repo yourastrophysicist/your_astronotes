@@ -2,82 +2,77 @@
 layout: "default"
 title: "Spherical collapse"
 ---
-linear perturbation theory works while $\lvert \delta\rvert \ll 1$. once $\delta \gtrsim 1$, the perturbation grows nonlinearly and eventually **collapses** into a virialized halo. the simplest analytic description is the **spherical collapse model**: an idealized uniform overdense sphere embedded in an FRW background.
+the **spherical top-hat collapse model** tracks the exact nonlinear evolution of a uniform spherical overdensity in an expanding background, linking linear perturbation theory to virialised dark-matter halos through $\delta_c \approx 1.686$ and $\Delta_{\rm vir} \approx 178$.
 
----
+## definition
 
-## the setup
+Wikipedia ([Structure formation](https://en.wikipedia.org/wiki/Structure_formation)): in the spherical collapse model, an isolated spherically symmetric overdensity decouples from the Hubble expansion, reaches a maximum turnaround radius, and collapses to form a virialised dark-matter halo.
 
-take a uniform sphere of mass $M$ and initial overdensity $\delta_i$ (small). because of Birkhoff's theorem, the dynamics of the sphere depend only on its own mass and not on what's outside. so the sphere evolves as if it were its own *closed* universe, the density inside is higher than the background, so the sphere recollapses.
+the professor (course notes, Section 8, pp. 8.1-8.32; Cassata slides, Topic 3 `Origin and evolution of the cosmological structures.pdf`, slides 22-54): by Birkhoff's theorem, a uniform overdense sphere of mass $M$ in a flat Einstein-de Sitter ($\Omega_m = 1$) universe evolves identically to a closed ($k > 0$) Friedmann universe.
 
-three stages:
-1. **expansion**: at first, the sphere expands with the rest of the universe but slows down faster
-2. **turnaround**: at some moment, the sphere reaches maximum size, $\dot R_{\rm turn} = 0$
-3. **collapse**: the sphere contracts and eventually virializes
+## the derivation: $\delta_c = 1.686$ and $\Delta_{\rm vir} = 178$
 
-the linear extrapolation of $\delta$ at the moment of full collapse (formally $R \to 0$ for a spherical, pressureless collapse) gives:
-$$\delta_c \approx 1.686$$
+assumptions: pressureless spherical top-hat perturbation in an EdS ($\Omega_m = 1$) background, no shell crossing before turnaround, energy conservation during virialisation ($2K + U = 0$).
 
-so when *linearly* extrapolated $\delta$ reaches 1.686, the corresponding nonlinear region has actually already collapsed. this is the **collapse threshold**.
+1. **cycloid parametric solution** of $\ddot R = -GM/R^2$:
+   $$R(\theta) = A(1 - \cos\theta), \qquad t(\theta) = B(\theta - \sin\theta), \qquad A^3 = GMB^2$$
+   turnaround ($\dot R = 0$) occurs at $\theta = \pi$ ($R_{\rm turn} = 2A$, $t_{\rm turn} = \pi B$); formal collapse ($R \to 0$) occurs at $\theta = 2\pi$ ($t_{\rm coll} = 2\pi B = 2 t_{\rm turn}$).
+2. **true nonlinear density ratio** $\rho/\bar\rho$ using $\rho = 3M/(4\pi R^3)$ and $\bar\rho = (6\pi G t^2)^{-1}$:
+   $$1 + \delta_{\rm nl} = \frac{9}{2}\frac{(\theta - \sin\theta)^2}{(1 - \cos\theta)^3}$$
+   at turnaround ($\theta = \pi$): $1 + \delta_{\rm turn} = 9\pi^2/16 \approx 5.55$ (my check).
+3. **linear extrapolation** ($\theta \ll 1$): expanding $1 - \cos\theta \approx \frac{\theta^2}{2}(1 - \frac{\theta^2}{12})$ and $\theta - \sin\theta \approx \frac{\theta^3}{6}(1 - \frac{\theta^2}{20})$ gives $\delta_{\rm lin}(\theta) \approx \frac{3}{20}\theta^2 = \frac{3}{20}(6t/B)^{2/3} \propto t^{2/3} \propto a$.
+4. **linear thresholds:** evaluating $\delta_{\rm lin}$ at turnaround ($t = \pi B$) and formal collapse ($t = 2\pi B$):
+   $$\delta_{\rm lin,turn} = \frac{3}{20}(6\pi)^{2/3} \approx 1.062, \qquad \boxed{\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686}$$
+5. **virialisation:** at turnaround $K = 0$, so $E = U_{\rm turn} = -\frac{3}{5}GM^2/R_{\rm turn}$. After virialisation ($2K + U = 0$), $E = \frac{1}{2}U_{\rm vir} = -\frac{3}{10}GM^2/R_{\rm vir}$, so energy conservation requires $R_{\rm vir} = R_{\rm turn}/2$. Thus $\rho_{\rm vir} = 8\rho_{\rm turn}$ while $\bar\rho(t_{\rm coll}) = \bar\rho(t_{\rm turn})/4$ (since $t_{\rm coll} = 2t_{\rm turn}$ and $\bar\rho \propto t^{-2}$), giving
+   $$\boxed{\Delta_{\rm vir} = \frac{\rho_{\rm vir}}{\bar\rho(t_{\rm coll})} = 8 \times 4 \times \frac{9\pi^2}{16} = 18\pi^2 \approx 177.7 \approx 178}$$
 
----
+checks: $\delta_c \approx 1.686$ varies by less than $1\%$ across $\Lambda$CDM. In flat $\Lambda$CDM today ($\Omega_m = 0.315$), $\Delta_{\rm vir} \approx 103$ relative to $\rho_c$ ($\approx 330$ relative to $\bar\rho_m$, Bryan & Norman 1998, my check), motivating the standard $M_{200}$ halo convention.
 
-## the parametric solution
+## HDM vs CDM and hierarchical structure formation (Topic 3, slides 22-35)
 
-for a closed (overdense) sphere with $\Omega > 1$, the solution is:
-$$R(\theta) = A(1 - \cos\theta)$$
-$$t(\theta) = B(\theta - \sin\theta)$$
+in cold dark matter (CDM), free-streaming damping is negligible, so small scales collapse first and merge bottom-up into galaxies and clusters (**hierarchical merging**). In hot dark matter (HDM, e.g. massive neutrinos), relativistic free-streaming erases all small-scale power below supercluster scales, forcing top-down fragmentation, which is ruled out by the abundance of galaxies and quasars at $z > 6$.
 
-with $A^3 = GM B^2$ (relating expansion rate to total energy). turnaround at $\theta = \pi$, recollapse at $\theta = 2\pi$.
+![obscos_deck_ch8_s23.png](../../assets/images/obscos_deck_ch8_s23.png)
+*Comparison of HDM, WDM, and CDM simulations at high $z$ and today alongside the transfer function $T(k)$: HDM suppresses all small-scale structure exponentially, inconsistent with observed $z > 6$ galaxies and QSOs (Cassata slides, Topic 3, slide 23).*
 
-at the moment of formal collapse ($\theta = 2\pi$), the linearly extrapolated overdensity is $\delta_c = (3/5)(3\pi/2)^{2/3} \approx 1.686$.
+![obscos_deck_ch8_s32.png](../../assets/images/obscos_deck_ch8_s32.png)
+*Evolution of the matter power spectrum $P(k)$ ($n = 1$ at large scales, $n = -3$ at small scales, turnover at $k_{\rm eq}$) and hierarchical bottom-up merging in CDM (Cassata slides, Topic 3, slide 32).*
 
-at turnaround ($\theta = \pi$), the *physical* overdensity is:
-$$\delta_{\rm turn} \approx 5.55$$
+## what the professor stresses
 
-i.e. the actual sphere is about 5.5 times denser than the background at turnaround. (this is much larger than the linear extrapolation of $\delta_c \approx 1.686$ because nonlinear evolution accelerates collapse.)
+- the exact meaning of $\delta_c \approx 1.686$: it is the *linearly extrapolated* overdensity at the time true nonlinear collapse finishes, not the physical density ($\Delta_{\rm vir} \approx 178$).
+- why HDM is ruled out and why CDM produces hierarchical bottom-up assembly (Topic 3, slides 22-23, 32).
+- how $\delta_c$ feeds directly into the [[Press-Schechter formalism]].
 
----
+## likely oral questions
 
-## virialization
+- *why does $R_{\rm vir} = R_{\rm turn}/2$?* at turnaround kinetic energy is zero ($E = U_{\rm turn} \propto -1/R_{\rm turn}$); at virial equilibrium $2K + U = 0$ so $E = U_{\rm vir}/2 \propto -1/(2R_{\rm vir})$; conserving $E$ forces $R_{\rm vir} = R_{\rm turn}/2$.
+- *how do you get the factor $178$ from $5.55$?* shrinking $R$ by $2$ raises the halo density by $2^3 = 8$, while $t_{\rm coll} = 2t_{\rm turn}$ lowers the EdS background density ($\propto t^{-2}$) by $4$; $8 \times 4 \times 5.55 = 177.7$.
 
-after turnaround, the collapsing sphere does not actually collapse to a singularity. instead, the matter virializes: shells cross, energy thermalizes, and the system settles into a quasi-equilibrium with virial radius $R_{\rm vir} = R_{\rm turn}/2$ (from the virial theorem).
+## where it goes wrong
 
-the **virial overdensity**:
-$$\Delta_{\rm vir} \approx 178\, [\Omega_m(z)]^{0.45}$$
+- confusing $\delta_c = 1.686$ (linear extrapolation) with the physical density at turnaround ($5.55$) or virialisation ($178$).
 
-for $\Omega_m \approx 1$ (matter-dominated era): $\Delta_{\rm vir} \approx 178$.
+## sources
 
-so a virialized halo is about 178 times denser than the background. hence the common convention of defining a halo's mass as that contained within an overdensity of 200 (sometimes 100, 500): $M_{200}$, $M_{500}$, etc. these are slightly different but mostly equivalent definitions.
+- course notes, Section 8, pp. 8.1-8.32
+- Cassata slides, `Origin and evolution of the cosmological structures.pdf`, slides 22-54
+- Wikipedia, [Structure formation](https://en.wikipedia.org/wiki/Structure_formation)
+- Gunn & Gott 1972, ApJ 176, 1; Bryan & Norman 1998, ApJ 495, 80, [arXiv:astro-ph/9710107](https://arxiv.org/abs/astro-ph/9710107)
 
----
+## changes 2026-11-29
 
-## why $\delta_c \approx 1.686$ matters
+- enriched from Section 8 notes and Cassata Topic 3 slides, added step-by-step cycloid derivation of $\delta_c$ and $\Delta_{\rm vir}$, embedded slides 23 and 32 (`obscos_deck_ch8_s23.png`, `obscos_deck_ch8_s32.png`), Wikipedia definition, verified Bryan & Norman 1998 arXiv ID, what the professor stresses, and oral questions.
 
-the spherical collapse threshold is the input to the **Press-Schechter halo mass function** (see [[Press-Schechter halo mass function]]). the idea: given the linear matter power spectrum $P_m(k)$, smooth it on scale $R$ to get the variance $\sigma^2(R)$ of the linear $\delta$ field. the fraction of mass in collapsed halos of mass $> M(R)$ is approximately the probability that a Gaussian field exceeds $\delta_c$:
-$$f_{\rm collapse}(>M) = \text{erfc}\left(\frac{\delta_c}{\sqrt 2 \sigma(M)}\right)$$
+## see also
 
-so $\delta_c$ is the bridge between linear theory and the actual abundance of dark-matter halos.
+- [[Cosmological evolution of perturbations in the cosmic fluid]]
+- [[Growth factor D(z)]]
+- [[Press-Schechter formalism]]
+- [[Matter power spectrum and BAO]]
+- [[N-body simulations]]
+- [[Observational_Cosmology_MOC]]
 
----
-
-## limitations
-
-spherical collapse is an idealization:
-- real collapse is **triaxial**, not spherical (tidal fields shape halos)
-- shell-crossing happens before formal collapse
-- baryons add complications: gas cooling, feedback, etc.
-
-corrections beyond spherical collapse:
-- **ellipsoidal collapse** (Sheth-Tormen): more accurate threshold, better mass function
-- **N-body simulations**: numerical, capture all the nonlinear dynamics
-- **excursion set theory**: more rigorous treatment of the collapse threshold
-
----
-
-## worked example
-
-a sphere collapses when its linear overdensity reaches $1.686$. at that moment the real overdensity is infinite, and after virialization it is $18\pi^2 \approx 178$ times the background.
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -87,18 +82,6 @@ a sphere collapses when its linear overdensity reaches $1.686$. at that moment t
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Linear evolution of perturbations in expanding universe]]
-- [[Growth factor D(z)]]
-- [[Press-Schechter halo mass function]]
-- [[Jeans analysis in expanding universe]]
-- [[Matter power spectrum and BAO]]
-
-
-
 ## Linked References
 
 - [[Cosmological evolution of perturbations in the cosmic fluid]]
@@ -113,5 +96,3 @@ a sphere collapses when its linear overdensity reaches $1.686$. at that moment t
 - [[Protocluster detection techniques]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Cosmology_MOC]]
-
-

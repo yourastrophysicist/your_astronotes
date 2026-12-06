@@ -101,17 +101,6 @@ the lines of constant radius come from $L = 4\pi R^2\sigma T^4$, so $R/R_\odot =
 - a sample limited by apparent magnitude contains too many giants, because they are seen from farther away.
 - the observed diagram (magnitude against colour) needs a bolometric correction and a colour-temperature relation to become the theoretical one.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Hertzsprung–Russell diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/HRDiagram.png?width=600)
-*Lead figure of the Wikipedia article Hertzsprung–Russell diagram* ([Commons file page](https://commons.wikimedia.org/wiki/File:HRDiagram.png), Richard Powell, CC BY-SA 2.5, as used on the Wikipedia article [Hertzsprung–Russell diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
-
-- **Hertzsprung–Russell diagram**. "A Hertzsprung–Russell diagram (abbreviated as H–R diagram, HR diagram or HRD) is a scatter plot of stars showing the relationship between the stars' absolute magnitudes or luminosities and their stellar classifications or effective temperatures. It is also sometimes called a color magnitude diagram." ([Wikipedia](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -173,7 +162,16 @@ the lines of constant radius come from $L = 4\pi R^2\sigma T^4$, so $R/R_\odot =
 *Summary of HR diagram regions and evolutionary pathways.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Hertzsprung–Russell diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/HRDiagram.png?width=600)
+*Lead figure of the Wikipedia article Hertzsprung–Russell diagram* ([Commons file page](https://commons.wikimedia.org/wiki/File:HRDiagram.png), Richard Powell, CC BY-SA 2.5, as used on the Wikipedia article [Hertzsprung–Russell diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
+
+- **Hertzsprung–Russell diagram**. "A Hertzsprung–Russell diagram (abbreviated as H–R diagram, HR diagram or HRD) is a scatter plot of stars showing the relationship between the stars' absolute magnitudes or luminosities and their stellar classifications or effective temperatures. It is also sometimes called a color magnitude diagram." ([Wikipedia](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age dating from the WD luminosity function]]
@@ -209,5 +207,4 @@ the lines of constant radius come from $L = 4\pi R^2\sigma T^4$, so $R/R_\odot =
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Stellar_Astrophysics_MOC]]
-
 

@@ -84,6 +84,15 @@ in the local volume ($z \approx 0$):
 - the local volume is not a fair sample of the universe. the Local Group is in a sheet near the Virgo cluster.
 - a classification made in the optical can change in the ultraviolet or infrared.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Hubble morphological sequence]]
+- [[Galaxy morphology vs physical properties]]
+- [[Galaxies across wavelengths]]
+- [[Milky Way structure]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -95,21 +104,9 @@ in the local volume ($z \approx 0$):
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Hubble morphological sequence]]
-- [[Galaxy morphology vs physical properties]]
-- [[Galaxies across wavelengths]]
-- [[Milky Way structure]]
-
-
-
 ## Linked References
 
 - [[Galaxies across wavelengths]]
 - [[Galaxy clusters and overview of evolution]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

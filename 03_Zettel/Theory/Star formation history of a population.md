@@ -22,7 +22,7 @@ applicable to late-type spiral and irregular galaxies in dynamic steady state, w
 
 ### 3. exponentially declining ($\tau$-model)
 $$\psi(t) = \frac{M_*}{\tau}\,e^{-t/\tau}$$
-where $\tau$ is the characteristic e-folding star-formation timescale. as $\tau \to 0$, it approaches an instantaneous SSP. as $\tau \to \infty$, it approaches constant star formation. historically used as the standard parametrization for early-type galaxies experiencing monotonic gas exhaustion.
+where $\tau$ is the characteristic e-folding star-formation timescale. as $\tau \to 0$, it approaches an instantaneous SSP; as $\tau \to \infty$, it approaches constant star formation. historically used as the standard parametrization for early-type galaxies experiencing monotonic gas exhaustion.
 
 ### 4. delayed-$\tau$ model
 $$\psi(t) = A\,t\,\exp(-t/\tau)$$
@@ -63,30 +63,6 @@ integrating individual galaxy SFHs over cosmological volumes generates the **cos
 $$\rho_{\rm SFR}(z) = 0.015\,\frac{(1+z)^{2.7}}{1 + [(1+z)/2.9]^{5.6}} \quad [M_\odot\,\text{yr}^{-1}\,\text{Mpc}^{-3}]$$
 the cosmic star formation rate density peaked at $z \approx 1.9$ ("cosmic noon", $\sim 10$ Gyr ago) and declined by an order of magnitude toward $z = 0$.
 
-## worked example
-
-an exponential history $\psi(t) = \psi_0\,e^{-t/\tau}$ with $\tau = 3$ Gyr, observed at $t = 10$ Gyr. the mass formed up to time $t$ is $\psi_0\tau\,(1 - e^{-t/\tau})$.
-
-- fraction of the stars formed in the first 3 Gyr: $(1 - e^{-1})/(1 - e^{-3.33}) = 66\%$
-- present rate over the past average: $b = \dfrac{e^{-3.33}}{(\tau/t)(1 - e^{-3.33})} = 0.12$
-
-so this galaxy forms stars today at 12% of its average rate.
-
-## where it goes wrong
-
-- the mass formed is not the mass in stars today. about 30 to 40% goes back to the gas through winds and supernovae.
-- the light-weighted age is always younger than the mass-weighted age, because young stars are brighter.
-- a recent burst can hide a much larger old population. this is outshining.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Observational_Astrophysics_MOC]]
@@ -123,7 +99,14 @@ so this galaxy forms stars today at 12% of its average rate.
 *Summary of stellar population synthesis foundations.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
+- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -138,5 +121,4 @@ so this galaxy forms stars today at 12% of its average rate.
 - [[Stellar population synthesis]]
 - [[UV SFR tracer]]
 - [[Observational_Astrophysics_MOC]]
-
 

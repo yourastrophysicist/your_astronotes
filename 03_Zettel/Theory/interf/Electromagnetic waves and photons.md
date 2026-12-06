@@ -15,12 +15,12 @@ $$\mathbf E(\mathbf r, t) = \mathbf E_0 \, e^{i(\mathbf k \cdot \mathbf r - \ome
 with $\omega = c \lvert \mathbf k\rvert$ and $\mathbf E \perp \mathbf B \perp \mathbf k$. the wave carries:
 
 - **energy density**: $u = \tfrac12 \epsilon_0 \lvert \mathbf E\rvert^2 + \tfrac{1}{2\mu_0} \lvert \mathbf B\rvert^2 = \epsilon_0 \lvert \mathbf E\rvert^2$
-- **Poynting vector** (energy flux): $\mathbf S = \tfrac{1}{\mu_0} \mathbf E \times \mathbf B$, with $\langle   \vertS\vert   \rangle = \tfrac12 c \epsilon_0 \lvert E_0\rvert^2$
+- **Poynting vector** (energy flux): $\mathbf S = \tfrac{1}{\mu_0} \mathbf E \times \mathbf B$, with $\langle \lvert S\rvert \rangle = \tfrac12 c \epsilon_0 \lvert E_0\rvert^2$
 - **momentum**: $\mathbf p = \mathbf S/c^2$
 - **polarization**: the direction of $\mathbf E$. linear, circular, elliptical, or unpolarized
 
 the **intensity** measured by a detector is the time-averaged Poynting flux:
-$$I = \langle   \vertS\vert   \rangle = \tfrac12 c \epsilon_0 \lvert E_0\rvert^2$$
+$$I = \langle \lvert S\rvert \rangle = \tfrac12 c \epsilon_0 \lvert E_0\rvert^2$$
 
 interferometry measures correlations of $\mathbf E$ at separated points. the *visibility* and the *coherence function* both ride on top of this electromagnetic-field structure.
 
@@ -78,14 +78,6 @@ but if I *measure* which slit a photon went through, the interference disappears
 
 for interferometry, the practical lesson: **never measure which path the light took** if you want to see fringes. delay lines, beam combiners, etc. are designed to make the two paths *indistinguishable*.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Photon**. "A photon (from Ancient Greek φῶς, φωτός (phôs, phōtós) 'light') is an elementary particle that is a quantum of the electromagnetic field, including electromagnetic radiation such as light and radio waves, and the force carrier for the electromagnetic force. Photons are massless particles that can only move at one speed, the speed of light measured in a vacuum. The photon belongs to the class of boson particles." ([Wikipedia](https://en.wikipedia.org/wiki/Photon))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Plane waves and Huygens principle]]
@@ -95,7 +87,13 @@ for interferometry, the practical lesson: **never measure which path the light t
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Photon**. "A photon (from Ancient Greek φῶς, φωτός (phôs, phōtós) 'light') is an elementary particle that is a quantum of the electromagnetic field, including electromagnetic radiation such as light and radio waves, and the force carrier for the electromagnetic force. Photons are massless particles that can only move at one speed, the speed of light measured in a vacuum. The photon belongs to the class of boson particles." ([Wikipedia](https://en.wikipedia.org/wiki/Photon))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[DOnofrio Exam Retake - Radio vs Optical Physics and Michelson Synthesis]]
@@ -104,5 +102,4 @@ for interferometry, the practical lesson: **never measure which path the light t
 - [[Radio telescope components]]
 - [[Photon noise and statistics]]
 - [[Astronomical_Interferometry_MOC]]
-
 

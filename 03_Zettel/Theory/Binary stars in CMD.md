@@ -16,7 +16,7 @@ if we model the magnitude offset for an unresolved pair of MS stars,
 
 $$m_{\text{tot}} = -2.5 \log_{10}\!\left(10^{-0.4 m_1} + 10^{-0.4 m_2}\right),$$
 
-we can build synthetic CMDs by sampling pairs from an assumed [[Stellar mass function]] (often the [[Salpeter Kroupa Chabrier IMFs\|IMF]]) plus a $q$ distribution. the comparison to observations gives the [[Cluster binary fraction methods\|binary fraction]] $f_b$.
+we can build synthetic CMDs by sampling pairs from an assumed [[Stellar mass function]] (often the [[Salpeter Kroupa Chabrier IMFs|IMF]]) plus a $q$ distribution. the comparison to observations gives the [[Cluster binary fraction methods|binary fraction]] $f_b$.
 
 the same trick works for higher multiples. triples and quadruples shift even further above the MS, but they are rare and dynamically unstable in [[Globular Clusters]]. most "binary ridge" stars are genuine bound pairs, although a small fraction can be chance superpositions in dense cluster fields (mitigated with HST proper motions and high-resolution imaging).
 
@@ -29,17 +29,6 @@ the same trick works for higher multiples. triples and quadruples shift even fur
 
 - **Milone et al. 2012, A&A 540, A16** - binary fractions in 59 Galactic GCs.
 - **Bedin et al. 2008, 2009** - high binary fraction in NGC 6791 and its impact on the WDCS.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Binary star|500](https://commons.wikimedia.org/wiki/Special:FilePath/Best_image_of_Alpha_Centauri_A_and_B.jpg?width=600)
-*Lead figure of the Wikipedia article Binary star* ([Commons file page](https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg), ESA/Hubble & NASA, CC BY 4.0, as used on the Wikipedia article [Binary star](https://en.wikipedia.org/wiki/Binary_star))
-
-- **Binary star**. "A binary star or binary star system is a system of two stars that are gravitationally bound to and in orbit around each other. Binary stars are among the most important objects in astrophysics because they allow direct measurement of stellar masses and test theories of stellar evolution." ([Wikipedia](https://en.wikipedia.org/wiki/Binary_star))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 - [[Stellar_Astrophysics_MOC]]
@@ -145,12 +134,20 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 *Figure P11-29: Lecture11_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Binary star|500](https://commons.wikimedia.org/wiki/Special:FilePath/Best_image_of_Alpha_Centauri_A_and_B.jpg?width=600)
+*Lead figure of the Wikipedia article Binary star* ([Commons file page](https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg), ESA/Hubble & NASA, CC BY 4.0, as used on the Wikipedia article [Binary star](https://en.wikipedia.org/wiki/Binary_star))
+
+- **Binary star**. "A binary star or binary star system is a system of two stars that are gravitationally bound to and in orbit around each other. Binary stars are among the most important objects in astrophysics because they allow direct measurement of stellar masses and test theories of stellar evolution." ([Wikipedia](https://en.wikipedia.org/wiki/Binary_star))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cluster binary fraction methods]]
 - [[Initial vs present-day mass function]]
 - [[White dwarf cooling sequence on the CMD]]
 - [[Stellar_Astrophysics_MOC]]
-
 

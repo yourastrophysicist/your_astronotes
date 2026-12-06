@@ -60,7 +60,7 @@ the $\pi$ phase must be exact to $\sim \lambda/10000$ for $10^9$ contrast. for $
 
 ### 2. amplitude mismatch
 
-if arms have $5\%$ amplitude difference, the null is only $\lvert 1 - 1.05\rvert = 0.05$ → $0.05^2 = 0.0025 = $ 1/400 contrast. for $10^9$, amplitudes must match to $\sim 10^{-5}$. extreme requirement.
+if arms have $5\%$ amplitude difference, the null is only $\lvert 1 - 1.05\rvert = 0.05$ → $0.05^2 = 0.0025 =$ 1/400 contrast. for $10^9$, amplitudes must match to $\sim 10^{-5}$. extreme requirement.
 
 ### 3. broadband
 
@@ -88,14 +88,6 @@ Bracewell 1978 was published while interferometry was barely working at all in t
 
 his calculation framework — destructive interference on-axis, transmission off-axis — became the foundation for every modern nulling instrument. while no Bracewell-style space mission has yet flown, the concept shapes contemporary planning.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Nuller**. "A nuller is an optical instrument, e.g., a beam combiner for nulling interferometry, used to block or cancel out a strong source so that fainter signals near that source can be observed. This is typically useful to detect off-axis exoplanet or exozodiacal dust by interferometrically nulling out the on-axis parent star." ([Wikipedia](https://en.wikipedia.org/wiki/Nuller))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Nulling interferometry]]
@@ -104,7 +96,13 @@ his calculation framework — destructive interference on-axis, transmission off
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Nuller**. "A nuller is an optical instrument, e.g., a beam combiner for nulling interferometry, used to block or cancel out a strong source so that fainter signals near that source can be observed. This is typically useful to detect off-axis exoplanet or exozodiacal dust by interferometrically nulling out the on-axis parent star." ([Wikipedia](https://en.wikipedia.org/wiki/Nuller))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Apodization]]
@@ -112,5 +110,4 @@ his calculation framework — destructive interference on-axis, transmission off
 - [[Future space-based]]
 - [[Nulling interferometry]]
 - [[Astronomical_Interferometry_MOC]]
-
 

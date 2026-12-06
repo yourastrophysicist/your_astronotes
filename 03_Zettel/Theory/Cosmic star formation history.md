@@ -2,77 +2,67 @@
 layout: "default"
 title: "Cosmic star formation history"
 ---
-# cosmic star formation history
+the **cosmic star formation history** (Madau-Dickinson plot) tracks the comoving volume-integrated star formation rate density $\rho_{\rm SFR}(z)$ [$M_\odot\,\text{yr}^{-1}\,\text{Mpc}^{-3}$] across cosmic time, rising by a factor of $\sim 10$ from $z = 0$ to a peak at cosmic noon ($z \sim 2$) and declining toward higher redshift.
 
-up: [[Pablo_02_Statistical_properties_of_galaxies]]
+## definition
 
-## the madau-dickinson plot
+Wikipedia ([Star formation](https://en.wikipedia.org/wiki/Star_formation)): the cosmic star formation rate density measures the total mass of stars formed per unit time per unit comoving volume as a function of redshift, obtained by integrating galaxy luminosity functions converted via multi-wavelength SFR tracers.
 
-the cosmic SFR density $\rho_{SFR}(z)$ is the volume-integrated star formation rate at each redshift, in units of $M_\odot\, \text{yr}^{-1}\, \text{Mpc}^{-3}$.
+the professor (Pablo Perez-Gonzalez, Lecture 1A `lecture1A_statprop.pdf` and Lecture 1B `lecture1B_SFG.pdf`; course notes Section 10, pp. 10.1-10.36):
+$$\rho_{\rm SFR}(z) = \int \left(\frac{\mathrm{SFR}}{L}\right) L\,\Phi(L, z)\,dL$$
+combining UV luminosity functions (tracing unobscured young OB stars, e.g. Bouwens et al. 2010 at $z = 4-8$) with IR luminosity functions (tracing dust-reprocessed starlight, e.g. Perez-Gonzalez et al. 2005 with Spitzer 24 $\mu$m).
 
-it is obtained by integrating the LF over $L$ inside redshift slices and converting luminosity to SFR with a band-dependent calibration ($L_{UV} \to \text{SFR}_{UV}$ Kennicutt-Evans 2012, $L_{TIR} \to \text{SFR}_{IR}$, $L_{H\alpha} \to \text{SFR}$):
+## the Madau-Dickinson parametrisation and stellar mass integral
 
-$$\rho_{SFR}(z) = \int (\text{SFR}/L)\, L\, \phi(L, z)\, dL$$
+Madau & Dickinson (2014) fit the combined UV + IR compilation from $z = 0$ to $z \sim 8$ as
+$$\psi(z) = 0.015\,\frac{(1+z)^{2.7}}{1 + [(1+z)/2.9]^{5.6}}\ M_\odot\,\text{yr}^{-1}\,\text{Mpc}^{-3}$$
+checks: at $z = 0$, $\psi(0) \approx 0.015$; at $z = 1.9$ (peak), $\psi(1.9) \approx 0.13$ (about $9-10$ times higher, my check). Half of all stars in the universe today formed around cosmic noon ($1 \lesssim z \lesssim 3$), dominated by dust-obscured LIRGs and ULIRGs.
 
-the result, plotted from $z = 0$ to $z \sim 8$ (the **Madau-Dickinson 2014** review), is a curve that:
-
-- rises from $z = 0$ by a factor $\sim 10$
-- **peaks at $z \sim 2$** ($\sim 0.1\, M_\odot\, \text{yr}^{-1}\, \text{Mpc}^{-3}$), the cosmic noon
-- declines toward higher $z$ as $(1+z)^{-3}$ approximately
-
-this curve is *the* punchline of extragalactic surveys.
-
-## perez-gonzalez 2005
-
-the version pablo shows on this slide is his own paper: P-G et al. 2005 used Spitzer 24 μm photometry in deep fields to build the IR LF as a function of $z$, then integrated to get $\rho_{SFR}(z)$. result (his fig. 9): $\rho_{SFR}$ peaks at $z \sim 1$ to $2$ and matches simultaneously the UV (S1-Xu 2003) and the IR (Lagache 2004) constraints.
-
-## bouwens 2010 high-z anchor
-
-at $z > 4$ the picture is anchored by Lyman-break galaxy (LBG) selection. Bouwens et al. 2010 measured the UV LF at $z = 4, 5, 6, 7, 8$, integrated above $\sim 0.08 L^*_{z=3}$, and showed $\rho_{SFR}$ falling by $\sim 2$ orders of magnitude from $z \sim 2$ to $z \sim 8$. this is the early universe side of the Madau-Dickinson curve.
-
-at $z > 10$, JWST has now extended this further, and the result is *more* SFR than expected (the "JWST surprise"), still being assimilated.
-
-## the SFR-stellar-mass identity
-
-the stellar mass density is the time integral of the SFR (modulo recycling and IMF):
-
-$$\rho_{SFR}(z) = (1 - R)^{-1} \frac{d\rho_*(t)}{dt}$$
-
-where $R \approx 0.4$ is the mass returned to the ISM by stellar evolution. this is the consistency check: integrate the cosmic SFR and you should get the cosmic stellar mass density. see [[Cosmic stellar mass density growth]] and [[SFR and stellar mass density connection]].
+integrating $\rho_{\rm SFR}(z)$ over cosmic time, corrected for the stellar mass fraction $R$ returned to the ISM by winds and supernovae ($R \approx 0.27$ for Salpeter, $R \approx 0.41$ for Chabrier), must reproduce the independently measured cosmic stellar mass density $\rho_*(z)$ (Perez-Gonzalez et al. 2008):
+$$\rho_{\rm SFR}(z) = \frac{1}{1 - R}\,\frac{d\rho_*(t)}{dt}$$
 
 ## three regimes
 
-- $z > 3$: rapid rise. galaxies are young, sub-$L^*$, high specific SFR.
-- $z \sim 1$ to $3$: cosmic noon. half of all stars in the universe today were formed in this window. dust-obscured ULIRGs dominate the IR side.
-- $z < 1$: secular decline. cosmic SFR drops by an order of magnitude. quenching at high mass plus gas depletion overall.
+- **$z > 3$ (early buildup):** rapid rise in $\rho_{\rm SFR}$ as halos assemble; anchored by Lyman-break UV luminosity functions (Bouwens et al.), with JWST now finding more UV-bright star formation at $z > 10$ than pre-JWST extrapolations predicted.
+- **$z \sim 1-3$ (cosmic noon):** peak at $z \approx 2$, driven by high cold-gas fractions and intense obscured star formation.
+- **$z < 1$ (secular decline):** $\rho_{\rm SFR}$ drops by an order of magnitude due to gas depletion, declining halo accretion rates, and mass/environmental quenching.
 
-## what i remember
+## what the professor stresses
 
-the cosmic SFR history is the integral of the galaxy LF over $L$ in slices of $z$, so it is the most compressed possible summary of galaxy evolution. Madau-Dickinson 2014 is the canonical reference and is updated every couple of years.
+- why both UV and IR tracers are required: at $z \sim 1-2$, $\sim 80\%$ of star formation is dust-obscured and invisible in rest-frame UV alone (Perez-Gonzalez et al. 2005).
+- the consistency check between the time integral of $\rho_{\rm SFR}(z)$ and the observed stellar mass density $\rho_*(z)$, and how the choice of IMF shifts all SFRs and masses together.
+- how $\rho_{\rm SFR}(z)$ is built directly from Schechter luminosity function integrals (see [[Integrals of the Schechter function]]).
 
-## worked example
+## likely oral questions
 
-the Madau-Dickinson fit $\psi(z) = 0.015\,\frac{(1+z)^{2.7}}{1 + [(1+z)/2.9]^{5.6}}\ M_\odot\,\text{yr}^{-1}\,\text{Mpc}^{-3}$. at $z = 0$: $0.015$. at $z = 2$: $0.015 \times 19.4/1.88 = 0.155$, ten times higher.
+- *why does the cosmic SFR density peak at $z \sim 2$ and decline toward $z = 0$?* before $z \sim 2$ dark-matter halos are still assembling and growing; after $z \sim 2$ cold gas supply drops as cosmic expansion lowers accretion rates and AGN/SN feedback plus virial shock heating quench massive galaxies.
+- *how does the IMF affect the Madau-Dickinson curve?* changing from Salpeter to Chabrier/Kroupa shifts the entire $\psi(z)$ curve down by a factor of $\sim 1.6-1.7$ because low-mass stars contribute mass without adding UV/IR light.
 
 ## where it goes wrong
 
-- the history is built from different tracers at each redshift. dust corrections dominate the uncertainty.
-- it depends on the IMF, which scales all values together.
+- forgetting dust attenuation corrections when comparing UV-only and IR-derived SFR densities at $z = 1-3$.
+- comparing $\int \rho_{\rm SFR}\,dt$ directly to $\rho_*$ without the $(1 - R)$ stellar return fraction.
 
-## connections
+## sources
 
-- LF integral that produces it: [[Schechter function]], [[Integrals of the Schechter function]]
-- mass-side companion: [[Cosmic stellar mass density growth]]
-- formal identity: [[SFR and stellar mass density connection]]
-- the peak's physical meaning: cosmic noon, dust-obscured SF, the main sequence ([[Galaxy main sequence of star formation]])
+- Pablo Perez-Gonzalez slides, Lecture 1A (`lecture1A_statprop.pdf`) and Lecture 1B (`lecture1B_SFG.pdf`); course notes, Section 10
+- Wikipedia, [Star formation](https://en.wikipedia.org/wiki/Star_formation)
+- Madau & Dickinson 2014, ARA&A 52, 415, [arXiv:1403.0007](https://arxiv.org/abs/1403.0007)
+- Perez-Gonzalez et al. 2005, ApJ 630, 82, [arXiv:astro-ph/0505101](https://arxiv.org/abs/astro-ph/0505101)
+- Perez-Gonzalez et al. 2008, ApJ 675, 234, [arXiv:0709.1354](https://arxiv.org/abs/0709.1354)
 
-## key references
+## changes 2026-11-29
 
-- Madau & Dickinson 2014, ARAA 52, 415 (the canonical review)
-- Pérez-González et al. 2005, ApJ 630, 82
-- Bouwens et al. 2010 (UV LF at $z = 4$ to $8$)
-- Lilly et al. 1996 (the original Lilly-Madau plot)
+- enriched from Pablo Lectures 1A/1B and Section 10 notes, added Wikipedia definition, verified Madau & Dickinson 2014 and Perez-Gonzalez 2005/2008 arXiv IDs, checked return fraction $R$, what the professor stresses, and oral questions.
 
+## see also
+
+- [[Schechter function]]
+- [[Integrals of the Schechter function]]
+- [[Cosmic stellar mass density growth]]
+- [[Galaxy main sequence of star formation]]
+- [[High-redshift galaxy selection and Lyman break technique]]
+- [[Observational_Cosmology_MOC]]
 
 
 <!-- sources:wiki-arxiv -->
@@ -83,27 +73,14 @@ the Madau-Dickinson fit $\psi(z) = 0.015\,\frac{(1+z)^{2.7}}{1 + [(1+z)/2.9]^{5.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Chemical evolution of galaxies]]
 - [[Cosmic dawn and high-redshift galaxies with JWST]]
 - [[Cosmic look-back time]]
 - [[Cosmic stellar mass density growth]]
-- [[Galaxy clusters and overview of evolution]]
 - [[Galaxy main sequence of star formation]]
-- [[Galaxy mergers and SF]]
-- [[Galaxy number counts N(m)]]
 - [[High-redshift galaxy selection and Lyman break technique]]
 - [[K-correction in optical vs sub-mm]]
-- [[K-correction]]
-- [[LIRGs ULIRGs HyLIRGs]]
-- [[Madau plot]]
 - [[Protocluster detection techniques]]
-- [[SFR and stellar mass density connection]]
-- [[Star formation rate and sSFR]]
-- [[Stellar mass function xi(M)]]
-- [[Supernova remnant spectroscopy]]
 - [[Observational_Cosmology_MOC]]
-
-

@@ -51,19 +51,8 @@ Voigt profile is parameterised by two: $u = (\nu - \nu_0)/\Delta\nu_D$ and $a = 
 ## Figures
 
 ![spec_notes_fig4-01_absorption_line_he_ii_5412_ic.png](../../assets/images/spec_notes_fig4-01_absorption_line_he_ii_5412_ic.png)
-*Figure 4.1 of Ciroi's notes: Absorption line He II λ5412.* (Ciroi's notes, p. 41)
+*Figure 4.1 of Ciroi's notes: Absorption line He II λ5412.* (notes p. 41)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Spectral line shape|500](https://commons.wikimedia.org/wiki/Special:FilePath/Permanganate_spectrum.png?width=600)
-*Vibronic spectrum of permanganate ion* ([Commons file page](https://commons.wikimedia.org/wiki/File:Permanganate_spectrum.png), Petergans, CC BY-SA 3.0, as used on the Wikipedia article [Spectral line shape](https://en.wikipedia.org/wiki/Spectral_line_shape))
-
-- **Spectral line shape**. "Spectral line shape or spectral line profile describes the form of an electromagnetic spectrum in the vicinity of a spectral line – a region of stronger or weaker intensity in the spectrum. Ideal line shapes include Lorentzian, Gaussian and Voigt functions, whose parameters are the line position, maximum height and half-width." ([Wikipedia](https://en.wikipedia.org/wiki/Spectral_line_shape))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -78,8 +67,21 @@ Voigt profile is parameterised by two: $u = (\nu - \nu_0)/\Delta\nu_D$ and $a = 
 - [[Damping wings]]
 - [[Rotational broadening]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 46, 47, 48, 49
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Spectral line shape|500](https://commons.wikimedia.org/wiki/Special:FilePath/Permanganate_spectrum.png?width=600)
+*Vibronic spectrum of permanganate ion* ([Commons file page](https://commons.wikimedia.org/wiki/File:Permanganate_spectrum.png), Petergans, CC BY-SA 3.0, as used on the Wikipedia article [Spectral line shape](https://en.wikipedia.org/wiki/Spectral_line_shape))
+
+- **Spectral line shape**. "Spectral line shape or spectral line profile describes the form of an electromagnetic spectrum in the vicinity of a spectral line – a region of stronger or weaker intensity in the spectrum. Ideal line shapes include Lorentzian, Gaussian and Voigt functions, whose parameters are the line position, maximum height and half-width." ([Wikipedia](https://en.wikipedia.org/wiki/Spectral_line_shape))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Absorption coefficient and oscillator strength]]
@@ -93,5 +95,4 @@ Voigt profile is parameterised by two: $u = (\nu - \nu_0)/\Delta\nu_D$ and $a = 
 - [[Thermal Doppler broadening]]
 - [[Voigt profile]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

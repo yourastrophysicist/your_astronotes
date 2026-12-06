@@ -35,16 +35,11 @@ echelle gratings are blazed at very high $\theta_B$ to send light into very high
 ## Figures
 
 ![spec_slide15_grating_blazed.png](../../assets/images/spec_slide15_grating_blazed.png)
-*Blazed grating, Ciroi's slides* (Ciroi's slides, slide 15)
+*Blazed grating, Ciroi's slides* (slide 15)
+
+![wiki_Blazed_grating.png](../../assets/images/wiki_Blazed_grating.png)
+*[Blazed grating.svg](https://commons.wikimedia.org/wiki/File:Blazed_grating.svg), User:Patrick87, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Blazed grating**. "A blazed grating – also called echelette grating (from French échelle lit. 'ladder') – is a special type of diffraction grating. It is optimized to achieve maximum light efficiency in a given diffraction order. For this purpose, maximum optical power is concentrated in the desired diffraction order while the residual power in the other orders (particularly the zeroth) is minimized." ([Wikipedia](https://en.wikipedia.org/wiki/Blazed_grating))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -62,12 +57,21 @@ echelle gratings are blazed at very high $\theta_B$ to send light into very high
 ![spec_optics_p14.png](../../assets/images/spec_optics_p14.png)
 *Blazed reflection grating profile: sawtooth facet angle $\theta_B$ concentrating diffraction efficiency into order $m$ at design blaze wavelength $\lambda_B = \frac{2d}{m}\sin\theta_B\cos(\alpha - \theta_B)$.*
 
-
 ![spec_optics_p20.png](../../assets/images/spec_optics_p20.png)
 *Blaze efficiency function: modulation of multiple-slit interference pattern by single-facet Fraunhofer diffraction envelope.*
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slide 15
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Blazed grating**. "A blazed grating – also called echelette grating (from French échelle lit. 'ladder') – is a special type of diffraction grating. It is optimized to achieve maximum light efficiency in a given diffraction order. For this purpose, maximum optical power is concentrated in the desired diffraction order while the residual power in the other orders (particularly the zeroth) is minimized." ([Wikipedia](https://en.wikipedia.org/wiki/Blazed_grating))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Echelle spectroscopy]]
@@ -75,5 +79,4 @@ echelle gratings are blazed at very high $\theta_B$ to send light into very high
 - [[N-slit interference and gratings]]
 - [[Single slit diffraction]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

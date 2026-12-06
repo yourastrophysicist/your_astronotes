@@ -92,7 +92,6 @@ $$\text{FWHM} = 2.35w\sqrt{\sigma_{RON}^2 + F \cdot \frac{E_{ph}}{w}}$$
 where $F = 0.115$ is the Fano factor for silicon, see [[CCDs for X-rays]]
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -103,7 +102,6 @@ where $F = 0.115$ is the Fano factor for silicon, see [[CCDs for X-rays]]
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[CCD basics]]
@@ -111,5 +109,4 @@ where $F = 0.115$ is the Fano factor for silicon, see [[CCDs for X-rays]]
 - [[Charge-Coupled Device]]
 - [[The p-n junction]]
 - [[Lab_High-Energy_MOC]]
-
 

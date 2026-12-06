@@ -21,7 +21,7 @@ Integral Field Units (IFUs) record a three-dimensional dataset $I(x, y, \lambda)
    $$\Delta r(\lambda) \propto \tan z \left[ n(\lambda) - n(\lambda_0) \right]$$
    DAR correction aligns the spatial centroids across all wavelength slices.
 5. **sky background subtraction**: subtraction of telluric absorption and bright night-sky emission lines (especially OH airglow lines in the red/NIR), using dedicated offset sky exposures or PCA sky modeling (e.g., ZAP code).
-6. **flux calibration**: observation of spectrophotometric standard stars converts counts into physical flux units ($\text{erg s}^{-1} \text{cm}^{-2} \text{\AA}^{-1}$).
+6. **flux calibration**: observation of spectrophotometric standard stars converts counts into physical flux units ($\text{erg s}^{-1} \text{cm}^{-2} \text{Å}^{-1}$).
 7. **datacube reconstruction**: resampling the calibrated slices onto a regular rectangular 3D grid.
 8. **spatial binning**: Voronoi binning (Cappellari & Copin 2003) to reach a uniform target SNR per bin before extracting kinematic moments.
 
@@ -30,7 +30,6 @@ Integral Field Units (IFUs) record a three-dimensional dataset $I(x, y, \lambda)
 - hardware: [[MUSE datacubes]]
 - analysis: [[Datacube redshift measurement]], [[Ionized gas kinematics]]
 - calibration context: [[CCD calibration steps]]
-
 
 
 <!-- sources:wiki-arxiv -->
@@ -44,12 +43,10 @@ Integral Field Units (IFUs) record a three-dimensional dataset $I(x, y, \lambda)
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Datacube redshift measurement]]
 - [[MUSE datacubes]]
 - [[Space and ground facilities relevant for OC]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

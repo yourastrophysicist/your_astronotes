@@ -2,6 +2,7 @@
 layout: "default"
 title: "Proper motion and stellar kinematics"
 ---
+{% raw %}
 in addition to the periodic reflex motions of parallax and aberration caused by Earth's orbit, stars have intrinsic physical motion through three-dimensional space relative to the solar system: their **space velocity** $\vec{v}$.
 
 the projection of this 3D space velocity onto the plane of the sky is observed as an angular drift called **proper motion** (moto proprio).
@@ -20,13 +21,17 @@ $$v = \sqrt{v_r^2 + v_t^2}$$
 
 ![sphereastro2-26.png](../../assets/images/sphereastro2-26.png)
 
-### 1. radial velocity $v_r$
-measured directly in physical units (km/s) from the Doppler shift of spectral absorption/emission lines:
+### 1. radial velocity $v_r$:
+measured directly in physical units (km/s) from the Doppler shift of spectral absorption/emission lines. for $|v_r| \ll c$:
 $$z = \frac{\lambda_{\text{obs}} - \lambda_0}{\lambda_0} \approx \frac{v_r}{c} \implies v_r = c \left(\frac{\Delta\lambda}{\lambda_0}\right)$$
-- $v_r > 0$ (redshift): star is receding from the Sun.
-- $v_r < 0$ (blueshift): star is approaching the Sun.
+- $v_r > 0$ (redshift, $z > 0$): star is receding from the Sun.
+- $v_r < 0$ (blueshift, $z < 0$): star is approaching the Sun.
 
-### 2. proper motion $\mu$ and tangential velocity $v_t$
+for purely radial relativistic motion ($\beta = v_r/c$, positive for recession):
+$$\frac{\lambda_{\rm obs}}{\lambda_0} = \sqrt{\frac{1+\beta}{1-\beta}}, \qquad z = \sqrt{\frac{1+\beta}{1-\beta}} - 1$$
+for galaxies at cosmological distances, $z$ is not interpreted as a single special-relativistic recession speed; the expansion history and cosmological model must be used.
+
+### 2. proper motion $\mu$ and tangential velocity $v_t$:
 **proper motion** $\mu$ is the annual angular displacement of the star on the celestial sphere, usually measured in arcseconds per year ($''/\text{yr}$) or milliarcseconds per year (mas/yr).
 
 it is resolved into equatorial components:
@@ -38,7 +43,9 @@ $$v_t = d \cdot \mu$$
 
 converting units ($d$ in pc, $\mu$ in $''/\text{yr}$, $v_t$ in km/s):
 $$v_t = \left(d \times 3.0857 \times 10^{13}\text{ km}\right) \left(\mu \times \frac{\pi}{180 \times 3600}\text{ rad}\right) \left(\frac{1}{3.1557 \times 10^7\text{ s}}\right)$$
-$$\boxed{\, v_t = 4.7404 \, d(\text{pc}) \, \mu(''/\text{yr}) \approx 4.74 \, \frac{\mu(''/\text{yr})}{p(''/\text{yr})} \text{ km/s} \,}$$
+$$\boxed{\, v_t = 4.74047 \, d(\text{pc}) \, \mu(''/\text{yr}) \approx 4.74 \, \frac{\mu(''/\text{yr})}{p('')} \text{ km/s} \,}$$
+
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 7; 1.2 slides 33-34.
 
 ![sphereastro2-27.png](../../assets/images/sphereastro2-27.png)
 
@@ -55,31 +62,6 @@ $$\boxed{\, v_t = 4.7404 \, d(\text{pc}) \, \mu(''/\text{yr}) \approx 4.74 \, \f
   - **Population II stars (halo & globular clusters)**: high proper motions and large velocity dispersions ($\sigma_v \sim 100-200$ km/s), plunge through the disk on highly eccentric orbits. high-proper-motion star searches historically discovered the halo population and halo subdwarfs.
 
 ---
-
-## worked example
-
-Barnard's star has $\mu = 10.4''$/yr and $p = 0.547''$, so $d = 1.83$ pc. the tangential velocity is
-
-$$v_t = 4.74\,\mu\,d = 4.74 \times 10.4 \times 1.83 = 90\ \text{km/s}$$
-
-with the radial velocity $v_r = -110$ km/s the space velocity is $v = \sqrt{90^2 + 110^2} = 142$ km/s.
-
-## where it goes wrong
-
-- the factor 4.74 is one AU per year in km/s. it only works with $\mu$ in arcsec/yr and $d$ in pc.
-- the proper motion in right ascension must be multiplied by $\cos\delta$ to be an angle on the sky.
-- proper motion is a straight drift, parallax is a yearly loop. a short time baseline can confuse the two.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Proper motion|500](https://commons.wikimedia.org/wiki/Special:FilePath/Proper_motion.svg?width=600)
-*Vectors showing relation between an object's proper motion and its velocity* ([Commons file page](https://commons.wikimedia.org/wiki/File:Proper_motion.svg), Original: Brews ohare Vectorisation: CheChe, CC BY-SA 3.0, as used on the Wikipedia article [Proper motion](https://en.wikipedia.org/wiki/Proper_motion))
-
-- **Proper motion**. "Proper motion is the angular speed of an astronomical object, such as a star, as it moves across the sky. It is an astrometric measure, giving an object's change in angular position over time relative to the center of mass of the Solar System. This parameter is measured relative to the distant stars or a stable reference such as the International Celestial Reference Frame (ICRF)." ([Wikipedia](https://en.wikipedia.org/wiki/Proper_motion))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -99,14 +81,25 @@ with the radial velocity $v_r = -110$ km/s the space velocity is $v = \sqrt{90^2
 
 ![obs_sph2-33.png](../../assets/images/obs_sph2-33.png)
 *Radial velocity v_r from Doppler shift and total space velocity v = sqrt(v_r^2 + v_t^2).*
+{% endraw %}
 
+<div class="backlinks-section">
+  <h4 class="backlinks-title">Linked References (4)</h4>
+  <ul class="backlinks-list">
+    <li class="backlink-item-wrap"><a href="./Aberration%20of%20light.html" class="backlink-item">Aberration of light</a></li>
+    <li class="backlink-item-wrap"><a href="./Annual%20stellar%20parallax.html" class="backlink-item">Annual stellar parallax</a></li>
+    <li class="backlink-item-wrap"><a href="../../04_Atlas/Fundamentals_Astrophysics_Cosmology_MOC.html" class="backlink-item">Fundamentals_Astrophysics_Cosmology_MOC</a></li>
+    <li class="backlink-item-wrap"><a href="../../04_Atlas/Observational_Astrophysics_MOC.html" class="backlink-item">Observational_Astrophysics_MOC</a></li>
+  </ul>
+</div>
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
-## Linked References
+![Proper motion|500](https://commons.wikimedia.org/wiki/Special:FilePath/Proper_motion.svg?width=600)
+*Vectors showing relation between an object's proper motion and its velocity* ([Commons file page](https://commons.wikimedia.org/wiki/File:Proper_motion.svg), Original: Brews ohare Vectorisation: CheChe, CC BY-SA 3.0, as used on the Wikipedia article [Proper motion](https://en.wikipedia.org/wiki/Proper_motion))
 
-- [[Aberration of light]]
-- [[Annual stellar parallax]]
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Observational_Astrophysics_MOC]]
+- **Proper motion**. "Proper motion is the angular speed of an astronomical object, such as a star, as it moves across the sky. It is an astrometric measure, giving an object's change in angular position over time relative to the center of mass of the Solar System. This parameter is measured relative to the distant stars or a stable reference such as the International Celestial Reference Frame (ICRF)." ([Wikipedia](https://en.wikipedia.org/wiki/Proper_motion))
 
-
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->

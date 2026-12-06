@@ -211,32 +211,9 @@ In modern analysis, 1D decomposition is replaced by 2D image fitting (GALFIT, Pe
 
 When sketching de Vaucouleurs and exponential profiles on the blackboard.
 
-```text
-  Surface Brightness mu(R) [mag/arcsec^2]
-       ^
-    18 |  * (Core Peak)
-       |   \
-    20 |    \      de Vaucouleurs R^(1/4).
-       |     \     Steep center, broad shallow wings
-    22 |      \
-       |       \            Exponential Disk.
-    24 |        \ _ _ _ _ _ Straight line on linear R
-       |                   \
-    26 |                    \
-       +======-+======-+=====+======-+========> Radius R
-       0      R_e     2 R_e 3 R_e   4 R_e
+![devaucouleurs_vs_exponential_profiles.png](../../assets/images/devaucouleurs_vs_exponential_profiles.png)
 
-  On R^(1/4) Coordinate Axis.
-  mu(R)
-       ^
-    18 | *
-       |  \
-    22 |   \   de Vaucouleurs - PERFECT STRAIGHT LINE on R^(1/4)
-       |    \
-    26 |     \
-       +======+======+======+======+=========> R^(1/4)
-       0     0.5    1.0    1.5    2.0
-```
+*Sérsic profiles with the same R_e and μ_e: μ(R) = μ_e + (2.5 b_n/ln 10)[(R/R_e)^(1/n) − 1], b_n from Ciotti & Bertin (1999). The exponential (n = 1) is straight against R; the de Vaucouleurs law (n = 4) is straight against R^(1/4).*
 
 ### Key Blackboard Features
 - **Linear Radius Axis (Top)** - Plot $\mu(R)$ vs $R$. Show the exponential disk as a straight line with constant downward slope ($1.0857/h$). Show the de Vaucouleurs profile curving above the disk in the center (steep core) and flattening below the disk at large radii (extended halo wings).
@@ -305,7 +282,6 @@ When sketching de Vaucouleurs and exponential profiles on the blackboard.
 ![gal_disk-13.png](../../assets/images/gal_disk-13.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -313,7 +289,6 @@ When sketching de Vaucouleurs and exponential profiles on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[CAS galaxy classification]]
@@ -324,5 +299,4 @@ When sketching de Vaucouleurs and exponential profiles on the blackboard.
 - [[Petrosian radius]]
 - [[Sersic profile]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

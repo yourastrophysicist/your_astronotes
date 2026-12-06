@@ -72,6 +72,15 @@ $$H_0 = 72 \pm 8 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
 - the zero point of the supernova scale and the Cepheid calibration are measured in the same galaxies. an error there moves $H_0$ directly.
 - the Cepheid and supernova samples are not at the same distances, so different systematics dominate at each step.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Parallax and standard candles]]
+- [[Type Ia supernovae as standard candles]]
+- [[Hubble's law and cosmological redshift]]
+- [[Distance ladder derivations]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -83,17 +92,6 @@ $$H_0 = 72 \pm 8 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Parallax and standard candles]]
-- [[Type Ia supernovae as standard candles]]
-- [[Hubble's law and cosmological redshift]]
-- [[Distance ladder derivations]]
-
-
-
 ## Linked References
 
 - [[Annual stellar parallax]]
@@ -107,5 +105,4 @@ $$H_0 = 72 \pm 8 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
 - [[Type Ia supernovae as standard candles]]
 - [[Variable stars as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

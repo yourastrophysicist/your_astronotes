@@ -30,7 +30,14 @@ at high airmass and broadband UBV photometry, the PSF becomes asymmetric, with t
 
 at fixed slit orientation, light at different wavelengths enters the slit through different paths through the atmosphere. if the slit is **not** aligned with the parallactic angle (the great circle from zenith to source), the blue and red ends of the spectrum vignette differently as they leak past the slit edges.
 
-practical fix: **rotate the slit to the parallactic angle**. this makes dispersion direction parallel to the slit, so all wavelengths enter the slit cleanly. or use a wide slit and accept reduced spectral resolution.
+practical fixes in long-slit spectroscopy (Cassata 2026 sec 7):
+1. **observe at high elevation**: low $z$ and low airmass minimize $\Delta R \propto \tan z$ (and also keep atmospheric seeing lower, since $\text{FWHM} \propto X^{3/5}$).
+2. **align the slit to the parallactic angle $q$** (modulo $180^\circ$) near mid-exposure, so dispersion falls along the slit rather than across it; see [[Alt-azimuth ↔ equatorial transformations]] for $\tan q = \sin h / (\tan\phi\cos\delta - \sin\delta\cos h)$.
+3. **track $q$ for point sources**: adjust slit PA between exposures or continuously. for **extended sources** (e.g. a galaxy aligned along its major axis), rotating the slit changes the physical region sampled, so keep a fixed PA and instead observe at high elevation, use an ADC, or widen the slit.
+4. **use a wider slit**: reduces chromatic slit losses, at the cost of lower spectral resolving power $R = \lambda/\Delta\lambda$ and more sky background.
+5. **use an ADC**: cancels dispersion before light enters the slit, especially important in the blue/UV and at large $z$.
+
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 7; 1.2 slides 30-31.
 
 ### IFU spectroscopy
 

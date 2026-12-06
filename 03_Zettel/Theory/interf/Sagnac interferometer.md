@@ -18,7 +18,7 @@ if the loop is at rest in an inertial frame: both beams travel the same path len
 
 if the loop is *rotating* about its symmetry axis at angular velocity $\Omega$: in the rotating frame, the CW beam travels slightly *less* than the CCW beam (one beam catches up to the moving beam splitter; the other has to chase it). this results in an OPD:
 
-$$\Lambda\sub{Sagnac} = \frac{4 A \Omega}{c}$$
+$$\Lambda_{\mathrm{Sagnac}} = \frac{4 A \Omega}{c}$$
 
 where $A$ is the area enclosed by the loop and $c$ is the speed of light. this is the **Sagnac formula**.
 
@@ -33,7 +33,7 @@ this is *tiny* — a fraction of an atomic diameter. but it's measurable! for vi
 
 the practical implementation: replace the empty loop with a coil of *optical fiber*, often kilometers long. since the fiber is bent, the path length per loop is much longer:
 
-$$\Lambda\sub{Sagnac} = \frac{4 A_{\rm eff} \Omega}{c}, \quad A_{\rm eff} = N \cdot A$$
+$$\Lambda_{\mathrm{Sagnac}} = \frac{4 A_{\rm eff} \Omega}{c}, \quad A_{\rm eff} = N \cdot A$$
 
 where $N$ is the number of fiber turns. modern FOGs use $N \sim 1000$, $A \sim 0.1$ m², giving $A_{\rm eff} \sim 100$ m².
 
@@ -58,7 +58,7 @@ the Sagnac effect is also what makes GPS work in the rotating Earth frame — Ea
 
 the same effect applies to *matter waves*. a particle interferometer (e.g. cold-atom Sagnac) shows rotation sensitivity scaled by the de Broglie wavelength:
 
-$$\Lambda\sub{matter} \propto \frac{\lambda_{\rm dB}}{c \cdot v}$$
+$$\Lambda_{\mathrm{matter}} \propto \frac{\lambda_{\rm dB}}{c \cdot v}$$
 
 since $\lambda_{\rm dB}$ for a slow atom is much smaller than light's $\lambda$, and $v \ll c$, the matter-wave Sagnac is *vastly* more sensitive than the light version per loop area. modern atom-interferometer gyroscopes can match the best ring-laser gyros in compact packages.
 
@@ -79,6 +79,14 @@ since $\lambda_{\rm dB}$ for a slow atom is much smaller than light's $\lambda$,
 
 both are amplitude-division interferometers; both use beam splitters; the topology is the difference.
 
+## see also
+
+- [[Amplitude-division interferometers]]
+- [[Beam splitter physics]]
+- [[Mach-Zehnder interferometer]]
+- [[Astronomical_Interferometry_MOC]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -89,21 +97,10 @@ both are amplitude-division interferometers; both use beam splitters; the topolo
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Amplitude-division interferometers]]
-- [[Beam splitter physics]]
-- [[Mach-Zehnder interferometer]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[Amplitude-division interferometers]]
 - [[Beam splitter physics]]
 - [[Mach-Zehnder interferometer]]
 - [[Astronomical_Interferometry_MOC]]
-
 

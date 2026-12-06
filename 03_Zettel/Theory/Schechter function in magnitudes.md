@@ -104,7 +104,7 @@ $$\boxed{\frac{d \log_{10} \Phi(M)}{dM} = -0.4 \, (\alpha + 1)}$$
 - In optical galaxy surveys (e.g. SDSS $r$-band where $\alpha \approx -1.15$ to $-1.25$).
   $$-0.4(\alpha + 1) = -0.4(-0.20) = +0.08$$
   The number density $\log_{10}\Phi(M)$ **increases** by $0.08\,\mathrm{dex}$ per magnitude toward fainter galaxies.
-- Contrast with the luminosity form - in $\Phi(L) dL$, the power law is $L^\alpha$. In $\Phi(M) dM$, the logarithmic slope is $-0.4(\alpha + 1)$. This difference of $+1$ in exponent arises directly from the Jacobian $|dL/dM| \propto L \propto 10^{-0.4 M}$.
+- Contrast with the luminosity form - in $\Phi(L) dL$, the power law is $L^\alpha$; in $\Phi(M) dM$, the logarithmic slope is $-0.4(\alpha + 1)$. This difference of $+1$ in exponent arises directly from the Jacobian $|dL/dM| \propto L \propto 10^{-0.4 M}$.
 
 ### 2. The Bright-End Truncation ($M \ll M^*$)
 For galaxies brighter than $M^*$ ($M < M^*$, e.g. $M - M^* = -2.5\,\mathrm{mag}$).
@@ -126,7 +126,7 @@ This abrupt truncation physically represents the quenching of star formation by 
 
 ## 4. Characteristic SDSS Schechter Parameters (Blanton et al. 2003)
 
-In the Sloan Digital Sky Survey (SDSS DR2, Blanton et al. 2003, ApJ, 592, 819), the luminosity function was fit across the five standard passbands at $z = 0.1$ (assuming $H_0 = 100\,h\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$).
+In the Sloan Digital Sky Survey (SDSS DR2; Blanton et al. 2003, ApJ, 592, 819), the luminosity function was fit across the five standard passbands at $z = 0.1$ (assuming $H_0 = 100\,h\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$).
 
 | Filter Band | $M^* - 5\log_{10}h$ (AB mag) | $\phi^*$ ($10^{-2} h^3\,\mathrm{Mpc}^{-3}$) | Faint-End Slope $\alpha$ | Faint Slope $d\log\Phi/dM$ |
 |---|---|---|---|---|
@@ -144,22 +144,9 @@ Notice that $M^*$ brightens systematically from $u$ through $z$ by more than $3.
 
 When sketching the Schechter function in magnitudes on the blackboard.
 
-```text
-       log10(Phi(M) / [Mpc^-3 mag^-1])
-         ^
-    -1.0 |                                      * * * * * (Faint end slope - -0.4*(alpha+1))
-         |                                    *
-    -2.0 |                           * * * *
-         |                         *
-    -3.0 |                       *  <=== Knee at M* (M_r* ~ -20.44 + 5log h)
-         |                      *
-    -4.0 |                     *
-         |                    *   Double-exponential drop.
-    -5.0 |                   *    Phi ~ exp(-10^(0.4*(M* - M)))
-         +=========+=========+=========+=========+=========+
-        -24       -23       -22       -21       -20       -19  Absolute Magnitude M_r
-       [Bright]                                           [Faint]
-```
+![schechter_blanton_2003_r_band.png](../../assets/images/schechter_blanton_2003_r_band.png)
+
+*Schechter function in magnitudes, Φ(M) = 0.4 ln10 Φ* x^(α+1) e^(−x) with x = 10^(0.4(M*−M)), using the SDSS ^0.1r-band fit of Blanton et al. (2003): M* − 5 log h = −20.44, Φ* = 1.49×10⁻² h³ Mpc⁻³, α = −1.05. [arXiv:astro-ph/0210215](https://arxiv.org/abs/astro-ph/0210215).*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Absolute magnitude $M$ running from bright on the left ($-24$) to faint on the right ($-18$). Emphasize that in magnitude coordinates, bright is to the left.
@@ -239,11 +226,6 @@ When sketching the Schechter function in magnitudes on the blackboard.
 ![gal_lf2-12.png](../../assets/images/gal_lf2-12.png)
 
 
-
-## where it goes wrong
-
-- the slope in magnitudes is $\alpha + 1$, and the factor $0.4\ln 10$ is easy to lose.
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -252,7 +234,6 @@ When sketching the Schechter function in magnitudes on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Double power-law modified Schechter]]
@@ -261,5 +242,4 @@ When sketching the Schechter function in magnitudes on the blackboard.
 - [[Schechter K-band luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

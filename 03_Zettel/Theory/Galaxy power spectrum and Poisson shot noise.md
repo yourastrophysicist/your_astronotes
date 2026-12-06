@@ -49,18 +49,27 @@ where $b_g$ is the linear galaxy bias factor.
 1. **The $1/\bar{n}$ floor**: At small scales (large $k$), the cosmological power spectrum decays ($P(k) \propto k^{-3}$), while Poisson shot noise remains constant. The shot noise floor sets the maximum wavenumber $k_{\rm max}$ where cosmological information can be extracted.
 2. **Survey design**: When designing redshift surveys (DESI, Euclid), observing deeper to increase number density $\bar{n}$ directly drives down shot noise until $\bar{n} P(k) \sim 1$ (the optimal FKP threshold).
 
+## in the Observational Cosmology course
+
+- the real-space twin of the $1/\bar n$ floor is the Poisson term of the counts-in-cells variance, $\sigma^2 = 1/\bar n + V^{-2}\iint\xi\,dV_1dV_2$ (notes [1.46], p. 1.39): "a discreteness effect" ([[Counts-in-cells statistics]]).
+- the factor $b_g^2$ is the linear bias of notes §1.4 (p. 1.48): $\xi_{gal} = b^2\xi_{mass}$, $\Delta^2_{gal} = b^2\Delta^2_{mass}$, $\sigma^2_{gal} = b^2\sigma^2_{mass}$ ([[Clustering strength of different populations and galaxy bias]]).
+- the measurement recipe in the notes (p. 1.30): density field from a flux-limited redshift survey, smoothing of the discreteness with a Gaussian kernel, FFT, binning in $k$. the relation to $\xi$ is derived in [[Power spectrum and correlation function as a Fourier pair]].
+- see also [[Large-scale structure of the present-day universe]] and [[Observational_Cosmology_MOC]].
+
 ## See Also
-- [[Astro-Statistics_and_Cosmology_MOC]]
 - [[08_Galaxy_Clustering_Point_Processes_and_Shot_Noise]]
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
 - [[Feldman-Kaiser-Peacock optimal weighting for galaxy surveys]]
 
+## Vault Connections
 
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 207 to 210
+
+## changes 2026-11-29
+
+- added the section "in the Observational Cosmology course" (links to counts in cells, bias and the course's measurement recipe). nothing else changed.
 
 ## Linked References
 
 - [[Feldman-Kaiser-Peacock optimal weighting for galaxy surveys]]
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
-- [[Astro-Statistics_and_Cosmology_MOC]]
-
-

@@ -67,11 +67,19 @@ downconversion uses heterodyne mixing with a local oscillator to move a high-fre
 
 ## scientific figure
 
-![07_Images/Interferometry/downconversion_mixer_if.svg](../../../assets/images/downconversion_mixer_if.svg)
+![downconversion_mixer_if.svg](../../../assets/images/downconversion_mixer_if.svg)
 
 reading cue: the mixer multiplies the sky signal by a local oscillator. after filtering, the difference frequency is the intermediate frequency, which keeps the phase information but is easier to amplify and digitize.
 
 source: local study diagram generated from the heterodyne identity.
+
+## see also
+
+- [[Heterodyne vs direct detection]]
+- [[Radio interferometer architecture]]
+- [[Two-element correlator]]
+- [[Digitization quantization and timing in radio interferometry]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -83,16 +91,6 @@ source: local study diagram generated from the heterodyne identity.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Heterodyne vs direct detection]]
-- [[Radio interferometer architecture]]
-- [[Two-element correlator]]
-- [[Digitization quantization and timing in radio interferometry]]
-
-
-
 ## Linked References
 
 - [[Digitization quantization and timing in radio interferometry]]
@@ -101,5 +99,4 @@ source: local study diagram generated from the heterodyne identity.
 - [[Two-element correlator]]
 - [[Heterodyne vs direct detection]]
 - [[Astronomical_Interferometry_MOC]]
-
 

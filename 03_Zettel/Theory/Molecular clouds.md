@@ -89,7 +89,7 @@ where $\bar{\rho} \approx M / R^3 \propto \Sigma / R$ is the mean volume density
 More fundamentally, if we express the ratio in terms of mean column density $N(\text{H}_2) = \Sigma / (\mu m_{\text{H}})$ and integrated velocity width $W_{\text{CO}} = \int T_{\text{mb}} dv \approx T_k \sigma_v$
 $$X_{\text{CO}} \equiv \frac{N(\text{H}_2)}{W_{\text{CO}}} \propto \frac{\Sigma}{T_k \sigma_v} \propto \frac{\Sigma}{T_k \sqrt{G \Sigma R}} \propto \frac{\sqrt{\Sigma / R}}{T_k \sqrt{G}} \propto \frac{\sqrt{\bar{n}(\text{H}_2)}}{T_k}$$
 
-Because all self-gravitating clouds in galactic disks share comparable mean volume densities ($\bar{n} \sim 10^2 - 10^3 \text{ cm}^{-3}$) and gas kinetic temperatures ($T_k \sim 10 - 15 \text{ K}$), the ratio $\alpha_{\text{CO}}$ is nearly invariant!
+Because all self-gravitating clouds in galactic disks share comparable mean volume densities ($\bar{n} \sim 10^2 - 10^3 \text{ cm}^{-3}$) and gas kinetic temperatures ($T_k \sim 10 - 15 \text{ K}$), the ratio $\alpha_{\text{CO}}$ is remarkably invariant!
 
 Physical summary - Even though individual lines of sight are optically thick, the Doppler linewidth $\sigma_v$ reflects the gravitational potential depth of the cloud ($M \propto \sigma_v^2 R$). Clouds with more mass have broader linewidths, allowing CO photons from different velocity channels to escape without self-absorption. The cloud-integrated CO luminosity scales directly with the total virial mass.
 
@@ -141,43 +141,21 @@ The virial parameter $\alpha_{\text{vir}} \equiv 5 \sigma_v^2 R / (G M) \approx 
 
 ### Graph 1. Larson's Linewidth-Size Scaling Relation
 
-```
-  log10 sigma_v (km/s)
-     ^
- 2.0 |                                          * Giant GMC complexes (R ~ 100 pc)
-     |                                   *     *  sigma_v ~ 10 km/s
- 1.0 |                            *     *
-     |                     *     *  Turbulent power law -
- 0.0 |              *     *         sigma_v propto R^(0.50)
-     |       *     *
--0.5 | *    *  Dense pre-stellar cores (R ~ 0.1 pc, sigma_v ~ 0.3 km/s)
-     +=========================================================================>
-      -1.0         0.0        +1.0        +2.0        +3.0   log10 R (pc)
-```
+![larson_linewidth_size.png](../../assets/images/larson_linewidth_size.png)
+
+*Linewidth-size relation: Larson (1981), σ = 1.10 L^0.38 km/s, and Solomon et al. (1987), σ = 0.72 S^0.5 km/s, with L and S in pc. Turbulence dominates over the thermal sound speed above about 0.1 pc.*
 
 Presentation notes for the blackboard
-- Extends from sub-parsec star-forming dense cores to massive $10^6 M_\odot$ giant molecular cloud complexes.
+- Extends seamlessly from sub-parsec star-forming dense cores to massive $10^6 M_\odot$ giant molecular cloud complexes.
 - Demonstrates that turbulence is scale-dependent, transferring energy from galactic shear on large scales down to dissipation scales.
 
 ### Graph 2. The Metallicity Dependence of the CO Conversion Factor $\alpha_{\text{CO}}$
 
-```
-  log10 alpha_CO (M_sun / (K km s^-1 pc^2))
-     ^
- 2.5 |  * Low-metallicity dwarf galaxies (SMC - Z ~ 0.2 Z_sun)
-     |    \  Severe CO-dark molecular gas (alpha_CO ~ 50 - 100)
- 2.0 |      \
-     |        \
- 1.5 |          \
-     |            \====================* Milky Way value (alpha_CO ~ 4.35)
- 1.0 |                                  \  (Z ~ Z_sun)
-     |                                   \  ULIRGs / Starbursts (alpha_CO ~ 0.8)
- 0.0 +=========================================================================>
-       7.8         8.0         8.2         8.4         8.6         8.8
-                                 12 + log10(O/H)
-```
+![alpha_co_metallicity.png](../../assets/images/alpha_co_metallicity.png)
 
-Key quantitative points for the blackboard
+*CO-to-H₂ conversion factor against metallicity. The Milky Way value 4.35 M☉ (K km/s pc²)⁻¹ at solar O/H (Bolatto, Wolfire & Leroy 2013, [arXiv:1301.3498](https://arxiv.org/abs/1301.3498)) scaled by the range of published power laws, Z⁻¹ to Z⁻². Starbursts and ULIRGs sit near 0.8 (Downes & Solomon 1998).*
+
+Key quantitative takeaways for the blackboard
 - At solar metallicity ($12 + \log(\text{O}/\text{H}) \approx 8.7$) - Standard Milky Way factor $\alpha_{\text{CO}} \approx 4.35$.
 - In metal-poor dwarfs ($12 + \log(\text{O}/\text{H}) < 8.2$) - $\alpha_{\text{CO}}$ shoots upward because dust shielding fails and CO photodissociates, while $\text{H}_2$ self-shields.
 - In extreme starbursts and ULIRGs - $\alpha_{\text{CO}}$ drops to $\sim 0.8$ because the entire interstellar medium is a warm, high-pressure, space-filling molecular medium where gas is not confined to discrete bound clouds.
@@ -223,7 +201,6 @@ Key quantitative points for the blackboard
 ![gal_ism-18.png](../../assets/images/gal_ism-18.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -235,7 +212,6 @@ Key quantitative points for the blackboard
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[H I regions]]
@@ -243,5 +219,4 @@ Key quantitative points for the blackboard
 - [[Photodissociation regions PDRs]]
 - [[Schmidt-Kennicutt law]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

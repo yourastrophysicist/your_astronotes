@@ -56,7 +56,7 @@ it is only *between* sources that the addition becomes incoherent.
 |---|---|
 | amplitudes add: $\psi = \psi_1 + \psi_2$ | intensities add: $I = I_1 + I_2$ |
 | linear in $\psi$ | linear in $I$ |
-| convolution with $\psi_{\rm PSF}$ | convolution with $\lvert \psi_{\rm PSF}\rvert^2 = $ intensity PSF |
+| convolution with $\psi_{\rm PSF}$ | convolution with $\lvert \psi_{\rm PSF}\rvert^2 =$ intensity PSF |
 | Fourier transforms involve $\tilde A$ (aperture) | Fourier transforms involve OTF $= \lvert \tilde A\rvert^2$ |
 | relevant for laser, single point source, interferometry | relevant for imaging multi-source scenes |
 
@@ -76,14 +76,6 @@ a wide-bandwidth source has very short temporal coherence. fringes only form for
 
 interferometers care about this because *delay lines* must equalize the path lengths of the two arms to within the **coherence length** $L_c = c/\Delta\nu$. for VLTI in the H-band ($\Delta\lambda/\lambda \sim 0.1$): $L_c \sim 16$ μm. the delay lines must hold the path difference to within microns.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Coherence (physics)**. "In physics, coherence expresses the potential for two waves to interfere. Two monochromatic beams from a single source always interfere. Even for wave sources that are not strictly monochromatic, they may still be partly coherent." ([Wikipedia](https://en.wikipedia.org/wiki/Coherence_%28physics%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Plane waves and Huygens principle]]
@@ -94,11 +86,16 @@ interferometers care about this because *delay lines* must equalize the path len
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Coherence (physics)**. "In physics, coherence expresses the potential for two waves to interfere. Two monochromatic beams from a single source always interfere. Even for wave sources that are not strictly monochromatic, they may still be partly coherent." ([Wikipedia](https://en.wikipedia.org/wiki/Coherence_%28physics%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Spatial coherence]]
 - [[Temporal coherence]]
 - [[Astronomical_Interferometry_MOC]]
-
 

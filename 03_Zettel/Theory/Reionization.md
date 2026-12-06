@@ -2,80 +2,74 @@
 layout: "default"
 title: "Reionization"
 ---
-**reionisation** is the process by which the universe transitions from neutral H to (re-)ionised H, driven by the first ionising sources (early stars + AGN) at $z \sim 6$ to $20$. ends the **cosmic Dark Ages**.
+**cosmic reionisation** is the phase transition between $z \sim 20$ and $z \sim 6$ during which ultraviolet photons from the first stars and galaxies ionised the neutral intergalactic hydrogen left over from recombination, ending the cosmic Dark Ages.
 
-## the timeline
+## definition
 
-| event | $z$ | $T$ | age |
-|---|---|---|---|
-| recombination | $\sim 1100$ | $0.26$ eV | $380\,000$ yr |
-| Dark Ages | $\sim 1100$ to $\sim 20$ | | $0.4$ Myr to $200$ Myr |
-| first stars (Pop III) | $\sim 20$ to $30$ | | $\sim 100$ to $200$ Myr |
-| reionisation (epoch) | $\sim 6$ to $15$ | | $\sim 0.4$ Gyr to $1$ Gyr |
-| reionisation complete | $\sim 6$ | | $\sim 1$ Gyr |
+Wikipedia ([Reionization](https://en.wikipedia.org/wiki/Reionization)): reionization is the process that caused the matter in the universe to reionize after the lapse of the dark ages, representing the second of two major phase transitions of gas in the universe.
 
-after recombination, the universe is mostly neutral H, no ionising photons around. the **Dark Ages**: no luminous sources, only the residual CMB.
+the professor (course notes, Section 9, Sections 9.1-9.2, pp. 9.3-9.16): reionisation is constrained jointly by the Gunn-Peterson trough in $z > 6$ quasar spectra (marking completion at $z \approx 6$), the CMB Thomson optical depth $\tau$ (fixing the midpoint at $z_{\rm reion} \approx 7.7$), and the upcoming 21 cm hyperfine line of neutral hydrogen.
 
-at $z \sim 20$ to $30$, the first **Pop III stars** form in dark-matter mini-halos. their hot, massive cores emit copious **ionising photons** (Lyman continuum, $\lambda < 912$ Å). these begin **photoionising** the surrounding IGM.
+## the Gunn-Peterson optical depth (notes pp. 9.8-9.11)
 
-over $z \sim 6$ to $20$, reionisation proceeds from "bubbles" around individual sources to a fully ionised IGM. completion at $z \sim 6$.
+a photon emitted blueward of rest-frame Ly$\alpha$ ($\lambda_\alpha = 1215.67\,\text{Å}$) redshifts into resonance along the line of sight. In the narrow-resonance approximation ($\sigma_\alpha(\nu) = \frac{\pi e^2}{m_e c} f_{12}\,\delta(\nu - \nu_\alpha)$, $f_{12} = 0.4162$) with $dl = c\,dt = c\,dz/[(1+z)H(z)]$ and $d\nu/\nu = dz/(1+z)$:
+$$\tau_{\rm GP}(z) = \frac{\pi e^2 f_{12}\lambda_\alpha}{m_e c}\,\frac{n_{\rm HI}(z)}{H(z)} \approx 4.9\times 10^5\,x_{\rm HI}\left(\frac{\Omega_b h^2}{0.022}\right)\left(\frac{\Omega_m h^2}{0.14}\right)^{-1/2}\left(\frac{1+z}{7}\right)^{3/2}$$
+because the prefactor is $\sim 5\times 10^5$, even a tiny neutral fraction $x_{\rm HI} \sim 10^{-4}$ yields $\tau_{\rm GP} \approx 50$ and complete flux blackout ($e^{-\tau} \approx 0$). Conversely, transmitted flux at $z < 5.5$ proves $x_{\rm HI} < 10^{-5}$.
 
-## the observable consequences
+![becker_GP_trough.png](../../assets/images/becker_GP_trough.png)
+*Keck/ESI spectrum of the $z = 6.28$ quasar SDSS J1030+0524 showing complete absorption (the Gunn-Peterson trough) immediately blueward of Ly$\alpha$ emission (Becker et al. 2001, arXiv:astro-ph/0108097).*
 
-### CMB optical depth $\tau$
+![fan_optical_depth.png](../../assets/images/fan_optical_depth.png)
+*Effective Ly$\alpha$ optical depth $\tau_{\rm eff}$ vs redshift from 19 SDSS quasars (course notes Fig. 9.4, p. 9.10), rising sharply above $z \approx 5.7$ as reionisation finishes (Fan et al. 2006, arXiv:astro-ph/0512082).*
 
-photons from the CMB scatter off freed electrons after reionisation. the **optical depth** $\tau$ measures the integrated electron column:
-$$\tau = \int n_e\,\sigma_T\,c\,dt$$
+## CMB optical depth $\tau$ and 21 cm cosmology
 
-Planck measurement: $\tau = 0.054 \pm 0.007$. corresponds to a reionisation midpoint at $z_{\rm reion} \approx 7.7$.
+- **CMB Thomson optical depth:** $\tau = \int n_e \sigma_T c\,dt$. Planck 2018 measures $\tau = 0.054 \pm 0.007$ (from the low-$\ell$ EE bump), corresponding to an instantaneous reionisation midpoint at $z_{\rm reion} = 7.7 \pm 0.7$.
+- **21 cm hyperfine line ($\lambda = 21.1$ cm, $\nu = 1420.4$ MHz, notes Section 9.1, pp. 9.3-9.6):** differential brightness temperature against the CMB is
+  $$\delta T_b(z) \approx 27\,x_{\rm HI}(1 + \delta_b)\left(1 - \frac{T_\gamma}{T_S}\right)\left(\frac{1+z}{10}\right)^{1/2}\,\text{mK}$$
+  where spin temperature $T_S$ is coupled to gas kinetic temperature $T_K$ via collisions ($x_c$, Dark Ages $z \sim 30-200$) and resonant Ly$\alpha$ scattering ($x_\alpha$, Wouthuysen-Field effect at Cosmic Dawn $z \sim 15-25$), before X-ray heating drives $\delta T_b > 0$ (emission) and UV reionisation drives $x_{\rm HI} \to 0$.
+- **sources and He II reionisation:** faint, young star-forming galaxies at $z = 6-15$ provide the bulk of H I ionising photons (requiring escape fraction $f_{\rm esc} \sim 10\%-20\%$); harder quasar UV later drives He II reionisation ($\text{He}^+ \to \text{He}^{2+}$) around $z \sim 3$.
 
-### Gunn-Peterson trough
+![pritchard_loeb_21cm_fig1.png](../../assets/images/pritchard_loeb_21cm_fig1.png)
+*Global 21 cm differential brightness temperature $\delta T_b$ across the Dark Ages, Cosmic Dawn (Wouthuysen-Field trough), X-ray heating, and Reionisation (Pritchard & Loeb 2012, arXiv:1109.6012).*
 
-at $z \sim 6$, neutral H absorbs Lyman-α photons in QSO spectra, producing a **trough** ($> 99\%$ absorption). seen in QSOs at $z > 6$ from SDSS + ULAS samples. confirms reionisation completion at $z \sim 6$.
+## what the professor stresses
 
-### Lyman-α forest
+- why $\tau_{\rm GP}$ saturates at $x_{\rm HI} \sim 10^{-4}$, making quasar spectra sensitive only to the tail end ($z \approx 6$) of reionisation (notes pp. 9.9-9.12).
+- the complementarity of Gunn-Peterson ($z_{\rm end} \approx 6$), Planck $\tau$ ($z_{\rm mid} \approx 7.7$), and 21 cm tomography ($z = 6-30$, notes pp. 9.3-9.12).
+- the ionising-photon budget and escape fraction $f_{\rm esc}$ from early star-forming galaxies vs quasars (notes pp. 9.13-9.16, 9.27-9.29).
 
-at $z = 2$ to $5$ (post-reionisation), residual neutral H along QSO sight lines produces a forest of narrow Ly-α absorption features. probes the IGM density distribution + structure formation.
+## likely oral questions
 
-see Lyman-α forest.
-
-### 21 cm signal (in development)
-
-the **redshifted 21 cm hyperfine line** from neutral H during the Dark Ages + reionisation traces the neutral fraction. observable from $\nu \sim 50$ to $200$ MHz radio bands. instruments: HERA, SKA-Low (in construction). will map reionisation in 3D.
-
-current state: tentative detection by EDGES of an absorption signal at $z \sim 17$ (controversial).
-
-## the sources
-
-what reionised the universe? main candidates:
-1. **massive stars** in early galaxies: Pop III + Pop II stars produce ionising photons. require copious ionising-photon production + escape from the host galaxy.
-2. **AGN / quasars**: also produce ionising photons. but quasar number density at $z > 6$ may be too low.
-3. **Pop III stars** specifically: very massive, very hot, produce a lot of ionising photons per unit mass.
-
-current consensus: a mix, dominated by **young galaxies**. but the **escape fraction** $f_{\rm esc}$ of ionising photons from galaxies is poorly constrained (typical $f_{\rm esc} \sim 10\%$ to $20\%$). JWST is helping resolve this.
-
-## helium reionisation
-
-$H$ reionisation (above) is "first reionisation." at $z \sim 3$, $He^+$ is photoionised to $He^{2+}$ ("**second reionisation**" or **He II reionisation**), driven by hard quasar UV. observable in the He II Ly-α forest.
-
-so the IGM has a complex temperature + ionisation history.
-
-## the science cases
-
-reionisation is a major science driver for:
-- **JWST**: deep imaging + spectroscopy of $z = 6$-$15$ galaxies.
-- **EHT, SKA, HERA**: 21 cm observations + AGN at high $z$.
-- **future**: CMB-S4, Origins Space Telescope, others.
-
-resolving when + how reionisation proceeded is a key open question of galaxy formation.
-
-## worked example
-
-the Thomson optical depth from instantaneous reionization at $z_r$ is $\tau \approx 0.04\,[(1 + z_r)^{3/2} - 1]$ in $\Lambda$CDM. $\tau = 0.054$ gives $z_r \approx 7.7$.
+- *why does $x_{\rm HI} = 10^{-4}$ produce total blackout in a $z = 6$ quasar spectrum?* because the resonant Ly$\alpha$ cross-section is enormous, giving a prefactor $\approx 5\times 10^5$ in $\tau_{\rm GP} \approx 5\times 10^5 x_{\rm HI}$, so $x_{\rm HI} = 10^{-4}$ already gives $\tau \approx 50$.
+- *what physical mechanism creates the deep 21 cm absorption trough at Cosmic Dawn ($z \sim 15-20$)?* the Wouthuysen-Field effect: Ly$\alpha$ photons from the first stars recouple the spin temperature $T_S$ to the adiabatically cooled gas temperature $T_K \ll T_\gamma$, producing strong absorption against the CMB.
 
 ## where it goes wrong
 
-- the Gunn-Peterson trough measures the end of reionization. the CMB measures an integral over its history.
+- claiming that seeing a Gunn-Peterson trough at $z = 6.3$ proves the IGM is $100\%$ neutral there; it only proves $x_{\rm HI} \gtrsim 10^{-4}-10^{-3}$.
+
+## sources
+
+- course notes, Section 9, Sections 9.1-9.2, pp. 9.3-9.16, Figs. 9.3-9.4
+- Wikipedia, [Reionization](https://en.wikipedia.org/wiki/Reionization)
+- Becker et al. 2001, AJ 122, 2850, [arXiv:astro-ph/0108097](https://arxiv.org/abs/astro-ph/0108097)
+- Fan et al. 2006, AJ 132, 117, [arXiv:astro-ph/0512082](https://arxiv.org/abs/astro-ph/0512082)
+- Pritchard & Loeb 2012, Rep. Prog. Phys. 75, 086901, [arXiv:1109.6012](https://arxiv.org/abs/1109.6012)
+- Planck Collaboration 2018 VI, [arXiv:1807.06209](https://arxiv.org/abs/1807.06209)
+
+## changes 2026-11-29
+
+- enriched from Section 9 course notes, added Gunn-Peterson optical depth derivation and 21 cm spin-temperature coupling, Wikipedia definition, verified Becker 2001, Fan 2006, and Pritchard & Loeb 2012 arXiv IDs, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Lyman-alpha forest]]
+- [[Missing baryons]]
+- [[Recombination]]
+- [[Polarization E and B modes]]
+- [[Cosmic dawn and high-redshift galaxies with JWST]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -85,61 +79,9 @@ the Thomson optical depth from instantaneous reionization at $z_r$ is $\tau \app
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Photon decoupling and CMB]]
-- [[Saha equation and recombination]]
-- Lyman-α forest
-- [[Intergalactic medium]]
-- [[ΛCDM current parameters]]
-- [[Polarization E and B modes]]
-- [[Cosmic_inventory_baryons]]
-- [[Brief thermal history]]
-- [[Observational_Cosmology_MOC]]
-
----
-
-### Observational Cosmology Data Panels & Visual Evidence
-
-![becker_GP_spectra.png](../../assets/images/becker_GP_spectra.png)
-*Becker et al. (2001) discovery spectra of $z \sim 6$ SDSS quasars: appearance of complete absorption trough shortward of Ly$\alpha$ emission.*
-
-
-![becker_GP_trough.png](../../assets/images/becker_GP_trough.png)
-*High-resolution Keck/ESI spectrum of SDSS J1030+0524 at $z=6.28$, exhibiting complete transmission blackout ($\,\mathcal{T} = 0$) over $\Delta z \approx 0.3$, marking the end of the reionization epoch.*
-
-
-![fan_optical_depth.png](../../assets/images/fan_optical_depth.png)
-*Fan et al. (2006) effective optical depth $\tau_{\rm eff}$ vs redshift from 19 high-z quasars, demonstrating rapid transition from power-law evolution to exponential saturation at $z > 5.7$.*
-
-
-![fan_quasar_spectra.png](../../assets/images/fan_quasar_spectra.png)
-*Fan et al. (2006) composite spectra of 19 quasars spanning $5.74 < z < 6.42$, tracing the percolation and reionization of neutral hydrogen.*
-
-
-![barkana_loeb_reionization.png](../../assets/images/barkana_loeb_reionization.png)
-*Barkana & Loeb (2001) physical timeline of cosmic reionization: overlap of ionized H II bubbles around first stars, minihalos, and quasars.*
-
-
-![pritchard_loeb_21cm_fig1.png](../../assets/images/pritchard_loeb_21cm_fig1.png)
-*Pritchard & Loeb (2012) 21cm cosmological brightness temperature differential $\delta T_b$ history across Cosmic Dawn, Dark Ages, and Reionization.*
-
-
-![pritchard_loeb_21cm_phases.png](../../assets/images/pritchard_loeb_21cm_phases.png)
-*Evolutionary regimes of the 21cm line: collisional coupling, Wouthuysen-Field Ly$\alpha$ coupling, X-ray heating, and ionization saturation.*
-
-
-![pritchard_loeb_temperatures.png](../../assets/images/pritchard_loeb_temperatures.png)
-*Thermal decoupling: gas kinetic temperature $T_K$, CMB radiation temperature $T_\gamma$, and spin temperature $T_S$ as a function of redshift $z \in [10, 1000]$.*
-
-
-
 ## Linked References
 
 - [[Brief thermal history]]
-- [[CMB Spectral Distortions - What They Are and Where They Come From]]
-- [[High-z galaxies with JWST]]
 - [[Intergalactic medium]]
 - [[Lyman alpha SFR tracer]]
 - [[Lyman-alpha forest]]
@@ -148,5 +90,3 @@ the Thomson optical depth from instantaneous reionization at $z_r$ is $\tau \app
 - [[Recombination]]
 - [[Transition epochs]]
 - [[Observational_Cosmology_MOC]]
-
-

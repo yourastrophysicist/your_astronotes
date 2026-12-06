@@ -29,7 +29,7 @@ typical $p \sim 2$ to $3$, so $\alpha \sim 0.5$ to $1$. radio galaxies have $\al
 
 ### radio galaxies and AGN
 
-useful synchrotron from jets and lobes. Cygnus A, M87, etc. spectral mapping reveals the electron acceleration history.
+powerful synchrotron from jets and lobes. Cygnus A, M87, etc. spectral mapping reveals the electron acceleration history.
 
 ### supernova remnants
 
@@ -37,7 +37,7 @@ forward shocks accelerate electrons via diffusive shock acceleration, producing 
 
 ### pulsar wind nebulae
 
-electrons accelerated at the termination shock of the pulsar wind. Crab Nebula is the prototype. $\nu^{-0.3}$ from radio through optical, then steepening to $\nu^{-1.0}$ in X-ray due to radiative cooling.
+electrons accelerated at the termination shock of the pulsar wind. Crab Nebula is the prototype; $\nu^{-0.3}$ from radio through optical, then steepening to $\nu^{-1.0}$ in X-ray due to radiative cooling.
 
 ### BL Lacs and blazars
 
@@ -53,7 +53,7 @@ both produce smooth power-law continua at radio frequencies, but with different 
 - **synchrotron**: $\alpha \sim 0.5$ to $1$ (steeper).
 - **free-free**: $\alpha \sim 0.1$ (flatter).
 
-at $\nu \sim 10$ GHz the two are comparable in star-forming galaxies. at higher $\nu$ free-free dominates, at lower $\nu$ synchrotron dominates. this allows separation in multi-frequency radio surveys.
+at $\nu \sim 10$ GHz the two are comparable in star-forming galaxies; at higher $\nu$ free-free dominates, at lower $\nu$ synchrotron dominates. this allows separation in multi-frequency radio surveys.
 
 ## inverse Compton
 
@@ -63,11 +63,26 @@ high-energy synchrotron-emitting electrons can also up-scatter low-energy photon
 ## Figures
 
 ![spec_notes_fig6-05_the_modified_bessel_function_of_the.png](../../assets/images/spec_notes_fig6-05_the_modified_bessel_function_of_the.png)
-*Figure 6.5 of Ciroi's notes: The modified Bessel function of the second kind calculated and fitted by Fouka & Ouichaoui (2013, their Fig. 1).* (Ciroi's notes, p. 89)
+*Figure 6.5 of Ciroi's notes: The modified Bessel function of the second kind calculated and fitted by Fouka & Ouichaoui (2013, their Fig. 1).* (notes p. 89)
 
 ![spec_notes_fig6-06_the_synchrotron_function_calculated_and_fitted.png](../../assets/images/spec_notes_fig6-06_the_synchrotron_function_calculated_and_fitted.png)
-*Figure 6.6 of Ciroi's notes: The synchrotron function calculated and fitted by Fouka & Ouichaoui (2013, their Fig. 5) and plotted in logarithmic scale ($x = \nu/\nu_c$).* (Ciroi's notes, p. 89)
+*Figure 6.6 of Ciroi's notes: The synchrotron function calculated and fitted by Fouka & Ouichaoui (2013, their Fig. 5) and plotted in logarithmic scale ($x = \nu/\nu_c$).* (notes p. 89)
 <!-- /spec-figures -->
+
+## see also
+
+- [[Synchroton]] — the comprehensive existing note
+- [[Free-free continuum]]
+- [[Bremsstrahlung]]
+- [[Compton and Inverse Compton]]
+- [[Radio SFR tracer]]
+- [[AGN spectroscopy]]
+- [[Supernova remnant spectroscopy]]
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 88, 89, 90, 91
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -76,23 +91,9 @@ high-energy synchrotron-emitting electrons can also up-scatter low-energy photon
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Synchroton]] - the full existing note
-- [[Free-free continuum]]
-- [[Bremsstrahlung]]
-- [[Compton and Inverse Compton]]
-- [[Radio SFR tracer]]
-- [[AGN spectroscopy]]
-- [[Supernova remnant spectroscopy]]
-
-
-
 ## Linked References
 
 - [[AGN spectroscopy]]
 - [[Supernova remnant spectroscopy]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

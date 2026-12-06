@@ -96,32 +96,9 @@ Major mergers exhibit large structural disturbances across both diffuse envelope
 
 When sketching the CAS classification diagrams on the blackboard.
 
-```text
-       Concentration C
-         ^
-     5.0 |  [Ellipticals / S0]
-         |   High C, Low A
-     4.0 |
-         |          [Early Spirals Sa/Sb]
-     3.0 |
-         |                 [Late Spirals Sc/Sd]
-     2.0 |  [Dwarf Irr]                               [MAJOR MERGERS]
-         |                                             A > 0.35
-     1.0 +===============+===============+===============+===============+
-         0.0            0.1             0.2             0.3             0.4
-                                    Asymmetry A
+![cas_parameter_regions.png](../../assets/images/cas_parameter_regions.png)
 
-       Smoothness S
-         ^
-     0.4 |                    * Starbursts
-         |
-     0.2 |        * Spirals
-         |
-     0.0 | * Ellipticals                   [Mergers with A > 0.35 & A > S]
-         +===============+===============+===============+===============+
-         0.0            0.1             0.2             0.3             0.4
-                                    Asymmetry A
-```
+*Approximate regions in the CAS planes after Conselice (2003, [arXiv:astro-ph/0303065](https://arxiv.org/abs/astro-ph/0303065)). Left, concentration against asymmetry: ellipticals concentrated and symmetric, later types less concentrated, major mergers at A > 0.35. Right, mergers need A > 0.35 and A > S.*
 
 ### Key Blackboard Features
 - **Top Panel ($C$ vs $A$)** - Vertical axis $C$ from $1.0$ to $5.5$. Horizontal axis $A$ from $0.0$ to $0.5$. Show early-types at top-left ($C \sim 4.5, A \sim 0.03$), spirals descending diagonally, and mergers isolated on the right ($A > 0.35$).
@@ -192,7 +169,6 @@ When sketching the CAS classification diagrams on the blackboard.
 ![gal_morph-39.png](../../assets/images/gal_morph-39.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -204,7 +180,6 @@ When sketching the CAS classification diagrams on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Deep-field surveys]]
@@ -216,5 +191,4 @@ When sketching the CAS classification diagrams on the blackboard.
 - [[SDSS overview]]
 - [[Sersic profile]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

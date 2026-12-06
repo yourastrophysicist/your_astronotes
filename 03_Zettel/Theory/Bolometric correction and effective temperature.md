@@ -4,6 +4,8 @@ title: "Bolometric correction and effective temperature"
 ---
 a single filter only catches part of a star's light. the rest of the SED is invisible to that band. the **bolometric correction** is the offset to convert a filter magnitude to a bolometric magnitude. the **effective temperature** is the temperature of the equivalent blackbody that would produce the star's total luminosity at its actual radius.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 73-78) (bolometric magnitude $M_{\rm bol} = 4.74 - 2.5\log_{10}(L/L_\odot)$, $R^2 T^4$ scaling, $BC = 0$ at F5, $-4$ for O and $-3$ for M stars, and why the horizontal branch is not horizontal in $M_V$).
+
 ## bolometric magnitude
 
 defined from the total radiative output:
@@ -75,17 +77,6 @@ without the correction I would have said 85.
 - the sign convention. here $M_{\rm bol} = M_V + BC_V$ with $BC_V \le 0$.
 - $T_{\rm eff}$ is not the temperature of a particular layer. it is the temperature of the blackbody with the same $L$ and $R$.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Bolometric correction|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bolometrische_Korrektur_versus_Spektraltyp.png?width=600)
-*Lead figure of the Wikipedia article Bolometric correction* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bolometrische_Korrektur_versus_Spektraltyp.png), Michael Oestreicher, CC BY-SA 4.0, as used on the Wikipedia article [Bolometric correction](https://en.wikipedia.org/wiki/Bolometric_correction))
-
-- **Bolometric correction**. "In astronomy, the bolometric correction is the correction made to the absolute visual magnitude of an object in order to convert it to an absolute bolometric magnitude. It is large for stars which radiate most of their energy outside of the visible range. A uniform scale for the correction has not yet been standardized." ([Wikipedia](https://en.wikipedia.org/wiki/Bolometric_correction))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Magnitudes and photometric systems]]
@@ -113,7 +104,16 @@ without the correction I would have said 85.
 *Bolometric correction as function of spectral type and effective temperature.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Bolometric correction|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bolometrische_Korrektur_versus_Spektraltyp.png?width=600)
+*Lead figure of the Wikipedia article Bolometric correction* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bolometrische_Korrektur_versus_Spektraltyp.png), Michael Oestreicher, CC BY-SA 4.0, as used on the Wikipedia article [Bolometric correction](https://en.wikipedia.org/wiki/Bolometric_correction))
+
+- **Bolometric correction**. "In astronomy, the bolometric correction is the correction made to the absolute visual magnitude of an object in order to convert it to an absolute bolometric magnitude. It is large for stars which radiate most of their energy outside of the visible range. A uniform scale for the correction has not yet been standardized." ([Wikipedia](https://en.wikipedia.org/wiki/Bolometric_correction))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color indices]]
@@ -125,5 +125,4 @@ without the correction I would have said 85.
 - [[Thermal continuum from stellar photosphere]]
 - [[Why the Sequence OBAFGKM]]
 - [[Observational_Astrophysics_MOC]]
-
 

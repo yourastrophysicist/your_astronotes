@@ -4,13 +4,13 @@ title: "Closure amplitude"
 ---
 # Closure amplitude
 
-the amplitude analog of [[Phase closure\|phase closure]]. for **four** stations, a particular ratio of visibility amplitudes is **gain-independent**: it depends only on the source. closure amplitudes complement closure phases for the four-or-more-station case, providing additional gain-immune observables.
+the amplitude analog of [[Phase closure|phase closure]]. for **four** stations, a particular ratio of visibility amplitudes is **gain-independent**: it depends only on the source. closure amplitudes complement closure phases for the four-or-more-station case, providing additional gain-immune observables.
 
 ## the formula
 
 four stations $i, j, k, l$. define:
 
-$$A_{ijkl} = \frac{\lvert V_{ij}\lvert  \cdot \rvertV_{kl}\lvert }{\rvertV_{ik}\lvert  \cdot \rvertV_{jl}\rvert}$$
+$$A_{ijkl} = \frac{\lvert V_{ij}\rvert \cdot \lvert V_{kl}\rvert}{\lvert V_{ik}\rvert \cdot \lvert V_{jl}\rvert}$$
 
 with $\lvert V\rvert$ the visibility amplitudes.
 
@@ -20,7 +20,7 @@ $$\lvert V_{ij,\rm meas}\rvert = g_i \cdot g_j \cdot \lvert V_{ij,\rm true}\rver
 
 substituting:
 
-$$A_{ijkl,\rm meas} = \frac{g_i g_j \lvert V_{ij,\rm true}\lvert  \cdot g_k g_l \rvertV_{kl,\rm true}\lvert }{g_i g_k \rvertV_{ik,\rm true}\lvert  \cdot g_j g_l \rvertV_{jl,\rm true}\rvert} = \frac{\lvert V_{ij,\rm true}\lvert  \cdot \rvertV_{kl,\rm true}\lvert }{\rvertV_{ik,\rm true}\lvert  \cdot \rvertV_{jl,\rm true}\rvert}$$
+$$A_{ijkl,\rm meas} = \frac{g_i g_j \lvert V_{ij,\rm true}\rvert \cdot g_k g_l \lvert V_{kl,\rm true}\rvert}{g_i g_k \lvert V_{ik,\rm true}\rvert \cdot g_j g_l \lvert V_{jl,\rm true}\rvert} = \frac{\lvert V_{ij,\rm true}\rvert \cdot \lvert V_{kl,\rm true}\rvert}{\lvert V_{ik,\rm true}\rvert \cdot \lvert V_{jl,\rm true}\rvert}$$
 
 **the gains cancel**.
 
@@ -82,15 +82,6 @@ modern imaging codes (especially for EHT and high-resolution VLBI) often use:
 
 these are the "robust observables" that survive arbitrary station-based calibration errors. an image reconstruction that fits these gives a result that is not biased by miscalibration.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Closure phase**. "The closure phase is an observable quantity in imaging astronomical interferometry, which allowed the use of interferometry with very long baselines. It forms the basis of the self-calibration approach to interferometric imaging. The observable which is usually used in most "closure phase" observations is actually the complex quantity called the triple product (or bispectrum)." ([Wikipedia](https://en.wikipedia.org/wiki/Closure_phase))
-- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Phase closure]]
@@ -100,12 +91,18 @@ these are the "robust observables" that survive arbitrary station-based calibrat
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Closure phase**. "The closure phase is an observable quantity in imaging astronomical interferometry, which allowed the use of interferometry with very long baselines. It forms the basis of the self-calibration approach to interferometric imaging. The observable which is usually used in most "closure phase" observations is actually the complex quantity called the triple product (or bispectrum)." ([Wikipedia](https://en.wikipedia.org/wiki/Closure_phase))
+- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bispectrum and triple correlation]]
 - [[Phase closure]]
 - [[The phase problem in interferometry]]
 - [[Astronomical_Interferometry_MOC]]
-
 

@@ -24,7 +24,7 @@ normalized:
 
 $$\gamma_{12}(\tau) = \frac{\Gamma_{12}(\tau)}{\sqrt{\Gamma_{11}(0) \Gamma_{22}(0)}}$$
 
-with $\Gamma_{ii}(0) = \langle   \vertE(\mathbf r_i, t)\vert ^2 \rangle = $ intensity at point $i$.
+with $\Gamma_{ii}(0) = \langle \lvert E(\mathbf r_i, t)\rvert^2 \rangle =$ intensity at point $i$.
 
 properties:
 - $\lvert \gamma_{12}\rvert \in [0, 1]$
@@ -49,7 +49,7 @@ $$E_{\rm total} = E_1 + E_2$$
 
 intensity, time-averaged:
 
-$$I = \langle   \vertE_1\vert ^2 \rangle + \langle   \vertE_2\vert ^2 \rangle + 2 \text{Re}\, \Gamma_{12}(\tau_1 - \tau_2)$$
+$$I = \langle \lvert E_1\rvert^2 \rangle + \langle \lvert E_2\rvert^2 \rangle + 2 \text{Re}\, \Gamma_{12}(\tau_1 - \tau_2)$$
 
 let $I_0 = I_1 + I_2$ and $\delta = \tau_1 - \tau_2$. then
 
@@ -97,7 +97,7 @@ $$\gamma_{12}(\mathbf B) = \frac{\int I(\mathbf l) e^{-2\pi i \mathbf B \cdot \m
 
 i.e. $\gamma_{12}$ is the **normalized Fourier transform of the source brightness**.
 
-so visibility $\mathcal V(\mathbf u) = $ FT of source brightness, where $\mathbf u = \mathbf B/\lambda$. this is what makes interferometry an inverse-Fourier-transform problem: measure $\mathcal V$ at many baselines, FT$^{-1}$ to image.
+so visibility $\mathcal V(\mathbf u) =$ FT of source brightness, where $\mathbf u = \mathbf B/\lambda$. this is what makes interferometry an inverse-Fourier-transform problem: measure $\mathcal V$ at many baselines, FT$^{-1}$ to image.
 
 ## the role of polarization
 
@@ -116,7 +116,7 @@ a wide-bandwidth signal has $\Gamma_{11}$ with rapidly oscillating exponentials 
 
 ## scientific figure
 
-![07_Images/Interferometry/van_cittert_zernike_geometry.svg](../../assets/images/van_cittert_zernike_geometry.svg)
+![van_cittert_zernike_geometry.svg](../../assets/images/van_cittert_zernike_geometry.svg)
 
 reading cue: visibility is the normalized coherence between two points in the wave field. physically, it is what remains of the fringe contrast after the extended source has washed out some phase coherence.
 

@@ -4,7 +4,7 @@ title: "CCD detectors and SNR"
 ---
 the CCD is the workhorse detector of optical astronomy from the late 1970s onward. it converts photons into countable electrons with high quantum efficiency, low noise, and a clean linear response, then reads them out as a digital image. this note collects everything from the silicon physics through the master equation that tells me whether my observation is going to detect anything.
 
-source: Lecture 4 ("CCD and SNR") of the Obs Astrophysics course at U Padua, with reference text Howell, *Handbook of CCD Astronomy*. companion to [[Observational_Astrophysics_MOC]] Block 4.
+source: Lecture 4 ("CCD and SNR") of the Obs Astrophysics course at U Padua, with reference text Howell, *Handbook of CCD Astronomy*. companion to [[Observational_Astrophysics_MOC]] Block 4. Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 1 to 41); worked problems: [[2026_Detectors_SNR_problems]].
 
 ---
 
@@ -19,10 +19,10 @@ $$\eta(\lambda) \equiv \frac{N_{\rm electrons}}{N_{\rm photons}}$$
 
 modern back-illuminated thinned scientific CCDs have $\eta > 0.9$ across most of the visible. front-illuminated CCDs lose photons to the polysilicon gate, especially in the blue. the QE curve has hard cutoffs: at the blue end from the gate absorption (or from glass in the optics), at the red end from silicon transparency past $\sim 1100$ nm.
 
-other key per-pixel parameters:
-- **full well capacity**: how many electrons before the well overflows ($\sim 10^5$ to $10^6$). beyond this the pixel saturates and overflows (blooming).
-- **pixel size**: typically $10$ to $20\,\mu$m. matches the seeing-disk through the chosen plate scale.
-- **fill factor**: fraction of pixel area that is sensitive ($\to 1$ for back-illuminated CCDs).
+other key per-pixel parameters (Cassata 2026, slide 8):
+- **full well capacity**: how many electrons before the well overflows ($100$ to $200\text{ ke}^-$ for scientific CCDs; $30$ to $80\text{ ke}^-$ for modern sCMOS). beyond this the pixel saturates and overflows (blooming).
+- **pixel size**: typically $10$ to $15\,\mu$m for scientific CCDs ($6$ to $11\,\mu$m for modern sCMOS). matches the seeing-disk through the chosen plate scale.
+- **fill factor**: fraction of pixel area that is sensitive ($\to 1$ for back-illuminated CCDs, no interpixel gaps; lower in CMOS because per-pixel amplifiers occupy area).
 
 ---
 
@@ -32,11 +32,11 @@ once the integration ends, charge is shifted along the columns and through a ser
 
 - **gain** $g$: the conversion factor in **electrons per ADU** (analog-to-digital unit). a $g = 1.5$ e$^-$/ADU CCD records $1500$ electrons as $1000$ ADU. set by the on-chip amplifier and the ADC.
 - **bias level**: a small constant offset added to every pixel so that zero photons read out as $\sim 1000$ ADU rather than zero (avoids issues at the lower digitisation rail). measured from an **overscan** region at the edge of the chip during every readout.
-- **read noise** $\sigma_{\rm RN}$: the electronics noise in the amplifier and ADC, in electrons per pixel per readout. typical: $3$ to $10$ e$^-$/pixel for science CCDs. it does **not** scale with exposure time. one read = one $\sigma_{\rm RN}$.
+- **read noise** $\sigma_{\rm RN}$: the electronics noise in the amplifier and ADC, in electrons per pixel per readout. typical: $1$ to $3$ e$^-$/pixel ($2$ to $5$ e$^-$ broad range) for scientific CCDs, and $1$ to $2$ e$^-$ in modern sCMOS. it does **not** scale with exposure time. one read = one $\sigma_{\rm RN}$.
 
 other systematics in the chain:
 - **charge transfer efficiency** (CTE): each pixel-to-pixel shift is not perfect. modern science CCDs have CTE $> 0.99999$, so loss is negligible except for very faint targets and many shifts.
-- **linearity**: $N_{\rm out} = g \cdot N_{\rm in}$ holds to better than $1\%$ over almost the full well, then drops near saturation. corrections are tabulated.
+- **linearity**: $\mathrm{ADU} = N_{e^-}/g$ holds to better than $1\%$ over the full field up to near saturation; at the single-pixel level, charge migration between neighbouring pixels produces the **fat pixel effect** (Mellier et al. 1986; [[2026_CCD_and_SNR]] slide 11).
 
 ---
 
@@ -63,7 +63,7 @@ $$\boxed{\, {\rm SNR} = \frac{N_*}{\sqrt{\,N_* + n_{\rm pix}\!\left(N_{\rm sky} 
 
 with $N_* = R_* t$ where $R_*$ is the source count rate (e$^-$/s) and $t$ is the exposure time. similarly $N_{\rm sky} = R_{\rm sky} t$ per pixel, and $N_d = D t$ per pixel.
 
-this is the most-used equation in observational astronomy. every exposure-time calculator on every observatory's website is doing this calculation under the hood.
+this is the most-used equation in observational astronomy. every exposure-time calculator on every observatory's website is doing this calculation under the hood. in Cassata's 2026 deck (slides 25 to 30), residual **spatial pattern noise (SPN)** is added in quadrature as $[\mathrm{SPN}\cdot(n_{\rm pix} N_{\rm sky} + N_*)]^2$, which introduces a fourth asymptotic regime (SPN-limited, $\mathrm{SNR} \to \text{const}$ as $t \to \infty$); see [[Spatial pattern noise and its mitigation]] and [[The CCD equation]].
 
 ---
 
@@ -177,17 +177,6 @@ the spine of any oral question on CCDs is:
 - near full well the response is no longer linear, and the photometry of bright stars is wrong before the image looks saturated.
 - cosmic rays are sharper than the PSF. splitting the exposure is the only clean way to remove them.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Signal-to-noise ratio|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sini_13_4_2012.png?width=600)
-*Lead figure of the Wikipedia article Signal-to-noise ratio* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sini_13_4_2012.png), Heikkihyvinkaa, CC BY-SA 3.0, as used on the Wikipedia article [Signal-to-noise ratio](https://en.wikipedia.org/wiki/Signal-to-noise_ratio))
-
-- **Signal-to-noise ratio**. "Signal-to-noise ratio (SNR or S/N) is a measure used in science and engineering that compares the level of a desired signal to the level of background noise. SNR is defined as the ratio of signal power to noise power, often expressed in decibels. A ratio higher than 1:1 (greater than 0 dB) indicates more signal than noise." ([Wikipedia](https://en.wikipedia.org/wiki/Signal-to-noise_ratio))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Observational_Astrophysics_MOC]] - Block 4 lives here
@@ -204,49 +193,58 @@ the spine of any oral question on CCDs is:
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
 ![obs_ccd-01.png](../../assets/images/obs_ccd-01.png)
-*Lecture 4: Charge-Coupled Devices (CCD) and Signal-to-Noise Ratio (SNR).*
+*2025 deck slide 1: title slide, Detectors and S/N, Topic 4 (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-02.png](../../assets/images/obs_ccd-02.png)
-*Historical perspective: photographic plates vs photomultipliers vs CCDs.*
+*2025 deck slide 2: CCD vs CMOS structure: electrodes, channel stops, one amplifier and ADC for a CCD, one amplifier per pixel for CMOS, gain in e-/ADU (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-03.png](../../assets/images/obs_ccd-03.png)
-*Advantages of CCDs: high quantum efficiency, wide dynamic range, linearity, digital output.*
+*2025 deck slide 3: CCD subpixel sensitivity: a single piece of silicon, no gaps between pixels, colour-dependent response (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-04.png](../../assets/images/obs_ccd-04.png)
-*Silicon semiconductor physics: bandgap energy E_g = 1.12 eV, cut-off wavelength ~ 1.1 um.*
+*2025 deck slide 4: CCD vs CMOS non-uniformity (Peng Qiu et al. 2013): CMOS 0.95%, EMCCD 0.81%, FFCCD 0.52% (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-05.png](../../assets/images/obs_ccd-05.png)
-*Metal-Oxide-Semiconductor (MOS) capacitor structure and potential wells.*
+*2025 deck slide 5: CCD vs CMOS: basic design and readout concept (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-06.png](../../assets/images/obs_ccd-06.png)
-*Charge accumulation and full well capacity (typically 50,000 to 100,000 electrons).*
+*2025 deck slide 6: CCD vs CMOS: consequences of design (speed, read noise, uniformity, dark current, PRNU) (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-07.png](../../assets/images/obs_ccd-07.png)
-*Front-illuminated vs back-illuminated / thinned CCDs (QE > 90% in optical).*
+*2025 deck slide 7: CCD vs CMOS: applications in astronomy (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-08.png](../../assets/images/obs_ccd-08.png)
-*Deep-depletion CCDs for enhanced red and NIR quantum efficiency.*
+*2025 deck slide 8: CCD vs CMOS: some numbers (pixel size, read noise, dark current, full well, QE, frame rate) (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-31.png](../../assets/images/obs_ccd-31.png)
-*Synthetic aperture photometry principles: source aperture and sky background annulus.*
+*2025 deck slide 31: de-focusing to average out SPN, used for transit photometry (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-32.png](../../assets/images/obs_ccd-32.png)
-*Aperture growth curves and selecting optimal aperture radius to maximize SNR.*
+*2025 deck slide 32: need for 1 to 5% photometry: old clusters, turn-off and reddening (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-33.png](../../assets/images/obs_ccd-33.png)
-*PSF fitting photometry for crowded fields (globular clusters, galactic bulges).*
+*2025 deck slide 33: stacking: Dragonfly (Abraham et al. 2014) (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-34.png](../../assets/images/obs_ccd-34.png)
-*DAOPHOT software algorithms: FIND, PHOT, ALLSTAR PSF modeling.*
+*2025 deck slide 34: practical S/N of a detection: random empty apertures give bkg and rms (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-35.png](../../assets/images/obs_ccd-35.png)
-*Standard calibration pipeline: Bias subtraction, Dark subtraction, Flat-fielding.*
+*2025 deck slide 35: S/N in spectroscopy: light spread over about 1000 spectral pixels, RON becomes a factor (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-36.png](../../assets/images/obs_ccd-36.png)
-*Fringing in thin CCDs at red wavelengths and defringing reduction techniques.*
+*2025 deck slide 36: S/N of a spectral line and its sqrt(2) gain when the time is doubled (Cassata, Observational Astrophysics 2025).*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Signal-to-noise ratio|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sini_13_4_2012.png?width=600)
+*Lead figure of the Wikipedia article Signal-to-noise ratio* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sini_13_4_2012.png), Heikkihyvinkaa, CC BY-SA 3.0, as used on the Wikipedia article [Signal-to-noise ratio](https://en.wikipedia.org/wiki/Signal-to-noise_ratio))
+
+- **Signal-to-noise ratio**. "Signal-to-noise ratio (SNR or S/N) is a measure used in science and engineering that compares the level of a desired signal to the level of background noise. SNR is defined as the ratio of signal power to noise power, often expressed in decibels. A ratio higher than 1:1 (greater than 0 dB) indicates more signal than noise." ([Wikipedia](https://en.wikipedia.org/wiki/Signal-to-noise_ratio))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric scintillation]]
@@ -264,5 +262,4 @@ the spine of any oral question on CCDs is:
 - [[Spectrograph design]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
-
 

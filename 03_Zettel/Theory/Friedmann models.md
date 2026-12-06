@@ -41,7 +41,7 @@ valid in the early universe ($z \gtrsim z_{\rm eq} \sim 3300$).
 
 ---
 
-## Λ-dominated (de Sitter) - $\rho = \rho_V = $ const, flat
+## Λ-dominated (de Sitter) - $\rho = \rho_V =$ const, flat
 
 $\Lambda$ alone:
 $$H^2 = \frac{\Lambda c^2}{3} = \text{const}$$
@@ -118,14 +118,6 @@ the oldest globular clusters, 12 to 13 Gyr, rule out Einstein-de Sitter.
 - the fate depends on $\Lambda$ as well as on $k$.
 - the de Sitter model has no Big Bang. it has always expanded exponentially.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Friedmann–Lemaître–Robertson–Walker metric**. "The Friedmann–Lemaître–Robertson–Walker metric (FLRW; ) is a metric that describes a homogeneous, isotropic, expanding (or otherwise, contracting, oscillating or constant) universe that is path-connected, but not necessarily simply connected. The general form of the metric follows from the geometric properties of homogeneity and isotropy." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -135,7 +127,13 @@ the oldest globular clusters, 12 to 13 Gyr, rule out Einstein-de Sitter.
 - [[Cosmic_inventory_dark_energy]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Friedmann–Lemaître–Robertson–Walker metric**. "The Friedmann–Lemaître–Robertson–Walker metric (FLRW; ) is a metric that describes a homogeneous, isotropic, expanding (or otherwise, contracting, oscillating or constant) universe that is path-connected, but not necessarily simply connected. The general form of the metric follows from the geometric properties of homogeneity and isotropy." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic_inventory_dark_energy]]
@@ -146,5 +144,4 @@ the oldest globular clusters, 12 to 13 Gyr, rule out Einstein-de Sitter.
 - [[Temperature-time relation]]
 - [[Various models of the universe]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

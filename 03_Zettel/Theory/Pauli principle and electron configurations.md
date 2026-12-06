@@ -20,7 +20,7 @@ cumulative shell capacities: $1s$ (2), $2s + 2p$ (8), $3s + 3p$ (8), $3d$ (10), 
 electrons fill orbitals from lowest energy to highest, following the **Madelung rule** ($n + \ell$ ascending, ties broken by smaller $n$):
 $$1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s, 5f, 6d, 7p$$
 
-this is approximate. some elements have anomalies (e.g. Cr is $[Ar] 3d^5 4s^1$, not $3d^4 4s^2$, because half-filled $d$-shell is energetically favourable).
+this is approximate; some elements have anomalies (e.g. Cr is $[Ar] 3d^5 4s^1$, not $3d^4 4s^2$, because half-filled $d$-shell is energetically favourable).
 
 ## the configurations of common astronomical species
 
@@ -58,13 +58,12 @@ removing electrons from neutral $Z$ atoms produces ions with simpler valence con
 
 isoelectronic ions have the same spectroscopic structure with rescaled energies (roughly $\propto Z_{\rm eff}^2$). useful for predicting unobserved spectra.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
+<!-- spec-figures -->
+## Figures
 
-- **Pauli exclusion principle**. "In quantum mechanics, the Pauli exclusion principle states that two or more identical particles with half-integer spins (i.e., fermions) cannot simultaneously occupy the same quantum state. This principle was formulated by Austrian physicist Wolfgang Pauli in 1925 for electrons, and later extended to all fermions with his spin–statistics theorem of 1940." ([Wikipedia](https://en.wikipedia.org/wiki/Pauli_exclusion_principle))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+![wiki_Electron_orbitals.png](../../assets/images/wiki_Electron_orbitals.png)
+*[Electron orbitals.svg](https://commons.wikimedia.org/wiki/File:Electron_orbitals.svg), Patricia.fidi, Public domain, via Wikimedia Commons.*
+<!-- /spec-figures -->
 
 ## see also
 
@@ -77,8 +76,18 @@ isoelectronic ions have the same spectroscopic structure with rescaled energies 
 - [[Calcium and CaII H+K]]
 - [[Magnesium and alkali earths]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 8, 9
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Pauli exclusion principle**. "In quantum mechanics, the Pauli exclusion principle states that two or more identical particles with half-integer spins (i.e., fermions) cannot simultaneously occupy the same quantum state. This principle was formulated by Austrian physicist Wolfgang Pauli in 1925 for electrons, and later extended to all fermions with his spin–statistics theorem of 1940." ([Wikipedia](https://en.wikipedia.org/wiki/Pauli_exclusion_principle))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Calcium and CaII H+K]]
@@ -88,5 +97,4 @@ isoelectronic ions have the same spectroscopic structure with rescaled energies 
 - [[Quantum numbers and atomic states]]
 - [[Sodium and alkalis]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

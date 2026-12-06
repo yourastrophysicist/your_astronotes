@@ -458,7 +458,7 @@ the summary plot:
 ![bbn-47.png](../../assets/images/bbn-47.png)
 
 (top) $Y_p^{\rm BBN}$ vs $\omega_b = \Omega_b h^2$, with the standard BBN prediction band (Aver et al. 2015 measurement bracketing the BBN curve) and the Planck CMB constraint (vertical red band).
-(bottom) $y_{DP} = $ D/H vs $\omega_b$, with two theoretical predictions (Adelberger et al. 2011 vs Marcucci et al. 2016) and the Cooke et al. 2018 measurement.
+(bottom) $y_{DP} =$ D/H vs $\omega_b$, with two theoretical predictions (Adelberger et al. 2011 vs Marcucci et al. 2016) and the Cooke et al. 2018 measurement.
 
 both elements pin down $\omega_b$ at the *same* place that the CMB does. this is the heart of why BBN is one of the three observational pillars of the standard model.
 
@@ -499,15 +499,6 @@ $$Y_p = \frac{2\,(n/p)}{1 + n/p} = \frac{2/7}{8/7} = 0.25$$
 - helium is not sensitive to $\eta$. deuterium is the baryometer.
 - $Y_p$ is a mass fraction, not a number fraction.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -519,7 +510,14 @@ $$Y_p = \frac{2\,(n/p)}{1 + n/p} = \frac{2/7}{8/7} = 0.25$$
 - [[Baumann_reference]] - chapter 3.3.4 is the Boltzmann-equation derivation
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
+- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_NSE_initial_conditions]]
@@ -539,11 +537,10 @@ $$Y_p = \frac{2\,(n/p)}{1 + n/p} = \frac{2/7}{8/7} = 0.25$$
 - [[Decoupling and freeze-out]]
 - [[Fundamentals_course_intro]]
 - [[Number density and energy density at thermal equilibrium]]
-- Primordial helium abundance from HII regions
+- [[Primordial helium abundance from HII regions]]
 - [[Saha equation and recombination]]
 - [[Stellar nucleosynthesis]]
 - [[Stellar populations I II III]]
 - [[Transition epochs]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

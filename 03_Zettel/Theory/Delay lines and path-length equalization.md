@@ -101,7 +101,7 @@ these specs make optical-interferometer delay lines among the most precise mecha
 
 ## scientific figure
 
-![07_Images/Interferometry/vlti_delay_line_eso9811a.jpg](../../assets/images/vlti_delay_line_eso9811a.jpg)
+![vlti_delay_line_eso9811a.jpg](../../assets/images/vlti_delay_line_eso9811a.jpg)
 
 reading cue: optical interferometry must physically equalize path length so the wavefronts arrive in phase at the combiner. the delay line is the moving optical ruler that keeps OPD within the coherence length.
 

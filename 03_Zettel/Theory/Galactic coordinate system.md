@@ -21,6 +21,8 @@ because our solar system is embedded inside the Milky Way disk, the band of the 
 
 the inclination of the Galactic plane to the celestial equator is $i \approx 62.87^\circ$.
 
+Source 2026: not covered in [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) or 2026 decks 1.1/1.2 (the 2026 Spherical Astronomy chapter covers horizontal, equatorial, geographic, and ecliptic systems; this zettel is kept as valid reference).
+
 ![sphereastro2-06.png](../../assets/images/sphereastro2-06.png)
 
 ---
@@ -71,17 +73,6 @@ so $b = +19.3^\circ$. Vega is close to the plane of the Milky Way, which is why 
 - the Sun is not exactly in the plane. it sits about 20 pc above it.
 - the galactic plane is tilted by $62.9^\circ$ to the celestial equator, so the two systems have nothing simple in common.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Galactic coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Galactic coordinate system* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Galactic coordinate system](https://en.wikipedia.org/wiki/Galactic_coordinate_system))
-
-- **Galactic coordinate system**. "The galactic coordinate system (GCS) is a celestial coordinate system in spherical coordinates, with the Sun as its center, the primary direction aligned with the approximate center of the Milky Way Galaxy, and the fundamental plane parallel to an approximation of the galactic plane but offset to its north." ([Wikipedia](https://en.wikipedia.org/wiki/Galactic_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -104,12 +95,20 @@ so $b = +19.3^\circ$. Vega is close to the plane of the Milky Way, which is why 
 *IAU 1958 Galactic North Pole and Galactic Center definition.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Galactic coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
+*Lead figure of the Wikipedia article Galactic coordinate system* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Galactic coordinate system](https://en.wikipedia.org/wiki/Galactic_coordinate_system))
+
+- **Galactic coordinate system**. "The galactic coordinate system (GCS) is a celestial coordinate system in spherical coordinates, with the Sun as its center, the primary direction aligned with the approximate center of the Milky Way Galaxy, and the fundamental plane parallel to an approximation of the galactic plane but offset to its north." ([Wikipedia](https://en.wikipedia.org/wiki/Galactic_coordinate_system))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Ecliptic system]]
 - [[Milky Way structure]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

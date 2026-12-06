@@ -41,15 +41,15 @@ with $E_S - E_D \approx 2.9$ eV. so:
 - $T_e = 12\,000$ K: ratio $\sim 0.025$, factor $5$ change.
 - $T_e = 20\,000$ K: ratio $\sim 0.06$.
 
-very steep, hence sensitive. in practice, measuring $\lambda 4363$ requires high-quality spectra. faint compared to the green doublet.
+very steep, hence sensitive. in practice, measuring $\lambda 4363$ requires high-quality spectra; faint compared to the green doublet.
 
 ## practical caveats
 
 1. **density correction**: $\lambda 4363$ has higher critical density ($n_c \sim 3 \times 10^7$ cm$^{-3}$) than $\lambda 5007$ ($n_c \sim 7 \times 10^5$). at $n_e \gtrsim 10^5$, $\lambda 5007$ saturates first, biasing the ratio toward higher apparent $T_e$.
 2. **$\lambda 4363$ contamination**: blended with Hg I sky line in some sites. careful sky-subtraction needed.
-3. **thermal-pressure-driven $T$ gradient**: real nebulae have $T_e$ inhomogeneities. the ratio measures a $T$-weighted mean.
+3. **thermal-pressure-driven $T$ gradient**: real nebulae have $T_e$ inhomogeneities; the ratio measures a $T$-weighted mean.
 
-modern abundance work (gas-phase metallicity in extragalactic HII regions) heavily relies on $\lambda 4363$ measurements. absence of detection requires "strong-line" calibration (R23, N2, O3N2 indices).
+modern abundance work (gas-phase metallicity in extragalactic HII regions) heavily relies on $\lambda 4363$ measurements; absence of detection requires "strong-line" calibration (R23, N2, O3N2 indices).
 
 ## scaling with metallicity
 
@@ -62,19 +62,11 @@ at low metallicity, $n(O^{2+})/n_e$ small (less O total), and $T_e$ is high (les
 ## Figures
 
 ![spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png](../../assets/images/spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png)
-*Figure 5.6 of Ciroi's notes: The Grotrian diagram of [O III]λ2321, λ4363, λ4959, λ5007.* (Ciroi's notes, p. 70)
+*Figure 5.6 of Ciroi's notes: The Grotrian diagram of [O III]λ2321, λ4363, λ4959, λ5007.* (notes p. 70)
 
 ![spec_notes_fig5-07_the_temperature_can_be_estimated_from.png](../../assets/images/spec_notes_fig5-07_the_temperature_can_be_estimated_from.png)
-*Figure 5.7 of Ciroi's notes: The temperature can be estimated from the [O III] lines ratio. This curve was calculated with the IRAF task TEMDEN by assuming $N_e = 10^3$ cm$^{-3}$.* (Ciroi's notes, p. 73)
+*Figure 5.7 of Ciroi's notes: The temperature can be estimated from the [O III] lines ratio. This curve was calculated with the IRAF task TEMDEN by assuming $N_e = 10^3$ cm$^{-3}$.* (notes p. 73)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Forbidden mechanism**. "In spectroscopy, a forbidden mechanism (forbidden transition or forbidden line) is a spectral line associated with absorption or emission of photons by atomic nuclei, atoms, or molecules which undergo a transition that is not allowed by a particular selection rule but is allowed if the approximation associated with that rule is not made." ([Wikipedia](https://en.wikipedia.org/wiki/Forbidden_mechanism))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -90,8 +82,18 @@ at low metallicity, $n(O^{2+})/n_e$ small (less O total), and $T_e$ is high (les
 - [[H II region spectroscopy]]
 - [[Planetary nebula spectroscopy]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 73, 74, 75, 77
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Forbidden mechanism**. "In spectroscopy, a forbidden mechanism (forbidden transition or forbidden line) is a spectral line associated with absorption or emission of photons by atomic nuclei, atoms, or molecules which undergo a transition that is not allowed by a particular selection rule but is allowed if the approximation associated with that rule is not made." ([Wikipedia](https://en.wikipedia.org/wiki/Forbidden_mechanism))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BPT diagram]]
@@ -110,5 +112,4 @@ at low metallicity, $n(O^{2+})/n_e$ small (less O total), and $T_e$ is high (les
 - [[Symbiotic star spectroscopy]]
 - [[Two-level atom]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

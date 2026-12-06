@@ -1,12 +1,12 @@
 ---
 layout: "default"
-title: "Fields, Molaro & Sarkar (2020) — Big-Bang Nucleosynthesis After Planck"
+title: "Fields, Olive, Yeh & Young (2020), Big-Bang Nucleosynthesis After Planck"
 ---
 ## Metadata
-- **Authors**: Brian D. Fields, Paolo Molaro, Subir Sarkar
-- **Year**: 2020 (PDG Review of Particle Physics chapter; arXiv preprint 2019)
+- **Authors**: Brian D. Fields, Keith A. Olive, Tsung-Han Yeh, Charles Young (corrected 2026-11-29 from the arXiv record; the file name keeps the old wrong authors so links do not break)
+- **Year**: 2020, JCAP 03, 010 (arXiv preprint Dec 2019)
 - **arXiv ID**: [arXiv:1912.01132](https://arxiv.org/abs/1912.01132)
-- **ADS Bibcode**: `2020PDG....24....1F` (Particle Data Group review, "Big Bang Nucleosynthesis")
+- **Journal**: JCAP 2020, 03, 010
 - **Sub-field**: astro-ph.CO
 - **Key Observatory / Code**: BBN reaction-network codes cross-checked against Planck CMB baryon density and quasar-absorption D/H measurements
 

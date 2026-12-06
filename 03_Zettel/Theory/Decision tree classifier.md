@@ -41,16 +41,12 @@ Gini and entropy give very similar trees in practice. Gini is slightly faster to
 
 four features (sepal length/width, petal length/width), three species (setosa, versicolor, virginica). a typical tree might look like:
 
-```
-           petal length ≤ 2.45?
-           /                 \
-        yes                  no
-         |                    |
-     setosa             petal width ≤ 1.75?
-                       /                 \
-                    yes                  no
-                     |                    |
-              versicolor             virginica
+```mermaid
+flowchart TD
+    A{"petal length ≤ 2.45 cm?"} -- yes --> B["setosa"]
+    A -- no --> C{"petal width ≤ 1.75 cm?"}
+    C -- yes --> D["versicolor"]
+    C -- no --> E["virginica"]
 ```
 
 three leaves classify with ~95% accuracy on the test set. it is interpretable: I can read off the rules.
@@ -140,14 +136,6 @@ Mapelli's notes cover decision trees as a *teaser*, not a full ML curriculum. fo
 
 is enough.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Decision tree learning**. "Decision tree learning is a supervised learning approach used in statistics, data mining and machine learning. In this formalism, a classification or regression decision tree is used as a predictive model to draw conclusions about a set of observations." ([Wikipedia](https://en.wikipedia.org/wiki/Decision_tree_learning))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[What is machine learning]]
@@ -156,12 +144,17 @@ is enough.
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Decision tree learning**. "Decision tree learning is a supervised learning approach used in statistics, data mining and machine learning. In this formalism, a classification or regression decision tree is used as a predictive model to draw conclusions about a set of observations." ([Wikipedia](https://en.wikipedia.org/wiki/Decision_tree_learning))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Interpretability vs accuracy in ML]]
 - [[Iris dataset and the ML hello world]]
 - [[What is machine learning]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

@@ -2,105 +2,127 @@
 layout: "default"
 title: "Luminosity distance"
 ---
-the **luminosity distance** $d_L$ relates the **intrinsic luminosity** $L$ of a source to its **observed flux** $F$, via the inverse-square law:
-$$F = \frac{L}{4\pi d_L^2}$$
+the **luminosity distance** $d_L$ is the distance that makes the inverse-square law hold between the **intrinsic (bolometric) luminosity** $L$ of a source and its **observed (bolometric) flux** $S$:
+$$S = \frac{L}{4\pi d_L^2}$$
+it is the distance of every standard candle, SN Ia above all.
 
-essential for using SN Ia as standard candles in the Hubble diagram.
+## definition
+
+Wikipedia ([Luminosity distance](https://en.wikipedia.org/wiki/Luminosity_distance)): "Luminosity distance $D_L$ is defined in terms of the relationship between the absolute magnitude $M$ and apparent magnitude $m$ of an astronomical object."
+
+the professor (notes Section 0, p. 0.23, eq. (0.24); Rodighiero slides, Chapter 0, slides 36, 41-43): "the one relating observed flux and intrinsic luminosity",
+$$d_L = \left(\frac{L}{4\pi S}\right)^{1/2} \quad (0.24)$$
+with $L$ the source luminosity and $S$ the flux.
 
 ## the formula
 
-for a flat universe:
-$$\boxed{\, d_L(z) = d_C(z)(1 + z) = (1+z)\frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}} \,}$$
+$$\boxed{\, d_L = r_0(1+z) = d_M(1+z) = d_A(1+z)^2 \,} \quad (0.28)$$
 
-(approximating, ignoring $\Omega_r, \Omega_K$ for late-universe cosmology.)
+flat case:
+$$d_L(z) = (1+z)\frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}$$
 
-## the two factors of $(1+z)$
+## the derivation (notes pp. 0.25-0.26)
 
-compared to Newtonian $d \propto cz/H_0$, $d_L$ has **two extra factors of $(1+z)$**:
+![obscos_notes_s0_p025b.png](../../assets/images/obscos_notes_s0_p025b.png)
+*Geometry for the luminosity distance: the source Q at the origin emits at $t_e$; the telescope at comoving $r_0$ subtends $d\Omega$, with sides $r_0d\theta$ and $r_0\sin\theta\, d\phi$ (course notes, Section 0, p. 0.25).*
 
-1. **photon energy redshift**: each photon's energy is reduced by $1/(1+z)$. so flux $\propto E$ is reduced by this factor.
-2. **photon arrival rate dilution**: photons arrive at a rate reduced by $1/(1+z)$ (cosmological time dilation). flux is energy/time, so reduced by another $(1+z)$.
+assumptions: put the **source** at the origin and the observer at $r_0$ (the RW metric is homogeneous, so this is allowed); isotropic emission.
 
-altogether, observed flux is $1/(1+z)^2$ times what naively-expected, and $d_L = d_C(1+z)$ in the flat case (since $L/(4\pi F) \propto 1/F$, giving $d_L^2 \propto (1+z)^2 d_C^2$).
+1. **collecting area seen from the source.** the telescope area, measured today, is
+$$dA = r_0\,d\theta\cdot r_0\sin\theta\,d\phi = r_0^2\,d\Omega$$
+(with $a(t_0) = 1$, so proper and comoving agree at reception).
+2. **fraction of the energy.** a unit area, $dA = 1$, collects the fraction $d\Omega/4\pi = 1/(4\pi r_0^2)$ of the emitted power. in a static space that would be the flux.
+3. **two redshift factors.** each photon arrives with energy lowered by $1+z$, and the arrival rate is lowered by $1+z$ (time dilation of $dt_0 = (1+z)dt_e$, from the redshift derivation). so
+$$S = \frac{L}{4\pi d_L^2} = \frac{L}{4\pi r_0^2}\cdot\frac{1}{(1+z)^2}$$
+4. **read off** $d_L = r_0(1+z)$, (0.28). with $d_A = r_0/(1+z)$ from (0.27), $d_L = d_A(1+z)^2$.
 
-## benchmark values in $\Lambda$CDM
+**checks.** low $z$: $d_L \approx cz/H_0$. the ratio $d_L/d_A = (1+z)^2$ is independent of the cosmology (Etherington reciprocity): at $z \approx 1000$ the two differ by $10^6$ (notes p. 0.30).
 
-| $z$ | $d_L$ (Mpc) | $\mu = m - M$ |
+slide 42 labels the two factors explicitly: "decrease of the energy of the photons" and "decrease in the arrival rate of the photons".
+
+## Taylor expansion
+
+$$d_L = \frac{c}{H_0}\left[z + \frac{1 - q_0}{2}\,z^2 + \dots\right]$$
+the $z^2$ term measures the [[Deceleration parameter]]: for $q_0 < 0$ sources are farther, hence fainter, than in a decelerating model.
+
+## benchmark values
+
+my check, astropy `Planck18` (flat, $H_0 = 67.66$, $\Omega_m = 0.3097$), $\mu = 5\log_{10}(d_L/10\,\text{pc})$:
+
+| $z$ | $d_L$ | $\mu = m - M$ |
 |---|---|---|
-| 0.1 | 480 | 38.4 |
-| 0.5 | 2.91 Gpc | 42.3 |
-| 1.0 | 6.64 Gpc | 44.1 |
-| 2.0 | 15.5 Gpc | 45.9 |
-| 3.0 | 25.6 Gpc | 47.0 |
-| 5.0 | 47.1 Gpc | 48.3 |
-| 10.0 | 104 Gpc | 50.1 |
+| 0.1 | 476 Mpc | 38.39 |
+| 0.5 | 2.92 Gpc | 42.33 |
+| 1.0 | 6.79 Gpc | 44.16 |
+| 2.0 | 15.9 Gpc | 46.01 |
+| 3.0 | 26.0 Gpc | 47.08 |
+| 5.0 | 47.7 Gpc | 48.39 |
+| 10.0 | 106 Gpc | 50.13 |
 
-distance modulus $\mu = 5\log_{10}(d_L/10\,\text{pc}) = m - M$. so a SN Ia at $z = 1$ with $M = -19.3$ has apparent magnitude $m \approx 24.8$.
+so a SN Ia at $z = 1$ with $M = -19.3$ has $m \approx 24.9$ (before any K-correction).
+
+![obs_dist-69.png](../../assets/images/obs_dist-69.png)
+*$D_L/D_H$ against $z$ for $(\Omega_M, \Omega_\Lambda) = (1,0), (0.05,0), (0.2,0.8), (0.3,0.7)$, after Hogg 1999, with $D_L = \sqrt{L/4\pi S} = (1+z)D_M = (1+z)^2D_A$; unlike $D_A$ it keeps increasing (distance lecture slides, slide 69).*
+
+## monochromatic fluxes
+
+(0.24) is bolometric. for a flux density at observed frequency $\nu_0$ the notes write (p. 0.26)
+$$S(\nu_0) = \frac{L(\nu_e)(1+z)}{4\pi d_L^2}, \qquad \nu_e = \nu_0(1+z)$$
+the extra $(1+z)$ is the compression of the frequency interval, $d\nu_e = (1+z)d\nu_0$. the difference between $L(\nu_e)$ and $L(\nu_0)$ is the [[K-correction]].
 
 ## the SN Ia Hubble diagram
 
-plot $\mu(z)$ for SN Ia:
-- low $z$ ($z \lesssim 0.1$): linear, gives $H_0$.
-- moderate $z$ ($0.1 \lesssim z \lesssim 1$): deviation from linear shows $\Omega_m, \Omega_\Lambda$.
-
-at $z \sim 0.5$ to $1$, SN Ia are **fainter** than expected for a matter-only universe. the data prefer $\Omega_m \approx 0.3$, $\Omega_\Lambda \approx 0.7$, the smoking-gun discovery of accelerated expansion (Perlmutter, Riess, Schmidt 1998).
-
-see [[Type Ia supernovae as standard candles]] and [[Supernova Hubble diagram]].
+$\mu(z)$ for SN Ia: linear at $z \lesssim 0.1$ (gives $H_0$); the curvature at $0.1 \lesssim z \lesssim 1$ measures $\Omega_m$, $\Omega_\Lambda$. at $z \sim 0.5$ SNe are fainter than any decelerating model allows: accelerated expansion (Riess et al. 1998; Perlmutter et al. 1999). see [[Supernova Hubble diagram]].
 
 ## relation to other distances
 
-flat universe:
-$$d_L = d_A(1+z)^2 = d_C(1+z)$$
+$$d_L = d_A(1+z)^2 = d_M(1+z), \qquad d_L \geq d_M \geq d_A$$
 
-so $d_L \ge d_C \ge d_A$, with equality at $z = 0$.
+surface brightness: $\sigma \propto S/\theta^2 \propto d_A^2/d_L^2 = (1+z)^{-4}$ (notes p. 0.28). see [[Surface brightness dimming]].
 
-surface brightness $\sigma = $ flux per solid angle $\propto F/\theta^2 = (L/d_L^2)/(D^2/d_A^2) = (L/D^2)/d_L^2 \cdot d_A^2 = (L/D^2)\cdot 1/(1+z)^4$. the **$(1+z)^{-4}$ surface brightness dimming**, brutal at high $z$.
+## what the professor stresses
 
-see [[Surface brightness dimming]].
+- the two factors of $1+z$: energy and arrival rate (p. 0.26, slide 42).
+- (0.28) linking $d_L$, $d_M$, $d_A$; real measurements need the K-correction (p. 0.26).
+- the Hubble diagram of SN Ia is "the need for the $\Lambda$ term" (p. 0.28).
 
-## the derivation, step by step
+## likely oral questions
 
-assumptions: a source of bolometric luminosity $L$ at comoving coordinate $\chi$, emitting isotropically, in a Robertson-Walker universe with $a_0 = 1$.
+- *derive $d_L = r_0(1+z)$.* steps 1-4.
+- *why two powers of $1+z$ and not one?* energy per photon and photon arrival rate.
+- *ratio $d_L/d_A$?* $(1+z)^2$ in any metric theory with photon conservation.
 
-1. **the area**. today the photons emitted at $t_e$ are spread over a sphere centered on the source that passes through me. its proper area is $4\pi d_M^2$, with $d_M = S_k(\chi)$ the transverse comoving distance. in a flat universe $d_M = d_C$.
-2. **the energy of each photon**. a photon emitted with $h\nu_e$ arrives with $h\nu_0 = h\nu_e/(1+z)$.
-3. **the arrival rate**. two photons emitted $\delta t_e$ apart arrive $\delta t_0 = (1+z)\,\delta t_e$ apart, by the same stretching that redshifts the wavelength.
+## where it goes wrong
 
-the energy received per unit time and area is then
+- (0.24) is bolometric. band fluxes need $(1+z)$ for bandwidth and a K-correction.
+- using $d_C$ instead of $d_M$ in curved models.
+- at $z \gtrsim 0.3$ the Taylor series is not accurate enough for SN cosmology.
 
-$$F = \frac{L}{4\pi d_M^2}\cdot\frac{1}{1+z}\cdot\frac{1}{1+z}$$
+## sources
 
-comparing with the definition $F = L/(4\pi d_L^2)$:
+- course notes, Section 0, pp. 0.23, 0.25-0.28, 0.30, eqs. (0.24), (0.28)
+- Rodighiero slides, Chapter 0, slides 36, 41-43; distance lecture slides, slide 69
+- Wikipedia, [Luminosity distance](https://en.wikipedia.org/wiki/Luminosity_distance)
+- Hogg 1999, [arXiv:astro-ph/9905116](https://arxiv.org/abs/astro-ph/9905116)
+- Riess et al. 1998, [arXiv:astro-ph/9805201](https://arxiv.org/abs/astro-ph/9805201); Perlmutter et al. 1999, [arXiv:astro-ph/9812133](https://arxiv.org/abs/astro-ph/9812133)
 
-$$d_L = (1+z)\, d_M$$
+## see also
 
-this is for the **bolometric** flux. in a fixed band I also need the K-correction, because the filter sees a different part of the rest-frame spectrum. see [[K-correction]].
+- [[Radial comoving distance]]
+- [[Angular diameter distance]]
+- [[Surface brightness dimming]]
+- [[Distance modulus]]
+- [[Type Ia supernovae as standard candles]]
+- [[Supernova Hubble diagram]]
+- [[K-correction]]
+- [[Deceleration parameter]]
+- [[Hubble law]]
+- [[Observational_Cosmology_MOC]]
 
-## closed forms and the low-redshift series
+## changes 2026-11-29
 
-- **any model, low $z$**:
+- table recomputed with one stated cosmology (old values were mixed); added the notes' derivation (source at origin, $dA = r_0^2 d\Omega$), monochromatic form, figures, sources, oral questions.
 
-$$d_L \simeq \frac{c}{H_0}\left[z + \frac{1 - q_0}{2}\, z^2 + \dots\right]$$
-
-the first term is the Hubble law. the second carries the deceleration parameter, which is why supernovae at $z \sim 0.5$ measure acceleration.
-
-- **Einstein-de Sitter**: $d_L = \dfrac{2c}{H_0}(1+z)\left[1 - \dfrac{1}{\sqrt{1+z}}\right]$
-- **empty (Milne) universe**: $d_L = \dfrac{c}{H_0}\, z\left(1 + \dfrac{z}{2}\right)$
-
-## worked example - how much fainter is a supernova at z = 0.5
-
-with $c/H_0 = 4448$ Mpc:
-
-- $\Lambda$CDM: $d_L = 2910$ Mpc.
-- empty universe: $d_L = 4448 \times 0.5 \times 1.25 = 2780$ Mpc.
-- Einstein-de Sitter: $d_L = 2 \times 4448 \times 1.5 \times (1 - 0.8165) = 2449$ Mpc.
-
-the difference in distance modulus is $\Delta\mu = 5\log_{10}(d_{L,1}/d_{L,2})$:
-
-- $\Lambda$CDM against empty: $5\log_{10}(2910/2780) \approx 0.10$ mag.
-- $\Lambda$CDM against Einstein-de Sitter: $5\log_{10}(2910/2449) \approx 0.37$ mag.
-
-so the whole discovery rests on a few tenths of a magnitude. this is why the dispersion of SN Ia after standardization, about 0.15 mag, and the control of dust and evolution matter so much.
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -109,22 +131,6 @@ so the whole discovery rests on a few tenths of a magnitude. this is why the dis
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- 03_Zettel/Theory/Cosmological distances
-- [[Radial comoving distance]]
-- [[Angular diameter distance]]
-- [[Surface brightness dimming]]
-- [[Distance modulus]]
-- [[Type Ia supernovae as standard candles]]
-- [[Supernova Hubble diagram]]
-- [[K-correction]]
-- [[Hubble law]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[Angular diameter distance]]
@@ -142,5 +148,3 @@ so the whole discovery rests on a few tenths of a magnitude. this is why the dis
 - [[Supernova Hubble diagram]]
 - [[Surface brightness dimming]]
 - [[Observational_Cosmology_MOC]]
-
-

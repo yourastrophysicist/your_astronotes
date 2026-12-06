@@ -39,7 +39,6 @@ $$S' = D \otimes G = S \otimes M \otimes G + B \otimes G = S \otimes \delta + B 
 where $B \otimes G$ is the background to be subtracted
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -50,12 +49,10 @@ where $B \otimes G$ is the background to be subtracted
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[A Brief History of X-ray and Gamma-ray Missions]]
 - [[Compton Telescope]]
 - [[Mechanical Collimator]]
 - [[Lab_High-Energy_MOC]]
-
 

@@ -75,11 +75,19 @@ the ALMA ETC is the interferometric radiometer equation with real-world correcti
 
 ## scientific figure
 
-![07_Images/Interferometry/radiometer_noise_scaling.png](../../../assets/images/radiometer_noise_scaling.png)
+![radiometer_noise_scaling.png](../../../assets/images/radiometer_noise_scaling.png)
 
 reading cue: the exposure-time calculator is a practical wrapper around this scaling, with real-world corrections for antennas, weather, bandwidth, efficiency, and weighting.
 
 source: local plot generated from the radiometer-equation scaling.
+
+## see also
+
+- [[Radiometer equation and SEFD]]
+- [[Antenna effective area and gain]]
+- [[Radio interferometer architecture]]
+- [[Steps in radio interferometric observations]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -91,19 +99,8 @@ source: local plot generated from the radiometer-equation scaling.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Radiometer equation and SEFD]]
-- [[Antenna effective area and gain]]
-- [[Radio interferometer architecture]]
-- [[Steps in radio interferometric observations]]
-
-
-
 ## Linked References
 
 - [[Radiometer equation and SEFD]]
 - [[Astronomical_Interferometry_MOC]]
-
 

@@ -18,7 +18,7 @@ the MK system extends the OBAFGKM temperature sequence with **luminosity classes
 
 so a full MK type looks like **G2 V** (the Sun), **K0 III** (Arcturus), **B8 Ia** (Rigel), etc.
 
-## physical basis - surface gravity
+## physical basis: surface gravity
 
 at fixed $T_{\rm eff}$, the **size** of the star differs hugely between dwarfs and supergiants. since $\log g = \log(GM/R^2)$:
 - dwarf ($M = M_\odot, R = R_\odot$): $\log g = 4.44$.
@@ -33,7 +33,7 @@ at fixed $T_{\rm eff}$ (i.e. fixed letter class), luminosity-class differences a
 
 ### Balmer line wings (especially in O, B, A stars)
 
-higher gravity = denser atmosphere = stronger Stark broadening of H lines. dwarf B5 V has very wide Balmer wings. supergiant B5 Iab has narrow Balmer cores. the wing width is a **gravity discriminator**.
+higher gravity = denser atmosphere = stronger Stark broadening of H lines. dwarf B5 V has very wide Balmer wings; supergiant B5 Iab has narrow Balmer cores. the wing width is a **gravity discriminator**.
 
 ### resonance line wings (in cool stars)
 
@@ -80,19 +80,8 @@ modern stellar surveys (Gaia + spectroscopy) recover both reliably.
 ## Figures
 
 ![spec_slide28_yerkes_observatory_staff_1938_philip.png](../../assets/images/spec_slide28_yerkes_observatory_staff_1938_philip.png)
-*Yerkes, Morgan, Keenan and Kellman (MK system), Ciroi's slides* (Ciroi's slides, slide 28)
+*Yerkes, Morgan, Keenan and Kellman (MK system), Ciroi's slides* (slide 28)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/HR-diag-no-text-2.svg?width=600)
-*Lead figure of the Wikipedia article Stellar classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:HR-diag-no-text-2.svg), User:Spacepotato, CC BY-SA 3.0, as used on the Wikipedia article [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification))
-
-- **Stellar classification**. "In astronomy, stellar classification is the classification of stars based on their spectral characteristics. Electromagnetic radiation from the star is analyzed by splitting it with a prism or diffraction grating into a spectrum exhibiting the rainbow of colors interspersed with spectral lines." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -108,8 +97,21 @@ modern stellar surveys (Gaia + spectroscopy) recover both reliably.
 - [[Spectroscopic parallax and main-sequence fitting]]
 - [[Sodium population vs T]]
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Stellar classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/HR-diag-no-text-2.svg?width=600)
+*Lead figure of the Wikipedia article Stellar classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:HR-diag-no-text-2.svg), User:Spacepotato, CC BY-SA 3.0, as used on the Wikipedia article [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification))
+
+- **Stellar classification**. "In astronomy, stellar classification is the classification of stars based on their spectral characteristics. Electromagnetic radiation from the star is analyzed by splitting it with a prism or diffraction grating into a spectrum exhibiting the rainbow of colors interspersed with spectral lines." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional pressure broadening]]
@@ -121,5 +123,4 @@ modern stellar surveys (Gaia + spectroscopy) recover both reliably.
 - [[Stark broadening]]
 - [[Why the Sequence OBAFGKM]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

@@ -18,8 +18,7 @@ a typical D'Onofrio oral interferometry exam:
 
 ## scope
 
-![Superposition of wavefronts creating measurable interference fringes.](../../assets/images/Interferometry_exam_rules.PNG)
-
+![Interferometry_exam_rules.PNG](../../assets/images/Interferometry_exam_rules.PNG)
 
 everything in [[Astronomical_Interferometry_MOC]] is fair game, but the exam emphasizes:
 

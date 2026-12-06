@@ -7,6 +7,8 @@ $$\text{color} \equiv m_1 - m_2 = -2.5\log_{10}(F_1/F_2)$$
 
 intrinsically a one-number summary of the **shape** of the SED across two bandpasses. removes distance and geometry, keeps spectral information.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 60-68) (color index definition, Sun colors, blackbody color saturation, Russell's law on slide 68) and slide 105 (reddening line in $U-B$ vs $B-V$).
+
 ## why colors are useful
 
 - **independent of distance**: both fluxes drop as $1/d^2$, the ratio is preserved.
@@ -65,16 +67,8 @@ for the Sun: $4600 \times (0.435 + 0.821) = 5780$ K.
 ## where it goes wrong
 
 - dust reddens the colour. the intrinsic value is $(B-V)_0 = (B-V) - E(B-V)$.
-- for hot stars the optical colours saturate, because both filters sit on the Rayleigh-Jeans tail. a bluer index like $U - B$ is needed.
+- for hot stars the optical colours saturate, because both filters sit on the Rayleigh-Jeans tail (Cassata 2026 slide 68: for low temperatures $T \le 15\,000\text{ K}$ in the Wien regime, Russell's law gives $c_{12} \approx A_{12} + B_{12}/T$; at high $T$ in the Rayleigh-Jeans regime, colors become $T$-independent and saturate at $U - B \to -1.28$ and $B - V \to -0.45$). a bluer index like $U - B$ is needed, and eventually UV photometry.
 - metals absorb in the blue, so a metal-rich star looks redder than a metal-poor one at the same temperature.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Color index**. "In astronomy, the color index is a simple numerical expression that determines the color of an object, which in the case of a star gives its temperature. The lower the color index, the more blue (or hotter) the object is. Conversely, the higher the color index, the more red (or cooler) the object is." ([Wikipedia](https://en.wikipedia.org/wiki/Color_index))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -105,7 +99,13 @@ for the Sun: $4600 \times (0.435 + 0.821) = 5780$ K.
 *Color-color diagrams (e.g. U-B vs B-V) for stellar classification and reddening determination.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Color index**. "In astronomy, the color index is a simple numerical expression that determines the color of an object, which in the case of a star gives its temperature. The lower the color index, the more blue (or hotter) the object is. Conversely, the higher the color index, the more red (or cooler) the object is." ([Wikipedia](https://en.wikipedia.org/wiki/Color_index))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color-magnitude diagrams of clusters]]
@@ -114,5 +114,4 @@ for the Sun: $4600 \times (0.435 + 0.821) = 5780$ K.
 - [[Photometric system conversion and color terms]]
 - [[Pogson magnitudes and flux relation]]
 - [[Observational_Astrophysics_MOC]]
-
 

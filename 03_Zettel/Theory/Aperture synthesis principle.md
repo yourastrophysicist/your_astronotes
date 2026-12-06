@@ -25,7 +25,7 @@ drawing all the baselines as points in the $(u, v)$ plane gives the **(u, v) cov
 
 the killer move. as the Earth rotates, the projection of each physical baseline onto the plane perpendicular to the source line of sight *changes*. a fixed baseline traces an *elliptical arc* in the (u, v) plane over a night.
 
-for $N(N-1)/2$ baselines and 12 hours of tracking, the (u, v) plane fills up with $\sim N(N-1)/2 \times $ (number of integration intervals) samples. for VLA (27 dishes) over 8 hours, that's $\sim 350 \times 10^4 = 3.5 \times 10^6$ samples.
+for $N(N-1)/2$ baselines and 12 hours of tracking, the (u, v) plane fills up with $\sim N(N-1)/2 \times$ (number of integration intervals) samples. for VLA (27 dishes) over 8 hours, that's $\sim 350 \times 10^4 = 3.5 \times 10^6$ samples.
 
 the resulting (u, v) coverage *synthesizes* the equivalent of an aperture covering all those baseline lengths and orientations. hence "aperture synthesis."
 
@@ -90,7 +90,7 @@ so historically, radio aperture synthesis is a mature technique (since 1960s). o
 
 ## scientific figure
 
-![07_Images/Interferometry/uv_coverage_dirty_beam_demo.png](../../assets/images/uv_coverage_dirty_beam_demo.png)
+![uv_coverage_dirty_beam_demo.png](../../assets/images/uv_coverage_dirty_beam_demo.png)
 
 reading cue: aperture synthesis is the act of collecting many Fourier samples. the image quality is not only about the longest baseline. it is about how well the sampled $(u,v)$ plane constrains the Fourier transform.
 

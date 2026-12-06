@@ -44,8 +44,11 @@ $$\boxed{\, R \approx 1' \tan z_{\text{app}} \approx 60'' \tan z_{\text{app}} \,
 
 ## horizon refraction and the sunset illusion
 
-near the horizon ($z \to 90^\circ$), the $\tan z$ approximation diverges unphysically. full spherical integration through the atmospheric density profile reveals:
-$$\boxed{\, R(z = 90^\circ) \approx 35' \approx 0.58^\circ \,}$$
+near the horizon ($z \to 90^\circ$), the $\tan z$ approximation diverges unphysically. full spherical integration through the atmospheric density profile gives $R \approx 34'$ to $35'$ at standard conditions (and up to $\sim 50'$ depending on pressure and temperature, as shown in Cassata's 2026 notes Fig. 38):
+$$\boxed{\, R(z = 90^\circ) \approx 34'\text{ to }35' \approx 0.58^\circ \,}$$
+refraction always acts strictly along the local **vertical circle** (the great circle through the source and the zenith). for standard telescope observations above $a \approx 30^\circ-40^\circ$, total refraction is small ($\lesssim 1'-2'$) and handled by the pointing model, whereas chromatic [[Atmospheric dispersion]] still matters for broadband imaging and slit spectroscopy.
+
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 4 and sec 7; 1.1 slide 38; 1.2 slide 29.
 
 ### key physical consequences
 1. **geometric vs apparent sunrise/sunset**: the angular diameter of both the Sun and the Moon is $\sim 31'-32'$. because $R \approx 35' > 32'$, **when the lower limb of the Sun appears to just touch the horizon, the entire solar disk is already geometrically below the horizon!** atmospheric refraction lengthens daytime by about $4$ to $8$ minutes at mid-latitudes.

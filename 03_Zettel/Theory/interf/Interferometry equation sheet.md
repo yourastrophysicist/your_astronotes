@@ -85,7 +85,7 @@ $$\Phi_{ijk} = \phi_{ij} + \phi_{jk} + \phi_{ki}$$
 atmospheric phase contributions cancel because each appears with opposite signs in two terms. closure phase is **atmosphere-independent**, the basis for optical imaging.
 
 closure amplitude (4 baselines):
-$$A_{ijkl} = \frac{\lvert V_{ij}\lvert  \rvertV_{kl}\lvert }{\rvertV_{ik}\lvert  \rvertV_{jl}\rvert}$$
+$$A_{ijkl} = \frac{\lvert V_{ij}\rvert \lvert V_{kl}\rvert}{\lvert V_{ik}\rvert \lvert V_{jl}\rvert}$$
 
 gain-independent.
 
@@ -239,8 +239,6 @@ $$\chi(\lambda)=\chi_0+\mathrm{RM}\lambda^2$$
 - [[Interferometry course intro]]
 - [[Interferometry exam rules]]
 
-
-
 ## Linked References
 
 - [[Figure bank - interferometry]]
@@ -249,5 +247,4 @@ $$\chi(\lambda)=\chi_0+\mathrm{RM}\lambda^2$$
 - [[Radiometer equation and SEFD]]
 - [[Specific intensity and flux density]]
 - [[Astronomical_Interferometry_MOC]]
-
 

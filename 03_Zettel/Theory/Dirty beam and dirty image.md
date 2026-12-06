@@ -111,13 +111,13 @@ this is what GRAVITY does for the Galactic Center S-stars: each frame gives only
 
 ## scientific figures
 
-![07_Images/Interferometry/uv_coverage_dirty_beam_demo.png](../../assets/images/uv_coverage_dirty_beam_demo.png)
+![uv_coverage_dirty_beam_demo.png](../../assets/images/uv_coverage_dirty_beam_demo.png)
 
 reading cue: the dirty beam is not a mysterious artifact. it is the Fourier transform of the sampling mask. this is why the same source can look different under different array configurations.
 
-![07_Images/Interferometry/nrao_snapshot_dirty_beam.jpg](../../assets/images/nrao_snapshot_dirty_beam.jpg)
+![nrao_snapshot_dirty_beam.jpg](../../assets/images/nrao_snapshot_dirty_beam.jpg)
 
-![07_Images/Interferometry/nrao_snapshot_dirty_image.jpg](../../assets/images/nrao_snapshot_dirty_image.jpg)
+![nrao_snapshot_dirty_image.jpg](../../assets/images/nrao_snapshot_dirty_image.jpg)
 
 source: first figure is a local synthetic demo. NRAO figures are from S. T. Myers, NRAO Synthesis Imaging Summer School page on a 30 s VLA A-configuration snapshot.
 

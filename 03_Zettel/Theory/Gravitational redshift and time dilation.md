@@ -12,7 +12,6 @@ title: "Gravitational redshift and time dilation"
 *Cambridge Lecture Diagram: Gravitational redshift and clock synchronization in static gravitational fields.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -21,9 +20,7 @@ title: "Gravitational redshift and time dilation"
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[General_Relativity_MOC]]
-
 

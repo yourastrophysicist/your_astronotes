@@ -4,6 +4,8 @@ title: "Distance modulus"
 ---
 the distance modulus is a logarithmic measure of distance, expressed as a magnitude difference. answer to `obs2.pdf` part 1.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 69-72) (derivation of $M(\lambda)$ and $\mathrm{DM}_\lambda$, retaining $\lambda$ because interstellar absorption is wavelength-dependent) and slides 37, 39; [[2026_Magnitude_flux_problems]] (Questions 2 and 4).
+
 ## the derivation
 
 inverse-square law: $F \propto 1/d^2$. take two observers of the same source at distances $d_1$ and $d_2$:
@@ -37,7 +39,7 @@ a useful rule of thumb: each $\Delta\mu = 5$ corresponds to factor 10 in distanc
 
 ## with extinction
 
-dust dims by $A_\lambda$ magnitudes in band $\lambda$. observed magnitude is brighter by $A_\lambda$ than what the inverse-square law alone predicts:
+dust dims by $A_\lambda$ magnitudes in band $\lambda$. observed magnitude is fainter (larger magnitude) by $A_\lambda$ than what the inverse-square law alone predicts:
 $$m_{\rm obs} = m_0 + A_\lambda$$
 
 so the **dust-corrected** distance modulus is:
@@ -64,16 +66,8 @@ at high $z$, an additional **K-correction** is needed because the observed band 
 
 - forgetting the extinction term. it makes the star look farther than it is.
 - the formula wants parsecs. for Mpc the constant is $+25$ instead of $-5$.
-- an error of $0.1$ mag in the modulus is an error of 4.6% in distance, since $\delta d/d = 0.46\,\delta\mu$.
+- an error of $0.10$ mag in the modulus gives a first-order fractional distance error $\sigma_{D_L}/D_L = 0.2\ln(10)\,\sigma_m \approx 4.61\%$. transforming $m \pm 0.10$ mag exactly ($10^{\pm 0.02}$) gives an asymmetric interval: $+4.71\%$ and $-4.50\%$ ([[2026_Magnitude_flux_problems]] Question 4).
 - at cosmological distances the distance is $d_L$ and a K-correction is needed.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Distance modulus**. "The distance modulus is a way of expressing distances that is often used in astronomy. It describes distances on a logarithmic scale based on the astronomical magnitude system." ([Wikipedia](https://en.wikipedia.org/wiki/Distance_modulus))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -103,7 +97,13 @@ at high $z$, an additional **K-correction** is needed because the observed band 
 *Obs2 exam question: How distance modulus connects apparent brightness to physical distance.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Distance modulus**. "The distance modulus is a way of expressing distances that is often used in astronomy. It describes distances on a logarithmic scale based on the astronomical magnitude system." ([Wikipedia](https://en.wikipedia.org/wiki/Distance_modulus))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -120,5 +120,4 @@ at high $z$, an additional **K-correction** is needed because the observed band 
 - [[Supernova Hubble diagram]]
 - [[Useful constants and conversions]]
 - [[Observational_Astrophysics_MOC]]
-
 

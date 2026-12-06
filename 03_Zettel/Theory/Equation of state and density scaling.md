@@ -35,7 +35,7 @@ $\rho_r \propto a^{-4}$. volume dilution ($a^{-3}$) **times** redshift of indivi
 photons have $T \propto 1/a$, so $\rho_\gamma \propto T^4 \propto a^{-4}$. consistent.
 
 ### cosmological constant ($w = -1$)
-$\rho_\Lambda = $ const. doesn't dilute. as the universe expands, more space is created with the same energy density. the "vacuum energy" picture.
+$\rho_\Lambda =$ const. doesn't dilute. as the universe expands, more space is created with the same energy density. the "vacuum energy" picture.
 
 ### curvature ($w = -1/3$)
 formally, treating spatial curvature as a "fluid": $\rho_k \propto a^{-2}$. doesn't actually behave like a real fluid, but the scaling lets you absorb the curvature term into the Hubble equation as an effective fluid with $w = -1/3$.
@@ -71,14 +71,6 @@ real fluids can have $w$ depending on time. examples:
 
 modern dark-energy models try to constrain $w(z)$ observationally (e.g. via BAO, SN Ia, CMB). DESI 2024-2025 hints at $w \ne -1$, but inconclusive.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Equation of state (cosmology)**. "In cosmology, the equation of state of a perfect fluid is characterized by a dimensionless number w $w$ , equal to the ratio of its pressure p $p$ to its energy density ε $\varepsilon$ : w ≡ p ε . $w\equiv {\frac {p}{\varepsilon }}.$ It is closely related to the thermodynamic equation of state and ideal gas law." ([Wikipedia](https://en.wikipedia.org/wiki/Equation_of_state_%28cosmology%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Continuity equation]]
@@ -100,7 +92,13 @@ modern dark-energy models try to constrain $w(z)$ observationally (e.g. via BAO,
 *Question 19 Oral Exam Model Solution: Spatially flat universe ($k=0$) with single fluid $p = w\rho$, scale factor expansion law $a(t) \propto t^{\frac{2}{3(1+w)}}$, matter-dominated ($a \propto t^{2/3}$), radiation-dominated ($a \propto t^{1/2}$), and de Sitter ($a \propto e^{Ht}$) regimes.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Equation of state (cosmology)**. "In cosmology, the equation of state of a perfect fluid is characterized by a dimensionless number w $w$ , equal to the ratio of its pressure p $p$ to its energy density ε $\varepsilon$ : w ≡ p ε . $w\equiv {\frac {p}{\varepsilon }}.$ It is closely related to the thermodynamic equation of state and ideal gas law." ([Wikipedia](https://en.wikipedia.org/wiki/Equation_of_state_%28cosmology%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Continuity equation]]
@@ -113,5 +111,4 @@ modern dark-energy models try to constrain $w(z)$ observationally (e.g. via BAO,
 - [[Matter vs radiation density scaling]]
 - [[Stress-energy tensor]]
 - [[General_Relativity_MOC]]
-
 

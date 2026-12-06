@@ -141,21 +141,9 @@ This tension is resolved either through **baryonic feedback** (repeated bursts o
 
 When sketching rotation curve decomposition on the blackboard.
 
-```text
-  v_circ (km/s)
-       ^
-   250 |                   ================================ Total v_circ (Observed flat)
-       |                  . . . . - - - - - - - - - - - - - Dark Matter Halo
-   200 |                 .
-       |        * * * * .          Stellar Disk Peak at 2.2 R_d
-   150 |       *       * . \
-       |      *           .  \     - - - - Keplerian decline v ~ r^(-1/2)
-   100 |     *             .   \
-       |    *               .    \ _ _ _ _ _ _ _ _ _ _ _ _  Gas Disk
-    50 |   *
-       +===+===============+===============+===============+======> Radius r
-       0  1 R_d           2.2 R_d         4 R_d           6 R_d
-```
+![rotation_curve_decomposition_disk_halo.png](../../assets/images/rotation_curve_decomposition_disk_halo.png)
+
+*Rotation curve decomposition computed here: exponential stellar disk (Freeman 1970 formula, 5×10¹⁰ M☉, R_d = 3 kpc), gas disk (10¹⁰ M☉, R_d = 7 kpc) and an NFW halo (M₂₀₀ = 1.2×10¹² M☉, c = 10). The disk alone peaks at 2.2 R_d and then falls; the halo keeps the total flat.*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Radius in units of disk scale lengths $R_d$ spanning $0$ to $6 R_d$
@@ -252,7 +240,6 @@ When sketching rotation curve decomposition on the blackboard.
 ![gal_dm-22.png](../../assets/images/gal_dm-22.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -264,7 +251,6 @@ When sketching rotation curve decomposition on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
@@ -280,5 +266,4 @@ When sketching rotation curve decomposition on the blackboard.
 - [[Rotation curves]]
 - [[Schmidt-Kennicutt law]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

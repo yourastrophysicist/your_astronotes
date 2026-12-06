@@ -110,19 +110,11 @@ extending baselines beyond Earth's diameter:
 
 ## scientific figure
 
-![07_Images/Interferometry/eht_planet_scale_array_eso1907j.jpg](../../../assets/images/eht_planet_scale_array_eso1907j.jpg)
+![eht_planet_scale_array_eso1907j.jpg](../../../assets/images/eht_planet_scale_array_eso1907j.jpg)
 
 reading cue: VLBI is the extreme radio version of aperture synthesis: the baselines are continental or planetary, and timing is preserved by atomic clocks rather than by physical cables.
 
 source: ESO image eso1907j, EHT planet-scale array illustration.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Very-long-baseline interferometry**. "Very-long-baseline interferometry (VLBI) is a type of astronomical interferometry used in radio astronomy. In VLBI a signal from an astronomical radio source, such as a quasar, is collected at multiple radio telescopes on Earth or in space. The distance between the radio telescopes is then calculated using the time difference between the arrivals of the radio signal at different telescopes." ([Wikipedia](https://en.wikipedia.org/wiki/Very-long-baseline_interferometry))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -133,7 +125,13 @@ source: ESO image eso1907j, EHT planet-scale array illustration.
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Very-long-baseline interferometry**. "Very-long-baseline interferometry (VLBI) is a type of astronomical interferometry used in radio astronomy. In VLBI a signal from an astronomical radio source, such as a quasar, is collected at multiple radio telescopes on Earth or in space. The distance between the radio telescopes is then calculated using the time difference between the arrivals of the radio signal at different telescopes." ([Wikipedia](https://en.wikipedia.org/wiki/Very-long-baseline_interferometry))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Connected element interferometer]]
@@ -148,5 +146,4 @@ source: ESO image eso1907j, EHT planet-scale array illustration.
 - [[Two-element correlator]]
 - [[ngVLA Next Generation VLA]]
 - [[Astronomical_Interferometry_MOC]]
-
 

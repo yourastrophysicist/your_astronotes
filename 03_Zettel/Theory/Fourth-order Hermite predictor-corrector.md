@@ -95,14 +95,6 @@ leapfrog wins for energy conservation over $10^9$ orbits at fixed timestep. Herm
 - **the jerk computation must be available** - fine for gravity, harder for other forces
 - **doesn't help for stiff problems**: the error advantage is wasted
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Predictor–corrector method**. "In numerical analysis, predictor–corrector methods belong to a class of algorithms designed to integrate ordinary differential equations – to find an unknown function that satisfies a given differential equation." ([Wikipedia](https://en.wikipedia.org/wiki/Predictor%E2%80%93corrector_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Leapfrog integrator]]
@@ -119,12 +111,17 @@ leapfrog wins for energy conservation over $10^9$ orbits at fixed timestep. Herm
 ![mnm_solution_p3_hermite.png](../../assets/images/mnm_solution_p3_hermite.png)
 *Exam Model Solution: Fourth-order Hermite scheme using explicit acceleration $\vec{a}_i$ and jerk $\dot{\vec{a}}_i$ to construct Hermite interpolation polynomials for high-precision collisional N-body dynamics.*
 
-
-![mapelli_fig08_p88.png](../../assets/images/mapelli_fig08_p49.png)
+![mapelli_fig08_p49.png](../../assets/images/mapelli_fig08_p49.png)
 *Aarseth Hermite integration algorithm flow: predictor step, acceleration and jerk evaluation, and corrector step.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Predictor–corrector method**. "In numerical analysis, predictor–corrector methods belong to a class of algorithms designed to integrate ordinary differential equations – to find an unknown function that satisfies a given differential equation." ([Wikipedia](https://en.wikipedia.org/wiki/Predictor%E2%80%93corrector_method))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Adaptive step size control]]
@@ -134,5 +131,4 @@ leapfrog wins for energy conservation over $10^9$ orbits at fixed timestep. Herm
 - [[Leapfrog integrator]]
 - [[N-body with Euler vs midpoint vs leapfrog]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

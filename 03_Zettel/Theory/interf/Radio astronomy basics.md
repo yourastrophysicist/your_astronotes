@@ -147,11 +147,20 @@ for the detailed pieces, see [[Specific intensity and flux density]], [[Antenna 
 
 ## scientific figure
 
-![07_Images/Interferometry/specific_intensity_flux_beam.svg](../../../assets/images/specific_intensity_flux_beam.svg)
+![specific_intensity_flux_beam.svg](../../../assets/images/specific_intensity_flux_beam.svg)
 
 reading cue: radio astronomy begins with brightness and flux density, but the instrument always sees a beam-weighted sky. this figure is the mental bridge between $I_\nu$, Jy, antenna temperature, and interferometric imaging.
 
 source: local study diagram generated from the standard brightness-to-flux relation.
+
+## see also
+
+- [[Radio interferometer architecture]]
+- [[Two-element correlator]]
+- [[Major radio interferometers]]
+- [[Heterodyne vs direct detection]]
+- [[Astronomical_Interferometry_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -163,17 +172,6 @@ source: local study diagram generated from the standard brightness-to-flux relat
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Radio interferometer architecture]]
-- [[Two-element correlator]]
-- [[Major radio interferometers]]
-- [[Heterodyne vs direct detection]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[Antenna effective area and gain]]
@@ -184,5 +182,4 @@ source: local study diagram generated from the standard brightness-to-flux relat
 - [[The Square Kilometre Array SKA]]
 - [[Heterodyne vs direct detection]]
 - [[Astronomical_Interferometry_MOC]]
-
 

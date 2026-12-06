@@ -62,7 +62,7 @@ digitization turns the IF voltage into a digital stream, quantization controls p
 
 ## scientific figure
 
-![07_Images/Interferometry/digitization_quantization_sampling.svg](../../assets/images/digitization_quantization_sampling.svg)
+![digitization_quantization_sampling.svg](../../assets/images/digitization_quantization_sampling.svg)
 
 reading cue: after downconversion, the interferometer turns voltages into timed digital samples. the correlator can only compare antennas correctly if sampling, quantization, and timing are controlled.
 

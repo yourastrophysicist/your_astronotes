@@ -12,12 +12,12 @@ Photodissociation regions (PDRs, also termed photon-dominated regions) are the p
 
 ### Spectral Energy Regime of PDR Radiation
 A PDR is defined by the selective exclusion of Lyman continuum ionizing photons ($h\nu \ge 13.6$ eV). Ionizing radiation from massive OB stars is absorbed within the Strömgren sphere at the ionization front. However, non-ionizing FUV photons in the energy range
-$$6 \text{ eV} < h\nu < 13.6 \text{ eV} \quad (912 \text{ \AA} < \lambda < 2066 \text{ \AA})$$
+$$6 \text{ eV} < h\nu < 13.6 \text{ eV} \quad (912 \text{ Å} < \lambda < 2066 \text{ Å})$$
 escape the H II region and penetrate deeply into the surrounding neutral gas, because the photoionization cross section of neutral hydrogen drops to zero for $h\nu < 13.6$ eV. 
 
 ### Radiation Field Normalization (The Habing Unit)
 The intensity of the incident FUV radiation field is conventionally parameterized by the dimensionless Habing parameter $G_0$ (Habing 1968), defined relative to the local interstellar radiation field (ISRF) in the solar neighborhood
-$$G_0 \equiv \frac{u_{\rm FUV}}{u_{\rm Habing}} = \frac{1}{5.29 \times 10^{-14} \text{ erg cm}^{-3}} \int_{912 \text{ \AA}}^{2400 \text{ \AA}} u_\lambda d\lambda$$
+$$G_0 \equiv \frac{u_{\rm FUV}}{u_{\rm Habing}} = \frac{1}{5.29 \times 10^{-14} \text{ erg cm}^{-3}} \int_{912 \text{ Å}}^{2400 \text{ Å}} u_\lambda d\lambda$$
 In terms of one-sided directional FUV energy flux
 $$F_{\rm Habing} = 1.6 \times 10^{-3} \text{ erg cm}^{-2} \text{ s}^{-1} \approx 1.6 \times 10^{-6} \text{ W m}^{-2}$$
 Alternatively, the Draine field $\chi$ (Draine 1978) is related via $\chi \approx 1.71 G_0$.
@@ -34,7 +34,7 @@ The physical structure is governed by the ratio $G_0 / n_H$, which determines th
 ### The Solomon Two-Step Photodissociation of $H_2$
 Unlike many diatomic molecules, molecular hydrogen cannot undergo direct single-photon photodissociation from its ground electronic state ($X^1\Sigma_g^+$) because the dipole transition from the bound ground state directly into the unbound continuum is quantum mechanically forbidden.
 Instead, photodissociation proceeds through the two-step Solomon process (Stecher & Williams 1967)
-1. Step 1 (Resonant Electronic Excitation) - An FUV photon in the Lyman band ($B^1\Sigma_u^+ \leftarrow X^1\Sigma_g^+$ at $912 - 1108$ \AA) or Werner band ($C^1\Pi_u \leftarrow X^1\Sigma_g^+$ at $912 - 1008$ \AA) is resonantly absorbed by an $H_2$ molecule in a discrete vibrational level of the ground electronic state
+1. Step 1 (Resonant Electronic Excitation) - An FUV photon in the Lyman band ($B^1\Sigma_u^+ \leftarrow X^1\Sigma_g^+$ at $912 - 1108$ Å) or Werner band ($C^1\Pi_u \leftarrow X^1\Sigma_g^+$ at $912 - 1008$ Å) is resonantly absorbed by an $H_2$ molecule in a discrete vibrational level of the ground electronic state
 $$H_2(X^1\Sigma_g^+, v''=0) + h\nu_{\rm LW} \to H_2^*(B^1\Sigma_u^+ \text{ or } C^1\Pi_u, v')$$
 2. Step 2 (Spontaneous Radiative Decay) - The excited electronic state has a brief lifetime ($\tau \sim 10^{-9}$ s) and decays spontaneously back to the ground electronic state ($X^1\Sigma_g^+$) via dipole emission. The branching ratio is governed by the Franck-Condon factors
    - Bound decay ($\sim 85-90\%$ probability) - Decays to a bound vibration-rotation level of the ground state, emitting ultraviolet and near-infrared fluorescent lines (such as the $H_2$ 1-0 S(1) transition at $2.1218\ \mu\text{m}$). The molecule survives intact.
@@ -72,22 +72,18 @@ The transition from atomic hydrogen to molecular hydrogen occurs abruptly in a t
 
 Because different atomic and molecular species possess distinct ionization potentials, dissociation energies, and self-shielding properties, a PDR naturally organizes into a chemically stratified, layered structure as visual extinction $A_V$ increases into the cloud.
 
-```
-+========================================================================================+
-| Layer Zone   | Visual Depth (Av) | Hydrogen State | Carbon State   | Dominant Coolant  |
-+========================================================================================+
-| 1. Surface   | Av < 0.1 mag      | H+ (Ionized)   | C+ (Ionized)   | [O III], [N II]   |
-| 2. Outer PDR | 0.1 < Av < 1.5    | H0 (Atomic)    | C+ (Ionized)   | [C II] 158 um     |
-| 3. Intermed. | 1.5 < Av < 3.5    | H2 (Molecular) | C+ / C0        | [C II], [O I]     |
-| 4. Deep PDR  | 3.5 < Av < 6.0    | H2 (Molecular) | C0 / CO        | [O I] 63 um       |
-| 5. Core      | Av > 6.0 mag      | H2 (Molecular) | CO (Molecular) | CO (J=1-0, 2-1)   |
-+========================================================================================+
-```
+| Layer | Visual depth $A_V$ | Hydrogen | Carbon | Dominant coolant |
+| :--- | :--- | :--- | :--- | :--- |
+| 1. Surface | below 0.1 mag | H⁺ (ionised) | C⁺ | [O III], [N II] |
+| 2. Outer PDR | 0.1 to 1.5 | H⁰ (atomic) | C⁺ | [C II] 158 μm |
+| 3. Intermediate | 1.5 to 3.5 | H₂ | C⁺ and C⁰ | [C II], [O I] |
+| 4. Deep PDR | 3.5 to 6.0 | H₂ | C⁰ and CO | [O I] 63 μm |
+| 5. Core | above 6.0 mag | H₂ | CO | CO (J = 1–0, 2–1) |
 
 ### Carbon Photoionization and the $C^+ \to C^0 \to CO$ Transition
 1. Carbon First Ionization - Carbon has an ionization potential of $I_C = 11.26 \text{ eV} < 13.6 \text{ eV}$. Photons with energies between $11.26$ eV and $13.6$ eV penetrate past the Strömgren ionization front without being absorbed by atomic hydrogen. Consequently, carbon remains completely singly ionized as $C^+$ throughout the outer layers of the PDR.
 2. CO Photodissociation - The carbon monoxide molecule is photodissociated by FUV photons with energies between $11.09$ eV and $13.6$ eV. Unlike $H_2$, the cosmic abundance of carbon is much lower ($C/H \approx 1.4 \times 10^{-4}$), so $CO$ self-shielding is weaker. $CO$ requires significant dust extinction ($A_V \ge 2-4$ mag) before dust grains attenuate the dissociating photons.
-3. The CO-Dark Molecular Gas Reservoir - Because $H_2$ self-shields at $A_V \approx 0.1 - 1.0$ mag while $CO$ cannot survive until $A_V \approx 2 - 4$ mag, there exists a large intermediate layer of the cloud where hydrogen is fully molecular ($H_2$) but carbon remains $C^+$ or neutral $C^0$. In this regime, no $CO$ rotational emission is produced! This component is designated CO-dark molecular gas and accounts for $30\\%$ to $60\\%$ of the total molecular gas mass in low-metallicity galaxies. It is detected directly via $[C\text{ II}]\ 158\ \mu\text{m}$ emission.
+3. The CO-Dark Molecular Gas Reservoir - Because $H_2$ self-shields at $A_V \approx 0.1 - 1.0$ mag while $CO$ cannot survive until $A_V \approx 2 - 4$ mag, there exists a vast intermediate layer of the cloud where hydrogen is fully molecular ($H_2$) but carbon remains $C^+$ or neutral $C^0$. In this regime, no $CO$ rotational emission is produced! This component is designated CO-dark molecular gas and accounts for $30\\%$ to $60\\%$ of the total molecular gas mass in low-metallicity galaxies. It is detected directly via $[C\text{ II}]\ 158\ \mu\text{m}$ emission.
 
 ---
 
@@ -101,7 +97,7 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
    The dominant heating source in PDRs. When an FUV photon ($h\nu > W$, where $W \approx 4 - 6$ eV is the work function) is absorbed by a dust grain or PAH molecule, an energetic photoelectron is ejected. The electron thermalizes with the gas via inelastic Coulomb collisions.
    The volumetric photoelectric heating rate is
    $$\Gamma_{\rm PE} \approx 1.0 \times 10^{-24} \epsilon_{\rm PE} n_H G_0 e^{-1.8 A_V} \quad [\text{erg cm}^{-3} \text{ s}^{-1}]$$
-   The photoelectric efficiency $\epsilon_{\rm PE}$ depends on the grain charging parameter $\gamma = G_0 T^{1/2} / n_e$. For neutral grains, $\epsilon_{\rm PE} \sim 1 - 3\\%$. For positively charged grains (high $\gamma$), the work function increases and efficiency drops to $\sim 0.1\\%$.
+   The photoelectric efficiency $\epsilon_{\rm PE}$ depends on the grain charging parameter $\gamma = G_0 T^{1/2} / n_e$. For neutral grains, $\epsilon_{\rm PE} \sim 1 - 3\\%$; for positively charged grains (high $\gamma$), the work function increases and efficiency drops to $\sim 0.1\\%$.
 2. $H_2$ Photodissociation Heating - Each dissociative transition through the Solomon process releases $\sim 0.4$ eV of kinetic energy directly to the two ejected hydrogen atoms.
 3. $H_2$ Collisional De-excitation (FUV Pumping) - After bound UV absorption, cascade through vibrational levels can be collisionally de-excited in dense gas ($n_H > 10^4 \text{ cm}^{-3}$), converting vibrational energy into thermal motion.
 4. Cosmic Ray Heating - Dominates in the deep, dark core ($A_V > 10$), where cosmic ray protons ionize $H_2$ ($\Gamma_{\rm CR} \approx 2 \times 10^{-27} n_H \text{ erg cm}^{-3} \text{ s}^{-1}$).
@@ -116,7 +112,7 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
    The spontaneous Einstein transition probability is $A_{21} = 2.36 \times 10^{-6} \text{ s}^{-1}$.
    The critical density for collisions with atomic hydrogen at $T = 100$ K is
    $$n_{\rm crit}(C^+) \approx 3.0 \times 10^3 \text{ cm}^{-3}$$
- Because $\Delta E / k_B$ is readily excited at $T \sim 50 - 300$ K, and carbon is an abundant element in its dominant ionization state, $[C\text{ II}]\ 158\ \mu\text{m}$ is the single most useful cooling line of the neutral interstellar medium.
+   Because $\Delta E / k_B$ is readily excited at $T \sim 50 - 300$ K, and carbon is an abundant element in its dominant ionization state, $[C\text{ II}]\ 158\ \mu\text{m}$ is the single most powerful cooling line of the neutral interstellar medium.
 2. $[O\text{ I}]\ 63\ \mu\text{m}$ Line Cooling
    Neutral oxygen ($O^0$) has an ionization potential of $13.62 \text{ eV} > 13.6 \text{ eV}$, so it remains neutral throughout the PDR. Its $2p^4\ ^3P$ ground state is split into three levels ($^3P_2, ^3P_1, ^3P_0$).
    The $^3P_1 \to\ ^3P_2$ transition at $\lambda = 63.18\ \mu\text{m}$ has an excitation energy of
@@ -129,42 +125,13 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-```
-             PDR ONION-SKIN CHEMICAL STRATIFICATION (BLACKBOARD SKETCH)
-   Incident FUV
-    Radiation      IONIZATION          H -> H2            C+ -> C -> CO
-   (6-13.6 eV)       FRONT           TRANSITION            TRANSITION
-      ===>             |                 |                     |
-      ===>             |                 |                     |
-                       v                 v                     v
-   +===============+=======+=================+=====================+==============+
-   | H II REGION   |  H I  | CO-DARK GAS     |   TRANSITION ZONE   | MOLECULAR    |
-   | Fully Ionized |  Zone | (H2 + C+)       |   (H2 + C0 + CO)    | CLOUD CORE   |
-   | H+, He+, C++  |  H0   | H2 molecular    |   CO forming        | H2, CO, Dust |
-   | T ~ 10,000 K  |  C+   | C+ persists     |   Dust extinction   | T ~ 10-20 K  |
-   +===============+=======+=================+=====================+==============+
-   Av = 0         0.01    0.1               1.0                   4.0            10.0
-   
-   Dominant        [O III] [C II] 158 um     [C II] 158 um         CO J=1->0
-   Cooling - [N II]  [O I]  63 um      [O I]  63 um          CO J=2->1
+![paper_wolfire2010_fig1.png](../../assets/images/paper_wolfire2010_fig1.png)
 
-             GAS TEMPERATURE AND RELATIVE ABUNDANCES VS DEPTH Av
-   Relative Abundance / log10(T)
-     +1.0 +--[T_gas ~ 10^3 K]
-          |   \\
-     +0.5 +    \\   n(H0)/n_H
-          |     \\  ........           n(H2)/n_H
-      0.0 +======\\ - ========\\======================== (Molecular Fraction ~ 1)
-          |       \\ - \\
-     -0.5 +        \\ - \\         n(CO)/n_C
-          |         \\ - \\       ............
-     -1.0 +          \\ - [T ~ 100 K]    /
-          |           \\ - /
-     -1.5 +            \\ - /
-          +===+=========+==\\========+===========+===========+
-             0.1          1.0                  5.0         10.0
-                                Visual Extinction Av (mag)
-```
+*Layered structure of an FUV-illuminated cloud: H I outside, then H₂ with C⁺ (the CO-dark gas), then C, and CO in the core inside R_CO. Wolfire, Hollenbach & McKee (2010), Fig. 1, [arXiv:1004.5401](https://arxiv.org/abs/1004.5401).*
+
+![paper_wolfire2010_fig4.png](../../assets/images/paper_wolfire2010_fig4.png)
+
+*Computed PDR model for a 10⁶ M☉ cloud with G₀′ = 10: gas temperature (top) and abundances of C⁺, C⁰, OH and CO (bottom) against A_V. C⁺ converts to CO near A_V ≈ 1, and the H₂ layer starts further out. Wolfire et al. (2010), Fig. 4.*
 
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the horizontal axis representing cloud depth in units of visual extinction $A_V$ from $0$ to $10$ magnitudes. Draw the incoming FUV radiation arrow ($6 - 13.6$ eV) on the left.
@@ -214,6 +181,16 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
 ![gal_ism-26.png](../../assets/images/gal_ism-26.png)
 *Figure 3 - Heating and cooling rates as a function of depth into the cloud.*
 
+<!-- spec-figures -->
+## Figures
+
+![wiki_STScI_01F686BHJ60D8GR8VVRMA21V8J.png](../../assets/images/wiki_STScI_01F686BHJ60D8GR8VVRMA21V8J.png)
+*lead figure of the Wikipedia article [Photodissociation region](https://en.wikipedia.org/wiki/Photodissociation_region). [STScI-01F686BHJ60D8GR8VVRMA21V8J.png](https://commons.wikimedia.org/wiki/File:STScI-01F686BHJ60D8GR8VVRMA21V8J.png), Jason Champion (CNRS), Pam Jeffries (STScI), PDRs4ALL ERS Team, CC0, via Wikimedia Commons.*
+<!-- /spec-figures -->
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
 
 <!-- sources:wiki-arxiv -->
@@ -226,7 +203,6 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Cooling curve]]
@@ -235,5 +211,4 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
 - [[Molecular clouds]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

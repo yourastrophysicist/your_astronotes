@@ -67,17 +67,6 @@ the edges to remember:
 - the infrared and sub-mm windows open and close with the amount of water vapour, so they change from night to night.
 - X-rays and gamma rays never reach the ground. they are stopped high in the atmosphere, which is why Cherenkov telescopes observe the shower and not the photon.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Atmospheric window|500](https://commons.wikimedia.org/wiki/Special:FilePath/Atmospheric_Transmission.svg?width=600)
-*Lead figure of the Wikipedia article Atmospheric window* ([Commons file page](https://commons.wikimedia.org/wiki/File:Atmospheric_Transmission.svg), Д.Ильин: vectorization (File:Atmospheric Transmission-ru.svg); Cepheiden translation back to english, CC0, as used on the Wikipedia article [Atmospheric window](https://en.wikipedia.org/wiki/Atmospheric_window))
-
-- **Atmospheric window**. "An atmospheric window is a region of the electromagnetic spectrum that can pass through the atmosphere of Earth. The optical, infrared and radio windows comprise the three main atmospheric windows. The windows provide direct channels for Earth's surface to receive electromagnetic energy from the Sun, and for thermal radiation from the surface to leave to space." ([Wikipedia](https://en.wikipedia.org/wiki/Atmospheric_window))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Earth atmosphere for observations]]
@@ -128,7 +117,16 @@ the edges to remember:
 *Telluric standard star observation strategy.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Atmospheric window|500](https://commons.wikimedia.org/wiki/Special:FilePath/Atmospheric_Transmission.svg?width=600)
+*Lead figure of the Wikipedia article Atmospheric window* ([Commons file page](https://commons.wikimedia.org/wiki/File:Atmospheric_Transmission.svg), Д.Ильин: vectorization (File:Atmospheric Transmission-ru.svg); Cepheiden translation back to english, CC0, as used on the Wikipedia article [Atmospheric window](https://en.wikipedia.org/wiki/Atmospheric_window))
+
+- **Atmospheric window**. "An atmospheric window is a region of the electromagnetic spectrum that can pass through the atmosphere of Earth. The optical, infrared and radio windows comprise the three main atmospheric windows. The windows provide direct channels for Earth's surface to receive electromagnetic energy from the Sun, and for thermal radiation from the surface to leave to space." ([Wikipedia](https://en.wikipedia.org/wiki/Atmospheric_window))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric extinction]]
@@ -136,3 +134,4 @@ the edges to remember:
 - [[Sky brightness]]
 - [[Survey resources for Obs Astro]]
 - [[Observational_Astrophysics_MOC]]
+

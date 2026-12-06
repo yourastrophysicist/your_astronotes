@@ -2,66 +2,75 @@
 layout: "default"
 title: "CMB anisotropies"
 ---
-the CMB is almost uniform, but has tiny ($\Delta T/T \sim 10^{-5}$) anisotropies on the sky. they are **the seeds of all structure** in the universe + the cleanest probe of cosmological parameters.
+**CMB anisotropies** are the tiny ($\Delta T/T \sim 10^{-5}$) directional temperature fluctuations around the $2.7255$ K mean, encoding the primordial density perturbations at the surface of last scattering ($z_* \approx 1090$).
 
-## the discovery
+## definition
 
-after Penzias + Wilson 1965 detected the CMB itself, the search was for anisotropies. detection required precision $\sim 10^{-5}$, decades of effort.
+Wikipedia ([Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background)): CMB anisotropies are small variations in temperature across the sky divided into primary anisotropies (imprinted at the surface of last scattering) and secondary anisotropies (acquired as photons travel through intervening matter).
 
-- **1992**: COBE-DMR detects $\Delta T/T \sim 10^{-5}$ at $\sim 7°$ resolution. Smoot et al. Nobel 2006.
-- **2001-2010**: WMAP, full-sky to $0.3°$ resolution. characterises acoustic peak structure.
-- **2013-2018**: Planck, full-sky to $5'$ resolution, $0.5\%$ precision on $\Lambda$CDM parameters. **the standard reference**.
+the professor (course notes, Section 6; Chapter 6-a slides, slides 4-6, 25, 37-46; Chapter 6-b slides, slides 7-25): after subtracting the kinematic dipole ($\Delta T/T \sim 10^{-3}$, Solar System motion $v \approx 369$ km/s), temperature fluctuations separate cleanly by angular scale ($\theta \approx 180^\circ/\ell$).
 
-## the dipole
+## physical mechanisms by angular scale
 
-largest anisotropy: $\Delta T/T \approx 10^{-3}$. **kinematic**, due to Earth's peculiar motion ($\sim 369$ km/s) relative to the CMB rest frame. removed in standard analysis.
-
-## the higher multipoles
-
-after dipole removal, $\Delta T/T \sim 10^{-5}$ on all scales. encoded in the **power spectrum** $C_\ell$ (variance of multipole moments). features:
-- **first peak** at $\ell \approx 220$ ($\sim 1°$): the **acoustic peak** from compression of the photon-baryon fluid at recombination.
-- **higher peaks** at $\ell \approx 540, 800, ...$: harmonics of the acoustic oscillation.
-- **damping tail** at $\ell \gtrsim 1000$: Silk damping by photon diffusion.
-
-each feature constrains specific physics. see [[CMB power spectrum]].
-
-## physical origin - the seeds
-
-the anisotropies are imprints of **density perturbations at recombination**, magnified into temperature variations via:
-- **adiabatic perturbations**: density variations imprint temperature variations $\Delta T/T = (1/3)\Delta\rho/\rho$ at recombination.
-- **Sachs-Wolfe effect**: photons climbing out of gravitational wells lose energy, producing redshift on large scales.
-- **Doppler effect**: bulk motions of photon-baryon fluid impart velocities to photons.
-
-## what each scale teaches
-
-| angular scale | $\ell$ | physics |
+| angular scale | multipole $\ell$ | dominant physics |
 |---|---|---|
-| $> 1°$ | $\ell < 200$ | Sachs-Wolfe, primordial perturbations + late-time integrated SW |
-| $\sim 1°$ | $\ell \approx 200$ | first acoustic peak, sound horizon at recombination |
-| $0.3°$ to $1°$ | $\ell \approx 200$ to $1000$ | higher acoustic peaks, $\Omega_b h^2$, $\Omega_m h^2$ |
-| $< 0.3°$ | $\ell > 1000$ | Silk damping, baryon density |
-| $< 5'$ | $\ell > 2000$ | secondary anisotropies (SZ, lensing) |
+| $180^\circ$ | $\ell = 1$ | kinematic dipole from our motion relative to the CMB rest frame |
+| $> 2^\circ$ | $2 \le \ell \lesssim 30$ | **Sachs-Wolfe (SW) effect**: $\Delta T/T = \frac{1}{3}\Phi/c^2$ (gravitational redshift minus intrinsic adiabatic shift on super-horizon scales), plus late-time **integrated Sachs-Wolfe (ISW)** from decaying potentials in the $\Lambda$ era |
+| $0.2^\circ - 2^\circ$ | $100 \lesssim \ell \lesssim 1000$ | **acoustic oscillations** (adiabatic compression/rarefaction of the photon-baryon fluid plus out-of-phase **Doppler** velocity term, Chapter 6-b slides 8-15) |
+| $< 6'$ | $\ell \gtrsim 1500-2000$ | **Silk damping** (photon diffusion during finite recombination) and **last-scattering thickness cancellation** ($\Delta z \approx 120$) |
+| $< 5'$ | $\ell > 2000$ | **secondary anisotropies**: thermal and kinetic Sunyaev-Zel'dovich (SZ) effect, gravitational lensing, CIB, radio sources |
 
-## the maps
+## thickness of the last-scattering surface (Chapter 6-a, slides 38-40)
 
-Planck's full-sky temperature map at $5'$ resolution shows:
-- Galactic foreground emission (subtracted in cosmology analysis).
-- the **CMB cold spot** at $(\ell, b) \approx (208°, -56°)$, a $\sim 5\sigma$ anomaly of unknown origin.
-- the **Axis of Evil**: alignment of low-$\ell$ multipoles, possibly a statistical fluke.
-- otherwise: consistent with statistically isotropic Gaussian random field.
+recombination is not instantaneous; the visibility function has width $\Delta z \approx 120$ around $z_* \approx 1090$. That corresponds to a comoving thickness $\Delta r \approx 10\,(\Omega_m h^2)^{-1/2}\,\text{Mpc} \approx 23$ Mpc (proper thickness $\Delta x \approx 23$ kpc), enclosing a rich-cluster mass $M \approx 8\times 10^{14}\,M_\odot$ and subtending $\vartheta = \Delta x / d_A \approx 6'$ ($\ell \approx 2000$). Perturbations smaller than $6'$ are washed out by averaging along the line of sight and by **Silk diffusion damping** (random walk of photons with mean free path $\lambda_{\rm mfp} = (n_e \sigma_T)^{-1}$, Chapter 6-b slides 21-24).
 
-## the polarisation
+![obscos_deck_ch6a_s38.png](../../assets/images/obscos_deck_ch6a_s38.png)
+*Thickness of the last-scattering surface ($\Delta z = 120$, comoving $\Delta r = 23$ Mpc, enclosed mass $\approx 8\times 10^{14}\,M_\odot$, angular scale $\vartheta \simeq 6'$ or $\ell \approx 2000$) (Chapter 6-a slides, slide 38).*
 
-the CMB is also polarised at the $\sim 10\%$ level of temperature anisotropies. decomposes into:
-- **E-modes**: from scalar perturbations + reionisation.
-- **B-modes**: from tensor perturbations (primordial GW) + lensing.
+## secondary anisotropies
 
-see [[Polarization E and B modes]].
+- **late-time ISW effect:** as $\Lambda$ accelerates expansion at $z \lesssim 1$, gravitational potentials decay; photons falling into a potential well gain more energy than they lose climbing out, boosting low-$\ell$ power.
+- **Sunyaev-Zel'dovich (SZ) effect:** inverse-Compton upscattering of CMB photons off hot electrons ($T_e \sim 10^7-10^8$ K) in galaxy clusters produces a redshift-independent decrement below $217$ GHz and increment above $217$ GHz (thermal SZ), plus a Doppler shift from cluster motion (kinetic SZ).
+- **reionisation optical depth $\tau$:** Thomson scattering off free electrons at $z \lesssim 10$ damps small-scale primary anisotropies by $e^{-2\tau}$ ($\tau = 0.054 \pm 0.007$, Planck 2018) while creating a large-angle E-mode bump.
+- **gravitational lensing:** intervening large-scale structure deflects CMB rays by $\sim 2'-3'$, smoothing acoustic peaks and generating lensing B-modes.
+
+## what the professor stresses
+
+- primary vs secondary anisotropies (Chapter 6-a, slide 25).
+- the physical derivation of the $6'$ ($\ell \approx 2000$) cutoff from the finite thickness $\Delta z \approx 120$ of last scattering (slides 38-40) and Silk damping from photon diffusion (Chapter 6-b, slides 21-24).
+- the Sachs-Wolfe factor $\Delta T/T = \frac{1}{3}\Phi/c^2$ on super-horizon scales ($2 < \ell < 30$, slides 41-44).
+- why the Doppler velocity term is $\pi/2$ out of phase with density compressions and fills in the acoustic troughs without erasing the peaks (Chapter 6-b, slides 11-15).
+
+## likely oral questions
+
+- *why are there no primary anisotropies at $\ell > 2000$?* two effects: statistical cancellation across the finite thickness of the last-scattering surface ($\Delta z \approx 120$, $\vartheta \approx 6'$), and Silk damping as photons diffuse out of small perturbations before decoupling completes.
+- *why is the Sachs-Wolfe effect $\Delta T/T = +\frac{1}{3}\Phi/c^2$ and not $+\Phi/c^2$?* an overdensity has negative potential ($\Phi < 0$), which gravitationally redshifts outgoing photons ($\Delta T/T = +\Phi/c^2$), while the adiabatic compression inside the well starts hotter ($\Delta T/T = -\frac{2}{3}\Phi/c^2$); the sum is $+\frac{1}{3}\Phi/c^2$ (net cold spot for an overdensity!).
 
 ## where it goes wrong
 
-- the dipole is our motion, not cosmology. it is removed before any analysis.
-- the anisotropies are $10^{-5}$ in temperature, much smaller than the dipole at $10^{-3}$.
+- confusing the sign of the Sachs-Wolfe effect: on super-horizon scales, overdensities ($\Phi < 0$) appear *colder* because gravitational redshift ($\Phi/c^2$) outweighs intrinsic compression ($-\frac{2}{3}\Phi/c^2$).
+- forgetting that the dipole ($\Delta T/T \sim 10^{-3}$) is kinematic and must be subtracted before analysing primary anisotropies ($\sim 10^{-5}$).
+
+## sources
+
+- course notes, Section 6, pp. 6.13-6.110
+- Chapter 6-a slides (`O.C. Chapter 6 - a SHORT.pdf`), slides 4-46; Chapter 6-b slides (`_O.C. Chapter 6 - b SHORT.pdf`), slides 7-25
+- Wikipedia, [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background)
+- Sachs & Wolfe 1967, ApJ 147, 73; Silk 1968, ApJ 151, 459; Planck Collaboration 2018 VI, [arXiv:1807.06209](https://arxiv.org/abs/1807.06209)
+
+## changes 2026-11-29
+
+- enriched from Section 6 notes and Chapter 6-a/6-b slides, embedded slide 38 (`obscos_deck_ch6a_s38.png`), added last-scattering thickness derivation, Silk damping, secondary anisotropies, Wikipedia definition, what the professor stresses, and oral questions.
+
+## see also
+
+- [[CMB - discovery and blackbody spectrum]]
+- [[CMB power spectrum]]
+- [[Polarization E and B modes]]
+- [[Recombination]]
+- [[Decoupling]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -74,20 +83,6 @@ see [[Polarization E and B modes]].
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- CMB, discovery and blackbody spectrum
-- [[CMB power spectrum]]
-- [[Polarization E and B modes]]
-- [[Photon decoupling and CMB]]
-- [[Linear evolution of perturbations in expanding universe]]
-- [[Inflation overview]]
-- [[ΛCDM current parameters]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[CMB - discovery and blackbody spectrum]]
@@ -95,5 +90,3 @@ see [[Polarization E and B modes]].
 - [[Polarization E and B modes]]
 - [[Recombination]]
 - [[Observational_Cosmology_MOC]]
-
-

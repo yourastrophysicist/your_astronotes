@@ -102,15 +102,24 @@ it is a model for future high-resolution astronomy facilities.
 
 ## scientific figures
 
-![07_Images/Interferometry/eht_planet_scale_array_eso1907j.jpg](../../../assets/images/eht_planet_scale_array_eso1907j.jpg)
+![eht_planet_scale_array_eso1907j.jpg](../../../assets/images/eht_planet_scale_array_eso1907j.jpg)
 
 reading cue: the EHT is a planet-scale VLBI array. the telescope is not one dish; it is Earth-sized Fourier sampling at 1.3 mm.
 
-![07_Images/Interferometry/eht_m87_eso1907a.jpg](../../../assets/images/eht_m87_eso1907a.jpg)
+![eht_m87_eso1907a.jpg](../../../assets/images/eht_m87_eso1907a.jpg)
 
 reading cue: this is the famous M87* ring/shadow reconstruction. it is the science payoff of sparse global $(u,v)$ coverage plus careful calibration and imaging.
 
 source: ESO/EHT images eso1907j and eso1907a.
+
+## see also
+
+- [[Very Long Baseline Interferometry VLBI]]
+- [[AGN and supermassive black holes]]
+- [[Galactic Center Sgr A and S-stars]]
+- [[Major radio interferometers]]
+- [[Astronomical_Interferometry_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -123,17 +132,6 @@ source: ESO/EHT images eso1907j and eso1907a.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Very Long Baseline Interferometry VLBI]]
-- [[AGN and supermassive black holes]]
-- [[Galactic Center Sgr A and S-stars]]
-- [[Major radio interferometers]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[AGN and supermassive black holes]]
@@ -144,5 +142,4 @@ source: ESO/EHT images eso1907j and eso1907a.
 - [[Very Long Baseline Interferometry VLBI]]
 - [[Galactic Center Sgr A and S-stars]]
 - [[Astronomical_Interferometry_MOC]]
-
 

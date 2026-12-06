@@ -159,6 +159,15 @@ what each band traces in a spiral like M51:
 - comparing images at different resolutions and calling the differences physical.
 - the infrared luminosity of a galaxy is mostly reprocessed starlight, not a separate source of energy.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Galaxies in the local universe]]
+- [[Spectral energy distributions]]
+- [[Electromagnetic radiation basics]]
+- [[Interstellar medium components and gas cycle]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -169,22 +178,10 @@ what each band traces in a spiral like M51:
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Galaxies in the local universe]]
-- [[Spectral energy distributions]]
-- [[Electromagnetic radiation basics]]
-- [[Interstellar medium components and gas cycle]]
-
-
-
 ## Linked References
 
 - [[Electromagnetic radiation basics]]
 - [[Galaxies in the local universe]]
 - [[Spectral energy distributions]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

@@ -4,6 +4,10 @@ title: "Adaptive optics overview"
 ---
 **adaptive optics (AO)** is the technique of measuring the atmospheric wavefront distortion in real time and correcting it with a deformable mirror, *before* the science detector sees the image. it is what breaks the seeing limit ([[Atmospheric seeing]]) and recovers (most of) the diffraction limit at large telescopes.
 
+Source 2026: [[2026_Earth_atmosphere]] (Deck 2 slide 46) / notes sec. 6. Related problems: [[2026_Earth_atmosphere_problems]] (Problem 18).
+
+important caveat: AO corrects **wavefront phase distortions** only. it does not remove atmospheric absorption, clouds, telluric lines, or sky background.
+
 ## the components
 
 every AO system has three essential pieces:

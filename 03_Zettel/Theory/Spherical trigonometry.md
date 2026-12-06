@@ -106,37 +106,14 @@ every later operation in spherical astronomy reduces to one of these:
 
 so once I know the three master equations and the sine rule, everything else is just substituting the right angles.
 
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 1; 1.1 slides 7-11.
+
 ---
-
-## worked example
-
-a triangle with two sides $b = c = 60^\circ$ and a right angle between them, $A = 90^\circ$:
-
-$$\cos a = \cos b\cos c + \sin b\sin c\cos A = 0.25 + 0 = 0.25 \quad\Longrightarrow\quad a = 75.5^\circ$$
-
-on a plane the hypotenuse would be $60^\circ\sqrt{2} = 84.9^\circ$. the sphere closes the triangle sooner. for sides much smaller than one radian the cosine rule reduces to Pythagoras.
-
-## where it goes wrong
-
-- the sine rule alone leaves two possible angles. I always use the cosine rule together with it to fix the quadrant.
-- mixing hours and degrees. $1^{\rm h} = 15^\circ$, $1^{\rm m} = 15'$, $1^{\rm s} = 15''$.
-- using the planar formulas for triangles that span tens of degrees.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Spherical trigonometry|500](https://commons.wikimedia.org/wiki/Special:FilePath/Triangle_trirectangle.png?width=600)
-*Lead figure of the Wikipedia article Spherical trigonometry* ([Commons file page](https://commons.wikimedia.org/wiki/File:Triangle_trirectangle.png), Coyau, CC BY-SA 3.0, as used on the Wikipedia article [Spherical trigonometry](https://en.wikipedia.org/wiki/Spherical_trigonometry))
-
-- **Spherical trigonometry**. "Spherical trigonometry is the branch of spherical geometry and trigonometry that deals with the metrical relationships between the sides and angles of spherical triangles, traditionally expressed using trigonometric functions. On the sphere, geodesics are great circles. Spherical trigonometry is of great importance for calculations in astronomy, geodesy, and navigation." ([Wikipedia](https://en.wikipedia.org/wiki/Spherical_trigonometry))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Spherical_astronomy_complete]] - full narrative
+- [[Spherical_astronomy_complete]] — comprehensive narrative
 - [[Celestial sphere and great circles]]
 - [[Earth coordinates]]
 - [[Alt-azimuth ↔ equatorial transformations]]
@@ -164,7 +141,16 @@ on a plane the hypotenuse would be $60^\circ\sqrt{2} = 84.9^\circ$. the sphere c
 *Working rotation equations for transformation between spherical frames.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Spherical trigonometry|500](https://commons.wikimedia.org/wiki/Special:FilePath/Triangle_trirectangle.png?width=600)
+*Lead figure of the Wikipedia article Spherical trigonometry* ([Commons file page](https://commons.wikimedia.org/wiki/File:Triangle_trirectangle.png), Coyau, CC BY-SA 3.0, as used on the Wikipedia article [Spherical trigonometry](https://en.wikipedia.org/wiki/Spherical_trigonometry))
+
+- **Spherical trigonometry**. "Spherical trigonometry is the branch of spherical geometry and trigonometry that deals with the metrical relationships between the sides and angles of spherical triangles, traditionally expressed using trigonometric functions. On the sphere, geodesics are great circles. Spherical trigonometry is of great importance for calculations in astronomy, geodesy, and navigation." ([Wikipedia](https://en.wikipedia.org/wiki/Spherical_trigonometry))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alt-azimuth equatorial transformations]]
@@ -175,5 +161,4 @@ on a plane the hypotenuse would be $60^\circ\sqrt{2} = 84.9^\circ$. the sphere c
 - [[Precession nutation aberration parallax]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

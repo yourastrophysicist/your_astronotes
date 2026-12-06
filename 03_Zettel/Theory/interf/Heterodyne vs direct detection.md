@@ -103,22 +103,11 @@ see [[Downconversion of signals in radio interferometers]] for the full BookAI v
 
 ## scientific figure
 
-![07_Images/Interferometry/downconversion_mixer_if.svg](../../../assets/images/downconversion_mixer_if.svg)
+![downconversion_mixer_if.svg](../../../assets/images/downconversion_mixer_if.svg)
 
 reading cue: radio interferometry can preserve phase electronically because heterodyne detection moves the signal down to a manageable frequency. optical interferometry usually has to combine the light itself before detection.
 
 source: local study diagram generated from the heterodyne identity.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Heterodyne|500](https://commons.wikimedia.org/wiki/Special:FilePath/IdealMixer.svg?width=600)
-*vector graphic, frequency mixer circuit with english annotations* ([Commons file page](https://commons.wikimedia.org/wiki/File:IdealMixer.svg), Jarmokivekas, CC BY-SA 3.0, as used on the Wikipedia article [Heterodyne](https://en.wikipedia.org/wiki/Heterodyne))
-
-- **Heterodyne**. "A heterodyne is the result of mixing two signals in a nonlinear device to produce new frequency components, notably sum and difference frequencies of the original signals. This process, called heterodyning, is fundamental to signal processing and radio systems." ([Wikipedia](https://en.wikipedia.org/wiki/Heterodyne))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -130,7 +119,16 @@ source: local study diagram generated from the heterodyne identity.
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Heterodyne|500](https://commons.wikimedia.org/wiki/Special:FilePath/IdealMixer.svg?width=600)
+*vector graphic, frequency mixer circuit with english annotations* ([Commons file page](https://commons.wikimedia.org/wiki/File:IdealMixer.svg), Jarmokivekas, CC BY-SA 3.0, as used on the Wikipedia article [Heterodyne](https://en.wikipedia.org/wiki/Heterodyne))
+
+- **Heterodyne**. "A heterodyne is the result of mixing two signals in a nonlinear device to produce new frequency components, notably sum and difference frequencies of the original signals. This process, called heterodyning, is fundamental to signal processing and radio systems." ([Wikipedia](https://en.wikipedia.org/wiki/Heterodyne))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[DOnofrio Exam Retake - Radio vs Optical Physics and Michelson Synthesis]]
@@ -141,5 +139,4 @@ source: local study diagram generated from the heterodyne identity.
 - [[Radio telescope components]]
 - [[Two-element correlator]]
 - [[Astronomical_Interferometry_MOC]]
-
 

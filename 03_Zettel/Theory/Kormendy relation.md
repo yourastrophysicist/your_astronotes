@@ -105,26 +105,11 @@ The Kormendy relation serves as an observational test for galaxy assembly histor
 
 A critical discovery in galaxy photometry (Kormendy 1985, Kormendy et al. 2009) is that dwarf spheroidal galaxies (dSph) and dwarf ellipticals (dE) do **not** follow the Kormendy relation of giant ellipticals.
 
-```text
-       Mean Surface Brightness <mu>_e [mag/arcsec^2]
-         ^ (Faint)
-      26 |                                         * (cD Galaxies)
-         |                                       *
-      24 |      * Dwarf Spheroidals            *   GIANT ELLIPTICALS
-         |        (dE / dSph)                *     Slope a ~ 3.0
-      22 |          *                      *       <mu>_e ~ 3 log R_e + 19.5
-         |            *                  *
-      20 |              *              *
-         |                *          *
-      18 |                  *      * (Compact Ellipticals like M32)
-         |                    *  *
-      16 |                      *   <=== Ultra-Compact Dwarfs (UCDs)
-         |
-      14 |  * Globular Clusters (R_e ~ 3 pc = const)
-         +=========+=========+=========+=========+=========+======> log10(R_e / kpc)
-        -3        -2        -1         0         1         2
-      (1 pc)   (10 pc)   (100 pc)   (1 kpc)   (10 kpc)  (100 kpc)
-```
+![paper_misgeld2011_fig1.png](../../assets/images/paper_misgeld2011_fig1.png)
+
+*Effective radius against absolute V magnitude for all hot stellar systems: giant ellipticals and bulges, dwarf ellipticals and spheroidals, compact ellipticals (M32), ultra-compact dwarfs, nuclear clusters and globular clusters. Giants and dwarfs follow different sequences: the dichotomy. Misgeld & Hilker (2011), Fig. 1, [arXiv:1103.1628](https://arxiv.org/abs/1103.1628).*
+
+For the giant ellipticals alone, the Kormendy relation is $\langle\mu\rangle_e \approx 3\log R_e + 19.5$: bigger ellipticals have fainter mean surface brightness.
 
 ### The Two Distinct Branches
 1. **The Giant Elliptical Branch** - Extends from intermediate ellipticals ($M_V \approx -18, R_e \approx 1\,\mathrm{kpc}$) to giant cD galaxies ($M_V \approx -24, R_e \approx 50\,\mathrm{kpc}$). Here, radius grows as surface brightness dims ($d\langle\mu\rangle_e / d\log R_e > 0$).
@@ -199,7 +184,6 @@ This structural divergence proves that giant ellipticals and dwarf spheroidals a
 ![gal_srs-40.png](../../assets/images/gal_srs-40.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -208,10 +192,8 @@ This structural divergence proves that giant ellipticals and dwarf spheroidals a
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Faber-Jackson relation]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

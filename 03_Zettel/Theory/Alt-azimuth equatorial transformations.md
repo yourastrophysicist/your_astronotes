@@ -72,6 +72,15 @@ and $\cos A\cos a = \cos h\cos\delta\sin\phi - \sin\delta\cos\phi = +0.334 > 0$,
 - forgetting which azimuth convention the formulas assume.
 - applying refraction before the transformation. the geometry is done first, the atmosphere after.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Spherical_astronomy_complete]]
+- [[Spherical trigonometry]]
+- [[Equatorial system]]
+- [[Horizontal alt-azimuth system]]
+- Culmination and rise/set
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -82,12 +91,3 @@ and $\cos A\cos a = \cos h\cos\delta\sin\phi - \sin\delta\cos\phi = +0.334 > 0$,
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Spherical_astronomy_complete]]
-- [[Spherical trigonometry]]
-- [[Equatorial system]]
-- [[Horizontal alt-azimuth system]]
-- Culmination and rise/set

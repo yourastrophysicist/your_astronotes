@@ -8,22 +8,21 @@ a modern optical/IR interferometer is a complex chain of subsystems. each addres
 
 ## the chain (light path)
 
-```
-SOURCE →
-  TELESCOPE (collect light, optionally AO-corrected) →
-  BEAM LINE (transport over baseline) →
-  DELAY LINE (path-length equalization) →
-  BEAM COMBINER (produce interference) →
-  DETECTOR (record fringes) →
-  CORRELATOR (compute visibilities)
+```mermaid
+flowchart LR
+    A["source"] --> B["telescope: collects light, optional AO"]
+    B --> C["beam line: transport over the baseline"]
+    C --> D["delay line: equalise path lengths"]
+    D --> E["beam combiner: interference"]
+    E --> F["detector: records fringes"]
+    F --> G["correlator: computes visibilities"]
 ```
 
 each step has real engineering challenges. lose the alignment at any point and the fringe vanishes.
 
 ## telescopes
 
-![Core architecture of a modern optical interferometer: siderostats, optical delay lines, beam combiners, and metrology lasers.](../../assets/images/Components_of_a_modern_interferometer.jpg)
-
+![Components_of_a_modern_interferometer.jpg](../../assets/images/Components_of_a_modern_interferometer.jpg)
 
 primary collecting elements. for VLTI: 4 × 8m (UTs) + 4 × 1.8m (ATs). for CHARA: 6 × 1m. for ALMA: 50+ × 12m.
 

@@ -8,14 +8,14 @@ the typical signal chain of a radio interferometer, from sky to image. very diff
 
 ## the chain
 
-```
-SOURCE →
-  ANTENNA →
-  RECEIVER (LNA, mixer, IF amplifier) →
-  DIGITIZER (ADC) →
-  CORRELATOR (multiply pairs of streams, integrate) →
-  CALIBRATOR (apply gain/phase corrections) →
-  IMAGER (CLEAN, deconvolve)
+```mermaid
+flowchart LR
+    A["source"] --> B["antenna"]
+    B --> C["receiver: LNA, mixer, IF amplifier"]
+    C --> D["digitiser (ADC)"]
+    D --> E["correlator: multiply pairs of streams, integrate"]
+    E --> F["calibration: gain and phase corrections"]
+    F --> G["imaging: CLEAN, deconvolution"]
 ```
 
 each stage is its own engineering art.
@@ -124,13 +124,13 @@ see also [[Downconversion of signals in radio interferometers]], [[Digitization 
 
 ## scientific figures
 
-![07_Images/Interferometry/alma_signal_path_official.gif](../../assets/images/alma_signal_path_official.gif)
+![alma_signal_path_official.gif](../../assets/images/alma_signal_path_official.gif)
 
 reading cue: ALMA's official signal path shows the whole radio chain: antenna collection, cold front end, back-end digitization, fiber transmission, and central correlation.
 
-![07_Images/Interferometry/radio_interferometer_signal_chain.svg](../../assets/images/radio_interferometer_signal_chain.svg)
+![radio_interferometer_signal_chain.svg](../../assets/images/radio_interferometer_signal_chain.svg)
 
-source: first figure from ALMA Observatory, "How ALMA Works". second figure is a local study diagram of the same conceptual chain.
+source: first figure from ALMA Observatory, "How ALMA Works"; second figure is a local study diagram of the same conceptual chain.
 
 ## see also
 

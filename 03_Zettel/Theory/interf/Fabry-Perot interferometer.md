@@ -28,19 +28,19 @@ when $F$ is large:
 
 so the transmission spectrum is a *comb* of very sharp peaks separated by the **free spectral range**:
 
-$$\Delta\nu\sub{FSR} = \frac{c}{2nd}$$
+$$\Delta\nu_{\mathrm{FSR}} = \frac{c}{2nd}$$
 
 with peak width:
 
-$$\Delta\nu\sub{FWHM} = \frac{\Delta\nu\sub{FSR}}{\mathcal F}$$
+$$\Delta\nu_{\mathrm{FWHM}} = \frac{\Delta\nu_{\mathrm{FSR}}}{\mathcal F}$$
 
 where the **finesse** $\mathcal F = \pi \sqrt{R}/(1-R)$ measures the resolving power. for $R = 0.99$: $\mathcal F \approx 313$.
 
 ## the resolving power
 
-$$R\sub{spectral} = \nu/\Delta\nu = m \cdot \mathcal F$$
+$$R_{\mathrm{spectral}} = \nu/\Delta\nu = m \cdot \mathcal F$$
 
-where $m = 2nd/\lambda$ is the order. for $d = 1$ cm at $\lambda = 500$ nm: $m \sim 4 \times 10^4$. with $\mathcal F = 300$: $R\sub{spectral} \sim 10^7$.
+where $m = 2nd/\lambda$ is the order. for $d = 1$ cm at $\lambda = 500$ nm: $m \sim 4 \times 10^4$. with $\mathcal F = 300$: $R_{\mathrm{spectral}} \sim 10^7$.
 
 this is much higher than typical grating spectrometers ($R \sim 10^4$ to $10^5$). Fabry-Perot is the technique for *very* high spectral resolution.
 
@@ -74,7 +74,7 @@ modern variants:
 
 a laser cavity that supports *many* simultaneous modes can be **mode-locked**: forcing all modes to have the same phase. the result is a train of ultra-short pulses (~10s of femtoseconds), used in ultrafast spectroscopy and metrology.
 
-modern frequency combs are mode-locked lasers with stabilized cavity length, providing a *grid* of optical frequencies separated by $\Delta\nu\sub{FSR}$. they enable:
+modern frequency combs are mode-locked lasers with stabilized cavity length, providing a *grid* of optical frequencies separated by $\Delta\nu_{\mathrm{FSR}}$. they enable:
 - absolute optical-frequency measurement
 - attosecond-pulse generation
 - precision atomic clocks
@@ -100,6 +100,14 @@ this is the architectural reason LIGO works at all: without the Fabry-Perot enha
 
 both are amplitude-division; the difference is whether the cavity is "open" (two beams, finite) or "closed" (multiple beams, infinite series).
 
+## see also
+
+- [[Amplitude-division interferometers]]
+- [[Michelson laboratory interferometer]]
+- [[Beam splitter physics]]
+- [[Astronomical_Interferometry_MOC]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -110,19 +118,8 @@ both are amplitude-division; the difference is whether the cavity is "open" (two
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Amplitude-division interferometers]]
-- [[Michelson laboratory interferometer]]
-- [[Beam splitter physics]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[Amplitude-division interferometers]]
 - [[Astronomical_Interferometry_MOC]]
-
 

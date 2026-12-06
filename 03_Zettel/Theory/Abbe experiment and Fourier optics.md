@@ -72,7 +72,7 @@ Abbe's experiment shows that image detail is spatial-frequency content. interfer
 
 ## scientific figure
 
-![07_Images/Interferometry/abbe_fourier_optics_orders.svg](../../assets/images/abbe_fourier_optics_orders.svg)
+![abbe_fourier_optics_orders.svg](../../assets/images/abbe_fourier_optics_orders.svg)
 
 reading cue: this is the optical cousin of aperture synthesis. the object is decomposed into spatial-frequency orders. the lens/aperture decides which orders reach the image.
 

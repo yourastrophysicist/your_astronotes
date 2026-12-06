@@ -74,6 +74,16 @@ about 2.4 times the mass inside the solar circle, while the light added beyond $
 - the rotation curve gives the total mass. separating the disk from the halo needs a mass-to-light ratio for the stars.
 - MOND explains rotation curves without dark matter, but it fails for clusters and the CMB.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Spiral arm kinematics]]
+- [[Milky Way structure]]
+- [[Cosmic_inventory_dark_matter]]
+- [[Galaxy morphology vs physical properties]]
+- [[Cosmic_inventory_overview]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -85,23 +95,10 @@ about 2.4 times the mass inside the solar circle, while the light added beyond $
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Spiral arm kinematics]]
-- [[Milky Way structure]]
-- [[Cosmic_inventory_dark_matter]]
-- [[Galaxy morphology vs physical properties]]
-- [[Cosmic_inventory_overview]]
-
-
-
 ## Linked References
 
 - [[Galactic coordinate system]]
 - [[Milky Way structure]]
 - [[Spiral arm kinematics]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

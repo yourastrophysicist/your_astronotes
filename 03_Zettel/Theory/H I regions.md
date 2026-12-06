@@ -246,6 +246,12 @@ Key quantitative points for the blackboard
 ![gal_ism-22.png](../../assets/images/gal_ism-22.png)
 
 ![gal_ism-23.png](../../assets/images/gal_ism-23.png)
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -256,7 +262,6 @@ Key quantitative points for the blackboard
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[H II region spectroscopy]]
@@ -267,5 +272,4 @@ Key quantitative points for the blackboard
 - [[Virgo cluster]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

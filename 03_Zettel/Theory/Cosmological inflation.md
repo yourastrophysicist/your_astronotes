@@ -2,72 +2,59 @@
 layout: "default"
 title: "Cosmological inflation"
 ---
-**cosmological inflation** is a brief period of nearly-exponential expansion in the very early universe ($t \sim 10^{-32}$ s), driving the universe through $\sim 60$ e-folds. proposed by Guth (1981) + Linde + Steinhardt + Albrecht to solve the **horizon, flatness, and monopole problems** of the Hot Big Bang. (companion: [[Inflation overview]] for additional context.)
+**cosmological inflation** is a brief epoch of exponential accelerated expansion ($\ddot a > 0$, $a \propto e^{Ht}$) in the very early universe that simultaneously resolves the horizon, flatness, and monopole problems while stretching quantum fluctuations into the primordial seeds of all cosmic structure.
 
-## the problems inflation solves
+## definition
 
-### the horizon problem
+Wikipedia ([Inflation (cosmology)](https://en.wikipedia.org/wiki/Inflation_(cosmology))): in physical cosmology, cosmic inflation is a theory of exponential expansion of space in the early universe, lasting from roughly $10^{-36}$ to $10^{-32}$ seconds after the Big Bang.
 
-the CMB is **uniform** to $\Delta T/T \sim 10^{-5}$ across the sky. but in standard Hot Big Bang cosmology, regions on opposite sides of the sky **never causally communicated** before recombination (their past light cones don't intersect). how can they have the same temperature?
+the professor (course notes, Section 7, pp. 7.1-7.136; Cassata Topic 3, slides 4-6): original Section 7 (replaced by protoclusters in AY 2024/2025) shows how a slow-rolling scalar field $\phi$ with equation of state $w \approx -1$ shrinks the comoving Hubble radius $(aH)^{-1}$ by at least $e^N$ ($N \gtrsim 60$ e-folds).
 
-**inflation's solution**: inflation expands a small causally-connected patch by $\sim 60$ e-folds, encompassing the entire observable universe. so all the regions we see were once in causal contact + thermal equilibrium.
+## three Hot Big Bang puzzles solved
 
-### the flatness problem
+1. **horizon problem:** the comoving particle horizon at recombination subtends only $\sim 1.2^\circ$ on the CMB sky, yet opposite hemispheres share the same $2.7255$ K temperature to $10^{-5}$. Inflation stretches a single causally connected patch to larger than our entire observable universe.
+2. **flatness problem:** from Friedmann, $|\Omega(a) - 1| = |k|c^2/(aH)^2$. In radiation and matter eras $(aH)^{-1}$ grows, pushing $\Omega$ away from $1$. During inflation $(aH)^{-1} \propto e^{-Ht}$ shrinks exponentially, driving $|\Omega - 1| \to 0$.
+3. **monopole problem:** unwanted GUT topological relics are diluted by $e^{-3N} \lesssim 10^{-78}$.
 
-$\Omega_k$ today is $\sim 0$ to high precision. but $\Omega_k$ grows linearly with $a$ during radiation era + as $a^2$ during matter era. so $\Omega_k$ at very early times must have been **fine-tuned** to $\sim 10^{-60}$ at the Planck era. unnatural.
+## slow-roll dynamics and primordial perturbations
 
-**inflation's solution**: during inflation, $\Omega_k$ shrinks **exponentially** ($\propto e^{-2N}$ with $N$ = number of e-folds). starts at any value, ends at $\Omega_k \sim 0$ regardless. predicts a flat universe today, in agreement with observation.
+a homogeneous scalar inflaton field $\phi$ has energy density $\rho_\phi = \frac{1}{2}\dot\phi^2 + V(\phi)$ and pressure $P_\phi = \frac{1}{2}\dot\phi^2 - V(\phi)$. When kinetic energy is negligible ($\frac{1}{2}\dot\phi^2 \ll V(\phi)$, slow-roll parameters $\epsilon, |\eta| \ll 1$), $w = P_\phi/\rho_\phi \approx -1$ and $H \approx \sqrt{8\pi G V / 3} \approx \text{const}$.
 
-### the monopole problem
+quantum zero-point fluctuations of $\phi$ exit the Hubble horizon and freeze as classical, Gaussian, adiabatic, nearly scale-invariant scalar perturbations with power spectrum $P_{\rm prim}(k) = A_s (k/k_*)^{n_s - 1}$, predicting a slight red tilt ($n_s = 1 - 6\epsilon + 2\eta < 1$, confirmed by Planck: $n_s = 0.9649 \pm 0.0042$) and primordial tensor gravitational waves ($r = A_t/A_s = 16\epsilon$, bounded by BICEP/Keck + Planck at $r < 0.036$).
 
-GUT-scale physics predicts **magnetic monopoles** at $T \sim 10^{16}$ GeV. their density would be $\Omega_{\rm mono} \gg 1$ today, contradicting observation.
+## what the professor stresses
 
-**inflation's solution**: monopoles are produced **before** inflation, then diluted by $e^{3N}$ during inflation. final density: undetectably small.
+- why inflation is needed not only for flatness and homogeneity, but to generate the nearly scale-invariant Harrison-Zel'dovich primordial power spectrum $P_{\rm prim}(k) \propto k^{n_s}$ (Topic 3, slides 4-6).
+- why $n_s < 1$ (measured at $> 8\sigma$ by Planck) is a direct signature that $H$ slowly decreased as inflation rolled toward its end.
 
-## the mechanism
+## likely oral questions
 
-inflation needs a fluid with $w < -1/3$ (the "inflation" condition). the simplest is a **scalar field** $\phi$ with potential $V(\phi)$:
-$$\rho_\phi = \frac{1}{2}\dot\phi^2 + V(\phi), \quad p_\phi = \frac{1}{2}\dot\phi^2 - V(\phi)$$
-
-if $V \gg \dot\phi^2/2$ (slow-roll regime), then $w \approx -1$, $\rho \approx $ const, $a \propto e^{Ht}$.
-
-needed: $V(\phi)$ that:
-1. is **flat enough** to allow slow rolling ($\sim 60$ e-folds).
-2. has a **minimum** where inflation ends.
-3. converts inflaton energy into Standard Model particles via **reheating**.
-
-## the predictions
-
-inflation makes specific predictions, **all of which have been observed**:
-1. **flatness**: $\Omega_k \to 0$. confirmed: $\lvert \Omega_k\rvert < 0.005$.
-2. **gaussian + nearly-scale-invariant scalar perturbations**: with spectral tilt $n_s$ slightly less than 1. confirmed: $n_s = 0.965 \pm 0.004$.
-3. **adiabatic perturbations**: same fluctuations in all species (photons, baryons, neutrinos, dark matter). confirmed by CMB.
-4. **gaussianity**: density perturbations have a near-Gaussian distribution. confirmed: $f_{NL} \sim 0$.
-5. **tensor perturbations**: predicted at amplitude $A_t \propto V_{\rm inf}$. unconfirmed (current bound $r < 0.06$).
-
-## the inflaton candidates
-
-many models exist:
-- **chaotic inflation** (Linde 1983): $V = \tfrac12 m^2\phi^2$ or $V = \lambda\phi^4$. simple. ruled out by latest data.
-- **new inflation** (Linde + Albrecht-Steinhardt 1982): $V$ with broken symmetry, slow-roll near plateau.
-- **hybrid inflation** (Linde 1991): two fields, one slow-rolling, one undergoing waterfall.
-- **Starobinsky inflation** (1980, modified gravity): $R + R^2$ Lagrangian. one of the best-fitting current models.
-
-LiteBIRD, SPHEREx, future CMB-S4 will test r ↔ $V_{\rm inf}$ down to $r \sim 10^{-3}$.
-
-## the still-open questions
-
-despite the success:
-- **what is the inflaton**? a fundamental field? the Higgs? something else?
-- **what is the inflaton potential**? specific functional form?
-- **what's before inflation**? quantum gravity epoch, or something else?
-- **was inflation eternal** in some regions? leading to the multiverse?
-
-these are some of the deepest open questions in physics.
+- *how does inflation solve the flatness problem mathematically?* $|\Omega - 1| \propto (aH)^{-2}$; accelerated expansion ($\ddot a > 0$) means $\frac{d}{dt}(aH) > 0$, so $(aH)^{-1}$ shrinks exponentially and drives $\Omega \to 1$.
+- *what observational test would directly confirm the energy scale of inflation?* detecting primordial B-mode polarisation in the CMB, which measures $r = A_t/A_s \propto (E_{\rm inf}/10^{16}\,\text{GeV})^4$.
 
 ## where it goes wrong
 
-- inflation predicts flatness to $10^{-5}$, not exact flatness.
+- saying inflation predicts exact $n_s = 1$: slow-roll inflation predicts a slight red tilt ($n_s \approx 0.96-0.97$) because the inflaton must slowly roll down $V(\phi)$ so that inflation eventually ends.
+
+## sources
+
+- course notes, Section 7 (pp. 389-524 of PDF); Cassata Topic 3, slides 4-6
+- Wikipedia, [Inflation (cosmology)](https://en.wikipedia.org/wiki/Inflation_(cosmology))
+- Guth 1981, Phys. Rev. D 23, 347; Linde 1982, Phys. Lett. B 108, 389
+- Planck Collaboration 2018 X (Inflation), A&A 641, A10, [arXiv:1807.06211](https://arxiv.org/abs/1807.06211)
+
+## changes 2026-11-29
+
+- enriched from Section 7 notes and Topic 3 slides, added slow-roll conditions and primordial tilt $n_s$, Wikipedia definition, verified Planck 2018 X arXiv ID, what the professor stresses, and oral questions.
+
+## see also
+
+- [[CMB power spectrum]]
+- [[Polarization E and B modes]]
+- [[Mass fluctuation spectrum and the Harrison-Zeldovich spectrum]]
+- [[Protocluster detection techniques]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -77,28 +64,8 @@ these are some of the deepest open questions in physics.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Inflation overview]]
-- [[Old vs new vs chaotic inflation, slow-roll]]
-- [[Inflaton scalar field dynamics]]
-- [[Phase transitions]]
-- [[CMB power spectrum]]
-- [[Polarization E and B modes]]
-- [[ΛCDM current parameters]]
-- [[Standard model problems]]
-- [[Brief thermal history]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
-- Cosmic relics and Kibble mechanism
-- Horizon problem and causal structure
-- [[Phase transitions]]
-- Cosmology_of_the_Early_Universe_MOC
+- [[CMB power spectrum]]
+- [[Polarization E and B modes]]
 - [[Observational_Cosmology_MOC]]
-
-

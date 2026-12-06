@@ -9,8 +9,7 @@ tags: ""
 
 ## core physical intuition
 
-![Synthesized radio image of a microquasar relativistic jet produced through standard radio data reduction steps.](../../assets/images/Steps_in_radio_interferometric_observations.jpg)
-
+![Steps_in_radio_interferometric_observations.jpg](../../assets/images/Steps_in_radio_interferometric_observations.jpg)
 
 Taking an image with a radio interferometer is not a simple point-and-shoot process. Because the array is spread across miles of terrain, the signals are heavily distorted by the atmosphere and by variations in the electronics of each individual antenna. To recover the true sky image, the observer must constantly switch away from their science target to look at known, bright reference sources.
 
@@ -35,7 +34,7 @@ The typical sequence of operations is
 
 ## astrophysical context
 
-Major facilities like ALMA and the VLA process observations through this standard pipeline. The calibration overhead is significant. Spending 20 to 40 percent of the total telescope time just looking at calibrators is typical. This intensive process ensures that the amplitude scales are absolute and that the phase errors from the troposphere or ionosphere are removed, allowing for the very high dynamic range images seen in modern radio astronomy.
+Major facilities like ALMA and the VLA process observations through this standard pipeline. The calibration overhead is significant. Spending 20 to 40 percent of the total telescope time just looking at calibrators is typical. This intensive process ensures that the amplitude scales are absolute and that the phase errors from the troposphere or ionosphere are removed, allowing for the incredibly high dynamic range images seen in modern radio astronomy.
 
 ---
 

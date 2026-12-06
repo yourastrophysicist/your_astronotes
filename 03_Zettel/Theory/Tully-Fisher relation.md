@@ -2,7 +2,7 @@
 layout: "default"
 title: "Tully-Fisher relation"
 ---
-# Tully-Fisher relation
+# tully-fisher relation
 
 Parent [[Pablo_02_Statistical_properties_of_galaxies]]
 
@@ -134,20 +134,15 @@ where $W_{20}$ is the full line width measured at $20\%$ of peak intensity, $i$ 
 
 ---
 
-## where it goes wrong
-
-- the rotation speed must be corrected for inclination, $V = W/(2\sin i)$. nearly face-on disks are useless.
-- the slope and zero point depend on the band. the near infrared gives the tightest relation.
-- a sample limited in magnitude is biased toward bright galaxies at each speed. this is the Malmquist bias.
-
 ## observational astrophysics course slides (Prof. Paolo Cassata)
+
+Source 2026: [[2026_Distance_ladder]] (not covered in Cassata's 2026 distance ladder deck).
 
 ![obs_dist-41.png](../../assets/images/obs_dist-41.png)
 *Tully-Fisher relation (1977) - empirical luminosity vs maximum rotation velocity for spirals.*
 
 ![obs_dist-42.png](../../assets/images/obs_dist-42.png)
 *Formula - L proportional to V_max^alpha (alpha ~ 3 to 4 depending on passband, steepest in NIR/FIR).*
-
 
 
 <!-- sources:wiki-arxiv -->
@@ -160,7 +155,6 @@ where $W_{20}$ is the full line width measured at $20\%$ of peak intensity, $i$ 
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Dark matter in dwarf galaxies]]
@@ -181,5 +175,4 @@ where $W_{20}$ is the full line width measured at $20\%$ of peak intensity, $i$ 
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

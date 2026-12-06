@@ -8,15 +8,15 @@ raw visibilities are *not* science. the path from correlator output to publishab
 
 ## the calibration cascade
 
-```
-raw visibilities →
-  flagging (remove RFI, bad data) →
-  bandpass calibration (frequency response) →
-  flux calibration (absolute scale) →
-  phase calibration (atmosphere, instrumental) →
-  self-calibration (refine using science target) →
-  imaging (CLEAN) →
-  science-ready image
+```mermaid
+flowchart TD
+    A["raw visibilities"] --> B["flagging: remove RFI and bad data"]
+    B --> C["bandpass calibration: frequency response"]
+    C --> D["flux calibration: absolute scale"]
+    D --> E["phase calibration: atmosphere, instrument"]
+    E --> F["self-calibration: refine on the science target"]
+    F --> G["imaging: CLEAN"]
+    G --> H["science-ready image"]
 ```
 
 each stage requires a specific *type* of observation, taken alongside the science observations.
@@ -139,7 +139,7 @@ BookAI's practical point: a final image is already determined by choices made be
 
 ## scientific figure
 
-![07_Images/Interferometry/radio_observing_workflow.svg](../../assets/images/radio_observing_workflow.svg)
+![radio_observing_workflow.svg](../../assets/images/radio_observing_workflow.svg)
 
 reading cue: calibration is the middle of the observing story. the raw visibility is not yet astrophysics. gains, bandpass, flux scale, and phase behavior must be solved before imaging.
 

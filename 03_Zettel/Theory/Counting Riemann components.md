@@ -57,15 +57,6 @@ $$R_{\rho\sigma\mu\nu} = \underbrace{C_{\rho\sigma\mu\nu}}_{\text{Weyl, 10}} + \
 
 with Weyl trace-free: $C^\mu{}_{\sigma\mu\nu} = 0$. Weyl carries the "vacuum" gravitational degrees of freedom (the GW). Ricci carries the matter-coupled part.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Riemann curvature tensor**. "In the mathematical field of differential geometry, the Riemann curvature tensor or Riemann–Christoffel tensor (after Bernhard Riemann and Elwin Bruno Christoffel) is the most common way used to express the curvature of Riemannian manifolds. It assigns a tensor to each point of a Riemannian manifold (i.e., it is a tensor field)." ([Wikipedia](https://en.wikipedia.org/wiki/Riemann_curvature_tensor))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Riemann tensor]]
@@ -82,12 +73,18 @@ with Weyl trace-free: $C^\mu{}_{\sigma\mu\nu} = 0$. Weyl carries the "vacuum" gr
 ![gr_q06_solution.png](../../assets/images/gr_q06_solution.png)
 *Question 6 Oral Exam Model Solution: 2-sphere metric $ds^2 = d\theta^2 + \sin^2\theta d\phi^2$, non-vanishing Christoffel symbols, Ricci tensor $R_{\theta\theta}=1, R_{\phi\phi}=\sin^2\theta$, and constant Ricci scalar $R=2/a^2$.*
 
-
 ![baumann_fig03_p44.png](../../assets/images/baumann_fig03_p44.png)
 *Cambridge Lecture Diagram: Parallel transport along a closed loop on a 2-sphere and the geometric deficit angle measuring integrated Gaussian curvature.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Riemann curvature tensor**. "In the mathematical field of differential geometry, the Riemann curvature tensor or Riemann–Christoffel tensor (after Bernhard Riemann and Elwin Bruno Christoffel) is the most common way used to express the curvature of Riemannian manifolds. It assigns a tensor to each point of a Riemannian manifold (i.e., it is a tensor field)." ([Wikipedia](https://en.wikipedia.org/wiki/Riemann_curvature_tensor))
+- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Ricci tensor and scalar]]
@@ -95,5 +92,4 @@ with Weyl trace-free: $C^\mu{}_{\sigma\mu\nu} = 0$. Weyl carries the "vacuum" gr
 - [[Riemann tensor]]
 - [[Sectional and Gaussian curvature]]
 - [[General_Relativity_MOC]]
-
 

@@ -128,15 +128,6 @@ the vacuum energy density today is $\rho_\Lambda = \Omega_\Lambda\rho_c = 0.685 
 - dark energy is measured through geometry and growth, never directly.
 - it has a negative pressure, but it has positive energy density.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Dark energy**. "In physical cosmology and astronomy, dark energy is a proposed form of energy that affects the universe on its largest scales. Its primary effect is to drive the accelerating expansion of the universe. It also slows the rate of structure formation." ([Wikipedia](https://en.wikipedia.org/wiki/Dark_energy))
-- **Observational Probes of Cosmic Acceleration**. "The accelerating expansion of the universe is the most surprising cosmological discovery in many decades, implying that the universe is dominated by some form of "dark energy" with exotic physical properties, or that Einstein's theory of gravity breaks down on cosmological scales." ([arXiv:1201.2434](https://arxiv.org/abs/1201.2434))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -147,7 +138,14 @@ the vacuum energy density today is $\rho_\Lambda = \Omega_\Lambda\rho_c = 0.685 
 - [[Hubble law exact form]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Dark energy**. "In physical cosmology and astronomy, dark energy is a proposed form of energy that affects the universe on its largest scales. Its primary effect is to drive the accelerating expansion of the universe. It also slows the rate of structure formation." ([Wikipedia](https://en.wikipedia.org/wiki/Dark_energy))
+- **Observational Probes of Cosmic Acceleration**. "The accelerating expansion of the universe is the most surprising cosmological discovery in many decades, implying that the universe is dominated by some form of "dark energy" with exotic physical properties, or that Einstein's theory of gravity breaks down on cosmological scales." ([arXiv:1201.2434](https://arxiv.org/abs/1201.2434))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic_inventory_overview]]
@@ -162,5 +160,4 @@ the vacuum energy density today is $\rho_\Lambda = \Omega_\Lambda\rho_c = 0.685 
 - [[Supernova Hubble diagram]]
 - [[Type Ia supernovae as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

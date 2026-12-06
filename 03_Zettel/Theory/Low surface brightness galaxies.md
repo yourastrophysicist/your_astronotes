@@ -13,7 +13,7 @@ Low Surface Brightness (LSB) galaxies are defined photometrically as galaxies wh
 
 In 1970, Kenneth Freeman analyzed optical surface photometry for 36 spiral and lenticular galaxies, discovering that 28 of them exhibited an apparently universal exponential central surface brightness -
 $$\mu_{0, B} = 21.65 \pm 0.30 \text{ mag arcsec}^{-2} \quad \left( I_0 \approx 140 \, L_{\odot, B} \text{ pc}^{-2} \right)$$
-This empirical constancy became known as Freeman's Law. In 1976, Michael Disney demonstrated that Freeman's Law is not a fundamental property of galaxy formation, but rather a strong observational selection effect imposed by the brightness of the night sky ($\mu_{\mathrm{sky}} \approx 22.5 \text{ mag arcsec}^{-2}$ in B).
+This empirical constancy became known as Freeman's Law. In 1976, Michael Disney demonstrated that Freeman's Law is not a fundamental property of galaxy formation, but rather a profound observational selection effect imposed by the brightness of the night sky ($\mu_{\mathrm{sky}} \approx 22.5 \text{ mag arcsec}^{-2}$ in B).
 
 ---
 
@@ -66,7 +66,7 @@ $$\mu_0 - \mu_{\mathrm{lim}} = -5 (0.43429) \approx -2.17 \text{ mag arcsec}^{-2
 $$\mu_{0, {\rm max}} = \mu_{\mathrm{lim}} - 2.17 \text{ mag arcsec}^{-2}$$
 On historical photographic survey plates (such as the Palomar Observatory Sky Survey, POSS), the detection limit for visual galaxy identification was $\mu_{\mathrm{lim}} \approx 24.0 \text{ mag arcsec}^{-2}$. Substituting this limit -
 $$\mu_{0, {\rm max}} \approx 24.0 - 2.17 = 21.83 \text{ mag arcsec}^{-2}$$
-This matches Freeman's observed value ($\mu_0 = 21.65 \pm 0.30$) with high precision.
+This matches Freeman's observed value ($\mu_0 = 21.65 \pm 0.30$) with remarkable precision.
 
 ### Physical Conclusion
 Galaxies with central surface brightness $\mu_0 \approx 21.65$ maximize their apparent isophotal diameter on the sky.
@@ -94,7 +94,7 @@ LSB galaxies are characterized by an extremely low star formation rate per unit 
 According to the Kennicutt-Schmidt star formation law, star formation operates efficiently only when gas surface density exceeds a critical threshold -
 $$\Sigma_{\mathrm{gas}} \ge \Sigma_{\mathrm{crit}} \approx 10 \, M_\odot \text{ pc}^{-2}$$
 In LSB galaxies, atomic hydrogen surveys demonstrate that the neutral gas surface density rarely exceeds $\Sigma_{\mathrm{gas}} \sim 1 - 5 \, M_\odot \text{ pc}^{-2}$ across the entire disk.
-The Toomre gravitational stability parameter for gas is -
+Furthermore, the Toomre gravitational stability parameter for gas is -
 $$Q_{\mathrm{gas}} = \frac{\kappa \, \sigma_{\mathrm{gas}}}{\pi G \Sigma_{\mathrm{gas}}}$$
 Because $\Sigma_{\mathrm{gas}}$ is suppressed while epicyclic frequency $\kappa$ and turbulent velocity dispersion $\sigma_{\mathrm{gas}} \approx 8 - 10\text{ km s}^{-1}$ remain normal, the gas disk maintains $Q_{\mathrm{gas}} > 2 - 3$ everywhere. The interstellar medium is dynamically stable against large-scale gravitational collapse and molecular cloud condensation, keeping LSB galaxies in an un-evolved, gas-rich state over cosmic time.
 
@@ -112,75 +112,26 @@ High-resolution $\text{H}\alpha$ and H I rotation curves of LSB galaxies (de Blo
 $$v_{\mathrm{circ}}(R) \propto R \quad (\text{as } R \to 0)$$
 Since $M(<R) \propto R \, v_{\mathrm{circ}}^2 \propto R^3$, the enclosed density is -
 $$\rho(R) \propto \frac{M(<R)}{R^3} \propto R^0 = \text{constant}$$
-This constant-density core ($\rho \propto R^0$, described by Burkert or pseudo-isothermal profiles) directly conflicts with the steep inner density cusp ($\rho \propto R^{-1}$) predicted by cosmological N-body simulations of Cold Dark Matter (the NFW profile), formulating the observational basis of the Core-Cusp Problem.
+This constant-density core ($\rho \propto R^0$, described by Burkert or pseudo-isothermal profiles) directly conflicts with the steep inner density cusp ($\rho \propto R^{-1}$) predicted by cosmological N-body simulations of Cold Dark Matter (the NFW profile), formulating the foundational observational basis of the Core-Cusp Problem.
 
 ---
 
 ## 6. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - Optical Surface Brightness Profiles
-```text
-  Surface Brightness mu [mag arcsec^-2]
-   18 +----------------------------------------------------------------+
-      |  \                                                             |
-   20 |   \  HSB Spiral Disk (Freeman mu_0 = 21.65)                    |
-      |    \                                                           |
-   22 |-----\------------------------------------ Sky Background mu_sky |
-      |      \        \                                                |
-   24 |       \        \  Classical LSB Spiral (mu_0 = 23.5)           |
-      |        \        \                                              |
-   26 |         \        \         ----------------- UDG (mu_0 = 25.0) |
-      |          \        \        \                                   |
-   28 |           \        \        \        \                         |
-      |            \        \        \        \  Malin 1 Giant Disk    |
-   30 +-------------+--------+--------+--------+-----------------------+
-      0             5        10       15       20                      50
-                             Galactocentric Radius R [kpc]
-```
+![lsb_surface_brightness_profiles.png](../../assets/images/lsb_surface_brightness_profiles.png)
+
+*Exponential profiles μ(R) = μ₀ + 1.0857 R/h computed for a Freeman-type disk (μ₀ = 21.65), a classical LSB disk (μ₀ = 23.5) and an ultra-diffuse galaxy (μ₀ = 25), against a dark-sky B background of about 22.7 mag arcsec⁻². LSB disks sit below the sky almost everywhere.*
 
 ### Diagram 2 - Disney's Visibility Curve
-```text
-  Observable Limiting Diameter D_lim [arcmin]
-   10 +----------------------------------------------------------------+
-      |                           ^                                    |
-    8 |                          / \                                  |
-      |                         /   \                                 |
-    6 |                        /     \                                |
-      |                       /       \                               |
-    4 |                      /         \                              |
-      |    Too Compact      /     |     \         Too Diffuse         |
-    2 |    (Looks Stellar) /      |      \        (Drowns in Sky)     |
-      |                   /       |       \                           |
-    0 +------------------+--------+--------+---------------------------+
-      16                 18       21.8     24                          28
-                     Central Surface Brightness mu_0 [mag arcsec^-2]
-  Key Physics -
-  - Peak occurs at mu_0 = mu_lim - 2.17 mag arcsec^-2 (Freeman's value).
-  - High surface brightness galaxies have small physical scale lengths and look like stars.
-  - Low surface brightness galaxies drop below photographic plate contrast limits.
-```
+![disney_visibility_curve.png](../../assets/images/disney_visibility_curve.png)
+
+*Disney (1976) visibility, computed here: for an exponential disk of fixed luminosity, h ∝ 10^(0.2μ₀), so the isophotal diameter at μ_lim is D ∝ 10^(0.2μ₀)(μ_lim − μ₀). It peaks at μ₀ = μ_lim − 2/(ln10) ≈ μ_lim − 2.17. Compact galaxies look stellar, diffuse ones sink into the sky.*
 
 ### Diagram 3 - LSB Rotation Curve Decomposition
-```text
-  Circular Velocity v_c [km/s]
-  150 +----------------------------------------------------------------+
-      |                                      .......... Total v_c      |
-  120 |                               .......                          |
-      |                        .......- - - - - Dark Matter v_DM       |
-   90 |                 .......- - - -                                 |
-      |          .......- - - -                                        |
-   60 |   .......- - - -                                               |
-      |  / - - -                                                       |
-   30 | /==================== Gas v_gas                                |
-      |/--------------------- Stellar Disk v_*                         |
-    0 +----------------------------------------------------------------+
-      0        2        4        6        8        10       12       14
-                                Radius R [kpc]
-  Astrophysical Insight -
-  - Stellar contribution v_* is negligible everywhere.
-  - Gas contribution v_gas exceeds stars at intermediate radii.
-  - Dark matter halo v_DM accounts for > 90% of total dynamical mass at ALL radii.
-```
+![lsb_rotation_curve_decomposition.png](../../assets/images/lsb_rotation_curve_decomposition.png)
+
+*LSB rotation curve decomposition computed here: a pseudo-isothermal halo (r_c = 2.5 kpc) dominates at all radii, H I gas exceeds the stars beyond a few kpc, and the stellar disk (1.5×10⁹ M☉) is negligible.*
 
 ---
 
@@ -238,7 +189,6 @@ When asked by Prof. Pizzella - *"What are Low Surface Brightness galaxies, why w
 - [[Dark matter in dwarf galaxies]] - Testing core versus cusp dark matter profiles in dwarf systems.
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -249,10 +199,8 @@ When asked by Prof. Pizzella - *"What are Low Surface Brightness galaxies, why w
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Dark matter in dwarf galaxies]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

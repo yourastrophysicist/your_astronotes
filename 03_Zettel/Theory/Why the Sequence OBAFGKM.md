@@ -29,7 +29,7 @@ Cecilia Payne (1925) showed by applying **Saha equation** + **Boltzmann equation
 | He I | $T \sim 22\,000$ K (B2) | excitation $E \sim 20$ eV needs hot environment, no He II yet |
 | H I (Balmer) | $T \sim 9500$ K (A0) | need $n = 2$ population, but H not yet ionised |
 | Ca II | $T \sim 5000$ K (G2-K) | most Ca singly ionised, ground state populated |
-| Fe I, Na I | $T \sim 4000$ K (K) | most Fe, Na neutral, ionisation suppressed |
+| Fe I, Na I | $T \sim 4000$ K (K) | most Fe, Na neutral; ionisation suppressed |
 | TiO bands | $T \lesssim 3500$ K (M) | molecules survive only at low $T$ |
 
 each peak is explained by the same pair of equations, evaluated at different $T$:
@@ -43,12 +43,12 @@ Payne's revolutionary conclusion: **stars are made overwhelmingly of hydrogen an
 
 if you plot **fraction of element X in ionisation state $i$, level $n$** vs $T$, each species traces a bell curve peaked at the corresponding temperature. these curves naturally generate the OBAFGKM ordering when stacked.
 
-the user has plot files at `~/Documents/2/spectroscopy/Plots-20260501/` showing exactly this:
+the user has plot files at `course materials` showing exactly this:
 - `HI_pop_T.png`: H I line strength vs $T$, peak at $\sim 10^4$ K.
 - `HeI_HeII_pop_T.png`: He I and He II vs $T$, peak at $20\,000$ and $40\,000$ K.
 - `MgI_pop_T.png`, `NaI_pop_T.png`, `CaKH_pop_T.png`: each species in turn.
 
-## consequence - $T$ from spectrum
+## consequence: $T$ from spectrum
 
 reading a stellar spectrum gives $T_{\rm eff}$ to $\sim 100$ K precision via line-strength patterns, even at low resolution. specific diagnostics:
 - He II $\lambda 4686$ / He I $\lambda 4471$: the He ionisation balance, sets $T$ in O stars.
@@ -62,22 +62,14 @@ each ratio is a thermometer in the regime where both ions matter. modern stellar
 ## Figures
 
 ![spec_slide21_25000_50000_k_9000_10000.png](../../assets/images/spec_slide21_25000_50000_k_9000_10000.png)
-*Spectra from 25000 to 3000 K, Ciroi's slides* (Ciroi's slides, slide 21)
+*Spectra from 25000 to 3000 K, Ciroi's slides* (slide 21)
 
 ![spec_slide26_harvard_spectral_sequence.png](../../assets/images/spec_slide26_harvard_spectral_sequence.png)
-*The Harvard spectral sequence, Ciroi's slides* (Ciroi's slides, slide 26)
+*The Harvard spectral sequence, Ciroi's slides* (slide 26)
+
+![wiki_HR_diag_no_text_2.png](../../assets/images/wiki_HR_diag_no_text_2.png)
+*lead figure of the Wikipedia article [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification). [HR-diag-no-text-2.svg](https://commons.wikimedia.org/wiki/File:HR-diag-no-text-2.svg), User:Spacepotato, CC BY-SA 3.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/HR-diag-no-text-2.svg?width=600)
-*Lead figure of the Wikipedia article Stellar classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:HR-diag-no-text-2.svg), User:Spacepotato, CC BY-SA 3.0, as used on the Wikipedia article [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification))
-
-- **Stellar classification**. "In astronomy, stellar classification is the classification of stars based on their spectral characteristics. Electromagnetic radiation from the star is analyzed by splitting it with a prism or diffraction grating into a spectrum exhibiting the rainbow of colors interspersed with spectral lines." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -97,8 +89,21 @@ each ratio is a thermometer in the regime where both ions matter. modern stellar
 - [[Calcium and CaII H+K]]
 - [[Bolometric correction and effective temperature]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, Chapter 2 (pp. 19 to 34)
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Stellar classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/HR-diag-no-text-2.svg?width=600)
+*Lead figure of the Wikipedia article Stellar classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:HR-diag-no-text-2.svg), User:Spacepotato, CC BY-SA 3.0, as used on the Wikipedia article [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification))
+
+- **Stellar classification**. "In astronomy, stellar classification is the classification of stars based on their spectral characteristics. Electromagnetic radiation from the star is analyzed by splitting it with a prism or diffraction grating into a spectrum exhibiting the rainbow of colors interspersed with spectral lines." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Boltzmann equation in spectroscopy]]
@@ -118,5 +123,4 @@ each ratio is a thermometer in the regime where both ions matter. modern stellar
 - [[Sodium and alkalis]]
 - [[Sodium population vs T]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

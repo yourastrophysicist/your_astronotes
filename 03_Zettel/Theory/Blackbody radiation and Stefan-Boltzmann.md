@@ -4,6 +4,8 @@ title: "Blackbody radiation and Stefan-Boltzmann"
 ---
 a **blackbody** (corpo nero) is an idealized physical object that absorbs 100% of all incident electromagnetic radiation, reflecting and transmitting none. when in thermodynamic equilibrium at temperature $T$, a blackbody emits a continuous spectrum whose shape and intensity depend **solely on its temperature $T$**, completely independent of the composition or shape of the emitter.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 16-31) (Planck law, photon form, greybody, Stefan-Boltzmann) and slide 88 (thermal equilibrium $S_\nu = B_\nu(T)$).
+
 ![radiative-15.png](../../assets/images/radiative-15.png)
 
 ---
@@ -88,7 +90,11 @@ $$B_\nu(T) \approx \frac{2\nu^2 k_B T}{c^2} = \frac{2 k_B T}{\lambda^2}$$
 ### 2. Wien's approximation (high frequencies / short wavelengths - $h\nu \gg k_B T$)
 neglecting the $-1$ in the denominator:
 $$B_\nu(T) \approx \frac{2h\nu^3}{c^2} e^{-\frac{h\nu}{k_B T}}$$
-- exponential exponential cutoff describing the high-energy photon tail.
+- exponential cutoff describing the high-energy photon tail.
+
+### 3. photon form and greybody (Cassata 2026 slides 26-27)
+- dividing by photon energy $h\nu = hc/\lambda$ changes the power-law prefactor: $N_\lambda(T) = \frac{2c}{\lambda^4}(e^{hc/\lambda k_B T}-1)^{-1}$ and $N_\nu(T) = \frac{2\nu^2}{c^2}(e^{h\nu/k_B T}-1)^{-1}$.
+- a **greybody** has $G_\lambda = \epsilon(\lambda) B_\lambda(T)$ with emissivity $\epsilon(\lambda) < 1$: constant $\epsilon$ leaves the peak unchanged, whereas $\epsilon_\lambda = \epsilon_0 (\lambda/\lambda_0)^{-\beta}$ shifts the peak to shorter wavelengths.
 
 ![radiative-23.png](../../assets/images/radiative-23.png)
 
@@ -110,17 +116,6 @@ real stars are not perfect blackbodies because their atmospheres have wavelength
 - a star is not a perfect blackbody. lines and the Balmer jump remove flux, so $T_{\rm eff}$ is defined through $L$ and $R$, not through the shape.
 - the peak of $B_\lambda$ and the peak of $B_\nu$ are at different wavelengths. $\lambda_{\max}T = 2.898 \times 10^{-3}$ m K holds for $B_\lambda$ only.
 - the Rayleigh-Jeans form is valid only for $h\nu \ll k_BT$. using it in the optical for a cool star is wrong.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stefan–Boltzmann law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Stefan_Boltzmann_001.svg?width=600)
-*Lead figure of the Wikipedia article Stefan–Boltzmann law* ([Commons file page](https://commons.wikimedia.org/wiki/File:Stefan_Boltzmann_001.svg), Netheril96, CC BY-SA 3.0, as used on the Wikipedia article [Stefan–Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law))
-
-- **Stefan–Boltzmann law**. "The Stefan–Boltzmann law, also known as Stefan's law, describes the intensity of the thermal radiation emitted by matter in terms of that matter's temperature. It is named for Josef Stefan, who empirically derived the relationship, and Ludwig Boltzmann who derived the law theoretically." ([Wikipedia](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -166,7 +161,16 @@ real stars are not perfect blackbodies because their atmospheres have wavelength
 *Brightness temperature T_b and color temperature T_c.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Stefan–Boltzmann law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Stefan_Boltzmann_001.svg?width=600)
+*Lead figure of the Wikipedia article Stefan–Boltzmann law* ([Commons file page](https://commons.wikimedia.org/wiki/File:Stefan_Boltzmann_001.svg), Netheril96, CC BY-SA 3.0, as used on the Wikipedia article [Stefan–Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law))
+
+- **Stefan–Boltzmann law**. "The Stefan–Boltzmann law, also known as Stefan's law, describes the intensity of the thermal radiation emitted by matter in terms of that matter's temperature. It is named for Josef Stefan, who empirically derived the relationship, and Ludwig Boltzmann who derived the law theoretically." ([Wikipedia](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic_inventory_photons_derivation]]
@@ -178,5 +182,4 @@ real stars are not perfect blackbodies because their atmospheres have wavelength
 - [[Stellar spectra and spectral classification]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

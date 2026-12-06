@@ -4,6 +4,8 @@ title: "Atmospheric layers"
 ---
 the Earth's atmosphere is a vertical stack of layers with very different physical properties. each one matters differently for astronomy.
 
+Source 2026: [[2026_Earth_atmosphere]] (Deck 2 slides 3-6) / notes sec. 2. Related problems: [[2026_Earth_atmosphere_problems]] (Problems 1, 2, 3, 7).
+
 ## the layers from the ground up
 
 | layer | altitude | $T$ profile | mass fraction | astronomical role |
@@ -16,11 +18,14 @@ the Earth's atmosphere is a vertical stack of layers with very different physica
 
 ## scale height and pressure profile
 
-in hydrostatic equilibrium with an isothermal atmosphere, pressure decreases exponentially:
-$$P(z) = P_0 \exp(-z/H), \quad H = \frac{k_BT}{\mu g}$$
+in hydrostatic equilibrium ($dP = -\rho g\,dh$) with an isothermal ideal gas ($P = \rho R T / \mu$), pressure and density decrease exponentially (barometric or Halley law, valid up to $\sim 90$ km as a first approximation):
+$$P(h) = P_0 \exp(-h/H), \qquad \rho(h) = \rho_0 \exp(-h/H), \qquad H = \frac{R T}{\mu g} = \frac{k_B T}{\mu_{\rm mol} m_u g}$$
 
-with mean molecular mass $\mu \approx 29$ amu and $T \approx 250$ K (rough average):
-$$H \approx 8\,\text{km}$$
+with Earth's representative lower-atmosphere values $T \approx 288$ K, mean molar mass $\mu \approx 2.897 \times 10^{-2}\ \mathrm{kg\,mol^{-1}}$ ($\mu_{\rm mol} \approx 29$), $R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$, and $g \approx 9.81\ \mathrm{m\,s^{-2}}$:
+$$H \approx 8.4\,\text{km}$$
+because $H \propto T$, the atmosphere is thicker at the tropics and thinner at the poles; sloping pressure surfaces drive jet streams.
+
+**planetary occultations**: measuring $H$ from a stellar occultation light curve (dominated by refractive defocusing) and knowing $T, g$ lets one invert $\mu = R T / (g H)$. for Jupiter ($H \approx 23.5$ km, $T \approx 165$ K, $g \approx 24.8\ \mathrm{m\,s^{-2}}$), this gives $\mu \approx 2.35\ \mathrm{g\,mol^{-1}}$ ($\approx 2.35\,m_p$), matching an $\mathrm{H_2}+\mathrm{He}$ mixture.
 
 so for every $\sim 8$ km of altitude, the air pressure (and roughly the column density) drops by $1/e$. doubles the importance of going up:
 - sea level (0 m): $P = 1013$ hPa, $X = 1.0$ at zenith.

@@ -61,7 +61,7 @@ def ftcs_diffusion(u0, D, dx, dt, n_steps):
 the FTCS update needs values at $i-1$ and $i+1$ for each interior point. at the boundaries ($i = 0$ and $i = N-1$) one side is missing. the boundary condition supplies the rule:
 
 - **Dirichlet** ($u$ specified at boundary): just set $u_0$ and $u_{N-1}$ each step, never update them
-- **Neumann** ($\partial_x u$ specified): use a "ghost cell" $u_{-1}$ such that $(u_1 - u_{-1})/(2\Delta x) = $ specified flux
+- **Neumann** ($\partial_x u$ specified): use a "ghost cell" $u_{-1}$ such that $(u_1 - u_{-1})/(2\Delta x) =$ specified flux
 - **periodic** ($u$ wraps around): $u_{-1} = u_{N-1}$, $u_N = u_0$. perfect for spectral methods
 
 ## accuracy
@@ -95,14 +95,6 @@ FTCS is the conceptual key to the rest of computational PDE work:
 - the **transition to implicit** is the template for stiff-problem methods
 - the **discretized Laplacian** $u_{i+1} - 2u_i + u_{i-1}$ is the building block of every grid-based PDE solver
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **FTCS scheme**. "In numerical analysis, the FTCS (forward time-centered space) method is a finite difference method used for numerically solving the heat equation and similar parabolic partial differential equations. It is a first-order method in time, explicit in time, and is conditionally stable when applied to the heat equation." ([Wikipedia](https://en.wikipedia.org/wiki/FTCS_scheme))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Finite difference discretization]]
@@ -112,7 +104,13 @@ FTCS is the conceptual key to the rest of computational PDE work:
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **FTCS scheme**. "In numerical analysis, the FTCS (forward time-centered space) method is a finite difference method used for numerically solving the heat equation and similar parabolic partial differential equations. It is a first-order method in time, explicit in time, and is conditionally stable when applied to the heat equation." ([Wikipedia](https://en.wikipedia.org/wiki/FTCS_scheme))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Boundary value PDEs and iteration]]
@@ -120,5 +118,4 @@ FTCS is the conceptual key to the rest of computational PDE work:
 - [[Stability and the Courant condition]]
 - [[When to use implicit schemes]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

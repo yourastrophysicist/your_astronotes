@@ -24,7 +24,7 @@ then a weighted average $\tfrac{1}{6}(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}
 
 ## why $O(h^4)$
 
-the weighted combination of slopes was carefully chosen by Runge and Kutta to match the Taylor expansion of the true solution through fourth order. the coefficients $(1, 2, 2, 1)/6$ are not arbitrary. they are determined by requiring that the local truncation error vanish at $h^2$, $h^3$, and $h^4$. local truncation $O(h^5)$, global $O(h^4)$.
+the weighted combination of slopes was carefully chosen by Runge and Kutta to match the Taylor expansion of the true solution through fourth order. the coefficients $(1, 2, 2, 1)/6$ are not arbitrary — they are determined by requiring that the local truncation error vanish at $h^2$, $h^3$, and $h^4$. local truncation $O(h^5)$, global $O(h^4)$.
 
 ## python implementation
 
@@ -70,7 +70,7 @@ RK4 with a fixed step is easier to write from scratch (and required by some exam
 
 ## limitations of RK4
 
-- **not symplectic**: for Hamiltonian systems, RK4 has a small but non-zero energy drift. for integrations of $\sim 100$ orbital periods this is fine. for $\sim 10^9$ periods (like solar-system N-body), it is fatal. use [[Leapfrog integrator]] or symplectic Hermite instead
+- **not symplectic**: for Hamiltonian systems, RK4 has a small but non-zero energy drift. for integrations of $\sim 100$ orbital periods this is fine; for $\sim 10^9$ periods (like solar-system N-body), it is fatal. use [[Leapfrog integrator]] or symplectic Hermite instead
 - **wasted work for stiff problems**: stability constraint forces small $h$, drowning the high-order accuracy. use implicit methods (BDF, Radau)
 - **fixed cost per step**: an adaptive scheme can use larger $h$ in smooth regions and smaller $h$ near close encounters, getting the same accuracy at lower total cost
 
@@ -86,17 +86,6 @@ even without an embedded estimator, I can estimate the local error by running RK
 - **dust grain dynamics** in a stellar wind
 - **isochrone integration** for stellar models
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Runge–Kutta methods|500](https://commons.wikimedia.org/wiki/Special:FilePath/Comparison_of_the_Runge-Kutta_methods_for_the_differential_equation_%28red_is_the_exact_solution%29.svg?width=600)
-*Comparison of the Runge-Kutta methods for the differential equation* ([Commons file page](https://commons.wikimedia.org/wiki/File:Comparison_of_the_Runge-Kutta_methods_for_the_differential_equation_%28red_is_the_exact_solution%29.svg), png image Svchb; svg image tobi; English translation by Profywld, CC BY-SA 3.0, as used on the Wikipedia article [Runge–Kutta methods](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods))
-
-- **Runge–Kutta methods**. "In numerical analysis, the Runge–Kutta methods (English: RUUNG-ə-KUUT-tah) are a family of explicit and implicit iterative methods, which include the Euler method, used in discretization for the approximate solutions of differential equations. These methods were developed around 1900 by the German mathematicians Carl Runge and Wilhelm Kutta." ([Wikipedia](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Euler method]]
@@ -110,15 +99,23 @@ even without an embedded estimator, I can estimate the local error by running RK
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mapelli_fig02_p22.png](../../assets/images/mapelli_fig02_p8.png)
+![mapelli_fig02_p8.png](../../assets/images/mapelli_fig02_p8.png)
 *Runge-Kutta 4th order (RK4) geometric staging: evaluation of four sub-step slopes $k_1, k_2, k_3, k_4$ across interval $[t_n, t_{n+1}]$.*
-
 
 ![mnm_exam_2021_06_24_p1.png](../../assets/images/mnm_exam_2021_06_24_p1.png)
 *Official Exam Paper (24 June 2021): Staging equations and global truncation error scaling $\mathcal{O}(\Delta t^4)$ for gravitational orbits.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Runge–Kutta methods|500](https://commons.wikimedia.org/wiki/Special:FilePath/Comparison_of_the_Runge-Kutta_methods_for_the_differential_equation_%28red_is_the_exact_solution%29.svg?width=600)
+*Comparison of the Runge-Kutta methods for the differential equation* ([Commons file page](https://commons.wikimedia.org/wiki/File:Comparison_of_the_Runge-Kutta_methods_for_the_differential_equation_%28red_is_the_exact_solution%29.svg), png image Svchb; svg image tobi; English translation by Profywld, CC BY-SA 3.0, as used on the Wikipedia article [Runge–Kutta methods](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods))
+
+- **Runge–Kutta methods**. "In numerical analysis, the Runge–Kutta methods (English: RUUNG-ə-KUUT-tah) are a family of explicit and implicit iterative methods, which include the Euler method, used in discretization for the approximate solutions of differential equations. These methods were developed around 1900 by the German mathematicians Carl Runge and Wilhelm Kutta." ([Wikipedia](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Adaptive step size control]]
@@ -134,5 +131,4 @@ even without an embedded estimator, I can estimate the local error by running RK
 - [[Shooting method]]
 - [[Systems of ODEs and higher-order ODEs]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

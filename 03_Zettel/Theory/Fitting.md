@@ -91,18 +91,14 @@ this version has a known expected mean $C_\mu$ and variance $C_\sigma^2$, if the
 ![xmm_epic_p2_page.png](../../assets/images/xmm_epic_p2_page.png)
 *Forward folding spectral fitting in XSPEC: true sky photon spectrum $F(E)$ convolved with Ancillary Response File $A(E)$ and Redistribution Matrix File $R(I, E)$ into observed channel count spectrum $C(I)$.*
 
-
 ![xmm_epic_p3_img1.png](../../assets/images/xmm_epic_p3_img1.png)
 *XMM-Newton EPIC pn spectrum: absorbed powerlaw fitting ($N_H$, $\Gamma$) with prominent neutral iron Fe K$\alpha$ fluorescence emission line at 6.4 keV.*
-
 
 ![xmm_epic_p4_img1.png](../../assets/images/xmm_epic_p4_img1.png)
 *Residual analysis: $\chi = (C_{\rm obs} - C_{\rm model})/\sigma$ across energy bins from 0.3 to 10 keV, identifying systematic calibration features.*
 
-
 ![xmm_epic_p5_img1.jpeg](../../assets/images/xmm_epic_p5_img1.jpeg)
 *Cash statistic (C-stat) vs Pearson $\chi^2$ confidence contour maps in the $(N_H, \Gamma)$ parameter plane for Poisson low-count data.*
-
 
 
 <!-- sources:wiki-arxiv -->
@@ -115,10 +111,8 @@ this version has a known expected mean $C_\mu$ and variance $C_\sigma^2$, if the
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Astrostatistics]]
 - [[Lab_High-Energy_MOC]]
-
 

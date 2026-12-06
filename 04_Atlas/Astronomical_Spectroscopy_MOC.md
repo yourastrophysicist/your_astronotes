@@ -4,7 +4,7 @@ title: "Astronomical_Spectroscopy_MOC"
 ---
 # Astronomical Spectroscopy - Map of Content
 
-A.Y. 2025/2026, second semester at the University of Padova. **Prof. Stefano Ciroi**, with course materials based on lectures from Prof. Piero Rafanelli and Dr. Giovanni La Mura. lecture material at `~/Documents/2/spectroscopy/`: `intro_spec.pdf` (instrumentation), `notes_28Jul2021.pdf` (theory).
+A.Y. 2025/2026, second semester at the University of Padova. **Prof. Stefano Ciroi**, with course materials based on lectures from Prof. Piero Rafanelli and Dr. Giovanni La Mura. lecture material in the vault: `intro_spec.pdf` (instrumentation and objects, 37 slides) and `notes_28Jul2021.pdf` (theory, 119 pages), in `02_Literature/Lectures/Spectroscopy/`.
 
 unlike [[Observational_Astrophysics_MOC]] which treats the photon as a single number to be detected and calibrated, this course treats the photon as a **spectrum**: a wavelength-resolved fingerprint of the gas it last interacted with. every quantity in spectroscopy comes from one of two physical settings:
 
@@ -16,6 +16,11 @@ $$\text{atom physics} \to \text{level populations} \to \text{radiative transfer}
 
 every later course (Stellar Astrophysics, Galaxies, Lab High-Energy in X-ray spectroscopy mode) builds on a piece of this chain. so this MOC sits next to [[Observational_Astrophysics_MOC]] as the **other half** of the observational toolkit.
 
+
+## derivations, step by step
+
+The radiative transfer equation and its formal solution, the line broadening profiles, the Voigt profile and the three regimes of the curve of growth are written out in [[Astronomical Spectroscopy derivations]].
+
 ## reference texts
 
 - **Ciroi**, *Astronomical Spectroscopy* (Padova lecture notes, 2019-2020), the course backbone.
@@ -24,10 +29,6 @@ every later course (Stellar Astrophysics, Galaxies, Lab High-Energy in X-ray spe
 - **Gray**, *The Observation and Analysis of Stellar Photospheres* (3rd ed.), the standard for stellar spectroscopy.
 - **Mihalas**, *Stellar Atmospheres*, the classic rigorous treatment of radiative transfer.
 - **Hansen, Kawaler, Trimble**, *Stellar Interiors* - for the connection to stellar structure.
-
-## derivations, step by step
-
-The radiative transfer equation and its formal solution, the line broadening profiles, the Voigt profile and the three regimes of the curve of growth are written out in [[Astronomical Spectroscopy derivations]].
 
 ## Block 0 - course frame
 
@@ -115,7 +116,7 @@ how an absorption line forms, what shape it has, and what physical conditions br
 - [[Macroturbulence]] - large-scale velocity field, broadens but preserves equivalent width
 - [[Collisional pressure broadening]] - perturbations from neighbouring particles, Lorentzian, $\propto P$ or $n_e$
 - [[Stark broadening]] - special case of pressure broadening from electric microfields, dominant for H lines in hot stellar atmospheres
-- [[Rotational broadening]] - stellar rotation $v\sin i$ broadens lines, characteristic shape with horns at $v\sin i$ from limbs
+- [[Rotational broadening]] - stellar rotation $v\sin i$ broadens lines into a semi-ellipse (more parabolic with limb darkening) with sharp edges at $\pm v\sin i$, FWHM $= \sqrt3\,\lambda v\sin i/c$
 - [[Voigt profile]] - convolution of Lorentzian (natural + collisional) with Gaussian (thermal + turbulent), the standard line shape
 - [[Damping wings]] - Lorentzian extension of Voigt at high column density, used to fit $\log gf$ from saturated lines
 
@@ -216,9 +217,9 @@ quick-reference summary of what each line ratio tells you. this is the "exam ans
 
 Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abundance-analysis and spectral-diagnostic techniques above.
 
-- [[Asplund_2009_Chemical_Composition_of_the_Sun\|Asplund et al. (2009) - The Chemical Composition of the Sun]] - 3D RHD solar abundance redetermination, solar modeling problem
-- [[Nissen_Gustafsson_2018_High_Precision_Stellar_Abundances\|Nissen & Gustafsson (2018) - High-Precision Stellar Abundances]] - differential line-by-line abundance methodology
-- [[Maiolino_2024_JADES_Broad_Line_AGN_High_Redshift\|Maiolino et al. (2024) - JADES Infant Black Holes at 4 < z < 11]] - JWST/NIRSpec broad-H$\alpha$ virial black-hole masses at high redshift
+- Asplund et al. (2009) - The Chemical Composition of the Sun - 3D RHD solar abundance redetermination, solar modeling problem *(paper note removed from vault)*
+- [[Nissen_Gustafsson_2018_High_Precision_Stellar_Abundances|Nissen & Gustafsson (2018) - High-Precision Stellar Abundances]] - differential line-by-line abundance methodology
+- [[Maiolino_2024_JADES_Broad_Line_AGN_High_Redshift|Maiolino et al. (2024) - JADES Infant Black Holes at 4 < z < 11]] - JWST/NIRSpec broad-H$\alpha$ virial black-hole masses at high redshift
 
 ## connections to other MOCs
 
@@ -230,13 +231,16 @@ Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abunda
 
 ## the exam-answer drafts I have
 
-(none yet for this course, see Exams summer 2026 master plan phase 5 for when to build them.)
+- [[Figure by figure]] - every figure of Ciroi's notes, axes, shape, step-by-step physics, numbers, traps, and the zettels for each one (24 Nov 2026)
+- [[Block by block]] - the course as a sequence of exam answers
+- [[The full story]] and [[The complete companion]] - the narrative versions
+- [[Master Derivations and Mathematical Rigor]] - the derivations
 
 ## see also
 
 - Moc - vault root MOC
 - [[Spectroscopy_course_intro]]
-- Exams summer 2026 master plan - Spectroscopy is exam #8, July 2026 (exact day TBC)
+- [[Figure by figure]] - exam guide to every figure of the notes
 - [[Bremsstrahlung]]
 - [[Synchroton]]
 - [[Saha equation and recombination]] - the cosmological-recombination version
@@ -246,38 +250,163 @@ Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abunda
 
 ---
 
-## Master Figure Index (25 Total Images)
+## Master Figure Index (154 images)
 
-Every single spectral line population plot, observed stellar spectral comparison, spectrograph optical layout, and atomic transition diagram in `07_Images/Astronomical_Spectroscopy/` is cataloged below with direct links and pedagogical context:
+Every figure in `07_Images/Astronomical_Spectroscopy/`, embedded as a thumbnail, with the zettels that use it. Ciroi's material is `intro_spec.pdf` (37 slides) and `notes_28Jul2021.pdf` (119 pages) in `02_Literature/Lectures/Spectroscopy/`.
 
-| Image Asset | Diagnostic Category & Physics | Primary Zettel Note |
-|---|---|---|
-| `![CaKH_CaT_pop_T.png](../assets/images/CaKH_CaT_pop_T.png)` | Boltzmann-Saha ionization and excitation fractional population vs temperature curve | [[Stellar spectral types OBAFGKM]] |
-| `![CaKH_pop_T.png](../assets/images/CaKH_pop_T.png)` | Boltzmann-Saha ionization and excitation fractional population vs temperature curve | [[Stellar spectral types OBAFGKM]] |
-| `![CaKH_stelle.png](../assets/images/CaKH_stelle.png)` | Observed stellar spectral profiles across OBAFGKM sequence showing line strength variations | [[Stellar spectral types OBAFGKM]] |
-| `![CaT_Pa_stelle.png](../assets/images/CaT_Pa_stelle.png)` | Observed stellar spectral profiles across OBAFGKM sequence showing line strength variations | [[Stellar spectral types OBAFGKM]] |
-| `![HI_pop_T.png](../assets/images/HI_pop_T.png)` | Boltzmann-Saha ionization and excitation fractional population vs temperature curve | [[Stellar spectral types OBAFGKM]] |
-| `![Halfa_stelle.png](../assets/images/Halfa_stelle.png)` | Observed stellar spectral profiles across OBAFGKM sequence showing line strength variations | [[Stellar spectral types OBAFGKM]] |
-| `![HeI_HeII_pop_T.png](../assets/images/HeI_HeII_pop_T.png)` | Boltzmann-Saha ionization and excitation fractional population vs temperature curve | [[Stellar spectral types OBAFGKM]] |
-| `![HeI_HeII_stelle.png](../assets/images/HeI_HeII_stelle.png)` | Observed stellar spectral profiles across OBAFGKM sequence showing line strength variations | [[Stellar spectral types OBAFGKM]] |
-| `![HeI_NaI_stelle.png](../assets/images/HeI_NaI_stelle.png)` | Observed stellar spectral profiles across OBAFGKM sequence showing line strength variations | [[Stellar spectral types OBAFGKM]] |
-| `![HeI_pop_T.png](../assets/images/HeI_pop_T.png)` | Boltzmann-Saha ionization and excitation fractional population vs temperature curve | [[Stellar spectral types OBAFGKM]] |
-| `![MgI_pop_T.png](../assets/images/MgI_pop_T.png)` | Boltzmann-Saha ionization and excitation fractional population vs temperature curve | [[Stellar spectral types OBAFGKM]] |
-| `![MgI_stelle.png](../assets/images/MgI_stelle.png)` | Observed stellar spectral profiles across OBAFGKM sequence showing line strength variations | [[Stellar spectral types OBAFGKM]] |
-| `![NaI_pop_T.png](../assets/images/NaI_pop_T.png)` | Boltzmann-Saha ionization and excitation fractional population vs temperature curve | [[Stellar spectral types OBAFGKM]] |
-| `![spec_optics_p03.png](../assets/images/spec_optics_p03.png)` | Spectrograph instrumentation: grating equation, blaze angle, dispersion, or echelle layout | [[Grating equation]] |
-| `![spec_optics_p08.png](../assets/images/spec_optics_p08.png)` | Spectrograph instrumentation: grating equation, blaze angle, dispersion, or echelle layout | [[Grating equation]] |
-| `![spec_optics_p14.png](../assets/images/spec_optics_p14.png)` | Spectrograph instrumentation: grating equation, blaze angle, dispersion, or echelle layout | [[Grating equation]] |
-| `![spec_optics_p20.png](../assets/images/spec_optics_p20.png)` | Spectrograph instrumentation: grating equation, blaze angle, dispersion, or echelle layout | [[Grating equation]] |
-| `![spec_optics_p26.png](../assets/images/spec_optics_p26.png)` | Spectrograph instrumentation: grating equation, blaze angle, dispersion, or echelle layout | [[Grating equation]] |
-| `![spec_optics_p32.png](../assets/images/spec_optics_p32.png)` | Spectrograph instrumentation: grating equation, blaze angle, dispersion, or echelle layout | [[Grating equation]] |
-| `![spec_theory_p104.png](../assets/images/spec_theory_p104.png)` | Atomic physics: LS coupling, selection rules, transition rates, curve of growth, or plasma diagnostics | [[Quantum numbers and atomic states]] |
-| `![spec_theory_p12.png](../assets/images/spec_theory_p12.png)` | Atomic physics: LS coupling, selection rules, transition rates, curve of growth, or plasma diagnostics | [[Quantum numbers and atomic states]] |
-| `![spec_theory_p28.png](../assets/images/spec_theory_p28.png)` | Atomic physics: LS coupling, selection rules, transition rates, curve of growth, or plasma diagnostics | [[Quantum numbers and atomic states]] |
-| `![spec_theory_p45.png](../assets/images/spec_theory_p45.png)` | Atomic physics: LS coupling, selection rules, transition rates, curve of growth, or plasma diagnostics | [[Quantum numbers and atomic states]] |
-| `![spec_theory_p62.png](../assets/images/spec_theory_p62.png)` | Atomic physics: LS coupling, selection rules, transition rates, curve of growth, or plasma diagnostics | [[Quantum numbers and atomic states]] |
-| `![spec_theory_p85.png](../assets/images/spec_theory_p85.png)` | Atomic physics: LS coupling, selection rules, transition rates, curve of growth, or plasma diagnostics | [[Quantum numbers and atomic states]] |
+### Ciroi's notes, figures cropped with their captions
 
+> Each of these 53 figures is explained step by step in [[Figure by figure]], with its zettels.
+
+| Figure | What it shows | Source | Used in |
+|---|---|---|---|
+| ![spec_notes_fig1-01_ground_and_low_excited_levels_of.png](../assets/images/spec_notes_fig1-01_ground_and_low_excited_levels_of.png) | Figure 1.1 of Ciroi's notes: Ground and low excited levels of C I. Energy values are in cm$^{-1}$ | notes Fig. 1.1 | [[Atomic term symbols]], [[Equivalent vs nonequivalent electrons]] |
+| ![spec_notes_fig1-02_ground_and_low_excited_levels_of.png](../assets/images/spec_notes_fig1-02_ground_and_low_excited_levels_of.png) | Figure 1.2 of Ciroi's notes: Ground and low excited levels of N I. Energy values are in cm$^{-1}$ | notes Fig. 1.2 | [[Hund's rules]] |
+| ![spec_notes_fig1-03_ground_and_low_excited_levels_of.png](../assets/images/spec_notes_fig1-03_ground_and_low_excited_levels_of.png) | Figure 1.3 of Ciroi's notes: Ground and low excited levels of O I. Energy values are in cm$^{-1}$ | notes Fig. 1.3 | [[Hund's rules]] |
+| ![spec_notes_fig2-01_boltzmann_equation_for_hydrogen_the_curve.png](../assets/images/spec_notes_fig2-01_boltzmann_equation_for_hydrogen_the_curve.png) | Figure 2.1 of Ciroi's notes: Boltzmann equation for hydrogen. The curve shows the fraction of H atoms populated at level n = 2 with the respect to the | notes Fig. 2.1 | [[Boltzmann equation in spectroscopy]] |
+| ![spec_notes_fig2-02_partition_function_of_h_i_solid.png](../assets/images/spec_notes_fig2-02_partition_function_of_h_i_solid.png) | Figure 2.2 of Ciroi's notes: Partition function of H I (solid red) and Na I (dashed green) according to Irwin (1981). | notes Fig. 2.2 | [[Partition function]] |
+| ![spec_notes_fig2-03_on_the_left_the_ratio_between.png](../assets/images/spec_notes_fig2-03_on_the_left_the_ratio_between.png) | Figure 2.3 of Ciroi's notes: On the left the ratio between the number density of ionized H atoms and neutral H atoms. On the right the ratio between t | notes Fig. 2.3 | [[Saha ionisation equation]] |
+| ![spec_notes_fig2-04_the_number_density_of_hydrogen_atoms.png](../assets/images/spec_notes_fig2-04_the_number_density_of_hydrogen_atoms.png) | Figure 2.4 of Ciroi's notes: The number density of hydrogen atoms populated at level n = 2 over the total as a function of temperature (in K). | notes Fig. 2.4 | [[Hydrogen population vs T]], [[Population of excited levels]] |
+| ![spec_notes_fig2-05_h_line_in_different_spectral_types.png](../assets/images/spec_notes_fig2-05_h_line_in_different_spectral_types.png) | Figure 2.5 of Ciroi's notes: Hα line in different spectral types. The Y axis is in arbitrary units to make the comparison easier. | notes Fig. 2.5 | [[Hydrogen population vs T]] |
+| ![spec_notes_fig2-06_the_population_of_level_2_in.png](../assets/images/spec_notes_fig2-06_the_population_of_level_2_in.png) | Figure 2.6 of Ciroi's notes: The population of level 2 in He I and level 3 in He II over the total as a function of temperature. | notes Fig. 2.6 | [[Helium population vs T]] |
+| ![spec_notes_fig2-07_helium_lines_in_different_spectral_types.png](../assets/images/spec_notes_fig2-07_helium_lines_in_different_spectral_types.png) | Figure 2.7 of Ciroi's notes: Helium lines in different spectral types. The dashed vertical lines indicate the positions of He I λ4471, He II λ4686, an | notes Fig. 2.7 | [[Helium energy levels]], [[Helium population vs T]] |
+| ![spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png](../assets/images/spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png) | Figure 2.8 of Ciroi's notes: The sodium partition functions calculated by Irwin (1981). | notes Fig. 2.8 | [[Partition function]], [[Sodium population vs T]] |
+| ![spec_notes_fig2-09_the_population_of_the_fundamental_level.png](../assets/images/spec_notes_fig2-09_the_population_of_the_fundamental_level.png) | Figure 2.9 of Ciroi's notes: The population of the fundamental level in Na I. | notes Fig. 2.9 | [[Sodium population vs T]] |
+| ![spec_notes_fig2-10_sodium_doublet_5890_5896_in_different.png](../assets/images/spec_notes_fig2-10_sodium_doublet_5890_5896_in_different.png) | Figure 2.10 of Ciroi's notes: Sodium doublet λλ5890,5896 in different spectral types. The dashed vertical lines indicate the positions of He I λ5876 a | notes Fig. 2.10 | [[Sodium population vs T]] |
+| ![spec_notes_fig2-11_the_magnesium_partition_functions_calculated_by.png](../assets/images/spec_notes_fig2-11_the_magnesium_partition_functions_calculated_by.png) | Figure 2.11 of Ciroi's notes: The magnesium partition functions calculated by Irwin (1981). | notes Fig. 2.11 | [[Magnesium population vs T]] |
+| ![spec_notes_fig2-12_the_population_of_the_excited_level.png](../assets/images/spec_notes_fig2-12_the_population_of_the_excited_level.png) | Figure 2.12 of Ciroi's notes: The population of the excited level $3\,^3P_{0,1,2}$ in Mg I. | notes Fig. 2.12 | [[Magnesium population vs T]] |
+| ![spec_notes_fig2-13_magnesium_triplet_5175_in_different_spectral.png](../assets/images/spec_notes_fig2-13_magnesium_triplet_5175_in_different_spectral.png) | Figure 2.13 of Ciroi's notes: Magnesium triplet λ5175 in different spectral types. The dashed vertical lines indicate the positions of the three lines | notes Fig. 2.13 | [[Magnesium and alkali earths]], [[Magnesium population vs T]] |
+| ![spec_notes_fig2-14_the_calcium_partition_functions_calculated_by.png](../assets/images/spec_notes_fig2-14_the_calcium_partition_functions_calculated_by.png) | Figure 2.14 of Ciroi's notes: The calcium partition functions calculated by Irwin (1981). | notes Fig. 2.14 | [[Calcium population vs T]] |
+| ![spec_notes_fig2-15_the_population_of_the_fundamental_and.png](../assets/images/spec_notes_fig2-15_the_population_of_the_fundamental_and.png) | Figure 2.15 of Ciroi's notes: The population of the fundamental and the first excited levels of Ca II. | notes Fig. 2.15 | [[Calcium population vs T]] |
+| ![spec_notes_fig2-16_ca_ii_k_and_h_lines.png](../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png) | Figure 2.16 of Ciroi's notes: Ca II K and H lines in different spectral types. The dashed vertical lines indicate their positions. The Y axis is in ar | notes Fig. 2.16 | [[Calcium and CaII H+K]], [[Calcium population vs T]] |
+| ![spec_notes_fig2-17_a_comparison_between_a_g_star.png](../assets/images/spec_notes_fig2-17_a_comparison_between_a_g_star.png) | Figure 2.17 of Ciroi's notes: A comparison between a G star (red) and an A star (blue) in the region of CaT. | notes Fig. 2.17 | [[Calcium population vs T]] |
+| ![spec_notes_fig3-01_a_ux_of_radiation_goes_through.png](../assets/images/spec_notes_fig3-01_a_ux_of_radiation_goes_through.png) | Figure 3.1 of Ciroi's notes: A flux of radiation goes through a small portion of a surface. $\vec n$ is the normal to the surface, $\vec k$ is the dir | notes Fig. 3.1 | [[Equation of radiative transfer]] |
+| ![spec_notes_fig3-02_a_beam_of_energy_ows_within.png](../assets/images/spec_notes_fig3-02_a_beam_of_energy_ows_within.png) | Figure 3.2 of Ciroi's notes: A beam of energy flows within a cylindrical volume, where emission and absorption processes take place. | notes Fig. 3.2 | [[Equation of radiative transfer]] |
+| ![spec_notes_fig3-03_two_reference_systems_applied_to_describe.png](../assets/images/spec_notes_fig3-03_two_reference_systems_applied_to_describe.png) | Figure 3.3 of Ciroi's notes: Two reference systems applied to describe the emission/absorption processes within the gaseous cloud. | notes Fig. 3.3 | [[Optical depth]] |
+| ![spec_notes_fig3-04_the_same_as_in_fig_3.png](../assets/images/spec_notes_fig3-04_the_same_as_in_fig_3.png) | Figure 3.4 of Ciroi's notes: The same as in Fig. 3.1, with the azimuthal angle ϕ in addition. | notes Fig. 3.4 | [[Eddington-Barbier approximation]], [[Limb darkening]] |
+| ![spec_notes_fig4-01_absorption_line_he_ii_5412_ic.png](../assets/images/spec_notes_fig4-01_absorption_line_he_ii_5412_ic.png) | Figure 4.1 of Ciroi's notes: Absorption line He II λ5412. | notes Fig. 4.1 | [[Absorption coefficient and oscillator strength]], [[Line profile function phi nu]] |
+| ![spec_notes_fig4-02_this_sketch_shows_how_the_ew.png](../assets/images/spec_notes_fig4-02_this_sketch_shows_how_the_ew.png) | Figure 4.2 of Ciroi's notes: This sketch shows how the EW is calculated. The area inside the absorption line is equal to the area of the rectangle. Th | notes Fig. 4.2 | [[Equivalent width]] |
+| ![spec_notes_fig4-03_p_and_q_are_the_poles.png](../assets/images/spec_notes_fig4-03_p_and_q_are_the_poles.png) | Figure 4.3 of Ciroi's notes: P and Q are the poles, AB is the stellar diameter, $R_\star$ is the stellar radius, CD is the diameter a parallel at lati | notes Fig. 4.3 | [[Rotational broadening]] |
+| ![spec_notes_fig4-04_on_the_left_the_stellar_disk.png](../assets/images/spec_notes_fig4-04_on_the_left_the_stellar_disk.png) | Figure 4.4 of Ciroi's notes: On the left: the stellar disk projected on the sky. On the right: the pole P view of the star. | notes Fig. 4.4 | [[Rotational broadening]], [[Stellar v sin i from line shape]] |
+| ![spec_notes_fig5-01_an_observer_in_p_receives_the.png](../assets/images/spec_notes_fig5-01_an_observer_in_p_receives_the.png) | Figure 5.1 of Ciroi's notes: An observer in P receives the radiation from the star. | notes Fig. 5.1 | [[Dilution factor]], [[Two-level atom]] |
+| ![spec_notes_fig5-02_figure_3_from_prozesky_smits_2018.png](../assets/images/spec_notes_fig5-02_figure_3_from_prozesky_smits_2018.png) | Figure 5.2 of Ciroi's notes: Figure 3 from Prozesky & Smits (2018). The departure coefficient $b_n$ is calculated for different temperatures and assum | notes Fig. 5.2 | [[Case A vs Case B recombination]], [[Optically thin recombination lines]] |
+| ![spec_notes_fig5-03_the_cardelli_et_al_1989_extinction.png](../assets/images/spec_notes_fig5-03_the_cardelli_et_al_1989_extinction.png) | Figure 5.3 of Ciroi's notes: The Cardelli et al. (1989) extinction law in the visible wavelength domain. | notes Fig. 5.3 | [[Dust extinction in nebulae]] |
+| ![spec_notes_fig5-04_in_black_the_spectrum_of_an.png](../assets/images/spec_notes_fig5-04_in_black_the_spectrum_of_an.png) | Figure 5.4 of Ciroi's notes: In black the spectrum of an A0 star, in red the same spectrum reddened by A(V) = 1 mag. | notes Fig. 5.4 | [[Dust extinction in nebulae]] |
+| ![spec_notes_fig5-05_scheme_of_a_3_level_atom.png](../assets/images/spec_notes_fig5-05_scheme_of_a_3_level_atom.png) | Figure 5.5 of Ciroi's notes: Scheme of a 3–level atom: electrons at level 3 decay to level 2 and 1, electrons at level 2 decay to level 1. | notes Fig. 5.5 | [[Forbidden lines]], [[Statistical equilibrium equations]] |
+| ![spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png](../assets/images/spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png) | Figure 5.6 of Ciroi's notes: The Grotrian diagram of [O III]λ2321, λ4363, λ4959, λ5007. | notes Fig. 5.6 | [[Forbidden lines]], [[Forbidden vs permitted vs semiforbidden transitions]], [[OIII forbidden lines]] |
+| ![spec_notes_fig5-07_the_temperature_can_be_estimated_from.png](../assets/images/spec_notes_fig5-07_the_temperature_can_be_estimated_from.png) | Figure 5.7 of Ciroi's notes: The temperature can be estimated from the [O III] lines ratio. This curve was calculated with the IRAF task TEMDEN by ass | notes Fig. 5.7 | [[Forbidden line diagnostics]], [[OIII forbidden lines]], [[Spectroscopic Te diagnostics]] |
+| ![spec_notes_fig5-08_scheme_of_a_3_level_atom.png](../assets/images/spec_notes_fig5-08_scheme_of_a_3_level_atom.png) | Figure 5.8 of Ciroi's notes: Scheme of a 3–level atom: electrons at level 2 and 3 decay to level 1. | notes Fig. 5.8 | [[SII forbidden lines]] |
+| ![spec_notes_fig5-09_the_grotrian_diagram_of_s_ii.png](../assets/images/spec_notes_fig5-09_the_grotrian_diagram_of_s_ii.png) | Figure 5.9 of Ciroi's notes: The Grotrian diagram of S II. The indicated transitions are forbidden because they take place between terms that are all  | notes Fig. 5.9 | [[SII forbidden lines]] |
+| ![spec_notes_fig5-10_more_precise_calculations_made_with_the.png](../assets/images/spec_notes_fig5-10_more_precise_calculations_made_with_the.png) | Figure 5.10 of Ciroi's notes: More precise calculations made with the IRAF task TEMDEN show slightly different limits of the [S II] emission line rati | notes Fig. 5.10 | [[Critical density]], [[Forbidden line diagnostics]], [[SII forbidden lines]], [[Spectroscopic ne diagnostics]] |
+| ![spec_notes_fig6-01_the_recombination_continumm_for_the_three.png](../assets/images/spec_notes_fig6-01_the_recombination_continumm_for_the_three.png) | Figure 6.1 of Ciroi's notes: The recombination continuum for the three sequences of the hydrogen atom. A temperature $T_e = 10^4$ K is assumed. | notes Fig. 6.1 | [[Balmer continuum]], [[Recombination continuum]] |
+| ![spec_notes_fig6-02_the_ratio_between_the_exponential_term.png](../assets/images/spec_notes_fig6-02_the_ratio_between_the_exponential_term.png) | Figure 6.2 of Ciroi's notes: The ratio between the exponential term and the square root of temperature for $\nu = 10^{15}$ Hz (visible/UV domain). | notes Fig. 6.2 | [[Free-free continuum]] |
+| ![spec_notes_fig6-03_the_comparison_between_the_gaunt_formula.png](../assets/images/spec_notes_fig6-03_the_comparison_between_the_gaunt_formula.png) | Figure 6.3 of Ciroi's notes: The comparison between the Gaunt formula for radio wavelengths and its approximation in case of $T_e \approx 10^4$ K. | notes Fig. 6.3 | [[Free-free continuum]] |
+| ![spec_notes_fig6-04_the_radio_thermal_continuum_for_a.png](../assets/images/spec_notes_fig6-04_the_radio_thermal_continuum_for_a.png) | Figure 6.4 of Ciroi's notes: The radio-thermal continuum for a nebula with thickness ℓ= 1 pc. Increasing values of density correspond to increasing va | notes Fig. 6.4 | [[Free-free continuum]] |
+| ![spec_notes_fig6-05_the_modified_bessel_function_of_the.png](../assets/images/spec_notes_fig6-05_the_modified_bessel_function_of_the.png) | Figure 6.5 of Ciroi's notes: The modified Bessel function of the second kind calculated and fitted by Fouka & Ouichaoui (2013, their Fig.1). | notes Fig. 6.5 | [[Synchrotron continuum]] |
+| ![spec_notes_fig6-06_the_synchrotron_function_calculated_and_fitted.png](../assets/images/spec_notes_fig6-06_the_synchrotron_function_calculated_and_fitted.png) | Figure 6.6 of Ciroi's notes: The synchrotron function calculated and fitted by Fouka & Ouichaoui (2013, their Fig.5) and plotted in logarithmic scale. | notes Fig. 6.6 | [[Synchrotron continuum]] |
+| ![spec_notes_fig7-01_the_f_e_function_for_different.png](../assets/images/spec_notes_fig7-01_the_f_e_function_for_different.png) | Figure 7.1 of Ciroi's notes: The f(E) function for different electron temperatures. The dashed line shows the lower ionization energy limit for hydrog | notes Fig. 7.1 | [[Collisional ionisation rate]] |
+| ![spec_notes_fig7-02_the_j_function_data_have_been.png](../assets/images/spec_notes_fig7-02_the_j_function_data_have_been.png) | Figure 7.2 of Ciroi's notes: The φj function. Data have been taken from Spitzer (2004, Table 5.2). | notes Fig. 7.2 | [[Recombination rate]] |
+| ![spec_notes_fig8-01_the_ionization_degree_as_a_function.png](../assets/images/spec_notes_fig8-01_the_ionization_degree_as_a_function.png) | Figure 8.1 of Ciroi's notes: The ionization degree as a function of the distance from the ionizing source in pc units. The red solid line corresponds  | notes Fig. 8.1 | [[Photoionisation balance]] |
+| ![spec_notes_fig8-02_black_body_spectrum_of_increasing_temperatures.png](../assets/images/spec_notes_fig8-02_black_body_spectrum_of_increasing_temperatures.png) | Figure 8.2 of Ciroi's notes: Black-body spectrum of increasing temperatures. The dashed lines indicate the hydrogen ionization potential (13.6 eV) and | notes Fig. 8.2 | [[Thermal continuum from stellar photosphere]] |
+| ![spec_notes_fig8-03_this_plot_taken_from_osterbrock_ferland.png](../assets/images/spec_notes_fig8-03_this_plot_taken_from_osterbrock_ferland.png) | Figure 8.3 of Ciroi's notes: This plot, taken from Osterbrock & Ferland (2006, Fig. 2.2), shows the photoionization cross-sections of H$^0$, He$^0$ an | notes Fig. 8.3 | [[Ionisation parameter and ionisation state]], [[Ionisation stratification]] |
+| ![spec_notes_fig8-04_the_ionization_degree_as_a_function.png](../assets/images/spec_notes_fig8-04_the_ionization_degree_as_a_function.png) | Figure 8.4 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 30000 K and a rad | notes Fig. 8.4 | [[Ionisation stratification]] |
+| ![spec_notes_fig8-05_the_ionization_degree_as_a_function.png](../assets/images/spec_notes_fig8-05_the_ionization_degree_as_a_function.png) | Figure 8.5 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 47000 K and a rad | notes Fig. 8.5 | [[Ionisation stratification]] |
+| ![spec_notes_fig8-06_the_ionization_degree_as_a_function.png](../assets/images/spec_notes_fig8-06_the_ionization_degree_as_a_function.png) | Figure 8.6 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 120000 K and a ra | notes Fig. 8.6 | [[Ionisation stratification]] |
+| ![spec_notes_fig9-01_thermal_balance_between_the_main_heating.png](../assets/images/spec_notes_fig9-01_thermal_balance_between_the_main_heating.png) | Figure 9.1 of Ciroi's notes: Thermal balance between the main heating and cooling mechanisms working in a H II region. The equilibrium temperatures co | notes Fig. 9.1 | [[Cooling rate in HII regions]], [[Equilibrium temperature]], [[Heating rate in HII regions]] |
+
+### Ciroi's slides, Introduction to Astronomical Spectroscopy
+
+| Figure | What it shows | Source | Used in |
+|---|---|---|---|
+| ![spec_slide02_b_i_a0_2_sin.png](../assets/images/spec_slide02_b_i_a0_2_sin.png) | Single slit diffraction, Ciroi's slides | slide 2 | [[Single slit diffraction]] |
+| ![spec_slide03_d_i_a0_2_sin.png](../assets/images/spec_slide03_d_i_a0_2_sin.png) | N slits interference, Ciroi's slides | slide 3 | [[N-slit interference and gratings]] |
+| ![spec_slide04_n_slit_pattern.png](../assets/images/spec_slide04_n_slit_pattern.png) | Intensity pattern of a grating, Ciroi's slides | slide 4 | [[N-slit interference and gratings]] |
+| ![spec_slide05_d_3b_n_25_spectral.png](../assets/images/spec_slide05_d_3b_n_25_spectral.png) | The spectrum in orders, one line, Ciroi's slides | slide 5 | [[N-slit interference and gratings]] |
+| ![spec_slide06_d_sin_m_m_0.png](../assets/images/spec_slide06_d_sin_m_m_0.png) | Orders m = 0, 1, 2 for one line, Ciroi's slides | slide 6 | [[Grating equation]] |
+| ![spec_slide08_4400_5500_6500_4400_5500.png](../assets/images/spec_slide08_4400_5500_6500_4400_5500.png) | Orders for three wavelengths, overlap, Ciroi's slides | slide 8 | [[Grating equation]] |
+| ![spec_slide09_grating_orders.png](../assets/images/spec_slide09_grating_orders.png) | Grating orders -2 to +2, Ciroi's slides | slide 9 | [[Grating equation]] |
+| ![spec_slide10_density_of_grating_lines_inclination.png](../assets/images/spec_slide10_density_of_grating_lines_inclination.png) | Grating equation, groove density and incidence angle, Ciroi's slides | slide 10 | [[Appendix D - Gratings and spectrographs]], [[Grating equation]] |
+| ![spec_slide11_boller_chivens_spectrograph_t120_asiago.png](../assets/images/spec_slide11_boller_chivens_spectrograph_t120_asiago.png) | Boller & Chivens spectrograph of the Asiago T120, Ciroi's slides | slide 11 | [[Spectrograph design]] |
+| ![spec_slide12_cos_m_x_cos_m.png](../assets/images/spec_slide12_cos_m_x_cos_m.png) | Dispersion and resolution, Ciroi's slides | slide 12 | [[Dispersion and spectral resolution]] |
+| ![spec_slide13_x_0_03_a_px.png](../assets/images/spec_slide13_x_0_03_a_px.png) | Low against high dispersion, 0.03 and 2.3 Å/px, Ciroi's slides | slide 13 | [[Dispersion and spectral resolution]] |
+| ![spec_slide14_x_0_03_a_px.png](../assets/images/spec_slide14_x_0_03_a_px.png) | Low against high dispersion, R = 15000 and 850, Ciroi's slides | slide 14 | [[Dispersion and spectral resolution]] |
+| ![spec_slide15_grating_blazed.png](../assets/images/spec_slide15_grating_blazed.png) | Blazed grating, Ciroi's slides | slide 15 | [[Appendix D - Gratings and spectrographs]], [[Blazed gratings]] |
+| ![spec_slide16_longslit_spectroscopy.png](../assets/images/spec_slide16_longslit_spectroscopy.png) | Longslit spectroscopy, Ciroi's slides | slide 16 | [[Spectrograph types]], [[Spectrum reduction pipeline]], [[Wavelength calibration]] |
+| ![spec_slide17_echelle_spectroscopy.png](../assets/images/spec_slide17_echelle_spectroscopy.png) | Echelle spectroscopy, Ciroi's slides | slide 17 | [[Echelle spectroscopy]], [[Spectrograph types]] |
+| ![spec_slide18_multiobject_spectroscopy.png](../assets/images/spec_slide18_multiobject_spectroscopy.png) | Multiobject spectroscopy, Ciroi's slides | slide 18 | [[Multi-object spectroscopy MOS]], [[Spectrograph types]] |
+| ![spec_slide19_integral_field_spectroscopy.png](../assets/images/spec_slide19_integral_field_spectroscopy.png) | Integral-field spectroscopy, Ciroi's slides | slide 19 | [[Integral-field spectroscopy IFU]], [[Spectrograph types]] |
+| ![spec_slide20_stellar_spectra_n_m_e.png](../assets/images/spec_slide20_stellar_spectra_n_m_e.png) | Stellar spectra, absorption from level n to m, Na I lines, Ciroi's slides | slide 20 | [[Selection rules]], [[Sodium and alkalis]], [[Spectroscopy_course_intro]] |
+| ![spec_slide21_25000_50000_k_9000_10000.png](../assets/images/spec_slide21_25000_50000_k_9000_10000.png) | Spectra from 25000 to 3000 K, Ciroi's slides | slide 21 | [[Spectroscopy_course_intro]], [[Why the Sequence OBAFGKM]] |
+| ![spec_slide22_stellar_classification_padre_angelo_secchi.png](../assets/images/spec_slide22_stellar_classification_padre_angelo_secchi.png) | Secchi's classes, Ciroi's slides | slide 22 | [[History of stellar classification]] |
+| ![spec_slide23_henry_draper_1837_1882_edward.png](../assets/images/spec_slide23_henry_draper_1837_1882_edward.png) | Draper and Pickering, Harvard 1899, Ciroi's slides | slide 23 | [[History of stellar classification]] |
+| ![spec_slide24_1890_draper_catalogue_of_stellar.png](../assets/images/spec_slide24_1890_draper_catalogue_of_stellar.png) | Draper Catalogue 1890 and Fleming's classes, Ciroi's slides | slide 24 | [[History of stellar classification]] |
+| ![spec_slide25_annie_jump_cannon_1863_1941.png](../assets/images/spec_slide25_annie_jump_cannon_1863_1941.png) | Annie Jump Cannon, Ciroi's slides | slide 25 | [[History of stellar classification]] |
+| ![spec_slide26_harvard_spectral_sequence.png](../assets/images/spec_slide26_harvard_spectral_sequence.png) | The Harvard spectral sequence, Ciroi's slides | slide 26 | [[Why the Sequence OBAFGKM]] |
+| ![spec_slide27_cecilia_payne_gaposchkin_1900_1979.png](../assets/images/spec_slide27_cecilia_payne_gaposchkin_1900_1979.png) | Cecilia Payne-Gaposchkin, Ciroi's slides | slide 27 | [[History of stellar classification]] |
+| ![spec_slide28_yerkes_observatory_staff_1938_philip.png](../assets/images/spec_slide28_yerkes_observatory_staff_1938_philip.png) | Yerkes, Morgan, Keenan and Kellman (MK system), Ciroi's slides | slide 28 | [[History of stellar classification]], [[MK luminosity classes]] |
+| ![spec_slide29_emission_line_stars_example_of.png](../assets/images/spec_slide29_emission_line_stars_example_of.png) | Emission line stars, a Be star, Ciroi's slides | slide 29 | [[Emission line stars]] |
+| ![spec_slide30_example_of_galactic_nova_v2491.png](../assets/images/spec_slide30_example_of_galactic_nova_v2491.png) | Galactic nova V2491 Cyg, Ciroi's slides | slide 30 | [[Galactic novae spectroscopy]] |
+| ![spec_slide31_example_of_symbiotic_star_ci.png](../assets/images/spec_slide31_example_of_symbiotic_star_ci.png) | Symbiotic star CI Cyg, Ciroi's slides | slide 31 | [[Symbiotic star spectroscopy]] |
+| ![spec_slide32_examples_of_supernovae_spectra.png](../assets/images/spec_slide32_examples_of_supernovae_spectra.png) | Supernova spectra, Ciroi's slides | slide 32 | [[Supernova spectroscopy]] |
+| ![spec_slide33_example_of_planetary_nebula_m57.png](../assets/images/spec_slide33_example_of_planetary_nebula_m57.png) | Planetary nebula M57 and H II regions, Ciroi's slides | slide 33 | [[H II region spectroscopy]], [[Planetary nebula spectroscopy]] |
+| ![spec_slide34_example_of_supernova_remnant_m1.png](../assets/images/spec_slide34_example_of_supernova_remnant_m1.png) | Supernova remnant M1, Ciroi's slides | slide 34 | [[Supernova remnant spectroscopy]] |
+| ![spec_slide35_galaxies_example_of_elliptical_galaxy.png](../assets/images/spec_slide35_galaxies_example_of_elliptical_galaxy.png) | Elliptical and Sa galaxies, Ciroi's slides | slide 35 | [[Galaxy spectroscopy by type]] |
+| ![spec_slide36_example_of_starburst_galaxy.png](../assets/images/spec_slide36_example_of_starburst_galaxy.png) | Starburst galaxy, Ciroi's slides | slide 36 | [[Galaxy spectroscopy by type]] |
+| ![spec_slide37_examples_of_agn.png](../assets/images/spec_slide37_examples_of_agn.png) | AGN spectra, Ciroi's slides | slide 37 | [[AGN spectroscopy]] |
+
+### Wikimedia Commons, credited in each zettel
+
+| Figure | What it shows | Source | Used in |
+|---|---|---|---|
+| ![wiki_2012_Transit_of_Venus_from_SF.png](../assets/images/wiki_2012_Transit_of_Venus_from_SF.png) | Wikipedia, [Limb darkening](https://en.wikipedia.org/wiki/Limb_darkening). [2012 Transit of Venus from SF.jpg](https://commons.wikimedia.org/wiki/File | Wikimedia Commons | [[Limb darkening]] |
+| ![wiki_Achernar.png](../assets/images/wiki_Achernar.png) | Wikipedia, [Be star](https://en.wikipedia.org/wiki/Be_star). [Achernar.svg](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iTh | Wikimedia Commons | [[Emission line stars]], [[Stellar v sin i from line shape]] |
+| ![wiki_Artist_s_Illustration_of_Extragalactic_Recurrent_Nova_noirla.png](../assets/images/wiki_Artist_s_Illustration_of_Extragalactic_Recurrent_Nova_noirla.png) | Wikipedia, [Nova](https://en.wikipedia.org/wiki/Nova). [Artist’s Illustration of Extragalactic Recurrent Nova (noirlab2509a).jpg](https://commons.wiki | Wikimedia Commons | [[Galactic novae spectroscopy]] |
+| ![wiki_Artists_Impression_of_R_Aquarii_A_Symbiotic_Star.png](../assets/images/wiki_Artists_Impression_of_R_Aquarii_A_Symbiotic_Star.png) | Wikipedia, [Symbiotic binary](https://en.wikipedia.org/wiki/Symbiotic_binary). [Artists Impression of R Aquarii, A Symbiotic Star.jpg](https://commons | Wikimedia Commons | [[Symbiotic star spectroscopy]] |
+| ![wiki_Atomic_orbitals_n123_m_eigenstates.png](../assets/images/wiki_Atomic_orbitals_n123_m_eigenstates.png) | Wikipedia, [Quantum number](https://en.wikipedia.org/wiki/Quantum_number). [Atomic orbitals n123 m-eigenstates.png](https://commons.wikimedia.org/wiki | Wikimedia Commons | [[Quantum numbers and atomic states]] |
+| ![wiki_Black_body.png](../assets/images/wiki_Black_body.png) | [Black body.svg](https://commons.wikimedia.org/wiki/File:Black_body.svg), Darth Kule, Public domain, via Wikimedia Commons. | Wikimedia Commons | [[Source function]] |
+| ![wiki_Blazed_grating.png](../assets/images/wiki_Blazed_grating.png) | [Blazed grating.svg](https://commons.wikimedia.org/wiki/File:Blazed_grating.svg), User:Patrick87, Public domain, via Wikimedia Commons. | Wikimedia Commons | [[Blazed gratings]] |
+| ![wiki_Bohr_atom_model.png](../assets/images/wiki_Bohr_atom_model.png) | [Bohr atom model.svg](https://commons.wikimedia.org/wiki/File:Bohr_atom_model.svg), JabberWok at English Wikipedia, CC BY-SA 3.0, via Wikimedia Common | Wikimedia Commons | [[Rydberg-Ritz formula]] |
+| ![wiki_Boltzmann_distribution_graph.png](../assets/images/wiki_Boltzmann_distribution_graph.png) | Wikipedia, [Boltzmann distribution](https://en.wikipedia.org/wiki/Boltzmann_distribution). [Boltzmann distribution graph.svg](https://commons.wikimedi | Wikimedia Commons | [[Population of excited levels]] |
+| ![wiki_Bremsstrahlung.png](../assets/images/wiki_Bremsstrahlung.png) | Wikipedia, [Bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung). [Bremsstrahlung.svg](https://commons.wikimedia.org/wiki/File:Bremsstrahlung | Wikimedia Commons | [[Free-free continuum]] |
+| ![wiki_Crab_Nebula.png](../assets/images/wiki_Crab_Nebula.png) | Wikipedia, [Supernova remnant](https://en.wikipedia.org/wiki/Supernova_remnant). [Crab Nebula.jpg](https://commons.wikimedia.org/wiki/File:Crab_Nebula | Wikimedia Commons | [[Supernova remnant spectroscopy]] |
+| ![wiki_Curve_of_growth.png](../assets/images/wiki_Curve_of_growth.png) | Wikipedia, [Curve of growth](https://en.wikipedia.org/wiki/Curve_of_growth). [Curve of growth.svg](https://commons.wikimedia.org/wiki/File:Curve_of_gr | Wikimedia Commons | [[Curve of growth]] |
+| ![wiki_Definition_of_equivalent_width.png](../assets/images/wiki_Definition_of_equivalent_width.png) | Wikipedia, [Equivalent width](https://en.wikipedia.org/wiki/Equivalent_width). [Definition of equivalent width.svg](https://commons.wikimedia.org/wiki | Wikimedia Commons | [[Equivalent width]] |
+| ![wiki_Degenerate_energy_levels.png](../assets/images/wiki_Degenerate_energy_levels.png) | Wikipedia, [Degenerate energy levels](https://en.wikipedia.org/wiki/Degenerate_energy_levels). [Degenerate energy levels.svg](https://commons.wikimedi | Wikimedia Commons | [[Statistical weight g]] |
+| ![wiki_Diffraction_grating.png](../assets/images/wiki_Diffraction_grating.png) | Wikipedia, [Diffraction grating](https://en.wikipedia.org/wiki/Diffraction_grating). [Diffraction grating.jpg](https://commons.wikimedia.org/wiki/File | Wikimedia Commons | [[N-slit interference and gratings]] |
+| ![wiki_Doppler_Broadening_Example.png](../assets/images/wiki_Doppler_Broadening_Example.png) | Wikipedia, [Doppler broadening](https://en.wikipedia.org/wiki/Doppler_broadening). [Doppler Broadening Example.png](https://commons.wikimedia.org/wiki | Wikimedia Commons | [[Thermal Doppler broadening]] |
+| ![wiki_Echelle_Principle.png](../assets/images/wiki_Echelle_Principle.png) | Wikipedia, [Echelle grating](https://en.wikipedia.org/wiki/Echelle_grating). [Echelle Principle.svg](https://commons.wikimedia.org/wiki/File:Echelle_P | Wikimedia Commons | [[Echelle spectroscopy]] |
+| ![wiki_Electron_Ionization.png](../assets/images/wiki_Electron_Ionization.png) | Wikipedia, [Electron ionization](https://en.wikipedia.org/wiki/Electron_ionization). [Electron Ionization.svg](https://commons.wikimedia.org/wiki/File | Wikimedia Commons | [[Collisional ionisation rate]] |
+| ![wiki_Electron_orbitals.png](../assets/images/wiki_Electron_orbitals.png) | [Electron orbitals.svg](https://commons.wikimedia.org/wiki/File:Electron_orbitals.svg), Patricia.fidi, Public domain, via Wikimedia Commons. | Wikimedia Commons | [[Pauli principle and electron configurations]] |
+| ![wiki_Emission_spectrum_H.png](../assets/images/wiki_Emission_spectrum_H.png) | [Emission spectrum-H.svg](https://commons.wikimedia.org/wiki/File:Emission_spectrum-H.svg), Merikanto, Adrignola, CC0, via Wikimedia Commons. | Wikimedia Commons | [[Optically thin recombination lines]] |
+| ![wiki_Fraunhofer_lines.png](../assets/images/wiki_Fraunhofer_lines.png) | [Fraunhofer lines.svg](https://commons.wikimedia.org/wiki/File:Fraunhofer_lines.svg), Fraunhofer_lines.jpg: nl:Gebruiker:MaureenV Spectrum-sRGB.svg: P | Wikimedia Commons | [[Absorption coefficient and oscillator strength]], [[Magnesium and alkali earths]], [[Sodium and alkalis]] |
+| ![wiki_HR_diag_no_text_2.png](../assets/images/wiki_HR_diag_no_text_2.png) | Wikipedia, [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification). [HR-diag-no-text-2.svg](https://commons.wikimedia.org/wiki/ | Wikimedia Commons | [[Why the Sequence OBAFGKM]] |
+| ![wiki_Highest_resolution_photo_of_Sun_NSF_as_of_January_20_2020.png](../assets/images/wiki_Highest_resolution_photo_of_Sun_NSF_as_of_January_20_2020.png) | Wikipedia, [Photosphere](https://en.wikipedia.org/wiki/Photosphere). [Highest resolution photo of Sun (NSF) as of January 20, 2020.jpg](https://common | Wikimedia Commons | [[Thermal continuum from stellar photosphere]] |
+| ![wiki_Hydrogen_spectrum.png](../assets/images/wiki_Hydrogen_spectrum.png) | Wikipedia, [Hydrogen spectral series](https://en.wikipedia.org/wiki/Hydrogen_spectral_series). [Hydrogen spectrum.svg](https://commons.wikimedia.org/w | Wikimedia Commons | [[Hydrogen spectral series]] |
+| ![wiki_Hydrogen_transitions.png](../assets/images/wiki_Hydrogen_transitions.png) | [Hydrogen transitions.svg](https://commons.wikimedia.org/wiki/File:Hydrogen_transitions.svg), A_hidrogen_szinkepei.jpg: User:Szdori derivative work: O | Wikimedia Commons | [[Rydberg-Ritz formula]] |
+| ![wiki_Inverse_square_law.png](../assets/images/wiki_Inverse_square_law.png) | Wikipedia, [Inverse-square law](https://en.wikipedia.org/wiki/Inverse-square_law). [Inverse square law.svg](https://commons.wikimedia.org/wiki/File:In | Wikimedia Commons | [[Dilution factor]] |
+| ![wiki_LS_coupling.png](../assets/images/wiki_LS_coupling.png) | [LS coupling.svg](https://commons.wikimedia.org/wiki/File:LS_coupling.svg), Maschen, Public domain, via Wikimedia Commons. | Wikimedia Commons | [[Russell-Saunders LS coupling]] |
+| ![wiki_NASA_Icarus_BlueSuperGiantSpectrum_Hubble_20180402.png](../assets/images/wiki_NASA_Icarus_BlueSuperGiantSpectrum_Hubble_20180402.png) | Wikipedia, [Balmer jump](https://en.wikipedia.org/wiki/Balmer_jump). [NASA-Icarus-BlueSuperGiantSpectrum-Hubble-20180402.png](https://commons.wikimedi | Wikimedia Commons | [[Balmer continuum]] |
+| ![wiki_Nursery_of_New_Stars_GPN_2000_000972.png](../assets/images/wiki_Nursery_of_New_Stars_GPN_2000_000972.png) | Wikipedia, [H II region](https://en.wikipedia.org/wiki/H_II_region). [Nursery of New Stars - GPN-2000-000972.jpg](https://commons.wikimedia.org/wiki/F | Wikimedia Commons | [[Heating rate in HII regions]] |
+| ![wiki_Planetary_nebulae_with_annotated_information.png](../assets/images/wiki_Planetary_nebulae_with_annotated_information.png) | Wikipedia, [Planetary nebula](https://en.wikipedia.org/wiki/Planetary_nebula). [Planetary nebulae with annotated information.jpg](https://commons.wiki | Wikimedia Commons | [[Planetary nebula spectroscopy]] |
+| ![wiki_Principle_of_Integral_Field_Spectroscopy.png](../assets/images/wiki_Principle_of_Integral_Field_Spectroscopy.png) | Wikipedia, [Integral field spectrograph](https://en.wikipedia.org/wiki/Integral_field_spectrograph). [Principle of Integral Field Spectroscopy.jpg](ht | Wikimedia Commons | [[Integral-field spectroscopy IFU]] |
+| ![wiki_Radialgeschwindigkeit.png](../assets/images/wiki_Radialgeschwindigkeit.png) | Wikipedia, [Radial velocity](https://en.wikipedia.org/wiki/Radial_velocity). [Radialgeschwindigkeit.gif](https://commons.wikimedia.org/wiki/File:Radia | Wikimedia Commons | [[Stellar velocity from Doppler shift]] |
+| ![wiki_Redshift.png](../assets/images/wiki_Redshift.png) | Wikipedia, [Redshift](https://en.wikipedia.org/wiki/Redshift). [Redshift.svg](https://commons.wikimedia.org/wiki/File:Redshift.svg), Georg Wiora (Dr.  | Wikimedia Commons | [[Spectroscopic redshift from line shifts]] |
+| ![wiki_Rosette_nebula_Lanoue.png](../assets/images/wiki_Rosette_nebula_Lanoue.png) | Wikipedia, [Strömgren sphere](https://en.wikipedia.org/wiki/Str%C3%B6mgren_sphere). [Rosette nebula Lanoue.png](https://commons.wikimedia.org/wiki/Fil | Wikimedia Commons | [[Ionisation stratification]] |
+| ![wiki_SN1994D.png](../assets/images/wiki_SN1994D.png) | Wikipedia, [Supernova](https://en.wikipedia.org/wiki/Supernova). [SN1994D.jpg](https://commons.wikimedia.org/wiki/File:SN1994D.jpg), NASA/ESA, The Hub | Wikimedia Commons | [[Supernova spectroscopy]] |
+| ![wiki_STScI_01F686BHJ60D8GR8VVRMA21V8J.png](../assets/images/wiki_STScI_01F686BHJ60D8GR8VVRMA21V8J.png) | Wikipedia, [Photodissociation region](https://en.wikipedia.org/wiki/Photodissociation_region). [STScI-01F686BHJ60D8GR8VVRMA21V8J.png](https://commons. | Wikimedia Commons | [[Photodissociation regions PDRs]] |
+| ![wiki_Single_slit_diffraction_graph.png](../assets/images/wiki_Single_slit_diffraction_graph.png) | [Single-slit-diffraction-graph.svg](https://commons.wikimedia.org/wiki/File:Single-slit-diffraction-graph.svg), Nmurdoch, Public domain, via Wikimedia | Wikimedia Commons | [[Single slit diffraction]] |
+| ![wiki_Solar_eclipse_1999_4.png](../assets/images/wiki_Solar_eclipse_1999_4.png) | Wikipedia, [Stellar atmosphere](https://en.wikipedia.org/wiki/Stellar_atmosphere). [Solar eclipse 1999 4.jpg](https://commons.wikimedia.org/wiki/File: | Wikimedia Commons | [[Stellar atmosphere structure]] |
+| ![wiki_Solar_spectrum_en.png](../assets/images/wiki_Solar_spectrum_en.png) | [Solar spectrum en.svg](https://commons.wikimedia.org/wiki/File:Solar_spectrum_en.svg), Robert A. Rohde, CC BY-SA 3.0, via Wikimedia Commons. | Wikimedia Commons | [[Continuum opacity sources]] |
+| ![wiki_Spectrometer.png](../assets/images/wiki_Spectrometer.png) | Wikipedia, [Optical spectrometer](https://en.wikipedia.org/wiki/Optical_spectrometer). [Spectrometer.svg](https://commons.wikimedia.org/wiki/File:Spec | Wikimedia Commons | [[Spectrograph types]] |
+| ![wiki_Spectrum_of_blue_sky.png](../assets/images/wiki_Spectrum_of_blue_sky.png) | Wikipedia, [Fraunhofer lines](https://en.wikipedia.org/wiki/Fraunhofer_lines). [Spectrum of blue sky.svg](https://commons.wikimedia.org/wiki/File:Spec | Wikimedia Commons | [[Calcium and CaII H+K]] |
+| ![wiki_Star_Spectroscope.png](../assets/images/wiki_Star_Spectroscope.png) | Wikipedia, [Astronomical spectroscopy](https://en.wikipedia.org/wiki/Astronomical_spectroscopy). [Star-Spectroscope.jpg](https://commons.wikimedia.org | Wikimedia Commons | [[Wavelength calibration]] |
+| ![wiki_The_dark_nebula_LDN_483.png](../assets/images/wiki_The_dark_nebula_LDN_483.png) | Wikipedia, [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29). [The dark nebula LDN 483.jpg](https://commons.wikimedia | Wikimedia Commons | [[Dust extinction in nebulae]] |
+| ![wiki_Visible_spectrum_of_hydrogen.png](../assets/images/wiki_Visible_spectrum_of_hydrogen.png) | [Visible spectrum of hydrogen.jpg](https://commons.wikimedia.org/wiki/File:Visible_spectrum_of_hydrogen.jpg), Jan Homann, CC BY-SA 3.0, via Wikimedia  | Wikimedia Commons | [[Hydrogen spectral series]] |
+| ![wiki_VoigtPDF.png](../assets/images/wiki_VoigtPDF.png) | Wikipedia, [Voigt profile](https://en.wikipedia.org/wiki/Voigt_profile). [VoigtPDF.svg](https://commons.wikimedia.org/wiki/File:VoigtPDF.svg), Shiyu J | Wikimedia Commons | [[Voigt profile]] |
+
+### Older images already in the folder
+
+These came from earlier passes and are embedded directly in [[Stellar spectral types OBAFGKM]], [[Stellar spectra and spectral classification]] and the grating zettels: `HI_pop_T.png`, `Halfa_stelle.png`, `HeI_HeII_pop_T.png`, `HeI_HeII_stelle.png`, `HeI_NaI_stelle.png`, `HeI_pop_T.png`, `MgI_pop_T.png`, `MgI_stelle.png`, `NaI_pop_T.png`, `spec_optics_p03.png`, `spec_optics_p08.png`, `spec_optics_p14.png`, `spec_optics_p20.png`, `spec_optics_p26.png`, `spec_optics_p32.png`, `spec_theory_p104.png`, `spec_theory_p12.png`, `spec_theory_p28.png`, `spec_theory_p45.png`, `spec_theory_p62.png`, `spec_theory_p85.png`.
 
 ---
 
@@ -370,7 +499,7 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 | [[Recombination rate]] | [Carrier generation and recombination](https://en.wikipedia.org/wiki/Carrier_generation_and_recombination) |  |  |
 | [[Rotational broadening]] | [Stellar rotation](https://en.wikipedia.org/wiki/Stellar_rotation) |  | Commons |
 | [[Russell-Saunders LS coupling]] | [Angular momentum coupling](https://en.wikipedia.org/wiki/Angular_momentum_coupling) |  |  |
-| [[Rydberg-Ritz formula]] | [Rydberg–Ritz combination principle](https://en.wikipedia.org/wiki/Rydberg%E2%80%93Ritz_combination_principle) |  |  |
+| [[Rydberg-Ritz formula]] | [Rydberg-Ritz combination principle](https://en.wikipedia.org/wiki/Rydberg%E2%80%93Ritz_combination_principle) |  |  |
 | [[Saha equation and recombination]] | [Saha ionization equation](https://en.wikipedia.org/wiki/Saha_ionization_equation) |  |  |
 | [[Saha ionisation equation]] | [Saha ionization equation](https://en.wikipedia.org/wiki/Saha_ionization_equation) |  |  |
 | [[Selection rules]] | [Selection rule](https://en.wikipedia.org/wiki/Selection_rule) |  |  |
@@ -461,7 +590,6 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
      - In the low-density limit ($n_e \ll n_{\rm crit} \sim 10^3\,{\rm cm}^{-3}$), every collisional excitation leads to a photon. The ratio reflects statistical weights: $\frac{I(6716)}{I(6731)} = \frac{g_1}{g_2} = \frac{6}{4} = 1.5$.
      - In the high-density limit ($n_e \gg n_{\rm crit}$), collisional de-excitation thermalizes levels to Boltzmann distribution: $\frac{I(6716)}{I(6731)} = \frac{g_1 A_1}{g_2 A_2} = \frac{6(2.6)}{4(8.8)} \approx 0.44$.
      - Between $n_e \sim 10^2$ and $10^4\,{\rm cm}^{-3}$, the ratio drops monotonically from 1.5 to 0.44, providing a clean **nebular densitometer**!
-
 
 ---
 

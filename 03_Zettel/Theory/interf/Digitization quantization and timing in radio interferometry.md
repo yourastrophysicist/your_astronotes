@@ -62,11 +62,19 @@ digitization turns the IF voltage into a digital stream, quantization controls p
 
 ## scientific figure
 
-![07_Images/Interferometry/digitization_quantization_sampling.svg](../../../assets/images/digitization_quantization_sampling.svg)
+![digitization_quantization_sampling.svg](../../../assets/images/digitization_quantization_sampling.svg)
 
 reading cue: after downconversion, the interferometer turns voltages into timed digital samples. the correlator can only compare antennas correctly if sampling, quantization, and timing are controlled.
 
 source: local study diagram generated from a sampled and quantized voltage model.
+
+## see also
+
+- [[Downconversion of signals in radio interferometers]]
+- [[Two-element correlator]]
+- [[Very Long Baseline Interferometry VLBI]]
+- [[Radio interferometer architecture]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -78,21 +86,10 @@ source: local study diagram generated from a sampled and quantized voltage model
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Downconversion of signals in radio interferometers]]
-- [[Two-element correlator]]
-- [[Very Long Baseline Interferometry VLBI]]
-- [[Radio interferometer architecture]]
-
-
-
 ## Linked References
 
 - [[Downconversion of signals in radio interferometers]]
 - [[Figure bank - interferometry]]
 - [[Radio interferometer architecture]]
 - [[Astronomical_Interferometry_MOC]]
-
 

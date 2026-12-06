@@ -69,20 +69,17 @@ the historical terms "early-type" and "late-type" were introduced by Hubble unde
 ## 3. observational graph literacy and ASCII blueprints
 
 ### diagram 1 - the Hubble tuning fork classification scheme
-```text
-                         /---- Sa -------- Sb -------- Sc -------- Sd ----\
-                        /                                                  \
-  E0 -- E3 -- E5 -- E7 - S0                                                 Irr
-                        \                                                  /
-                         \--- SBa ------- SBb ------- SBc ------- SBd ----/
+![commons_hubble_sequence_photo.png](../../assets/images/commons_hubble_sequence_photo.png)
 
-  Parameter Trends (Left to Right) -
-  - Bulge-to-Disk Ratio B/D   - High (~0.5 - 1.0) -----------> Low (~0.0)
-  - Spiral Arm Pitch Angle psi- Tightly Wound --------------> Open / Unwound
-  - Cold Gas Fraction M_HI/M* - Negligible (< 1%) ----------> Dominant (> 50%)
-  - Specific Star Formation   - Quiescent (< 10^-12/yr) ----> Active (~10^-9/yr)
-  - Kinematic Support V/sigma - Pressure-supported ---------> Rotationally supported
-```
+*The Hubble tuning fork: ellipticals E0 to E7, lenticulars S0, then normal (Sa, Sb, Sc) and barred (SBa, SBb, SBc) spirals. Image: Wikimedia Commons, 'Hubble sequence photo.png', CC BY-SA 3.0.*
+
+| Trend from early (E) to late (Sd, Irr) | Early types | Late types |
+| :--- | :--- | :--- |
+| Bulge-to-disk ratio B/D | high (about 0.5 to 1) | low (about 0) |
+| Spiral arm pitch angle | tightly wound | open |
+| Cold gas fraction $M_{\rm HI}/M_*$ | negligible (below 1%) | dominant (above 50%) |
+| Specific star formation rate | quiescent (below $10^{-12}$ yr⁻¹) | active (about $10^{-9}$ yr⁻¹) |
+| Kinematic support $V/\sigma$ | pressure supported | rotation supported |
 
 ---
 
@@ -128,8 +125,6 @@ when asked by Prof. Pizzella - *"Draw the Hubble tuning fork, define the quantit
 - [[De Vaucouleurs and exponential profiles]] - classical empirical surface brightness profiles.
 - [[Galaxy color, density and morphology]] - Dressler morphology-density relation in galaxy clusters.
 
-
-
 ## worked example
 
 an elliptical galaxy with axis ratio $b/a = 0.6$ is classified $n = 10(1 - 0.6) = 4$, an E4. the same galaxy seen along its short axis would be an E0. so the class depends on the angle of view, and the true flattening is found only statistically.
@@ -139,18 +134,6 @@ an elliptical galaxy with axis ratio $b/a = 0.6$ is classified $n = 10(1 - 0.6) 
 - early type and late type do not mean old and young. Hubble's evolutionary guess was wrong, but the names stayed.
 - an elliptical with $b/a$ below 0.3 is not seen. flatter systems are disks.
 - the class of a galaxy at high redshift is affected by surface brightness dimming and by the change of rest-frame band.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Hubble sequence|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_Tuning_Fork_diagram.svg?width=600)
-*Lead figure of the Wikipedia article Hubble sequence* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hubble_Tuning_Fork_diagram.svg), Cosmogoblin, CC0, as used on the Wikipedia article [Hubble sequence](https://en.wikipedia.org/wiki/Hubble_sequence))
-
-- **Hubble sequence**. "The Hubble sequence is a morphological classification scheme for galaxies published by Edwin Hubble in 1926. It is often colloquially known as the Hubble tuning-fork diagram because the shape in which it is traditionally represented resembles a tuning fork. It was invented by John Henry Reynolds and Sir James Jeans." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble_sequence))
-- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## linked references
 
@@ -165,4 +148,14 @@ an elliptical galaxy with axis ratio $b/a = 0.6$ is classified $n = 10(1 - 0.6) 
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Hubble sequence|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_Tuning_Fork_diagram.svg?width=600)
+*Lead figure of the Wikipedia article Hubble sequence* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hubble_Tuning_Fork_diagram.svg), Cosmogoblin, CC0, as used on the Wikipedia article [Hubble sequence](https://en.wikipedia.org/wiki/Hubble_sequence))
+
+- **Hubble sequence**. "The Hubble sequence is a morphological classification scheme for galaxies published by Edwin Hubble in 1926. It is often colloquially known as the Hubble tuning-fork diagram because the shape in which it is traditionally represented resembles a tuning fork. It was invented by John Henry Reynolds and Sir James Jeans." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble_sequence))
+- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->

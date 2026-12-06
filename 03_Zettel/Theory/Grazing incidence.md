@@ -29,12 +29,12 @@ X-rays barely bend when passing through materials, because the refractive index 
 
 If you tried to build a lens, the bending would be so weak, that the focal point ends up tens of meters away, which is too far for a single spacecraft.
   Making the lens thicker to compensate does not help either,
-	  because the X-rays would simply be absorbed before passing through due to the large [[Photoelectric absorption\|absorption coefficient]] 
+	  because the X-rays would simply be absorbed before passing through due to the large [[Photoelectric absorption|absorption coefficient]] 
 - So lenses are completely ruled out.
 
   The only option is mirrors, 
 	  but even there, $\delta$ being so small means a mirror at normal incidence reflects almost nothing
-  The solution is to hit the mirror at an extremely shallow angle, known as [[Grazing incidence\|grazing incidence]]
+  The solution is to hit the mirror at an extremely shallow angle, known as [[Grazing incidence|grazing incidence]]
 	  where total external reflection becomes possible
 
 **This is why X-ray telescopes look fundamentally different from optical ones**, the geometry is entirely dictated by the need to keep photons nearly parallel to the mirror surface
@@ -81,7 +81,6 @@ $$\theta_c \propto \frac{\sqrt{\rho}}{E}$$
   **Only a near-total reflection is really possible**
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -92,7 +91,6 @@ $$\theta_c \propto \frac{\sqrt{\rho}}{E}$$
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Effective Area]]
@@ -100,5 +98,4 @@ $$\theta_c \propto \frac{\sqrt{\rho}}{E}$$
 - [[Photoelectric absorption]]
 - [[Wolter Telescope]]
 - [[Lab_High-Energy_MOC]]
-
 

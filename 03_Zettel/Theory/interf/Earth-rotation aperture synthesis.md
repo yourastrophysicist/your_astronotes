@@ -90,40 +90,25 @@ modern arrays just take it for granted.
 
 ## the practical workflow
 
-```
-schedule observation
-   ↓
-target tracked from rise to set
-   ↓
-visibilities recorded continuously (every few seconds)
-   ↓
-(u, v) coverage = many ellipse arcs per baseline
-   ↓
-gridded onto a regular (u, v) grid for FFT
-   ↓
-inverse FFT → dirty image
-   ↓
-CLEAN → final image
+```mermaid
+flowchart TD
+    A["schedule the observation"] --> B["track the target from rise to set"]
+    B --> C["record visibilities every few seconds"]
+    C --> D["(u,v) coverage: one ellipse arc per baseline"]
+    D --> E["grid onto a regular (u,v) grid for the FFT"]
+    E --> F["inverse FFT: dirty image"]
+    F --> G["CLEAN: final image"]
 ```
 
 every step is automated in CASA / AIPS / CARMA pipelines.
 
 ## scientific figure
 
-![07_Images/Interferometry/uv_coverage_dirty_beam_demo.png](../../../assets/images/uv_coverage_dirty_beam_demo.png)
+![uv_coverage_dirty_beam_demo.png](../../../assets/images/uv_coverage_dirty_beam_demo.png)
 
 reading cue: Earth rotation turns one physical baseline into a track through the $(u,v)$ plane. more hour-angle coverage means more Fourier samples and a cleaner synthesized beam.
 
 source: local synthetic demo generated from rotating projected baselines.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Aperture synthesis**. "Aperture synthesis or synthesis imaging is a type of interferometry that mixes signals from a collection of telescopes to produce images having the same angular resolution as an instrument the size of the entire collection." ([Wikipedia](https://en.wikipedia.org/wiki/Aperture_synthesis))
-- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -135,7 +120,14 @@ source: local synthetic demo generated from rotating projected baselines.
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Aperture synthesis**. "Aperture synthesis or synthesis imaging is a type of interferometry that mixes signals from a collection of telescopes to produce images having the same angular resolution as an instrument the size of the entire collection." ([Wikipedia](https://en.wikipedia.org/wiki/Aperture_synthesis))
+- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aperture synthesis principle]]
@@ -143,5 +135,4 @@ source: local synthetic demo generated from rotating projected baselines.
 - [[Optimal array geometry]]
 - [[The (u, v) plane]]
 - [[Astronomical_Interferometry_MOC]]
-
 

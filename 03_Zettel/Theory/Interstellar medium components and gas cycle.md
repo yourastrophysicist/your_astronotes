@@ -106,17 +106,6 @@ molecular clouds are the exception, held by their own gravity at $nT \sim 10^5$.
 - H$_2$ has no dipole moment and cannot be seen directly in cold gas. it is traced through CO with a conversion factor that is uncertain by a factor of two.
 - the gas cycle is not closed. galaxies accrete fresh gas and lose some to winds.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Interstellar medium|500](https://commons.wikimedia.org/wiki/Special:FilePath/WHAM_survey.png?width=600)
-*Lead figure of the Wikipedia article Interstellar medium* ([Commons file page](https://commons.wikimedia.org/wiki/File:WHAM_survey.png), Haffner, L. M.; Reynolds, R. J.; Tufte, S. L.; Madsen, G. J.; Jaehnig, K. P.; Percival, J. W. (December 2003). "The Wisc, Attribution, as used on the Wikipedia article [Interstellar medium](https://en.wikipedia.org/wiki/Interstellar_medium))
-
-- **Interstellar medium**. "The interstellar medium (ISM) is the matter and radiation that exists in the space between the star systems in a galaxy. This matter includes gas in ionic, atomic, and molecular form, as well as dust and cosmic rays. It fills interstellar space and blends smoothly into the surrounding intergalactic medium." ([Wikipedia](https://en.wikipedia.org/wiki/Interstellar_medium))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -127,7 +116,16 @@ molecular clouds are the exception, held by their own gravity at $nT \sim 10^5$.
 - [[Interstellar absorption]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Interstellar medium|500](https://commons.wikimedia.org/wiki/Special:FilePath/WHAM_survey.png?width=600)
+*Lead figure of the Wikipedia article Interstellar medium* ([Commons file page](https://commons.wikimedia.org/wiki/File:WHAM_survey.png), Haffner, L. M.; Reynolds, R. J.; Tufte, S. L.; Madsen, G. J.; Jaehnig, K. P.; Percival, J. W. (December 2003). "The Wisc, Attribution, as used on the Wikipedia article [Interstellar medium](https://en.wikipedia.org/wiki/Interstellar_medium))
+
+- **Interstellar medium**. "The interstellar medium (ISM) is the matter and radiation that exists in the space between the star systems in a galaxy. This matter includes gas in ionic, atomic, and molecular form, as well as dust and cosmic rays. It fills interstellar space and blends smoothly into the surrounding intergalactic medium." ([Wikipedia](https://en.wikipedia.org/wiki/Interstellar_medium))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Galactic coordinate system]]
@@ -135,10 +133,9 @@ molecular clouds are the exception, held by their own gravity at $nT \sim 10^5$.
 - [[Interstellar absorption]]
 - [[Milky Way structure]]
 - [[Molecular clouds]]
-- Multi-phase structure of the interstellar medium
+- [[Multi-phase structure of the interstellar medium]]
 - [[Spiral arm kinematics]]
 - [[Stellar populations I II III]]
-- Astrophysics_of_the_Interstellar_Medium_MOC
+- [[Astrophysics_of_the_Interstellar_Medium_MOC]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

@@ -11,7 +11,7 @@ $$\boxed{I(R) = I_e \exp\left\{ -b_n \left[ \left(\frac{R}{R_e}\right)^{1/n} - 1
 The physical parameters.
 - $R_e$ - **Effective radius** (half-light radius), enclosing $50\%$ of the total projected light.
 - $I_e$ - Surface brightness at the effective radius, $I(R_e) = I_e$.
-- $n$ - **Sérsic index** (shape parameter). High $n$ produces a steep central cusp and extended outer wings, low $n$ produces a flat core and sharp truncation.
+- $n$ - **Sérsic index** (shape parameter). High $n$ produces a steep central cusp and extended outer wings; low $n$ produces a flat core and sharp truncation.
 - $b_n$ - Dimensionless constant uniquely determined by $n$ such that $R_e$ encloses half the total luminosity.
 
 ---
@@ -113,18 +113,6 @@ For a de Vaucouleurs profile ($n=4$) - $\langle I \rangle_e \approx 3.607 I_e$, 
 
 ---
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Sérsic profile|500](https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%A9rsic_models_with_different_%28n%29_indices.jpg?width=600)
-*Lead figure of the Wikipedia article Sérsic profile* ([Commons file page](https://commons.wikimedia.org/wiki/File:S%C3%A9rsic_models_with_different_%28n%29_indices.jpg), User:Fbot, Public domain, as used on the Wikipedia article [Sérsic profile](https://en.wikipedia.org/wiki/S%C3%A9rsic_profile))
-
-- **Sérsic profile**. "The Sérsic profile (or Sérsic model or Sérsic's law) is a mathematical function that describes how the intensity I $I$ of a galaxy varies with distance R $R$ from its center. It is a generalization of de Vaucouleurs' law. José Luis Sérsic first published his law in 1963." ([Wikipedia](https://en.wikipedia.org/wiki/S%C3%A9rsic_profile))
-- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[De Vaucouleurs and exponential profiles]]
@@ -191,7 +179,17 @@ For a de Vaucouleurs profile ($n=4$) - $\langle I \rangle_e \approx 3.607 I_e$, 
 ![gal_ell-20.png](../../assets/images/gal_ell-20.png)
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Sérsic profile|500](https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%A9rsic_models_with_different_%28n%29_indices.jpg?width=600)
+*Lead figure of the Wikipedia article Sérsic profile* ([Commons file page](https://commons.wikimedia.org/wiki/File:S%C3%A9rsic_models_with_different_%28n%29_indices.jpg), User:Fbot, Public domain, as used on the Wikipedia article [Sérsic profile](https://en.wikipedia.org/wiki/S%C3%A9rsic_profile))
+
+- **Sérsic profile**. "The Sérsic profile (or Sérsic model or Sérsic's law) is a mathematical function that describes how the intensity I $I$ of a galaxy varies with distance R $R$ from its center. It is a generalization of de Vaucouleurs' law. José Luis Sérsic first published his law in 1963." ([Wikipedia](https://en.wikipedia.org/wiki/S%C3%A9rsic_profile))
+- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CAS galaxy classification]]
@@ -201,5 +199,4 @@ For a de Vaucouleurs profile ($n=4$) - $\langle I \rangle_e \approx 3.607 I_e$, 
 - [[Kormendy relation]]
 - [[Petrosian radius]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

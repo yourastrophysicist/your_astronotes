@@ -87,18 +87,6 @@ the Strehl ratio for a residual wavefront error of $\lambda/14$ rms is $S = e^{-
 - a laser guide star cannot measure the overall tilt of the wavefront, so a natural star is still needed for that.
 - the system must run faster than the coherence time, hundreds to thousands of times per second.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Adaptive optics|500](https://commons.wikimedia.org/wiki/Special:FilePath/Adaptive_optics.gif?width=600)
-*Lead figure of the Wikipedia article Adaptive optics* ([Commons file page](https://commons.wikimedia.org/wiki/File:Adaptive_optics.gif), Jacopo Bertolotti, CC0, as used on the Wikipedia article [Adaptive optics](https://en.wikipedia.org/wiki/Adaptive_optics))
-
-- **Adaptive optics**. "Adaptive optics (AO) is a technique of precisely deforming a mirror in order to compensate for light distortion. It is used in astronomical telescopes and laser communication systems to remove the effects of atmospheric distortion, in microscopy, optical fabrication and in retinal imaging systems (ophthalmoscopy) to reduce optical aberrations." ([Wikipedia](https://en.wikipedia.org/wiki/Adaptive_optics))
-- **Adaptive Optics for Astronomy**. "Adaptive Optics is a prime example of how progress in observational astronomy can be driven by technological developments." ([arXiv:1201.5741](https://arxiv.org/abs/1201.5741))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Atmospheric seeing]]
@@ -128,7 +116,17 @@ the Strehl ratio for a residual wavefront error of $\lambda/14$ rms is $S = e^{-
 *Laser Guide Stars (LGS): sodium layer (90 km) vs Rayleigh beacon, cone effect, Strehl ratio.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Adaptive optics|500](https://commons.wikimedia.org/wiki/Special:FilePath/Adaptive_optics.gif?width=600)
+*Lead figure of the Wikipedia article Adaptive optics* ([Commons file page](https://commons.wikimedia.org/wiki/File:Adaptive_optics.gif), Jacopo Bertolotti, CC0, as used on the Wikipedia article [Adaptive optics](https://en.wikipedia.org/wiki/Adaptive_optics))
+
+- **Adaptive optics**. "Adaptive optics (AO) is a technique of precisely deforming a mirror in order to compensate for light distortion. It is used in astronomical telescopes and laser communication systems to remove the effects of atmospheric distortion, in microscopy, optical fabrication and in retinal imaging systems (ophthalmoscopy) to reduce optical aberrations." ([Wikipedia](https://en.wikipedia.org/wiki/Adaptive_optics))
+- **Adaptive Optics for Astronomy**. "Adaptive Optics is a prime example of how progress in observational astronomy can be driven by technological developments." ([arXiv:1201.5741](https://arxiv.org/abs/1201.5741))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric dispersion]]
@@ -138,3 +136,4 @@ the Strehl ratio for a residual wavefront error of $\lambda/14$ rms is $S = e^{-
 - [[Earth atmosphere for observations]]
 - [[Astronomical_Interferometry_MOC]]
 - [[Observational_Astrophysics_MOC]]
+

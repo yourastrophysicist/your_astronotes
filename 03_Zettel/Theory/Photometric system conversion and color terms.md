@@ -4,6 +4,8 @@ title: "Photometric system conversion and color terms"
 ---
 magnitudes in two photometric systems cannot in general be related by a single constant offset. you need a **color term** because different filter throughputs sample the SED differently, and the correction depends on the source's spectral shape (e.g. its temperature). this is the core point of `obs6.pdf`.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 59, 126-134) (filter shapes, SDSS-i vs Cousins-I, two-band linear transformation, compression/expansion condition on slide 131, and HST F435W/F555W to Johnson $B, V$ worked example on slides 132-134).
+
 ## the conversion formula
 
 a typical empirical conversion between two systems is
@@ -14,6 +16,14 @@ example, SDSS to Johnson:
 $$V \approx g - 0.59 (g - r) - 0.01\quad\text{(Lupton 2005)}$$
 the coefficient $-0.59$ is the color term. without it, the conversion is wrong by $\sim 0.1$ to $0.5$ mag depending on the source color.
 
+### two-band color transformation and HST example (Cassata 2026 slides 129-134)
+for two bands $(b, v)$ transformed to standard $(B, V)$:
+$$V - v = K_V(B - V) + C_V, \qquad B - b = K_B(B - V) + C_B$$
+eliminating $B - V$ on the left yields:
+$$B - V = \frac{b - v}{1 + K_V - K_B} + \frac{C_B - C_V}{1 + K_V - K_B}$$
+- if $1 + K_V - K_B > 1$, then $B - V$ is **compressed** relative to $b - v$; if $1 + K_V - K_B < 1$, then $B - V$ is **expanded** relative to $b - v$ (corrected on slide 131).
+- worked HST example (slides 132-134): $B - \mathrm{F435W} = -0.066(B-V) + 0.002$ and $V - \mathrm{F555W} = -0.111(B-V) + 0.002$ give $B - V = (\mathrm{F435W} - \mathrm{F555W}) / (1 - 0.111 + 0.066) = (\mathrm{F435W} - \mathrm{F555W}) / 0.955$, with linear-fit residuals $< 0.01\text{ mag}$.
+
 ## why a constant offset fails
 
 consider two filters, $i_{\rm SDSS}$ and $I_{\rm Cousins}$, both centred near $\sim 760$ nm but with different bandpass shapes. let $T_1(\lambda)$ and $T_2(\lambda)$ be the throughputs.
@@ -23,7 +33,7 @@ $$F_1 = \int F_\lambda\, T_1(\lambda)\, d\lambda, \qquad F_2 = \int F_\lambda\, 
 
 if $T_1 \neq T_2$, the ratio $F_1/F_2$ depends on the **shape** of $F_\lambda$, not just its overall normalisation.
 
-worked example from `obs6.pdf`: a $6000$ K star has more flux in the bluer half of the i-band. SDSS-i with a slightly bluer effective wavelength catches more of it than Cousins-I. for a $3000$ K star, the SED is steeply rising into the red, so the redder Cousins-I catches more flux. the magnitude shift between the two systems thus *changes sign* with stellar temperature.
+worked example from `obs6.pdf`: a $6000$ K star has more flux in the bluer half of the i-band; SDSS-i with a slightly bluer effective wavelength catches more of it than Cousins-I. for a $3000$ K star, the SED is steeply rising into the red, so the redder Cousins-I catches more flux. the magnitude shift between the two systems thus *changes sign* with stellar temperature.
 
 so the "right" conversion needs a SED-dependent term. the color $g - r$ (or equivalent) is a proxy for SED shape, and a linear term in this color absorbs most of the dependence.
 
@@ -47,26 +57,6 @@ or you need a different proxy color. extreme cases (e.g. emission-line galaxies,
 
 cross-matching catalogs from different surveys without a color-term correction biases the magnitudes by $\sim 0.05$ to $0.5$ mag in a systematic, color-dependent way. this is a **major source of systematic error** in cluster CMDs, photometric redshift catalogs, and Hubble-diagram analyses that combine SDSS, Pan-STARRS, DECam, and HST data.
 
-## worked example
-
-a star gives $5000$ e$^-$/s, so $v_{\rm inst} = -2.5\log_{10}5000 = -9.25$. with zero point $25.00$, extinction $k = 0.15$ at airmass $X = 1.2$, and a colour term $c = 0.05$ for $B - V = 0.8$:
-
-$$V = v_{\rm inst} + ZP - kX + c\,(B-V) = -9.25 + 25.00 - 0.18 + 0.04 = 15.61$$
-
-## where it goes wrong
-
-- the colour term is fitted on standard stars. it is valid only inside their range of colours.
-- the transformation assumes a stellar spectrum. for a galaxy with strong emission lines or a supernova it can be wrong by tenths of a magnitude.
-- mixing Vega and AB zero points in the same equation.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Photometric system**. "In astronomy, a photometric system is a set of well-defined passbands (or optical filters), with a known sensitivity to incident radiation. The sensitivity usually depends on the optical system, detectors and filters used. For each photometric system a set of primary standard stars is provided." ([Wikipedia](https://en.wikipedia.org/wiki/Photometric_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Filter systems and bandpasses]]
@@ -74,7 +64,7 @@ $$V = v_{\rm inst} + ZP - kX + c\,(B-V) = -9.25 + 25.00 - 0.18 + 0.04 = 15.61$$
 - [[Color indices]]
 - [[Pogson magnitudes and flux relation]]
 - [[Photometric standard stars]]
-- [[Photometric redshifts]] - extreme version of the conversion problem
+- [[Photometric redshifts]] — extreme version of the conversion problem
 
 ---
 
@@ -93,10 +83,15 @@ $$V = v_{\rm inst} + ZP - kX + c\,(B-V) = -9.25 + 25.00 - 0.18 + 0.04 = 15.61$$
 *Mathematical proof that system differences depend on the integral of SED slope over passbands.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Photometric system**. "In astronomy, a photometric system is a set of well-defined passbands (or optical filters), with a known sensitivity to incident radiation. The sensitivity usually depends on the optical system, detectors and filters used. For each photometric system a set of primary standard stars is provided." ([Wikipedia](https://en.wikipedia.org/wiki/Photometric_system))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Filter systems and bandpasses]]
 - [[Observational_Astrophysics_MOC]]
-
 

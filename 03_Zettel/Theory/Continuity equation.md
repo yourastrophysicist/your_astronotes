@@ -35,7 +35,7 @@ $$\boxed{\, \rho \propto a^{-3(1+w)} \,}$$
 three canonical cases:
 - **matter** ($w = 0$): $\rho_m \propto a^{-3}$. just from volume expansion.
 - **radiation** ($w = 1/3$): $\rho_r \propto a^{-4}$. volume + redshift of photon energies.
-- **dark energy** ($w = -1$): $\rho_\Lambda = $ const. constant energy density.
+- **dark energy** ($w = -1$): $\rho_\Lambda =$ const. constant energy density.
 
 see [[Equation of state and density scaling]].
 
@@ -48,7 +48,7 @@ physically: stress-energy conservation is **not** an additional dynamical input.
 ## the special case - dark energy
 
 for $w = -1$ (cosmological constant):
-$\dot\rho + 3H(\rho - \rho) = 0 \quad\Rightarrow\quad \dot\rho = 0$, $\rho = $ const.
+$\dot\rho + 3H(\rho - \rho) = 0 \quad\Rightarrow\quad \dot\rho = 0$, $\rho =$ const.
 
 so dark energy density doesn't dilute. as the universe expands, dark energy "fills" the new space, maintaining constant density. this is the **vacuum energy** interpretation of $\Lambda$.
 
@@ -60,14 +60,6 @@ $$\rho_m \propto a^{-3}, \quad \rho_r \propto a^{-4}$$
 so radiation dilutes faster than matter, leading to **matter-radiation equality** at $a_{\rm eq} \sim 1/3400$. see [[Matter radiation equality]].
 
 species exchanges (e.g. $e^+$ annihilation transferring energy from $e^\pm$ to photons + neutrinos) need to be tracked carefully.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Continuity equation**. "A continuity equation or transport equation is an equation that describes the transport of some quantity. It is particularly simple and powerful when applied to a conserved quantity, but it can be generalized to apply to any extensive quantity." ([Wikipedia](https://en.wikipedia.org/wiki/Continuity_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -92,7 +84,13 @@ species exchanges (e.g. $e^+$ annihilation transferring energy from $e^\pm$ to p
 *Lecture 07 Blackboard Derivation: Energy-momentum tensor $T^{\mu\nu}$ for perfect fluid $T^{\mu\nu} = (\rho + p)u^\mu u^\nu + p g^{\mu\nu}$, and local conservation $\nabla_\mu T^{\mu\nu} = 0$ yielding continuity and relativistic Euler equations.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Continuity equation**. "A continuity equation or transport equation is an equation that describes the transport of some quantity. It is particularly simple and powerful when applied to a conserved quantity, but it can be generalized to apply to any extensive quantity." ([Wikipedia](https://en.wikipedia.org/wiki/Continuity_equation))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic eras]]
@@ -104,5 +102,4 @@ species exchanges (e.g. $e^+$ annihilation transferring energy from $e^\pm$ to p
 - [[Matter vs radiation density scaling]]
 - [[Stress-energy tensor]]
 - [[General_Relativity_MOC]]
-
 

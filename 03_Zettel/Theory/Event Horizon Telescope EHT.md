@@ -102,11 +102,11 @@ it is a model for future high-resolution astronomy facilities.
 
 ## scientific figures
 
-![07_Images/Interferometry/eht_planet_scale_array_eso1907j.jpg](../../assets/images/eht_planet_scale_array_eso1907j.jpg)
+![eht_planet_scale_array_eso1907j.jpg](../../assets/images/eht_planet_scale_array_eso1907j.jpg)
 
 reading cue: the EHT is a planet-scale VLBI array. the telescope is not one dish. it is Earth-sized Fourier sampling at 1.3 mm.
 
-![07_Images/Interferometry/eht_m87_eso1907a.jpg](../../assets/images/eht_m87_eso1907a.jpg)
+![eht_m87_eso1907a.jpg](../../assets/images/eht_m87_eso1907a.jpg)
 
 reading cue: this is the famous M87* ring/shadow reconstruction. it is the science payoff of sparse global $(u,v)$ coverage plus careful calibration and imaging.
 

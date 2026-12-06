@@ -80,18 +80,14 @@ every step requires choosing the right statistic for the photon count regime, us
 ![j0529_quasar_p1_page.png](../../assets/images/j0529_quasar_p1_page.png)
 *High-energy discovery of Quasar J0529-4351: the most luminous known quasar in the universe ($L_{\rm bol} \sim 10^{48}$ erg/s), hosting a $1.7 \times 10^{10} M_\odot$ supermassive black hole accreting $\sim 1 M_\odot$/day.*
 
-
 ![j0529_quasar_p2_page.png](../../assets/images/j0529_quasar_p2_page.png)
 *VLT X-shooter UV/optical spectrum and Swift XRT X-ray observations of J0529-4351, constraining disk emission and X-ray corona luminosity.*
-
 
 ![j0529_quasar_p3_page.png](../../assets/images/j0529_quasar_p3_page.png)
 *Spectral Energy Distribution (SED) decomposition: standard Shakura-Sunyaev thin accretion disk + hot corona X-ray powerlaw.*
 
-
 ![j0529_quasar_p4_img1.png](../../assets/images/j0529_quasar_p4_img1.png)
 *Accretion rate $\dot{M}$ vs black hole mass $M_\bullet$ scaling relation across high-z luminous quasars, confirming Eddington accretion limit physics.*
-
 
 
 <!-- sources:wiki-arxiv -->
@@ -101,9 +97,7 @@ every step requires choosing the right statistic for the photon count regime, us
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Lab_High-Energy_MOC]]
-
 

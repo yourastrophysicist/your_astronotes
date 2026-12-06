@@ -32,4 +32,3 @@ name: "Geodesic deviation and tidal forces"
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-

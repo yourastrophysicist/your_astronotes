@@ -97,6 +97,16 @@ $n_\gamma = 410$ photons per cm$^3$ against $n_b = 2.5 \times 10^{-7}$ baryons p
 - the CMB has many more photons than all stars ever made, but less energy than the stars over the age of the universe only by a small factor.
 - radiation was dominant in energy before $z \approx 3400$, but photons have dominated in number always.
 
+## see also
+
+- [[Cosmic_inventory_photons_derivation]]
+- CMB Spectral Distortions - What They Are and Where They Come From
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Cosmic_inventory_overview]]
+- [[Brief thermal history]]
+- [[Photon decoupling and CMB]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -108,18 +118,6 @@ $n_\gamma = 410$ photons per cm$^3$ against $n_b = 2.5 \times 10^{-7}$ baryons p
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Cosmic_inventory_photons_derivation]]
-- CMB Spectral Distortions - What They Are and Where They Come From
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Cosmic_inventory_overview]]
-- [[Brief thermal history]]
-- [[Photon decoupling and CMB]]
-
-
-
 ## Linked References
 
 - [[BBN_baryon_to_photon_ratio]]
@@ -136,5 +134,4 @@ $n_\gamma = 410$ photons per cm$^3$ against $n_b = 2.5 \times 10^{-7}$ baryons p
 - [[Photon decoupling and CMB]]
 - [[Saha equation and recombination]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

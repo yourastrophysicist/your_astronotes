@@ -39,8 +39,7 @@ GRAVITY's beam combiner is integrated optics (4 telescopes → 6 baselines → 2
 
 ## pairwise vs all-on-one
 
-![Single-mode fiber and integrated optics beam combiners for multi-beam interferometric beam combination.](../../assets/images/Beam_combiners.jpg)
-
+![Beam_combiners.jpg](../../assets/images/Beam_combiners.jpg)
 
 an $N$-telescope interferometer can combine beams two ways:
 
@@ -117,6 +116,16 @@ solution: matched glasses in both arms, careful zero-OPD calibration.
 
 each is optimized for specific science: GRAVITY for astrometry and accretion-disk science, MATISSE for MIR thermal sources, MIRC-X for stellar surface imaging.
 
+## see also
+
+- [[Components of a modern interferometer]]
+- [[Delay lines and path-length equalization]]
+- [[Fringe tracking]]
+- [[VLTI Very Large Telescope Interferometer]]
+- [[CHARA array]]
+- [[Astronomical_Interferometry_MOC]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -128,18 +137,6 @@ each is optimized for specific science: GRAVITY for astrometry and accretion-dis
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Components of a modern interferometer]]
-- [[Delay lines and path-length equalization]]
-- [[Fringe tracking]]
-- [[VLTI Very Large Telescope Interferometer]]
-- [[CHARA array]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[Beam splitter physics]]
@@ -148,5 +145,4 @@ each is optimized for specific science: GRAVITY for astrometry and accretion-dis
 - [[Fringe tracking]]
 - [[Mach-Zehnder interferometer]]
 - [[Astronomical_Interferometry_MOC]]
-
 

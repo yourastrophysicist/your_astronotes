@@ -120,22 +120,11 @@ where $\sigma_\phi^2$ is the variance of phase aberrations across the aperture. 
 
 ## scientific figure
 
-![07_Images/Interferometry/airy_pattern_generated.png](../../../assets/images/airy_pattern_generated.png)
+![airy_pattern_generated.png](../../../assets/images/airy_pattern_generated.png)
 
 reading cue: the PSF is the image of a point source. for an ideal circular aperture the PSF is the Airy pattern, so even a perfect telescope does not make a mathematical point.
 
 source: local plot generated from the Airy-pattern Bessel formula.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Point spread function|500](https://commons.wikimedia.org/wiki/Special:FilePath/Convolution_Illustrated_eng.png?width=600)
-*Convolution illustrated: longitudinal (XZ) central slice of a 3D image acquired by a fluorescence microscope* ([Commons file page](https://commons.wikimedia.org/wiki/File:Convolution_Illustrated_eng.png), Default007, Public domain, as used on the Wikipedia article [Point spread function](https://en.wikipedia.org/wiki/Point_spread_function))
-
-- **Point spread function**. "The point spread function (PSF) describes the response of a focused optical imaging system to an idealized point source of light. In casual terms, for a given camera, it is the blurry blob image captured from pointing that camera at a single speck of light. More technically, a PSF is a form of impulse response function (IRF) for a focused optical imaging system, in spatial terms (as opposed to temporal terms)." ([Wikipedia](https://en.wikipedia.org/wiki/Point_spread_function))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -147,7 +136,16 @@ source: local plot generated from the Airy-pattern Bessel formula.
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Point spread function|500](https://commons.wikimedia.org/wiki/Special:FilePath/Convolution_Illustrated_eng.png?width=600)
+*Convolution illustrated: longitudinal (XZ) central slice of a 3D image acquired by a fluorescence microscope* ([Commons file page](https://commons.wikimedia.org/wiki/File:Convolution_Illustrated_eng.png), Default007, Public domain, as used on the Wikipedia article [Point spread function](https://en.wikipedia.org/wiki/Point_spread_function))
+
+- **Point spread function**. "The point spread function (PSF) describes the response of a focused optical imaging system to an idealized point source of light. In casual terms, for a given camera, it is the blurry blob image captured from pointing that camera at a single speck of light. More technically, a PSF is a form of impulse response function (IRF) for a focused optical imaging system, in spatial terms (as opposed to temporal terms)." ([Wikipedia](https://en.wikipedia.org/wiki/Point_spread_function))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Abbe experiment and Fourier optics]]
@@ -157,5 +155,4 @@ source: local plot generated from the Airy-pattern Bessel formula.
 - [[Fraunhofer diffraction]]
 - [[Optical transfer function]]
 - [[Astronomical_Interferometry_MOC]]
-
 

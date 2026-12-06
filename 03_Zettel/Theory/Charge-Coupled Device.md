@@ -18,7 +18,6 @@ The band gap size defines the type of material:
 
 ![Screenshot 2026-04-07 at 01.41.09.png](../../assets/images/Screenshot%202026-04-07%20at%2001.41.09.png)
 
-
 Without sufficient energy to cross the band gap, electrons cannot move and the conduction band remains empty (no electrical conductivity)
 
 semiconductors can allow conductivity through:
@@ -55,7 +54,6 @@ Note: extra electrons or extra holes do **not** make the materials charged, they
 - [[CCDs for X-rays]]
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -66,12 +64,10 @@ Note: extra electrons or extra holes do **not** make the materials charged, they
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[CCD basics]]
 - [[CCD readout chain]]
 - [[Other detectors]]
 - [[Lab_High-Energy_MOC]]
-
 

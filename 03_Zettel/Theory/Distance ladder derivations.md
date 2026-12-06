@@ -111,15 +111,16 @@ reddening: extinction is wavelength-dependent, stronger in the blue, so colors g
 
 if I know $M$ from physics, then measuring $m$ (and correcting for dust) gives me $d$. the candles, in increasing range:
 
-- **main-sequence stars** of known spectral type: $M_V$ tabulated. spectroscopic parallax. range: cluster distances within the Galaxy.
-- **RR Lyrae**: horizontal-branch pulsators, $M_V \approx +0.5$ with mild metallicity dependence. range: globular clusters, halo, Magellanic Clouds.
-- **classical Cepheids** (Pop I): pulsation **period-luminosity relation** (Henrietta Leavitt 1908):
+- **main-sequence stars** of known spectral type: $M_V$ tabulated. spectroscopic parallax and [[Wilson-Bappu effect]] ($M_V = 33.2 - 18.0\log_{10} W_0$, slide 14). range: cluster distances within the Galaxy.
+- **binary stars**: [[Dynamic parallax and eclipsing binaries]] (slides 23-31; Sirius A-B, Atlas and HD 23642 in the Pleiades), providing geometric/semi-geometric checks on open clusters.
+- **RR Lyrae**: horizontal-branch pulsators, $M_V \approx +0.6$ to $+0.8$ with Gaia DR2 metallicity relation $M_V = (0.34 \pm 0.03)[\text{Fe/H}] + (1.17 \pm 0.04)$ (Muraveva+18, slide 19). range: globular clusters, halo, Magellanic Clouds (~100 kpc).
+- **classical Cepheids** (Pop I): pulsation **period-luminosity relation** (Henrietta Leavitt 1908-1912):
 $$M_V \approx -2.78 \log_{10} P(\text{days}) - 1.35$$
-(Madore & Freedman calibration). Cepheids are bright ($M_V$ down to $-7$), live in the disks of star-forming galaxies, observable to $\sim 30$ Mpc with HST.
-- **TRGB**: at the helium flash, the tip of the red giant branch sits at a fixed $M_I \approx -4.0$, almost insensitive to age and metallicity. detectable as a sharp edge in the I-band luminosity function. competitive with Cepheids for nearby galaxies, less prone to dust.
-- **SN Ia**: thermonuclear explosions of $\sim 1.4\,M_\odot$ white dwarfs. intrinsic $M_V \approx -19.3$ with $\sim 0.4$ mag spread, narrowed to $\sim 0.15$ mag using the **Phillips relation** between peak brightness and decline rate $\Delta m_{15}$:
+(Madore & Freedman calibration). Cepheids are bright ($M_V \sim -3$ to $-6$), live in the disks of star-forming galaxies, observable to $\sim 30-40$ Mpc with HST/JWST.
+- **TRGB**: at the $0.45\,M_\odot$ core helium flash, the tip of the red giant branch sits at a fixed $M_I \approx -4.0$, minimizing metallicity and dust sensitivity in $I$-band. observable to $\sim 20$ Mpc with HST/JWST (slide 32).
+- **SN Ia**: thermonuclear explosions of $\sim 1.4\,M_\odot$ white dwarfs. intrinsic $M_{B,\max} = -19.3 \pm 0.3$, $M_{V,\max} = -19.6 \pm 0.3$ (slide 37), $L_{\rm peak} \approx 2 \times 10^{43}\text{ erg/s} \approx 5 \times 10^9\,L_\odot$ (slide 36), standardized using the **Phillips relation** between peak brightness and decline rate $\Delta m_{15}$:
 $$M_V^{\rm peak} = M_V^0 - \alpha (\Delta m_{15} - 1.1)$$
-range: $z \sim 1$, the workhorse for cosmology.
+range: cosmological distances ($z > 1$), workhorse for dark energy.
 
 each candle is calibrated against the rung below. parallax to Galactic Cepheids, Cepheids in galaxies hosting SN Ia, SN Ia out to cosmological distances. break a single rung and the whole ladder shifts.
 
@@ -139,9 +140,14 @@ at small $z$, recession velocity $v \approx cz$ (special-relativistic Doppler, l
 ### Hubble's law
 
 at low redshift,
-$$v = H_0 d \quad\Rightarrow\quad d \approx \frac{cz}{H_0}$$
+$$v = H_0 d \quad\Rightarrow\quad d[\text{Mpc}] \approx \frac{cz}{H_0}, \qquad DM = 5\log_{10}\!\left(\frac{cz}{H_0}\right) + 25$$
+(Cassata slide 55, fixed in 2026 for $d$ in Mpc). the **Hubble diagram** plots $cz$ (or $v$) vs $d$, and the slope is $H_0$. Hubble's original 1929 plot gave $H_0 = 500$ km/s/Mpc and reached $\sim 2$ Mpc. modern Hubble diagrams using SN Ia reach $z > 1$ (Betoule+14, slide 54).
 
-the **Hubble diagram** plots $cz$ (or $v$) vs $d$, and the slope is $H_0$. Hubble's original 1929 plot only reached $\sim 2$ Mpc. modern Hubble diagrams using SN Ia reach $z \sim 1$.
+age of the Universe (slide 62): $t_H = 1/H_0 = 9.78 \times 10^9\,h^{-1}$ yr ($\approx 14.0$ Gyr for $H_0 = 70$ km/s/Mpc), and exact $t_0 = \frac{1}{H_0}\int_0^\infty \frac{dz}{(1+z)E(z)}$.
+
+cosmological distance measures (Hogg 2000, slides 64-69): $D_H = c/H_0 = 3000\,h^{-1}$ Mpc, $D_C = D_H\int_0^z dz'/E(z') = (1+z)D_{\rm proper}$ (slide 66, fixed in 2026), $D_M = D_C$ (flat), $D_A = D_M/(1+z)$ ($\sim 8$ kpc/arcsec at $1 < z < 3$, slide 68), $D_L = (1+z)D_M = (1+z)^2 D_A$ (slide 69).
+
+Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 1-77)
 
 ### caveats
 
@@ -164,26 +170,14 @@ these disagree at $\sim 5\sigma$. resolving the tension is one of the live probl
 
 ## the conceptual picture
 
-```
-   AU (radar + Kepler)
-         |
-         v 1.496e8 km
-   parallax  d(pc) = 1/p(arcsec)
-         |
-         v parsec defined
-   spectroscopic parallax + MS fitting
-         |
-         v Galactic clusters
-   variable stars (RR Lyrae, Cepheids), TRGB
-         |
-         v Local Group + Virgo
-   SN Ia (Phillips relation), Tully-Fisher, FP, SBF
-         |
-         v ~ 100 Mpc to ~ 1 Gpc
-   Hubble flow  d ~ cz / H_0
-         |
-         v cosmology
-   d_L(z) from FLRW integral
+```mermaid
+flowchart TD
+    A["AU: radar and Kepler, 1.496×10⁸ km"] --> B["parallax: d(pc) = 1/p(arcsec)"]
+    B --> C["spectroscopic parallax and main-sequence fitting: Galactic clusters"]
+    C --> D["RR Lyrae, Cepheids, TRGB: Local Group and Virgo"]
+    D --> E["SN Ia (Phillips), Tully-Fisher, FP, SBF: about 100 Mpc to 1 Gpc"]
+    E --> F["Hubble flow: d ≈ cz/H₀"]
+    F --> G["cosmology: d_L(z) from the FLRW integral"]
 ```
 
 each downward step inherits the calibration of the step above it. systematic errors compound. so far the cross-checks (TRGB vs Cepheids, multiple SN Ia hosts) are concordant at the few-percent level, except for the $H_0$ tension itself.
@@ -211,18 +205,6 @@ if asked to derive on the board, the two derivations to have ready cold are:
 start at $1$ AU calibrated by radar to nine digits, propagate to nearby stars by parallax (defining the parsec), to clusters by spectroscopic parallax, to galaxies by Cepheids and TRGB, to cosmological distances by SN Ia, and out to the Hubble flow by $d \approx cz/H_0$ with FLRW corrections at $z \gtrsim 0.1$. every distance in astronomy ultimately rests on the radar bounce off Venus.
 
 ---
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Cosmic distance ladder|500](https://commons.wikimedia.org/wiki/Special:FilePath/Extragalactic_Distance_Ladder_en.svg?width=600)
-*Lead figure of the Wikipedia article Cosmic distance ladder* ([Commons file page](https://commons.wikimedia.org/wiki/File:Extragalactic_Distance_Ladder_en.svg), WilliamKF, TilmannR, CC BY-SA 3.0, as used on the Wikipedia article [Cosmic distance ladder](https://en.wikipedia.org/wiki/Cosmic_distance_ladder))
-
-- **Cosmic distance ladder**. "The cosmic distance ladder (also known as the extragalactic distance scale) is the succession of methods by which astronomers determine the distances to celestial objects. A direct distance measurement of an astronomical object is possible only for those objects that are "close enough" (within about a thousand parsecs or 3×1016 km) to Earth." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_distance_ladder))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -272,7 +254,17 @@ start at $1$ AU calibrated by radar to nine digits, propagate to nearby stars by
 *Summary table of all distance ladder techniques and valid distance ranges.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Cosmic distance ladder|500](https://commons.wikimedia.org/wiki/Special:FilePath/Extragalactic_Distance_Ladder_en.svg?width=600)
+*Lead figure of the Wikipedia article Cosmic distance ladder* ([Commons file page](https://commons.wikimedia.org/wiki/File:Extragalactic_Distance_Ladder_en.svg), WilliamKF, TilmannR, CC BY-SA 3.0, as used on the Wikipedia article [Cosmic distance ladder](https://en.wikipedia.org/wiki/Cosmic_distance_ladder))
+
+- **Cosmic distance ladder**. "The cosmic distance ladder (also known as the extragalactic distance scale) is the succession of methods by which astronomers determine the distances to celestial objects. A direct distance measurement of an astronomical object is possible only for those objects that are "close enough" (within about a thousand parsecs or 3×1016 km) to Earth." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_distance_ladder))
+- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -297,5 +289,4 @@ start at $1$ AU calibrated by radar to nine digits, propagate to nearby stars by
 - [[Variable stars as standard candles]]
 - [[ΛCDM current parameters]]
 - [[Observational_Astrophysics_MOC]]
-
 

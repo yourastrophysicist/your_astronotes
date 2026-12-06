@@ -53,7 +53,7 @@ similar physics, $T \sim 10^7$ K plasma.
 
 ## the absorption - free-free absorption
 
-inverse process: free-free can also absorb photons. relevant at low frequencies (long radio) where opacity becomes large. produces the spectral turnover in compact HII regions: at $\nu < $ a few GHz, the emission becomes **self-absorbed** and the spectrum turns over from flat to $\nu^2$ (Rayleigh-Jeans).
+inverse process: free-free can also absorb photons. relevant at low frequencies (long radio) where opacity becomes large. produces the spectral turnover in compact HII regions: at $\nu <$ a few GHz, the emission becomes **self-absorbed** and the spectrum turns over from flat to $\nu^2$ (Rayleigh-Jeans).
 
 ## comparison
 
@@ -68,25 +68,17 @@ inverse process: free-free can also absorb photons. relevant at low frequencies 
 ## Figures
 
 ![spec_notes_fig6-02_the_ratio_between_the_exponential_term.png](../../assets/images/spec_notes_fig6-02_the_ratio_between_the_exponential_term.png)
-*Figure 6.2 of Ciroi's notes: The ratio between the exponential term and the square root of temperature for $\nu = 10^{15}$ Hz (visible/UV domain).* (Ciroi's notes, p. 84)
+*Figure 6.2 of Ciroi's notes: The ratio between the exponential term and the square root of temperature for $\nu = 10^{15}$ Hz (visible/UV domain).* (notes p. 84)
 
 ![spec_notes_fig6-03_the_comparison_between_the_gaunt_formula.png](../../assets/images/spec_notes_fig6-03_the_comparison_between_the_gaunt_formula.png)
-*Figure 6.3 of Ciroi's notes: The comparison between the Gaunt formula for radio wavelengths and its approximation in case of $T_e \approx 10^4$ K.* (Ciroi's notes, p. 86)
+*Figure 6.3 of Ciroi's notes: The comparison between the Gaunt formula for radio wavelengths and its approximation in case of $T_e \approx 10^4$ K.* (notes p. 86)
 
 ![spec_notes_fig6-04_the_radio_thermal_continuum_for_a.png](../../assets/images/spec_notes_fig6-04_the_radio_thermal_continuum_for_a.png)
-*Figure 6.4 of Ciroi's notes: The radio-thermal continuum for a nebula with thickness ℓ= 1 pc. Increasing values of density correspond to increasing values of the radio flux.* (Ciroi's notes, p. 87)
+*Figure 6.4 of Ciroi's notes: The radio-thermal continuum for a nebula with thickness ℓ= 1 pc. Increasing values of density correspond to increasing values of the radio flux.* (notes p. 87)
+
+![wiki_Bremsstrahlung.png](../../assets/images/wiki_Bremsstrahlung.png)
+*lead figure of the Wikipedia article [Bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung). [Bremsstrahlung.svg](https://commons.wikimedia.org/wiki/File:Bremsstrahlung.svg), Journey234, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Bremsstrahlung|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bremsstrahlung.svg?width=600)
-*Lead figure of the Wikipedia article Bremsstrahlung* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bremsstrahlung.svg), No machine-readable author provided. Journey234 assumed (based on copyright claims)., Public domain, as used on the Wikipedia article [Bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung))
-
-- **Bremsstrahlung**. "In particle physics, bremsstrahlung (; German: [ˈbʁɛms.ʃtʁaːlʊŋ] ; from German bremsen 'to brake' and Strahlung 'radiation') is electromagnetic radiation produced by the deceleration of a charged particle when deflected by another charged particle, typically an electron by an atomic nucleus." ([Wikipedia](https://en.wikipedia.org/wiki/Bremsstrahlung))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -100,8 +92,21 @@ inverse process: free-free can also absorb photons. relevant at low frequencies 
 - [[Radio SFR tracer]]
 - [[X-ray SFR tracer]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 84, 86, 87
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Bremsstrahlung|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bremsstrahlung.svg?width=600)
+*Lead figure of the Wikipedia article Bremsstrahlung* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bremsstrahlung.svg), No machine-readable author provided. Journey234 assumed (based on copyright claims)., Public domain, as used on the Wikipedia article [Bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung))
+
+- **Bremsstrahlung**. "In particle physics, bremsstrahlung (; German: [ˈbʁɛms.ʃtʁaːlʊŋ] ; from German bremsen 'to brake' and Strahlung 'radiation') is electromagnetic radiation produced by the deceleration of a charged particle when deflected by another charged particle, typically an electron by an atomic nucleus." ([Wikipedia](https://en.wikipedia.org/wiki/Bremsstrahlung))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Balmer continuum]]
@@ -110,5 +115,4 @@ inverse process: free-free can also absorb photons. relevant at low frequencies 
 - [[Synchrotron continuum]]
 - [[Two-photon emission]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

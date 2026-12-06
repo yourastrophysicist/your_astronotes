@@ -14,9 +14,9 @@ Ionized gas kinematics provides a direct, highly sensitive probe of the gravitat
 Warm ionized gas kinematics is observed via narrow nebular emission lines produced in H II regions and diffuse ionized gas (DIG) excited by OB stellar ultraviolet flux or AGN radiation fields.
 
 ### Diagnostic Optical Emission Lines
-- **Hydrogen Balmer Series** - $\text{H}\alpha$ ($\lambda 6562.8$ \AA), $\text{H}\beta$ ($\lambda 4861.3$ \AA). $\text{H}\alpha$ is the strongest optical line in star-forming galaxies, offering high signal-to-noise ratios even in outer disk regions.
-- **Low-Ionization Forbidden Lines** - $[\text{N II}]$ ($\lambda 6548.1, 6583.5$ \AA), $[\text{S II}]$ ($\lambda 6716.4, 6730.8$ \AA). These lines bracket $\text{H}\alpha$ and are relatively immune to stellar absorption over-subtraction.
-- **High-Ionization Forbidden Lines** - $[\text{O III}]$ ($\lambda 4958.9, 5007.0$ \AA). Crucial for mapping high-excitation gas in galaxy bulges, Seyfert nuclei, and high-redshift starbursts.
+- **Hydrogen Balmer Series** - $\text{H}\alpha$ ($\lambda 6562.8$ Å), $\text{H}\beta$ ($\lambda 4861.3$ Å). $\text{H}\alpha$ is the strongest optical line in star-forming galaxies, offering high signal-to-noise ratios even in outer disk regions.
+- **Low-Ionization Forbidden Lines** - $[\text{N II}]$ ($\lambda 6548.1, 6583.5$ Å), $[\text{S II}]$ ($\lambda 6716.4, 6730.8$ Å). These lines bracket $\text{H}\alpha$ and are relatively immune to stellar absorption over-subtraction.
+- **High-Ionization Forbidden Lines** - $[\text{O III}]$ ($\lambda 4958.9, 5007.0$ Å). Crucial for mapping high-excitation gas in galaxy bulges, Seyfert nuclei, and high-redshift starbursts.
 
 ### Mathematical Spectral Modeling
 For each spatial resolution element (spaxel or long-slit position), the emission line profile is parameterized as a Gaussian superimposed on the local stellar or continuum baseline $C(\lambda)$ -
@@ -108,48 +108,14 @@ In approximately 5 to 10 percent of early-type galaxies and lenticulars, ionized
 ## 6. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - 2D Isovelocity Contour Map (Spider Diagram)
-```text
-  Y Sky Coordinate [arcsec]
-   +30 +----------------------------------------------------------------+
-       |             /        |        \         ..- -                  |
-       |            /         |         \       .      -                |
-   +15 |           /          |          \    .          -              |
-       |          /           |           \  .             -            |
-       |  Approaching         |            Receding         -           |
-     0 |-------( v_sys - 100 )| v_sys ----( v_sys + 100 )----+----------| Major Axis
-       |          \           |           /  .             -            |
-       |           \          |          /    .          -              |
-   -15 |            \         |         /       .      -                |
-       |             \        |        /         ..- -                  |
-   -30 +----------------------------------------------------------------+
-      -30           -15       0        +15       +30
-                         X Sky Coordinate [arcsec]
-  Isovelocity Contours -
-  - Center line - Systemic velocity v_sys (perpendicular to major axis for circular motion).
-  - Left contours - Blueshifted approaching side (v < v_sys).
-  - Right contours - Redshifted receding side (v > v_sys).
-```
+![velocity_field_spider_diagram.png](../../assets/images/velocity_field_spider_diagram.png)
+
+*Velocity field of an inclined rotating disk (i = 60°, arctan rotation curve, v_max = 200 km/s), computed here. Blueshifted on the approaching side and redshifted on the receding side; the systemic contour runs along the minor axis, perpendicular to the major axis for circular motion.*
 
 ### Diagram 2 - Major-Axis Position-Velocity (P-V) Diagram
-```text
-  Velocity v_los [km/s]
-  v_sys + 200 |                                    ............... (Flat Rotation)
-              |                                  ..
-  v_sys + 100 |                                 .
-              |                                /
-        v_sys |------------------*------------/----------------------- (Systemic)
-              |                 /
-  v_sys - 100 |                .
-              |              ..
-  v_sys - 200 | .............. (Approaching flat)
-              +-------------------------------------------------------+
-             -30             -15       0      +15                     +30
-                             Major Axis Offset [arcsec]
-  Notes -
-  - Asterisk (*) marks the galaxy nucleus.
-  - Linear central slope represents solid-body rotation (v propto R).
-  - Beam smearing broadens the spectral line at R = 0 over a wide velocity interval.
-```
+![position_velocity_diagram_beam_smearing.png](../../assets/images/position_velocity_diagram_beam_smearing.png)
+
+*Major-axis position-velocity diagram computed for the same disk with 2″ seeing. The intrinsic curve (red) rises like a solid body and then flattens, and beam smearing spreads the light at the nucleus over a wide velocity range. See Sofue & Rubin (2001), Fig. 2, for the same effect.*
 
 ---
 
@@ -196,11 +162,10 @@ When asked by Prof. Pizzella - *"How do we measure ionized gas kinematics, deriv
 ## 9. Related Knowledge Base Notes
 
 - [[Rotation curves]] - Empirical rotation curves and dark matter halo mass decomposition.
-- [[Stellar kinematics measurements\|Stellar kinematics measurements.md]] - Comparison between collisionless stellar kinematics and dissipative gas kinematics.
+- [[Stellar kinematics measurements|Stellar kinematics measurements.md]] - Comparison between collisionless stellar kinematics and dissipative gas kinematics.
 - [[Dark matter rotation curves]] - Flat rotation curves and Navarro-Frenk-White vs Burkert halo profiles.
 - [[Tully-Fisher relation]] - The global scaling relation between disk circular velocity and absolute luminosity.
 - [[Ionized gas SMBH masses]] - Measuring central black hole masses from keplerian thin gas disks.
-
 
 
 <!-- sources:wiki-arxiv -->
@@ -214,7 +179,6 @@ When asked by Prof. Pizzella - *"How do we measure ionized gas kinematics, deriv
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Datacube redshift measurement]]
@@ -225,5 +189,4 @@ When asked by Prof. Pizzella - *"How do we measure ionized gas kinematics, deriv
 - [[Rotation curves]]
 - [[Stellar kinematics measurements]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

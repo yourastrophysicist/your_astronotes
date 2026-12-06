@@ -14,7 +14,7 @@ valid in LS coupling, electric dipole approximation:
 4. **$\Delta L = 0, \pm 1$** but not $0 \to 0$.
 5. **$\Delta J = 0, \pm 1$** but not $0 \to 0$.
 6. **$\Delta M_J = 0, \pm 1$** but not $0 \to 0$ if $\Delta J = 0$.
-7. **$\Delta S = 0$** (no spin flip, total spin is preserved in LS coupling).
+7. **$\Delta S = 0$** (no spin flip; total spin is preserved in LS coupling).
 
 so a permitted E1 transition is one that:
 - changes parity.
@@ -53,7 +53,7 @@ at laboratory densities ($n \sim 10^{19}$ cm$^{-3}$), an excited atom in a forbi
 
 at nebular densities ($n \sim 10^2$ to $10^5$ cm$^{-3}$), collisional de-excitation rate is much smaller than the small radiative rate, so the forbidden-line photon escapes. hence "forbidden" lines are abundant and even **bright** in nebulae.
 
-the **critical density** is $n_c = A_{ul}/q_{ul}$. below $n_c$, line is at full strength. above, it is suppressed. forbidden lines have very low $n_c$ ($\sim 10^4$ to $10^7$ cm$^{-3}$), hence the density-diagnostic role of $[SII]\,\lambda 6716/6731$ ratios.
+the **critical density** is $n_c = A_{ul}/q_{ul}$. below $n_c$, line is at full strength; above, it is suppressed. forbidden lines have very low $n_c$ ($\sim 10^4$ to $10^7$ cm$^{-3}$), hence the density-diagnostic role of $[SII]\,\lambda 6716/6731$ ratios.
 
 ## practical use on the exam
 
@@ -68,16 +68,8 @@ if any rule is violated, identify whether it's M1 (parity preserved + $\Delta L 
 ## Figures
 
 ![spec_slide20_stellar_spectra_n_m_e.png](../../assets/images/spec_slide20_stellar_spectra_n_m_e.png)
-*Stellar spectra, absorption from level n to m, Na I lines, Ciroi's slides* (Ciroi's slides, slide 20)
+*Stellar spectra, absorption from level n to m, Na I lines, Ciroi's slides* (slide 20)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Selection rule**. "In physics and chemistry, a selection rule, or transition rule, formally constrains the possible transitions of a system from one quantum state to another. Selection rules have been derived for electromagnetic transitions in molecules, in atoms, in atomic nuclei, and so on. The selection rules may differ according to the technique used to observe the transition." ([Wikipedia](https://en.wikipedia.org/wiki/Selection_rule))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -98,8 +90,18 @@ if any rule is violated, identify whether it's M1 (parity preserved + $\Delta L 
 ![spec_theory_p45.png](../../assets/images/spec_theory_p45.png)
 *Electric dipole (E1) selection rules: $\Delta \ell = \pm 1$, $\Delta L = 0, \pm 1$ ($L=0 \not\to 0$), $\Delta J = 0, \pm 1$ ($J=0 \not\to 0$), $\Delta S = 0$, and strict parity change.*
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 9, 10, 12, 13
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Selection rule**. "In physics and chemistry, a selection rule, or transition rule, formally constrains the possible transitions of a system from one quantum state to another. Selection rules have been derived for electromagnetic transitions in molecules, in atoms, in atomic nuclei, and so on. The selection rules may differ according to the technique used to observe the transition." ([Wikipedia](https://en.wikipedia.org/wiki/Selection_rule))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Absorption coefficient and oscillator strength]]
@@ -119,5 +121,4 @@ if any rule is violated, identify whether it's M1 (parity preserved + $\Delta L 
 - [[Two-photon emission]]
 - [[jj coupling]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

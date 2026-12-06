@@ -22,18 +22,33 @@ narrower for wider slits, broader for narrower slits. classical Heisenberg-style
 
 ## why this matters for spectroscopy
 
-every component of a spectrograph (slit, grating, camera) has a finite aperture, so each contributes a single-slit diffraction envelope to the final image. the slit at the focal plane sets the **slit-image** width on the detector. the dispersing element (grating) introduces the second envelope.
+every component of a spectrograph (slit, grating, camera) has a finite aperture, so each contributes a single-slit diffraction envelope to the final image. the slit at the focal plane sets the **slit-image** width on the detector; the dispersing element (grating) introduces the second envelope.
 
 in particular, the **grating envelope**: each individual groove of an N-slit grating diffracts as a single slit of width $b$, modulating the otherwise sharp grating maxima. the result is the [[N-slit interference and gratings]] pattern: sharp principal maxima sitting *under* a single-slit envelope.
 
 this envelope is what makes the **blazed grating** useful: by tilting the groove face you shift the single-slit envelope to peak at a chosen order/wavelength, dramatically increasing throughput there.
-
-<!-- spec-figures -->
 ## Figures
 
 ![spec_slide02_b_i_a0_2_sin.png](../../assets/images/spec_slide02_b_i_a0_2_sin.png)
-*Single slit diffraction, Ciroi's slides* (Ciroi's slides, slide 2)
+*Single slit diffraction, Ciroi's slides* (slide 2)
+
+![wiki_Single_slit_diffraction_graph.png](../../assets/images/wiki_Single_slit_diffraction_graph.png)
+*[Single-slit-diffraction-graph.svg](https://commons.wikimedia.org/wiki/File:Single-slit-diffraction-graph.svg), Nmurdoch, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
+
+## see also
+
+- [[N-slit interference and gratings]]
+- [[Grating equation]]
+- [[Blazed gratings]]
+- [[Spectrograph design]]
+- [[Dispersion and spectral resolution]]
+- [[Rayleigh criterion]]
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slide 2
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -45,18 +60,6 @@ this envelope is what makes the **blazed grating** useful: by tilting the groove
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[N-slit interference and gratings]]
-- [[Grating equation]]
-- [[Blazed gratings]]
-- [[Spectrograph design]]
-- [[Dispersion and spectral resolution]]
-- [[Rayleigh criterion]]
-
-
-
 ## Linked References
 
 - [[Blazed gratings]]
@@ -64,5 +67,4 @@ this envelope is what makes the **blazed grating** useful: by tilting the groove
 - [[Grating equation]]
 - [[N-slit interference and gratings]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

@@ -147,29 +147,9 @@ In early-type lens galaxies from the SLACS survey (Bolton et al. 2008, Treu et a
 
 When sketching dark matter in elliptical galaxies on the blackboard.
 
-```text
-  Enclosed Mass M(r)
-       ^
-  10^12|                                       ========= Total Mass M_tot(r) ~ r
-       |                                     . . . . . . (Dark Matter Dominates)
-  10^11|                         * * * * * .
-       |                 * * * *          .
-       |        * * * *                    .  - - - - -  Stellar Mass M_*(r)
-  10^10|   * * *                                         Saturates at ~ 2 R_e
-       +===+===============+===============+===============+======> Radius r
-       0  1 R_e           2 R_e           3 R_e           4 R_e
+![elliptical_jeans_mass_and_dispersion.png](../../assets/images/elliptical_jeans_mass_and_dispersion.png)
 
-  Line-of-Sight Velocity Dispersion sigma_LOS(R)
-       ^
-   250 | *
-       |   * * - - - - - - - - - - - - - - - - - Isotropic orbits (beta = 0) - FLAT
-   200 |       *
-       |         *
-   150 |           *                           . . . . . Radially biased (beta > 0) -
-       |             * * * . . . . . . . . . .           FALLING profile mimics no DM!
-       +===+===============+===============+===============+======> Radius R
-       0  1 R_e           2 R_e           3 R_e           4 R_e
-```
+*Spherical Jeans models computed here. Left, enclosed mass of a Hernquist stellar body (2×10¹¹ M☉, R_e = 5 kpc) alone and with an NFW halo (M₂₀₀ = 2×10¹³ M☉, c = 7). Right, projected dispersion: the halo keeps σ_los nearly flat, while a falling profile appears without dark matter, and falls further if the orbits are radial (β = 0.5). This is the mass-anisotropy degeneracy.*
 
 ### Key Blackboard Features
 - **Top Panel (Enclosed Mass)** - Show stellar mass $M_*(r)$ rising from zero and flattening at $r \ge 2 R_e$. Show total mass $M_{\rm tot}(r)$ continuing to rise linearly with slope $d\ln M/d\ln r \approx 1$, proving the presence of an extended dark matter halo.
@@ -238,7 +218,6 @@ When sketching dark matter in elliptical galaxies on the blackboard.
 ![gal_dm-32.png](../../assets/images/gal_dm-32.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -250,12 +229,10 @@ When sketching dark matter in elliptical galaxies on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Coma cluster]]
 - [[Dark matter in dwarf galaxies]]
 - [[Dark matter rotation curves]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

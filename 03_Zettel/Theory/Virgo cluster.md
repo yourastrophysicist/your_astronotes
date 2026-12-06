@@ -67,7 +67,7 @@ where $M_{\rm HI, exp}$ is the expected gas mass for an isolated field galaxy of
 
 ## 4. The Extragalactic Distance Scale Anchor
 
-Because of its moderate distance, Virgo played a central role in resolving the 20th-century controversy between the short distance scale ($H_0 \approx 50 \text{ km s}^{-1} \text{ Mpc}^{-1}$, Sandage & Tammann) and long distance scale ($H_0 \approx 100 \text{ km s}^{-1} \text{ Mpc}^{-1}$, de Vaucouleurs).
+Because of its moderate distance, Virgo played a pivotal role in resolving the 20th-century controversy between the short distance scale ($H_0 \approx 50 \text{ km s}^{-1} \text{ Mpc}^{-1}$, Sandage & Tammann) and long distance scale ($H_0 \approx 100 \text{ km s}^{-1} \text{ Mpc}^{-1}$, de Vaucouleurs).
 
 ### Distance Methods Applied to Virgo
 1. HST Cepheid Key Project (Freedman et al. 2001) - Resolved Cepheid variable stars in multiple Virgo spirals (M100, M98, M88), establishing the period-luminosity relation distance $d = 16.5 \pm 0.1 \text{ (stat)} \pm 1.1 \text{ (sys)}$ Mpc.
@@ -79,45 +79,13 @@ Because of its moderate distance, Virgo played a central role in resolving the 2
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-```
-               VIRGO CLUSTER DYNAMICAL SUB-STRUCTURE (SKY MAP)
-   Declination (deg)
-     +16 +
-         |                                  (M86 Group)
-     +14 +                           .-------*-------.   v_helio ~ -244 km/s
-         |                          /  CLUSTER C      \  (Plunging in from
-     +12 +                         |   M86 Blueshift   |  behind M87)
-         |                         |                   |
-     +10 +                     .---|-------*-----------|---.
-         |                    /    |     (M87)         |    \
-      +8 +                   |      '-----------------'      |  CLUSTER A
-         |                   |      X-RAY PLASMA CORE        |  v_helio ~ 1307 km/s
-      +6 +                    \     M ~ 4 x 10^14 M_sun     /   (Primary potential well)
-         |                     '---------------------------'
-      +4 +                                      |
-         |                                      | Infalling northward
-      +2 +                              .-------*-------.
-         |                             /     (M49)       \  CLUSTER B
-       0 +                            |   CLUSTER B       | v_helio ~ 997 km/s
-         +===+===========+===========+=\=================/=+===========+
-            12h40m      12h30m      12h20m      12h10m      12h00m
-                               Right Ascension (J2000)
+![virgo_cluster_subclusters_map.png](../../assets/images/virgo_cluster_subclusters_map.png)
 
-             RAM-PRESSURE STRIPPING IN VIRGO SPIRALS (H I VS STARS)
-   Surface Density (arb)
-       ^
-       |     [Stellar Disk Sigma_*]   [Undisturbed Outer Stars]
-       |         .---------------------------------------------------.
-       |        /                                                     \
-       |       /     [Truncated H I Disk Sigma_g]                      \
-       |      /          .-------------.                                \
-       |     /          /               \                                \
-       |    /          /  P_ram > F_grav \                                \
-       |   /          /   Stripping edge  \                                \
-       +==+==========+=========+===========+==============================+===>
-                    -R_HI     0.0         +R_HI                         R_25 Radius
-                    (H I cutoff at R_HI ~ 0.4 R_25)
-```
+*Virgo substructure on the sky. Galaxy positions are real (J2000). Circles mark the subclusters schematically: cluster A around M87 (v ≈ 1300 km/s, X-ray core, about 4×10¹⁴ M☉), cluster B around M49 (v ≈ 1000 km/s), and the M86 group (v ≈ −240 km/s), falling in from behind M87.*
+
+![ram_pressure_truncated_hi_disk.png](../../assets/images/ram_pressure_truncated_hi_disk.png)
+
+*Ram-pressure stripping in a Virgo spiral, schematic: the stellar disk is unperturbed, while H I is removed beyond R_HI ≈ 0.4 R₂₅, where P_ram exceeds the restoring force 2πGΣ*Σ_gas.*
 
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the RA-Dec sky map showing the irregular, elongated structure of Virgo.
@@ -173,7 +141,6 @@ Because of its moderate distance, Virgo played a central role in resolving the 2
 *Figure 3 - VLA H I contours showing truncated disks and ram-pressure stripped tails in Virgo spirals.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -184,11 +151,9 @@ Because of its moderate distance, Virgo played a central role in resolving the 2
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Coma cluster]]
 - [[Local Group galaxies]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

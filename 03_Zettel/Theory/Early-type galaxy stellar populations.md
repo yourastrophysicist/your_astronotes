@@ -29,7 +29,7 @@ $$\Delta\log_{10}(\text{Age}) \approx -1.5 \Delta\log_{10}(Z)$$
 A stellar population that is $30\%$ younger appears identical in broad-band optical colors (such as $B-V$ or $u-r$) to an older population with $20\%$ higher metallicity. This degeneracy arises because both increasing age and increasing metal abundance lower the effective temperature of the main-sequence turnoff and shift the red giant branch to cooler, redder temperatures.
 
 ### The Lick/IDS Absorption Index Formulation
-To break this degeneracy, Burstein, Faber, and Worthey developed the Lick/IDS index system. Absorption line strengths in medium-resolution spectra ($FWHM \approx 8 - 9$ \AA) are measured as equivalent widths in Angstroms (for atomic lines) or magnitudes (for molecular bands) relative to an interpolated local pseudocontinuum
+To break this degeneracy, Burstein, Faber, and Worthey developed the Lick/IDS index system. Absorption line strengths in medium-resolution spectra ($FWHM \approx 8 - 9$ Å) are measured as equivalent widths in Angstroms (for atomic lines) or magnitudes (for molecular bands) relative to an interpolated local pseudocontinuum
 $$W_\lambda = \int_{\lambda_1}^{\lambda_2} \left(1 - \frac{F_\lambda}{F_C(\lambda)}\right) d\lambda$$
 where $F_C(\lambda)$ is defined by fitting a straight line between the mean fluxes in two flanking continuum passbands on either side of the feature.
 
@@ -50,15 +50,11 @@ where $F_C(\lambda)$ is defined by fitting a straight line between the mean flux
 
 When single stellar population (SSP) equivalent parameters are extracted across large spectroscopic samples (e.g. SDSS, ATLAS3D), early-type galaxies exhibit strict scaling relations with their central stellar velocity dispersion $\sigma$ (a proxy for dynamical mass).
 
-```
-+========================================================================================+
-| Parameter                   | Scaling Relation with Velocity Dispersion | Physical Meaning |
-+========================================================================================+
-| Mean Stellar Age            | log10(Age/Gyr) = 0.24 log10(sigma/200) + 0.95 | Massive = Older  |
-| Total Metallicity [Z/H]     | [Z/H] = 0.40 log10(sigma/200) + 0.20          | Massive = Metals |
-| Alpha Enhancement [alpha/Fe]| [alpha/Fe] = 0.32 log10(sigma/200) + 0.25     | Massive = Fast SF|
-+========================================================================================+
-```
+| Parameter | Scaling with velocity dispersion | Physical meaning |
+| :--- | :--- | :--- |
+| Mean stellar age | $\log_{10}(\mathrm{Age/Gyr}) = 0.24\log_{10}(\sigma/200) + 0.95$ | massive galaxies are older |
+| Total metallicity [Z/H] | $[Z/H] = 0.40\log_{10}(\sigma/200) + 0.20$ | massive galaxies are more metal rich |
+| Alpha enhancement [α/Fe] | $[\alpha/\mathrm{Fe}] = 0.32\log_{10}(\sigma/200) + 0.25$ | massive galaxies formed faster |
 
 ### Physical Drivers of Downsizing
 1. The Downsizing Inversion - In naive hierarchical clustering without feedback, small halos collapse first, and massive galaxies should finish star formation last. Observations demonstrate the exact reverse - massive ellipticals ($\sigma > 250$ km/s) host ancient stars ($\sim 11 - 13$ Gyr) that completed star formation at $z > 2$, whereas low-mass spheroids ($\sigma \sim 100$ km/s) display younger mean ages ($\sim 5 - 8$ Gyr) with extended star formation histories.
@@ -117,42 +113,16 @@ Consequence - In massive ellipticals, stellar masses derived using a universal M
 
 ## 6. Blackboard Blueprint and Observational Graph Literacy
 
-```
-             THE LICK INDEX DIAGNOSTIC GRID - H-beta VS [MgFe]'
-   H-beta EW (Angstroms)
-     +4.0 +   [1.5 Gyr]
-          |       *==============*==============*==============*  [Z/H] = -0.33
-     +3.0 +        \\              \\              \\              \\
-          |         \\   [3 Gyr]    \\              \\              \\
-     +2.0 +          *==============*==============*==============*  [Z/H] = 0.00
-          |           \\              \\              \\              \\
-          |            \\   [8 Gyr]    \\              \\              \\
-     +1.0 +             *==============*==============*==============*  [Z/H] = +0.35
-          |              \\   [14 Gyr]  \\              \\              \\
-          |               *==============*==============*==============*  [Z/H] = +0.67
-      0.0 +
-          +===+===========+==============+==============+==============+
-             1.0         2.0            3.0            4.0            5.0
-                                [MgFe]' EW (Angstroms)
+![paper_thomas2005_fig2.png](../../assets/images/paper_thomas2005_fig2.png)
 
-             RADIAL STELLAR POPULATION GRADIENTS IN ELLIPTICALS
-   Abundance / EW (arb)
-     +1.0 +
-          |   [Age ~ 11-12 Gyr] (FLAT AGE PROFILE)
-     +0.5 +-----------------------------------------------------------
-          |   [alpha/Fe ~ +0.3] (FLAT ALPHA ENHANCEMENT)
-      0.0 +===========================================================
-          |   \\
-     -0.5 +    \\
-          |     \\  [Z/H] METALLICITY GRADIENT (d[Z/H]/dlog r ~ -0.3)
-     -1.0 +      \\...................................................
-          +===+===========+==============+==============+==============+
-             0.01        0.1            1.0            5.0            10.0
-                                  Radius r / R_e
-```
+*Lick index diagnostics with real data. Top, Hβ against [MgFe]′ with model grids of constant age and [Z/H]; bottom, Mg b against ⟨Fe⟩ with grids of [α/Fe]. Early-type galaxies in high- and low-density environments. Thomas, Maraston, Bender & Mendes de Oliveira (2005), Fig. 2, [arXiv:astro-ph/0410209](https://arxiv.org/abs/astro-ph/0410209).*
+
+![early_type_population_gradients.png](../../assets/images/early_type_population_gradients.png)
+
+*Radial gradients quoted in this note drawn to scale: [Z/H] falls by about 0.3 dex per decade in radius, while age and [α/Fe] stay flat.*
 
 ### Blackboard Presentation Script for the Oral Examination
-1. Draw the Lick diagnostic plane with $[MgFe]'$ equivalent width on the horizontal axis ($1.0$ to $5.0$ \AA) and $H\beta$ equivalent width on the vertical axis ($0$ to $4$ \AA).
+1. Draw the Lick diagnostic plane with $[MgFe]'$ equivalent width on the horizontal axis ($1.0$ to $5.0$ Å) and $H\beta$ equivalent width on the vertical axis ($0$ to $4$ Å).
 2. Draw the grid lines of constant age (horizontal-like lines descending as age increases from $1.5$ Gyr down to $14$ Gyr) and constant metallicity $[Z/H]$ (curving nearly vertically to the right from $-0.33$ to $+0.67$).
 3. Emphasize why $[MgFe]'$ is used instead of pure $Mgb$ or $Fe5270$ - it is mathematically invariant to $[\alpha/\text{Fe}]$ non-solar abundance variations.
 4. Draw the radial gradient plot showing the flat age and flat $[\alpha/\text{Fe}]$ profiles alongside the steep negative metallicity gradient ($\Delta[Z/H]/\Delta\log r \approx -0.3$).
@@ -206,7 +176,6 @@ Consequence - In massive ellipticals, stellar masses derived using a universal M
 *Figure 3 - Downsizing - age, metallicity, and [alpha/Fe] enhancement as functions of velocity dispersion sigma.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -218,10 +187,8 @@ Consequence - In massive ellipticals, stellar masses derived using a universal M
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Color gradients in ellipticals]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

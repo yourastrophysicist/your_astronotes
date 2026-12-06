@@ -9,8 +9,7 @@ tags: ""
 
 ## core physical intuition
 
-![Aerial view of Paranal Observatory showing array configuration optimizing baseline geometry for interferometry.](../../assets/images/Optimal_array_geometry.jpg)
-
+![Optimal_array_geometry.jpg](../../assets/images/Optimal_array_geometry.jpg)
 
 If you have a limited number of telescopes, where do you put them? The shape of the array completely determines how the (u,v) plane is sampled. Since gaps in the (u,v) plane lead to artifacts (sidelobes) in the dirty beam, the goal is to choose a geometry that provides the most uniform and complete coverage of spatial frequencies possible for your specific science goal.
 
@@ -28,7 +27,7 @@ Different shapes have different mathematical properties. A linear array provides
 
 ## astrophysical context
 
-Array geometry is intimately tied to the science case. ALMA possesses configurations ranging from C-1 (maximum baseline 160 m) to C-10 (maximum baseline 16 km). If you observe a massive galaxy cluster with the 16 km array, you will "resolve out" all the diffuse gas, you have no short baselines to measure the large-scale structure, so it becomes invisible to the interferometer. This is why observers often have to request time on multiple array configurations and merge the data together to get a complete picture of complex astrophysical objects.
+Array geometry is intimately tied to the science case. ALMA possesses configurations ranging from C-1 (maximum baseline 160 m) to C-10 (maximum baseline 16 km). If you observe a massive galaxy cluster with the 16 km array, you will "resolve out" all the diffuse gas—you have no short baselines to measure the large-scale structure, so it becomes invisible to the interferometer. This is why observers often have to request time on multiple array configurations and merge the data together to get a complete picture of complex astrophysical objects.
 
 ---
 

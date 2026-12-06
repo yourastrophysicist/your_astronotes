@@ -2,67 +2,72 @@
 layout: "default"
 title: "CMB - discovery and blackbody spectrum"
 ---
-the **cosmic microwave background (CMB)** is a near-perfect blackbody at $T_0 = 2.725$ K, observable in every direction on the sky. discovered by **Penzias + Wilson 1965**. one of the three pillars of the Hot Big Bang model.
+the **cosmic microwave background (CMB)** is the thermal relic radiation released at photon decoupling ($z_* \approx 1090$), observed today as a near-perfect blackbody at $T_0 = 2.7255 \pm 0.0006$ K across the entire sky.
 
-## the discovery
+## definition
 
-Arno Penzias + Robert Wilson at Bell Labs were testing a microwave receiver for satellite communications. found an excess noise of $\sim 3.5$ K that they couldn't eliminate (no matter how much they cleaned the antenna of pigeon droppings).
+Wikipedia ([Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background)): the cosmic microwave background is microwave radiation that fills all space in the observable universe, a remnant providing an important source of data on the primordial universe.
 
-simultaneously, Robert Dicke + Jim Peebles at Princeton were **predicting** a relic microwave radiation from a hot dense early universe (refining George Gamow's 1948 idea). Penzias + Wilson called Dicke. the discovery was published.
+the professor (course notes, Section 6, pp. 6.1-6.12; Rodighiero/Cassata slides, Chapter 6-a, slides 1-3): measured by COBE/FIRAS over $0.5-2.5$ mm, deviations from an ideal Planck blackbody
+$$I_\nu = \frac{2h\nu^3}{c^2}\left[\exp\!\left(\frac{h\nu}{k_B T_r}\right) - 1\right]^{-1}$$
+are less than $0.03\%$ of peak intensity (50 ppm rms), with brightness temperature $T_B = c^2 I(\nu)/(2 k_B \nu^2)$ in the Rayleigh-Jeans limit.
 
-Nobel 1978 to Penzias + Wilson.
+![obscos_deck_ch6a_s03.png](../../assets/images/obscos_deck_ch6a_s03.png)
+*COBE satellite (FIRAS spectrometer at $0.5-2$ mm and DMR antennas at $3-9$ mm) together with the Planck blackbody formula eq. (1.0) and Rayleigh-Jeans brightness temperature eq. (1.1) (Chapter 6-a slides, slide 3).*
 
-## the blackbody spectrum
+## the discovery and key missions
 
-CMB has a **near-perfect blackbody** spectrum. measured with extreme precision by **FIRAS on COBE** (1989-1990):
-$$T_0 = 2.7255 \pm 0.0006\,\text{K}$$
-$$\Delta I_\nu/I_\nu < 10^{-4}\quad(95\%~\text{CL})$$
+- **1948:** Gamow, Alpher, and Herman predict a relic thermal background from the hot early universe.
+- **1965:** Penzias and Wilson (Bell Labs) measure an isotropic $3.5 \pm 1.0$ K excess noise at $4.08$ GHz ($7.35$ cm); Dicke, Peebles, Roll, and Wilkinson (Princeton) interpret it as the cosmic blackbody (Nobel Prize 1978).
+- **COBE (1989-1993):** FIRAS locks down the blackbody spectrum ($T_0 = 2.7255 \pm 0.0006$ K, Fixsen 2009); DMR detects the first primary anisotropies at $\Delta T/T \sim 10^{-5}$ on $\sim 7^\circ$ scales (Nobel Prize 2006).
+- **WMAP (2001-2010)** and **Planck (2009-2013):** full-sky maps to $0.3^\circ$ and $5'$ resolution across 9 frequency channels ($30-857$ GHz) to separate Galactic foregrounds from the CMB.
 
-so the CMB matches the Planck function to $1$ part in $10^4$. **the most perfect blackbody we have ever observed**.
+## photon density and spectral distortions
 
-## the implications
+from [[Cosmic_inventory_photons_derivation]] at $T_0 = 2.7255$ K:
+- number density $n_\gamma = (2\zeta(3)/\pi^2)(k_B T_0/\hbar c)^3 \approx 410.7$ cm$^{-3}$ (my check).
+- energy density $\rho_\gamma = (\pi^2/15)(k_B T_0)^4/(\hbar c)^3 \approx 4.17\times 10^{-13}$ erg cm$^{-3}$, giving $\Omega_\gamma h^2 = 2.47\times 10^{-5}$ (my check).
+- Wien frequency peak: $\nu_{\max} = 58.79\,\text{GHz/K} \times 2.7255\,\text{K} \approx 160.2$ GHz ($\lambda \approx 1.87$ mm, my check).
 
-three immediate ones:
-1. **the universe was once hot + dense + in equilibrium**, allowing photons to thermalise. Hot Big Bang confirmed.
-2. **the universe cooled down via expansion** (FLRW), photons stretched in wavelength as $T \propto 1/a$.
-3. **at recombination ($z \sim 1100$, $T \sim 0.26$ eV)**, photons last interacted with matter. they've been freely streaming since.
+small departures from a blackbody (**spectral distortions**) are tightly bounded by FIRAS ($|\mu| < 9\times 10^{-5}$, $|y| < 1.5\times 10^{-5}$): $\mu$-distortions trace energy injection at $5\times 10^4 \lesssim z \lesssim 2\times 10^6$ (chemical potential), while $y$-distortions trace late-time inverse-Compton scattering (thermal Sunyaev-Zel'dovich effect and reionisation).
 
-so the CMB is **the oldest electromagnetic signal** we can detect. its features encode the universe at $z = 1100$.
+## what the professor stresses
 
-## the photon density
+- the atmosphere is opaque in the mm/sub-mm peak ($0.5-2.5$ mm), which is why space missions (COBE, WMAP, Planck) were needed to map the peak (Chapter 6-a, slide 3).
+- preserving a blackbody shape under expansion requires Liouville's theorem and $T(z) = T_0(1+z)$ (see [[Brief thermal history]]).
+- separating the CMB from Galactic synchrotron, free-free, and dust foregrounds requires multi-frequency coverage (9 channels on Planck, slide 8).
 
-derived in [[Cosmic_inventory_photons_derivation]]:
-- $n_\gamma = (2\zeta(3)/\pi^2)(k_BT/\hbar c)^3 \approx 411$ cm$^{-3}$ today.
-- $\rho_\gamma = (\pi^2/15)(k_BT)^4/(\hbar c)^3 \approx 4.18 \times 10^{-13}$ erg/cm$^3$.
-- $\Omega_{0\gamma} \approx 2.47 \times 10^{-5}\,h^{-2}$.
+## likely oral questions
 
-so today the CMB contributes a tiny fraction of the energy density. but at $z \gtrsim 3400$ (matter-radiation equality), the CMB **dominated** the universe.
-
-## three datasets that confirmed Planck shape
-
-historical measurements over multiple decades of frequency:
-- **FIRAS on COBE**: the spectrum measurement, perfect blackbody.
-- **DMR on COBE**: the first detection of anisotropies, $1992$, Mather + Smoot Nobel 2006.
-- **WMAP** (2001-2010): higher-resolution maps + power spectrum.
-- **Planck** (2009-2013): the highest-resolution full-sky map to date, the standard reference.
-
-ground-based + balloon experiments contribute at small angular scales: ACT, SPT, BICEP, etc.
-
-## the spectral distortions
-
-the CMB is **almost** but not exactly a perfect blackbody. predicted small distortions:
-- **$\mu$-distortion** $\mu/T \sim 10^{-8}$ from Silk damping at $z = 5\times 10^4$ to $2\times 10^6$.
-- **$y$-distortion** $y \sim 10^{-6}$ from late-time SZ + reionization heating.
-
-current limits (FIRAS): $\mu/T < 9\times 10^{-5}$, $y < 1.5\times 10^{-5}$. future spectrometer (PIXIE, Voyage 2050) can reach the standard-model prediction. see CMB Spectral Distortions, What They Are and Where They Come From.
-
-## worked example
-
-with Wien's law in frequency, $\nu_{\max} = 58.8\ \text{GHz/K} \times 2.725 = 160$ GHz, $\lambda = 1.9$ mm.
+- *why does cosmic expansion preserve the blackbody shape of the CMB?* each photon redshifts as $\nu \propto a^{-1}$ while phase-space occupation $f(\nu)$ is conserved along free-streaming geodesics, so $h\nu/(k_B T)$ stays invariant if $T \propto a^{-1}$.
+- *what are the FIRAS limits on spectral distortions and what do $\mu$ and $y$ measure?* $|\mu| < 9\times 10^{-5}$ (early energy release before $z \sim 5\times 10^4$ when double Compton scattering freezes out) and $|y| < 1.5\times 10^{-5}$ (late Compton scattering in hot gas / SZ effect).
 
 ## where it goes wrong
 
-- the COBE FIRAS spectrum deviates from a blackbody by less than 50 parts per million. it is the best blackbody known.
+- quoting the Wien peak in wavelength ($1.06$ mm for $B_\lambda$) instead of frequency ($1.87$ mm / $160$ GHz for $B_\nu$).
+
+## sources
+
+- course notes, Section 6, pp. 6.1-6.12
+- Chapter 6-a slides (`O.C. Chapter 6 - a SHORT.pdf`), slides 1-8
+- Wikipedia, [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background)
+- Fixsen 2009, ApJ 707, 916, [arXiv:0911.1955](https://arxiv.org/abs/0911.1955)
+- Mather et al. 1994, ApJ 420, 439; Penzias & Wilson 1965, ApJ 142, 419
+
+## changes 2026-11-29
+
+- enriched from Section 6 notes and Chapter 6-a slides, embedded slide 3 (`obscos_deck_ch6a_s03.png`), added Wikipedia definition, verified Fixsen 2009 arXiv ID, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Cosmic_inventory_photons]]
+- [[Cosmic_inventory_photons_derivation]]
+- [[CMB anisotropies]]
+- [[CMB power spectrum]]
+- [[Polarization E and B modes]]
+- [[Brief thermal history]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -75,24 +80,6 @@ with Wien's law in frequency, $\nu_{\max} = 58.8\ \text{GHz/K} \times 2.725 = 16
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Cosmic_inventory_photons]]
-- [[Cosmic_inventory_photons_derivation]]
-- [[Photon decoupling and CMB]]
-- [[Saha equation and recombination]]
-- [[CMB anisotropies]]
-- [[CMB power spectrum]]
-- [[Polarization E and B modes]]
-- CMB Spectral Distortions, What They Are and Where They Come From
-- [[Brief thermal history]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]
-
-

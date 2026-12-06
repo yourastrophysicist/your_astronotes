@@ -85,14 +85,6 @@ for the minimum mass from oscillations, $\sum m_\nu = 0.06$ eV, $\Omega_\nu = 0.
 - massive neutrinos are radiation early and matter late. they move from one column of the budget to the other.
 - the cosmic neutrino background has not been detected directly.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Cosmic neutrino background**. "The cosmic neutrino background is a proposed background particle radiation composed of neutrinos. They are sometimes known as relic neutrinos or sometimes abbreviated CNB or CνB, where the symbol ν is the Greek letter nu, standard particle physics symbol for a neutrino." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_neutrino_background))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -102,7 +94,13 @@ for the minimum mass from oscillations, $\sum m_\nu = 0.06$ eV, $\Omega_\nu = 0.
 - [[BBN_predictions]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Cosmic neutrino background**. "The cosmic neutrino background is a proposed background particle radiation composed of neutrinos. They are sometimes known as relic neutrinos or sometimes abbreviated CNB or CνB, where the symbol ν is the Greek letter nu, standard particle physics symbol for a neutrino." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_neutrino_background))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Conservation of entropy in a comoving volume]]
@@ -111,5 +109,4 @@ for the minimum mass from oscillations, $\sum m_\nu = 0.06$ eV, $\Omega_\nu = 0.
 - [[Decoupling]]
 - [[Hot vs cold dark matter]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

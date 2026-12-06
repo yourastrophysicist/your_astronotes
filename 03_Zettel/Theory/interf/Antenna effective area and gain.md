@@ -72,11 +72,19 @@ an antenna's effective area sets how much signal it collects, while its gain/dir
 
 ## scientific figure
 
-![07_Images/Interferometry/antenna_effective_area_gain.svg](../../../assets/images/antenna_effective_area_gain.svg)
+![antenna_effective_area_gain.svg](../../../assets/images/antenna_effective_area_gain.svg)
 
 reading cue: effective area controls sensitivity, while gain/directivity controls angular response. baseline length gives resolution; collecting area determines whether the resolved signal is detectable.
 
 source: local study diagram generated from standard antenna relations.
+
+## see also
+
+- [[Radio astronomy basics]]
+- [[Beam power pattern of a radio telescope]]
+- [[Radiometer equation and SEFD]]
+- [[Radio interferometer architecture]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -88,16 +96,6 @@ source: local study diagram generated from standard antenna relations.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Radio astronomy basics]]
-- [[Beam power pattern of a radio telescope]]
-- [[Radiometer equation and SEFD]]
-- [[Radio interferometer architecture]]
-
-
-
 ## Linked References
 
 - [[ALMA exposure time calculator and sensitivity]]
@@ -106,5 +104,4 @@ source: local study diagram generated from standard antenna relations.
 - [[Radio astronomy basics]]
 - [[Radiometer equation and SEFD]]
 - [[Astronomical_Interferometry_MOC]]
-
 

@@ -2,7 +2,7 @@
 layout: "default"
 title: "Differential reddening maps"
 ---
-**differential reddening (DR)** is the spatial variation in interstellar reddening $E(B-V)$ across a star cluster field, caused by patchy dust distribution along the line of sight. it artificially broadens cluster sequences (MS, RGB, HB) on the CMD and can mimic [[Multiple populations in GCs discovery\|multiple populations]] or metallicity spreads. a high-resolution DR map allows correction.
+**differential reddening (DR)** is the spatial variation in interstellar reddening $E(B-V)$ across a star cluster field, caused by patchy dust distribution along the line of sight. it artificially broadens cluster sequences (MS, RGB, HB) on the CMD and can mimic [[Multiple populations in GCs discovery|multiple populations]] or metallicity spreads. a high-resolution DR map allows correction.
 
 ## the Milone et al. 2012 method
 
@@ -77,17 +77,6 @@ modern variants use Gaia-based field stars + RC stars + multiple stars per pixel
 - **Schlafly & Finkbeiner 2011** - recalibrated SFD.
 - **Cardelli, Clayton, Mathis 1989** - extinction law underlying the corrections.
 - **Bonatto et al. 2012** - alternative DR mapping via RC stars.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Extinction (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_dark_nebula_LDN_483.jpg?width=600)
-*Lead figure of the Wikipedia article Extinction (astronomy)* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, as used on the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-- **Extinction (astronomy)**. "In astronomy, extinction is the absorption and scattering of electromagnetic radiation by dust and gas between an emitting astronomical object and the observer. Interstellar extinction was first documented as such in 1930 by Robert Julius Trumpler." ([Wikipedia](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -195,11 +184,19 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 *Figure P10-29: Lecture10_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Extinction (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_dark_nebula_LDN_483.jpg?width=600)
+*Lead figure of the Wikipedia article Extinction (astronomy)* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, as used on the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
+
+- **Extinction (astronomy)**. "In astronomy, extinction is the absorption and scattering of electromagnetic radiation by dust and gas between an emitting astronomical object and the observer. Interstellar extinction was first documented as such in 1930 by Robert Julius Trumpler." ([Wikipedia](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bulge CMD complications]]
 - [[Effects of differential reddening on CMD analysis]]
 - [[Stellar_Astrophysics_MOC]]
-
 

@@ -2,92 +2,72 @@
 layout: "default"
 title: "Jeans analysis in expanding universe"
 ---
-when a fluid has both **pressure** (which resists compression) and **gravity** (which drives compression), there is a critical scale below which pressure wins and above which gravity wins. that scale is the **Jeans length**.
+the **Jeans length** is the critical spatial scale above which self-gravity overcomes internal pressure gradients and drives gravitational collapse, and below which perturbations propagate as acoustic waves.
 
-in cosmology, the Jeans criterion determines which scales of density perturbations can grow gravitationally and which oscillate as sound waves.
+## definition
 
----
+Wikipedia ([Jeans instability](https://en.wikipedia.org/wiki/Jeans_instability)): Jeans instability causes the collapse of interstellar gas clouds and subsequent star formation, occurring when the internal gas pressure is not strong enough to prevent gravitational collapse of a region filled with matter.
 
-## the linear perturbation equation with pressure
+the professor (course notes, Section 3, pp. 3.11-3.14; Cassata slides, Topic 1, slides 20-32): from the linearised fluid equation in an expanding universe, the sign of $(c_s^2 k^2/a^2 - 4\pi G\bar\rho)$ separates oscillatory sound waves from gravitationally unstable growing modes.
 
-starting from the perturbed fluid equations (see [[Linear evolution of perturbations in expanding universe]]), with sound speed $c_s$:
+## the formula and derivation
 
-$$\ddot\delta + 2H\dot\delta + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho\right)\delta = 0$$
+starting from the linear perturbation equation in Fourier space (see [[Cosmological evolution of perturbations in the cosmic fluid]]):
+$$\ddot\Delta_k + 2H\dot\Delta_k + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho\right)\Delta_k = 0$$
 
-dispersion relation if we ignore Hubble for a moment:
-$$\omega^2 = \frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho$$
+1. **critical wavenumber:** setting the restoring bracket to zero defines the comoving Jeans wavenumber $k_J$ and physical Jeans length $\lambda_J$:
+   $$k_J = \frac{a\sqrt{4\pi G\bar\rho}}{c_s}, \qquad \boxed{\lambda_J = \frac{2\pi a}{k_J} = c_s\sqrt{\frac{\pi}{G\bar\rho}}}$$
+2. **Jeans mass:** the mass enclosed in a sphere of diameter $\lambda_J$ (radius $\lambda_J/2$) is
+   $$M_J = \frac{4\pi}{3}\bar\rho\left(\frac{\lambda_J}{2}\right)^3 = \frac{\pi^{5/2}}{6}\frac{c_s^3}{G^{3/2}\bar\rho^{1/2}}$$
+3. **regimes:**
+   - $\lambda < \lambda_J$ ($k > k_J$): pressure wins, perturbations oscillate as damped acoustic waves.
+   - $\lambda > \lambda_J$ ($k < k_J$): gravity wins, perturbations grow (power-law $\Delta \propto a$ in a matter-dominated expanding universe, rather than exponential as in a static medium).
 
-- $\omega^2 > 0$: oscillatory solution (sound waves)
-- $\omega^2 < 0$: exponentially growing solution (gravitational instability)
+checks: $[G\bar\rho] = \text{s}^{-2}$, so $[c_s/\sqrt{G\bar\rho}] = \text{m}$ and $[M_J] = \text{kg}$. Equivalent timescale view: collapse occurs when the free-fall time $t_{\rm ff} \sim (G\bar\rho)^{-1/2}$ is shorter than the sound-crossing time $t_s \sim \lambda/c_s$.
 
-the boundary $\omega^2 = 0$ defines the **Jeans wavenumber**:
-$$k_J = \frac{a\sqrt{4\pi G\bar\rho}}{c_s}$$
+## three cosmological regimes
 
-the **Jeans length**:
-$$\boxed{\,\lambda_J = \frac{2\pi}{k_J/a} = c_s\sqrt{\frac{\pi}{G\bar\rho}}\,}$$
+- **baryons before recombination ($z > 1100$):** tightly coupled to photons, so $c_s \approx c/\sqrt{3}$. The Jeans length is comparable to the Hubble horizon and $M_J \sim 10^{16}\,M_\odot$, larger than galaxy clusters. No baryon perturbation can collapse; they oscillate as acoustic waves, imprinting the CMB peaks and BAO.
+- **baryons after recombination ($z < 1100$):** photons decouple and the baryon sound speed drops from $c/\sqrt{3}$ to the thermal speed $c_s = \sqrt{5 k_B T / (3 m_p)} \sim 6$ km/s at $T \approx 3000$ K (my check). Because $M_J \propto c_s^3$, the baryon Jeans mass plummets by a factor of $\sim 10^{10}$ to
+  $$M_J \sim 10^4 - 10^5\,M_\odot$$
+  enabling gas to fall immediately into existing dark-matter potential wells.
+- **cold dark matter:** collisionless with negligible thermal velocity dispersion ($c_s \approx 0$), so $\lambda_J \approx 0$ and all scales are Jeans-unstable after matter-radiation equality. Hot dark matter (relativistic neutrinos) has a large free-streaming length that erases small-scale structure.
 
----
+## what the professor stresses
 
-## the Jeans criterion
+- the dramatic jump in baryon Jeans mass across recombination (drop by $\sim 10^{10}$, from supercluster scale down to globular-cluster / minihalo scale).
+- why Hubble friction ($2H\dot\Delta$) softens exponential Jeans collapse into power-law growth $\Delta \propto t^{2/3}$ (notes pp. 3.13-3.15).
+- the comparison between sound-crossing time $t_s = \lambda/c_s$ and free-fall time $t_{\rm ff} = (G\bar\rho)^{-1/2}$.
 
-- $\lambda < \lambda_J$ ($k > k_J$): pressure wins, perturbations *oscillate* as sound waves
-- $\lambda > \lambda_J$ ($k < k_J$): gravity wins, perturbations *grow*
+## likely oral questions
 
-equivalently, a **Jeans mass**:
-$$M_J = \frac{4\pi}{3}\bar\rho \left(\frac{\lambda_J}{2}\right)^3$$
-
-masses larger than $M_J$ collapse. smaller masses oscillate.
-
----
-
-## three cosmological scales where this matters
-
-### baryons before recombination
-
-before recombination, baryons + photons form a tightly coupled fluid with sound speed $c_s \sim c/\sqrt 3$. the Jeans length is huge, much larger than the Hubble radius. so **no baryon perturbation can grow before recombination**: they all oscillate as acoustic waves. this is the origin of the CMB peak structure and BAO. → see [[Matter power spectrum and BAO]] and [[Photon decoupling and CMB]].
-
-### baryons after recombination
-
-after recombination ($z < 1100$), photon pressure is gone, and the baryon sound speed is just thermal: $c_s \sim \sqrt{k_BT/m_p} \sim$ km/s, much smaller than before. the Jeans mass plummets:
-$$M_J \sim 10^4 - 10^5\, M_\odot$$
-
-so baryon perturbations on essentially all galactic scales can grow. they fall into the dark-matter potential wells that have been growing since matter-radiation equality.
-
-### dark matter is always Jeans-unstable
-
-cold dark matter has $c_s \approx 0$ (or extremely small velocity dispersion), so $\lambda_J \approx 0$. **all CDM scales are above the Jeans length** at all times, CDM can grow on all scales as soon as it dominates the energy density (after matter-radiation equality at $z_{\rm eq} \sim 3300$). this is exactly what enables structure formation.
-
-→ this is also why dark matter must be cold: hot dark matter has a large Jeans length, washing out small-scale structure (free-streaming). see [[Hot vs cold dark matter]].
-
----
-
-## the cosmological Jeans is *modified* by Hubble friction
-
-include the $2H\dot\delta$ term. the Jeans criterion becomes more complex, gravitational growth still happens above $\lambda_J$, but at a *power-law* rate ($\delta \propto a$), not exponential. Hubble friction slows growth by orders of magnitude relative to the static case, but does not eliminate it.
-
-so the practical rule:
-- **above $\lambda_J$**: $\delta \propto a$ (or $\log a$ in radiation era, or constant in Λ era), see [[Growth factor D(z)]]
-- **below $\lambda_J$**: oscillation, no net growth
-
----
-
-## connection to galaxy formation
-
-the Jeans criterion sets a **minimum mass** for a self-gravitating cloud to collapse:
-$$M_J \sim \left(\frac{k_BT}{Gm_p}\right)^{3/2} \rho^{-1/2}$$
-
-- molecular clouds in our galaxy: $T \sim 10$ K, $\rho \sim 10^{-22}$ g/cm$^3$, $M_J \sim$ a few $M_\odot$
-- HII regions: $T \sim 10^4$ K, $\rho \sim 10^{-24}$ g/cm$^3$, $M_J \sim 10^7 M_\odot$
-- intracluster gas: $T \sim 10^7$ K, $\rho \sim 10^{-26}$ g/cm$^3$, $M_J \sim 10^{15} M_\odot$ (cluster scale)
-
-so the Jeans analysis is also the foundation of star formation theory: clouds with $M > M_J$ collapse and form stars (see [[Jeans theory and protostellar formation]]).
-
----
+- *how does the Jeans criterion change in an expanding universe compared to a static medium?* the critical length $\lambda_J = c_s\sqrt{\pi/(G\bar\rho)}$ is the same, but Hubble drag $2H\dot\Delta$ turns exponential growth into power-law growth ($\Delta \propto a$ in EdS).
+- *why does the baryon Jeans mass drop by $10^{10}$ at recombination?* $M_J \propto c_s^3$, and decoupling drops $c_s$ from $c/\sqrt{3} \approx 1.7\times 10^5$ km/s to the thermal hydrogen sound speed $\sim 6$ km/s, a factor of $\sim 3\times 10^4$ in speed and $\sim 10^{13}$ in $c_s^3$ (offset partially by density/helium factors to $\sim 10^{10}-10^{11}$).
 
 ## where it goes wrong
 
-- the expansion turns exponential growth into power-law growth.
-- the baryon Jeans mass drops by about $10^{10}$ at recombination.
+- forgetting that expansion turns exponential growth into power-law growth.
+- confusing the Jeans mass of a single fluid with the dark-matter potential wells already present at $z = 1100$.
+
+## sources
+
+- course notes, Section 3, pp. 3.11-3.15
+- Cassata slides, `Evolution of density perturbations in the cosmic fluid.pdf`, slides 20-35
+- Wikipedia, [Jeans instability](https://en.wikipedia.org/wiki/Jeans_instability)
+- Jeans 1902, Phil. Trans. R. Soc. A 199, 1; Peebles 1980, *The Large-Scale Structure of the Universe*
+
+## changes 2026-11-29
+
+- aligned with Section 3 course notes and Cassata slides, added Wikipedia definition, explicit $c_s^3$ drop check across recombination, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Cosmological evolution of perturbations in the cosmic fluid]]
+- [[Growth factor D(z)]]
+- [[Matter power spectrum and BAO]]
+- [[Spherical collapse]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -100,19 +80,6 @@ so the Jeans analysis is also the foundation of star formation theory: clouds wi
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Linear evolution of perturbations in expanding universe]]
-- [[Growth factor D(z)]]
-- [[Hot vs cold dark matter]]
-- [[Photon decoupling and CMB]]
-- [[Matter power spectrum and BAO]]
-- [[Spherical collapse]]
-
-
-
 ## Linked References
 
 - [[Baumann_reference]]
@@ -125,5 +92,3 @@ so the Jeans analysis is also the foundation of star formation theory: clouds wi
 - [[Spherical collapse]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Cosmology_MOC]]
-
-

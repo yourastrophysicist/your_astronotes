@@ -101,11 +101,21 @@ these specs make optical-interferometer delay lines among the most precise mecha
 
 ## scientific figure
 
-![07_Images/Interferometry/vlti_delay_line_eso9811a.jpg](../../../assets/images/vlti_delay_line_eso9811a.jpg)
+![vlti_delay_line_eso9811a.jpg](../../../assets/images/vlti_delay_line_eso9811a.jpg)
 
 reading cue: optical interferometry must physically equalize path length so the wavefronts arrive in phase at the combiner. the delay line is the moving optical ruler that keeps OPD within the coherence length.
 
 source: ESO image eso9811a, VLTI delay line schematic.
+
+## see also
+
+- [[Components of a modern interferometer]]
+- [[Beam combiners]]
+- [[Fringe tracking]]
+- [[Temporal coherence]]
+- [[VLTI Very Large Telescope Interferometer]]
+- [[Astronomical_Interferometry_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -118,18 +128,6 @@ source: ESO image eso9811a, VLTI delay line schematic.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Components of a modern interferometer]]
-- [[Beam combiners]]
-- [[Fringe tracking]]
-- [[Temporal coherence]]
-- [[VLTI Very Large Telescope Interferometer]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[Beam combiners]]
@@ -138,5 +136,4 @@ source: ESO image eso9811a, VLTI delay line schematic.
 - [[Fringe tracking]]
 - [[Temporal coherence]]
 - [[Astronomical_Interferometry_MOC]]
-
 

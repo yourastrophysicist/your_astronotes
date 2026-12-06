@@ -25,7 +25,7 @@ precision: $\sim 0.3$ to $0.5$ mag in $M$, hence $\sim 15$ to $25\%$ in distance
 for an open or globular cluster:
 1. measure $V$ and $B-V$ for cluster stars, plot the **observed CMD**: $V$ vs $B - V$.
 2. compare with a **calibrated absolute CMD**: $M_V$ vs $(B-V)_0$ from a reference cluster (e.g. Hyades, distance known from parallax) or theoretical isochrone.
-3. shift the cluster CMD vertically to overlay. the vertical shift is $\mu = m_V - M_V$.
+3. shift the cluster CMD vertically to overlay; the vertical shift is $\mu = m_V - M_V$.
 4. read off the distance.
 
 advantages over single-star spectroscopic parallax:
@@ -37,33 +37,19 @@ caveats:
 - **age**: in young clusters, MS-turnoff and pre-main-sequence stars complicate the fit.
 - **dust**: cluster reddening must be known and uniform.
 
-## the Hyades anchor
+## the Hyades anchor and Pleiades check
 
 the Hyades cluster ($d \approx 46$ pc) is the historical zero-point: its main sequence was defined by Hipparcos parallaxes for individual stars, and every other open cluster's MS-fit distance is referenced to it. modern: Gaia parallaxes of $\sim 100$ Hyades members give $\sim 0.5\%$ distance precision, anchoring everything downstream.
+
+for the Pleiades (Cassata slide 30), main-sequence fitting gave $132 \pm 2$ pc (1950-1993) while Hipparcos gave $116 \pm 3$ pc (1997); independent binary distances (Atlas dynamic parallax $135$ pc, HD 23642 eclipsing binary $132$ pc) and Gaia ($136-137$ pc) vindicated main-sequence fitting. see [[Dynamic parallax and eclipsing binaries]] and [[Wilson-Bappu effect]].
+
+worked standard-candle example (Cassata slide 11): for a solar-type star ($L = L_\odot = 3.828 \times 10^{26}$ W) with measured flux $F = 1.0 \times 10^{-12}\text{ W/m}^2$, $d = \sqrt{L/(4\pi F)} = 5.5 \times 10^{18}$ m ($\approx 179$ pc).
+
+Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 10-13), 30
 
 ## isochrone fitting
 
 a generalisation: fit a theoretical **stellar isochrone** (e.g. PARSEC, BaSTI, Y$^2$, MIST) to the cluster CMD, simultaneously fitting age, metallicity, distance modulus, and reddening. this works when the cluster has both a turnoff and a giant branch. used universally for globular cluster ages.
-
-## worked example
-
-a G2 V star has $M_V = 4.8$. if it is seen at $V = 14.8$ with no dust, $d = 10^{(14.8 - 4.8 + 5)/5} = 1000$ pc.
-
-the scatter of $M_V$ at fixed spectral type is about $0.4$ mag, so the distance of a single star is uncertain by about 20%. fitting the whole main sequence of a cluster reduces this to a few percent.
-
-## where it goes wrong
-
-- the luminosity class must be right. a giant classified as a dwarf gives a distance ten times too short.
-- the method needs the metallicity, which shifts the main sequence by several tenths of a magnitude.
-- unresolved binaries look brighter and give distances that are too short.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Spectroscopic parallax**. "Spectroscopic parallax is an astronomical method for measuring the distances to stars. Despite its name, it does not rely on the geometric parallax effect. The spectroscopic parallax technique can be applied to any star for which a spectrum can be recorded." ([Wikipedia](https://en.wikipedia.org/wiki/Spectroscopic_parallax))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -99,7 +85,13 @@ the scatter of $M_V$ at fixed spectral type is about $0.4$ mag, so the distance 
 *Extinction and reddening vector alignment during MS fitting.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Spectroscopic parallax**. "Spectroscopic parallax is an astronomical method for measuring the distances to stars. Despite its name, it does not rely on the geometric parallax effect. The spectroscopic parallax technique can be applied to any star for which a spectrum can be recorded." ([Wikipedia](https://en.wikipedia.org/wiki/Spectroscopic_parallax))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -107,5 +99,4 @@ the scatter of $M_V$ at fixed spectral type is about $0.4$ mag, so the distance 
 - [[MK luminosity classes]]
 - [[Moving cluster method]]
 - [[Observational_Astrophysics_MOC]]
-
 

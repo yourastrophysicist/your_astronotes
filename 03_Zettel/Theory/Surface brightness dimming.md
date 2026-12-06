@@ -2,74 +2,116 @@
 layout: "default"
 title: "Surface brightness dimming"
 ---
-the **surface brightness** of a resolved source at high redshift drops as $(1+z)^{-4}$. a brutal cosmological penalty: the same galaxy at $z = 1$ appears **16 times fainter per square arcsecond** than at $z = 0$.
+the bolometric **surface brightness** of a resolved source drops as $(1+z)^{-4}$. the same galaxy at $z = 1$ looks **16 times fainter per square arcsecond** than at $z = 0$, i.e. 3 mag/arcsec$^2$.
+
+## definition
+
+Wikipedia ([Tolman surface brightness test](https://en.wikipedia.org/wiki/Tolman_surface_brightness_test)): "Tolman's test compares the surface brightness of galaxies as a function of their redshift. Such a comparison was first proposed in 1930 by Richard C. Tolman as a test of whether the universe is expanding or static." it "is independent of dark energy, dark matter and Hubble constant parameters".
+
+the professor (notes Section 0, p. 0.28; Rodighiero slides, Chapter 0, slide 43): "the surface brightness $\sigma$ of a remote source (units of erg/cm$^2$/Hz/deg$^2$) is $\sigma \propto d_A^2/d_L^2 \propto (1+z)^{-4}$, a very strong penalty for observation of remote sources. This adds to the K-correction, that in the optical is quite large."
 
 ## the formula
 
-$$\boxed{\, \sigma_{\rm obs} = \frac{\sigma_{\rm rest}}{(1 + z)^4} \,}$$
+$$\boxed{\, \sigma_{\rm obs} = \frac{\sigma_{\rm rest}}{(1 + z)^4} \,}, \qquad \mu_{\rm obs} = \mu_{\rm int} + 10\log_{10}(1+z)$$
 
-with $\sigma$ = flux per unit solid angle (e.g. erg/s/cm$^2$/arcsec$^2$).
+with $\sigma$ the bolometric flux per unit solid angle, $\mu$ in mag/arcsec$^2$.
 
 ## the derivation
 
-surface brightness = flux / solid angle = $F/\Omega$:
-- **flux** $F \propto L/d_L^2 = L/[d_C(1+z)]^2$.
-- **solid angle** of an object of physical size $D$: $\Omega = (D/d_A)^2 = D^2(1+z)^2/d_C^2$ (with $d_A = d_C/(1+z)$ for flat).
+$\sigma = S/\Omega$ with:
+- flux $S = L/(4\pi d_L^2)$ ([[Luminosity distance]]);
+- solid angle of an object of proper area $A$: $\Omega = A/d_A^2$ ([[Angular diameter distance]]).
 
-so:
-$$\sigma_{\rm obs} = \frac{F}{\Omega} = \frac{L/[d_C(1+z)]^2}{D^2(1+z)^2/d_C^2} = \frac{L}{D^2}\cdot\frac{1}{(1+z)^4}$$
+$$\sigma_{\rm obs} = \frac{L}{4\pi d_L^2}\cdot\frac{d_A^2}{A} = \frac{L}{4\pi A}\cdot\frac{1}{(1+z)^4} = \frac{\sigma_{\rm int}}{(1+z)^4}$$
+using $d_L = (1+z)^2 d_A$ (0.28). the distance itself cancels: only $z$ remains.
 
-with $L/D^2 = \sigma_{\rm rest}$ (the intrinsic surface brightness in the source's rest frame).
+![obs_dist-75.png](../../assets/images/obs_dist-75.png)
+*In a static universe flux and solid angle both fall as $1/d^2$, so surface brightness is constant; in an expanding one $F \propto L/D_L^2$ and $\Omega \propto A/D_A^2$ give $SB_{\rm obs} = SB_{\rm int}/(1+z)^4$ (distance lecture slides, slide 75).*
 
 ## the four factors of $(1+z)$
 
-four pieces, each contributing one factor:
+- **flux**: energy per photon $(1+z)^{-1}$ and arrival rate $(1+z)^{-1}$, beyond the static $1/d_M^2$.
+- **solid angle**: an object at emission was closer by $1+z$ than its comoving distance ($d_A = d_M/(1+z)$), so it covers $(1+z)^2$ more solid angle than a static estimate with $d_M$.
 
-1. **photon energy redshift**: each photon has $1/(1+z)$ of its rest-frame energy.
-2. **photon arrival rate dilation**: photons arrive at a rate reduced by $1/(1+z)$.
-3. **angular size enlargement (from photon emission)**: this gives a factor $(1+z)^2$ in solid angle.
+flux is lowered by $(1+z)^2$ and spread over $(1+z)^2$ more sky: $(1+z)^{-4}$.
 
-so flux is reduced by $(1+z)^2$, but solid angle is enlarged by $(1+z)^2$, giving $(1+z)^{-4}$ in surface brightness.
+## per unit frequency
 
-(equivalent argument via Etherington reciprocity: $d_L = d_A(1+z)^2$, so flux/area $\propto 1/d_L^2 \cdot 1/d_A^2 \cdot (1+z)^{-2}$ etc.)
+for a surface brightness per unit frequency, $I_\nu/\nu^3$ is conserved along a ray, so
+$$I_{\nu_0} = \frac{I_{\nu_e}}{(1+z)^3}, \qquad \nu_e = (1+z)\nu_0$$
+the fourth power is recovered once the bandwidth factor is included (or by integrating over frequency). so the notes' "erg/cm$^2$/Hz/deg$^2$ ... $\propto (1+z)^{-4}$" holds exactly for bolometric quantities; per Hz it is $(1+z)^{-3}$ times the K-correction-like ratio $I(\nu_e)/I(\nu_0)$.
 
-## the brutal consequence
+## the numbers
 
-at $z = 1$: $(1+z)^{-4} = 1/16$. galaxies are $16\times$ fainter per arcsec$^2$ than the same galaxy locally.
+| $z$ | $(1+z)^{-4}$ | $\Delta\mu$ (mag/arcsec$^2$) |
+|---|---|---|
+| 1 | 1/16 | 3.0 |
+| 2 | 1/81 | 4.8 |
+| 3 | 1/256 | 6.0 |
+| 5 | 1/1296 | 7.8 |
+| 6 | 1/2401 | 8.5 |
+| 10 | 1/14641 | 10.4 |
 
-at $z = 3$: $(1+z)^{-4} = 1/256$.
+$\Delta\mu = 10\log_{10}(1+z)$ (my check; the rows at $z = 1, 2, 5, 10$ are on distance lecture slides, slide 76).
 
-at $z = 6$: $(1+z)^{-4} = 1/2401$.
+## how high-$z$ galaxies are still seen
 
-so high-$z$ galaxies are **drastically more difficult** to image than equivalent local galaxies. surface-brightness limited surveys (KIDS, HSC) fail at high $z$. only **point sources** (LBGs, quasars at the bright end) can be detected.
+distance lecture slides, slide 76:
+- high-$z$ galaxies are compact ($R_e \lesssim 1$ kpc, $r_e < 0.1''$), so the light is concentrated;
+- they are young and UV-bright, and optical/NIR observations sample the rest-frame UV;
+- total fluxes come from integrating the profile, so detecting the core is enough;
+- long exposures reach about 30 mag.
 
-## the effect on observational cosmology
+the outskirts of galaxies at high $z$ vanish first, which biases sizes and morphologies.
 
-several consequences:
-- **galaxy size measurements** at high $z$: harder than at low $z$ because the outskirts disappear into the noise faster.
-- **morphology classification** at high $z$: only inner bright cores resolved.
-- **integrated photometry** is preferred over surface-brightness-resolved at high $z$.
-- **HST + JWST advantages**: high resolution + low PSF wings + low background combine to allow reaching $\mu \sim 27$ to $30$ mag/arcsec$^2$ at high $z$ in deep fields.
+## a cosmological test
 
-## the gravity-of-it-all
+in a static Euclidean space surface brightness is distance-independent. a tired-light (non-expanding) redshift would give $(1+z)^{-1}$, not $(1+z)^{-4}$. so the Tolman test checks expansion directly, independently of $H_0$, $\Omega_m$, $\Omega_\Lambda$. in practice it is hard because galaxies evolve in luminosity over the same look-back times.
 
-surface brightness is conserved in flat space (Liouville theorem). it's the cosmological **expansion** that breaks this conservation. so the $(1+z)^{-4}$ dimming is a direct test of the FLRW expansion model.
+## the K-correction interplay
 
-## the way out - NIR + sub-mm
+at sub-mm wavelengths the negative K-correction compensates the distance dimming of total flux, not the $(1+z)^{-4}$ of surface brightness, which is geometry. see [[K-correction in optical vs sub-mm]].
 
-at NIR wavelengths and sub-mm, the K-correction can **partially compensate** for the SB dimming when looking at the right rest-frame features (peak of the dust SED in sub-mm, the rest-frame UV break in NIR for high-$z$ LBGs).
+## what the professor stresses
 
-so deep-field surveys at $H, K$ + ALMA sub-mm reach much higher $z$ than equivalent optical surveys.
+- $\sigma \propto d_A^2/d_L^2 \propto (1+z)^{-4}$, "a very strong penalty" (p. 0.28, slide 43).
+- it adds to the optical K-correction, which is large (p. 0.28).
 
-## worked example
+## likely oral questions
 
-at $z = 1$ the dimming is $(1+z)^4 = 16$, or 3.0 mag. at $z = 5$ it is 1296, or 7.8 mag. a disk with central surface brightness 21.5 mag/arcsec$^2$ at $z = 0$ appears at 29.3 mag/arcsec$^2$ at $z = 5$ before the K-correction.
+- *derive the $(1+z)^{-4}$.* $\sigma = S/\Omega$ with $d_L = (1+z)^2d_A$.
+- *does it depend on cosmology?* no, only on $z$ (given photon conservation and metric expansion).
+- *how can we see galaxies at $z = 10$?* compact, UV-bright, deep exposures.
 
 ## where it goes wrong
 
-- the dimming is bolometric. in a fixed band the K-correction changes it.
-- it applies to surface brightness, not to total flux.
-- it is a test of the expansion. a tired-light universe would give $(1+z)^{-1}$.
+- per-Hz surface brightness goes as $(1+z)^{-3}$ before K-correction; $(1+z)^{-4}$ is bolometric.
+- the angular size of an object is not small at high $z$ ($d_A$ turns over), so the problem is not size but brightness.
+- point sources do not suffer it: their flux goes as $1/d_L^2$.
+
+## sources
+
+- course notes, Section 0, p. 0.28
+- Rodighiero slides, Chapter 0, slide 43; distance lecture slides, slides 75-76 (2025)
+- Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 76-77)
+- Wikipedia, [Tolman surface brightness test](https://en.wikipedia.org/wiki/Tolman_surface_brightness_test)
+- Hogg 1999, [arXiv:astro-ph/9905116](https://arxiv.org/abs/astro-ph/9905116)
+
+## see also
+
+- [[Luminosity distance]]
+- [[Angular diameter distance]]
+- [[Radial comoving distance]]
+- [[K-correction]]
+- [[K-correction in optical vs sub-mm]]
+- [[Hubble flow distances]]
+- [[Photometric redshifts]]
+- [[Observational_Cosmology_MOC]]
+
+## changes 2026-11-29
+
+- rewrote the garbled "four factors" list (only three items, wrong attribution); added the per-Hz $(1+z)^{-3}$ caveat to the notes' units, Tolman test definition, slides 75-76, sources; removed the unsourced KiDS/HSC claim and the claim that "only point sources can be detected".
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -81,21 +123,6 @@ at $z = 1$ the dimming is $(1+z)^4 = 16$, or 3.0 mag. at $z = 5$ it is 1296, or 
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Luminosity distance]]
-- [[Angular diameter distance]]
-- [[Radial comoving distance]]
-- [[K-correction]]
-- [[K-correction in optical vs sub-mm]]
-- 03_Zettel/Theory/Cosmological distances
-- [[Hubble flow distances]]
-- [[Photometric redshifts]]
-- [[Observational_Cosmology_MOC]]
-
-
-
 ## Linked References
 
 - [[Angular diameter distance]]
@@ -105,5 +132,3 @@ at $z = 1$ the dimming is $(1+z)^4 = 16$, or 3.0 mag. at $z = 5$ it is 1296, or 
 - [[Luminosity distance]]
 - [[Specific intensity flux luminosity]]
 - [[Observational_Cosmology_MOC]]
-
-

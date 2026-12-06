@@ -130,9 +130,9 @@ $$\mathbf E(t)=\begin{pmatrix}E_x(t)\\E_y(t)\end{pmatrix}$$
 
 then defines Stokes parameters as time averages:
 
-$$I=\langle   \vertE_x\lvert ^2+\rvertE_y\vert ^2 \rangle$$
+$$I=\langle \lvert E_x\rvert^2+\lvert E_y\rvert^2 \rangle$$
 
-$$Q=\langle   \vertE_x\lvert ^2-\rvertE_y\vert ^2 \rangle$$
+$$Q=\langle \lvert E_x\rvert^2-\lvert E_y\rvert^2 \rangle$$
 
 $$U=\langle2\mathrm{Re}(E_xE_y^*)\rangle$$
 
@@ -152,11 +152,19 @@ BookAI's clean mental model: polarization is not an extra decorative map; it is 
 
 ## scientific figure
 
-![07_Images/Interferometry/polarization_stokes_ellipse.svg](../../../assets/images/polarization_stokes_ellipse.svg)
+![polarization_stokes_ellipse.svg](../../../assets/images/polarization_stokes_ellipse.svg)
 
 reading cue: Stokes parameters are not four random letters. they are a compact bookkeeping system for total intensity, two linear-polarization axes, and circular handedness.
 
 source: local study diagram generated from the standard Stokes-parameter interpretation.
+
+## see also
+
+- [[Calibration overview]]
+- [[Bandpass calibration]]
+- [[AGN and supermassive black holes]]
+- [[Astronomical_Interferometry_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -168,16 +176,6 @@ source: local study diagram generated from the standard Stokes-parameter interpr
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Calibration overview]]
-- [[Bandpass calibration]]
-- [[AGN and supermassive black holes]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[Calibration overview]]
@@ -187,5 +185,4 @@ source: local study diagram generated from the standard Stokes-parameter interpr
 - [[Radiation mechanisms in astronomy and interferometers]]
 - [[Electromagnetic waves and photons]]
 - [[Astronomical_Interferometry_MOC]]
-
 

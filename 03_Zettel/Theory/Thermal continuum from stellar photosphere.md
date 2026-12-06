@@ -36,7 +36,7 @@ in cool stars, millions of metal lines absorb optical-UV photons and re-emit at 
 ### H$^-$ ion
 in cool stars, the dominant continuum opacity. H$^-$ has a very broad bound-free continuum peaking near $1\,\mu$m, with a smooth wavelength dependence. modulates the optical-NIR slope.
 
-## consequence - stellar continua are NOT simple blackbodies
+## consequence: stellar continua are NOT simple blackbodies
 
 | star type | dominant deviation from Planck |
 |---|---|
@@ -62,19 +62,11 @@ photometric magnitudes depend on the convolution of $F_\lambda$ with filter thro
 ## Figures
 
 ![spec_notes_fig8-02_black_body_spectrum_of_increasing_temperatures.png](../../assets/images/spec_notes_fig8-02_black_body_spectrum_of_increasing_temperatures.png)
-*Figure 8.2 of Ciroi's notes: Black-body spectrum of increasing temperatures. The dashed lines indicate the hydrogen ionization potential ($13.6$ eV) and the helium first ionization potential ($24.6$ eV).* (Ciroi's notes, p. 105)
+*Figure 8.2 of Ciroi's notes: Black-body spectrum of increasing temperatures. The dashed lines indicate the hydrogen ionization potential ($13.6$ eV) and the helium first ionization potential ($24.6$ eV).* (notes p. 105)
+
+![wiki_Highest_resolution_photo_of_Sun_NSF_as_of_January_20_2020.png](../../assets/images/wiki_Highest_resolution_photo_of_Sun_NSF_as_of_January_20_2020.png)
+*lead figure of the Wikipedia article [Photosphere](https://en.wikipedia.org/wiki/Photosphere). [Highest resolution photo of Sun (NSF) as of January 20, 2020.jpg](https://commons.wikimedia.org/wiki/File:Highest_resolution_photo_of_Sun_%28NSF%29_as_of_January_20%2C_2020.jpg), NSO/AURA/NSF, CC BY 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Photosphere|500](https://commons.wikimedia.org/wiki/Special:FilePath/Highest_resolution_photo_of_Sun_%28NSF%29_as_of_January_20%2C_2020.jpg?width=600)
-*Lead figure of the Wikipedia article Photosphere* ([Commons file page](https://commons.wikimedia.org/wiki/File:Highest_resolution_photo_of_Sun_%28NSF%29_as_of_January_20,_2020.jpg), NSO/AURA/NSF, CC BY 4.0, as used on the Wikipedia article [Photosphere](https://en.wikipedia.org/wiki/Photosphere))
-
-- **Photosphere**. "The photosphere is a star's outer shell from which light is radiated. It extends into a star's surface until the plasma becomes opaque, equivalent to an optical depth of approximately 2⁄3, or equivalently, a depth from which 50% of light will escape without being scattered. Stars, except perhaps neutron stars, have no solid or liquid surface." ([Wikipedia](https://en.wikipedia.org/wiki/Photosphere))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -89,10 +81,22 @@ photometric magnitudes depend on the convolution of $F_\lambda$ with filter thro
 - [[Single stellar population SSP]]
 - [[SPS code families]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 82, 86, 87, 114
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Photosphere|500](https://commons.wikimedia.org/wiki/Special:FilePath/Highest_resolution_photo_of_Sun_%28NSF%29_as_of_January_20%2C_2020.jpg?width=600)
+*Lead figure of the Wikipedia article Photosphere* ([Commons file page](https://commons.wikimedia.org/wiki/File:Highest_resolution_photo_of_Sun_%28NSF%29_as_of_January_20,_2020.jpg), NSO/AURA/NSF, CC BY 4.0, as used on the Wikipedia article [Photosphere](https://en.wikipedia.org/wiki/Photosphere))
+
+- **Photosphere**. "The photosphere is a star's outer shell from which light is radiated. It extends into a star's surface until the plasma becomes opaque, equivalent to an optical depth of approximately 2⁄3, or equivalently, a depth from which 50% of light will escape without being scattered. Stars, except perhaps neutron stars, have no solid or liquid surface." ([Wikipedia](https://en.wikipedia.org/wiki/Photosphere))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Astronomical_Spectroscopy_MOC]]
-
 

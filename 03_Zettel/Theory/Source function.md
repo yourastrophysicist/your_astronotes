@@ -26,7 +26,7 @@ so in LTE, $S_\nu$ is the Planck function at the local temperature. this is the 
 
 ## the non-LTE regime
 
-in **non-LTE** (NLTE), populations don't track local $T$. they are set by the radiation field as well as collisions. then $S_\nu$ is **not** $B_\nu(T)$, and must be computed self-consistently with the populations:
+in **non-LTE** (NLTE), populations don't track local $T$; they are set by the radiation field as well as collisions. then $S_\nu$ is **not** $B_\nu(T)$, and must be computed self-consistently with the populations:
 $$S_\nu = \frac{2h\nu^3/c^2}{n_l g_u/(n_u g_l) - 1}$$
 in terms of the populations of upper $u$ and lower $l$ levels of the line.
 
@@ -48,13 +48,12 @@ partial scattering (continuum + line scattering both present) gives a mixed sour
 $$S_\nu = (1-\omega) B_\nu + \omega J_\nu$$
 with $\omega$ the scattering fraction (albedo).
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
+<!-- spec-figures -->
+## Figures
 
-- **Source function**. "The source function is a characteristic of a stellar atmosphere, and in the case of no scattering of photons, describes the ratio of the emission coefficient to the absorption coefficient. It is a measure of how photons in a light beam are removed and replaced by new photons by the material it passes through. Its units in the cgs-system are erg s−1 cm−2 sr−1 Hz−1 and in SI are W m−2 sr−1 Hz−1 ." ([Wikipedia](https://en.wikipedia.org/wiki/Source_function))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+![wiki_Black_body.png](../../assets/images/wiki_Black_body.png)
+*[Black body.svg](https://commons.wikimedia.org/wiki/File:Black_body.svg), Darth Kule, Public domain, via Wikimedia Commons.*
+<!-- /spec-figures -->
 
 ## see also
 
@@ -69,8 +68,18 @@ with $\omega$ the scattering fraction (albedo).
 - [[Statistical equilibrium equations]]
 - [[Two-level atom]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 37, 38, 39, 40
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Source function**. "The source function is a characteristic of a stellar atmosphere, and in the case of no scattering of photons, describes the ratio of the emission coefficient to the absorption coefficient. It is a measure of how photons in a light beam are removed and replaced by new photons by the material it passes through. Its units in the cgs-system are erg s−1 cm−2 sr−1 Hz−1 and in SI are W m−2 sr−1 Hz−1 ." ([Wikipedia](https://en.wikipedia.org/wiki/Source_function))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Continuum opacity sources]]
@@ -84,5 +93,4 @@ with $\omega$ the scattering fraction (albedo).
 - [[Stellar atmosphere structure]]
 - [[Thermal continuum from stellar photosphere]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

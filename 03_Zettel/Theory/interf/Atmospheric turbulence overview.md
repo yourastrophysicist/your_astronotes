@@ -38,7 +38,7 @@ over what *time* is the atmospheric distortion constant? the **Greenwood time** 
 
 the turbulence is well-described by Kolmogorov's 1941 theory of homogeneous, isotropic turbulence in the inertial range. the structure function of the refractive index is
 
-$$D_n(r) = \langle   \vertn(\mathbf x + \mathbf r) - n(\mathbf x)\vert ^2 \rangle = C_n^2 r^{2/3}$$
+$$D_n(r) = \langle \lvert n(\mathbf x + \mathbf r) - n(\mathbf x)\rvert^2 \rangle = C_n^2 r^{2/3}$$
 
 with $C_n^2$ the **structure parameter**. integrated along the line of sight, this gives the structure function of the *phase*:
 
@@ -99,18 +99,6 @@ so far we've considered phase. there is also amplitude scintillation — the wav
 
 scintillation is usually a few percent of total flux but can rise to tens of percent at high airmass. it is the "noise" of differential photometry of bright stars.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Astronomical seeing|500](https://commons.wikimedia.org/wiki/Special:FilePath/Seeing_Moon.gif?width=600)
-*Lead figure of the Wikipedia article Astronomical seeing* ([Commons file page](https://commons.wikimedia.org/wiki/File:Seeing_Moon.gif), Philipp Salzgeber [1], CC BY-SA 2.0 at, as used on the Wikipedia article [Astronomical seeing](https://en.wikipedia.org/wiki/Astronomical_seeing))
-
-- **Astronomical seeing**. "In astronomy, seeing is the degradation of the image of an astronomical object due to turbulence in the atmosphere of Earth that may become visible as blurring, twinkling or variable distortion. The origin of this effect is rapidly changing variations of the optical refractive index along the light path from the object to the detector." ([Wikipedia](https://en.wikipedia.org/wiki/Astronomical_seeing))
-- **Adaptive Optics for Astronomy**. "Adaptive Optics is a prime example of how progress in observational astronomy can be driven by technological developments." ([arXiv:1201.5741](https://arxiv.org/abs/1201.5741))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Kolmogorov turbulence]]
@@ -123,7 +111,17 @@ scintillation is usually a few percent of total flux but can rise to tens of per
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Astronomical seeing|500](https://commons.wikimedia.org/wiki/Special:FilePath/Seeing_Moon.gif?width=600)
+*Lead figure of the Wikipedia article Astronomical seeing* ([Commons file page](https://commons.wikimedia.org/wiki/File:Seeing_Moon.gif), Philipp Salzgeber [1], CC BY-SA 2.0 at, as used on the Wikipedia article [Astronomical seeing](https://en.wikipedia.org/wiki/Astronomical_seeing))
+
+- **Astronomical seeing**. "In astronomy, seeing is the degradation of the image of an astronomical object due to turbulence in the atmosphere of Earth that may become visible as blurring, twinkling or variable distortion. The origin of this effect is rapidly changing variations of the optical refractive index along the light path from the object to the detector." ([Wikipedia](https://en.wikipedia.org/wiki/Astronomical_seeing))
+- **Adaptive Optics for Astronomy**. "Adaptive Optics is a prime example of how progress in observational astronomy can be driven by technological developments." ([arXiv:1201.5741](https://arxiv.org/abs/1201.5741))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Adaptive optics]]
@@ -136,5 +134,4 @@ scintillation is usually a few percent of total flux but can rise to tens of per
 - [[Structure function and correlation function]]
 - [[The phase problem in interferometry]]
 - [[Astronomical_Interferometry_MOC]]
-
 

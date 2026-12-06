@@ -4,6 +4,8 @@ title: "Aperture photometry"
 ---
 **aperture photometry** is the simplest way to extract a magnitude from a calibrated image: sum the pixel counts inside a circular aperture around the source, subtract a sky estimate from a surrounding annulus.
 
+Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 25 to 26, 39). Worked problems: [[2026_Detectors_SNR_problems]] (Problems 1, 4, 5).
+
 ## the algorithm
 
 1. **center the aperture** on the source using a centroid (intensity-weighted or PSF-fit position).
@@ -16,6 +18,8 @@ the median is more robust than the mean against contamination by faint backgroun
 $$F_{\rm src} = F_{\rm raw} - \bar S \cdot A_{\rm ap}$$
 5. **convert to magnitude** via the system zeropoint $Z$:
 $$m = -2.5 \log_{10}(F_{\rm src}) + Z$$
+
+in Cassata's 2026 notation (slide 25), the number of pixels in a circular aperture of angular radius $r_{\rm ap}$ is $N_{\rm pix} \approx \pi (r_{\rm ap}/\text{scale})^2$. a practical empirical way to measure the detection S/N directly on a reduced image (slide 39) is to sum $\sum f_{\rm pix} = S + \mathrm{bkg}$ in the source aperture, place $N$ identical apertures at random empty sky positions to measure the mean $\mathrm{bkg}$ and empirical scatter $\mathrm{rms}$, and compute $\mathrm{S/N} = S/\mathrm{rms}$. this automatically includes correlated noise and residual background structure.
 
 ## choosing the aperture radius
 
@@ -82,17 +86,6 @@ the rate is $182$ e$^-$/s, so $m_{\rm inst} = -2.5\log_{10}182 = -5.65$, and wit
 - the sky annulus often contains faint stars. the median or the mode is safer than the mean.
 - in crowded fields the apertures overlap and the method fails.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Photometry (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/Kepler_Mission_Space_Photometer_smaller.jpg?width=600)
-*Illustration of Kepler Spacecraft with labels* ([Commons file page](https://commons.wikimedia.org/wiki/File:Kepler_Mission_Space_Photometer_smaller.jpg), NASA, Public domain, as used on the Wikipedia article [Photometry (astronomy)](https://en.wikipedia.org/wiki/Photometry_%28astronomy%29))
-
-- **Photometry (astronomy)**. "In astronomy, photometry, from Greek photo- ("light") and -metry ("measure"), is a technique used in astronomy that is concerned with measuring the flux or intensity of light radiated by astronomical objects." ([Wikipedia](https://en.wikipedia.org/wiki/Photometry_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[The CCD equation]]
@@ -107,13 +100,22 @@ the rate is $182$ e$^-$/s, so $m_{\rm inst} = -2.5\log_{10}182 = -5.65$, and wit
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
 ![obs_ccd-31.png](../../assets/images/obs_ccd-31.png)
-*Synthetic aperture photometry: summing counts inside radius r_ap.*
+*2025 deck slide 31: de-focusing to average out SPN, used for transit photometry (Cassata, Observational Astrophysics 2025).*
 
 ![obs_ccd-32.png](../../assets/images/obs_ccd-32.png)
-*Background subtraction using sky annulus: N_* = C_ap - n_pix * <C_sky>.*
+*2025 deck slide 32: need for 1 to 5% photometry: old clusters, turn-off and reddening (Cassata, Observational Astrophysics 2025).*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Photometry (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/Kepler_Mission_Space_Photometer_smaller.jpg?width=600)
+*Illustration of Kepler Spacecraft with labels* ([Commons file page](https://commons.wikimedia.org/wiki/File:Kepler_Mission_Space_Photometer_smaller.jpg), NASA, Public domain, as used on the Wikipedia article [Photometry (astronomy)](https://en.wikipedia.org/wiki/Photometry_%28astronomy%29))
+
+- **Photometry (astronomy)**. "In astronomy, photometry, from Greek photo- ("light") and -metry ("measure"), is a technique used in astronomy that is concerned with measuring the flux or intensity of light radiated by astronomical objects." ([Wikipedia](https://en.wikipedia.org/wiki/Photometry_%28astronomy%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD calibration steps]]
@@ -127,5 +129,4 @@ the rate is $182$ e$^-$/s, so $m_{\rm inst} = -2.5\log_{10}182 = -5.65$, and wit
 - [[Spectrum reduction pipeline]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
-
 

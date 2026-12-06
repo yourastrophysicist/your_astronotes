@@ -81,7 +81,6 @@ the statistical noise is a **smaller fraction** of the signal for bright sources
 At large $\lambda$, the Poisson distribution **approaches the Gaussian**, so $\sigma_i^2 \approx \lambda \approx D_i$ (the measured counts)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -92,10 +91,8 @@ At large $\lambda$, the Poisson distribution **approaches the Gaussian**, so $\s
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Astrostatistics]]
 - [[Lab_High-Energy_MOC]]
-
 

@@ -4,6 +4,8 @@ title: "Specific intensity flux luminosity"
 ---
 these are the four fundamental radiometric quantities, ranked from most local (intensity) to most global (luminosity). every observational measurement is one of them, dressed up in some practical unit.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 1-9) (radiation field parameters and inverse-square law) and slides 85-88 (radiative transfer equation with extinction coefficient $\alpha_\nu$).
+
 ## specific intensity $I_\nu$
 
 energy per unit area per unit time per unit solid angle per unit frequency:
@@ -11,7 +13,7 @@ $$I_\nu = \frac{dE}{dA\, dt\, d\Omega\, d\nu}$$
 
 units: erg s$^{-1}$ cm$^{-2}$ sr$^{-1}$ Hz$^{-1}$.
 
-the most fundamental: it specifies the radiation field at a point in a direction at a frequency. and **$I_\nu$ is conserved along a ray** in vacuum:
+the most fundamental: it specifies the radiation field at a point in a direction at a frequency. crucially, **$I_\nu$ is conserved along a ray** in vacuum:
 $$\frac{dI_\nu}{ds} = 0\quad\text{in free space}$$
 this is why surface brightness of a resolved object is *independent of distance* in Euclidean space (in cosmology, redshift breaks this: $I_\nu^{\rm obs} = I_\nu^{\rm rest}/(1+z)^4$, see [[Surface brightness dimming]]).
 
@@ -66,26 +68,12 @@ $$F = \frac{L}{4\pi d^2} = \left(\frac{R}{d}\right)^2 \sigma_{SB} T^4$$
 | luminosity | $L$ | erg/s | no, intrinsic |
 | radiation density | $u_\nu$ | erg/cm$^3$/Hz | depends |
 
-## where it goes wrong
-
-- intensity is conserved along a ray only in empty space. absorption and emission change it.
-- surface brightness does not depend on distance in Euclidean space, but in cosmology it falls as $(1+z)^{-4}$.
-- the flux through a surface needs the factor $\cos\theta$. forgetting it gives a factor of $\pi$ or 4 wrong.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Radiance**. "In radiometry, radiance is the radiant flux emitted, reflected, transmitted or received by a given surface, per unit solid angle per unit projected area. Radiance is used to characterize diffuse emission and reflection of electromagnetic radiation, and to quantify emission of neutrinos and other particles. The SI unit of radiance is the watt per steradian per square metre (W·sr−1·m−2)." ([Wikipedia](https://en.wikipedia.org/wiki/Radiance))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Blackbody radiation and Stefan-Boltzmann]]
 - [[Magnitudes and photometric systems]]
 - [[Distance modulus]]
-- [[Luminosity distance]] - the cosmological generalisation
+- [[Luminosity distance]] — the cosmological generalisation
 - [[Surface brightness dimming]]
 - [[Electromagnetic radiation basics]]
 - [[Luminosity and Flux for -Instrumentations]]
@@ -143,7 +131,13 @@ $$F = \frac{L}{4\pi d^2} = \left(\frac{R}{d}\right)^2 \sigma_{SB} T^4$$
 *Optically thin (tau << 1) vs optically thick (tau >> 1) limits.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Radiance**. "In radiometry, radiance is the radiant flux emitted, reflected, transmitted or received by a given surface, per unit solid angle per unit projected area. Radiance is used to characterize diffuse emission and reflection of electromagnetic radiation, and to quantify emission of neutrinos and other particles. The SI unit of radiance is the watt per steradian per square metre (W·sr−1·m−2)." ([Wikipedia](https://en.wikipedia.org/wiki/Radiance))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bolometric correction and effective temperature]]
@@ -152,5 +146,4 @@ $$F = \frac{L}{4\pi d^2} = \left(\frac{R}{d}\right)^2 \sigma_{SB} T^4$$
 - [[Planck law Wien Stefan-Boltzmann]]
 - [[Pogson magnitudes and flux relation]]
 - [[Observational_Astrophysics_MOC]]
-
 

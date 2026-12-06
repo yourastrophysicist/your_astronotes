@@ -64,29 +64,9 @@ Cosmological hydrodynamic simulations (Dekel and Birnboim 2006) demonstrate that
 ## 5. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - Quenching Evolutionary Tracks in the Color-Magnitude Plane
-```text
-  Optical Color (u - r) [mag]
-   3.0 +----------------------------------------------------------------+
-       |                                                                |
-   2.5 |     RED SEQUENCE              (Passive End-State)              |
-       |       /...............................                         |
-       |      ^               ^                                         |
-   2.2 |------|---------------|-----------------------------------------| Green Valley Boundary
-       |      | Fast Mode     | Slow Mode                               |
-       |      | (Merger/AGN)  | (Starvation/Stripping)                  |
-   1.8 |------|---------------|-----------------------------------------| Green Valley Boundary
-       |      |               |                                         |
-       |      * Massive Starburst                                       |
-   1.4 |     /                \                                        |
-       |   BLUE CLOUD          \ Secular Mass Growth                    |
-       |                        v                                       |
-   1.0 +----------------------------------------------------------------+
-      -16         -18         -20         -22         -24
-                          Absolute Magnitude M_r [mag] (Brighter -->)
-  Key Insights -
-  - Fast Mode - Vertical trajectory in CMD (rapid color change, Delta M_r ~ 0).
-  - Slow Mode - Diagonal trajectory (simultaneous mass growth and gradual reddening).
-```
+![green_valley_quenching_tracks.png](../../assets/images/green_valley_quenching_tracks.png)
+
+*Quenching tracks across the green valley on the illustrative colour-magnitude model. Fast mode (mergers, AGN feedback): reddening at almost fixed M_r. Slow mode (starvation, stripping): the galaxy keeps growing while it reddens slowly (Schawinski et al. 2014, [arXiv:1402.4814](https://arxiv.org/abs/1402.4814)).*
 
 ---
 
@@ -130,8 +110,6 @@ When asked by Prof. Pizzella - *"What is the green valley, what does its existen
 - [[Schmidt-Kennicutt law]] - Star formation rate surface density relations governing gas exhaustion.
 - [[Alpha-Fe enhancement]] - Chemical clock proving the short starburst and quenching timescales of massive spheroids.
 
-
-
 ## worked example
 
 the green valley is crossed in about 1 Gyr for slow quenching and a few hundred Myr for fast. if 10% of galaxies are in the valley and the crossing lasts 1 Gyr, the rate of quenching is about one tenth of the population per Gyr.
@@ -139,6 +117,7 @@ the green valley is crossed in about 1 Gyr for slow quenching and a few hundred 
 ## where it goes wrong
 
 - not every green galaxy is quenching. some are rejuvenating.
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -150,7 +129,6 @@ the green valley is crossed in about 1 Gyr for slow quenching and a few hundred 
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Color bimodality of galaxies]]
@@ -163,5 +141,4 @@ the green valley is crossed in about 1 Gyr for slow quenching and a few hundred 
 - [[Stellar mass function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

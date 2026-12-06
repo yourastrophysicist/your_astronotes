@@ -92,22 +92,13 @@ snapshot (u, v) coverage is the union of just $N(N-1)/2$ points — much sparser
 
 ## scientific figures
 
-![07_Images/Interferometry/uv_coverage_dirty_beam_demo.png](../../../assets/images/uv_coverage_dirty_beam_demo.png)
+![uv_coverage_dirty_beam_demo.png](../../../assets/images/uv_coverage_dirty_beam_demo.png)
 
 reading cue: each dot is one measured spatial frequency. the Fourier transform of that sampling pattern is the dirty beam, so gaps in the $(u,v)$ plane become sidelobes in the image.
 
-![07_Images/Interferometry/nrao_snapshot_uv_coverage.jpg](../../../assets/images/nrao_snapshot_uv_coverage.jpg)
+![nrao_snapshot_uv_coverage.jpg](../../../assets/images/nrao_snapshot_uv_coverage.jpg)
 
 source: first figure is a local synthetic demo; second figure is from S. T. Myers, NRAO Synthesis Imaging Summer School page on snapshot imaging.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Aperture synthesis**. "Aperture synthesis or synthesis imaging is a type of interferometry that mixes signals from a collection of telescopes to produce images having the same angular resolution as an instrument the size of the entire collection." ([Wikipedia](https://en.wikipedia.org/wiki/Aperture_synthesis))
-- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -119,7 +110,14 @@ source: first figure is a local synthetic demo; second figure is from S. T. Myer
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Aperture synthesis**. "Aperture synthesis or synthesis imaging is a type of interferometry that mixes signals from a collection of telescopes to produce images having the same angular resolution as an instrument the size of the entire collection." ([Wikipedia](https://en.wikipedia.org/wiki/Aperture_synthesis))
+- **Optical Interferometry in Astronomy**. "Here I review the current state of the field of optical stellar interferometry, concentrating on ground-based work although a brief report of space interferometry missions is included." ([arXiv:astro-ph/0307036](https://arxiv.org/abs/astro-ph/0307036))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Abbe experiment and Fourier optics]]
@@ -134,5 +132,4 @@ source: first figure is a local synthetic demo; second figure is from S. T. Myer
 - [[Young experiment as a stellar interferometer]]
 - [[Optical transfer function]]
 - [[Astronomical_Interferometry_MOC]]
-
 

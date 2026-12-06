@@ -77,17 +77,6 @@ the shortcut $E\,[\text{eV}] = 1240/\lambda\,[\text{nm}]$:
 - optical wavelengths are usually quoted in air above 200 nm and in vacuum below. the difference is about 0.03%, larger than many radial velocity errors.
 - the observed wavelength of a distant source is stretched by $(1+z)$, so the rest-frame energy is higher than what I detect.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Electromagnetic radiation|500](https://commons.wikimedia.org/wiki/Special:FilePath/VFPt_Solenoid_correct2.svg?width=600)
-*Diagram of a solenoid and its magnetic field lines. The shape of all lines was computed according to the laws of electrodynamics* ([Commons file page](https://commons.wikimedia.org/wiki/File:VFPt_Solenoid_correct2.svg), Geek3, CC BY-SA 3.0, as used on the Wikipedia article [Electromagnetic radiation](https://en.wikipedia.org/wiki/Electromagnetic_radiation))
-
-- **Electromagnetic radiation**. "In physics, electromagnetic radiation (EMR) or an electromagnetic wave (EMW) is a self-propagating wave of the electromagnetic field that carries momentum and radiant energy through space. It encompasses a broad spectrum, classified by frequency (inversely proportional to wavelength), ranging from radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, to gamma rays." ([Wikipedia](https://en.wikipedia.org/wiki/Electromagnetic_radiation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -98,7 +87,16 @@ the shortcut $E\,[\text{eV}] = 1240/\lambda\,[\text{nm}]$:
 - [[Earth atmosphere for observations]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Electromagnetic radiation|500](https://commons.wikimedia.org/wiki/Special:FilePath/VFPt_Solenoid_correct2.svg?width=600)
+*Diagram of a solenoid and its magnetic field lines. The shape of all lines was computed according to the laws of electrodynamics* ([Commons file page](https://commons.wikimedia.org/wiki/File:VFPt_Solenoid_correct2.svg), Geek3, CC BY-SA 3.0, as used on the Wikipedia article [Electromagnetic radiation](https://en.wikipedia.org/wiki/Electromagnetic_radiation))
+
+- **Electromagnetic radiation**. "In physics, electromagnetic radiation (EMR) or an electromagnetic wave (EMW) is a self-propagating wave of the electromagnetic field that carries momentum and radiant energy through space. It encompasses a broad spectrum, classified by frequency (inversely proportional to wavelength), ranging from radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, to gamma rays." ([Wikipedia](https://en.wikipedia.org/wiki/Electromagnetic_radiation))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Blackbody radiation and Stefan-Boltzmann]]
@@ -108,5 +106,4 @@ the shortcut $E\,[\text{eV}] = 1240/\lambda\,[\text{nm}]$:
 - [[Radiation quantities and inverse square law]]
 - [[Specific intensity flux luminosity]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

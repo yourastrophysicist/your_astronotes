@@ -64,6 +64,16 @@ so when an undergraduate first encounters $z = 0.5$ they often want to compute "
 - recession speeds above $c$ are allowed. they are not motion through space.
 - the light we see from $z > 1.6$ was emitted when the source was receding faster than light.
 
+## see also
+
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Hubble law derivation low-z]]
+- [[Hubble constant and deceleration parameter]]
+- 03_Zettel/Theory/Cosmological distances
+- [[Cosmic_inventory_dark_energy]]
+- Friedmann equations with Λ
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -75,18 +85,6 @@ so when an undergraduate first encounters $z = 0.5$ they often want to compute "
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Hubble law derivation low-z]]
-- [[Hubble constant and deceleration parameter]]
-- 03_Zettel/Theory/Cosmological distances
-- [[Cosmic_inventory_dark_energy]]
-- Friedmann equations with Λ
-
-
-
 ## Linked References
 
 - [[Cosmic_inventory_dark_energy]]
@@ -96,5 +94,4 @@ so when an undergraduate first encounters $z = 0.5$ they often want to compute "
 - [[Hubble law derivation low-z]]
 - [[Hubble law]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

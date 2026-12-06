@@ -2,58 +2,102 @@
 layout: "default"
 title: "ΛCDM current parameters"
 ---
-# standard lcdm parameters
+# standard ΛCDM parameters
 
 up: [[Observational_Cosmology_MOC]] · [[Fundamentals_Astrophysics_Cosmology_MOC]]
 
-## planck 2018 baseline parameters
+the **current standard dynamical model**: a flat universe with cold dark matter, baryons, radiation and a cosmological constant, fixed by six parameters.
 
-The standard cosmological model ($\Lambda$CDM) is specified by six primary parameters determined with sub-percent precision by the Planck 2018 cosmic microwave background temperature, polarization, and lensing data:
+## definition
 
-| parameter | symbol | planck 2018 best-fit | physical meaning |
+Wikipedia ([Lambda-CDM model](https://en.wikipedia.org/wiki/Lambda-CDM_model)): "The Lambda-CDM, Lambda cold dark matter, or ΛCDM model is the standard form of the Big Bang theory of cosmology". "the model postulates a cosmological constant, denoted by lambda (Λ), associated with dark energy, cold dark matter, denoted by CDM as well as ordinary matter."
+
+the professor (notes Section 0, p. 0.31, "The current standard dynamical model of the Universe"; Rodighiero slides, Chapter 0, slide 56): "a vast variety of high-precision cosmological observations ... have determined the cosmological parameters to assume the following approximate values":
+$$H_0 \simeq 70~\text{km/s/Mpc}, \quad \Omega_m \simeq 0.3, \quad \Omega_\Lambda \simeq 0.7, \quad \Omega_\gamma \simeq 0.001$$
+these round values are the ones to use in exam estimates. the $\Omega_\gamma$ value is too large: the CMB gives $\Omega_\gamma \approx 5\times10^{-5}$ and all radiation $\Omega_r \approx 9\times10^{-5}$ (my check, see [[Density parameters]]).
+
+![obscos_notes_s0_p031.png](../../assets/images/obscos_notes_s0_p031.png)
+*Scale factor against time in the standard model: radiation era $a \sim t^{0.5}$, equivalence at $z \sim 3000$, matter era $a \sim t^{2/3}$, transition to the $\Lambda$-dominated phase at $z \sim 0.7$ (course notes, Section 0, p. 0.31; Rodighiero slides, Chapter 0, slide 56). the label "$a(t) \sim \exp(\Lambda t/3)$" should read $\exp(\sqrt{\Lambda/3}\,t)$.*
+
+the three phases in the figure:
+- radiation, $a \propto t^{1/2}$, until equality at $z_{\rm eq} = 3387$ (Planck 2018; "$z \sim 3000$" in the notes);
+- matter, $a \propto t^{2/3}$;
+- $\Lambda$, exponential, with acceleration from $z_{\rm acc} \approx 0.6$-$0.7$ and $\Lambda$-matter equality at $z \approx 0.3$ (see [[Deceleration parameter]]).
+
+## Planck 2018 baseline parameters
+
+six primary parameters from the Planck 2018 temperature, polarization and lensing data (TT,TE,EE+lowE+lensing):
+
+| parameter | symbol | Planck 2018 | physical meaning |
 |---|---|---|---|
-| physical baryon density | $\Omega_b h^2$ | $0.02237 \pm 0.00015$ | cosmic baryon fraction from acoustic peak heights |
-| physical cold dark matter density | $\Omega_c h^2$ | $0.1200 \pm 0.0012$ | non-baryonic matter driving gravitational potential wells |
-| acoustic scale angle | $100\,\theta_{\rm MC}$ | $1.04092 \pm 0.00031$ | angular size of the sound horizon at recombination $\theta_* = r_s / d_A$ |
-| reionization optical depth | $\tau$ | $0.0544 \pm 0.0073$ | Thomson scattering optical depth from reionized IGM ($z_{\rm reion} \approx 7.7$) |
-| scalar spectral index | $n_s$ | $0.9649 \pm 0.0042$ | primordial tilt of scalar perturbation spectrum ($n_s < 1$ confirms slow-roll inflation) |
-| primordial amplitude | $\ln(10^{10} A_s)$ | $3.044 \pm 0.014$ | amplitude of primordial curvature perturbations at pivot scale $k_0 = 0.05\text{ Mpc}^{-1}$ |
+| physical baryon density | $\Omega_b h^2$ | $0.02237 \pm 0.00015$ | relative heights of odd and even acoustic peaks |
+| physical cold dark matter density | $\Omega_c h^2$ | $0.1200 \pm 0.0012$ | depth of potential wells, equality redshift |
+| acoustic scale angle | $100\,\theta_{\rm MC}$ | $1.04092 \pm 0.00031$ | approximation to $\theta_* = r_*/D_M(z_*)$, the angle of the sound horizon at last scattering |
+| reionization optical depth | $\tau$ | $0.0544 \pm 0.0073$ | Thomson scattering by the reionized IGM ($z_{\rm re} \approx 7.7$) |
+| scalar spectral index | $n_s$ | $0.9649 \pm 0.0042$ | tilt of the primordial spectrum ($n_s < 1$ as in slow-roll inflation) |
+| primordial amplitude | $\ln(10^{10} A_s)$ | $3.044 \pm 0.014$ | amplitude at $k_0 = 0.05$ Mpc$^{-1}$ |
 
-## derived cosmological parameters
+the abstract rounds these to $\Omega_c h^2 = 0.120 \pm 0.001$, $\Omega_b h^2 = 0.0224 \pm 0.0001$, $n_s = 0.965 \pm 0.004$, $\tau = 0.054 \pm 0.007$, $100\theta_* = 1.0411 \pm 0.0003$.
 
-- **Hubble constant**: $H_0 = 67.36 \pm 0.54$ km s$^{-1}$ Mpc$^{-1}$ ($h = 0.6736$).
-- **Total matter density**: $\Omega_m = \frac{\Omega_b h^2 + \Omega_c h^2}{h^2} = 0.3153 \pm 0.0073$.
-- **Dark energy density**: $\Omega_\Lambda = 1 - \Omega_m = 0.6847 \pm 0.0073$.
-- **Spatial curvature**: $\Omega_k = 0.0007 \pm 0.0019$ (strictly flat, $k=0$).
-- **Matter fluctuation amplitude**: $\sigma_8 = 0.8111 \pm 0.0060$ (RMS density fluctuations in $8 h^{-1}$ Mpc spheres).
-- **Sound horizon at drag epoch**: $r_d = 147.09 \pm 0.26$ Mpc (standard ruler for BAO).
-- **Age of the universe**: $t_0 = 13.787 \pm 0.020$ Gyr.
+## derived parameters
 
-## the hubble tension
+same data combination:
+- $H_0 = 67.36 \pm 0.54$ km/s/Mpc (abstract: $67.4 \pm 0.5$).
+- $\Omega_m = 0.3153 \pm 0.0073$ (abstract: $0.315 \pm 0.007$).
+- $\Omega_\Lambda = 0.6847 \pm 0.0073$.
+- $\sigma_8 = 0.8111 \pm 0.0060$.
+- sound horizon at the drag epoch $r_d = 147.09 \pm 0.26$ Mpc (the BAO ruler).
+- age $t_0 = 13.797 \pm 0.023$ Gyr.
 
-Direct local measurements of the distance ladder using Cepheids and Type Ia supernovae (SH0ES collaboration, Riess et al. 2022) find:
-$$H_0 = 73.04 \pm 1.04 \text{ km s}^{-1} \text{ Mpc}^{-1}$$
-This discrepancy with Planck CMB results exceeds $5\sigma$ significance, representing a potential breakdown of base $\Lambda$CDM (e.g., early dark energy, decaying dark matter, or modified neutrino physics).
+with BAO added, the curvature is $\Omega_K = 0.0007 \pm 0.0019$ and the age $13.787 \pm 0.020$ Gyr; the neutrino mass bound is $\sum m_\nu < 0.12$ eV.
 
-## worked example
+## other probes
 
-from the six base parameters to the derived ones. with $\Omega_bh^2 = 0.0224$, $\Omega_ch^2 = 0.120$ and $h = 0.674$:
+- DESI 2024 BAO + CMB: $\Omega_m = 0.307 \pm 0.005$, $H_0 = 67.97 \pm 0.38$ km/s/Mpc; a $2.5\sigma$-$3.9\sigma$ preference for evolving dark energy when SNe are added ([[DESI_2024_BAO_Cosmological_Constraints]]).
+- Pantheon+ SNe alone, flat: $\Omega_M = 0.334 \pm 0.018$ (Brout et al. 2022).
 
-$$\Omega_m = \frac{0.0224 + 0.120 + 0.0006}{0.674^2} = \frac{0.143}{0.454} = 0.315$$
+## the Hubble tension
 
-the 0.0006 is the massive neutrinos. flatness then gives $\Omega_\Lambda = 0.685$.
+the local distance ladder (SH0ES, Riess et al. 2022):
+$$H_0 = 73.04 \pm 1.04~\text{km s}^{-1}\,\text{Mpc}^{-1}$$
+disagrees with Planck at about $5\sigma$. proposed fixes include early dark energy, extra relativistic species, or unrecognized ladder systematics.
+
+## what the professor stresses
+
+- the round values $70$, $0.3$, $0.7$ as "the current standard dynamical model" (p. 0.31).
+- the three-phase history of $a(t)$ (p. 0.31), and the comparison with EdS, open and flat-small-$\Lambda$ models (p. 0.32, see [[Various models of the universe]]).
+
+## likely oral questions
+
+- *give the standard cosmological parameters.* $H_0 \approx 70$, $\Omega_m \approx 0.3$, $\Omega_\Lambda \approx 0.7$, flat; Planck: $67.4$, $0.315$, $0.685$.
+- *describe the expansion history.* radiation, equality $z \approx 3400$, matter, acceleration from $z \approx 0.7$.
+- *what is the Hubble tension?* $73$ vs $67$ km/s/Mpc.
 
 ## where it goes wrong
 
-- $H_0$ from the CMB is derived inside the model. it is not a direct measurement.
-- quoting $\Omega_b$ without $h$. the CMB measures $\Omega_bh^2$.
-- the six parameters are a choice. curvature, neutrino mass and $w$ are fixed by assumption, not measured to be zero.
+- mixing parameter sets from different data combinations (e.g. $H_0$ without BAO and age with BAO).
+- quoting $\Omega_\gamma \simeq 0.001$ from the notes in a calculation of $z_{\rm eq}$; it gives $z_{\rm eq} \approx 300$, ten times too low (my check).
+- $100\theta_{\rm MC}$ and $100\theta_*$ are slightly different quantities.
+
+## sources
+
+- course notes, Section 0, pp. 0.31-0.32
+- Rodighiero slides, Chapter 0, slides 56-57
+- Wikipedia, [Lambda-CDM model](https://en.wikipedia.org/wiki/Lambda-CDM_model)
+- Planck Collaboration 2018 VI, [arXiv:1807.06209](https://arxiv.org/abs/1807.06209)
+- DESI Collaboration 2024 VI, [arXiv:2404.03002](https://arxiv.org/abs/2404.03002)
+- Brout et al. 2022, [arXiv:2202.04077](https://arxiv.org/abs/2202.04077)
+- Riess et al. 2022, [arXiv:2112.04510](https://arxiv.org/abs/2112.04510)
 
 ## connections
 
 - thermal context: [[Brief thermal history]], [[CMB power spectrum]]
-- distances: [[Supernova Hubble diagram]], [[Distance ladder derivations]]
+- distances: [[Supernova Hubble diagram]], [[Distance ladder derivations]], [[Radial comoving distance]]
+- dynamics: [[Density parameters]], [[Friedmann solutions]], [[Various models of the universe]]
 
+## changes 2026-11-29
+
+- age corrected to $13.797 \pm 0.023$ Gyr for the stated data combination (old $13.787 \pm 0.020$ is the +BAO value) and $\Omega_K$ attributed to +BAO; $\theta_*$ described as $r_*/D_M$ (comoving), not $r_s/d_A$; added the professor's standard model, figure, DESI and Pantheon+ values, sources.
 
 
 <!-- sources:wiki-arxiv -->
@@ -63,7 +107,6 @@ the 0.0006 is the massive neutrinos. flatness then gives $\Omega_\Lambda = 0.685
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Big Bang nucleosynthesis]]
@@ -85,5 +128,3 @@ the 0.0006 is the massive neutrinos. flatness then gives $\Omega_\Lambda = 0.685
 - [[Transition epochs]]
 - [[Various models of the universe]]
 - [[Observational_Cosmology_MOC]]
-
-

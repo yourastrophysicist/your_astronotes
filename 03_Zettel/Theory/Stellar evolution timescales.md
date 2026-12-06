@@ -65,31 +65,6 @@ because $t_{\text{nuc}}$ exceeds $t_{\text{KH}}$ by a factor of 300, and exceeds
 
 ---
 
-## worked example
-
-for the Sun:
-
-- $t_{\rm dyn} = \sqrt{R^3/GM} = \sqrt{2.5 \times 10^6\ \text{s}^2} \approx 1600$ s, about 27 minutes
-- $t_{\rm KH} = \dfrac{GM^2}{RL} = \dfrac{2.64 \times 10^{50}}{2.66 \times 10^{35}} = 9.9 \times 10^{14}$ s $= 3.1 \times 10^7$ yr
-- $t_{\rm nuc} = \dfrac{0.007 \times 0.1\,Mc^2}{L} = 3.3 \times 10^{17}$ s $= 1.0 \times 10^{10}$ yr
-
-## where it goes wrong
-
-- the Kelvin-Helmholtz time was once taken for the age of the Sun. geology showed it was far too short, and that pointed to nuclear energy.
-- because $t_{\rm dyn} \ll t_{\rm KH} \ll t_{\rm nuc}$, a star is in hydrostatic and thermal equilibrium during most of its life.
-- phases that run on the thermal timescale, like the Hertzsprung gap, are fast, so few stars are seen there.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar evolution|500](https://commons.wikimedia.org/wiki/Special:FilePath/Triangle_of_everything_-_Stellar_Evolution.png?width=600)
-*Lead figure of the Wikipedia article Stellar evolution* ([Commons file page](https://commons.wikimedia.org/wiki/File:Triangle_of_everything_-_Stellar_Evolution.png), Avsa, CC BY-SA 4.0, as used on the Wikipedia article [Stellar evolution](https://en.wikipedia.org/wiki/Stellar_evolution))
-
-- **Stellar evolution**. "Stellar evolution is the process by which a star changes over the course of time. Depending on the mass of the star, its lifetime can range from a few million years for the most massive to trillions of years for the least massive, which is considerably longer than the current age of the universe. The table shows the lifetimes of stars as a function of their masses." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_evolution))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -112,7 +87,7 @@ for the Sun:
 *Main sequence lifetime formula: tau_MS ~ 10^10 * (M / M_Sun)^(-2.5) yr.*
 
 ![obs_stars-040.png](../../assets/images/obs_stars-040.png)
-*Lifetimes across stellar masses: 20 M_Sun star lives ~10 Myr. 1 M_Sun star lives ~10 Gyr. 0.1 M_Sun star lives ~trillion yr.*
+*Lifetimes across stellar masses: 20 M_Sun star lives ~10 Myr; 1 M_Sun star lives ~10 Gyr; 0.1 M_Sun star lives ~trillion yr.*
 
 ![obs_stars-041.png](../../assets/images/obs_stars-041.png)
 *Dynamical timescale: t_dyn = 1 / sqrt(G rho) ~ 30 min for the Sun.*
@@ -139,7 +114,16 @@ for the Sun:
 *Timescales summary table.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Stellar evolution|500](https://commons.wikimedia.org/wiki/Special:FilePath/Triangle_of_everything_-_Stellar_Evolution.png?width=600)
+*Lead figure of the Wikipedia article Stellar evolution* ([Commons file page](https://commons.wikimedia.org/wiki/File:Triangle_of_everything_-_Stellar_Evolution.png), Avsa, CC BY-SA 4.0, as used on the Wikipedia article [Stellar evolution](https://en.wikipedia.org/wiki/Stellar_evolution))
+
+- **Stellar evolution**. "Stellar evolution is the process by which a star changes over the course of time. Depending on the mass of the star, its lifetime can range from a few million years for the most massive to trillions of years for the least massive, which is considerably longer than the current age of the universe. The table shows the lifetimes of stars as a function of their masses." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_evolution))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color-magnitude diagrams of clusters]]
@@ -154,5 +138,4 @@ for the Sun:
 - [[Stellar structure equations]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

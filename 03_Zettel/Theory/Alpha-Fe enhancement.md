@@ -130,25 +130,9 @@ This result stands as a key test for galaxy formation models. In naive hierarchi
 
 ### Graph 1. The Chemical Evolution Knee in the $[\alpha/\text{Fe}]$ versus $[\text{Fe}/\text{H}]$ Plane
 
-```
-  [alpha/Fe] (dex)
-     ^
-+0.5 |  ==============================\
-     |  Core-Collapse Plateau          \
-+0.3 |  [alpha/Fe] ~ +0.4               \  Type Ia supernovae begin contributing
-     |                                   \  at t ~ 1 Gyr (the knee)
-+0.1 |                                    \
- 0.0 |  . . . . . . . . . . . . . . . . . .\ . . . . . . . . . . Solar ratio
-     |                                      \
--0.2 |                                       \======> Extended star formation
-     |                                                (MW thin disk, spirals)
-     +============================================================>
-      -3.0        -2.0        -1.0         0.0        +0.5   [Fe/H] (dex)
-                                 ^
-                                 |
-                         [Fe/H]_knee ~ -1.0 (Milky Way)
-                         [Fe/H]_knee ~ +0.0 (Massive Ellipticals)
-```
+![alpha_fe_knee_and_sigma.png](../../assets/images/alpha_fe_knee_and_sigma.png)
+
+*Left, schematic [α/Fe] against [Fe/H]: a core-collapse plateau near +0.4 until SN Ia iron arrives, about 1 Gyr after star formation starts. The knee sits at higher [Fe/H] when star formation is faster. Right, the [α/Fe]–σ relation quoted in this note.*
 
 Physical annotations for oral exam presentation
 - Plateau at $[\alpha/\text{Fe}] \approx +0.4$ - Pure core-collapse supernova enrichment ($t < 1 \text{ Gyr}$).
@@ -157,21 +141,7 @@ Physical annotations for oral exam presentation
 
 ### Graph 2. The $[\alpha/\text{Fe}]$ versus Velocity Dispersion Relation (Downsizing)
 
-```
-  [alpha/Fe] (dex)
-     ^
-+0.4 |                                            * (Massive giant ellipticals)
-     |                                     *     *  sigma ~ 250 - 350 km/s
-+0.3 |                              *     *         Delta t_SF < 0.5 Gyr
-     |                       *     *
-+0.2 |                *     *
-     |         *     *   (Intermediate ellipticals)
-+0.1 |  *     *          sigma ~ 150 km/s
-     |  *                Delta t_SF ~ 1 - 2 Gyr
- 0.0 +============================================================>
-       1.6    1.8    2.0    2.2    2.4    2.5    2.6    log10 sigma (km/s)
-       (40)   (63)  (100)  (158)  (250)  (316)  (400)   [sigma in km/s]
-```
+The right panel of the figure above shows the [α/Fe] against velocity dispersion relation (downsizing): from about +0.1 at σ ≈ 40 km/s to about +0.35 at σ ≈ 350 km/s, so the most massive ellipticals formed their stars in under about 0.5 Gyr.
 
 Key quantitative points for the blackboard
 - Slope - $d[\alpha/\text{Fe}] / d\log_{10}\sigma \approx 0.32$.
@@ -259,7 +229,6 @@ Key quantitative points for the blackboard
 ![gal_sre-36.png](../../assets/images/gal_sre-36.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -270,12 +239,10 @@ Key quantitative points for the blackboard
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Color gradients in ellipticals]]
 - [[Early-type galaxy stellar populations]]
 - [[Green valley and quenching tracks]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

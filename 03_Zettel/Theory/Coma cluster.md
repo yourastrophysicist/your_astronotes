@@ -122,18 +122,12 @@ This proves that the gravitational mass continues to increase linearly with radi
 
 Within the virial boundary of the Coma cluster ($R_{200} \approx 2.2$ Mpc, where the mean enclosed density is 200 times the critical cosmic density $\rho_{\rm crit}$), modern multi-wavelength data establish the following full mass breakdown
 
-```
-+========================================================================================+
-| Mass Component         | Physical Form           | Mass (M_sun)      | Mass Fraction   |
-+========================================================================================+
-| 1. Dark Matter Halo    | Non-baryonic collision- | 1.35 x 10^15 Msun | ~ 85.0%         |
-|                        | less particles (WIMPs)  |                   |                 |
-| 2. Hot ICM Plasma      | X-ray gas at 10^8 K     | 2.0 x 10^14 Msun  | ~ 13.0%         |
-| 3. Stars in Galaxies   | Stellar mass in > 1000  | 3.0 x 10^13 Msun  | ~ 2.0%          |
-|                        | galaxies + ICL          |                   |                 |
-| TOTAL CLUSTER MASS     | M_200 (Virial Mass)     | 1.6 x 10^15 Msun  | 100.0%          |
-+========================================================================================+
-```
+| Mass component | Physical form | Mass | Fraction |
+| :--- | :--- | :--- | :--- |
+| 1. Dark matter halo | collisionless non-baryonic particles | $1.35\times10^{15}$ M☉ | about 85% |
+| 2. Hot ICM plasma | X-ray gas at about $10^{8}$ K | $2.0\times10^{14}$ M☉ | about 13% |
+| 3. Stars in galaxies | more than 1000 galaxies plus ICL | $3.0\times10^{13}$ M☉ | about 2% |
+| Total | $M_{200}$ (virial mass) | $1.6\times10^{15}$ M☉ | 100% |
 
 ### The Critical Exam Insights
 1. Hot Gas Out-Masses Stars by a Factor of 6 to 7 - The total baryonic mass is $M_{\rm bar} = M_{\rm gas} + M_* \approx 2.3 \times 10^{14} M_\odot$. Hot intergalactic gas accounts for $87\%$ of all baryons in the cluster. Galaxies are a minor trace constituent of the baryonic budget.
@@ -147,41 +141,9 @@ Because galaxy clusters are the largest gravitationally collapsed structures in 
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-```
-               COMA CLUSTER CUMULATIVE MASS PROFILES M(<r)
-   Mass M(<r) (M_sun)
-     10^15 +                                                TOTAL MASS M_tot
-           |                                             .==================
-           |                                        .---'    (85% Dark Matter)
-           |                                   .---'
-     10^14 +                              .---'   HOT ICM GAS M_gas
-           |                         .---'     .----------------------------
-           |                    .---'     .---'       (13% Baryonic Gas)
-           |               .---'     .---'
-     10^13 +          .---'     .---'
-           |     .---'     .---'   STARS IN GALAXIES M_* (~ 2% of mass)
-           | .--'     .---'     ............................................
-           |/    .---'
-     10^12 +===='
-           +===+===========+===========+===========+===========+===========+
-              0.1         0.2         0.5         1.0         2.0         3.0
-                                  Radius r (Mpc)          (R_200 ~ 2.2 Mpc)
+![coma_mass_profiles_beta_model.png](../../assets/images/coma_mass_profiles_beta_model.png)
 
-             ISOTHERMAL BETA-MODEL SURFACE BRIGHTNESS AND DENSITY
-   log10 S_X (theta) / log10 rho_gas (r)
-       ^
-       |     Core Plateau (r < r_c ~ 250 kpc)
-       +----[-----------------]
-       |                      \
-       |                       \
-       |                        \    Asymptotic power-law slope
-       |                         \   d ln rho / d ln r = -3 beta ~ -2.25
-       |                          \
-       |                           \
-       |                            \
-       +=============================+=====================================>
-                                     r_c ~ 250 kpc                    Radius r
-```
+*Coma model computed with the numbers in this note. Left, cumulative mass: NFW total (M₂₀₀ = 1.6×10¹⁵ M☉, c = 4, giving R₂₀₀ = 2.4 Mpc for H₀ = 70), β-model gas normalised to 2×10¹⁴ M☉ within R₂₀₀, and stars at 2%. Right, the isothermal β-model with r_c = 250 kpc and β = 0.75: gas density slope −3β = −2.25 and X-ray brightness slope −6β + 1 at large radius.*
 
 ### Blackboard Presentation Script for the Oral Examination
 1. State the basic coordinates and properties of Coma (Abell 1656) - $z = 0.0231$, distance $d \approx 100$ Mpc, regular virialized morphology, and central pair of cD galaxies (NGC 4874 and NGC 4889).
@@ -240,7 +202,6 @@ Because galaxy clusters are the largest gravitationally collapsed structures in 
 *Figure 3 - Velocity distribution of Coma galaxies and Zwicky's 1933 virial theorem mass evaluation.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -251,12 +212,10 @@ Because galaxy clusters are the largest gravitationally collapsed structures in 
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
 - [[Local Group galaxies]]
 - [[Virgo cluster]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

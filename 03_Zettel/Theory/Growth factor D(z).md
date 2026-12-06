@@ -2,92 +2,72 @@
 layout: "default"
 title: "Growth factor D(z)"
 ---
-the **growth factor** $D(z)$ describes how the amplitude of a linear matter perturbation grows from some reference time (usually $z = \infty$ or recombination) to redshift $z$:
-$$\delta(\vec x, z) = D(z)\, \delta(\vec x, z = z_{\rm ref})$$
+the **linear growth factor** $D(z)$ describes how the amplitude of a linear matter density perturbation scales with cosmic time, $\Delta(\vec x, z) = D(z)\,\Delta(\vec x, z = 0)$, normalised to $D(0) = 1$.
 
-it satisfies the master perturbation equation (see [[Linear evolution of perturbations in expanding universe]]) and depends on the cosmological parameters.
+## definition
 
----
+Wikipedia ([Structure formation](https://en.wikipedia.org/wiki/Structure_formation)): in linear perturbation theory, density fluctuations in pressureless matter grow at a rate independent of spatial scale, governed by a single time-dependent growth factor $D(a)$.
 
-## three regimes
+the professor (course notes, Section 3, Section 3.4, pp. 3.18-3.22, eq. 3.47; Cassata slides, Topic 1, slides 36-48): in the matter-dominated era for any $\Omega_m$ and $\Omega_\Lambda$, the pressureless perturbation equation is
+$$\frac{d^2\Delta}{dt^2} + 2\left(\frac{\dot a}{a}\right)\frac{d\Delta}{dt} = \frac{3\Omega_m H_0^2}{2}a^{-3}\Delta \quad (3.47)$$
 
-### radiation-dominated era ($z \gtrsim 3300$)
+## three cosmological regimes
 
-dark matter perturbations on sub-horizon scales experience **Meszaros suppression**: only logarithmic growth.
-$$D(a) \propto \log(a)$$
+1. **radiation-dominated era ($z \gtrsim 3400$):** Hubble expansion is driven by radiation, so $4\pi G\bar\rho_m \ll H^2$. Sub-horizon CDM perturbations stall logarithmically, $D(a) \propto \ln a$ (exact Meszaros solution $D(y) = 1 + \frac{3}{2}y$, $y = a/a_{\rm eq}$).
+2. **matter-dominated era ($z \gg \Omega_m^{-1} - 1$):** in Einstein-de Sitter ($\Omega_m = 1$, $a \propto t^{2/3}$, $H = \frac{2}{3t}$), trying $\Delta \propto t^p$ gives $p(p-1) + \frac{4}{3}p - \frac{2}{3} = 0$, yielding the growing mode $D_+(t) \propto t^{2/3} \propto a$ and decaying mode $D_-(t) \propto t^{-1} \propto a^{-3/2}$.
+3. **open or $\Lambda$-dominated era ($z \lesssim 1$):** once curvature ($\Omega_m < 1$, $\Omega_\Lambda = 0$, below $1 + z \approx \Omega_m^{-1}$) or dark energy ($\Omega_\Lambda > 0$, below $z \approx 0.5$) dominates $H(z)$, the source term $\propto a^{-3}$ falls behind Hubble drag and growth freezes toward a constant.
 
-(approximately constant.) modes that enter the horizon during radiation domination get this logarithmic stunting. modes that stay outside the horizon don't.
+for a flat universe with matter and $\Lambda$, Heath's exact integral solution is
+$$D(a) \propto H(a)\int_0^a \frac{da'}{[a' H(a')]^3}$$
 
-### matter-dominated era ($0.7 \lesssim z \lesssim 3300$)
+![obscos_notes_s3_p154.png](../../assets/images/obscos_notes_s3_p154.png)
+*Linear perturbation growth $\log \Delta(a)$ against $\log a$ for flat models ($\Omega_0 + \Omega_\Lambda = 1$) with $\Omega_0 = 1, 0.3, 0.1$; flat $\Lambda$ universes grow substantially more than open universes of the same $\Omega_m$ (factor 575 vs 180 for $\Omega_m = 0.1$) because dark energy enters later than curvature (course notes, Section 3, Fig. 3.2, p. 3.21).*
 
-clean power-law growth:
-$$D(a) \propto a$$
+![linder_growth_history.png](../../assets/images/linder_growth_history.png)
+*Normalised linear growth $g(a) = D(a)/a$ for $\Lambda$CDM, a braneworld model, and a matched $(w_0, w_a)$ dark-energy model (Linder 2005, arXiv:astro-ph/0507263).*
 
-at the redshift where $\Omega_m(1+z)^3 = \Omega_\Lambda$ (around $z \sim 0.7$), the universe transitions to Λ-domination.
+## growth rate $f(z)$ and redshift-space distortions
 
-### Λ-dominated era ($z \lesssim 0.7$)
+the logarithmic **growth rate** is
+$$f(z) \equiv \frac{d\ln D}{d\ln a} \approx \Omega_m(z)^\gamma$$
+with $\gamma \approx 0.55$ in general relativity ($\Lambda$CDM; Peebles 1980 used $\Omega_m^{0.6}$). At $z = 0$ with Planck $\Omega_m = 0.315$, $f_0 = 0.315^{0.55} \approx 0.53$ (my check). Spectroscopic galaxy surveys (BOSS, eBOSS, DESI, Euclid) measure the combination $f(z)\sigma_8(z)$ via [[Redshift-space distortions]], testing both dark energy and modified gravity.
 
-growth **freezes out** as Λ takes over. $\bar\rho_m \propto a^{-3}$ falls to negligible compared to $\rho_\Lambda$, so the source term in the perturbation equation vanishes. the growing-mode amplitude approaches a constant.
+## what the professor stresses
 
-approximate fitting formula (Lahav-Suto):
-$$D(a) \propto a \cdot \frac{\Omega_m(z)^{4/7}}{1 + (1 - \Omega_m(z))/2 + (1 + \Omega_m(z)/2)/70 \cdot \dots}$$
+- the contrast between open ($\Omega_\Lambda = 0$, Fig. 3.1, p. 3.18) and flat $\Lambda$ models ($\Omega_m + \Omega_\Lambda = 1$, Fig. 3.2, p. 3.21): flat $\Lambda$ stays Einstein-de Sitter-like down to $z \sim 0.5$, allowing much more structure growth for the same $\Omega_m$.
+- the difference between $D(z)$ (amplitude) and $f(z) = d\ln D/d\ln a$ (rate, which enters peculiar velocities in Section 4).
 
-or more cleanly, the integral form:
-$$D(a) \propto H(a) \int_0^a \frac{da'}{[a' H(a')]^3}$$
+## likely oral questions
 
-(for a flat universe with matter and Λ.)
-
----
-
-## convention - normalization
-
-usually $D(z = 0) = 1$ today. so $D(z)$ is the ratio of the growing-mode amplitude at $z$ to today. for ΛCDM:
-- $D(z = 1100) \approx 1/1280 \approx 7.8 \times 10^{-4}$
-  - i.e. perturbations have grown by a factor of $\sim 1280$ since CMB era
-- $D(z = 0.7) \approx 0.65$ - growth has slowed
-
----
-
-## consequences for observations
-
-### CMB amplitude vs galaxy power spectrum
-
-at the CMB era, $\delta \sim 10^{-5}$. by today: $\delta \sim 10^{-5} \times 1280 \approx 10^{-2}$, in linear theory.
-
-but on small scales, $\delta$ has grown nonlinear ($\delta \sim 1$). N-body simulations are needed there. on large scales (BAO, $k \lesssim 0.1\,h\,\text{Mpc}^{-1}$), linear theory still works.
-
-### redshift-space distortions and $f\sigma_8$
-
-galaxy peculiar velocities trace the gradient of the gravitational potential. they are proportional to $\dot\delta = (df/d\ln a)\delta$ where $f = d\ln D/d\ln a$ is the **growth rate**:
-$$f(z) \approx \Omega_m(z)^{0.55}$$
-
-(the 0.55 power is an approximation for Λ-dominated universes.) measuring $f$ via redshift-space distortions (RSD) constrains modified gravity, dark energy properties, and so on. this is one of the prime science goals of DESI and Euclid in 2025/2026.
-
-### early dark energy and the Hubble tension
-
-if there is "early dark energy" before recombination, $H$ is higher at that epoch, affecting the sound horizon and CMB peak positions. this changes $D(z)$ and the inferred $H_0$, proposed as a way to relieve the Hubble tension (see [[Hubble constant and deceleration parameter]]).
-
----
-
-## why growth factor matters
-
-$D(z)$ encodes how much "room" perturbations had to grow into halos and galaxies. by measuring $D$ at multiple redshifts (via galaxy clustering, weak lensing, RSD, cluster counts), we constrain:
-- the matter density $\Omega_m$
-- the dark energy equation of state $w$
-- modified gravity theories
-- neutrino mass (suppresses growth on small scales)
-
-so $D(z)$ is one of the central observables of late-time cosmology, complementary to $H(z)$.
-
----
-
-## worked example
-
-$f = d\ln D/d\ln a \simeq \Omega_m(z)^{0.55}$. today, $f = 0.315^{0.55} = 0.53$.
+- *why do perturbations grow more in a flat $\Lambda$CDM universe than in an open universe with the same $\Omega_m = 0.3$?* curvature scales as $(1+z)^2$ while $\Lambda$ is constant, so curvature takes over earlier (at $z \sim 2.3$) than $\Lambda$ (at $z \sim 0.3$), freezing growth much sooner in the open model.
+- *what is $f(z)$ and how do we measure it?* $f = d\ln D/d\ln a \approx \Omega_m(z)^{0.55}$; measured through peculiar velocities and redshift-space distortions ($f\sigma_8$).
 
 ## where it goes wrong
 
-- $D$ and $f$ are different. redshift-space distortions measure $f\sigma_8$.
+- confusing $D(z)$ and $f(z)$: RSD measures $f\sigma_8$, not $D\sigma_8$.
+- forgetting that $D(a) \propto a$ holds strictly only in Einstein-de Sitter ($\Omega_m = 1$).
+
+## sources
+
+- course notes, Section 3, Section 3.4, pp. 3.18-3.22, eq. (3.47), Figs. 3.1-3.2
+- Cassata slides, `Evolution of density perturbations in the cosmic fluid.pdf`, slides 36-48
+- Wikipedia, [Structure formation](https://en.wikipedia.org/wiki/Structure_formation)
+- Linder 2005, Phys. Rev. D 72, 043529, [arXiv:astro-ph/0507263](https://arxiv.org/abs/astro-ph/0507263)
+- Peebles 1980, *The Large-Scale Structure of the Universe*
+
+## changes 2026-11-29
+
+- removed four mislinked Enia lensing slides (`obscos_lesson1_p05/15/30/45`), embedded course-notes Fig. 3.2 (`obscos_notes_s3_p154.png`), added eq. (3.47), Wikipedia definition, verified Linder 2005 arXiv ID, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Cosmological evolution of perturbations in the cosmic fluid]]
+- [[Jeans analysis in expanding universe]]
+- [[Peculiar velocities of galaxies and structures]]
+- [[Redshift-space distortions]]
+- [[Spherical collapse]]
+- [[Observational_Cosmology_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -97,42 +77,6 @@ $f = d\ln D/d\ln a \simeq \Omega_m(z)^{0.55}$. today, $f = 0.315^{0.55} = 0.53$.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Linear evolution of perturbations in expanding universe]]
-- [[Jeans analysis in expanding universe]]
-- [[Spherical collapse]]
-- [[Matter power spectrum and BAO]]
-- [[Hubble constant and deceleration parameter]]
-- [[Cosmic_inventory_dark_energy]]
-
----
-
-### Observational Cosmology Data Panels & Visual Evidence
-
-![linder_growth_history.png](../../assets/images/linder_growth_history.png)
-*Linder (2005) Linear growth factor $D(z)$ and growth rate $f(z) = d\ln D/d\ln a \approx \Omega_m(z)^\gamma$ with growth index $\gamma \approx 0.55$ for GR vs modified gravity alternatives.*
-
-
-![obscos_lesson1_p05.png](../../assets/images/obscos_lesson1_p05.png)
-*Perturbation equation in expanding cosmic fluid: $\ddot{\delta} + 2H\dot{\delta} - 4\pi G \bar{\rho}_m \delta = 0$.*
-
-
-![obscos_lesson1_p15.png](../../assets/images/obscos_lesson1_p15.png)
-*Meszaros effect: stagnation of sub-horizon dark matter perturbation growth during the radiation-dominated era ($D(a) \approx 1 + \frac{3}{2}y$).*
-
-
-![obscos_lesson1_p30.png](../../assets/images/obscos_lesson1_p30.png)
-*Jeans instability in expanding universe: power-law growth $\delta \propto t^{2/3}$ instead of exponential Newtonian collapse.*
-
-
-![obscos_lesson1_p45.png](../../assets/images/obscos_lesson1_p45.png)
-*Exact integral solution for linear growth factor $D(z) \propto H(z) \int_z^\infty \frac{1+z'}{H(z')^3} dz'$.*
-
-
-
 ## Linked References
 
 - [[Baumann_reference]]
@@ -147,5 +91,3 @@ $f = d\ln D/d\ln a \simeq \Omega_m(z)^{0.55}$. today, $f = 0.315^{0.55} = 0.53$.
 - [[Spherical collapse]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Cosmology_MOC]]
-
-

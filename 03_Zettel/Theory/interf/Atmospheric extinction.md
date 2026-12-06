@@ -82,17 +82,6 @@ the slope of the Bouguer line is $k = (12.50 - 12.38)/(2.0 - 1.2) = 0.15$ mag pe
 - the coefficient is measured every night. it changes with dust and humidity.
 - if the points do not fall on a straight line, the night was not photometric.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Extinction (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_dark_nebula_LDN_483.jpg?width=600)
-*Lead figure of the Wikipedia article Extinction (astronomy)* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, as used on the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-- **Extinction (astronomy)**. "In astronomy, extinction is the absorption and scattering of electromagnetic radiation by dust and gas between an emitting astronomical object and the observer. Interstellar extinction was first documented as such in 1930 by Robert Julius Trumpler." ([Wikipedia](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Earth atmosphere for observations]]
@@ -131,7 +120,16 @@ the slope of the Bouguer line is $k = (12.50 - 12.38)/(2.0 - 1.2) = 0.15$ mag pe
 *Second-order color extinction corrections: k_v = k_v0 + k_v1 * (B - V).*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Extinction (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_dark_nebula_LDN_483.jpg?width=600)
+*Lead figure of the Wikipedia article Extinction (astronomy)* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, as used on the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
+
+- **Extinction (astronomy)**. "In astronomy, extinction is the absorption and scattering of electromagnetic radiation by dust and gas between an emitting astronomical object and the observer. Interstellar extinction was first documented as such in 1930 by Robert Julius Trumpler." ([Wikipedia](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric layers]]
@@ -147,3 +145,4 @@ the slope of the Bouguer line is $k = (12.50 - 12.38)/(2.0 - 1.2) = 0.15$ mag pe
 - [[Useful constants and conversions]]
 - [[Atmospheric refraction]]
 - [[Observational_Astrophysics_MOC]]
+

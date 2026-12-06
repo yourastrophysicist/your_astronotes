@@ -2,58 +2,69 @@
 layout: "default"
 title: "Press-Schechter formalism"
 ---
-# press-schechter formalism
+the **Press-Schechter formalism** (1974) predicts the comoving number density $dn/dM$ of collapsed dark-matter halos of mass $M$ at redshift $z$ by combining Gaussian linear density perturbations with the spherical collapse threshold $\delta_c \approx 1.686$.
 
-up: [[Observational_Cosmology_MOC]] · [[Spherical collapse]] · [[Linear vs nonlinear regime]]
+## definition
 
-## the core premise
+Wikipedia ([Press-Schechter formalism](https://en.wikipedia.org/wiki/Press%E2%80%93Schechter_formalism)): the Press-Schechter formalism is a mathematical model for predicting the number of objects (such as galaxies, galaxy clusters, or dark-matter halos) of a certain mass within a given volume of the universe.
 
-Press & Schechter (1974) proposed an analytical framework to calculate the number density of collapsed, gravitationally bound dark matter halos of mass $M$ per unit mass interval: the **halo mass function** $dn/dM$.
+the professor (course notes, Section 8, pp. 8.15-8.32; Cassata slides, Topic 3 `Origin and evolution of the cosmological structures.pdf`, slides 36-54): it provides the analytical bridge from the linear power spectrum $P(k, z)$ to the halo mass function and explains the exponential high-mass cutoff seen in galaxy clusters and the [[Schechter function]].
 
-## the mathematical derivation
+## the derivation
 
-1. **Gaussian linear density field**:
-   Density perturbations $\delta(\vec{x}) \equiv (\rho - \bar{\rho})/\bar{\rho}$ smoothed on a spatial scale $R$ corresponding to mass $M = \frac{4\pi}{3}\bar{\rho} R^3$ obey a Gaussian distribution:
-   $$P(\delta_M) = \frac{1}{\sqrt{2\pi}\sigma(M)} \exp\left(-\frac{\delta_M^2}{2\sigma^2(M)}\right)$$
-   where $\sigma^2(M) = \int \frac{k^2 dk}{2\pi^2} P(k) \lvert W(kR)\rvert^2$ is the mass variance.
+assumptions: zero-mean Gaussian linear density field $\delta_M$ smoothed on radius $R$ enclosing mass $M = \frac{4\pi}{3}\bar\rho R^3$, variance $\sigma^2(M, z) = \int \frac{k^2 dk}{2\pi^2} P(k, z) |W(kR)|^2$, spherical collapse threshold $\delta_c = 1.686$.
 
-2. **spherical collapse threshold**:
-   In the spherical top-hat collapse model, a perturbation stops expanding, turns around, and collapses to a virialized halo when its linearly extrapolated overdensity reaches:
-   $$\delta_c = \frac{3(12\pi)^{2/3}}{20} \approx 1.686$$
+1. **collapsed mass fraction:** the probability that $\delta_M > \delta_c$ is $\frac{1}{2}\operatorname{erfc}(\delta_c/(\sqrt{2}\sigma(M)))$. As $M \to 0$, $\sigma(M) \to \infty$ and this tends to $1/2$ (the cloud-in-cloud problem: underdense regions embedded inside larger overdensities still collapse). Multiplying by the factor of $2$ (proved via excursion-set Brownian motion with an absorbing barrier at $\delta_c$ by Bond et al. 1991) gives
+   $$F(>M) = \operatorname{erfc}\!\left(\frac{\delta_c}{\sqrt{2}\,\sigma(M, z)}\right)$$
+2. **differentiate with respect to $M$:** using $\frac{d}{dx}\operatorname{erfc}(x) = -\frac{2}{\sqrt{\pi}}e^{-x^2}$,
+   $$-\frac{dF(>M)}{dM} = \sqrt{\frac{2}{\pi}}\,\frac{\delta_c}{\sigma^2(M, z)}\left|\frac{d\sigma}{dM}\right|\exp\!\left(-\frac{\delta_c^2}{2\sigma^2(M, z)}\right)$$
+3. **convert mass fraction to number density** via $M\,\frac{dn}{dM}\,dM = \bar\rho\,|dF/dM|\,dM$:
+   $$\boxed{\frac{dn}{dM}(M, z) = \sqrt{\frac{2}{\pi}}\,\frac{\bar\rho}{M}\,\frac{\delta_c}{\sigma^2(M, z)}\left|\frac{d\sigma(M, z)}{dM}\right|\exp\!\left(-\frac{\delta_c^2}{2\sigma^2(M, z)}\right)}$$
 
-3. **the fraction of collapsed volume**:
-   The fraction of points with linearly extrapolated overdensity $\delta > \delta_c$ is:
-   $$F(>M) = \int_{\delta_c}^\infty P(\delta_M) d\delta_M = \frac{1}{2} \text{erfc}\left(\frac{\delta_c}{\sqrt{2}\sigma(M)}\right)$$
+checks: units are $[\bar\rho/M][\sigma^{-2}|d\sigma/dM|] = \text{Mpc}^{-3}\,M_\odot^{-1}$. Defining the characteristic nonlinear mass $M^*(z)$ by $\sigma(M^*, z) = \delta_c$: for $M \ll M^*$ the exponential is $\approx 1$ (steep low-mass power law $\propto M^{-1.9}$); for $M \gg M^*$ the exponential cuts off massive halos sharply. Because $\sigma(M,z) \propto D(z)$ grows with time, $M^*(z)$ increases with time (hierarchical assembly).
 
-4. **the factor of 2 resolution**:
-   As $M \to 0$, $\sigma(M) \to \infty$, so $F(>M) \to 1/2$. Half the mass appears uncollapsed (the cloud-in-cloud problem). Press and Schechter heuristically multiplied the expression by 2. Excursion set theory (Bond et al. 1991) rigorously justified this factor using Brownian motion with an absorbing barrier at $\delta_c$.
+## extensions and cosmological use
 
-## the differential halo mass function
+- **Sheth & Tormen (1999, 2002):** ellipsoidal collapse raises the collapse barrier for low-mass halos, fixing Press-Schechter's slight underprediction of massive clusters and overprediction of low-mass halos.
+- **Tinker et al. (2008):** universal fitting function calibrated to high-resolution $N$-body simulations.
+- **cluster abundance cosmology:** because massive clusters ($M > 10^{14}\,M_\odot$) sit on the exponential tail $\exp(-\delta_c^2/2\sigma^2)$, counting clusters vs redshift tightly constrains $\sigma_8$, $\Omega_m$, and dark energy.
 
-Taking the derivative with respect to $M$:
+## what the professor stresses
 
-$$\boxed{\, \frac{dn}{dM} = \sqrt{\frac{2}{\pi}} \frac{\bar{\rho}}{M} \frac{\delta_c}{\sigma^2(M)} \left|\frac{d\sigma}{dM}\right| \exp\left(-\frac{\delta_c^2}{2\sigma^2(M)}\right) \,}$$
+- the cloud-in-cloud problem and the physical reason for the factor of $2$ (Bond et al. 1991).
+- why the halo mass function is steeper at low mass and higher at high mass than the observed galaxy stellar mass function (SN and AGN feedback, see [[Stellar-to-halo mass ratio]]).
+- how $M^*(z)$ shifts to higher masses at lower $z$ as $D(z)$ grows.
 
-## physical regimes
+## likely oral questions
 
-- **low-mass power law**: for $M \ll M^*(z)$ where $\sigma(M) \gg \delta_c$, the exponential is $\approx 1$, yielding a steep power law $dn/dM \propto M^{-2 + (n+3)/6}$.
-- **high-mass exponential cutoff**: for $M \gg M^*(z)$ where $\sigma(M) \ll \delta_c$, the exponential suppresses the number of massive halos.
-- **connection to the galaxy luminosity function**: the exponential cutoff in the halo mass function directly seeds the bright-end exponential cutoff in the [[Schechter function]].
-
-## modern extensions
-
-- **Sheth-Tormen (2002)**: incorporates ellipsoidal collapse (tidal shear delays collapse, moving the barrier to $\delta_c(M)$).
-- **Tinker et al. (2008)**: universal fitting functions calibrated to high-resolution cosmological $N$-body simulations.
+- *why did Press and Schechter multiply $F(>M)$ by $2$?* without the factor of $2$, $\int_0^\infty (dn/dM)M\,dM = \bar\rho/2$, missing half the mass (underdense regions inside larger collapsing clouds); excursion-set theory (Bond et al. 1991) derives the exact factor of $2$ from first-crossing statistics.
+- *why is cluster counting so sensitive to $\sigma_8$?* clusters lie in the exponential cutoff $M \gg M^*$, where small changes in $\sigma(M) \propto \sigma_8$ produce huge changes in $\exp(-\delta_c^2/2\sigma^2)$.
 
 ## where it goes wrong
 
-- the formalism needs a choice of filter, and the results depend on it.
+- forgetting the $1/M$ factor when converting mass fraction $|dF/dM|$ into number density $dn/dM$.
 
-## connections
+## sources
 
-- linear collapse: [[Spherical collapse]]
-- galaxy counterpart: [[Schechter function]], [[Integrals of the Schechter function]]
+- course notes, Section 8, pp. 8.15-8.32
+- Cassata slides, `Origin and evolution of the cosmological structures.pdf`, slides 36-54
+- Wikipedia, [Press-Schechter formalism](https://en.wikipedia.org/wiki/Press%E2%80%93Schechter_formalism)
+- Press & Schechter 1974, ApJ 187, 425; Bond et al. 1991, ApJ 379, 440
+- Sheth & Tormen 1999, MNRAS 308, 119, [arXiv:astro-ph/9901122](https://arxiv.org/abs/astro-ph/9901122)
+- Tinker et al. 2008, ApJ 688, 709, [arXiv:0803.2706](https://arxiv.org/abs/0803.2706)
 
+## changes 2026-11-29
+
+- enriched with Section 8 notes and Topic 3 slides, Wikipedia definition, verified Sheth-Tormen 1999 and Tinker 2008 arXiv IDs, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Spherical collapse]]
+- [[Schechter function]]
+- [[Integrals of the Schechter function]]
+- [[Stellar-to-halo mass ratio]]
+- [[N-body simulations]]
+- [[Observational_Cosmology_MOC]]
 
 
 <!-- sources:wiki-arxiv -->
@@ -64,9 +75,6 @@ $$\boxed{\, \frac{dn}{dM} = \sqrt{\frac{2}{\pi}} \frac{\bar{\rho}}{M} \frac{\del
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]
-
-

@@ -9,8 +9,7 @@ tags: ""
 
 ## core physical intuition
 
-![Stellar surface imaging: reconstructing starspots and rapid rotation flattening from optical interferometry data.](../../assets/images/Stellar_surface_imaging.jpg)
-
+![Stellar_surface_imaging.jpg](../../assets/images/Stellar_surface_imaging.jpg)
 
 While measuring a single diameter is useful, combining light from many telescopes at once allows you to mathematically reconstruct a true two-dimensional picture of a star's surface. This requires extensive baseline coverage to sample many spatial frequencies and the use of closure phases to bypass the corrupting effects of Earth's atmosphere.
 
@@ -26,7 +25,7 @@ Stellar surface imaging has produced several landmark results in modern astrophy
 
 ## astrophysical context
 
-Stellar surface imaging is one of the most useful capabilities of optical and near-infrared interferometry. No other observational technique, not even the largest planned single-mirror extremely large telescopes, can achieve the fractional milliarcsecond angular resolution required to actually resolve the distinct surface features of other stars.
+Stellar surface imaging is one of the most unique and powerful capabilities of optical and near-infrared interferometry. No other observational technique, not even the largest planned single-mirror extremely large telescopes, can achieve the fractional milliarcsecond angular resolution required to actually resolve the distinct surface features of other stars.
 
 ---
 

@@ -2,7 +2,7 @@
 layout: "default"
 title: "Extended main sequence turn-off eMSTO"
 ---
-the **extended main sequence turn-off (eMSTO) phenomenon** is the discovery that intermediate-age ($\sim 1$-$2$ Gyr) star clusters in the LMC + SMC + MW show a broadened MS turn-off region, much wider than expected for a [[Single stellar population SSP\|simple stellar population]] of the same age. the TO width $\Delta V \sim 0.1$-$0.3$ mag is well-resolved with HST + JWST.
+the **extended main sequence turn-off (eMSTO) phenomenon** is the discovery that intermediate-age ($\sim 1$-$2$ Gyr) star clusters in the LMC + SMC + MW show a broadened MS turn-off region, much wider than expected for a [[Single stellar population SSP|simple stellar population]] of the same age. the TO width $\Delta V \sim 0.1$-$0.3$ mag is well-resolved with HST + JWST.
 
 ![L18_p05_eMSTO_phenomenon-05.png](../../assets/images/L18_p05_eMSTO_phenomenon-05.png)
 
@@ -60,7 +60,7 @@ at younger ages, all stars are too hot/massive for rotational mixing to differen
 
 an active question: **are eMSTO clusters the present-day analogues of what old GCs looked like at $\sim 1$-$2$ Gyr after formation?**
 
-- old GCs show [[Multiple populations in GCs discovery\|Na-O anti-correlation]] + helium spread + chromosome maps.
+- old GCs show [[Multiple populations in GCs discovery|Na-O anti-correlation]] + helium spread + chromosome maps.
 - young eMSTO clusters do NOT show clear chemical anomalies (yet).
 - but eMSTO + young split MS share the structural signature: **a single SSP cannot explain the CMD**.
 
@@ -86,17 +86,6 @@ eMSTO is one of the **central open problems** of the course:
 - **D'Antona et al. 2015, MNRAS 453, 2637** - rotation + He variation.
 - **Milone et al. 2018, MNRAS 477, 2640** - split upper MS in NGC 1755 + NGC 1850.
 - **Marino et al. 2018, AJ 156, 116** - direct $v\sin i$ measurement in NGC 1866.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Star cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/M44_47x300s-10%C2%B0C_O30_G0_PM_RGB_03032022.jpg?width=600)
-*Amateuraufnahme mit Lacerta Newton Teleskop, f4, 800 mm Brennweite* ([Commons file page](https://commons.wikimedia.org/wiki/File:M44_47x300s-10%C2%B0C_O30_G0_PM_RGB_03032022.jpg), Fried Lauterbach, CC BY-SA 4.0, as used on the Wikipedia article [Star cluster](https://en.wikipedia.org/wiki/Star_cluster))
-
-- **Star cluster**. "A star cluster is a group of stars, that share an origin, formed at roughly the same time and held together by self-gravitation. Two main types of star clusters can be distinguished: globular clusters, tight groups of ten thousand to millions of old stars which are gravitationally bound; and open clusters, less tight groups of stars, generally containing fewer than a few hundred members." ([Wikipedia](https://en.wikipedia.org/wiki/Star_cluster))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -206,7 +195,16 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 *Figure P18-29: Lecture18_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Star cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/M44_47x300s-10%C2%B0C_O30_G0_PM_RGB_03032022.jpg?width=600)
+*Amateuraufnahme mit Lacerta Newton Teleskop, f4, 800 mm Brennweite* ([Commons file page](https://commons.wikimedia.org/wiki/File:M44_47x300s-10%C2%B0C_O30_G0_PM_RGB_03032022.jpg), Fried Lauterbach, CC BY-SA 4.0, as used on the Wikipedia article [Star cluster](https://en.wikipedia.org/wiki/Star_cluster))
+
+- **Star cluster**. "A star cluster is a group of stars, that share an origin, formed at roughly the same time and held together by self-gravitation. Two main types of star clusters can be distinguished: globular clusters, tight groups of ten thousand to millions of old stars which are gravitationally bound; and open clusters, less tight groups of stars, generally containing fewer than a few hundred members." ([Wikipedia](https://en.wikipedia.org/wiki/Star_cluster))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Effects of differential reddening on CMD analysis]]
@@ -217,5 +215,4 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Stellar rotation effects on CMD]]
 - [[eMSTO and multiple populations connection]]
 - [[Stellar_Astrophysics_MOC]]
-
 

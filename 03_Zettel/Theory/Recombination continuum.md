@@ -14,7 +14,7 @@ where:
 - $X^*(n)$ is the final atom in level $n$ with binding energy $\chi_n$ relative to ionisation.
 - the photon carries $h\nu = \chi_n + E_e$.
 
-so the photon energy is $\ge \chi_n$, the binding energy of the final level. recombinations to the ground produce **above the ionisation edge** continuum. to $n=2$ produce **above the Balmer edge** continuum. etc.
+so the photon energy is $\ge \chi_n$, the binding energy of the final level. recombinations to the ground produce **above the ionisation edge** continuum; to $n=2$ produce **above the Balmer edge** continuum; etc.
 
 ## the spectrum
 
@@ -42,7 +42,7 @@ dominant nebular continuum source in the **near-UV** ($3000$ to $3646$ Å). toge
 integrating $j_\nu$ over $\nu$ above the Lyman edge:
 $$L_{\rm rec\,cont}^{\rm Ly} = n_e n_p\,\alpha_A^{\rm cont}\,k_BT_e \cdot V$$
 
-a rough fraction of the total recombination energy goes into continuum vs lines. in HII regions it's $\sim 30$ to $50\%$ of the recombination radiation.
+a rough fraction of the total recombination energy goes into continuum vs lines; in HII regions it's $\sim 30$ to $50\%$ of the recombination radiation.
 
 ## the contrast with free-free
 
@@ -53,22 +53,14 @@ a rough fraction of the total recombination energy goes into continuum vs lines.
 | spectrum | $e^{-h\nu/k_BT_e}$ above edges, $1/\nu^3$ steepening | $\propto e^{-h\nu/k_BT_e}$, smooth |
 | dominant in | nebulae below Balmer edge | hot plasma in mm/cm/X-ray |
 
-both contribute simultaneously. their sum is the smooth nebular continuum.
+both contribute simultaneously; their sum is the smooth nebular continuum.
 
 <!-- spec-figures -->
 ## Figures
 
 ![spec_notes_fig6-01_the_recombination_continumm_for_the_three.png](../../assets/images/spec_notes_fig6-01_the_recombination_continumm_for_the_three.png)
-*Figure 6.1 of Ciroi's notes: The recombination continuum for the three sequences of the hydrogen atom. A temperature $T_e = 10^4$ K is assumed.* (Ciroi's notes, p. 82)
+*Figure 6.1 of Ciroi's notes: The recombination continuum for the three sequences of the hydrogen atom. A temperature $T_e = 10^4$ K is assumed.* (notes p. 82)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Carrier generation and recombination**. "In solid-state physics of semiconductors, carrier generation and carrier recombination are processes by which mobile charge carriers (electrons and electron holes) are created and eliminated. Carrier generation and recombination processes are fundamental to the operation of many optoelectronic semiconductor devices, such as photodiodes, light-emitting diodes and laser diodes." ([Wikipedia](https://en.wikipedia.org/wiki/Carrier_generation_and_recombination))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -82,8 +74,18 @@ both contribute simultaneously. their sum is the smooth nebular continuum.
 - [[Continuum opacity sources]]
 - [[H II region spectroscopy]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 81, 82, 84, 104
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Carrier generation and recombination**. "In solid-state physics of semiconductors, carrier generation and carrier recombination are processes by which mobile charge carriers (electrons and electron holes) are created and eliminated. Carrier generation and recombination processes are fundamental to the operation of many optoelectronic semiconductor devices, such as photodiodes, light-emitting diodes and laser diodes." ([Wikipedia](https://en.wikipedia.org/wiki/Carrier_generation_and_recombination))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Balmer continuum]]
@@ -96,5 +98,4 @@ both contribute simultaneously. their sum is the smooth nebular continuum.
 - [[Recombination rate]]
 - [[Two-photon emission]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

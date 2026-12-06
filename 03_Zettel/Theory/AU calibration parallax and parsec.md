@@ -70,26 +70,17 @@ range of geometric parallax:
 
 ## worked example
 
-radar to Venus at inferior conjunction. the echo returns after 276 s, so the distance is $c\,t/2 = 4.14 \times 10^{10}$ m $= 0.277$ AU. with Kepler's third law giving the orbit of Venus as 0.723 AU, the Earth-Sun distance is fixed absolutely.
+radar to Venus at inferior conjunction (Cassata slide 6): with $d \approx 41.4 \times 10^6$ km (round-trip echo time 276 s), $P_V \approx 0.615$ yr, and $P_E \approx 1$ yr, Kepler's third law gives $(P_V/P_E)^{2/3} \approx 0.723$, so $1 - (P_V/P_E)^{2/3} \approx 0.277$ and $a_E = d / 0.277 \approx 149.6 \times 10^6$ km. Cassata notes explicitly on slide 4 that the Venus transit method is a parallax method and does not require knowing the Earth-Sun distance beforehand.
 
 then $1\ \text{pc} = 1\ \text{AU}/\tan 1'' = 206\,265$ AU $= 3.086 \times 10^{16}$ m.
+
+Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 1-7)
 
 ## where it goes wrong
 
 - since 2012 the AU is a defined constant, 149 597 870 700 m. it is no longer measured.
 - radar works for the solar system only. the echo power falls as $1/d^4$.
 - the parsec is defined for a baseline of 1 AU, not 2 AU.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Parsec|500](https://commons.wikimedia.org/wiki/Special:FilePath/Stellarparallax_parsec1.svg?width=600)
-*Lead figure of the Wikipedia article Parsec* ([Commons file page](https://commons.wikimedia.org/wiki/File:Stellarparallax_parsec1.svg), Srain at English Wikipedia, Public domain, as used on the Wikipedia article [Parsec](https://en.wikipedia.org/wiki/Parsec))
-
-- **Parsec**. "The parsec (symbol: pc) is a unit of length used to measure the large distances to astronomical objects outside the Solar System, approximately equal to 3.26 light-years, 206,265 astronomical units (au), or 30.9 trillion kilometres (19.2 trillion miles)." ([Wikipedia](https://en.wikipedia.org/wiki/Parsec))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -131,9 +122,17 @@ then $1\ \text{pc} = 1\ \text{AU}/\tan 1'' = 206\,265$ AU $= 3.086 \times 10^{16
 *Obs1 exam question: Full model answer on AU calibration, parallax, and parsec definition.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Parsec|500](https://commons.wikimedia.org/wiki/Special:FilePath/Stellarparallax_parsec1.svg?width=600)
+*Lead figure of the Wikipedia article Parsec* ([Commons file page](https://commons.wikimedia.org/wiki/File:Stellarparallax_parsec1.svg), Srain at English Wikipedia, Public domain, as used on the Wikipedia article [Parsec](https://en.wikipedia.org/wiki/Parsec))
+
+- **Parsec**. "The parsec (symbol: pc) is a unit of length used to measure the large distances to astronomical objects outside the Solar System, approximately equal to 3.26 light-years, 206,265 astronomical units (au), or 30.9 trillion kilometres (19.2 trillion miles)." ([Wikipedia](https://en.wikipedia.org/wiki/Parsec))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Astrophysics_MOC]]
-
 

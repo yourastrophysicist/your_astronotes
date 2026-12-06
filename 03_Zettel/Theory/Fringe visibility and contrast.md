@@ -8,8 +8,7 @@ the central observable of every interferometer. visibility quantifies *how stron
 
 ## the definition
 
-![Fringe visibility contrast curve $V = (I_{\max}-I_{\min})/(I_{\max}+I_{\min})$ as a function of spatial coherence and baseline length.](../../assets/images/Fringe_visibility_and_contrast.png)
-
+![Fringe_visibility_and_contrast.png](../../assets/images/Fringe_visibility_and_contrast.png)
 
 for a fringe pattern with maximum intensity $I_{\max}$ and minimum $I_{\min}$:
 
@@ -31,13 +30,13 @@ $$\mathcal V = \lvert \mathcal V\rvert \, e^{i\phi_V}$$
 - $\lvert \mathcal V\rvert$: the contrast (the magnitude in the formula above)
 - $\phi_V$: the *phase*, which encodes where the fringe pattern is positioned
 
-an interferometer measures both, in principle. in practice, atmospheric turbulence corrupts the phase, leaving only $\lvert \mathcal V\rvert$ measurable directly. the phase must be recovered with [[Phase closure\|phase closure]] or similar techniques.
+an interferometer measures both, in principle. in practice, atmospheric turbulence corrupts the phase, leaving only $\lvert \mathcal V\rvert$ measurable directly. the phase must be recovered with [[Phase closure|phase closure]] or similar techniques.
 
 ## the link to coherence
 
 visibility = the magnitude of the **mutual coherence function** between the two telescopes' wavefronts:
 
-$$\mathcal V = \frac{\langle E_1^* E_2 \rangle}{\sqrt{\langle \vertE_1\vert ^2 \rangle \langle   \vertE_2\vert ^2 \rangle}} = \gamma_{12}$$
+$$\mathcal V = \frac{\langle E_1^* E_2 \rangle}{\sqrt{\langle \lvert E_1\rvert^2 \rangle \langle \lvert E_2\rvert^2 \rangle}} = \gamma_{12}$$
 
 where $E_1, E_2$ are the electric fields at the two telescopes. this is the **complex degree of coherence**.
 

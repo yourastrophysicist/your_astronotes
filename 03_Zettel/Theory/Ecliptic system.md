@@ -34,6 +34,10 @@ any point on the celestial sphere is uniquely specified in this system by two sp
 
 for the Sun, $\beta_\odot \equiv 0$ at all times by definition of the ecliptic, while its longitude advances at approximately $\approx 360^\circ / 365.25 \approx 0.9856^\circ / \text{day} \approx 1^\circ/\text{day}$.
 
+**geocentric vs heliocentric ecliptic coordinates**: ecliptic coordinates can be centered either on Earth (geocentric, $(\lambda, \beta)$) or on the Sun (heliocentric, $(\lambda', \beta')$). because the two origins are separated by $\approx 1$ AU, the difference is significant for Solar System bodies and negligible for distant stars and galaxies. any equatorial-ecliptic transformation must use coordinates referred to the same origin.
+
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 6; 1.1 slide 58; 1.2 slides 2-4, 22.
+
 ![sphereastro2-04.png](../../assets/images/sphereastro2-04.png)
 
 ---
@@ -78,17 +82,6 @@ in early May, $\lambda_\odot = 45^\circ$: $\sin\delta_\odot = 0.3978 \times 0.70
 - the zodiac signs and the constellations no longer coincide. precession has shifted them by about $30^\circ$ in two thousand years.
 - the obliquity is not constant. it decreases by about $47''$ per century.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Ecliptic coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Ecliptic_grid_globe.png?width=600)
-*Diagram of ecliptic coordinates, depicting the ecliptic, equator, ecliptic poles, longitude and latitude, and the vernal equinox direction* ([Commons file page](https://commons.wikimedia.org/wiki/File:Ecliptic_grid_globe.png), Tfr000 (talk) 21:07, 19 June 2012 (UTC), CC BY-SA 3.0, as used on the Wikipedia article [Ecliptic coordinate system](https://en.wikipedia.org/wiki/Ecliptic_coordinate_system))
-
-- **Ecliptic coordinate system**. "In astronomy, the ecliptic coordinate system is a celestial coordinate system commonly used for representing the apparent positions, orbits, and pole orientations of Solar System objects. Because most planets (except Mercury) and many small Solar System bodies have orbits with only slight inclinations to the ecliptic, using it as the fundamental plane is convenient." ([Wikipedia](https://en.wikipedia.org/wiki/Ecliptic_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -109,7 +102,16 @@ in early May, $\lambda_\odot = 45^\circ$: $\sin\delta_\odot = 0.3978 \times 0.70
 *Transformation between equatorial and ecliptic systems via obliquity epsilon = 23.44 deg.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Ecliptic coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Ecliptic_grid_globe.png?width=600)
+*Diagram of ecliptic coordinates, depicting the ecliptic, equator, ecliptic poles, longitude and latitude, and the vernal equinox direction* ([Commons file page](https://commons.wikimedia.org/wiki/File:Ecliptic_grid_globe.png), Tfr000 (talk) 21:07, 19 June 2012 (UTC), CC BY-SA 3.0, as used on the Wikipedia article [Ecliptic coordinate system](https://en.wikipedia.org/wiki/Ecliptic_coordinate_system))
+
+- **Ecliptic coordinate system**. "In astronomy, the ecliptic coordinate system is a celestial coordinate system commonly used for representing the apparent positions, orbits, and pole orientations of Solar System objects. Because most planets (except Mercury) and many small Solar System bodies have orbits with only slight inclinations to the ecliptic, using it as the fundamental plane is convenient." ([Wikipedia](https://en.wikipedia.org/wiki/Ecliptic_coordinate_system))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aberration of light]]
@@ -118,5 +120,4 @@ in early May, $\lambda_\odot = 45^\circ$: $\sin\delta_\odot = 0.3978 \times 0.70
 - [[Sky brightness]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

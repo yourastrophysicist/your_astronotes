@@ -4,6 +4,8 @@ title: "Interstellar absorption"
 ---
 space between the stars is not empty. it is filled with gas and **interstellar dust grains**. dust particles absorb and scatter stellar photons, causing starlight to appear dimmer (**interstellar extinction**) and redder (**interstellar reddening**). if extinction is not properly accounted for, distances calculated from standard candles will be vastly overestimated.
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 79-97), 100-105 (Trumpler 1930, radiative transfer with extinction coefficient $\alpha_\nu$, Whitford/Fitzpatrick curves, galaxy attenuation geometry, JWST high-$z$ 2175 Å bump and $2 < z < 7$ attenuation curve on slides 100-101, reddened B8-9 spectra and reddening line).
+
 ![radiative-57.png](../../assets/images/radiative-57.png)
 
 ---
@@ -113,22 +115,24 @@ a star with $E(B-V) = 0.5$. the extinction is $A_V = 3.1 \times 0.5 = 1.55$ mag,
 
 toward the Galactic Centre, $A_V \approx 30$ mag, a factor $10^{-12}$. in the K band $A_K \approx 0.11\,A_V \approx 3.3$ mag, only a factor 20. this is why the centre of the Galaxy is studied in the infrared.
 
+## high-redshift JWST dust attenuation (Cassata 2026 slides 100-101)
+
+new JWST spectroscopy extends dust attenuation measurements into the reionization epoch:
+- **2175 Å bump at $z \sim 9.3$** (Rodighiero+26c, slide 100): Drude profile fit gives $A_{\lambda,\max} = 0.21 \pm 0.02\text{ mag}$, $\lambda_{\max} = 2132 \pm 17\text{ \AA}$, $\mathrm{FWHM} = 413 \pm 54\text{ \AA}$ ($17.6\sigma$ detection).
+- **average attenuation curve at $2 < z < 7$** (Rodighiero+26b, slide 101): dividing stacked galaxy SEDs across bins of Balmer optical depth yields the selective and average attenuation curve ($f = 3.762^{+0.427}_{-0.212}$).
+
+![obs26_rad-100.png](../../assets/images/obs26_rad-100.png)
+*JWST detection of the 2175 A UV dust bump at z ~ 9.3 (Rodighiero+26c; Cassata, Observational Astrophysics 2026, Deck 3 slide 100).*
+
+![obs26_rad-101.png](../../assets/images/obs26_rad-101.png)
+*Average attenuation curve at 2 < z < 7 from stacked SEDs in Balmer-decrement bins (Rodighiero+26b; Cassata, Observational Astrophysics 2026, Deck 3 slide 101).*
+
 ## where it goes wrong
 
 - reddening is the difference of extinction between two bands. extinction is the loss in one band.
+- reddening makes the continuum redder as $E(B-V)$ increases, but **spectral lines do not shift in wavelength** (it is not a redshift; Cassata 2026 slides 103-104).
 - $R_V = 3.1$ is an average. it goes from 2.5 in diffuse gas to above 5 in dense clouds.
 - extinction is for a point source behind a screen. for a galaxy, where stars and dust are mixed, the right word is attenuation and the curve is different.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Extinction (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_dark_nebula_LDN_483.jpg?width=600)
-*Lead figure of the Wikipedia article Extinction (astronomy)* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, as used on the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-- **Extinction (astronomy)**. "In astronomy, extinction is the absorption and scattering of electromagnetic radiation by dust and gas between an emitting astronomical object and the observer. Interstellar extinction was first documented as such in 1930 by Robert Julius Trumpler." ([Wikipedia](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -180,7 +184,16 @@ toward the Galactic Centre, $A_V \approx 30$ mag, a factor $10^{-12}$. in the K 
 *Summary of dust extinction corrections in observational astronomy.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Extinction (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_dark_nebula_LDN_483.jpg?width=600)
+*Lead figure of the Wikipedia article Extinction (astronomy)* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, as used on the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
+
+- **Extinction (astronomy)**. "In astronomy, extinction is the absorption and scattering of electromagnetic radiation by dust and gas between an emitting astronomical object and the observer. Interstellar extinction was first documented as such in 1930 by Robert Julius Trumpler." ([Wikipedia](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric extinction]]
@@ -197,5 +210,4 @@ toward the Galactic Centre, $A_V \approx 30$ mag, a factor $10^{-12}$. in the K 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Stellar_Astrophysics_MOC]]
-
 

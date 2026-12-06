@@ -2,7 +2,7 @@
 layout: "default"
 title: "Stellar populations I II III"
 ---
-in 1944, during wartime blackouts in California, **Walter Baade** used the 100-inch Mount Wilson telescope to resolve individual stars in the central regions of the Andromeda Galaxy (M31) and its companion dwarf ellipticals. he made the deep discovery that stars in galaxies divide into two distinct kinematic and chemical families: **Population I** and **Population II**.
+in 1944, during wartime blackouts in California, **Walter Baade** used the 100-inch Mount Wilson telescope to resolve individual stars in the central regions of the Andromeda Galaxy (M31) and its companion dwarf ellipticals. he made the profound discovery that stars in galaxies divide into two distinct kinematic and chemical families: **Population I** and **Population II**.
 
 ![milkyway-08.png](../../assets/images/milkyway-08.png)
 
@@ -18,9 +18,9 @@ in 1944, during wartime blackouts in California, **Walter Baade** used the 100-i
 |---|---|---|
 | **age** | young to intermediate ($0 - 9$ Gyr) | ancient ($10 - 13.5$ Gyr) |
 | **spatial distribution** | confined strictly to the **thin disk** ($h_z \approx 300$ pc) and spiral arms | distributed throughout the **spheroidal halo**, globular clusters, and bulge |
-| **kinematics** | ordered circular orbits in the disk plane, low vertical velocity dispersion ($\sigma_z \sim 15-20$ km/s) | chaotic, highly inclined, eccentric orbits plunging through the disk, high velocity dispersion ($\sigma_v \sim 150$ km/s) |
+| **kinematics** | ordered circular orbits in the disk plane; low vertical velocity dispersion ($\sigma_z \sim 15-20$ km/s) | chaotic, highly inclined, eccentric orbits plunging through the disk; high velocity dispersion ($\sigma_v \sim 150$ km/s) |
 | **metallicity** $[\text{Fe}/\text{H}]$ | metal-rich: $[\text{Fe}/\text{H}] \approx -0.3 \text{ to } +0.3$ ($Z \sim 0.01-0.03$) | metal-poor: $[\text{Fe}/\text{H}] \approx -1.0 \text{ to } -4.0$ ($Z < 0.002$) |
-| **interstellar gas/dust** | embedded in gas-rich molecular clouds, active star formation | virtually gas-free, no ongoing star formation |
+| **interstellar gas/dust** | embedded in gas-rich molecular clouds; active star formation | virtually gas-free; no ongoing star formation |
 | **brightest stars** | luminous blue supergiants (O and B stars) | luminous cool red giants and asymptotic giant branch (AGB) stars |
 | **representative objects** | the Sun, Pleiades, open clusters, Orion nebula | M13, M92, halo subdwarfs, globular clusters |
 
@@ -54,38 +54,6 @@ $$\boxed{\, \textbf{Pop III} \; (Z = 0) \;\to\; \textbf{Pop II} \; (Z < 0.002) \
 ![milkyway-13.png](../../assets/images/milkyway-13.png)
 
 ---
-
-## worked example
-
-the contrast in numbers:
-
-| | population I | population II |
-|---|---|---|
-| $[\mathrm{Fe}/\mathrm{H}]$ | $-0.5$ to $+0.3$ | $-1$ to $-2.5$ |
-| velocity dispersion | 20 to 30 km/s | 100 to 150 km/s |
-| rotation around the Galaxy | 220 km/s | almost none |
-| age | 0 to 10 Gyr | 11 to 13 Gyr |
-
-a halo star passing near the Sun therefore lags the local rotation by about 200 km/s, which is how high-velocity stars were first recognized.
-
-## where it goes wrong
-
-- the numbering is backward in time. population III formed first and population I last.
-- old does not always mean metal-poor. the bulge is old and metal-rich.
-- the two populations are the ends of a continuum, with the thick disk in between.
-- no population III star has ever been observed.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
-
-- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
-- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -148,7 +116,17 @@ a halo star passing near the Sun therefore lags the local rotation by about 200 
 *Summary of stellar population characteristics.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
+*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
+
+- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
+- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -185,5 +163,4 @@ a halo star passing near the Sun therefore lags the local rotation by about 200 
 - [[Why hot massive stars dominate luminosity]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

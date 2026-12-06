@@ -93,19 +93,11 @@ the radiometer equation says sensitivity improves as $1/\sqrt{\Delta\nu t}$. for
 
 ## scientific figure
 
-![07_Images/Interferometry/radiometer_noise_scaling.png](../../../assets/images/radiometer_noise_scaling.png)
+![radiometer_noise_scaling.png](../../../assets/images/radiometer_noise_scaling.png)
 
 reading cue: the painful but important memory: sensitivity improves only as the square root of bandwidth and time. to improve RMS by 10, I need 100 times more independent samples.
 
 source: local plot generated from $\sigma\propto1/\sqrt{\Delta\nu t}$.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Radiometer**. "A radiometer is an instrument for measuring radiometric quantities such as radiant flux (power), irradiance, or radiance. Definitions typically limit radiometry to optical radiation, but some definitions include other kinds of electromagnetic radiation. Radiometers typically measure infrared radiation, visible radiation (light), ultraviolet radiation, or some combination of these." ([Wikipedia](https://en.wikipedia.org/wiki/Radiometer))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -115,7 +107,13 @@ source: local plot generated from $\sigma\propto1/\sqrt{\Delta\nu t}$.
 - [[Interferometry equation sheet]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Radiometer**. "A radiometer is an instrument for measuring radiometric quantities such as radiant flux (power), irradiance, or radiance. Definitions typically limit radiometry to optical radiation, but some definitions include other kinds of electromagnetic radiation. Radiometers typically measure infrared radiation, visible radiation (light), ultraviolet radiation, or some combination of these." ([Wikipedia](https://en.wikipedia.org/wiki/Radiometer))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[ALMA exposure time calculator and sensitivity]]
@@ -125,5 +123,4 @@ source: local plot generated from $\sigma\propto1/\sqrt{\Delta\nu t}$.
 - [[Radio astronomy basics]]
 - [[Radio interferometer architecture]]
 - [[Astronomical_Interferometry_MOC]]
-
 

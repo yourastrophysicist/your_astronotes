@@ -199,10 +199,10 @@ different fluid components dominate at different epochs because they dilute at d
 
 | epoch | dominant component | scaling | important events |
 | --- | --- | --- | --- |
-| pre-inflation | inflaton | $\rho \approx $ const | inflation: $a \propto e^{Ht}$, end at reheating |
+| pre-inflation | inflaton | $\rho \approx$ const | inflation: $a \propto e^{Ht}$, end at reheating |
 | radiation era | $\rho_r \propto a^{-4}$ | $a \propto t^{1/2}$ | BBN ($t \sim 100$ s, $a \sim 10^{-9}$) |
 | matter era | $\rho_m \propto a^{-3}$ | $a \propto t^{2/3}$ | recombination ($z \sim 1100$, $a \sim 10^{-3}$); structure forms |
-| dark energy era | $\rho_\Lambda = $ const | $a \propto e^{H_\Lambda t}$ | now (started at $z \sim 0.5$); future |
+| dark energy era | $\rho_\Lambda =$ const | $a \propto e^{H_\Lambda t}$ | now (started at $z \sim 0.5$); future |
 
 **matter-radiation equality** at $a_{\rm eq} = \Omega_r/\Omega_m \approx 1/3400$, corresponding to redshift $z_{\rm eq} \approx 3400$. this is the topic of Q20 - matter plus radiation universe.
 
@@ -229,8 +229,6 @@ if i had to compress chapter 7 into a paragraph for the oral:
 - previous: [[Ch 6 - Black Holes]]
 - next: [[Ch 8 - Gravitational Waves]]
 
-
-
 ## Linked References
 
 - [[Continuity equation]]
@@ -242,5 +240,4 @@ if i had to compress chapter 7 into a paragraph for the oral:
 - [[Matter radiation equality]]
 - [[Spatial curvature parameter k]]
 - [[General_Relativity_MOC]]
-
 

@@ -2,40 +2,75 @@
 layout: "default"
 title: "AGN taxonomy unified model and feedback"
 ---
-Active Galactic Nuclei (AGN) are powered by the accretion of matter onto supermassive black holes ($M_{\text{BH}} \sim 10^6 - 10^{10} M_\odot$) at galactic centers, converting gravitational potential energy into radiation with radiative efficiency $\eta \approx 0.06 - 0.42$ ($L_{\text{bol}} = \eta \dot{M} c^2$).
+**Active Galactic Nuclei (AGN)** are compact galactic centres powered by mass accretion onto supermassive black holes ($M_{\rm BH} \sim 10^6 - 10^{10}\,M_\odot$) with radiative efficiency $\eta \approx 0.1$ ($L_{\rm bol} = \eta \dot M c^2$), whose orientation-dependent taxonomy and energetic feedback regulate massive galaxy evolution.
 
-## the eddington limit and black hole growth
+## definition
 
-radiation pressure on free electrons sets the maximum steady-state spherical accretion luminosity:
+Wikipedia ([Active galactic nucleus](https://en.wikipedia.org/wiki/Active_galactic_nucleus)): an active galactic nucleus is a compact region at the center of a galaxy that emits a significant amount of energy across the electromagnetic spectrum, powered by accretion onto a supermassive black hole.
 
-$$L_{\text{Edd}} = \frac{4\pi G M_{\text{BH}} m_p c}{\sigma_T} \approx 1.26 \times 10^{38}\text{ erg s}^{-1} \left( \frac{M_{\text{BH}}}{M_\odot} \right)$$
+the professor (Pablo Perez-Gonzalez, Lecture 2 `lecture2_AGN.pdf`, slides 1-75): AGN emit from radio to gamma rays (synchrotron, accretion disk big blue bump, dusty torus mid-IR re-emission, coronal X-rays) and are classified by optical line widths (Type 1 vs Type 2), radio loudness, and spectroscopic line ratios ([[BPT emission line diagnostic diagram]]).
 
-assuming growth at the Eddington limit ($L = L_{\text{Edd}}$), black hole mass grows exponentially with the Salpeter e-folding timescale:
+## Eddington limit and Salpeter timescale
 
-$$M_{\text{BH}}(t) = M_0 \exp\left( \frac{t}{\tau_{\text{Salpeter}}} \right), \quad \tau_{\text{Salpeter}} = \frac{\eta \sigma_T c}{4\pi G m_p (1 - \eta)} \approx 45\text{ Myr}$$
+balancing radiation pressure on free electrons against gravity gives the **Eddington luminosity**:
+$$L_{\rm Edd} = \frac{4\pi G M_{\rm BH} m_p c}{\sigma_T} \approx 1.26\times 10^{38}\left(\frac{M_{\rm BH}}{M_\odot}\right)\text{ erg s}^{-1}$$
+growing at the Eddington limit yields exponential mass growth $M_{\rm BH}(t) = M_0 \exp(t/\tau_S)$ with the Salpeter e-folding time $\tau_S = \frac{\eta \sigma_T c}{4\pi G m_p(1-\eta)} \approx 45$ Myr for $\eta = 0.1$ (my check).
 
-## the unified model (antonucci 1993, urry & padovani 1995)
+## unified model and AGN feedback
 
-all radio-quiet AGNs share an identical physical engine, with observed observational differences arising primarily from the viewing angle $\theta$ relative to an obscuring, dusty molecular torus:
-- **Type 1 AGN (Seyfert 1, Quasars)**: viewed along pole (face-on, $\theta < \theta_{\text{torus}}$). direct line of sight to the central engine reveals both the high-velocity Broad-Line Region (BLR: FWHM $> 2000\text{ km s}^{-1}$) and the extended Narrow-Line Region (NLR: FWHM $\sim 500\text{ km s}^{-1}$).
-- **Type 2 AGN (Seyfert 2)**: viewed edge-on through the obscuring dusty torus ($\theta > \theta_{\text{torus}}$). the central continuum and BLR are obscured. Only narrow forbidden lines from the extended NLR are visible in direct light (broad lines appear only in polarized scattered light).
+in the **unified model** (Antonucci 1993; Urry & Padovani 1995), viewing angle relative to an obscuring dusty molecular torus separates:
+- **Type 1 AGN (Seyfert 1, QSOs):** viewed face-on; direct sightline to the accretion disk and Broad-Line Region (BLR, FWHM $> 2000$ km/s) plus Narrow-Line Region (NLR, FWHM $\sim 500$ km/s).
+- **Type 2 AGN (Seyfert 2):** viewed edge-on through the torus; continuum and BLR are obscured, leaving narrow forbidden lines (broad lines visible only in polarised scattered light or near-IR).
 
-## smbh-host coevolution and feedback
+because $E_{\rm BH} = \eta M_{\rm BH} c^2$ exceeds the host bulge binding energy $M_{\rm bulge}\sigma^2$ by $> 10\times$, **AGN feedback** enforces the tight $M_{\rm BH} \approx 10^{-3} M_{\rm bulge}$ (Magorrian) and $M_{\rm BH} \propto \sigma^{4-5}$ relations in two modes:
+1. **quasar (radiative) mode:** high-Eddington winds expel cold gas during mergers at $z \sim 2$, quenching star formation.
+2. **radio (kinetic/maintenance) mode:** low-Eddington relativistic jets inflate X-ray cavities in hot cluster halos, preventing cooling flows and keeping massive ellipticals passive.
 
-supermassive black holes scale tightly with their host galaxy spheroids:
-- **Magorrian relation**: $M_{\text{BH}} \approx 0.001 - 0.002 M_{\text{bulge}}$.
-- **$M_{\text{BH}} - \sigma$ relation**: $M_{\text{BH}} \propto \sigma^{4 - 5}$.
+![obscos_lec2_p05.png](../../assets/images/obscos_lec2_p05.png)
+*Observational characteristics and typical optical/UV spectra of AGN across subclasses (Perez-Gonzalez slides, Lecture 2, slide 5).*
 
-because the energy released by black hole growth ($E_{\text{BH}} = \eta M_{\text{BH}} c^2$) exceeds the binding energy of the galactic bulge ($E_{\text{bind}} \sim M_{\text{bulge}} \sigma^2$) by over an order of magnitude, **AGN feedback** regulates galaxy evolution:
+![obscos_lec2_p18.png](../../assets/images/obscos_lec2_p18.png)
+*Multi-wavelength emission of AGN from radio and mid-IR to X-rays and gamma rays (Perez-Gonzalez slides, Lecture 2, slide 18).*
 
-1. **Quasar mode (radiative / wind mode)**:
-   at high accretion rates near the peak of cosmic star formation ($z \sim 2$), radiation pressure drives multi-phase galactic winds with mass outflow rates $\dot{M}_{\text{out}} \sim 100 - 1000 M_\odot\text{ yr}^{-1}$, expelling cold molecular gas and terminating star formation.
-2. **Radio mode (kinetic / jet mode)**:
-   at low accretion rates in massive halos, relativistic radio jets inject mechanical energy into the intra-cluster medium (ICM), creating X-ray cavities and preventing cooling flows, keeping massive ellipticals "red and dead".
+![obscos_lec2_p32.png](../../assets/images/obscos_lec2_p32.png)
+*AGN taxonomic classification across optical, radio, and X-ray criteria (Perez-Gonzalez slides, Lecture 2, slide 32).*
+
+![obscos_lec2_p50.png](../../assets/images/obscos_lec2_p50.png)
+*Physical structure of an AGN: central black hole, accretion disk, obscuring torus, and magnetic fields launching jets (Perez-Gonzalez slides, Lecture 2, slide 50).*
+
+## what the professor stresses
+
+- multi-wavelength identification of AGN (X-ray hardness, mid-IR torus colours, radio excess, optical BPT) because dust obscuration hides Type 2 AGN in the optical (Lecture 2, slides 5, 18, 32).
+- why AGN feedback is needed at the bright end of the galaxy stellar mass function ($M_h > 10^{12}\,M_\odot$) to produce the Schechter exponential cutoff.
+
+## likely oral questions
+
+- *how do we prove Seyfert 2 galaxies contain a hidden Broad-Line Region?* spectropolarimetry (Antonucci & Miller 1985) detects broad permitted lines scattered into our line of sight by polar electrons above the torus, and hard X-rays / mid-IR penetrate the obscuring dust.
+- *what is the difference between quasar-mode and radio-mode feedback?* quasar mode is radiative wind-driven blowout at high Eddington ratio ($L/L_{\rm Edd} \gtrsim 0.1$) that rapidly quenches starbursts; radio mode is mechanical jet heating at low Eddington ratio ($L/L_{\rm Edd} \ll 0.01$) that prevents hot halo gas from cooling.
 
 ## where it goes wrong
 
-- the unified model explains orientation effects, but it does not explain differences in accretion rate.
+- assuming the unified model explains everything by orientation alone: radio-loud vs radio-quiet and radiative vs kinetic modes depend on accretion rate and black-hole spin, not only viewing angle.
+
+## sources
+
+- Pablo Perez-Gonzalez slides, Lecture 2 (`lecture2_AGN.pdf`), slides 1-75
+- Wikipedia, [Active galactic nucleus](https://en.wikipedia.org/wiki/Active_galactic_nucleus)
+- Antonucci 1993, ARA&A 31, 473; Urry & Padovani 1995, PASP 107, 803, [arXiv:astro-ph/9506063](https://arxiv.org/abs/astro-ph/9506063)
+- Fabian 2012, ARA&A 50, 455, [arXiv:1204.4114](https://arxiv.org/abs/1204.4114)
+
+## changes 2026-11-29
+
+- fixed four mis-captioned Lecture 2 slides (`obscos_lec2_p05/18/32/50`) to match their real slide content, added Wikipedia definition, verified Urry & Padovani 1995 and Fabian 2012 arXiv IDs, what the professor stresses, and oral questions.
+
+## see also
+
+- [[Observational_Cosmology_MOC]]
+- [[Pablo_04_Nuclear_activity_in_galaxies]]
+- [[BPT emission line diagnostic diagram]]
+- [[AGN and supermassive black holes]]
+- [[Stellar-to-halo mass ratio]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -45,40 +80,8 @@ because the energy released by black hole growth ($E_{\text{BH}} = \eta M_{\text
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Observational_Cosmology_MOC]]
-- [[Pablo_04_Nuclear_activity_in_galaxies]]
-- [[BPT emission line diagnostic diagram]]
-- [[AGN and supermassive black holes]]
-- [[Stellar mass function]]
-
----
-
-### Observational Cosmology Data Panels & Visual Evidence
-
-![obscos_lec2_p05.png](../../assets/images/obscos_lec2_p05.png)
-*Unified model of AGN: supermassive black hole, accretion disk, broad-line region (BLR), dusty torus, narrow-line region (NLR), and relativistic jets.*
-
-
-![obscos_lec2_p18.png](../../assets/images/obscos_lec2_p18.png)
-*Quasar luminosity function evolution: cosmic downsizing and peak AGN activity at $z \sim 2$.*
-
-
-![obscos_lec2_p32.png](../../assets/images/obscos_lec2_p32.png)
-*Radiative vs kinetic AGN feedback modes in galaxy cluster heating and star formation quenching.*
-
-
-![obscos_lec2_p50.png](../../assets/images/obscos_lec2_p50.png)
-*Soltan argument: integrated quasar light energy density accounting for the local supermassive black hole mass density $\rho_\bullet$.*
-
-
-
 ## Linked References
 
 - [[BPT emission line diagnostic diagram]]
 - [[Cosmic dawn and high-redshift galaxies with JWST]]
 - [[Observational_Cosmology_MOC]]
-
-

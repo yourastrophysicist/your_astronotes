@@ -43,6 +43,14 @@ modern Gaia parallaxes plus spectroscopic gravities now test the M-R relation to
 - it determines the surface gravity, $\log g \sim 8$, which broadens spectral lines hugely and underpins [[Spectroscopic determination of log g]] for WDs.
 - it links measured cooling-sequence luminosity to the WD mass, which is what makes the WD cooling sequence a clean chronometer (see [[Age dating from the WD luminosity function]]).
 
+## see also
+- [[Chandrasekhar mass limit]]
+- [[White dwarf overview]]
+- [[White dwarf types He CO ONeMg]]
+- [[White dwarf cooling theory]]
+- [[Stellar_Astrophysics_MOC]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -54,16 +62,6 @@ modern Gaia parallaxes plus spectroscopic gravities now test the M-R relation to
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-- [[Chandrasekhar mass limit]]
-- [[White dwarf overview]]
-- [[White dwarf types He CO ONeMg]]
-- [[White dwarf cooling theory]]
-- [[Stellar_Astrophysics_MOC]]
-
-
-
 ## Linked References
 
 - [[Chandrasekhar mass limit]]
@@ -74,5 +72,4 @@ modern Gaia parallaxes plus spectroscopic gravities now test the M-R relation to
 - [[White dwarf overview]]
 - [[White dwarf types He CO ONeMg]]
 - [[Stellar_Astrophysics_MOC]]
-
 

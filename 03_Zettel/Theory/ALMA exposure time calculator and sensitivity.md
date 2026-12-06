@@ -75,7 +75,7 @@ the ALMA ETC is the interferometric radiometer equation with real-world correcti
 
 ## scientific figure
 
-![07_Images/Interferometry/radiometer_noise_scaling.png](../../assets/images/radiometer_noise_scaling.png)
+![radiometer_noise_scaling.png](../../assets/images/radiometer_noise_scaling.png)
 
 reading cue: the exposure-time calculator is a practical wrapper around this scaling, with real-world corrections for antennas, weather, bandwidth, efficiency, and weighting.
 

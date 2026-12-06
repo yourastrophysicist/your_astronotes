@@ -43,7 +43,7 @@ where -
    This represents a pure power-law slope with index $-\alpha$.
 2. **Bright-End Limit ($L \gg L^*$)** -
    When $L \gg L^*$, the term $(L/L^*)^\beta$ dominates completely -
-   $$\Phi(L) \approx \frac{\Phi^*}{\left( \frac{L}{L^*)^\beta} \right) \frac{1}{L^*} = \frac{\Phi^*}{L^*} \left( \frac{L}{L^*} \right)^{-\beta}$$
+   $$\Phi(L) \approx \frac{\Phi^*}{\left( \frac{L}{L^*} \right)^\beta} \frac{1}{L^*} = \frac{\Phi^*}{L^*} \left( \frac{L}{L^*} \right)^{-\beta}$$
    Taking the logarithm -
    $$\frac{d\ln \Phi}{d\ln L} \approx -\beta$$
    This demonstrates that the bright end follows a power law with index $-\beta$, decaying substantially more slowly than the exponential cutoff $\exp(-L/L^*)$ of the Schechter function.
@@ -112,32 +112,9 @@ Because a log-normal function decays far more gradually than an exponential ($\e
 ## 6. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - Comparison of Schechter, Double Power-Law, and Saunders LFs
-```text
-  log10 Phi(M) [Mpc^-3 mag^-1]
-    -1 +----------------------------------------------------------------+
-       |                                                                |
-    -2 |           Faint End                                            |
-       |           (Power Law)                                          |
-    -3 |            \                                                   |
-       |             \                                                  |
-    -4 |              \                  M* (Turnover)                  |
-       |               \                   |                            |
-    -5 |                \                  v                            |
-       |                 \...............                               |
-    -6 |                                 ...---===                      |
-       |                                    \   .  ==                   |
-    -7 |                                     \   .   ==                 |
-       |                                      \   .    ==  Double Power-Law (DPL)
-    -8 |                                       \   ...     Saunders Log-Normal
-       |                                        \          Schechter Exponential
-    -9 +-----------------------------------------+----------------------+
-      -16         -18         -20         -22    -24         -26       -28
-                          Absolute Magnitude M [mag] (Brighter -->)
-  Key Features -
-  - Schechter (Solid backslash) drops exponentially to zero at M < -23.
-  - Double Power-Law (Double equals ==) remains linear in log space with slope -0.4(beta + 1).
-  - Saunders Log-Normal (Dots ...) provides an intermediate curved bright tail.
-```
+![schechter_dpl_saunders.png](../../assets/images/schechter_dpl_saunders.png)
+
+*Three luminosity-function forms with the same faint end (M* = −21, α = −1.2), computed here. Schechter falls exponentially beyond M*. The double power law (bright slope β = −3.5) stays straight in log space with slope −0.4(β + 1). The Saunders et al. (1990) log-normal form (σ = 0.6) has an intermediate curved bright tail.*
 
 ---
 
@@ -190,11 +167,10 @@ When asked by Prof. Pizzella - *"Why does the Schechter function fail at the bri
 - [[UV luminosity function]] - Evolution of high-redshift star-forming galaxy populations across cosmic lookback time.
 - [[Luminosity function definition]] - Theoretical definitions, selection effects, and the $V_{\mathrm{max}}$ estimator.
 
-
-
 ## worked example
 
 a double power law $\phi(L) = \phi^*/[(L/L^*)^{-\alpha} + (L/L^*)^{-\beta}]$ falls more slowly than a Schechter function at the bright end. it fits quasars and the infrared luminosity function better.
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -204,11 +180,9 @@ a double power law $\phi(L) = \phi^*/[(L/L^*)^{-\alpha} + (L/L^*)^{-\beta}]$ fal
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[LF by morphology and SED]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

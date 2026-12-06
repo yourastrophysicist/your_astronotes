@@ -15,7 +15,7 @@ $$f_k = \frac{k}{N \Delta t}$$
 with **bin spacing** $\Delta f = 1/(N\Delta t) = 1/T$, where $T = N\Delta t$ is the total signal duration.
 
 the frequency layout (the "FFT order"):
-- $X_0$: zero frequency (DC component) = $\sum x_n$ = $N \times $ mean
+- $X_0$: zero frequency (DC component) = $\sum x_n$ = $N \times$ mean
 - $X_1, X_2, \ldots, X_{N/2-1}$: positive frequencies, $f = \Delta f, 2\Delta f, \ldots$
 - $X_{N/2}$: Nyquist frequency $f_{\rm Nyq} = 1/(2\Delta t)$
 - $X_{N/2+1}, \ldots, X_{N-1}$: **negative** frequencies, in increasing order toward zero
@@ -59,11 +59,11 @@ $$A = 2 \lvert X_m\rvert / N$$
 
 ## the Nyquist frequency and aliasing
 
-$f_{\rm Nyq} = 1/(2\Delta t)$. frequencies *above* Nyquist cannot be represented on the grid. they "fold back" into visible frequencies:
+$f_{\rm Nyq} = 1/(2\Delta t)$. frequencies *above* Nyquist cannot be represented on the grid; they "fold back" into visible frequencies:
 
 $$f_{\rm visible} = f_{\rm true} - 2 f_{\rm Nyq} \cdot \text{round}(f_{\rm true}/(2 f_{\rm Nyq}))$$
 
-example: a 110 Hz signal sampled at 200 Hz ($f_{\rm Nyq} = 100$ Hz) appears as a $-90$ Hz signal. it folds down. for a real signal, $-90$ Hz looks like $90$ Hz in the magnitude spectrum. the original 110 Hz is *not recoverable*.
+example: a 110 Hz signal sampled at 200 Hz ($f_{\rm Nyq} = 100$ Hz) appears as a $-90$ Hz signal — it folds down. for a real signal, $-90$ Hz looks like $90$ Hz in the magnitude spectrum. the original 110 Hz is *not recoverable*.
 
 prevention: **anti-aliasing filter** before sampling that removes content above $f_{\rm Nyq}$.
 
@@ -96,7 +96,7 @@ power is what is conserved by Parseval and what the eye usually wants in a log-l
 ## astrophysics use cases
 
 - **pulsar timing**: search for periodicities in photon arrival times via FFT, peak amplitude at the rotation frequency
-- **gravitational-wave detection**: matched filtering done entirely in the frequency domain. signal-to-noise = $\langle h \vert s \rangle$ via FFT
+- **gravitational-wave detection**: matched filtering done entirely in the frequency domain; signal-to-noise = $\langle h \vert s \rangle$ via FFT
 - **stellar oscillations / asteroseismology**: oscillation modes appear as discrete peaks in the time-series FFT
 - **CMB temperature analysis**: spherical-harmonic transform = sphere's Fourier transform, peaks at acoustic scales
 - **active-galactic-nuclei variability**: power spectrum of X-ray light curves probes accretion physics
@@ -128,17 +128,6 @@ plt.semilogy(freqs, amplitude)
 plt.xlabel('frequency [Hz]'); plt.ylabel('amplitude')
 ```
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Fast Fourier transform|500](https://commons.wikimedia.org/wiki/Special:FilePath/DIT-FFT-butterfly.svg?width=600)
-*Decimation in time of a length-N DFT into two length-N/2 DFTs followed by a combining stage* ([Commons file page](https://commons.wikimedia.org/wiki/File:DIT-FFT-butterfly.svg), Yangwenbo99, CC BY-SA 4.0, as used on the Wikipedia article [Fast Fourier transform](https://en.wikipedia.org/wiki/Fast_Fourier_transform))
-
-- **Fast Fourier transform**. "A fast Fourier transform (FFT) is an algorithm that computes the discrete Fourier transform (DFT), or its inverse (IDFT), of a sequence. A Fourier transform converts a signal from its original domain (often time or space) to a representation in the frequency domain and vice versa. The DFT is obtained by decomposing a sequence of values into components of different frequencies." ([Wikipedia](https://en.wikipedia.org/wiki/Fast_Fourier_transform))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Discrete Fourier transform]]
@@ -149,7 +138,16 @@ plt.xlabel('frequency [Hz]'); plt.ylabel('amplitude')
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Fast Fourier transform|500](https://commons.wikimedia.org/wiki/Special:FilePath/DIT-FFT-butterfly.svg?width=600)
+*Decimation in time of a length-N DFT into two length-N/2 DFTs followed by a combining stage* ([Commons file page](https://commons.wikimedia.org/wiki/File:DIT-FFT-butterfly.svg), Yangwenbo99, CC BY-SA 4.0, as used on the Wikipedia article [Fast Fourier transform](https://en.wikipedia.org/wiki/Fast_Fourier_transform))
+
+- **Fast Fourier transform**. "A fast Fourier transform (FFT) is an algorithm that computes the discrete Fourier transform (DFT), or its inverse (IDFT), of a sequence. A Fourier transform converts a signal from its original domain (often time or space) to a representation in the frequency domain and vice versa. The DFT is obtained by decomposing a sequence of values into components of different frequencies." ([Wikipedia](https://en.wikipedia.org/wiki/Fast_Fourier_transform))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Discrete Fourier transform]]
@@ -158,5 +156,4 @@ plt.xlabel('frequency [Hz]'); plt.ylabel('amplitude')
 - [[Fourier series math summary]]
 - [[Power spectrum estimation]]
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

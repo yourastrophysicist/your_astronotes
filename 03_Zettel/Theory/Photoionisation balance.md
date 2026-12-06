@@ -51,14 +51,29 @@ this is the **ionisation stratification** ([[Ionisation stratification]]).
 
 ## photoionisation codes
 
-modern photoionisation codes (Cloudy, MAPPINGS V, MOCASSIN) solve the full ionisation balance for $\sim 30$ elements, $\sim 10$ ionisation stages each, plus thermal balance, line emission, dust, all self-consistently. the standard for nebular modelling.
+modern photoionisation codes (Cloudy, MAPPINGS V, MOCASSIN) solve the full ionisation balance for $\sim 30$ elements, $\sim 10$ ionisation stages each, plus thermal balance, line emission, dust, all self-consistently. the gold standard for nebular modelling.
 
 <!-- spec-figures -->
 ## Figures
 
 ![spec_notes_fig8-01_the_ionization_degree_as_a_function.png](../../assets/images/spec_notes_fig8-01_the_ionization_degree_as_a_function.png)
-*Figure 8.1 of Ciroi's notes: ionisation degree against distance for an O5 V and a B0 V star, CLOUDY models.* (Ciroi's notes, p. 104)
+*Figure 8.1 of Ciroi's notes: ionisation degree against distance for an O5 V and a B0 V star, CLOUDY models.* (notes p. 104)
 <!-- /spec-figures -->
+
+## see also
+
+- [[Photoionization rate]]
+- [[Recombination rate]]
+- [[Collisional ionisation rate]]
+- [[Ionisation parameter U]]
+- Strömgren sphere
+- [[Ionisation stratification]]
+- [[Saha ionisation equation]] — LTE analogue
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slides 20 to 37
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -70,19 +85,6 @@ modern photoionisation codes (Cloudy, MAPPINGS V, MOCASSIN) solve the full ionis
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Photoionization rate]]
-- [[Recombination rate]]
-- [[Collisional ionisation rate]]
-- [[Ionisation parameter U]]
-- Strömgren sphere
-- [[Ionisation stratification]]
-- [[Saha ionisation equation]] - LTE analogue
-
-
-
 ## Linked References
 
 - [[BPT diagram]]
@@ -105,5 +107,4 @@ modern photoionisation codes (Cloudy, MAPPINGS V, MOCASSIN) solve the full ionis
 - [[Stromgren sphere]]
 - [[Supernova remnant spectroscopy]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

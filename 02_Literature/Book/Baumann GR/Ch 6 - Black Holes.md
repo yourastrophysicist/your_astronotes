@@ -128,7 +128,7 @@ equivalently, with $T = (V + U)/2$, $X = (V - U)/2$:
 
 $$ds^2 = \frac{32 G^3 M^3}{r}e^{-r/(2GM)}(-dT^2 + dX^2) + r^2 d\Omega^2$$
 
-the metric is **manifestly regular** at the horizon. radial null rays are $T = \pm X + $ const, exactly $45°$ throughout. the horizon $r = 2GM$ corresponds to $T = \pm X$, a **null surface**.
+the metric is **manifestly regular** at the horizon. radial null rays are $T = \pm X +$ const, exactly $45°$ throughout. the horizon $r = 2GM$ corresponds to $T = \pm X$, a **null surface**.
 
 the original Schwarzschild coordinates only cover the region $X > \lvert T\rvert$ (Region I). but the Kruskal coordinates extend everywhere, revealing **four regions**:
 
@@ -261,8 +261,6 @@ if i had to compress chapter 6 into a paragraph for the oral:
 - previous: [[Ch 5 - The Einstein Equation]]
 - next: [[Ch 7 - Cosmology]]
 
-
-
 ## Linked References
 
 - [[Birkhoff theorem]]
@@ -279,5 +277,4 @@ if i had to compress chapter 6 into a paragraph for the oral:
 - [[Schwarzschild horizon]]
 - [[Schwarzschild metric]]
 - [[General_Relativity_MOC]]
-
 

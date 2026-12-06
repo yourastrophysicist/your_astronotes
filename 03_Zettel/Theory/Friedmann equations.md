@@ -64,14 +64,6 @@ $$H(z)^2 = H_0^2\!\left[\Omega_r(1+z)^4 + \Omega_m(1+z)^3 + \Omega_\Lambda + \Om
 
 each species's contribution scales with $z$ according to its equation of state. used for distance + age calculations in cosmology.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[FLRW metric]]
@@ -98,7 +90,13 @@ each species's contribution scales with $z$ according to its equation of state. 
 *Question 18 Oral Exam Model Solution: Friedmann equation $H^2 = \frac{8\pi G}{3}\rho - \frac{k}{a^2}$ and continuity equation $\dot{\rho} + 3H(\rho + p) = 0$, derivation of the acceleration equation $\frac{\ddot{a}}{a} = -\frac{4\pi G}{3}(\rho + 3p)$, and deceleration parameter $q_0 = \frac{1}{2}\Omega_m - \Omega_\Lambda$.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Continuity equation]]
@@ -124,7 +122,6 @@ each species's contribution scales with $z$ according to its equation of state. 
 - [[Time-redshift relation]]
 - [[Transition epochs]]
 - [[Various models of the universe]]
-- Cosmology_of_the_Early_Universe_MOC
+- [[Cosmology_of_the_Early_Universe_MOC]]
 - [[General_Relativity_MOC]]
-
 

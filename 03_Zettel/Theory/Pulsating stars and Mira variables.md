@@ -15,7 +15,7 @@ Mira-type stars: cool, asymptotic-giant-branch (AGB) stars with periods of 100-1
 
 interferometry directly measures the *photospheric diameter* and the *surrounding dust/molecular shell* at multiple wavelengths and phases.
 
-### example - omicron Cet (Mira itself)
+### example: omicron Cet (Mira itself)
 
 VLTI/MIDI and AMBER observations:
 - photosphere diameter: 30 mas (at 8 μm)
@@ -26,8 +26,7 @@ molecular and dust shells reveal the physics of mass loss in AGB stars.
 
 ## Cepheid variables
 
-![Interferometric measurement of physical radius variations across pulsation cycles in Mira variable stars.](../../assets/images/Pulsating_stars_and_Mira_variables.jpg)
-
+![Pulsating_stars_and_Mira_variables.jpg](../../assets/images/Pulsating_stars_and_Mira_variables.jpg)
 
 classical Cepheids: hot, intermediate-mass yellow supergiants with periods of 1-100 days, pulsation amplitudes of 0.5-1.5 mag in V-band. *the* standard candles for the cosmological distance ladder.
 

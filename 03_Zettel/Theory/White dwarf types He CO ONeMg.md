@@ -6,7 +6,7 @@ title: "White dwarf types He CO ONeMg"
 
 white dwarfs are not all the same inside. the chemical composition of the degenerate core is set by which nuclear burning stage the progenitor reached before mass loss exposed the core. three classes of white dwarf are distinguished by core composition:
 
-**helium white dwarfs (he WDs).** the progenitor never ignites helium. its hydrogen-burning core grows on the red giant branch but the envelope is stripped (typically by binary mass transfer) before the helium flash, so the core never reaches the temperature needed to fuse 4He. the surviving remnant is essentially a degenerate helium core, with masses of order $0.3\text{-}0.5\,M_\odot$. these are unusual for single-star evolution at solar age because the universe is not yet old enough for very low-mass single stars to have produced them naturally. they appear preferentially in binary systems through mass transfer (see also [[Initial-final mass relation IFMR]]). they were invoked by Hansen (2005) to explain the anomalous WDCS of the open cluster NGC 6791 (see [[WDCS vs MSTO ages comparison]]).
+**helium white dwarfs (he WDs).** the progenitor never ignites helium. its hydrogen-burning core grows on the red giant branch but the envelope is stripped (typically by binary mass transfer) before the helium flash, so the core never reaches the temperature needed to fuse 4He. the surviving remnant is essentially a degenerate helium core, with masses of order $0.3\text{-}0.5\,M_\odot$. these are unusual for single-star evolution at solar age because the universe is not yet old enough for very low-mass single stars to have produced them naturally; they appear preferentially in binary systems through mass transfer (see also [[Initial-final mass relation IFMR]]). they were invoked by Hansen (2005) to explain the anomalous WDCS of the open cluster NGC 6791 (see [[WDCS vs MSTO ages comparison]]).
 
 **carbon-oxygen white dwarfs (co WDs).** this is the dominant class. the progenitor ignites helium quietly on the horizontal branch (or violently in a He flash for low-mass stars) and burns it to a C-O mixture in the core. the AGB envelope is later lost, exposing a degenerate C-O core. progenitors lie roughly in the range $0.5 \lesssim M/M_\odot \lesssim 8$, producing WDs with masses in the range $0.5\text{-}1.0\,M_\odot$ and a peak near $0.6\,M_\odot$. the sun is on this track.
 
@@ -17,6 +17,16 @@ the progenitor mass that maps to a final WD mass is encoded in the [[Initial-fin
 a useful summary picture is the post-MS evolutionary track of the sun in the [[HR diagram]]: it follows the RGB to the helium flash, descends to the HB to burn He, climbs the AGB, ejects a planetary nebula, and the exposed core contracts and cools as a CO white dwarf. ![L06_p11_white_dwarf_HRD-11.png](../../assets/images/L06_p11_white_dwarf_HRD-11.png)
 
 atmospheric composition is largely independent of core type: gravitational settling at $\log g \sim 8$ leaves a thin H layer (DA WDs, $\sim 80\%$) or a He-dominated atmosphere (DB, DO, etc.) sitting on top of any core composition.
+
+## see also
+- [[White dwarf overview]]
+- [[Initial-final mass relation IFMR]]
+- [[Chandrasekhar mass limit]]
+- [[White dwarf mass-radius relation]]
+- [[White dwarf cooling theory]]
+- [[HR diagram]]
+- [[Stellar_Astrophysics_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -29,18 +39,6 @@ atmospheric composition is largely independent of core type: gravitational settl
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-- [[White dwarf overview]]
-- [[Initial-final mass relation IFMR]]
-- [[Chandrasekhar mass limit]]
-- [[White dwarf mass-radius relation]]
-- [[White dwarf cooling theory]]
-- [[HR diagram]]
-- [[Stellar_Astrophysics_MOC]]
-
-
-
 ## Linked References
 
 - [[Chandrasekhar mass limit]]
@@ -49,5 +47,4 @@ atmospheric composition is largely independent of core type: gravitational settl
 - [[White dwarf mass-radius relation]]
 - [[White dwarf overview]]
 - [[Stellar_Astrophysics_MOC]]
-
 

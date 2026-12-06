@@ -109,18 +109,14 @@ The spectral resolution is **higher at lower energies**
 ![xray_detector_p1_img1.png](../../assets/images/xray_detector_p1_img1.png)
 *X-ray CCD architecture: silicon band gap ($w = 3.68$ eV), photoelectric photon absorption creating electron cloud $N_e = E_{\rm ph}/w$, and charge packet collection.*
 
-
 ![xray_detector_p2_img1.png](../../assets/images/xray_detector_p2_img1.png)
 *Split-event grades: single-pixel events (Grade 0), two-pixel horizontal/vertical splits, and 3-4 pixel split clusters.*
-
 
 ![xray_detector_p2_img2.png](../../assets/images/xray_detector_p2_img2.png)
 *Photon pile-up: arrival of two or more X-ray photons in the same pixel or adjacent pixels during a single readout frame, causing spectral hardening and flux loss.*
 
-
 ![xray_detector_p3_img1.png](../../assets/images/xray_detector_p3_img1.png)
 *CCD energy resolution: Fano factor $F \approx 0.115$ in silicon, theoretical FWHM $\Delta E = 2.355\sqrt{F w E_{\rm ph} + \sigma_{\rm RON}^2}$.*
-
 
 
 <!-- sources:wiki-arxiv -->
@@ -133,7 +129,6 @@ The spectral resolution is **higher at lower energies**
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[CCD readout]]
@@ -143,5 +138,4 @@ The spectral resolution is **higher at lower energies**
 - [[Photoelectric absorption]]
 - [[The p-n junction]]
 - [[Lab_High-Energy_MOC]]
-
 

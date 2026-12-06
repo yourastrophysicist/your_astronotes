@@ -8,9 +8,9 @@ a **temperature diagnostic** in nebular spectroscopy is a line ratio sensitive t
 
 ### $[OIII]\,\lambda 4363/(\lambda 4959 + \lambda 5007)$
 
-the workhorse. $\lambda 4363$ from $^1S_0 \to ^1D_2$ ($\sim 5.4$ eV upper). $\lambda 4959, 5007$ from $^1D_2 \to ^3P_{1, 2}$ ($\sim 2.5$ eV upper). ratio $\propto e^{-2.9/k_BT_e}$ in the low-density limit.
+the workhorse. $\lambda 4363$ from $^1S_0 \to ^1D_2$ ($\sim 5.4$ eV upper); $\lambda 4959, 5007$ from $^1D_2 \to ^3P_{1, 2}$ ($\sim 2.5$ eV upper). ratio $\propto e^{-2.9/k_BT_e}$ in the low-density limit.
 
-practical: at $T_e = 8000$ K, ratio $\sim 0.005$. at $T_e = 12\,000$ K, $\sim 0.025$. at $T_e = 20\,000$ K, $\sim 0.06$.
+practical: at $T_e = 8000$ K, ratio $\sim 0.005$; at $T_e = 12\,000$ K, $\sim 0.025$; at $T_e = 20\,000$ K, $\sim 0.06$.
 
 caveat: $\lambda 4363$ has high $n_c \sim 3 \times 10^7$ cm$^{-3}$. at $n_e > 10^5$, density correction needed.
 
@@ -63,16 +63,8 @@ so direct $T_e$ measurement gives metallicity. modern abundance work uses this e
 ## Figures
 
 ![spec_notes_fig5-07_the_temperature_can_be_estimated_from.png](../../assets/images/spec_notes_fig5-07_the_temperature_can_be_estimated_from.png)
-*Figure 5.7 of Ciroi's notes: The temperature can be estimated from the [O III] lines ratio. This curve was calculated with the IRAF task TEMDEN by assuming $N_e = 10^3$ cm$^{-3}$.* (Ciroi's notes, p. 73)
+*Figure 5.7 of Ciroi's notes: The temperature can be estimated from the [O III] lines ratio. This curve was calculated with the IRAF task TEMDEN by assuming $N_e = 10^3$ cm$^{-3}$.* (notes p. 73)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Plasma diagnostics**. "Plasma diagnostics are a pool of methods, instruments, and experimental techniques used to measure properties of a plasma, such as plasma components' density, distribution function over energy (temperature), their spatial profiles and dynamics, which enable to derive plasma parameters." ([Wikipedia](https://en.wikipedia.org/wiki/Plasma_diagnostics))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -86,8 +78,18 @@ so direct $T_e$ measurement gives metallicity. modern abundance work uses this e
 - [[Equilibrium temperature]]
 - [[Metallicity and chemical evolution]]
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Plasma diagnostics**. "Plasma diagnostics are a pool of methods, instruments, and experimental techniques used to measure properties of a plasma, such as plasma components' density, distribution function over energy (temperature), their spatial profiles and dynamics, which enable to derive plasma parameters." ([Wikipedia](https://en.wikipedia.org/wiki/Plasma_diagnostics))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional excitation rate]]
@@ -100,5 +102,4 @@ so direct $T_e$ measurement gives metallicity. modern abundance work uses this e
 - [[Spectroscopic ne diagnostics]]
 - [[Two-level atom]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

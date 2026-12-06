@@ -35,7 +35,7 @@ these are **near-IR** equivalents of the H + K lines but coming from the metasta
 ## the $4000$ Å break
 
 just blueward of Ca II H + K lies a **smooth blanket of Fe and CN absorption lines** that depresses the continuum. combined with the H + K saturation, this produces a sharp **discontinuity** in galaxy spectra at $\sim 4000$ Å rest-frame:
-$$D_n4000 = \frac{\int_{4000-4100\,\text{\AA}} F_\lambda d\lambda}{\int_{3850-3950\,\text{\AA}} F_\lambda d\lambda}$$
+$$D_n4000 = \frac{\int_{4000-4100\,\text{Å}} F_\lambda d\lambda}{\int_{3850-3950\,\text{Å}} F_\lambda d\lambda}$$
 
 this is an **age-sensitive index** for stellar populations:
 - young SF galaxies: $D_n4000 \approx 1.0$ (no break, blue continuum).
@@ -55,26 +55,18 @@ at moderate redshift, Ca II H + K shifts to redder optical wavelengths ($\sim 58
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi lists Ca II K as $4\,^2S_{1/2} \to 4\,^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66 Å, and H as $4\,^2S_{1/2} \to 4\,^2P_{1/2}$, 3968.47 Å (Ciroi's notes, p. 32). Fig. 2.17 compares a G and an A star around the Ca triplet (CaT), where the Paschen lines of the A star fall right next to the Ca II lines, see [[Calcium population vs T]].
+Ciroi lists Ca II K as $4\,^2S_{1/2} \to 4\,^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66 Å, and H as $4\,^2S_{1/2} \to 4\,^2P_{1/2}$, 3968.47 Å (notes p. 32). Fig. 2.17 compares a G and an A star around the Ca triplet (CaT), where the Paschen lines of the A star fall right next to the Ca II lines, see [[Calcium population vs T]].
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->
 ## Figures
 
 ![spec_notes_fig2-16_ca_ii_k_and_h_lines.png](../../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png)
-*Figure 2.16 of Ciroi's notes: Ca II K and H lines in different spectral types. The dashed vertical lines indicate their positions. The Y axis is in arbitrary units to make the comparison easier.* (Ciroi's notes, p. 34)
+*Figure 2.16 of Ciroi's notes: Ca II K and H lines in different spectral types. The dashed vertical lines indicate their positions. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 34)
+
+![wiki_Spectrum_of_blue_sky.png](../../assets/images/wiki_Spectrum_of_blue_sky.png)
+*lead figure of the Wikipedia article [Fraunhofer lines](https://en.wikipedia.org/wiki/Fraunhofer_lines). [Spectrum of blue sky.svg](https://commons.wikimedia.org/wiki/File:Spectrum_of_blue_sky.svg), This derivative work : Eric Bajart Which is a derivative of: File:Spectrum of blue sky.png, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Fraunhofer lines|500](https://commons.wikimedia.org/wiki/Special:FilePath/Spectrum_of_blue_sky.svg?width=600)
-*Lead figure of the Wikipedia article Fraunhofer lines* ([Commons file page](https://commons.wikimedia.org/wiki/File:Spectrum_of_blue_sky.svg), This derivative work : Eric Bajart Which is a derivative of: File:Spectrum of blue sky.png by Remember the dot Which is , CC BY-SA 4.0, as used on the Wikipedia article [Fraunhofer lines](https://en.wikipedia.org/wiki/Fraunhofer_lines))
-
-- **Fraunhofer lines**. "The Fraunhofer lines are a set of spectral absorption lines. They are dark absorption lines, seen in the optical spectrum of the Sun, and are formed when atoms in the solar atmosphere absorb light being emitted by the solar photosphere. The lines are named after German physicist Joseph von Fraunhofer, who observed them in 1814." ([Wikipedia](https://en.wikipedia.org/wiki/Fraunhofer_lines))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -87,6 +79,22 @@ Ciroi lists Ca II K as $4\,^2S_{1/2} \to 4\,^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66
 - [[Single stellar population SSP]]
 - [[Why the Sequence OBAFGKM]]
 - [[Spectroscopic redshift from line shifts]]
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 32, 34
+
+
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Fraunhofer lines|500](https://commons.wikimedia.org/wiki/Special:FilePath/Spectrum_of_blue_sky.svg?width=600)
+*Lead figure of the Wikipedia article Fraunhofer lines* ([Commons file page](https://commons.wikimedia.org/wiki/File:Spectrum_of_blue_sky.svg), This derivative work : Eric Bajart Which is a derivative of: File:Spectrum of blue sky.png by Remember the dot Which is , CC BY-SA 4.0, as used on the Wikipedia article [Fraunhofer lines](https://en.wikipedia.org/wiki/Fraunhofer_lines))
+
+- **Fraunhofer lines**. "The Fraunhofer lines are a set of spectral absorption lines. They are dark absorption lines, seen in the optical spectrum of the Sun, and are formed when atoms in the solar atmosphere absorb light being emitted by the solar photosphere. The lines are named after German physicist Joseph von Fraunhofer, who observed them in 1814." ([Wikipedia](https://en.wikipedia.org/wiki/Fraunhofer_lines))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Calcium population vs T]]
@@ -99,5 +107,4 @@ Ciroi lists Ca II K as $4\,^2S_{1/2} \to 4\,^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66
 - [[Velocity dispersion from line width]]
 - [[Why the Sequence OBAFGKM]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

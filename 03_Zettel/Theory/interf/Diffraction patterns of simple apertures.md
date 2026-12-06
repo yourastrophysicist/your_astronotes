@@ -117,19 +117,11 @@ these are the "elementary functions" in interferometric design and analysis.
 
 ## scientific figure
 
-![07_Images/Interferometry/airy_pattern_generated.png](../../../assets/images/airy_pattern_generated.png)
+![airy_pattern_generated.png](../../../assets/images/airy_pattern_generated.png)
 
 reading cue: the circular-aperture case is the one to keep in memory. the central lobe is the diffraction-limited core; the rings are sidelobes from the hard edge of the aperture.
 
 source: local plot generated from the Airy-pattern Bessel formula.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Fraunhofer diffraction**. "In optics, the Fraunhofer diffraction equation is used to model the diffraction of waves when plane waves are incident on a diffracting object, and the diffraction pattern is viewed at a sufficiently long distance (a distance satisfying the Fraunhofer condition) from the object (in the far-field region), and also when it is viewed at the focal plane of an imaging lens." ([Wikipedia](https://en.wikipedia.org/wiki/Fraunhofer_diffraction))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -140,7 +132,13 @@ source: local plot generated from the Airy-pattern Bessel formula.
 - [[Astronomical_Interferometry_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Fraunhofer diffraction**. "In optics, the Fraunhofer diffraction equation is used to model the diffraction of waves when plane waves are incident on a diffracting object, and the diffraction pattern is viewed at a sufficiently long distance (a distance satisfying the Fraunhofer condition) from the object (in the far-field region), and also when it is viewed at the focal plane of an imaging lens." ([Wikipedia](https://en.wikipedia.org/wiki/Fraunhofer_diffraction))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Figure bank - interferometry]]
@@ -148,5 +146,4 @@ source: local plot generated from the Airy-pattern Bessel formula.
 - [[Point spread function]]
 - [[Plane waves and Huygens principle]]
 - [[Astronomical_Interferometry_MOC]]
-
 

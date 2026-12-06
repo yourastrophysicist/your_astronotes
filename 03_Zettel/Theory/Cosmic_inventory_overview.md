@@ -438,14 +438,6 @@ that is about 5 hydrogen atoms per cubic metre. the baryons ($\Omega_b = 0.049$)
 - "matter" in cosmology includes dark matter and baryons, everything with $p \approx 0$.
 - stars hold only about 7% of the baryons. most are in hot diffuse gas.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Lambda-CDM model**. "The Lambda-CDM, Lambda cold dark matter, or ΛCDM model is the standard form of the Big Bang theory of cosmology governing the chronology of the universe. As implied by its name, the model postulates a cosmological constant, denoted by lambda (Λ), associated with dark energy, cold dark matter, denoted by CDM as well as ordinary matter." ([Wikipedia](https://en.wikipedia.org/wiki/Lambda-CDM_model))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -453,7 +445,13 @@ that is about 5 hydrogen atoms per cubic metre. the baryons ($\Omega_b = 0.049$)
 - [[Baumann_reference]] - chapter 3 (Thermal History) is the rigorous treatment
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Lambda-CDM model**. "The Lambda-CDM, Lambda cold dark matter, or ΛCDM model is the standard form of the Big Bang theory of cosmology governing the chronology of the universe. As implied by its name, the model postulates a cosmological constant, denoted by lambda (Λ), associated with dark energy, cold dark matter, denoted by CDM as well as ordinary matter." ([Wikipedia](https://en.wikipedia.org/wiki/Lambda-CDM_model))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_concordance_with_CMB]]
@@ -487,5 +485,4 @@ that is about 5 hydrogen atoms per cubic metre. the baryons ($\Omega_b = 0.049$)
 - [[Useful constants and conversions]]
 - [[Various models of the universe]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

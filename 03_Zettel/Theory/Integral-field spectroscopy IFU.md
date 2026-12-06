@@ -57,12 +57,12 @@ Because astronomical CCD and CMOS detectors are planar 2D arrays $(X_{\rm det}, 
 ### 1. Lenslet (Microlens) Array
 - **Optical Principle**: A 2D array of miniature refractive lenses at the telescope focal plane condenses each spatial spaxel into an isolated micropupil spot. The array is tilted by a small angle $\theta$ relative to the dispersion direction so that spectra dispersed from adjacent pinpoints lie parallel to each other without overlapping.
 - **Instruments**: SAURON (WHT), OASIS (CFHT), TIGER, Keck OSIRIS.
-- **Pros & Cons**: High throughput (no fiber coupling losses), rigid optical geometry. However, spectra are restricted to very short wavelength ranges ($\Delta\lambda \sim 500\,\text{\AA}$) to avoid spectral overlapping, severely limiting stellar population diagnostics.
+- **Pros & Cons**: High throughput (no fiber coupling losses), rigid optical geometry. However, spectra are restricted to very short wavelength ranges ($\Delta\lambda \sim 500\,\text{Å}$) to avoid spectral overlapping, severely limiting stellar population diagnostics.
 
 ### 2. Lenslet Array Coupled to Optical Fibers
 - **Optical Principle**: Each microlens focuses light from a spatial patch into an optical fiber core. The fibers are gathered from the 2D focal arrangement and rearranged into a linear 1D **pseudo-slit** at the spectrograph entrance.
 - **Instruments**: VLT VIMOS-IFU, SDSS-IV MaNGA, AAT SAMI, CALIFA (PPAK).
-- **Pros & Cons**: Allows long, continuous spectra covering the entire optical band ($3600 - 10000\,\text{\AA}$). However, fibers suffer from focal ratio degradation (FRD), internal transmission losses, and spatial undersampling (gaps between circular fiber cores, requiring dithering).
+- **Pros & Cons**: Allows long, continuous spectra covering the entire optical band ($3600 - 10000\,\text{Å}$). However, fibers suffer from focal ratio degradation (FRD), internal transmission losses, and spatial undersampling (gaps between circular fiber cores, requiring dithering).
 
 ### 3. Image Slicer (Advanced Mirror Slicers)
 - **Optical Principle**: A stack of thin, precision spherical/toroidal mirrors slices the 2D field into long narrow strips. Secondary folding and pupil mirrors realign these strips end-to-end into a single continuous 1D pseudo-slit feeding a diffraction grating.
@@ -157,12 +157,21 @@ Because IFS covers both stellar absorption lines (e.g., $\mathrm{Ca}\,\mathrm{H\
 - [[Spectrograph types]]
 - [[Velocity dispersion from line width]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 <!-- spec-figures -->
 ## Figures
 
 ![spec_slide19_integral_field_spectroscopy.png](../../assets/images/spec_slide19_integral_field_spectroscopy.png)
-*Integral-field spectroscopy, Ciroi's slides* (Ciroi's slides, slide 19)
+*Integral-field spectroscopy, Ciroi's slides* (slide 19)
+
+![wiki_Principle_of_Integral_Field_Spectroscopy.png](../../assets/images/wiki_Principle_of_Integral_Field_Spectroscopy.png)
+*lead figure of the Wikipedia article [Integral field spectrograph](https://en.wikipedia.org/wiki/Integral_field_spectrograph). [Principle of Integral Field Spectroscopy.jpg](https://commons.wikimedia.org/wiki/File:Principle_of_Integral_Field_Spectroscopy.jpg), eso.org, CC BY 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slide 19
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -175,7 +184,6 @@ Because IFS covers both stellar absorption lines (e.g., $\mathrm{Ca}\,\mathrm{H\
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[LOSVD]]
@@ -186,5 +194,4 @@ Because IFS covers both stellar absorption lines (e.g., $\mathrm{Ca}\,\mathrm{H\
 - [[Velocity dispersion from line width]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

@@ -21,7 +21,7 @@ a transition that fails one of these rules is **forbidden at E1**. it can still 
 
 square brackets around the species and ionisation stage: $[OIII]$, $[SII]$, $[NII]$, $[OII]$, $[NeIII]$, etc.
 
-semi-forbidden uses single right bracket: $C\,\textsc{iii}], N\,\textsc{iv}], C\,\textsc{ii}]$.
+semi-forbidden uses single right bracket: $\mathrm{C}\,{\scriptstyle\mathrm{III}}], \mathrm{N}\,{\scriptstyle\mathrm{IV}}], \mathrm{C}\,{\scriptstyle\mathrm{II}}]$.
 
 ## why "forbidden in the lab, bright in the sky"
 
@@ -66,19 +66,11 @@ modern AGN classification (BPT diagram) is based entirely on forbidden-line rati
 ## Figures
 
 ![spec_notes_fig5-05_scheme_of_a_3_level_atom.png](../../assets/images/spec_notes_fig5-05_scheme_of_a_3_level_atom.png)
-*Figure 5.5 of Ciroi's notes: Scheme of a 3–level atom: electrons at level 3 decay to level 2 and 1, electrons at level 2 decay to level 1.* (Ciroi's notes, p. 69)
+*Figure 5.5 of Ciroi's notes: Scheme of a 3–level atom: electrons at level 3 decay to level 2 and 1, electrons at level 2 decay to level 1.* (notes p. 69)
 
 ![spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png](../../assets/images/spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png)
-*Figure 5.6 of Ciroi's notes: The Grotrian diagram of [O III]λ2321, λ4363, λ4959, λ5007.* (Ciroi's notes, p. 70)
+*Figure 5.6 of Ciroi's notes: The Grotrian diagram of [O III]λ2321, λ4363, λ4959, λ5007.* (notes p. 70)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Forbidden mechanism**. "In spectroscopy, a forbidden mechanism (forbidden transition or forbidden line) is a spectral line associated with absorption or emission of photons by atomic nuclei, atoms, or molecules which undergo a transition that is not allowed by a particular selection rule but is allowed if the approximation associated with that rule is not made." ([Wikipedia](https://en.wikipedia.org/wiki/Forbidden_mechanism))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -94,8 +86,18 @@ modern AGN classification (BPT diagram) is based entirely on forbidden-line rati
 - [[Spectroscopic Te diagnostics]]
 - [[Spectroscopic ne diagnostics]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 69, 70
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Forbidden mechanism**. "In spectroscopy, a forbidden mechanism (forbidden transition or forbidden line) is a spectral line associated with absorption or emission of photons by atomic nuclei, atoms, or molecules which undergo a transition that is not allowed by a particular selection rule but is allowed if the approximation associated with that rule is not made." ([Wikipedia](https://en.wikipedia.org/wiki/Forbidden_mechanism))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atomic term symbols]]
@@ -118,5 +120,4 @@ modern AGN classification (BPT diagram) is based entirely on forbidden-line rati
 - [[Two-level atom]]
 - [[Two-photon emission]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

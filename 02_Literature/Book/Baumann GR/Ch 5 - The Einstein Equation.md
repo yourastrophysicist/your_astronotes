@@ -210,7 +210,7 @@ $$ds^2 = -e^{2\alpha(t,r)}dt^2 + e^{2\beta(t,r)}dr^2 + r^2(d\theta^2 + \sin^2\th
 **step 2, impose $R_{\mu\nu} = 0$.** Baumann gives the components on page 70. several conditions:
 
 - $R_{tr} = (2/r)\partial_t \beta = 0 \Rightarrow \beta = \beta(r)$
-- $R_{tt}$ and $R_{rr}$ together $\Rightarrow \alpha = -\beta + $ const (constant absorbed by rescaling time)
+- $R_{tt}$ and $R_{rr}$ together $\Rightarrow \alpha = -\beta +$ const (constant absorbed by rescaling time)
 - $R_{\theta\theta} = 0 \Rightarrow \partial_r(r e^{2\alpha}) = 1$, integrating to $e^{2\alpha} = 1 - R_S/r$
 
 > the **first** of these, $\beta = \beta(r)$ (i.e., the metric is automatically time-independent), is **Birkhoff's theorem**: any spherically symmetric vacuum solution is automatically static. so a spherically symmetric pulsating star produces the same external metric as a static one. **there is no monopole gravitational radiation in GR.** this is a deep result and it is worth remembering as a one-liner for the oral.
@@ -273,8 +273,6 @@ if i had to compress chapter 5 into a paragraph for the oral:
 - previous: [[Ch 4 - Spacetime Curvature]]
 - next: [[Ch 6 - Black Holes]]
 
-
-
 ## Linked References
 
 - [[Bianchi identities]]
@@ -285,5 +283,4 @@ if i had to compress chapter 5 into a paragraph for the oral:
 - [[Stress-energy tensor]]
 - [[Trace-reversed Einstein equations]]
 - [[General_Relativity_MOC]]
-
 

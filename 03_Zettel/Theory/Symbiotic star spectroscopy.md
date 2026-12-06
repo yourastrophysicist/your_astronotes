@@ -53,8 +53,25 @@ symbiotics offer an unusual window into:
 ## Figures
 
 ![spec_slide31_example_of_symbiotic_star_ci.png](../../assets/images/spec_slide31_example_of_symbiotic_star_ci.png)
-*Symbiotic star CI Cyg, Ciroi's slides* (Ciroi's slides, slide 31)
+*Symbiotic star CI Cyg, Ciroi's slides* (slide 31)
+
+![wiki_Artists_Impression_of_R_Aquarii_A_Symbiotic_Star.png](../../assets/images/wiki_Artists_Impression_of_R_Aquarii_A_Symbiotic_Star.png)
+*lead figure of the Wikipedia article [Symbiotic binary](https://en.wikipedia.org/wiki/Symbiotic_binary). [Artists Impression of R Aquarii, A Symbiotic Star.jpg](https://commons.wikimedia.org/wiki/File:Artists_Impression_of_R_Aquarii%2C_A_Symbiotic_Star.jpg), NASA, ESA, and D. Berry (STScI), Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
+
+## see also
+
+- [[Emission line stars]]
+- [[Galactic novae spectroscopy]]
+- [[OIII forbidden lines]]
+- [[Helium energy levels]]
+- [[Type Ia supernovae as standard candles]]
+- [[Stellar spectra and spectral classification]]
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -66,22 +83,9 @@ symbiotics offer an unusual window into:
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Emission line stars]]
-- [[Galactic novae spectroscopy]]
-- [[OIII forbidden lines]]
-- [[Helium energy levels]]
-- [[Type Ia supernovae as standard candles]]
-- [[Stellar spectra and spectral classification]]
-
-
-
 ## Linked References
 
 - [[Emission line stars]]
 - [[Galactic novae spectroscopy]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

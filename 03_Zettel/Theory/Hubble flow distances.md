@@ -9,16 +9,27 @@ at $z \gtrsim 0.01$, peculiar velocities are small compared to cosmic recession,
 observed wavelength shift of a known emission/absorption line:
 $$\boxed{\, z = \frac{\lambda_{\rm obs} - \lambda_{\rm rest}}{\lambda_{\rm rest}} \,}$$
 
-at small $z$, $v \approx cz$ (low-velocity Doppler). example: $H\alpha$ rest at $656.3$ nm observed at $721.9$ nm gives $z = 0.10$, $v \approx 30\,000$ km/s.
+from special relativity (Cassata slide 46), $1 + z = \sqrt{\frac{1 + v/c}{1 - v/c}}$, reducing to $v \approx cz$ for $v/c \ll 1$ ($z \ll 1$). example: $H\alpha$ rest at $656.3$ nm observed at $721.9$ nm gives $z = 0.10$, $v \approx 30\,000$ km/s.
 
 ## Hubble's law (low $z$)
 
-$$v = H_0\, d \quad\Rightarrow\quad d \approx \frac{cz}{H_0}$$
+$$v = H_0\, d \quad\Rightarrow\quad d[\text{Mpc}] \approx \frac{cz}{H_0}$$
 
-with current values $H_0 \approx 67$ to $73$ km/s/Mpc (a $\sim 7\%$ tension, see [[Cepheid period-luminosity relation]] and [[Type Ia supernovae as standard candles]]).
+in terms of distance modulus (Cassata slide 55, fixed in 2026 for $d$ in Mpc):
+$$DM = 5\log_{10}(d[\text{pc}]) - 5 = 5\log_{10}\!\left(\frac{cz}{H_0}\right) + 25$$
+
+![obs26_dist-55.png](../../assets/images/obs26_dist-55.png)
+*Hubble law distance modulus $DM = 5\log(cz/H_0) + 25$ for $d$ in Mpc and high-z deviation from low-z extrapolation (Cassata, Observational Astrophysics 2026, slide 55).*
+
+with current values $H_0 \approx 67.5$ to $73$ km/s/Mpc (Cassata slide 56; a 10% error on $H_0$ produces a 10% error on $d$ and a 20% error on $L$ via $\Delta L/L = 2\Delta d/d$). Hubble's 1929 estimate was $H_0 = 500$ km/s/Mpc due to underestimated distances (slide 51).
 
 worked example: $z = 0.10$, $H_0 = 70$ km/s/Mpc:
 $$d \approx \frac{(3 \times 10^5)(0.10)}{70} = 429\,\text{Mpc}$$
+
+## age of the Universe from $H_0$ (Cassata slide 62)
+
+order of magnitude (constant expansion rate): $t_H = 1/H_0 \approx 14.0$ Gyr for $H_0 = 70$ km/s/Mpc (or $9.78 \times 10^9\,h^{-1}$ yr, slide 65). exact age in FLRW cosmology:
+$$t_0 = \frac{1}{H_0}\int_0^\infty \frac{dz}{(1+z)E(z)}$$
 
 ## the Hubble diagram
 
@@ -72,21 +83,11 @@ CMB-derived $H_0$ comes from a totally different chain: sound horizon at recombi
 
 ## where it goes wrong
 
-- peculiar velocities of 300 km/s give a 10% error at 3000 km/s and a 1% error at 30 000 km/s. the Hubble law is safe only well beyond 50 Mpc.
+- peculiar velocities of $200-500$ km/s give a $\sim 10\%$ error at $z = 0.01$ ($cz \approx 3000$ km/s) and a $\sim 1\%$ error at $30\,000$ km/s. Cassata slide 57 therefore warns to use Hubble-law distances only at $z > 0.1$ (while acknowledging that beyond $z \sim 0.1$ cosmology enters via $E(z)$).
 - the redshift must be corrected to the CMB frame.
-- at $z > 0.1$ the linear law is not enough, and $q_0$ enters.
+- at $z > 0.1$ the linear law is not enough, and $q_0$ (or $\Omega_M, \Omega_\Lambda$) enters.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Hubble's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Raisinbread.gif?width=600)
-*raisin bread model of the universe* ([Commons file page](https://commons.wikimedia.org/wiki/File:Raisinbread.gif), w:en:User:ScienceApologist, Public domain, as used on the Wikipedia article [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law))
-
-- **Hubble's law**. "Hubble's law, officially the Hubble–Lemaître law, is the observation in physical cosmology that galaxies are moving away from Earth at speeds proportional to their distance. Thus, the farther a galaxy is from the Earth, the faster it moves away. A galaxy's recessional velocity is typically determined by measuring its redshift, a shift in the frequency of light emitted by the galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble%27s_law))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 45-62)
 
 ## see also
 
@@ -142,7 +143,17 @@ CMB-derived $H_0$ comes from a totally different chain: sound horizon at recombi
 *Distance measures summary across cosmological epochs.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Hubble's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Raisinbread.gif?width=600)
+*raisin bread model of the universe* ([Commons file page](https://commons.wikimedia.org/wiki/File:Raisinbread.gif), w:en:User:ScienceApologist, Public domain, as used on the Wikipedia article [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law))
+
+- **Hubble's law**. "Hubble's law, officially the Hubble–Lemaître law, is the observation in physical cosmology that galaxies are moving away from Earth at speeds proportional to their distance. Thus, the farther a galaxy is from the Earth, the faster it moves away. A galaxy's recessional velocity is typically determined by measuring its redshift, a shift in the frequency of light emitted by the galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble%27s_law))
+- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cepheid period-luminosity relation]]
@@ -152,5 +163,4 @@ CMB-derived $H_0$ comes from a totally different chain: sound horizon at recombi
 - [[Surface brightness dimming]]
 - [[TRGB tip of the red giant branch]]
 - [[Observational_Astrophysics_MOC]]
-
 

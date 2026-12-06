@@ -19,7 +19,7 @@ see [[Case A vs Case B recombination]].
 
 ## scaling
 
-$\alpha \propto T_e^{-0.7}$ approximately. at lower $T_e$, electrons are slower and have more time to recombine. recombination rate increases.
+$\alpha \propto T_e^{-0.7}$ approximately. at lower $T_e$, electrons are slower and have more time to recombine; recombination rate increases.
 
 at $T_e = 5000$ K: $\alpha_B \sim 4.5 \times 10^{-13}$ cm$^3$ s$^{-1}$.
 at $T_e = 10^4$ K: $\alpha_B \sim 2.6 \times 10^{-13}$.
@@ -46,22 +46,14 @@ $$n_X^i\,\Gamma_i = n_X^{i+1}\,n_e\,\alpha_i(T_e)$$
 solve for the ion fraction:
 $$\frac{n_X^{i+1}}{n_X^i} = \frac{\Gamma_i}{n_e\alpha_i}$$
 
-so high $\Gamma$ or low $n_e$ (high $U$) means more ionised. low $\Gamma$ or high $n_e$ means less ionised. see [[Photoionisation balance]] and [[Ionisation parameter U]].
+so high $\Gamma$ or low $n_e$ (high $U$) means more ionised; low $\Gamma$ or high $n_e$ means less ionised. see [[Photoionisation balance]] and [[Ionisation parameter U]].
 
 <!-- spec-figures -->
 ## Figures
 
 ![spec_notes_fig7-02_the_j_function_data_have_been.png](../../assets/images/spec_notes_fig7-02_the_j_function_data_have_been.png)
-*Figure 7.2 of Ciroi's notes: The $\varphi_j$ function. Data have been taken from Spitzer (2004, Table 5.2).* (Ciroi's notes, p. 98)
+*Figure 7.2 of Ciroi's notes: The $\varphi_j$ function. Data have been taken from Spitzer (2004, Table 5.2).* (notes p. 98)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Carrier generation and recombination**. "In solid-state physics of semiconductors, carrier generation and carrier recombination are processes by which mobile charge carriers (electrons and electron holes) are created and eliminated. Carrier generation and recombination processes are fundamental to the operation of many optoelectronic semiconductor devices, such as photodiodes, light-emitting diodes and laser diodes." ([Wikipedia](https://en.wikipedia.org/wiki/Carrier_generation_and_recombination))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -74,8 +66,18 @@ so high $\Gamma$ or low $n_e$ (high $U$) means more ionised. low $\Gamma$ or hig
 - [[Case A vs Case B recombination]]
 - Strömgren sphere
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slides 20 to 37
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+- **Carrier generation and recombination**. "In solid-state physics of semiconductors, carrier generation and carrier recombination are processes by which mobile charge carriers (electrons and electron holes) are created and eliminated. Carrier generation and recombination processes are fundamental to the operation of many optoelectronic semiconductor devices, such as photodiodes, light-emitting diodes and laser diodes." ([Wikipedia](https://en.wikipedia.org/wiki/Carrier_generation_and_recombination))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional ionisation rate]]
@@ -86,5 +88,4 @@ so high $\Gamma$ or low $n_e$ (high $U$) means more ionised. low $\Gamma$ or hig
 - [[Stromgren sphere derivation]]
 - [[Stromgren sphere]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

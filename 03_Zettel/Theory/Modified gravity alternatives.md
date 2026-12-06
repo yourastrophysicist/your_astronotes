@@ -63,7 +63,6 @@ $$\frac{v^4}{r^2} = \frac{G M a_0}{r^2} \implies v_{\rm flat} = (G M a_0)^{1/4}$
 ![gal_dm-80.png](../../assets/images/gal_dm-80.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -72,11 +71,9 @@ $$\frac{v^4}{r^2} = \frac{G M a_0}{r^2} \implies v_{\rm flat} = (G M a_0)^{1/4}$
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
 - [[Mass-radius and mass-velocity relations]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

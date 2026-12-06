@@ -6,7 +6,7 @@ title: "Madau plot"
 
 ## 1. Physical Significance of the Cosmic Star Formation History
 
-The **Madau plot** (or Madau-Dickinson plot, Madau et al. 1996, Lilly et al. 1996, Madau & Dickinson 2014) maps the cosmic star formation rate density $\rho_{\rm SFR}(z)$, defined as the total mass of stars formed per unit comoving volume per unit time (in units of $M_\odot\,\mathrm{yr}^{-1}\,\mathrm{Mpc}^{-3}$), as a function of redshift $z$ and lookback time.
+The **Madau plot** (or Madau-Dickinson plot; Madau et al. 1996; Lilly et al. 1996; Madau & Dickinson 2014) maps the cosmic star formation rate density $\rho_{\rm SFR}(z)$, defined as the total mass of stars formed per unit comoving volume per unit time (in units of $M_\odot\,\mathrm{yr}^{-1}\,\mathrm{Mpc}^{-3}$), as a function of redshift $z$ and lookback time.
 
 It is the fundamental empirical benchmark for all galaxy formation and cosmological evolution theories, demonstrating that.
 1. Star formation in the universe was far more active in the past than it is today.
@@ -18,7 +18,7 @@ It is the fundamental empirical benchmark for all galaxy formation and cosmologi
 ## 2. Unbroken Mathematical Derivation - From UV Luminosity Density to $\rho_{\rm SFR}$
 
 ### Step 1 - Integration of the UV Luminosity Function
-At any cosmological redshift $z$, deep optical/near-infrared surveys measure the rest-frame ultraviolet (typically $\lambda \approx 1500\,$\AA) luminosity function of galaxies, parameterized by the Schechter function.
+At any cosmological redshift $z$, deep optical/near-infrared surveys measure the rest-frame ultraviolet (typically $\lambda \approx 1500\,$Å) luminosity function of galaxies, parameterized by the Schechter function.
 
 $$\Phi(L, z) \, dL = \phi^*(z) \left( \frac{L}{L^*(z)} \right)^{\alpha(z)} \exp\left( -\frac{L}{L^*(z)} \right) \frac{dL}{L^*(z)}$$
 
@@ -44,7 +44,7 @@ The total star formation rate density is obtained by combining dust-corrected UV
 $$\rho_{\rm SFR, tot}(z) = \rho_{\rm SFR, UV}(z) + \rho_{\rm SFR, IR}(z)$$
 
 ### Step 3 - Conversion from Luminosity to Star Formation Rate
-Because rest-frame ultraviolet continuum emission ($\sim 1500\,$\AA) is dominated by short-lived OB stars with lifetimes $\tau_{\rm OB} \le 10^8\,\mathrm{yr}$, the UV emission tracks the instantaneous star formation rate.
+Because rest-frame ultraviolet continuum emission ($\sim 1500\,$Å) is dominated by short-lived OB stars with lifetimes $\tau_{\rm OB} \le 10^8\,\mathrm{yr}$, the UV emission tracks the instantaneous star formation rate.
 Assuming a universal stellar initial mass function (IMF), the Kennicutt (1998) relation yields.
 
 $$\rho_{\rm SFR}(z) = \mathcal{K}_{\rm UV} \, \rho_{\rm UV, corr}(z)$$
@@ -101,28 +101,16 @@ $$\boxed{\rho_{\rm SFR}(z) = 0.015 \, \frac{(1+z)^{2.7}}{1 + \left( \frac{1+z}{2
 
 When sketching the Madau plot on the blackboard.
 
-```text
-       log10(rho_SFR / [M_sun yr^-1 Mpc^-3])
-         ^
-    -0.5 |
-         |                   * * * (Cosmic Noon Peak, z ~ 1.9)
-    -1.0 |                 *       *
-         |               *           *    ..... Total (Dust Corrected)
-    -1.5 |             *               *
-         |           *                   *  - - - Uncorrected UV
-    -2.0 |         *
-         +=========+=========+=========+=========+=========+
-         0         1         2         3         4         5   Redshift z
-       [Today]            [Cosmic Noon]           [Reionization]
-         0        7.8      10.3      11.6      12.2      12.6  Lookback Time (Gyr)
-```
+![madau_dickinson_2014_sfrd.png](../../assets/images/madau_dickinson_2014_sfrd.png)
+
+*Cosmic star formation rate density from the Madau & Dickinson (2014) fit, eq. 15: ψ(z) = 0.015 (1+z)^2.7 / [1 + ((1+z)/2.9)^5.6] M☉ yr⁻¹ Mpc⁻³ (Salpeter IMF, dust corrected). The peak is at z = 1.86 with ψ = 0.13, about 3.5 Gyr after the Big Bang. Lookback times computed for flat ΛCDM, H₀ = 70, Ωm = 0.3. [arXiv:1403.0007](https://arxiv.org/abs/1403.0007).*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Cosmological redshift $z$ from $0$ to $6$ (or $8$), with a companion top axis showing lookback time in $\mathrm{Gyr}$
 - **Vertical Axis** - Comoving star formation rate density $\log_{10} \rho_{\rm SFR}$ in units of $M_\odot\,\mathrm{yr}^{-1}\,\mathrm{Mpc}^{-3}$ from $-2.5$ to $-0.5$
 - **Total Curve (Dust Corrected)** - Solid line starting at $-1.8$ at $z=0$, rising steeply by $\sim 1\,\mathrm{dex}$ to peak at $-0.9$ at $z \approx 1.9$, then declining gradually toward higher $z$
 - **Uncorrected UV Curve** - Dashed line showing the severe dust gap at $z \sim 1 - 3$, where the uncorrected UV is lower by a factor of $3$ to $5$
-- **Annotate Turnover Physics** - Write "Cold gas accretion & halo collapse" on the high-$z$ rise. Write "Halo shock heating & AGN feedback" on the low-$z$ decline
+- **Annotate Turnover Physics** - Write "Cold gas accretion & halo collapse" on the high-$z$ rise; write "Halo shock heating & AGN feedback" on the low-$z$ decline
 
 ---
 
@@ -168,7 +156,6 @@ When sketching the Madau plot on the blackboard.
 *Cosmic stellar mass density growth rho_*(z) obtained by integrating the Madau curve.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -177,7 +164,6 @@ When sketching the Madau plot on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Deep-field surveys]]
@@ -185,5 +171,4 @@ When sketching the Madau plot on the blackboard.
 - [[Schmidt-Kennicutt law]]
 - [[UV luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

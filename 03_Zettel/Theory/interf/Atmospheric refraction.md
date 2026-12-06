@@ -61,17 +61,6 @@ the Sun is $32'$ across, so when its lower edge seems to touch the horizon the w
 - the constant scales with pressure and temperature, roughly as $P/T$. a high and cold site has less refraction.
 - refraction depends on wavelength, so every star near the horizon is a small vertical spectrum.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Atmospheric refraction|500](https://commons.wikimedia.org/wiki/Special:FilePath/Atmospheric_refraction_-_sunset_and_sunrise.png?width=600)
-*Sunset and sunrise: Shift of the perceived form and position of the sun due to the atmospheric refraction* ([Commons file page](https://commons.wikimedia.org/wiki/File:Atmospheric_refraction_-_sunset_and_sunrise.png), Sciencia58, CC BY-SA 4.0, as used on the Wikipedia article [Atmospheric refraction](https://en.wikipedia.org/wiki/Atmospheric_refraction))
-
-- **Atmospheric refraction**. "Atmospheric refraction is the deviation of light or other electromagnetic wave from a straight line as it passes through the atmosphere due to the variation in air density as a function of height. This refraction is due to the velocity of light through air decreasing (the refractive index increases) with increased density. Atmospheric refraction near the ground produces mirages." ([Wikipedia](https://en.wikipedia.org/wiki/Atmospheric_refraction))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Earth atmosphere for observations]]
@@ -89,7 +78,16 @@ the Sun is $32'$ across, so when its lower edge seems to touch the horizon the w
 *Atmospheric refraction: Snell law in plane-parallel atmosphere, R = 60 arcsec tan z.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Atmospheric refraction|500](https://commons.wikimedia.org/wiki/Special:FilePath/Atmospheric_refraction_-_sunset_and_sunrise.png?width=600)
+*Sunset and sunrise: Shift of the perceived form and position of the sun due to the atmospheric refraction* ([Commons file page](https://commons.wikimedia.org/wiki/File:Atmospheric_refraction_-_sunset_and_sunrise.png), Sciencia58, CC BY-SA 4.0, as used on the Wikipedia article [Atmospheric refraction](https://en.wikipedia.org/wiki/Atmospheric_refraction))
+
+- **Atmospheric refraction**. "Atmospheric refraction is the deviation of light or other electromagnetic wave from a straight line as it passes through the atmosphere due to the variation in air density as a function of height. This refraction is due to the velocity of light through air decreasing (the refractive index increases) with increased density. Atmospheric refraction near the ground produces mirages." ([Wikipedia](https://en.wikipedia.org/wiki/Atmospheric_refraction))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric dispersion]]
@@ -97,3 +95,4 @@ the Sun is $32'$ across, so when its lower edge seems to touch the horizon the w
 - [[Precession nutation aberration parallax]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+

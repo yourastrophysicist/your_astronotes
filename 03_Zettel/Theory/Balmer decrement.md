@@ -6,6 +6,8 @@ title: "Balmer decrement"
 
 up: [[Pablo_03_Star_formation_in_galaxies]] · [[H-alpha SFR tracer]]
 
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 98-99) (Balmer cascade, $\mathrm{H}\alpha/\mathrm{H}\beta \simeq 5 \implies E(B-V) \simeq 0.5$, Tsujita+25 and Calzetti+2000 $E(B-V)_{\rm star}/E(B-V)_{\rm neb} = 0.44 \pm 0.03$; note slide 98 has a `3.86` typo for the intrinsic ratio while slide 121 gives the correct Case B `2.86`) and slide 121 (step (i) of the direct $T_e$ method).
+
 ## the idea
 
 hydrogen recombination in HII regions produces Balmer lines in a *predictable* ratio, because the atomic transition probabilities are fixed. so any deviation from that predicted ratio is due to wavelength-dependent attenuation by dust between the nebula and us.
@@ -80,6 +82,9 @@ $$E(B-V)_{\text{star}} \simeq 0.44\, E(B-V)_{\text{gas}}$$
 ![obs_rad-096.png](../../assets/images/obs_rad-096.png)
 *Formula: E(B - V) = [2.5 / (k(H-beta) - k(H-alpha))] * log10 [ (F_Ha / F_Hb)_obs / 2.86 ].*
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
 
 <!-- sources:wiki-arxiv -->
@@ -89,7 +94,6 @@ $$E(B-V)_{\text{star}} \simeq 0.44\, E(B-V)_{\text{gas}}$$
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[BPT diagram]]
@@ -105,5 +109,4 @@ $$E(B-V)_{\text{star}} \simeq 0.44\, E(B-V)_{\text{gas}}$$
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

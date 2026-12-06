@@ -24,15 +24,11 @@ The physical parameters of the collision include
 
 The decisive power of the Bullet Cluster stems from the fundamentally contrasting collisional properties of its three constituent components
 
-```
-+========================================================================================+
-| Component          | Physical State    | Interaction Cross Section | Spatial Behavior  |
-+========================================================================================+
-| 1. Galaxies        | Stars in clusters | Collisionless             | Passes through    |
-| 2. Intracluster Gas| Ionized H/He      | Collisional (Coulomb drag)| Decelerates / Lags|
-| 3. Dark Matter Halo| Non-baryonic WIMP | Collisionless (Weak only) | Passes through    |
-+========================================================================================+
-```
+| Component | Physical state | Interaction | Behaviour in the collision |
+| :--- | :--- | :--- | :--- |
+| 1. Galaxies | stars | collisionless | pass through |
+| 2. Intracluster gas | ionised H and He | collisional (Coulomb, shocks) | decelerates and lags |
+| 3. Dark matter halo | non-baryonic | collisionless (at most weak) | passes through |
 
 ### Component 1 - Collisionless Optical Galaxies
 Galaxies are composed of discrete stars. Consider a stellar population where each star has radius $R_\odot \approx 6.96 \times 10^{10}$ cm and mass $M_\odot \approx 1.99 \times 10^{33}$ g.
@@ -90,18 +86,12 @@ In any modified gravity theory where dark matter particles do not exist (includi
 $$\nabla \cdot \left[ \mu\left(\frac{|\nabla\Phi|}{a_0}\right) \nabla\Phi \right] = 4\pi G \rho_{\rm baryon}$$
 Because $\rho_{\rm baryon}$ is heavily dominated by the X-ray plasma ($85-90\%$), the center of the gravitational potential well $\Phi$ MUST coincide with the center of the X-ray gas distribution.
 
-```
-MODIFIED GRAVITY PREDICTION        ACTUAL ASTRONOMICAL OBSERVATION
-(Gravity sourced by baryons)       (Clowe et al. 2006, Bradac et al. 2006)
+![paper_clowe2006_fig1.png](../../assets/images/paper_clowe2006_fig1.png)
 
-[Galaxy Peak]                      [Galaxy Peak]
-    |                                  |
-    |                                  +=== [LENSING MASS PEAK] (8 sigma offset!)
-    |                                  |
-[X-RAY GAS PEAK]                   [X-RAY GAS PEAK]
-    +=== [POTENTIAL WELL]              | (Contains 85% of baryons,
-    |                                  |  yet has negligible lensing mass!)
-```
+*The Bullet Cluster 1E 0657−558. Left, Magellan optical image; right, Chandra X-ray image of the hot gas. Green contours are the weak-lensing mass reconstruction: the mass peaks follow the galaxies, not the X-ray gas that holds most of the baryons, offset at 8σ. Clowe et al. (2006), Fig. 1, [arXiv:astro-ph/0608407](https://arxiv.org/abs/astro-ph/0608407).*
+
+- **Modified gravity without dark matter** would put the potential, and so the lensing peak, on the X-ray gas, which holds about 85% of the baryons.
+- **Observed**: the lensing peaks sit on the galaxies, offset from the gas (Clowe et al. 2006; Bradač et al. 2006).
 
 The observations of Clowe et al. (2006) revealed
 1. The weak and strong lensing mass peaks are centered directly on the collisionless optical galaxies.
@@ -135,41 +125,7 @@ This limit decisively rules out strongly self-interacting dark matter (SIDM) mod
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-```
-               THE BULLET CLUSTER (1E 0657-56) MERGER GEOMETRY
-   N (kpc)
-    +400 +
-         |             MAIN CLUSTER                          BULLET CLUSTER
-    +200 +           .-------------.                      .-----------.
-         |          /  (@) Galaxies \                    / (@) Galaxies\
-       0 +---------|---(+++)---------|------------------|---(+++)------|-------->
-         |          \  DM Peak      /    <==========     \  DM Peak   /  Merge Axis
-    -200 +           '-------------'     GAS BOW SHOCK    '-----------'
-         |                                .--------.
-    -400 +                               ( X-RAY    )
-         |                               ( GAS PEAK )  M = 3 Shock
-         +===+===========+===========+===='--------'====+===========+===========+
-           -600        -400        -200         0         +200        +400
-                                  Projected Distance (kpc)
-
-             1D SURFACE DENSITY PROFILES ALONG THE MERGER AXIS
-   Surface Density Sigma (arb)
-       ^
-       |                      [X-ray Gas]
-       |                      85% of Baryons
-       |                           /\
-       |                          /  \                 [Lensing DM Peak]
-       |                         /    \                     /\
-       |                        /      \                   /  \
-       |                       /   ||   \                 /    \
-       |    [Lensing DM Peak] /    ||    \               /  (@) \
-       |          /\         /     ||     \             / Galaxies\
-       |         /  \       /      ||      \           /            \
-       |        / (@)\     /       ||       \         /              \
-       +=======+======+===+========++========+=======+================+======>
-             Main Cluster          Shock Front     Bullet Sub-cluster  Position
-              Mass Peak             (Mach 3)           Mass Peak
-```
+The same figure shows the merger geometry: the bullet subcluster moved through the main cluster from left to right, its gas lags behind the galaxies and the lensing mass, and a bow shock with Mach number about 3 runs ahead of the gas.
 
 ### Blackboard Presentation Script for the Oral Examination
 1. Draw the horizontal merger axis across the board. Sketch two clumps representing the main cluster on the left and the bullet sub-cluster on the right.
@@ -223,7 +179,6 @@ This limit decisively rules out strongly self-interacting dark matter (SIDM) mod
 *Figure 3 - Comparison between modified gravity predictions and observed gravitational shear.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -235,11 +190,9 @@ This limit decisively rules out strongly self-interacting dark matter (SIDM) mod
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Coma cluster]]
 - [[Modified gravity alternatives]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

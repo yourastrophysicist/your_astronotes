@@ -4,8 +4,6 @@ title: "Lab_High-Energy_MOC"
 ---
 # High Energy Astrophysics Laboratory - Map of Content
 
-A.Y. 2025/2026, **Prof. Stefano Ciroi**, University of Padova.
-
 The central thread of this course is a single question:
 - **how do we detect, measure, and interpret radiation from the most violent objects in the universe?**
 
@@ -117,10 +115,10 @@ The extreme sources we observe.
 
 Canonical and modern arXiv astro-ph.HE benchmark papers underlying the accretion, jet, and reverberation physics above.
 
-- [[Shakura_Sunyaev_1973_Thin_Accretion_Disk_Theory\|Shakura & Sunyaev (1973) - Black Holes in Binary Systems]] - $\alpha$-disk theory, $T(r)\propto r^{-3/4}$ derivation
-- [[Blandford_Znajek_1977_Electromagnetic_Extraction_Kerr_BH\|Blandford & Znajek (1977) - Electromagnetic Extraction from Kerr Black Holes]] - spin-powered jet mechanism, membrane paradigm
-- [[Fabian_2009_Broad_Iron_Line_Reverberation_1H0707-495\|Fabian et al. (2009) - Broad Iron Line Reverberation in 1H0707-495]] - X-ray reverberation lag, compact corona geometry
-- [[Blandford_Meier_Readhead_2019_Relativistic_AGN_Jets\|Blandford, Meier & Readhead (2019) - Relativistic Jets from Active Galactic Nuclei]] - unified jet-launching review, MAD state, blazar beaming
+- [[Shakura_Sunyaev_1973_Thin_Accretion_Disk_Theory|Shakura & Sunyaev (1973) - Black Holes in Binary Systems]] - $\alpha$-disk theory, $T(r)\propto r^{-3/4}$ derivation
+- [[Blandford_Znajek_1977_Electromagnetic_Extraction_Kerr_BH|Blandford & Znajek (1977) - Electromagnetic Extraction from Kerr Black Holes]] - spin-powered jet mechanism, membrane paradigm
+- [[Fabian_2009_Broad_Iron_Line_Reverberation_1H0707-495|Fabian et al. (2009) - Broad Iron Line Reverberation in 1H0707-495]] - X-ray reverberation lag, compact corona geometry
+- [[Blandford_Meier_Readhead_2019_Relativistic_AGN_Jets|Blandford, Meier & Readhead (2019) - Relativistic Jets from Active Galactic Nuclei]] - unified jet-launching review, MAD state, blazar beaming
 
 ---
 
@@ -405,62 +403,7 @@ Every single X-ray telescope diagram, detector schematic, XSPEC spectral fit, Sw
 | `![xray_detector_p4_img3.png](../assets/images/xray_detector_p4_img3.png)` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
 | `![xray_detector_p5_page.png](../assets/images/xray_detector_p5_page.png)` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
 
-
 ---
-
-<!-- moc-sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-Every zettel in this map ends with a short sourced section: a definition quoted from Wikipedia (44 zettels) or from the abstract of an arXiv review (5 zettels), and, where a free figure exists, the credited lead figure of the Wikipedia article (Wikimedia Commons) or a figure from an openly licensed arXiv paper. The lecture-slide figures above are unchanged.
-
-| Zettel | Wikipedia | arXiv review | Figure |
-|---|---|---|---|
-| [[A Brief History of X-ray and Gamma-ray Missions]] | [X-ray astronomy](https://en.wikipedia.org/wiki/X-ray_astronomy) |  | Commons |
-| [[Accretion onto compact objects]] | [Accretion (astrophysics)](https://en.wikipedia.org/wiki/Accretion_%28astrophysics%29) |  | Commons |
-| [[Angular Resolution]] | [Angular resolution](https://en.wikipedia.org/wiki/Angular_resolution) |  | Commons |
-| [[Appendix A - Optical telescopes]] | [Optical telescope](https://en.wikipedia.org/wiki/Optical_telescope) |  |  |
-| [[Appendix B - Aberrations]] | [Optical aberration](https://en.wikipedia.org/wiki/Optical_aberration) |  | Commons |
-| [[Appendix C - Telescope configurations]] | [Cassegrain reflector](https://en.wikipedia.org/wiki/Cassegrain_reflector) |  | Commons |
-| [[Appendix D - Gratings and spectrographs]] | [Diffraction grating](https://en.wikipedia.org/wiki/Diffraction_grating) |  | Commons |
-| [[Appendix E - Astronomical coordinates]] | [Astronomical coordinate systems](https://en.wikipedia.org/wiki/Astronomical_coordinate_systems) |  | Commons |
-| [[Astrostatistics]] | [Astrostatistics](https://en.wikipedia.org/wiki/Astrostatistics) |  |  |
-| [[Atmospheric transmission]] | [Atmospheric window](https://en.wikipedia.org/wiki/Atmospheric_window) |  | Commons |
-| [[Blandford-Znajek Mechanism]] | [Blandford–Znajek process](https://en.wikipedia.org/wiki/Blandford%E2%80%93Znajek_process) | [arXiv:1812.06025](https://arxiv.org/abs/1812.06025) | Commons |
-| [[Bragg Reflection]] | [Bragg's law](https://en.wikipedia.org/wiki/Bragg%27s_law) |  |  |
-| [[Bremsstrahlung]] | [Bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung) |  | Commons |
-| [[CCD readout]] | [Charge-coupled device](https://en.wikipedia.org/wiki/Charge-coupled_device) |  | Commons |
-| [[CCDs for X-rays]] | [X-ray telescope](https://en.wikipedia.org/wiki/X-ray_telescope) |  | Commons |
-| [[Charge-Coupled Device]] | [Charge-coupled device](https://en.wikipedia.org/wiki/Charge-coupled_device) |  | Commons |
-| [[Coded Mask]] | [Coded aperture](https://en.wikipedia.org/wiki/Coded_aperture) |  | Commons |
-| [[Compton and Inverse Compton]] | [Compton scattering](https://en.wikipedia.org/wiki/Compton_scattering) |  | Commons |
-| [[Compton scattering and pair production]] | [Pair production](https://en.wikipedia.org/wiki/Pair_production) |  | Commons |
-| [[Compton Telescope]] | [Compton telescope](https://en.wikipedia.org/wiki/Compton_telescope) |  | Commons |
-| [[Distributions]] | [Probability distribution](https://en.wikipedia.org/wiki/Probability_distribution) |  | Commons |
-| [[Effective Area]] | [Aperture (antenna)](https://en.wikipedia.org/wiki/Aperture_%28antenna%29) |  |  |
-| [[Fitting]] | [Curve fitting](https://en.wikipedia.org/wiki/Curve_fitting) |  | Commons |
-| [[Grazing incidence]] | [Wolter telescope](https://en.wikipedia.org/wiki/Wolter_telescope) |  | Commons |
-| [[Innermost Stable Circular Orbit ISCO]] | [Innermost stable circular orbit](https://en.wikipedia.org/wiki/Innermost_stable_circular_orbit) | [arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019) |  |
-| [[Kerr Metric Horizon and Ergosphere Geometry]] | [Kerr metric](https://en.wikipedia.org/wiki/Kerr_metric) | [arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019) | Commons |
-| [[Luminosity and Flux for -Instrumentations]] | [Luminosity](https://en.wikipedia.org/wiki/Luminosity) |  | Commons |
-| [[Luminosity]] | [Luminosity](https://en.wikipedia.org/wiki/Luminosity) |  | Commons |
-| [[Mechanical Collimator]] | [Collimator](https://en.wikipedia.org/wiki/Collimator) |  |  |
-| [[p-value]] | [P-value](https://en.wikipedia.org/wiki/P-value) |  |  |
-| [[Photoelectric absorption]] | [Photoelectric effect](https://en.wikipedia.org/wiki/Photoelectric_effect) |  | Commons |
-| [[Point Spread Function (PSF)]] | [Point spread function](https://en.wikipedia.org/wiki/Point_spread_function) |  | Commons |
-| [[Processes of photon-matter interaction]] | [Gamma ray](https://en.wikipedia.org/wiki/Gamma_ray) |  | Commons |
-| [[Quantum efficiency]] | [Quantum efficiency](https://en.wikipedia.org/wiki/Quantum_efficiency) |  | Commons |
-| [[Radiative Processes]] | [Radiative transfer](https://en.wikipedia.org/wiki/Radiative_transfer) |  |  |
-| [[Rayleigh criterion]] | [Angular resolution](https://en.wikipedia.org/wiki/Angular_resolution) |  | Commons |
-| [[Relativistic Iron Line Profiles]] | [Accretion disk](https://en.wikipedia.org/wiki/Accretion_disk) | [arXiv:1302.3260](https://arxiv.org/abs/1302.3260) | Commons |
-| [[Seeing Effect]] | [Astronomical seeing](https://en.wikipedia.org/wiki/Astronomical_seeing) | [arXiv:1201.5741](https://arxiv.org/abs/1201.5741) | Commons |
-| [[Signal-Noise Ratio]] | [Signal-to-noise ratio](https://en.wikipedia.org/wiki/Signal-to-noise_ratio) |  | Commons |
-| [[Synchroton]] | [Synchrotron radiation](https://en.wikipedia.org/wiki/Synchrotron_radiation) |  |  |
-| [[Telescope resolving power]] | [Angular resolution](https://en.wikipedia.org/wiki/Angular_resolution) |  | Commons |
-| [[The p-n junction]] | [P–n junction](https://en.wikipedia.org/wiki/P%E2%80%93n_junction) |  | Commons |
-| [[Wolter Telescope]] | [Wolter telescope](https://en.wikipedia.org/wiki/Wolter_telescope) |  | Commons |
-| [[X-ray diffraction grating]] | [Diffraction grating](https://en.wikipedia.org/wiki/Diffraction_grating) |  | Commons |
-
-<!-- /moc-sources:wiki-arxiv -->
 
 ## High Energy Astrophysics Laboratory Oral Exam Defense Preparation Matrix
 
@@ -508,7 +451,6 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
   4. **Ancillary Response File (ARF)**, $A(E)$ [cm$^2$]: Contains the energy-dependent effective area: $A(E) = A_{\rm geo} \times R_{\rm mirror}^2(E) \times T_{\rm filter}(E) \times {\rm QE}(E) \times {\rm EEF}(r_{\rm src})$.
   5. **Redistribution Matrix File (RMF)**, $R(I, E)$ [dimensionless]: The probability that a photon of true energy $E$ is detected in instrumental channel $I$. Encodes detector gain, energy resolution, escape peaks, and fluorescent sub-threshold losses.
   6. **Fit Statistics**: For high counts ($C_I \ge 20$), use Pearson $\chi^2$: $\chi^2 = \sum_I \frac{(C_I - M_I)^2}{\sigma_I^2}$. For low counts ($C_I < 20$), Poisson statistics govern, use the **Cash statistic** (C-stat): $C = 2 \sum_I (M_I - C_I \ln M_I)$, which avoids bias from artificial data binning.
-
 
 ---
 

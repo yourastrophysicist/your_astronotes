@@ -6,7 +6,7 @@ title: "PCA spectral classification of galaxies"
 
 ## 1. Mathematical Principles of Spectral PCA
 
-**Principal Component Analysis (PCA)** is an objective, model-independent mathematical technique that reduces the high dimensionality of galaxy spectra ($M \sim 10^3$ to $10^4$ wavelength channels) to a small set of orthogonal basis vectors called **eigenspectra** (Connolly et al. 1995, Folkes et al. 1999, Madgwick et al. 2002).
+**Principal Component Analysis (PCA)** is an objective, model-independent mathematical technique that reduces the high dimensionality of galaxy spectra ($M \sim 10^3$ to $10^4$ wavelength channels) to a small set of orthogonal basis vectors called **eigenspectra** (Connolly et al. 1995; Folkes et al. 1999; Madgwick et al. 2002).
 
 ### Step 1 - Normalization and Matrix Formulation
 Consider a flux-calibrated spectroscopic sample of $N$ galaxies, each observed at $M$ rest-frame wavelength bins $\lambda_j$ ($j = 1, \dots, M$). Each galaxy spectrum is represented by a vector $\mathbf{f}_i \in \mathbb{R}^M$.
@@ -54,13 +54,13 @@ $$a_{ik} = (\tilde{\mathbf{f}}_i - \bar{\mathbf{f}}) \cdot \mathbf{e}_k = \sum_{
 
 ## 2. Physical Meaning of the Dominant Eigenspectra
 
-In optical surveys (SDSS and 2dFGRS across $3700\,$\AA\ to $7000\,$\AA), the first two eigenspectra capture more than $85\%$ of the total variance across all galaxy types.
+In optical surveys (SDSS and 2dFGRS across $3700\,$Å\ to $7000\,$Å), the first two eigenspectra capture more than $85\%$ of the total variance across all galaxy types.
 
 ### Eigenspectrum 1 (PC1 - Stellar Age and Metallicity)
 - Accounts for approximately $60\%$ to $70\%$ of the total population variance
-- Characterized by the overall continuum slope and the $4000\,$\AA\ break ($D_n 4000$)
+- Characterized by the overall continuum slope and the $4000\,$Å\ break ($D_n 4000$)
 - Shows prominent stellar absorption lines including Ca II H&K ($\lambda\lambda 3934, 3968$), the G-band ($\lambda 4304$), and Mg b ($\lambda 5175$)
-- Positive $a_1$ corresponds to an old, metal-rich, passive stellar population (elliptical galaxies). Negative $a_1$ corresponds to a young, blue stellar continuum (late-type spiral disks)
+- Positive $a_1$ corresponds to an old, metal-rich, passive stellar population (elliptical galaxies); negative $a_1$ corresponds to a young, blue stellar continuum (late-type spiral disks)
 
 ### Eigenspectrum 2 (PC2 - Instantaneous Star Formation and Gas Ionization)
 - Accounts for approximately $15\%$ to $20\%$ of the total population variance
@@ -90,10 +90,10 @@ which represents the ratio of current star formation rate to the past-average st
 
 ### The Four Spectral Classes
 Based on $\eta$, the 2dFGRS sample is partitioned into four distinct physical types.
-- **Type 1 ($\eta < -1.4$)** - Passive early-type galaxies (E and S0). Dominated by old stellar populations, zero nebular emission, $b < 0.1$, $H\alpha$ equivalent width $\mathrm{EW}(H\alpha) < 2\,$\AA.
+- **Type 1 ($\eta < -1.4$)** - Passive early-type galaxies (E and S0). Dominated by old stellar populations, zero nebular emission, $b < 0.1$, $H\alpha$ equivalent width $\mathrm{EW}(H\alpha) < 2\,$Å.
 - **Type 2 ($-1.4 \le \eta < 0.2$)** - Early-type spirals (Sa and Sb). Modest ongoing star formation, weak emission lines, $0.1 \le b < 0.5$.
 - **Type 3 ($0.2 \le \eta < 3.5$)** - Late-type spirals (Sc and Sd). Vigorous star formation, prominent emission lines, $0.5 \le b < 1.5$.
-- **Type 4 ($\eta \ge 3.5$)** - Starburst galaxies and irregulars. Dominated by recent massive bursts, intense emission lines, $b > 2.0$, $\mathrm{EW}(H\alpha) > 50\,$\AA.
+- **Type 4 ($\eta \ge 3.5$)** - Starburst galaxies and irregulars. Dominated by recent massive bursts, intense emission lines, $b > 2.0$, $\mathrm{EW}(H\alpha) > 50\,$Å.
 
 ---
 
@@ -101,31 +101,18 @@ Based on $\eta$, the 2dFGRS sample is partitioned into four distinct physical ty
 
 When sketching the PCA spectral classification plane on the blackboard.
 
-```text
-       a_2 (Emission lines / SFR)
-         ^
-     1.0 |                * Type 4 (Starbursts)
-         |               *
-     0.5 |              *   Type 3 (Late Spirals Sc/Sd)
-         |             *
-     0.0 +============*==============================> a_1 (Continuum slope / Age)
-         |           *   Type 2 (Early Spirals Sa/Sb)
-    -0.5 |          *
-         |         * Type 1 (Passive E/S0)
-    -1.0 |        /
-         +======-+======-+======-+======-+======-+
-        -1.0   -0.5     0.0     0.5     1.0     1.5
+![paper_connolly1995_fig6.png](../../assets/images/paper_connolly1995_fig6.png)
 
-         Rotated axis eta = a1*cos(-20 deg) + a2*sin(-20 deg)
-         Tilted by theta = -20 degrees relative to horizontal
-```
+*The original eigenspectrum classification. Galaxy SEDs projected onto the first eigenspectra, (a) and (b) in the planes of the expansion coefficients, (c) the mixing angles: types from E and S0 through Sa, Sb, Sc to starbursts lie along a one-parameter sequence. Connolly et al. (1995), Fig. 6, [arXiv:astro-ph/9411044](https://arxiv.org/abs/astro-ph/9411044).*
+
+The rotated axis $\eta = a_1\cos\theta + a_2\sin\theta$, with $\theta \approx -20^\circ$, runs along this sequence.
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Amplitude $a_1$ (PC1), increasing toward older, redder stellar populations
 - **Vertical Axis** - Amplitude $a_2$ (PC2), increasing toward higher emission-line equivalent widths
 - **Data Sequence** - Continuous diagonal distribution running from bottom-left (Type 1 passive) to top-right (Type 4 starburst)
 - **Rotated Coordinate $\eta$** - Draw the tilted axis passing through the centroid at angle $\theta = -20^\circ$
-- **Spectral Inset Sketches** - Draw PC1 showing a steep drop at the $4000\,$\AA\ break. Draw PC2 showing emission spikes at $[O\,II]\,\lambda 3727$ and $H\alpha\,\lambda 6563$
+- **Spectral Inset Sketches** - Draw PC1 showing a steep drop at the $4000\,$Å\ break; draw PC2 showing emission spikes at $[O\,II]\,\lambda 3727$ and $H\alpha\,\lambda 6563$
 
 ---
 
@@ -208,7 +195,6 @@ When sketching the PCA spectral classification plane on the blackboard.
 ![gal_pca-16.png](../../assets/images/gal_pca-16.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -219,12 +205,10 @@ When sketching the PCA spectral classification plane on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[CAS galaxy classification]]
 - [[Color bimodality of galaxies]]
 - [[Eigenspectra and spectral types]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

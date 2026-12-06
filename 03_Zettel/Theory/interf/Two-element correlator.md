@@ -31,7 +31,7 @@ $$V_i(t) \propto E(\mathbf r_i, t)$$
 so the time-averaged product is the field correlation:
 $$\langle V_1 V_2 \rangle \propto \langle E^*(\mathbf r_1, t) E(\mathbf r_2, t) \rangle = \Gamma_{12}$$
 
-which is the **mutual coherence function** of [[Coherence function and visibility\|that zettel]] — equivalently, the visibility.
+which is the **mutual coherence function** of [[Coherence function and visibility|that zettel]] — equivalently, the visibility.
 
 so the correlator literally computes the visibility.
 
@@ -117,11 +117,20 @@ BookAI also emphasizes that the correlator output is not an image. it is a table
 
 ## scientific figure
 
-![07_Images/Interferometry/radio_interferometer_signal_chain.svg](../../../assets/images/radio_interferometer_signal_chain.svg)
+![radio_interferometer_signal_chain.svg](../../../assets/images/radio_interferometer_signal_chain.svg)
 
 reading cue: the correlator is where two voltage streams become one visibility. the multiplication and time average estimate $R_{ij}(\tau)$, which is the observable behind aperture synthesis.
 
 source: local study diagram generated from the standard radio interferometer signal chain.
+
+## see also
+
+- [[Radio interferometer architecture]]
+- [[Heterodyne vs direct detection]]
+- [[Coherence function and visibility]]
+- [[CLEAN algorithm]]
+- [[Astronomical_Interferometry_MOC]]
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -133,17 +142,6 @@ source: local study diagram generated from the standard radio interferometer sig
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Radio interferometer architecture]]
-- [[Heterodyne vs direct detection]]
-- [[Coherence function and visibility]]
-- [[CLEAN algorithm]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[Digitization quantization and timing in radio interferometry]]
@@ -155,5 +153,4 @@ source: local study diagram generated from the standard radio interferometer sig
 - [[Radio telescope components]]
 - [[Wiener-Khinchin theorem]]
 - [[Astronomical_Interferometry_MOC]]
-
 

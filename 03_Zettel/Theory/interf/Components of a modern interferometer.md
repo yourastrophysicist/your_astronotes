@@ -8,14 +8,14 @@ a modern optical/IR interferometer is a complex chain of subsystems. each addres
 
 ## the chain (light path)
 
-```
-SOURCE →
-  TELESCOPE (collect light, optionally AO-corrected) →
-  BEAM LINE (transport over baseline) →
-  DELAY LINE (path-length equalization) →
-  BEAM COMBINER (produce interference) →
-  DETECTOR (record fringes) →
-  CORRELATOR (compute visibilities)
+```mermaid
+flowchart LR
+    A["source"] --> B["telescope: collects light, optional AO"]
+    B --> C["beam line: transport over the baseline"]
+    C --> D["delay line: equalise path lengths"]
+    D --> E["beam combiner: interference"]
+    E --> F["detector: records fringes"]
+    F --> G["correlator: computes visibilities"]
 ```
 
 each step has real engineering challenges. lose the alignment at any point and the fringe vanishes.
@@ -125,6 +125,16 @@ the chain works because each component handles one specific problem:
 
 a modern interferometer is *systems engineering on a heroic scale*. understanding any one component without the others is an incomplete picture.
 
+## see also
+
+- [[Delay lines and path-length equalization]]
+- [[Beam combiners]]
+- [[Fringe tracking]]
+- [[VLTI Very Large Telescope Interferometer]]
+- [[CHARA array]]
+- [[Astronomical_Interferometry_MOC]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -136,18 +146,6 @@ a modern interferometer is *systems engineering on a heroic scale*. understandin
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Delay lines and path-length equalization]]
-- [[Beam combiners]]
-- [[Fringe tracking]]
-- [[VLTI Very Large Telescope Interferometer]]
-- [[CHARA array]]
-- [[Astronomical_Interferometry_MOC]]
-
-
-
 ## Linked References
 
 - [[Beam combiners]]
@@ -163,5 +161,4 @@ a modern interferometer is *systems engineering on a heroic scale*. understandin
 - [[Heterodyne vs direct detection]]
 - [[Michelson stellar interferometer]]
 - [[Astronomical_Interferometry_MOC]]
-
 

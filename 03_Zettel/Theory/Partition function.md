@@ -42,11 +42,24 @@ quick-and-dirty: for most species below $T = 10^4$ K, $Z_i \approx g_i^{\rm grou
 ## Figures
 
 ![spec_notes_fig2-02_partition_function_of_h_i_solid.png](../../assets/images/spec_notes_fig2-02_partition_function_of_h_i_solid.png)
-*Figure 2.2 of Ciroi's notes: Partition function of H I (solid red) and Na I (dashed green) according to Irwin (1981).* (Ciroi's notes, p. 22)
+*Figure 2.2 of Ciroi's notes: Partition function of H I (solid red) and Na I (dashed green) according to Irwin (1981).* (notes p. 22)
 
 ![spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png](../../assets/images/spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png)
-*Figure 2.8 of Ciroi's notes: The sodium partition functions calculated by Irwin (1981).* (Ciroi's notes, p. 28)
+*Figure 2.8 of Ciroi's notes: The sodium partition functions calculated by Irwin (1981).* (notes p. 28)
 <!-- /spec-figures -->
+
+## see also
+
+- [[Boltzmann equation in spectroscopy]]
+- [[Saha ionisation equation]]
+- [[Statistical weight g]]
+- [[Population of excited levels]]
+- [[Number density and energy density at thermal equilibrium]] — analogous in cosmological / photon-gas context
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 28, 30, 32, 33
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -58,17 +71,6 @@ quick-and-dirty: for most species below $T = 10^4$ K, $Z_i \approx g_i^{\rm grou
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Boltzmann equation in spectroscopy]]
-- [[Saha ionisation equation]]
-- [[Statistical weight g]]
-- [[Population of excited levels]]
-- [[Number density and energy density at thermal equilibrium]] - analogous in cosmological / photon-gas context
-
-
-
 ## Linked References
 
 - [[Boltzmann equation in spectroscopy]]
@@ -76,5 +78,4 @@ quick-and-dirty: for most species below $T = 10^4$ K, $Z_i \approx g_i^{\rm grou
 - [[Saha ionisation equation]]
 - [[Statistical weight g]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

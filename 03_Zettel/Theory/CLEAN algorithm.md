@@ -112,7 +112,7 @@ these are better for some sources (very extended, complex) but CLEAN remains the
 
 ## scientific figure
 
-![07_Images/Interferometry/nrao_snapshot_dirty_image.jpg](../../assets/images/nrao_snapshot_dirty_image.jpg)
+![nrao_snapshot_dirty_image.jpg](../../assets/images/nrao_snapshot_dirty_image.jpg)
 
 reading cue: CLEAN starts from a dirty image like this: real sky convolved with the dirty beam. the algorithm removes scaled dirty-beam copies from the brightest residuals, then restores the model with a clean Gaussian beam.
 

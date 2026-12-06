@@ -114,22 +114,9 @@ This definitive measurement confirmed the stellar dynamical mass and proved that
 
 ### Graph 1. The S-Shaped Keplerian Rotation Curve Along the Slit
 
-```
-  v_LOS - v_sys (km/s)
-     ^
-+400 |                                 * * * (Keplerian peak at r ~ 0.1'')
-     |                             *
-+200 |                         *
-     |                     *
- 0.0 | . . . . . x . . . . + . . . . x . . . . (Nucleus - steep velocity shear)
-     |               *
--200 |           *
-     |       *
--400 | * * * (Receding side)
-     +=========================================================================>
-      -0.5        -0.3        -0.1        0.0        +0.1        +0.3        +0.5
-                         Position along slit (arcsec)
-```
+![gas_disk_smbh_rotation_and_dispersion.png](../../assets/images/gas_disk_smbh_rotation_and_dispersion.png)
+
+*Gas-disk model of M87 computed here (M• = 6.5×10⁹ M☉, D = 16.8 Mpc, i = 42°, inner edge at 3 pc, 0.1″ FWHM PSF along the slit). Left, the S-shaped Keplerian curve, whose peak is lowered and moved outward by the PSF. Right, the observed dispersion: the PSF blends both sides of the disk at the centre into a peak far above the intrinsic 40 km/s.*
 
 Blackboard presentation notes
 - Outside $r_{\text{infl}}$ ($R > 0.3''$) - Gas rotation curve flattens as the stellar potential dominates.
@@ -137,20 +124,7 @@ Blackboard presentation notes
 
 ### Graph 2. The Central Velocity Dispersion Peak (Beam Smearing)
 
-```
-  sigma_obs (km/s)
-     ^
- 350 |                     *  *  (Central peak from PSF beam smearing)
-     |                  *        *
- 250 |               *              *
-     |            *                    *
- 150 |         *                          *
-     |        *                            *
-  50 |=======*                              *==================================
-     |  True intrinsic gas dispersion sigma_gas ~ 30 - 50 km/s
-   0 +=========================================================================>
-      -0.4        -0.2         0.0        +0.2        +0.4   Slit Position (arcsec)
-```
+The right panel of the figure above shows the central dispersion peak produced by beam smearing. Away from the nucleus the observed dispersion falls back to the intrinsic gas value of about 30 to 50 km/s.
 
 Key quantitative points for the blackboard
 - Intrinsic gas dispersion is low ($\sigma_g \sim 30 - 50 \text{ km s}^{-1}$, cold disk).
@@ -242,7 +216,6 @@ Key quantitative points for the blackboard
 ![eht2019_M87_image_17.png](../../assets/images/eht2019_M87_image_17.png)
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -254,12 +227,10 @@ Key quantitative points for the blackboard
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Galactic Center Sgr A and S-stars]]
 - [[Ionized gas kinematics]]
 - [[Stellar dynamics SMBH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

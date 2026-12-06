@@ -41,7 +41,7 @@ fit in $\tilde x$, then transform back. avoids ill-conditioning. for power-law d
 ### 4. choose linear vs nonlinear LSQ
 
 - model linear in parameters → [[Linear least squares]] (closed-form solution)
-- model nonlinear in parameters → [[Non-linear fitting with scipy\|scipy.optimize.curve_fit]] or `least_squares`
+- model nonlinear in parameters → [[Non-linear fitting with scipy|scipy.optimize.curve_fit]] or `least_squares`
 
 if the model can be **linearized** by a transformation (e.g. $y = A e^{-\lambda x} \to \log y = \log A - \lambda x$), do it, much faster and more stable. but check that the transformation respects the noise structure (homoscedastic on the linear scale becomes heteroscedastic on the log scale, and vice versa).
 
@@ -49,9 +49,9 @@ if the model can be **linearized** by a transformation (e.g. $y = A e^{-\lambda 
 
 for nonlinear LSQ, $\boldsymbol\theta_0$ matters. heuristics:
 
-- **Gaussian fit**: $\mu_0 = $ data argmax, $\sigma_0 = $ FWHM/2.35, $A_0 = $ data max
+- **Gaussian fit**: $\mu_0 =$ data argmax, $\sigma_0 =$ FWHM/2.35, $A_0 =$ data max
 - **exponential decay**: $\lambda_0 = -\ln(y_{\rm late}/y_{\rm early})/(x_{\rm late} - x_{\rm early})$, $A_0 = y_{\rm early}$
-- **sinusoid**: $\omega_0$ from FFT peak, $A_0 = $ amplitude, $\phi_0$ from phase of FFT peak
+- **sinusoid**: $\omega_0$ from FFT peak, $A_0 =$ amplitude, $\phi_0$ from phase of FFT peak
 
 if `curve_fit` fails to converge from a "reasonable" guess, the problem is usually a missing factor of $2\pi$, a sign convention, or a bug in the model function.
 
@@ -146,17 +146,6 @@ for name, val, err in zip(['A', 'λ', 'C'], popt, sigma_p):
     print(f"{name} = {val:.4g} ± {err:.4g}")
 ```
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Curve fitting|500](https://commons.wikimedia.org/wiki/Special:FilePath/Regression_pic_assymetrique.gif?width=600)
-*Lead figure of the Wikipedia article Curve fitting* ([Commons file page](https://commons.wikimedia.org/wiki/File:Regression_pic_assymetrique.gif), Cdang (Christophe Dang Ngoc Chan), CC BY-SA 3.0, as used on the Wikipedia article [Curve fitting](https://en.wikipedia.org/wiki/Curve_fitting))
-
-- **Curve fitting**. "Curve fitting is the process of constructing a curve, or mathematical function, that has the best fit to a series of data points, possibly subject to constraints. Curve fitting can involve either interpolation, where an exact fit to the data is required, or smoothing, in which a "smooth" function is constructed that approximately fits the data." ([Wikipedia](https://en.wikipedia.org/wiki/Curve_fitting))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Linear least squares]]
@@ -168,9 +157,17 @@ for name, val, err in zip(['A', 'λ', 'C'], popt, sigma_p):
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Curve fitting|500](https://commons.wikimedia.org/wiki/Special:FilePath/Regression_pic_assymetrique.gif?width=600)
+*Lead figure of the Wikipedia article Curve fitting* ([Commons file page](https://commons.wikimedia.org/wiki/File:Regression_pic_assymetrique.gif), Cdang (Christophe Dang Ngoc Chan), CC BY-SA 3.0, as used on the Wikipedia article [Curve fitting](https://en.wikipedia.org/wiki/Curve_fitting))
+
+- **Curve fitting**. "Curve fitting is the process of constructing a curve, or mathematical function, that has the best fit to a series of data points, possibly subject to constraints. Curve fitting can involve either interpolation, where an exact fit to the data is required, or smoothing, in which a "smooth" function is constructed that approximately fits the data." ([Wikipedia](https://en.wikipedia.org/wiki/Curve_fitting))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Mathematical_Numerical_Methods_MOC]]
-
 

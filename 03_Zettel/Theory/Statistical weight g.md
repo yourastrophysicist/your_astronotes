@@ -48,18 +48,14 @@ the factor of $2$ in the numerator is the spin degeneracy of the free electron. 
 generalisation that includes all populated levels at temperature $T$:
 $$Z(T) = \sum_i g_i\,e^{-E_i/k_BT}$$
 
-at low $T$, $Z \approx g_{\rm ground}$ (only ground populated). at high $T$, more excited levels contribute. used in Saha when many levels are populated. tabulated in atomic-data libraries (NIST ASD, VALD).
+at low $T$, $Z \approx g_{\rm ground}$ (only ground populated). at high $T$, more excited levels contribute. used in Saha when many levels are populated; tabulated in atomic-data libraries (NIST ASD, VALD).
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
+<!-- spec-figures -->
+## Figures
 
-![Degenerate energy levels|500](https://commons.wikimedia.org/wiki/Special:FilePath/Degenerate_energy_levels.svg?width=600)
-*A visual representation of degenerate energy levels in a quantum system* ([Commons file page](https://commons.wikimedia.org/wiki/File:Degenerate_energy_levels.svg), Anypodetos, CC BY-SA 4.0, as used on the Wikipedia article [Degenerate energy levels](https://en.wikipedia.org/wiki/Degenerate_energy_levels))
-
-- **Degenerate energy levels**. "In quantum mechanics, an energy level is degenerate if it corresponds to two or more different measurable states of a quantum system. Conversely, two or more different states of a quantum mechanical system are said to be degenerate if they give the same value of energy upon measurement." ([Wikipedia](https://en.wikipedia.org/wiki/Degenerate_energy_levels))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+![wiki_Degenerate_energy_levels.png](../../assets/images/wiki_Degenerate_energy_levels.png)
+*lead figure of the Wikipedia article [Degenerate energy levels](https://en.wikipedia.org/wiki/Degenerate_energy_levels). [Degenerate energy levels.svg](https://commons.wikimedia.org/wiki/File:Degenerate_energy_levels.svg), Anypodetos, CC BY-SA 4.0, via Wikimedia Commons.*
+<!-- /spec-figures -->
 
 ## see also
 
@@ -71,8 +67,21 @@ at low $T$, $Z \approx g_{\rm ground}$ (only ground populated). at high $T$, mor
 - [[Saha ionisation equation]]
 - [[Partition function]]
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 7, 8
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Degenerate energy levels|500](https://commons.wikimedia.org/wiki/Special:FilePath/Degenerate_energy_levels.svg?width=600)
+*A visual representation of degenerate energy levels in a quantum system* ([Commons file page](https://commons.wikimedia.org/wiki/File:Degenerate_energy_levels.svg), Anypodetos, CC BY-SA 4.0, as used on the Wikipedia article [Degenerate energy levels](https://en.wikipedia.org/wiki/Degenerate_energy_levels))
+
+- **Degenerate energy levels**. "In quantum mechanics, an energy level is degenerate if it corresponds to two or more different measurable states of a quantum system. Conversely, two or more different states of a quantum mechanical system are said to be degenerate if they give the same value of energy upon measurement." ([Wikipedia](https://en.wikipedia.org/wiki/Degenerate_energy_levels))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Absorption coefficient and oscillator strength]]
@@ -85,5 +94,4 @@ at low $T$, $Z \approx g_{\rm ground}$ (only ground populated). at high $T$, mor
 - [[Russell-Saunders LS coupling]]
 - [[Saha ionisation equation]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

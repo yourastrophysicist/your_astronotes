@@ -8,7 +8,7 @@ when a star exhausts all viable thermonuclear fuel, gravity prevails uncontested
 
 ---
 
-## 1. core-collapse supernovae (massive stars - $M \ge 8 M_\odot$)
+## 1. core-collapse supernovae (massive stars: $M \ge 8 M_\odot$)
 
 massive stars synthesize elements up to iron in an onion-skin core structure. once the iron core reaches the Chandrasekhar limit ($M_{\text{core}} \approx 1.4 M_\odot$), two endothermic catastrophes trigger instantaneous core collapse:
 1. **photodisintegration**: high-energy gamma photons shatter iron nuclei into alpha particles and neutrons, draining thermal pressure:
@@ -72,19 +72,14 @@ astronomers classify supernovae observationally based on spectral features near 
 
 ---
 
-## worked example
+## see also
 
-the energy of a core collapse is the binding energy of the neutron star. for $M = 1.4\,M_\odot$ and $R = 12$ km:
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Solar evolution and final stages]]
+- [[Stellar nucleosynthesis]]
+- [[Type Ia supernovae as standard candles]]
+- [[Galactic Center]]
 
-$$E \simeq \frac{3}{5}\frac{GM^2}{R} = \frac{3.1 \times 10^{50}}{1.2 \times 10^4} = 2.6 \times 10^{46}\ \text{J} = 2.6 \times 10^{53}\ \text{erg}$$
-
-about 99% leaves as neutrinos, 1% ($10^{51}$ erg) is the kinetic energy of the ejecta, and only 0.01% ($10^{49}$ erg) is light.
-
-## where it goes wrong
-
-- the types are defined by the spectrum, not by the mechanism. Type Ib and Ic have no hydrogen but are core collapses, like Type II.
-- the Chandrasekhar limit ($1.44\,M_\odot$) is for white dwarfs. neutron stars have their own limit, a little above $2\,M_\odot$.
-- the neutrinos of SN 1987A arrived hours before the light, because the shock needs time to reach the surface.
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -96,17 +91,6 @@ about 99% leaves as neutrinos, 1% ($10^{51}$ erg) is the kinetic energy of the e
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Solar evolution and final stages]]
-- [[Stellar nucleosynthesis]]
-- [[Type Ia supernovae as standard candles]]
-- [[Galactic Center]]
-
-
-
 ## Linked References
 
 - [[Binary star evolution and mass transfer]]
@@ -115,5 +99,4 @@ about 99% leaves as neutrinos, 1% ($10^{51}$ erg) is the kinetic energy of the e
 - [[Stellar nucleosynthesis]]
 - [[Type Ia supernovae as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

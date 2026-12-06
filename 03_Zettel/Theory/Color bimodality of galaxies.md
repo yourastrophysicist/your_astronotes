@@ -87,33 +87,9 @@ Two physical pathways govern galaxy quenching.
 
 When sketching the color bimodality diagram on the blackboard.
 
-```text
-       u - r
-         ^
-     3.0 |                               ....... Red Sequence (E/S0)
-         |                        ....'''        Slope ~ -0.08
-     2.5 |                 ...''''
-         |           ...'''
-     2.2 + - - - - - - - - - - - - - - - - - - - Green Valley Divider (u - r = 2.22)
-         |
-     1.5 |                 =================     Blue Cloud (Spirals/Irr)
-         |          ======-                      Slope ~ -0.15
-     1.0 |   ======-
-         |
-     0.5 +===============+===============+===============+===============+
-        -16             -18             -20             -22             -24
-                               Absolute Magnitude M_r
+![colour_magnitude_bimodality_model.png](../../assets/images/colour_magnitude_bimodality_model.png)
 
-         Bimodal Histogram at Fixed M_r = -20.
-         Number
-           ^
-           |          * (Blue Peak)          * (Red Peak)
-           |         / \                    / \
-           |        /   \      _           /   \
-           |       /     \____/ \_________/     \
-           +======+========+===============+=====+=====> u - r
-                          1.4             2.2   2.5
-```
+*Illustrative two-population model of the u − r colour-magnitude plane, using the slopes quoted here (red sequence −0.08, blue cloud −0.15) and the Strateva et al. (2001) divider u − r = 2.22. Right, the colour distribution at M_r = −20 is bimodal. Compare the measured SDSS distribution in Baldry et al. (2004), [arXiv:astro-ph/0309710](https://arxiv.org/abs/astro-ph/0309710).*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Absolute magnitude $M_r$ from $-16$ to $-24$ (increasing luminosity to the right)
@@ -193,12 +169,11 @@ When sketching the color bimodality diagram on the blackboard.
 
 ![gal_lf3-22.png](../../assets/images/gal_lf3-22.png)
 
-
-
 ## where it goes wrong
 
 - the two peaks are clearer in $u - r$ than in $g - r$, because $u$ is more sensitive to young stars.
 - a red galaxy can be dusty and star-forming, not passive. a second colour, like $V - J$, separates the two.
+
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -210,7 +185,6 @@ When sketching the color bimodality diagram on the blackboard.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -233,5 +207,4 @@ When sketching the color bimodality diagram on the blackboard.
 - [[Surveys to remember]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

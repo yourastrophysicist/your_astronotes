@@ -135,15 +135,6 @@ $$\Omega_m = \frac{\Omega_b}{f_b} = \frac{0.049}{0.155} = 0.32$$
 - "cold" means non-relativistic at decoupling, not low temperature today.
 - rotation curves need dark matter on the outskirts of galaxies. the CMB needs it everywhere.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Dark matter**. "In astronomy and cosmology, dark matter is an invisible and hypothetical form of matter that does not interact with electromagnetic radiation, including light. Dark matter is implied by gravitational effects that cannot be explained by general relativity unless more matter is present than can be observed." ([Wikipedia](https://en.wikipedia.org/wiki/Dark_matter))
-- **Particle Dark Matter: Evidence, Candidates and Constraints**. "In this review article, we discuss the current status of particle dark matter, including experimental evidence and theoretical motivations. We discuss a wide array of candidates for particle dark matter, but focus on neutralinos in models of supersymmetry and Kaluza-Klein dark matter in models of universal extra dimensions." ([arXiv:hep-ph/0404175](https://arxiv.org/abs/hep-ph/0404175))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -154,7 +145,14 @@ $$\Omega_m = \frac{\Omega_b}{f_b} = \frac{0.049}{0.155} = 0.32$$
 - [[Hot vs cold dark matter]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Dark matter**. "In astronomy and cosmology, dark matter is an invisible and hypothetical form of matter that does not interact with electromagnetic radiation, including light. Dark matter is implied by gravitational effects that cannot be explained by general relativity unless more matter is present than can be observed." ([Wikipedia](https://en.wikipedia.org/wiki/Dark_matter))
+- **Particle Dark Matter: Evidence, Candidates and Constraints**. "In this review article, we discuss the current status of particle dark matter, including experimental evidence and theoretical motivations. We discuss a wide array of candidates for particle dark matter, but focus on neutralinos in models of supersymmetry and Kaluza-Klein dark matter in models of universal extra dimensions." ([arXiv:hep-ph/0404175](https://arxiv.org/abs/hep-ph/0404175))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic_inventory_baryons]]
@@ -171,5 +169,4 @@ $$\Omega_m = \frac{\Omega_b}{f_b} = \frac{0.049}{0.155} = 0.32$$
 - [[Press-Schechter halo mass function]]
 - [[Strong vs weak lensing]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
-
 

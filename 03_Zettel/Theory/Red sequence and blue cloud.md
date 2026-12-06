@@ -5,7 +5,7 @@ tags: ""
 ---
 # Red Sequence and Blue Cloud
 
-In the optical color-magnitude diagram (CMD) and color-stellar mass plane, the extragalactic population segregates into two distinct, fundamentally different regimes - the Red Sequence and the Blue Cloud. This color bimodality, discovered conclusively in wide-field digital surveys such as the Sloan Digital Sky Survey (SDSS, Strateva et al. 2001, Baldry et al. 2004) and the Two-Degree Field Galaxy Redshift Survey (2dFGRS), demonstrates that galaxies do not occupy a continuous spectrum of star-forming states. Instead, galaxies naturally partition into passively evolving early-type systems (red sequence) and actively star-forming late-type disks (blue cloud), separated by an underdense transition zone known as the Green Valley.
+In the optical color-magnitude diagram (CMD) and color-stellar mass plane, the extragalactic population segregates into two distinct, fundamentally different regimes - the Red Sequence and the Blue Cloud. This color bimodality, discovered conclusively in wide-field digital surveys such as the Sloan Digital Sky Survey (SDSS; Strateva et al. 2001, Baldry et al. 2004) and the Two-Degree Field Galaxy Redshift Survey (2dFGRS), demonstrates that galaxies do not occupy a continuous spectrum of star-forming states. Instead, galaxies naturally partition into passively evolving early-type systems (red sequence) and actively star-forming late-type disks (blue cloud), separated by an underdense transition zone known as the Green Valley.
 
 ---
 
@@ -30,9 +30,9 @@ Galaxies with $(u - r) > 2.22$ are predominantly early-type galaxies (elliptical
 The Red Sequence forms a narrow, linear locus in the CMD extending across bright absolute magnitudes ($M_r \lesssim -20$).
 
 ### Key Characteristics
-1. **Passively Evolving Stellar Populations** - Composed of old stars ($\tau_{\mathrm{age}} \gtrsim 8 - 12$ Gyr) with negligible current star formation ($\text{sSFR} \lesssim 10^{-12} \text{ yr}^{-1}$). Spectra feature strong metal absorption lines (Ca II H and K, Mg b, Fe 5270) and prominent 4000 \AA\ breaks ($D_n 4000 > 1.8$), with no detectable Balmer emission lines.
+1. **Passively Evolving Stellar Populations** - Composed of old stars ($\tau_{\mathrm{age}} \gtrsim 8 - 12$ Gyr) with negligible current star formation ($\text{sSFR} \lesssim 10^{-12} \text{ yr}^{-1}$). Spectra feature strong metal absorption lines (Ca II H and K, Mg b, Fe 5270) and prominent 4000 Å\ breaks ($D_n 4000 > 1.8$), with no detectable Balmer emission lines.
 2. **Morphological Uniformity** - Spheroidal, bulge-dominated galaxies (E and S0) characterized by high Sersic indices ($n \gtrsim 3 - 4$) and high concentration indices ($C \equiv r_{90}/r_{50} > 2.6$).
-3. **The Color-Magnitude Slope and Mass-Metallicity Relation** - The red sequence is not horizontal. It exhibits a systematic negative slope -
+3. **The Color-Magnitude Slope and Mass-Metallicity Relation** - The red sequence is not horizontal; it exhibits a systematic negative slope -
    $$\frac{d(u - r)}{dM_r} \approx -0.08 \text{ mag mag}^{-1}$$
    More luminous (more massive) early-type galaxies are systematically redder. This trend is driven almost entirely by metallicity rather than stellar age. Massive galaxies have deeper gravitational potential wells that efficiently retain supernova ejecta against galactic winds, achieving higher stellar metallicities ($[Z/H] > 0$) that induce strong line blanketing in the blue and ultraviolet.
 
@@ -62,28 +62,9 @@ This empirical boundary corresponds to a fundamental cosmological dark matter ha
 ## 5. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - The Galaxy Color-Magnitude Diagram (CMD)
-```text
-  Optical Color (u - r) [mag]
-   3.0 +----------------------------------------------------------------+
-       |                                                                |
-   2.5 |     RED SEQUENCE (Passive E/S0)       ..........               |
-       |       \...............................          ..             |
-       |        \                                          ..           |
-   2.2 |---------\-------------------------------------------*----------| u-r = 2.22 Boundary
-       |          \  GREEN VALLEY (Quenching Transition)      \         |
-       |           \                                           \ Dust   |
-   1.8 |            \        BLUE CLOUD (Star-Forming Disks)    v Vector|
-       |             \         -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  - |
-   1.4 |              \ -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  - |
-       |                -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  -  - |
-   1.0 +----------------------------------------------------------------+
-      -16         -18         -20         -22         -24
-                          Absolute Magnitude M_r [mag] (Brighter -->)
-  Key Features -
-  - Red Sequence slope - d(u-r)/dM_r ~ -0.08 mag/mag (mass-metallicity relation).
-  - Strateva dividing line at u-r = 2.22 mag.
-  - Green Valley represents short transition timescale (tau ~ 1-1.5 Gyr).
-```
+![colour_magnitude_bimodality_model.png](../../assets/images/colour_magnitude_bimodality_model.png)
+
+*Illustrative two-population model of the u − r colour-magnitude plane, using the slopes quoted here (red sequence −0.08, blue cloud −0.15) and the Strateva et al. (2001) divider u − r = 2.22 [arXiv:astro-ph/0107201](https://arxiv.org/abs/astro-ph/0107201). The green valley between them is crossed in about 1 to 1.5 Gyr.*
 
 ---
 
@@ -133,11 +114,6 @@ When asked by Prof. Pizzella - *"Describe the color bimodality of galaxies, the 
 - [[Faber-Jackson relation]] - Dynamical scaling relation for red sequence early-type galaxies.
 
 
-
-## where it goes wrong
-
-- the red sequence has a slope because more massive galaxies are more metal-rich, not older.
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -148,7 +124,6 @@ When asked by Prof. Pizzella - *"Describe the color bimodality of galaxies, the 
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Color bimodality of galaxies]]
@@ -162,5 +137,4 @@ When asked by Prof. Pizzella - *"Describe the color bimodality of galaxies, the 
 - [[Quenching and passive galaxies at high z]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
-
 

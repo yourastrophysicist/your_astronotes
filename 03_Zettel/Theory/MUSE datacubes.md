@@ -13,8 +13,8 @@ The Multi Unit Spectroscopic Explorer (MUSE) is a second-generation panoramic in
 - **Wide Field Mode (WFM)**:
   - Field of view: $1' \times 1'$
   - Spatial sampling: $0.2'' \times 0.2''$ per spaxel
-  - Wavelength range: $4800\text{ \AA} - 9300\text{ \AA}$
-  - Resolving power: $R \approx 1770$ at $4800\text{ \AA}$ to $R \approx 3590$ at $9300\text{ \AA}$
+  - Wavelength range: $4800\text{ Å} - 9300\text{ Å}$
+  - Resolving power: $R \approx 1770$ at $4800\text{ Å}$ to $R \approx 3590$ at $9300\text{ Å}$
 - **Narrow Field Mode (NFM)**:
   - Laser Guide Star AO (GALACSI system with 4 sodium lasers)
   - Field of view: $7.5'' \times 7.5''$
@@ -41,7 +41,6 @@ A typical reduced MUSE cube contains:
 - kinematics: [[Ionized gas kinematics]], [[Stellar kinematics measurements]]
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -52,7 +51,6 @@ A typical reduced MUSE cube contains:
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Datacube redshift measurement]]
@@ -60,5 +58,4 @@ A typical reduced MUSE cube contains:
 - [[Integral-field spectroscopy IFU]]
 - [[Space and ground facilities relevant for OC]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

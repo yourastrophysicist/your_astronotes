@@ -6,7 +6,7 @@ title: "Electromagnetic waves and photons"
 
 light is both an electromagnetic wave and a stream of photons. interferometry operates in the **wave regime**: it measures the correlation of wave amplitudes (or intensities, in HBT) at separated points. but the photon picture matters for **noise**: the fundamental quantum granularity of light sets the photon-noise floor of every measurement.
 
-![Illustration of a transverse electromagnetic wave propagating through space](../../assets/images/Onde_cisaillement_impulsion_1d_30_petit.gif)
+![Onde_cisaillement_impulsion_1d_30_petit.gif](../../assets/images/Onde_cisaillement_impulsion_1d_30_petit.gif)
 
 ## classical electromagnetic waves & electron currents
 
@@ -17,8 +17,8 @@ $$\mathbf E(\mathbf r, t) = \mathbf E_0 \, e^{i(\mathbf k \cdot \mathbf r - \ome
 with $\omega = c \lvert \mathbf k\rvert$ and $\mathbf E \perp \mathbf B \perp \mathbf k$. The wave carries:
 
 - **energy density**: $u = \tfrac12 \epsilon_0 \lvert \mathbf E\rvert^2 + \tfrac{1}{2\mu_0} \lvert \mathbf B\rvert^2 = \epsilon_0 \lvert \mathbf E\rvert^2$
-- **Poynting vector** (energy flux): $\mathbf S = \tfrac{1}{\mu_0} \mathbf E \times \mathbf B$, with time-average $\langle   \vertS\vert   \rangle = \tfrac12 c \epsilon_0 \lvert E_0\rvert^2$
-- **intensity**: $I = \langle   \vertS\vert   \rangle = \tfrac12 c \epsilon_0 \lvert E_0\rvert^2$
+- **Poynting vector** (energy flux): $\mathbf S = \tfrac{1}{\mu_0} \mathbf E \times \mathbf B$, with time-average $\langle \lvert S\rvert \rangle = \tfrac12 c \epsilon_0 \lvert E_0\rvert^2$
+- **intensity**: $I = \langle \lvert S\rvert \rangle = \tfrac12 c \epsilon_0 \lvert E_0\rvert^2$
 - **polarization**: the direction of $\mathbf E$.
 
 ### microscopic physical interaction with radio antennas

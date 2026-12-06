@@ -14,8 +14,7 @@ solution: cover the source with multiple pointings, then *combine* them into a s
 
 ## the procedure
 
-![Mosaicking: combining multiple overlapping pointing centers to image astronomical structures larger than a single primary beam.](../../assets/images/Mosaicking.jpg)
-
+![Mosaicking.jpg](../../assets/images/Mosaicking.jpg)
 
 1. **plan**: divide the target into a grid of pointings, with overlap (typically half a primary beam between centers)
 2. **observe**: cycle through the pointings, integrating each for an appropriate time
@@ -90,7 +89,7 @@ at the boundaries between pointings:
 
 modern pipelines handle this with sophisticated weighting and primary-beam correction.
 
-## the alternative - single-feed scanning
+## the alternative: single-feed scanning
 
 instead of point-and-stare mosaicking, some instruments scan the sky continuously while observing:
 - **single-dish drift scanning**: the dish stays fixed, sky rotates past

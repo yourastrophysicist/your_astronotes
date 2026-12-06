@@ -22,8 +22,7 @@ intensities just sum.
 
 ## what makes light coherent
 
-![Coherent superposition (adding complex field amplitudes) versus incoherent superposition (adding wave intensities).](../../assets/images/Coherent_vs_incoherent_imaging.png)
-
+![Coherent_vs_incoherent_imaging.png](../../assets/images/Coherent_vs_incoherent_imaging.png)
 
 mutual coherence requires both:
 
@@ -59,7 +58,7 @@ it is only *between* sources that the addition becomes incoherent.
 |---|---|
 | amplitudes add: $\psi = \psi_1 + \psi_2$ | intensities add: $I = I_1 + I_2$ |
 | linear in $\psi$ | linear in $I$ |
-| convolution with $\psi_{\rm PSF}$ | convolution with $\lvert \psi_{\rm PSF}\rvert^2 = $ intensity PSF |
+| convolution with $\psi_{\rm PSF}$ | convolution with $\lvert \psi_{\rm PSF}\rvert^2 =$ intensity PSF |
 | Fourier transforms involve $\tilde A$ (aperture) | Fourier transforms involve OTF $= \lvert \tilde A\rvert^2$ |
 | relevant for laser, single point source, interferometry | relevant for imaging multi-source scenes |
 

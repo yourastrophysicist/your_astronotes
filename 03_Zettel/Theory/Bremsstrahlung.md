@@ -44,6 +44,9 @@ As temperature increases, we move from the non-relativistic to the relativistic 
 
 Bremsstrahlung can be detected in visible, near-infrared, and ultraviolet, and in X-rays we can detect **free-free emission from a plasma**, for example in **clusters of galaxies**
 
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 82
 
 
 <!-- sources:wiki-arxiv -->
@@ -56,7 +59,6 @@ Bremsstrahlung can be detected in visible, near-infrared, and ultraviolet, and i
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Balmer continuum]]
@@ -72,5 +74,4 @@ Bremsstrahlung can be detected in visible, near-infrared, and ultraviolet, and i
 - [[Synchrotron continuum]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Lab_High-Energy_MOC]]
-
 

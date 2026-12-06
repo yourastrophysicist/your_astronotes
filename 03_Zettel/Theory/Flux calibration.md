@@ -14,8 +14,7 @@ units: erg/s/cm$^2$/Å per ADU/s (or per electron/s).
 
 ## the standards
 
-![Flux calibration anchoring visibility amplitudes to absolute flux density standards such as 3C 286.](../../assets/images/Flux_calibration.jpg)
-
+![Flux_calibration.jpg](../../assets/images/Flux_calibration.jpg)
 
 main libraries:
 - **CALSPEC** (HST): $\sim 100$ standards with $1\%$ absolute calibration. anchored to white dwarf models. covers $1000$ Å to $30\,\mu$m.

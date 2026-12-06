@@ -53,6 +53,14 @@ extreme cases give clean intuition:
 - **at $30°$ S**: a generic latitude. some circumpolar stars (around the south pole), some rise/set. the celestial equator is tilted relative to the horizon by $90° - \lvert \phi\rvert = 60°$.
 - **at the equator** ($\phi = 0°$): you see the whole celestial sphere over a year. there are no circumpolar stars. all stars are visible exactly 12 h each day.
 
+### fraction of accessible sky over 24 h
+
+excluding the anti-circumpolar spherical cap of half-angle $|\phi|$ (solid angle $\Omega_{\rm cap} = 2\pi(1 - \cos|\phi|)$) from the full $4\pi$ sphere gives the fraction of sky that ever rises above the horizon from latitude $\phi$:
+$$f_{\rm visible} = \frac{4\pi - 2\pi(1 - \cos|\phi|)}{4\pi} = \frac{1 + \cos|\phi|}{2}$$
+so $f_{\rm visible} = 1$ at the equator ($\phi = 0^\circ$), $0.883$ at $\phi = 40^\circ$, $0.854$ at $\phi = 45^\circ$, and $0.5$ at the poles ($|\phi| = 90^\circ$).
+
+Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 2; 1.1 slides 17-22, 52.
+
 ---
 
 ## hour angle - the local cousin of right ascension
@@ -91,17 +99,6 @@ the star is east of the meridian and will culminate in 2 hours 45 minutes of sid
 - right ascension grows eastward, hour angle grows westward. the sign of $h$ tells me on which side of the meridian the star is.
 - right ascension is given in hours, declination in degrees. I convert before any trigonometry.
 - a pair $(\alpha, \delta)$ means nothing without the equinox it refers to, J2000.0 today.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Equatorial coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Celestial_Sphere_-_Equatorial_Coordinate_System.png?width=600)
-*A 3D depiction of the celestial sphere with the sky "wrapped" around Earth at the center. The full equatorial coordinate system is shown, along with locations of the Sun in the sky at equinoxes and solstices* ([Commons file page](https://commons.wikimedia.org/wiki/File:Celestial_Sphere_-_Equatorial_Coordinate_System.png), ChristianReady, CC BY-SA 4.0, as used on the Wikipedia article [Equatorial coordinate system](https://en.wikipedia.org/wiki/Equatorial_coordinate_system))
-
-- **Equatorial coordinate system**. "The equatorial coordinate system is a celestial coordinate system widely used to specify the positions of celestial objects." ([Wikipedia](https://en.wikipedia.org/wiki/Equatorial_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -153,7 +150,16 @@ the star is east of the meridian and will culminate in 2 hours 45 minutes of sid
 *Standard epochs (B1950, J2000.0) for equatorial catalogs.*
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+![Equatorial coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Celestial_Sphere_-_Equatorial_Coordinate_System.png?width=600)
+*A 3D depiction of the celestial sphere with the sky "wrapped" around Earth at the center. The full equatorial coordinate system is shown, along with locations of the Sun in the sky at equinoxes and solstices* ([Commons file page](https://commons.wikimedia.org/wiki/File:Celestial_Sphere_-_Equatorial_Coordinate_System.png), ChristianReady, CC BY-SA 4.0, as used on the Wikipedia article [Equatorial coordinate system](https://en.wikipedia.org/wiki/Equatorial_coordinate_system))
+
+- **Equatorial coordinate system**. "The equatorial coordinate system is a celestial coordinate system widely used to specify the positions of celestial objects." ([Wikipedia](https://en.wikipedia.org/wiki/Equatorial_coordinate_system))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aberration of light]]
@@ -172,5 +178,4 @@ the star is east of the meridian and will culminate in 2 hours 45 minutes of sid
 - [[Atmospheric refraction]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
-
 

@@ -14,7 +14,7 @@ light path:
 5. **camera** (focal length $f_{\rm cam}$, diameter $D_{\rm cam}$) refocuses the dispersed beam.
 6. **detector** (CCD) records the image of the slit at each wavelength as a 2D image.
 
-the result on the CCD: along one axis, **wavelength** ($\propto x$). along the orthogonal axis, **spatial position along the slit** ($\propto y$).
+the result on the CCD: along one axis, **wavelength** ($\propto x$); along the orthogonal axis, **spatial position along the slit** ($\propto y$).
 
 ## key parameters per element
 
@@ -22,7 +22,7 @@ the result on the CCD: along one axis, **wavelength** ($\propto x$). along the o
 - **collimator focal length** $f_{\rm coll}$: fixed by mechanical layout. typical $\sim 200$ to $500$ mm.
 - **collimator beam size** $D_{\rm coll} = f_{\rm coll}/F_{\rm tel} \cdot D_{\rm tel}$ where $F_{\rm tel} = f_{\rm tel}/D_{\rm tel}$ is the telescope focal ratio. typical $\sim 50$ to $200$ mm.
 - **grating size** $W$: the width of the illuminated grating, $\sim D_{\rm coll}$. determines $R$ via $R = \rho m W$.
-- **grating $\rho$**: lines per mm, typical $50$ to $1200$ for first-order. very high for echelle.
+- **grating $\rho$**: lines per mm, typical $50$ to $1200$ for first-order; very high for echelle.
 - **camera focal length** $f_{\rm cam}$: typical similar to or smaller than $f_{\rm coll}$.
 - **detector pixel size** $\Delta x$: typical $15\,\mu$m. pixel scale = $f_{\rm cam}^{-1}$ in radians/pixel.
 
@@ -64,19 +64,8 @@ so $\eta_{\rm tot} \approx 0.2$ to $0.3$ at peak. spectrographs are inefficient 
 ## Figures
 
 ![spec_slide11_boller_chivens_spectrograph_t120_asiago.png](../../assets/images/spec_slide11_boller_chivens_spectrograph_t120_asiago.png)
-*Boller & Chivens spectrograph of the Asiago T120, Ciroi's slides* (Ciroi's slides, slide 11)
+*Boller & Chivens spectrograph of the Asiago T120, Ciroi's slides* (slide 11)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Optical spectrometer|500](https://commons.wikimedia.org/wiki/Special:FilePath/Spectrometer.svg?width=600)
-*Created with Inkscape* ([Commons file page](https://commons.wikimedia.org/wiki/File:Spectrometer.svg), Jooja, CC BY-SA 4.0, as used on the Wikipedia article [Optical spectrometer](https://en.wikipedia.org/wiki/Optical_spectrometer))
-
-- **Optical spectrometer**. "An optical spectrometer (spectrophotometer, spectrograph or spectroscope) is an instrument used to measure properties of light over a specific portion of the electromagnetic spectrum, typically used in spectroscopic analysis to identify materials. The variable measured is most often the irradiance of the light but could also, for instance, be the polarization state." ([Wikipedia](https://en.wikipedia.org/wiki/Optical_spectrometer))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -89,7 +78,7 @@ so $\eta_{\rm tot} \approx 0.2$ to $0.3$ at peak. spectrographs are inefficient 
 - [[Wavelength calibration]]
 - [[Flux calibration]]
 - [[Spectrum reduction pipeline]]
-- [[Atmospheric seeing]] - what sets the slit width
+- [[Atmospheric seeing]] — what sets the slit width
 - [[CCD detectors and SNR]]
 
 ---
@@ -99,12 +88,24 @@ so $\eta_{\rm tot} \approx 0.2$ to $0.3$ at peak. spectrographs are inefficient 
 ![spec_optics_p26.png](../../assets/images/spec_optics_p26.png)
 *Classical slit spectrograph optical layout: entrance slit, collimator mirror/lens, diffraction grating, camera optics, and detector array.*
 
-
 ![spec_optics_p32.png](../../assets/images/spec_optics_p32.png)
 *Echelle spectrograph architecture: high-blaze coarse grating ($R2/R4$) operated in high orders ($m \sim 30-100$) cross-dispersed with a prism or grism.*
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slide 11
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Optical spectrometer|500](https://commons.wikimedia.org/wiki/Special:FilePath/Spectrometer.svg?width=600)
+*Created with Inkscape* ([Commons file page](https://commons.wikimedia.org/wiki/File:Spectrometer.svg), Jooja, CC BY-SA 4.0, as used on the Wikipedia article [Optical spectrometer](https://en.wikipedia.org/wiki/Optical_spectrometer))
+
+- **Optical spectrometer**. "An optical spectrometer (spectrophotometer, spectrograph or spectroscope) is an instrument used to measure properties of light over a specific portion of the electromagnetic spectrum, typically used in spectroscopic analysis to identify materials. The variable measured is most often the irradiance of the light but could also, for instance, be the polarization state." ([Wikipedia](https://en.wikipedia.org/wiki/Optical_spectrometer))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Blazed gratings]]
@@ -120,5 +121,4 @@ so $\eta_{\rm tot} \approx 0.2$ to $0.3$ at peak. spectrographs are inefficient 
 - [[Wavelength calibration]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
-
 

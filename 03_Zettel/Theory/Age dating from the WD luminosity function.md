@@ -41,6 +41,15 @@ at old ages, this is comparable to the sensitivity of the [[HR diagram]] main-se
 - WD masses depend on the IFMR (see [[Initial-final mass relation IFMR]]). Errors there feed into the cooling time.
 - pollution by Unresolved binary stars (WD+WD pairs in particular) produces double peaks in the LF, as in NGC 6791, and must be modelled (see [[WDCS vs MSTO ages comparison]]).
 
+## see also
+- [[White dwarf cooling theory]]
+- [[WDCS turn to blue and CIA]]
+- [[WDCS vs MSTO ages comparison]]
+- [[Color-magnitude diagrams of clusters]]
+- [[Initial-final mass relation IFMR]]
+- [[Stellar_Astrophysics_MOC]]
+
+
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -52,17 +61,6 @@ at old ages, this is comparable to the sensitivity of the [[HR diagram]] main-se
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-- [[White dwarf cooling theory]]
-- [[WDCS turn to blue and CIA]]
-- [[WDCS vs MSTO ages comparison]]
-- [[Color-magnitude diagrams of clusters]]
-- [[Initial-final mass relation IFMR]]
-- [[Stellar_Astrophysics_MOC]]
-
-
-
 ## Linked References
 
 - [[Initial-final mass relation IFMR]]
@@ -72,5 +70,4 @@ at old ages, this is comparable to the sensitivity of the [[HR diagram]] main-se
 - [[White dwarf cooling theory]]
 - [[White dwarf mass-radius relation]]
 - [[Stellar_Astrophysics_MOC]]
-
 

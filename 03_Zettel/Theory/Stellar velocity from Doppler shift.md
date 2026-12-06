@@ -9,7 +9,7 @@ a star's **radial velocity** $v_r$ (line-of-sight velocity) shifts every spectra
 at non-relativistic speeds:
 $$\frac{\Delta\lambda}{\lambda_{\rm rest}} = \frac{v_r}{c}$$
 
-so a star moving away (positive $v_r$) shifts lines redward. toward (negative $v_r$) blueward.
+so a star moving away (positive $v_r$) shifts lines redward; toward (negative $v_r$) blueward.
 
 at $v_r/c \gtrsim 0.01$, full relativistic Doppler:
 $$\frac{\lambda_{\rm obs}}{\lambda_{\rm rest}} = \sqrt{\frac{1 + v_r/c}{1 - v_r/c}}$$
@@ -21,7 +21,7 @@ stars rarely have $\lvert v_r\rvert > 1000$ km/s (relative to Sun), so non-relat
 procedure:
 1. **identify** several spectral lines (absorption in stars).
 2. **fit centroids** of each line.
-3. **compute** $v_r$ from each line individually. average for precision.
+3. **compute** $v_r$ from each line individually; average for precision.
 4. **correct** for Earth's motion (barycentric correction).
 
 precision varies by spectrograph:
@@ -74,16 +74,12 @@ at high $z$, the term "stellar velocity" is replaced by **redshift**. but veloci
 - **stellar oscillations**: pressure modes give p-mode oscillations at $\sim 1$ m/s on minute timescales. averaged over hours, reduce to $\sim 0.3$ m/s.
 - **instrument stability**: requires temperature and pressure control to ppm level.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
+<!-- spec-figures -->
+## Figures
 
-![Radial velocity|500](https://commons.wikimedia.org/wiki/Special:FilePath/Radialgeschwindigkeit.gif?width=600)
-*Lead figure of the Wikipedia article Radial velocity* ([Commons file page](https://commons.wikimedia.org/wiki/File:Radialgeschwindigkeit.gif), Averse, Public domain, as used on the Wikipedia article [Radial velocity](https://en.wikipedia.org/wiki/Radial_velocity))
-
-- **Radial velocity**. "The radial velocity or line-of-sight velocity of a target with respect to an observer is the rate of change of the vector displacement between the two points. It is formulated as the vector projection of the target-observer relative velocity onto the relative direction or line-of-sight (LOS) connecting the two points. The radial speed or range rate is the temporal rate of the distance or range between the two points." ([Wikipedia](https://en.wikipedia.org/wiki/Radial_velocity))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+![wiki_Radialgeschwindigkeit.png](../../assets/images/wiki_Radialgeschwindigkeit.png)
+*lead figure of the Wikipedia article [Radial velocity](https://en.wikipedia.org/wiki/Radial_velocity). [Radialgeschwindigkeit.gif](https://commons.wikimedia.org/wiki/File:Radialgeschwindigkeit.gif), Averse, Public domain, via Wikimedia Commons.*
+<!-- /spec-figures -->
 
 ## see also
 
@@ -96,8 +92,21 @@ at high $z$, the term "stellar velocity" is replaced by **redshift**. but veloci
 - [[Annual stellar parallax]]
 - [[Macroturbulence]]
 
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
+
+![Radial velocity|500](https://commons.wikimedia.org/wiki/Special:FilePath/Radialgeschwindigkeit.gif?width=600)
+*Lead figure of the Wikipedia article Radial velocity* ([Commons file page](https://commons.wikimedia.org/wiki/File:Radialgeschwindigkeit.gif), Averse, Public domain, as used on the Wikipedia article [Radial velocity](https://en.wikipedia.org/wiki/Radial_velocity))
+
+- **Radial velocity**. "The radial velocity or line-of-sight velocity of a target with respect to an observer is the rate of change of the vector displacement between the two points. It is formulated as the vector projection of the target-observer relative velocity onto the relative direction or line-of-sight (LOS) connecting the two points. The radial speed or range rate is the temporal rate of the distance or range between the two points." ([Wikipedia](https://en.wikipedia.org/wiki/Radial_velocity))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Rotational broadening]]
@@ -106,5 +115,4 @@ at high $z$, the term "stellar velocity" is replaced by **redshift**. but veloci
 - [[Velocity dispersion from line width]]
 - [[Wavelength calibration]]
 - [[Astronomical_Spectroscopy_MOC]]
-
 

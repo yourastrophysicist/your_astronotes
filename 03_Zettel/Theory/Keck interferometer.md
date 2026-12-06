@@ -16,8 +16,7 @@ a (now decommissioned) interferometer that combined the two 10m Keck telescopes 
 
 ## the unique features
 
-![Keck Interferometer: combining the twin 10-meter Keck telescopes across an 85-meter baseline for high-resolution infrared observations.](../../assets/images/Keck_interferometer.png)
-
+![Keck_interferometer.png](../../assets/images/Keck_interferometer.png)
 
 three:
 

@@ -2,6 +2,7 @@
 layout: "default"
 title: "Radiation quantities and inverse square law"
 ---
+{% raw %}
 to describe how energy flows from astrophysical sources through space to an observer's telescope, astronomy relies on four fundamental radiometric quantities: **luminosity**, **flux**, **specific intensity**, and **energy density**.
 
 ![radiative-07.png](../../assets/images/radiative-07.png)
@@ -18,11 +19,11 @@ $$\boxed{\, dE_\nu = I_\nu(\vec{r}, \hat{n}, t) \, \cos\theta \, dA \, dt \, d\n
 
 ![radiative-08.png](../../assets/images/radiative-08.png)
 
-### the invariance of specific intensity along a ray
+### the invariance of specific intensity along a ray:
 in vacuum (or any transparent medium without absorption, emission, or scattering), Liouville's theorem for photon phase-space density guarantees that:
 $$\boxed{\, \frac{dI_\nu}{ds} = 0 \implies I_\nu = \text{constant along a ray} \,}$$
 
-**deep astrophysical consequence**: the surface brightness of an extended resolved object (like the surface of the Sun, the Moon, or a nearby galaxy) does **not** depend on distance! as distance $d$ increases, the received flux from each square arcsecond drops as $1/d^2$, but the physical area subtended by one square arcsecond grows as $d^2$, perfectly canceling out.
+**profound astrophysical consequence**: the surface brightness of an extended resolved object (like the surface of the Sun, the Moon, or a nearby galaxy) does **not** depend on distance! as distance $d$ increases, the received flux from each square arcsecond drops as $1/d^2$, but the physical area subtended by one square arcsecond grows as $d^2$, perfectly canceling out.
 
 ![radiative-09.png](../../assets/images/radiative-09.png)
 
@@ -56,7 +57,7 @@ $$L_\odot \approx 3.828 \times 10^{26} \text{ W} = 3.828 \times 10^{33} \text{ e
 
 ![radiative-11.png](../../assets/images/radiative-11.png)
 
-### the inverse-square law
+### the inverse-square law:
 conservation of energy through concentric spherical shells of radius $d$ centered on an isotropic source gives:
 $$L = 4\pi d^2 F(d) \implies \boxed{\, F = \frac{L}{4\pi d^2} \,}$$
 
@@ -76,7 +77,7 @@ $$u_\nu = \frac{4\pi}{c} I_\nu, \qquad u = \int_0^\infty u_\nu \, d\nu = \frac{4
 
 ![radiative-13.png](../../assets/images/radiative-13.png)
 
-### radiation pressure
+### radiation pressure:
 photons carry momentum $p = E/c$. the momentum flux transferred to a surface normal to the beam yields the **radiation pressure**:
 $$P_{\text{rad}} = \frac{1}{c} \int_{4\pi} I_\nu \cos^2\theta \, d\Omega$$
 
@@ -89,20 +90,23 @@ in the hot cores of massive stars ($M \gtrsim 20 M_\odot$) and in the radiation-
 
 ---
 
-## worked example
+## see also
 
-the solar constant. with $L_\odot = 3.828 \times 10^{26}$ W and $d = 1.496 \times 10^{11}$ m:
+- [[Fundamentals_Astrophysics_Cosmology_MOC]]
+- [[Electromagnetic radiation basics]]
+- [[Blackbody radiation and Stefan-Boltzmann]]
+- [[Magnitudes and photometric systems]]
+- [[Parallax and standard candles]]
+{% endraw %}
 
-$$F = \frac{L_\odot}{4\pi d^2} = \frac{3.828 \times 10^{26}}{2.812 \times 10^{23}} = 1361\ \text{W/m}^2$$
-
-at Mars, $1.524$ AU, it is $1361/1.524^2 = 586$ W/m$^2$.
-
-## where it goes wrong
-
-- flux falls as $1/d^2$, specific intensity does not fall at all. confusing the two is the most common mistake.
-- the law assumes isotropic emission. a beamed source, like a jet or a pulsar, breaks it.
-- a flux in one band is not the bolometric flux. the difference is the bolometric correction.
-- dust between me and the source removes light, so the true distance is smaller than the one I infer.
+<div class="backlinks-section">
+  <h4 class="backlinks-title">Linked References (3)</h4>
+  <ul class="backlinks-list">
+    <li class="backlink-item-wrap"><a href="./Blackbody%20radiation%20and%20Stefan-Boltzmann.html" class="backlink-item">Blackbody radiation and Stefan-Boltzmann</a></li>
+    <li class="backlink-item-wrap"><a href="./Electromagnetic%20radiation%20basics.html" class="backlink-item">Electromagnetic radiation basics</a></li>
+    <li class="backlink-item-wrap"><a href="../../04_Atlas/Fundamentals_Astrophysics_Cosmology_MOC.html" class="backlink-item">Fundamentals_Astrophysics_Cosmology_MOC</a></li>
+  </ul>
+</div>
 
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
@@ -114,11 +118,3 @@ at Mars, $1.524$ AU, it is $1361/1.524^2 = 586$ W/m$^2$.
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
-## see also
-
-- [[Fundamentals_Astrophysics_Cosmology_MOC]]
-- [[Electromagnetic radiation basics]]
-- [[Blackbody radiation and Stefan-Boltzmann]]
-- [[Magnitudes and photometric systems]]
-- [[Parallax and standard candles]]

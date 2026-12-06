@@ -135,7 +135,6 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 *Figure P04-32: Lecture04pI_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 04 - Interstellar Reddening & Galactic Assembly.*
 
 
-
 <!-- sources:wiki-arxiv -->
 ## Wikipedia and arXiv sources
 
@@ -146,16 +145,14 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 
 > Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
 <!-- /sources:wiki-arxiv -->
-
 ## Linked References
 
 - [[Bulge CMD complications]]
-- Cardelli-Clayton-Mathis CCM extinction law
+- [[Cardelli-Clayton-Mathis CCM extinction law]]
 - [[Differential reddening maps]]
 - [[Effects of differential reddening on CMD analysis]]
 - [[Extinction law and Rv]]
-- Trumpler discovery of interstellar extinction
-- Astrophysics_of_the_Interstellar_Medium_MOC
+- [[Trumpler discovery of interstellar extinction]]
+- [[Astrophysics_of_the_Interstellar_Medium_MOC]]
 - [[Stellar_Astrophysics_MOC]]
-
 

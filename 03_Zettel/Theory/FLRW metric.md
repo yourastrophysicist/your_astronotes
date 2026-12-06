@@ -70,17 +70,9 @@ physical interpretation: the photon's wave-front follows null geodesics, and the
 depending on which fluid dominates the energy density:
 1. **radiation era**: $\rho \propto a^{-4}$, $a \propto t^{1/2}$. early universe ($z > 3400$).
 2. **matter era**: $\rho \propto a^{-3}$, $a \propto t^{2/3}$. $z = 0.5$ to $3400$.
-3. **dark energy era**: $\rho \approx $ const, $a \propto e^{Ht}$. $z < 0.5$, including today.
+3. **dark energy era**: $\rho \approx$ const, $a \propto e^{Ht}$. $z < 0.5$, including today.
 
 see [[Cosmic eras]].
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Friedmann–Lemaître–Robertson–Walker metric**. "The Friedmann–Lemaître–Robertson–Walker metric (FLRW; ) is a metric that describes a homogeneous, isotropic, expanding (or otherwise, contracting, oscillating or constant) universe that is path-connected, but not necessarily simply connected. The general form of the metric follows from the geometric properties of homogeneity and isotropy." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -102,7 +94,13 @@ see [[Cosmic eras]].
 - [[Ch 7 - Cosmology]]
 
 
+<!-- sources:wiki-arxiv -->
+## Wikipedia and arXiv sources
 
+- **Friedmann–Lemaître–Robertson–Walker metric**. "The Friedmann–Lemaître–Robertson–Walker metric (FLRW; ) is a metric that describes a homogeneous, isotropic, expanding (or otherwise, contracting, oscillating or constant) universe that is path-connected, but not necessarily simply connected. The general form of the metric follows from the geometric properties of homogeneity and isotropy." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric))
+
+> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
+<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Angular diameter distance]]
@@ -121,7 +119,6 @@ see [[Cosmic eras]].
 - [[Matter radiation equality]]
 - [[Radial comoving distance]]
 - [[Spatial curvature parameter k]]
-- Cosmology_of_the_Early_Universe_MOC
+- [[Cosmology_of_the_Early_Universe_MOC]]
 - [[General_Relativity_MOC]]
-
 
