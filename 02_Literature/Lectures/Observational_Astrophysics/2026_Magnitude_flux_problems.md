@@ -14,7 +14,7 @@ Companion notes: [[Pogson magnitudes and flux relation]], [[Magnitudes and photo
 ## Question 1: One magnitude deeper: how much fainter?
 
 **Statement.** A survey detects sources down to an apparent magnitude of $m_{\rm lim} = 25$. A new survey, in the same photometric band and at the same detection SNR, reaches $m_{\rm lim} = 26$.
-a) What is the ratio of the two limiting fluxes, $F_{{\rm lim},26}/F_{{\rm lim},25}$?
+a) What is the ratio of the two limiting fluxes, $F_{\mathrm{lim},26}/F_{\mathrm{lim},25}$?
 b) How many times fainter are the faintest detectable sources in the deeper survey?
 c) Does a gain of one magnitude correspond to a $10\%$, $50\%$, or $100\%$ decrease in limiting flux? Explain why none of these guesses is exact.
 
@@ -22,14 +22,14 @@ c) Does a gain of one magnitude correspond to a $10\%$, $50\%$, or $100\%$ decre
 
 **a) Flux ratio**
 By Pogson's law, $m_1 - m_2 = -2.5\log_{10}(F_1/F_2)$, so:
-$$\frac{F_{{\rm lim},26}}{F_{{\rm lim},25}} = 10^{-0.4(26 - 25)} = 10^{-0.4} \approx 0.3981$$
+$$\frac{F_{\mathrm{lim},26}}{F_{\mathrm{lim},25}} = 10^{-0.4(26 - 25)} = 10^{-0.4} \approx 0.3981$$
 
 **b) Factor fainter**
-$$\frac{F_{{\rm lim},25}}{F_{{\rm lim},26}} = 10^{+0.4} \approx 2.512$$
+$$\frac{F_{\mathrm{lim},25}}{F_{\mathrm{lim},26}} = 10^{+0.4} \approx 2.512$$
 The faintest detectable sources in the $m_{\rm lim} = 26$ survey are **$2.512$ times fainter** than in the $m_{\rm lim} = 25$ survey.
 
 **c) Percentage decrease in limiting flux**
-$$\frac{F_{{\rm lim},25} - F_{{\rm lim},26}}{F_{{\rm lim},25}} = 1 - 10^{-0.4} \approx 1 - 0.3981 = 0.6019 = 60.19\%$$
+$$\frac{F_{\mathrm{lim},25} - F_{\mathrm{lim},26}}{F_{\mathrm{lim},25}} = 1 - 10^{-0.4} \approx 1 - 0.3981 = 0.6019 = 60.19\%$$
 None of $10\%$, $50\%$, or $100\%$ is exact:
 - A $10\%$ decrease would be $\Delta m \approx 0.11\text{ mag}$ (small-variation regime).
 - A $50\%$ decrease (factor $2$ fainter) is $\Delta m = 2.5\log_{10}(2) \approx 0.75\text{ mag}$, not $1\text{ mag}$.
@@ -51,12 +51,12 @@ c) Why should the volume result not be extrapolated directly to surveys of high-
 
 **a) Maximum distance factor**
 In Euclidean space, $F = L/(4\pi D^2)$, so for fixed $L$, $D_{\max} \propto F_{\rm lim}^{-1/2}$:
-$$\frac{D_{{\max},26}}{D_{{\max},25}} = \left(\frac{F_{{\rm lim},25}}{F_{{\rm lim},26}}\right)^{1/2} = \left(10^{0.4}\right)^{1/2} = 10^{0.2} \approx 1.585$$
+$$\frac{D_{\max,26}}{D_{\max,25}} = \left(\frac{F_{\mathrm{lim},25}}{F_{\mathrm{lim},26}}\right)^{1/2} = \left(10^{0.4}\right)^{1/2} = 10^{0.2} \approx 1.585$$
 Going $1\text{ mag}$ deeper increases the maximum distance by **$58.5\%$** (factor $1.585$).
 
 **b) Accessible volume factor**
 For $V = \frac{4}{3}\pi D_{\max}^3 \propto D_{\max}^3$:
-$$\frac{V_{26}}{V_{25}} = \left(\frac{D_{{\max},26}}{D_{{\max},25}}\right)^3 = \left(10^{0.2}\right)^3 = 10^{0.6} \approx 3.981$$
+$$\frac{V_{26}}{V_{25}} = \left(\frac{D_{\max,26}}{D_{\max,25}}\right)^3 = \left(10^{0.2}\right)^3 = 10^{0.6} \approx 3.981$$
 Going $1\text{ mag}$ deeper increases the Euclidean survey volume by nearly a factor of **4** ($3.981\times$).
 
 **c) Why this fails for high-redshift galaxy surveys**
