@@ -15,6 +15,28 @@ exclude:
   - node_modules
   - vendor/
   - .github/
+  - 02_Literature/Lectures/Spectroscopy/intro_spec.pdf
+  - 02_Literature/Lectures/Spectroscopy/notes_28Jul2021.pdf
+  - 02_Literature/Papers/Bastian_2009_eMSTO_Rotation.pdf
+  - 02_Literature/Papers/Bedin_2004_omegaCen_SplitMS.pdf
+  - 02_Literature/Papers/Bedin_2009_NGC6791_WD_Binaries.pdf
+  - 02_Literature/Papers/Bensby_2017_Bulge_Microlensing.pdf
+  - 02_Literature/Papers/Chabrier_2003_IMF.pdf
+  - 02_Literature/Papers/Clarkson_2008_Bulge_CMD.pdf
+  - 02_Literature/Papers/Cordoni_2018_PM_Cleaning.pdf
+  - 02_Literature/Papers/Dotter_2011_GCs_AgeMetallicity.pdf
+  - 02_Literature/Papers/Haberle_2023_BH.pdf
+  - 02_Literature/Papers/Hansen_2007_NGC6397_WDCS.pdf
+  - 02_Literature/Papers/Kroupa_2001_IMF.pdf
+  - 02_Literature/Papers/Legnardi_2023_GCs_Rv.pdf
+  - 02_Literature/Papers/Mackey_2007_NGC1846_eMSTO.pdf
+  - 02_Literature/Papers/Marino_2019_MPs_Spectroscopy.pdf
+  - 02_Literature/Papers/Milone_2012_DR_Binaries.pdf
+  - 02_Literature/Papers/Milone_2015_NGC2808_MPs.pdf
+  - 02_Literature/Papers/Milone_2017_HST_UV_Legacy.pdf
+  - 02_Literature/Papers/Milone_2018_NGC1850_eMSTO.pdf
+  - 02_Literature/Papers/Milone_2025_NGC6397_CMD.pdf
+  - 02_Literature/Papers/Piotto_2007_NGC2808_TripleMS.pdf
 
 relative_links:
   enabled: false
