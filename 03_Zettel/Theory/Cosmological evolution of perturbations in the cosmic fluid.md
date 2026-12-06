@@ -12,7 +12,7 @@ the professor (course notes, Section 3, pp. 3.1-3.10; Cassata slides, Topic 1, s
 
 ## the linear fluid equations (notes pp. 3.3-3.10)
 
-assumptions: sub-horizon scales ($\lambda \ll c/H$), non-relativistic fluid ($P \ll \rho c^2$), linear regime ($|\Delta| \ll 1$, products of first-order quantities dropped), adiabatic (isentropic) perturbations ($\delta P = c_s^2 \bar\rho \Delta$).
+assumptions: sub-horizon scales ($\lambda \ll c/H$), non-relativistic fluid ($P \ll \rho c^2$), linear regime ($\lvert\Delta\rvert \ll 1$, products of first-order quantities dropped), adiabatic (isentropic) perturbations ($\delta P = c_s^2 \bar\rho \Delta$).
 
 1. **continuity equation** (mass conservation in comoving coordinates, notes eq. 3.10):
    $$\dot\Delta + \frac{1}{a}\nabla\cdot\vec u = 0$$

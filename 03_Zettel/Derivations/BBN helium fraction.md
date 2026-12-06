@@ -39,7 +39,7 @@ for $T \gtrsim 1$ MeV the reactions
 
 $$n + \nu_e \leftrightarrow p + e^-, \qquad n + e^+ \leftrightarrow p + \bar\nu_e, \qquad n \leftrightarrow p + e^- + \bar\nu_e$$
 
-are faster than the expansion. chemical equilibrium for the first one reads $\mu_n + \mu_\nu = \mu_p + \mu_e$. the lepton chemical potentials are negligible ($|\mu_e|/T \sim 10^{-9}$ from charge neutrality, $\mu_\nu$ assumed small), so $\mu_n = \mu_p$.
+are faster than the expansion. chemical equilibrium for the first one reads $\mu_n + \mu_\nu = \mu_p + \mu_e$. the lepton chemical potentials are negligible ($\lvert\mu_e\rvert/T \sim 10^{-9}$ from charge neutrality, $\mu_\nu$ assumed small), so $\mu_n = \mu_p$.
 
 both nucleons are non-relativistic ($m \approx 939$ MeV $\gg T$) with $g = 2$. using $n_i = g_i(m_iT/2\pi)^{3/2}e^{(\mu_i - m_i)/T}$ and taking the ratio, the chemical potentials cancel.
 

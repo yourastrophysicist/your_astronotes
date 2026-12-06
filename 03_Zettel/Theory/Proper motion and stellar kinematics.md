@@ -22,7 +22,7 @@ $$v = \sqrt{v_r^2 + v_t^2}$$
 ![sphereastro2-26.png](../../assets/images/sphereastro2-26.png)
 
 ### 1. radial velocity $v_r$:
-measured directly in physical units (km/s) from the Doppler shift of spectral absorption/emission lines. for $|v_r| \ll c$:
+measured directly in physical units (km/s) from the Doppler shift of spectral absorption/emission lines. for $\lvert v_r\rvert \ll c$:
 $$z = \frac{\lambda_{\text{obs}} - \lambda_0}{\lambda_0} \approx \frac{v_r}{c} \implies v_r = c \left(\frac{\Delta\lambda}{\lambda_0}\right)$$
 - $v_r > 0$ (redshift, $z > 0$): star is receding from the Sun.
 - $v_r < 0$ (blueshift, $z < 0$): star is approaching the Sun.

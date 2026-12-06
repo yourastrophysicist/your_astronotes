@@ -55,9 +55,9 @@ extreme cases give clean intuition:
 
 ### fraction of accessible sky over 24 h
 
-excluding the anti-circumpolar spherical cap of half-angle $|\phi|$ (solid angle $\Omega_{\rm cap} = 2\pi(1 - \cos|\phi|)$) from the full $4\pi$ sphere gives the fraction of sky that ever rises above the horizon from latitude $\phi$:
+excluding the anti-circumpolar spherical cap of half-angle $\lvert\phi\rvert$ (solid angle $\Omega_{\rm cap} = 2\pi(1 - \cos\lvert\phi\rvert)$) from the full $4\pi$ sphere gives the fraction of sky that ever rises above the horizon from latitude $\phi$:
 $$f_{\rm visible} = \frac{4\pi - 2\pi(1 - \cos|\phi|)}{4\pi} = \frac{1 + \cos|\phi|}{2}$$
-so $f_{\rm visible} = 1$ at the equator ($\phi = 0^\circ$), $0.883$ at $\phi = 40^\circ$, $0.854$ at $\phi = 45^\circ$, and $0.5$ at the poles ($|\phi| = 90^\circ$).
+so $f_{\rm visible} = 1$ at the equator ($\phi = 0^\circ$), $0.883$ at $\phi = 40^\circ$, $0.854$ at $\phi = 45^\circ$, and $0.5$ at the poles ($\lvert\phi\rvert = 90^\circ$).
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 2; 1.1 slides 17-22, 52.
 

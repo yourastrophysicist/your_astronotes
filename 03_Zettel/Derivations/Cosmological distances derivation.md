@@ -65,7 +65,7 @@ two sources at the same $\chi$ separated by a small angle $\delta\theta$ are sep
 
 $$d_M = S_k(d_C) = \begin{cases} \dfrac{1}{\sqrt{k}}\sin\left(\sqrt{k}\, d_C\right) & k > 0\\[2mm] d_C & k = 0\\[2mm] \dfrac{1}{\sqrt{|k|}}\sinh\left(\sqrt{|k|}\, d_C\right) & k < 0 \end{cases}$$
 
-in terms of observables $k = -\Omega_{k,0}H_0^2/c^2$, so $\sqrt{|k|} = \sqrt{|\Omega_{k,0}|}/d_H$.
+in terms of observables $k = -\Omega_{k,0}H_0^2/c^2$, so $\sqrt{\lvert k\rvert} = \sqrt{\lvert\Omega_{k,0}\rvert}/d_H$.
 
 ## angular diameter distance
 

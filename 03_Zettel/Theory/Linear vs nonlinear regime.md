@@ -2,11 +2,11 @@
 layout: "default"
 title: "Linear vs nonlinear regime"
 ---
-cosmological structure formation splits at $|\delta| \sim 1$ into the **linear regime** ($|\delta| \ll 1$, where Fourier modes evolve independently via $\Delta(k, z) = D(z)\Delta_0(k)$) and the **nonlinear regime** ($\delta \gtrsim 1$, where mode coupling, shell crossing, and virial collapse require spherical collapse or $N$-body simulations).
+cosmological structure formation splits at $\lvert\delta\rvert \sim 1$ into the **linear regime** ($\lvert\delta\rvert \ll 1$, where Fourier modes evolve independently via $\Delta(k, z) = D(z)\Delta_0(k)$) and the **nonlinear regime** ($\delta \gtrsim 1$, where mode coupling, shell crossing, and virial collapse require spherical collapse or $N$-body simulations).
 
 ## definition
 
-Wikipedia ([Structure formation](https://en.wikipedia.org/wiki/Structure_formation)): linear perturbation theory remains accurate while the dimensionless density contrast satisfies $|\delta| \ll 1$; once fluctuations approach unity, nonlinear gravitational collapse decouples overdense regions from the Hubble flow.
+Wikipedia ([Structure formation](https://en.wikipedia.org/wiki/Structure_formation)): linear perturbation theory remains accurate while the dimensionless density contrast satisfies $\lvert\delta\rvert \ll 1$; once fluctuations approach unity, nonlinear gravitational collapse decouples overdense regions from the Hubble flow.
 
 the professor (course notes, Section 8; Cassata Topic 3, slides 34-36): the dimensionless variance per logarithmic wavenumber interval is
 $$\Delta^2(k, z) \equiv \frac{k^3 P(k, z)}{2\pi^2}$$

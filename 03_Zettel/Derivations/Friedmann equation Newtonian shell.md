@@ -125,7 +125,7 @@ $$\boxed{\, \left(\frac{\dot a}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{k c^2
 - **dimensions.** $G\rho$ has units of time$^{-2}$. $kc^2/a^2$ has units length$^{-2}\times$ velocity$^2 = $ time$^{-2}$.
 - **$k = 0$ with dust.** $\rho = \rho_0 a^{-3}$ gives $\dot a^2 = (8\pi G\rho_0/3)/a$, so $a^{1/2}da = H_0\, dt$ and $a = (3H_0t/2)^{2/3}$. this is Einstein-de Sitter, $H = 2/(3t)$.
 - **$a \to 0$.** the density term scales as $a^{-3}$ and the curvature term as $a^{-2}$, so curvature is always negligible early on.
-- **$a \to \infty$.** for $k < 0$, $\dot a \to \sqrt{|k|}\,c$, a coasting expansion. for $k > 0$ the right side vanishes at $a_{\max} = 8\pi G\rho_0/(3kc^2)$ and the expansion turns around.
+- **$a \to \infty$.** for $k < 0$, $\dot a \to \sqrt{\lvert k\rvert}\,c$, a coasting expansion. for $k > 0$ the right side vanishes at $a_{\max} = 8\pi G\rho_0/(3kc^2)$ and the expansion turns around.
 - **escape velocity reading.** $k = 0$ means $\dot R^2 = 2GM/R$, every shell moves at exactly its escape speed.
 
 ## why this $k$ is the same $k$ as in the metric

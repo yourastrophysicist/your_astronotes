@@ -51,11 +51,11 @@ The mathematical spine assumed by every exam combination (course notes Section 0
 - [[Cosmological redshift]] - $1 + z = a_0/a_e = \lambda_0/\lambda_e = \nu_e/\nu_0$, time dilation, not special-relativistic Doppler (Ch. 0 slide 12).
 - [[Newtonian derivation of Friedmann]] - spherical shell argument, $\dot a^2 = \frac{8\pi G\rho_0}{3}a^{-1} - kc^2$ (Ch. 0 slide 15).
 - [[Friedmann solutions]] - Milne vacuum ($a \propto t$), Einstein-de Sitter ($a \propto t^{2/3}$), open and closed trajectories (notes p. 0.12).
-- [[GR Friedmann with Lambda|GR Friedmann with Λ]] - Einstein field equations with perfect fluid $T_{ik}$ and vacuum energy $\rho_\Lambda = \Lambda c^2/(8\pi G)$ (Ch. 0 slide 21).
+- [[GR Friedmann with Lambda\|GR Friedmann with Λ]] - Einstein field equations with perfect fluid $T_{ik}$ and vacuum energy $\rho_\Lambda = \Lambda c^2/(8\pi G)$ (Ch. 0 slide 21).
 - [[Density parameters]] - $\Omega_m, \Omega_\Lambda, \Omega_r, \Omega_k$, critical density $\rho_c = 3H_0^2/(8\pi G)$ (notes p. 0.22).
 - [[Matter vs radiation density scaling]] - $\rho_m \propto a^{-3}$, $\rho_r \propto a^{-4}$, equality at $z_{\rm eq} \approx 3400$, $t_{\rm eq} \approx 50\,000$ yr.
 - [[Curvature-dynamics relation]] - $\Omega_k = 1 - \Omega_m - \Omega_r - \Omega_\Lambda = -kc^2/H_0^2$, flat iff $\sum\Omega = 1$ (Ch. 0 slide 25).
-- [[Deceleration parameter]] - $q_0 \equiv -\ddot a a/\dot a^2|_{t_0} = \Omega_m/2 - \Omega_\Lambda \approx -0.53$ (notes p. 0.17).
+- [[Deceleration parameter]] - $q_0 \equiv -\ddot a a/\dot a^2\vert_{t_0} = \Omega_m/2 - \Omega_\Lambda \approx -0.53$ (notes p. 0.17).
 - [[Time-redshift relation]] - $dt = -dz/[(1+z)H(z)]$ (notes p. 0.21).
 - [[Cosmic look-back time]] - $t_L(z) = \int_0^z dz'/[(1+z')H(z')]$, age of universe $t_0 \approx 13.8$ Gyr (notes p. 0.22).
 
@@ -192,7 +192,7 @@ Tracking the $85\%-90\%$ of baryons outside galaxies from the Dark Ages to the $
 
 - [[Reionization]] - Gunn-Peterson optical depth $\tau_{\rm GP} \approx 4.9\times 10^5 x_{\rm HI}$ (completion at $z \approx 6$, Becker 2001, Fan 2006), Planck $\tau = 0.054$ ($z_{\rm mid} \approx 7.7$), 21 cm Wouthuysen-Field cosmology (Pritchard & Loeb 2012), He II reionisation at $z \sim 3$.
 - [[Intergalactic medium]] - temperature-density relation $T = T_0\Delta^{\gamma-1}$ ($T_0 \approx 10^4$ K), cosmic UV background.
-- [[Lyman-alpha forest|Lyman-α forest]] - Ly$\alpha$ forest ($10^{12}-10^{17}$ cm$^{-2}$), LLS ($10^{17}-2\times 10^{20}$), DLAs ($> 2\times 10^{20}$), proximity effect, small-scale $P(k)$ and $z \approx 2.4$ BAO.
+- [[Lyman-alpha forest\|Lyman-α forest]] - Ly$\alpha$ forest ($10^{12}-10^{17}$ cm$^{-2}$), LLS ($10^{17}-2\times 10^{20}$), DLAs ($> 2\times 10^{20}$), proximity effect, small-scale $P(k)$ and $z \approx 2.4$ BAO.
 - [[Missing baryons]] - $z = 0$ baryon census, $10^5-10^7$ K WHIM confirmed via X-ray O VII/O VIII absorption, SZ stacking, and FRB dispersion measures (Macquart et al. 2020).
 
 ---
@@ -321,15 +321,15 @@ Pablo's lecture series (31 March – 3 April):
 
 Canonical and modern arXiv astro-ph.CO benchmark papers underlying the BAO and weak-lensing techniques above.
 
-- [[Eisenstein_2005_BAO_Detection_SDSS_LRGs|Eisenstein et al. (2005) — BAO Detection in SDSS LRGs]] — first BAO detection, the sound horizon as a standard ruler
-- [[DESI_2024_BAO_Cosmological_Constraints|DESI Collaboration (2024) — DESI 2024 VI: BAO Cosmological Constraints]] — multi-redshift BAO, hint of dynamical dark energy ($w_0,w_a$)
-- [[Bartelmann_Schneider_2001_Weak_Gravitational_Lensing|Bartelmann & Schneider (2001) — Weak Gravitational Lensing]] — convergence/shear formalism, cosmic shear power spectrum
+- [[Eisenstein_2005_BAO_Detection_SDSS_LRGs\|Eisenstein et al. (2005) — BAO Detection in SDSS LRGs]] — first BAO detection, the sound horizon as a standard ruler
+- [[DESI_2024_BAO_Cosmological_Constraints\|DESI Collaboration (2024) — DESI 2024 VI: BAO Cosmological Constraints]] — multi-redshift BAO, hint of dynamical dark energy ($w_0,w_a$)
+- [[Bartelmann_Schneider_2001_Weak_Gravitational_Lensing\|Bartelmann & Schneider (2001) — Weak Gravitational Lensing]] — convergence/shear formalism, cosmic shear power spectrum
 
 ---
 
 ## Appendices and tools
 
-- [[Cosmology calculator - how to use H0 Omega_m Omega_Lambda to get dL dA t_lookback|Cosmology calculator — how to use H0 Ω_m Ω_Λ to get d_L, d_A, t_lookback]]
+- [[Cosmology calculator - how to use H0 Omega_m Omega_Lambda to get dL dA t_lookback\|Cosmology calculator — how to use H0 Ω_m Ω_Λ to get d_L, d_A, t_lookback]]
 - [[Surveys to remember]] — 2dFGRS, SDSS, DEEP-2, BOSS, WiggleZ, WFMOS, 4MOST
 - [[Space and ground facilities relevant for OC]] — HST, Chandra, XMM, Spitzer, Herschel, JWST, Keck, VLT, Subaru, LBT, GTC, ALMA; upcoming ELT, SKA
 

@@ -115,7 +115,7 @@ evaluated with $\Omega_m(a)$ and $\Omega_\Lambda(a)$. today $g_0 \approx 0.79$ f
 - *why a power law and not an exponential?* the coefficients fall as $1/t$ and $1/t^2$, so the equation is scale-free in $t$.
 - *why is the result independent of $k$?* without pressure nothing in the equation refers to a length scale.
 - *what fixes $A$ and $B$?* the initial $\delta$ and $\dot\delta$. the decaying mode quickly becomes irrelevant, so perturbations are described by the growing mode alone.
-- *what is "linear" here?* $|\delta| \ll 1$. once $\delta \sim 1$ the linear solution is only a label, used in [[Spherical collapse delta_c]].
+- *what is "linear" here?* $\lvert\delta\rvert \ll 1$. once $\delta \sim 1$ the linear solution is only a label, used in [[Spherical collapse delta_c]].
 - *why does growth stop with $\Lambda$?* the expansion accelerates, the friction term stays, and the driving term $\propto\bar\rho_m$ dilutes away.
 
 ## board summary (60 seconds)

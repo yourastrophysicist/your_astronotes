@@ -186,7 +186,7 @@ $$U(\theta) \propto \int_0^{D/2} r J_0\left(\frac{2\pi \theta}{\lambda} r\right)
 Using the identity $\int_0^a x J_0(x) dx = a J_1(a)$, let $u = \frac{2\pi \theta}{\lambda} r$:
 $$U(\theta) \propto \left(\frac{\lambda}{2\pi\theta}\right)^2 \int_0^{\frac{\pi D \theta}{\lambda}} u J_0(u) du \propto \frac{J_1\left(\frac{\pi D \theta}{\lambda}\right)}{\frac{\pi D \theta}{\lambda}}$$
 
-The intensity $I(\theta) = |U(\theta)|^2$ is the **Airy pattern**:
+The intensity $I(\theta) = \mid U(\theta)\vert^2$ is the **Airy pattern**:
 $$I(\theta) = I_0 \left[\frac{2 J_1(x)}{x}\right]^2, \quad x \equiv \frac{\pi D \theta}{\lambda}$$
 
 The first zero of $J_1(x)$ occurs at $x_1 \approx 3.8317$. Therefore, the angular radius $\theta_{Airy}$ to the first dark ring is:

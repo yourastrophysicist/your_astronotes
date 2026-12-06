@@ -123,7 +123,7 @@ When sketching water maser kinematics on the blackboard.
 ### Key Blackboard Features
 - **Horizontal Axis** - Projected angular separation $x$ from the center in milliarcseconds ($-10\,\mathrm{mas}$ to $+10\,\mathrm{mas}$)
 - **Vertical Axis** - Line-of-sight velocity $v_{\rm LOS}$ in $\mathrm{km\,s^{-1}}$ ($0$ to $1500\,\mathrm{km\,s^{-1}}$), with horizontal line at $v_{\rm sys} = 470\,\mathrm{km\,s^{-1}}$
-- **High-Velocity Branches** - Plot symmetrical curved branches showing $v \propto |x|^{-1/2}$ on both positive and negative sides
+- **High-Velocity Branches** - Plot symmetrical curved branches showing $v \propto \mid x\vert^{-1/2}$ on both positive and negative sides
 - **Systemic Feature** - Draw vertical cluster of spots at $x \approx 0$ crossing through $v_{\rm sys}$ with steep positive slope $dv/dx$
 - **Accretion Disk Sketch** - Draw small inset showing thin edge-on ellipse, marking tangent lines on the edges and systemic points crossing in front
 

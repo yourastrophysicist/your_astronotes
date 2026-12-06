@@ -75,7 +75,7 @@ the justification came later with excursion set theory (Bond, Cole, Efstathiou a
 
 ### step 5 - from the cumulative fraction to the number density
 
-the mass fraction in halos with mass between $M$ and $M + dM$ is $\left|dF/dM\right|dM$. multiply by $\bar\rho$ to get the mass density in such halos and divide by $M$ to get their number density.
+the mass fraction in halos with mass between $M$ and $M + dM$ is $\left\lvert dF/dM\right\rvert dM$. multiply by $\bar\rho$ to get the mass density in such halos and divide by $M$ to get their number density.
 
 $$\frac{dn}{dM} = \frac{\bar\rho}{M}\left|\frac{dF}{dM}\right|$$
 
@@ -120,7 +120,7 @@ $\sigma(M, z) = \sigma(M, 0)D(z)$ decreases toward the past, so $\nu$ at fixed $
 
 ## checks
 
-- **normalisation.** all mass is in halos, $\displaystyle\int_0^\infty M\frac{dn}{dM}dM = \bar\rho\int_0^\infty\left|\frac{dF}{dM}\right|dM = \bar\rho\,[F(>0) - F(>\infty)] = \bar\rho\,[\text{erfc}(0) - \text{erfc}(\infty)] = \bar\rho$. without the factor of $2$ this would give $\bar\rho/2$.
+- **normalisation.** all mass is in halos, $\displaystyle\int_0^\infty M\frac{dn}{dM}dM = \bar\rho\int_0^\infty\left\lvert\frac{dF}{dM}\right\rvert dM = \bar\rho\,[F(>0) - F(>\infty)] = \bar\rho\,[\text{erfc}(0) - \text{erfc}(\infty)] = \bar\rho$. without the factor of $2$ this would give $\bar\rho/2$.
 - **dimensions.** $\bar\rho/M^2$ is a number per volume per mass. the remaining factors are dimensionless.
 - **sign.** every factor is positive.
 
@@ -145,7 +145,7 @@ corrects this and reduces to Press-Schechter for $a = 1$, $p = 0$, $A = 1/2$. pr
 
 ## board summary (60 seconds)
 
-Gaussian linear field, smooth on mass $M$, variance $\sigma^2(M) = \int\frac{dk}{k}\frac{k^3P}{2\pi^2}\tilde W^2(kR)$. probability above threshold $\frac12\text{erfc}(\nu/\sqrt2)$, $\nu = \delta_c/\sigma$. times $2$ for cloud-in-cloud, $F(>M) = \text{erfc}(\nu/\sqrt2)$. $dn/dM = (\bar\rho/M)|dF/dM|$, with $dF/d\nu = -\sqrt{2/\pi}\,e^{-\nu^2/2}$ and $d\nu/dM = -(\nu/M)\,d\ln\sigma/d\ln M$. result $dn/dM = \sqrt{2/\pi}\,(\bar\rho/M^2)\,\nu\,|d\ln\sigma/d\ln M|\,e^{-\nu^2/2}$. power law at low mass, exponential cutoff above $M_\ast$ where $\sigma = \delta_c$.
+Gaussian linear field, smooth on mass $M$, variance $\sigma^2(M) = \int\frac{dk}{k}\frac{k^3P}{2\pi^2}\tilde W^2(kR)$. probability above threshold $\frac12\text{erfc}(\nu/\sqrt2)$, $\nu = \delta_c/\sigma$. times $2$ for cloud-in-cloud, $F(>M) = \text{erfc}(\nu/\sqrt2)$. $dn/dM = (\bar\rho/M)\lvert dF/dM\rvert$, with $dF/d\nu = -\sqrt{2/\pi}\,e^{-\nu^2/2}$ and $d\nu/dM = -(\nu/M)\,d\ln\sigma/d\ln M$. result $dn/dM = \sqrt{2/\pi}\,(\bar\rho/M^2)\,\nu\,\lvert d\ln\sigma/d\ln M\rvert\,e^{-\nu^2/2}$. power law at low mass, exponential cutoff above $M_\ast$ where $\sigma = \delta_c$.
 
 ## see also
 

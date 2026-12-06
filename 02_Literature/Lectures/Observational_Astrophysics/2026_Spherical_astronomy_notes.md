@@ -20,7 +20,7 @@ this chapter connects a direction on the sky to an observing site and an instant
 
 - **celestial sphere**: directional unit sphere; two angular coordinates specify a direction, and angular proximity does not imply physical proximity.
 - **great circle vs small circle**: intersection of a sphere with a plane through (great) or not through (small) the center. shortest distance between two non-antipodal points is the shorter great-circle arc.
-- **spherical triangle**: vertices $A, B, C$ and opposite sides $a, b, c$ (central angles in radians, $|AB| = rc$).
+- **spherical triangle**: vertices $A, B, C$ and opposite sides $a, b, c$ (central angles in radians, $\lvert AB\rvert = rc$).
   $$A + B + C > 180^\circ, \qquad E = A + B + C - 180^\circ \quad ([E] = \text{rad}), \qquad \text{Area}(ABC) = E r^2$$
 - **cartesian rotation derivation**: spherical coordinates $(\psi, \theta)$ on a unit sphere rotated by $\chi$ around the $x$-axis give the three master rotation equations:
   $$\cos\psi'\cos\theta' = \cos\psi\cos\theta$$
@@ -43,9 +43,9 @@ touches: [[Celestial sphere and great circles]], [[Spherical trigonometry]], [[E
   - **azimuth convention in these notes**: $A = A_S \in [0^\circ, 360^\circ)$ measured clockwise from **South**. conversion to software north-through-east convention:
     $$A_N = (A_S + 180^\circ) \bmod 360^\circ$$
 - **equatorial system**: celestial equator, astronomical meridian (through zenith and celestial pole), vernal equinox $\gamma$ (ascending node of ecliptic on equator). declination $\delta \in [-90^\circ, +90^\circ]$, right ascension $\alpha \in [0^{\rm h}, 24^{\rm h})$ eastward from $\gamma$ ($1^{\rm h} = 15^\circ$).
-- **fraction of accessible sky over 24 h**: excluding the anti-circumpolar spherical cap of half-angle $|\phi|$ with solid angle $\Omega_{\rm cap} = 2\pi(1 - \cos|\phi|)$,
+- **fraction of accessible sky over 24 h**: excluding the anti-circumpolar spherical cap of half-angle $\lvert\phi\rvert$ with solid angle $\Omega_{\rm cap} = 2\pi(1 - \cos\lvert\phi\rvert)$,
   $$f_{\rm visible} = \frac{4\pi - 2\pi(1 - \cos|\phi|)}{4\pi} = \frac{1 + \cos|\phi|}{2}$$
-  so $f_{\rm visible} = 1$ at $\phi = 0^\circ$, $0.883$ at $\phi = 40^\circ$, $0.854$ at $\phi = 45^\circ$, and $0.5$ at $|\phi| = 90^\circ$.
+  so $f_{\rm visible} = 1$ at $\phi = 0^\circ$, $0.883$ at $\phi = 40^\circ$, $0.854$ at $\phi = 45^\circ$, and $0.5$ at $\lvert\phi\rvert = 90^\circ$.
 - **hour angle and local sidereal time**: $h$ measured westward from the local meridian ($h = 0$ at upper transit, $h > 0$ west, $h < 0$ east); $\Theta$ (LST) is the hour angle of $\gamma$:
   $$\Theta = \alpha + h, \qquad h = \Theta - \alpha$$
 - **horizontal <-> equatorial transformations** (with $A = A_S$ from South):
@@ -65,7 +65,7 @@ touches: [[Horizontal alt-azimuth system]], [[Equatorial system]], [[Alt-azimuth
 ## section 3 - telescopes: from coordinates to tracking (pp. 13-17)
 
 - **operational distinctions**: pointing brings the target into the field; tracking follows its predicted diurnal motion; guiding uses a guide star to correct residual errors (flexure, wind, encoder errors, pointing model); field de-rotation keeps image orientation fixed on the detector; active optics maintains the telescope's optical figure.
-- **equatorial mount**: polar axis parallel to Earth's rotation axis (altitude $|\phi|$ above the pole horizon) plus perpendicular declination axis. ideal sidereal tracking moves only the polar axis at constant rate:
+- **equatorial mount**: polar axis parallel to Earth's rotation axis (altitude $\lvert\phi\rvert$ above the pole horizon) plus perpendicular declination axis. ideal sidereal tracking moves only the polar axis at constant rate:
   $$\frac{dh}{dt} = \omega_{\rm sid} = \frac{2\pi}{T_{\rm sid}} \approx 15^\circ/\text{sidereal hr} \approx 15.04^\circ/\text{mean solar hr}$$
   preserves field orientation automatically, but bulky for large apertures. examples: OGLE equatorial fork (Las Campanas), Galileo off-axis equatorial (Asiago, 1942).
 - **alt-azimuth mount**: vertical azimuth axis + horizontal altitude axis. both axes move at variable speed; azimuth speed diverges near the zenith (coordinate singularity). compact and balanced for large mirrors (TNG, VLT). Nasmyth focus redirects the beam along the altitude axis onto a platform that rotates in azimuth.
@@ -78,8 +78,8 @@ touches: [[Telescope mounts tracking and active optics]], [[Adaptive optics over
 
 ## section 4 - culmination, rising, and setting (pp. 17-20)
 
-- **upper culmination** ($h = 0$): $a_{\max} = 90^\circ - |\phi - \delta|$, i.e. $90^\circ - \phi + \delta$ if $\delta < \phi$ (south of zenith) and $90^\circ + \phi - \delta$ if $\delta > \phi$ (north of zenith). never visible if $\delta < \phi - 90^\circ$ (northern hemisphere) or $\delta > \phi + 90^\circ$ (southern hemisphere).
-- **lower culmination** ($h = 12^{\rm h} = 180^\circ$): $a_{\min} = |\phi + \delta| - 90^\circ$. circumpolar ($a_{\min} > 0$) when $\delta > 90^\circ - \phi$ (north) or $\delta < -90^\circ - \phi$ (south).
+- **upper culmination** ($h = 0$): $a_{\max} = 90^\circ - \lvert\phi - \delta\rvert$, i.e. $90^\circ - \phi + \delta$ if $\delta < \phi$ (south of zenith) and $90^\circ + \phi - \delta$ if $\delta > \phi$ (north of zenith). never visible if $\delta < \phi - 90^\circ$ (northern hemisphere) or $\delta > \phi + 90^\circ$ (southern hemisphere).
+- **lower culmination** ($h = 12^{\rm h} = 180^\circ$): $a_{\min} = \lvert\phi + \delta\rvert - 90^\circ$. circumpolar ($a_{\min} > 0$) when $\delta > 90^\circ - \phi$ (north) or $\delta < -90^\circ - \phi$ (south).
 - **meridian observational methods**: from a single upper transit at known $\phi$, $\delta$ follows from $a_{\max}$ and $\alpha = \Theta$. for a northern circumpolar star culminating south of zenith, adding and subtracting $a_{\max}$ and $a_{\min}$ gives $\delta = (a_{\max} + a_{\min})/2$ and $\phi = 90^\circ - (a_{\max} - a_{\min})/2$.
 - **rise and set** ($a = 0$, neglecting $\approx 34'$ horizon refraction):
   $$H_0 = \arccos(-\tan\delta\tan\phi) \in [0^\circ, 180^\circ], \qquad h_{\rm rise} = -H_0, \quad h_{\rm set} = +H_0$$
@@ -101,12 +101,12 @@ touches: [[Culmination and rise-set]].
   - seeing (Kolmogorov): $\text{FWHM}(X) \approx \text{FWHM}_0 X^{3/5}$ (for $\text{FWHM}_0 = 0.8''$, $1.21''$ at $X = 2$ and $1.55''$ at $X = 3$). seeing redistributes light.
   - extinction: $F_{\rm obs}(X) = F_0 10^{-0.4 k X}$ and $m_{\rm obs}(X) = m_0 + k X$. extinction removes photons.
 - **airmass nomograms**: $X(h)$ curves for Asiago ($\phi \approx 45^\circ$) vs Paranal ($\phi \approx -25^\circ$); sub-tropical sites keep $X$ nearly flat for ~2 h around transit.
-- **accessible declinations above $a_0$**: $|\phi - \delta| \le 90^\circ - a_0$ (e.g. Asiago $\phi \approx 45^\circ, a_0 = 30^\circ \Rightarrow -15^\circ \le \delta \le 90^\circ$; Paranal $\phi \approx -25^\circ, a_0 = 40^\circ \Rightarrow -75^\circ \le \delta \le 25^\circ$; TNG $\phi \approx 30^\circ, a_0 = 40^\circ \Rightarrow -20^\circ \le \delta \le 80^\circ$).
+- **accessible declinations above $a_0$**: $\lvert\phi - \delta\rvert \le 90^\circ - a_0$ (e.g. Asiago $\phi \approx 45^\circ, a_0 = 30^\circ \Rightarrow -15^\circ \le \delta \le 90^\circ$; Paranal $\phi \approx -25^\circ, a_0 = 40^\circ \Rightarrow -75^\circ \le \delta \le 25^\circ$; TNG $\phi \approx 30^\circ, a_0 = 40^\circ \Rightarrow -20^\circ \le \delta \le 80^\circ$).
 - **time spent above $a_0$ and optimal declination**:
   $$h_0 = \arccos\left(\frac{\sin a_0 - \sin\phi\sin\delta}{\cos\phi\cos\delta}\right), \qquad t = \frac{2 h_0}{15^\circ\,\text{h}^{-1}}$$
-  maximizing $h_0$ over $\delta$ gives an interior maximum when $|\phi| \le a_0$:
+  maximizing $h_0$ over $\delta$ gives an interior maximum when $\lvert\phi\rvert \le a_0$:
   $$\delta_{\max} = \arcsin\left(\frac{\sin\phi}{\sin a_0}\right)$$
-  (e.g. Paranal $\phi = -25^\circ, a_0 = 40^\circ \Rightarrow \delta_{\max} = -41.1^\circ, t_{\max} = 7.7$ h; Mauna Kea $\phi \approx 19.8^\circ, a_0 = 40^\circ \Rightarrow \delta_{\max} = 31.8^\circ \approx 32^\circ, t_{\max} = 7.3$ h; note the PDF text prints $\phi \approx 30^\circ$ for Mauna Kea by typo while quoting the $\phi \approx 20^\circ$ result). when $|\phi| > a_0$ (e.g. Asiago), stars with $|\delta| \ge 90^\circ + a_0 - |\phi|$ remain above $a_0$ for all 24 sidereal hours ($\delta \ge 75^\circ$ for $a_0 = 30^\circ$, $\delta \ge 85^\circ$ for $a_0 = 40^\circ$).
+  (e.g. Paranal $\phi = -25^\circ, a_0 = 40^\circ \Rightarrow \delta_{\max} = -41.1^\circ, t_{\max} = 7.7$ h; Mauna Kea $\phi \approx 19.8^\circ, a_0 = 40^\circ \Rightarrow \delta_{\max} = 31.8^\circ \approx 32^\circ, t_{\max} = 7.3$ h; note the PDF text prints $\phi \approx 30^\circ$ for Mauna Kea by typo while quoting the $\phi \approx 20^\circ$ result). when $\lvert\phi\rvert > a_0$ (e.g. Asiago), stars with $\lvert\delta\rvert \ge 90^\circ + a_0 - \lvert\phi\rvert$ remain above $a_0$ for all 24 sidereal hours ($\delta \ge 75^\circ$ for $a_0 = 30^\circ$, $\delta \ge 85^\circ$ for $a_0 = 40^\circ$).
 
 touches: [[Observing windows airmass and dark time]], [[Atmospheric extinction]], [[Atmospheric seeing]].
 
@@ -157,7 +157,7 @@ complete correction chain: catalog frame/epoch -> proper motion -> precession & 
   - **five long-slit mitigation strategies**: (1) observe at high elevation, (2) align slit to $q$ at mid-exposure, (3) track $q$ for point sources (but keep fixed PA for extended sources aligned to morphology/kinematics), (4) widen the slit (trades off resolving power $R = \lambda/\Delta\lambda$ and sky background), (5) use an ADC.
 - **proper motion and radial velocity**:
   $$v_t(\text{km s}^{-1}) = 4.74047\,\mu(''\,\text{yr}^{-1})\,d(\text{pc})$$
-  non-relativistic Doppler $\Delta\lambda/\lambda_0 \approx v_r/c$ ($|v_r| \ll c$); relativistic purely radial motion ($\beta = v_r/c$):
+  non-relativistic Doppler $\Delta\lambda/\lambda_0 \approx v_r/c$ ($\lvert v_r\rvert \ll c$); relativistic purely radial motion ($\beta = v_r/c$):
   $$\frac{\lambda_{\rm obs}}{\lambda_0} = \sqrt{\frac{1+\beta}{1-\beta}}, \qquad z = \sqrt{\frac{1+\beta}{1-\beta}} - 1$$
   cosmological redshifts are not interpreted as a single special-relativistic recession speed.
 
@@ -168,8 +168,8 @@ touches: [[Precession nutation aberration parallax]], [[Annual stellar parallax]
 ## what changed vs 2025 decks (`1.1` / `1.2 Spherical astronomy`)
 
 - **new section 3 (telescope mounts and active optics)**: equatorial vs alt-az mounts, explicit four-way separation of pointing/tracking/guiding/field de-rotation/active optics, Nasmyth focus, thin monolithic VLT mirror vs segmented mirrors, and active vs adaptive optics.
-- **new section 5 (visibility, airmass, observing windows)**: Kasten & Young (1989) spherical airmass formula, seeing scaling $\text{FWHM} \propto X^{3/5}$ contrasted with extinction, Asiago vs Paranal airmass nomograms, accessible declinations $|\phi - \delta| \le 90^\circ - a_0$, optimal declination $\delta_{\max} = \arcsin(\sin\phi/\sin a_0)$ and the 24 h polar plateau when $|\phi| > a_0$.
-- **new quantitative additions in sections 2, 6, 7**: accessible sky fraction $f_{\rm visible} = (1 + \cos|\phi|)/2$; explicit $\operatorname{atan2}$ coordinate inversion and worked example; geocentric vs heliocentric ecliptic coordinates; annual dark time vs latitude ($a_\odot < -18^\circ$) and seasonal overlap example for Asiago; equation of time and analemma; midnight-culminating RA table and 4-step seasonal visibility method; full derivation of first-order precession equations + Table 2 ($m, n_t, n$ from 1800 to 2000); full derivation of parallactic angle $\tan q$ + five spectroscopic slit-loss mitigations; relativistic Doppler formula.
+- **new section 5 (visibility, airmass, observing windows)**: Kasten & Young (1989) spherical airmass formula, seeing scaling $\text{FWHM} \propto X^{3/5}$ contrasted with extinction, Asiago vs Paranal airmass nomograms, accessible declinations $\lvert\phi - \delta\rvert \le 90^\circ - a_0$, optimal declination $\delta_{\max} = \arcsin(\sin\phi/\sin a_0)$ and the 24 h polar plateau when $\lvert\phi\rvert > a_0$.
+- **new quantitative additions in sections 2, 6, 7**: accessible sky fraction $f_{\rm visible} = (1 + \cos\lvert\phi\rvert)/2$; explicit $\operatorname{atan2}$ coordinate inversion and worked example; geocentric vs heliocentric ecliptic coordinates; annual dark time vs latitude ($a_\odot < -18^\circ$) and seasonal overlap example for Asiago; equation of time and analemma; midnight-culminating RA table and 4-step seasonal visibility method; full derivation of first-order precession equations + Table 2 ($m, n_t, n$ from 1800 to 2000); full derivation of parallactic angle $\tan q$ + five spectroscopic slit-loss mitigations; relativistic Doppler formula.
 - **omitted from 2026 Spherical Astronomy notes (present in 2025 decks)**: Galactic coordinate system (`obs_sph2-23..24` in old vault index; not in 2025 or 2026 `1.2` decks) and detailed atomic/dynamical timekeeping standards UT0/UT1/UTC/TAI/TT/TDB, leap seconds, JD/MJD/HJD/BJD (not in 2025 or 2026 `1.2` decks; only sidereal/solar/mean solar/equation of time/UTC time zones appear on `1.2` slides 9-13). existing vault zettels for those topics remain valid and are kept intact.
 
 ---
@@ -210,7 +210,7 @@ Sources: `1.1 Spherical astronomy part 1.pdf` (58 slides in 2026 vs 59 in 2025) 
   - **slide 31**: minor wording edit (`for example` -> `instead`); still prints "8.4m flexible primary mirror" for VLT (note: actual VLT UT primary diameter is 8.2 m, as written in the 2026 lecture notes).
   - **slide 37 (merged from 2025 slides 37-38)**: the $\delta$ from observations problem ($a_{\rm upper}=60^\circ, a_{\rm lower}=10^\circ \Rightarrow \delta=65^\circ, \phi=35^\circ$) and its solution are merged onto one slide. **All subsequent slides shift by -1** (2025 slides 39-59 -> 2026 slides 38-58).
   - **slides 42-43** (was 43-44; `obs26_sph1-42.png`): Asiago and Paranal airmass nomograms add `no-go zone` shading/label and `δ=` curve labels.
-  - **slides 45-47** (was 46-48): reordered for clarity. 45 gives the visibility condition $|\phi-\delta| \le 90^\circ - a_0$ (with $a_0=40^\circ$ example instead of $45^\circ$), 46 gives Asiago/Paranal/TNG examples, and 47 gives the duration inequality $\cos h \ge (\sin a_0 - \sin\delta\sin\phi)/(\cos\delta\cos\phi)$.
+  - **slides 45-47** (was 46-48): reordered for clarity. 45 gives the visibility condition $\lvert\phi-\delta\rvert \le 90^\circ - a_0$ (with $a_0=40^\circ$ example instead of $45^\circ$), 46 gives Asiago/Paranal/TNG examples, and 47 gives the duration inequality $\cos h \ge (\sin a_0 - \sin\delta\sin\phi)/(\cos\delta\cos\phi)$.
   - **slide 49** (was 50): material fix on Asiago ($\phi \sim 45^\circ, a_0=40^\circ$) best declination: $t_{\max}$ corrected from `~12 h` (2025) to `~24 h` (2026), since $\delta \ge 85^\circ$ stays above $40^\circ$ all day. (The third bullet still labels $\phi \sim 20^\circ, \delta_{\max}=32^\circ, t_{\max} \simeq 7\text{ h}$ as TNG, though $\phi \approx 20^\circ$ is Mauna Kea/Keck.)
   - **slide 50** (was 51): plot label `TNG (Keck)` cleaned up to `Keck`.
   - **slide 56** (was 57): bullet threshold for astronomical night updated from `-15°` to `-18°` (embedded graphic label still shows $a_\odot < -15^\circ$).

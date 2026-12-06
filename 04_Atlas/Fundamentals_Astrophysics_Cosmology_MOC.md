@@ -52,7 +52,7 @@ Before any astrophysics, just *how do we point at the sky*. this block is geomet
 - [[Equatorial system]] - celestial equator and pole, vernal equinox $\gamma$, right ascension $\alpha$, declination $\delta$, hour angle $h$, sidereal time $\Theta = h + \alpha$, independent of observer location, catalogable standard epochs (J2000.0) (`sphereastro-24` to `29`).
 - [[Sidereal vs solar time]] - sidereal day ($23^{\rm h}56^{\rm m}04^{\rm s}$) vs solar day ($24^{\rm h}00^{\rm m}00^{\rm s}$), Earth's orbital revolution causes sidereal time to gain $\sim 3^{\rm m}56^{\rm s}$ per day (`sphereastro-28`).
 - [[Alt-azimuth ↔ equatorial transformations]] - direct and inverse conversion formulas: $\sin h \cos\delta = \sin A \cos a$, $\cos h \cos\delta = \cos A \cos a \sin\phi + \sin a \cos\phi$, $\sin\delta = -\cos A \cos a \cos\phi + \sin a \sin\phi$ (`sphereastro-30` to `32`). ASCII-named copy: [[Alt-azimuth equatorial transformations]].
-- [[Culmination and rise-set|Culmination and rise/set]] - upper culmination $a_{\text{max}}$, lower culmination $a_{\text{min}}$, rise/set condition $\cos h_{s,t} = -\tan\delta\tan\phi$, circumpolar condition $\delta + \phi > 90^\circ$, never visible condition $\delta < \phi - 90^\circ$.
+- [[Culmination and rise-set\|Culmination and rise/set]] - upper culmination $a_{\text{max}}$, lower culmination $a_{\text{min}}$, rise/set condition $\cos h_{s,t} = -\tan\delta\tan\phi$, circumpolar condition $\delta + \phi > 90^\circ$, never visible condition $\delta < \phi - 90^\circ$.
 - [[Spherical_astronomy_complete]] - the whole of Part 1 as one continuous walk-through: celestial sphere, spherical triangles, coordinate rotation, Earth, horizontal and equatorial systems, sidereal time, alt-azimuth ↔ equatorial transformations, culmination, rise and set, with worked examples (Helsinki to La Palma, Padova) (`sphereastro-06` to `32`).
 
 ### Part 2 - Ecliptic, Galactic frames, and astrometric corrections (Slides `sphereastro2-01` to `27`)
@@ -155,10 +155,10 @@ The homogeneous, isotropic universe, cosmic inventory, and the geometry and dyna
 - [[Curvature parameter k]] - spatial geometry: $k = 0$ (flat Euclidean $\mathbb{R}^3$), $k = +1$ (closed 3-sphere $S^3$), $k = -1$ (open hyperbolic 3-space $H^3$).
 - [[Hubble constant and deceleration parameter]] - current expansion rate $H_0$, deceleration parameter $q_0 \equiv -\frac{\ddot{a} a}{\dot{a}^2} = \frac{1}{2}\Omega_m - \Omega_\Lambda$, negative $q_0$ confirms accelerating expansion.
 - [[Cosmological distances]] - comoving distance $\chi(z) = \int_0^z \frac{c \, dz'}{H(z')}$, proper distance, angular diameter distance $d_A = \frac{S_k(\chi)}{1+z}$, luminosity distance $d_L = (1+z) S_k(\chi) = (1+z)^2 d_A$ (Etherington reciprocity relation).
-- [[Cosmology calculator - how to use H0 Omega_m Omega_Lambda to get dL dA t_lookback|Cosmology calculator recipes]] - from $(H_0, \Omega_m, \Omega_\Lambda)$ to numbers: $E(z)$, Hubble distance $D_H = c/H_0$, and the six recipes $d_C$, $d_M$, $d_A$, $d_L$, lookback time $t_{\rm lb}$, differential comoving volume $dV_C$.
+- [[Cosmology calculator - how to use H0 Omega_m Omega_Lambda to get dL dA t_lookback\|Cosmology calculator recipes]] - from $(H_0, \Omega_m, \Omega_\Lambda)$ to numbers: $E(z)$, Hubble distance $D_H = c/H_0$, and the six recipes $d_C$, $d_M$, $d_A$, $d_L$, lookback time $t_{\rm lb}$, differential comoving volume $dV_C$.
 - [[Time-redshift relation]] - $dt = -\frac{dz}{H_0 (1+z) E(z)}$ from $a = (1+z)^{-1}$, lookback time, age of the universe: $t_0 = \frac{2}{3H_0}$ in Einstein-de Sitter, $t_0 = \frac{2}{3 H_0 \sqrt{\Omega_\Lambda}}\,\text{arcsinh}\sqrt{\Omega_\Lambda/\Omega_m} \approx 13.8$ Gyr in flat $\Lambda$CDM.
 - [[Newtonian Friedmann derivation]] - expanding spherical mass shell argument, total energy conservation, kinetic energy vs gravitational potential energy, deriving $\dot{a}^2 = \frac{8\pi G\rho_0}{3} a^{-1} - k c^2$.
-- [[Friedmann equations with Lambda|Friedmann equations with Λ]] - full relativistic Einstein field equations with cosmological constant $G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$ applied to perfect fluid $T^\mu_\nu = \text{diag}(\rho c^2, -P, -P, -P)$:
+- [[Friedmann equations with Lambda\|Friedmann equations with Λ]] - full relativistic Einstein field equations with cosmological constant $G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$ applied to perfect fluid $T^\mu_\nu = \text{diag}(\rho c^2, -P, -P, -P)$:
   $$\boxed{\, H^2 = \left(\frac{\dot{a}}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{k c^2}{a^2} + \frac{\Lambda c^2}{3} \,}$$
   $$\boxed{\, \frac{\ddot{a}}{a} = -\frac{4\pi G}{3}\left(\rho + \frac{3P}{c^2}\right) + \frac{\Lambda c^2}{3} \,}$$
 - [[Friedmann models]] - fluid continuity equation $\dot\rho + 3H(\rho + P/c^2) = 0$, scaling laws: radiation $\rho_r \propto a^{-4}$, matter $\rho_m \propto a^{-3}$, vacuum energy $\rho_\Lambda = \text{const}$, analytic solutions (Einstein-de Sitter, radiation-dominated, de Sitter exponential expansion).
@@ -221,9 +221,9 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 
 ### Dynamics (Block 7)
 5. [[Friedmann equation Newtonian shell]] - $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$ from energy conservation of a shell. Zettel: [[Newtonian Friedmann derivation]].
-6. [[Friedmann equation General Relativity FLRW]] - both Friedmann equations and continuity from the Einstein equations. Zettel: [[Friedmann equations with Lambda|Friedmann equations with Λ]].
+6. [[Friedmann equation General Relativity FLRW]] - both Friedmann equations and continuity from the Einstein equations. Zettel: [[Friedmann equations with Lambda\|Friedmann equations with Λ]].
 7. [[Continuity equation cosmology]] - $\dot\rho + 3H(\rho + p/c^2) = 0$ and $\rho \propto a^{-3(1+w)}$. Zettel: [[Friedmann models]].
-8. [[Acceleration equation]] - $\ddot a/a = -\frac{4\pi G}{3}(\rho + 3p/c^2) + \frac{\Lambda c^2}{3}$, pressure gravitates. Zettel: [[Friedmann equations with Lambda|Friedmann equations with Λ]].
+8. [[Acceleration equation]] - $\ddot a/a = -\frac{4\pi G}{3}(\rho + 3p/c^2) + \frac{\Lambda c^2}{3}$, pressure gravitates. Zettel: [[Friedmann equations with Lambda\|Friedmann equations with Λ]].
 9. [[Critical density and density parameters]] - $\rho_c = 3H^2/8\pi G$, the $\Omega_i$, the sum rule and $H(z)$. Zettel: [[Density parameters and flatness]].
 
 ### Thermal equilibrium (Block 8)
@@ -254,10 +254,10 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 
 Canonical and modern arXiv astro-ph.CO benchmark papers underlying the thermal-history and distance-ladder physics above.
 
-- [[Peebles_1968_Recombination_of_the_Primeval_Plasma|Peebles (1968) - Recombination of the Primeval Plasma]] - non-equilibrium recombination, the Peebles $C$-factor and $2s$-$1s$ bottleneck
-- [[Fields_Molaro_Sarkar_2020_BBN_After_Planck|Fields, Molaro & Sarkar (2020) - BBN After Planck]] - parameter-free BBN test, the persistent lithium problem
-- [[Planck_Collaboration_2020_Cosmological_Parameters|Planck Collaboration (2020) - Planck 2018 VI: Cosmological Parameters]] - base $\Lambda$CDM parameters, model-dependent $H_0$
-- [[Riess_2022_SH0ES_Hubble_Constant|Riess et al. (2022) - SH0ES $H_0$ Measurement]] - distance-ladder $H_0$, the $5\sigma$ Hubble tension
+- [[Peebles_1968_Recombination_of_the_Primeval_Plasma\|Peebles (1968) - Recombination of the Primeval Plasma]] - non-equilibrium recombination, the Peebles $C$-factor and $2s$-$1s$ bottleneck
+- [[Fields_Molaro_Sarkar_2020_BBN_After_Planck\|Fields, Molaro & Sarkar (2020) - BBN After Planck]] - parameter-free BBN test, the persistent lithium problem
+- [[Planck_Collaboration_2020_Cosmological_Parameters\|Planck Collaboration (2020) - Planck 2018 VI: Cosmological Parameters]] - base $\Lambda$CDM parameters, model-dependent $H_0$
+- [[Riess_2022_SH0ES_Hubble_Constant\|Riess et al. (2022) - SH0ES $H_0$ Measurement]] - distance-ladder $H_0$, the $5\sigma$ Hubble tension
 
 ---
 

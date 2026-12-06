@@ -137,7 +137,7 @@ likely oral questions:
 - course notes, Section 5, pp. 5.18-5.25 (PDF pp. 205-212), eqs. [5.33]-[5.40], Figs. 4-6.
 - Rodighiero slides, Chapter 5, slides 35-47.
 - Wikipedia, [Big Bang nucleosynthesis](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis).
-- Fields, B. D., Olive, K. A., Yeh, T.-H. & Young, C. 2020, "Big-Bang Nucleosynthesis After Planck", JCAP 03, 010, arXiv:1912.01132, see [[Fields_Molaro_Sarkar_2020_BBN_After_Planck|literature note]].
+- Fields, B. D., Olive, K. A., Yeh, T.-H. & Young, C. 2020, "Big-Bang Nucleosynthesis After Planck", JCAP 03, 010, arXiv:1912.01132, see [[Fields_Molaro_Sarkar_2020_BBN_After_Planck\|literature note]].
 - Cyburt, R. H., Fields, B. D., Olive, K. A. & Yeh, T.-H. 2016, "Big Bang Nucleosynthesis: 2015", arXiv:1505.01076.
 - Cooke, R. J., Pettini, M. & Steidel, C. C. 2018, "One percent determination of the primordial deuterium abundance", arXiv:1710.11129.
 - Planck Collaboration 2020, A&A 641, A6, arXiv:1807.06209, see [[Planck_Collaboration_2020_Cosmological_Parameters]].

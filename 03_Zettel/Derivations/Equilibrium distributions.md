@@ -77,7 +77,7 @@ in a volume $V$ the number of momentum states in $d^3p$ is $V\,d^3p/(2\pi)^3$, t
 
 $$\boxed{\, f(p) = \frac{1}{\exp\left(\dfrac{E(p) - \mu}{T}\right) \pm 1}, \qquad E(p) = \sqrt{p^2 + m^2} \,}$$
 
-and the number of particles per unit volume in $d^3p$ is $g\,f(p)\,d^3p/(2\pi)^3$. by isotropy $f$ depends only on $|\vec p|$.
+and the number of particles per unit volume in $d^3p$ is $g\,f(p)\,d^3p/(2\pi)^3$. by isotropy $f$ depends only on $\lvert\vec p\rvert$.
 
 ## Maxwell-Boltzmann limit
 
@@ -115,7 +115,7 @@ while all species interact faster than the expansion, energy exchange drives the
 
 - *why does the partition function factorise?* the gas is ideal, so the total energy and number are sums over independent states.
 - *why $\mu_\gamma = 0$?* photon number is not conserved. reactions that change the number of photons by one force $\mu_\gamma = 0$.
-- *what if number-changing reactions are slow?* kinetic equilibrium alone gives a Bose-Einstein spectrum with $\mu \neq 0$. energy injected into the CMB at $5 \times 10^4 \lesssim z \lesssim 2 \times 10^6$ would leave such a $\mu$ distortion. FIRAS limits it to $|\mu|/T < 9 \times 10^{-5}$.
+- *what if number-changing reactions are slow?* kinetic equilibrium alone gives a Bose-Einstein spectrum with $\mu \neq 0$. energy injected into the CMB at $5 \times 10^4 \lesssim z \lesssim 2 \times 10^6$ would leave such a $\mu$ distortion. FIRAS limits it to $\lvert\mu\rvert/T < 9 \times 10^{-5}$.
 - *kinetic versus chemical equilibrium?* kinetic fixes the shape in momentum, chemical fixes the relative abundances. they can be lost at different times.
 
 ## board summary (60 seconds)

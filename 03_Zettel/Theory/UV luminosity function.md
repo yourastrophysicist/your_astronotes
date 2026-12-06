@@ -95,7 +95,7 @@ Three distinct mathematical and physical cases emerge
 2. Critical logarithmic divergence ($\alpha = -2.0$) - The integral becomes
 $$\int_{x_{\rm lim}}^1 x^{-1} dx = \ln\left(\frac{1}{x_{\rm lim}}\right) = 0.4 \ln(10) (M_{\rm lim} - M^*)$$
 The total luminosity diverges logarithmically as $M_{\rm lim} \to \infty$. Every decade of lower galaxy luminosity contributes an identical amount of UV photons to the universe!
-3. Steep power-law divergence ($\alpha < -2.0$) - The exponent $\alpha + 2 < 0$. The term $x_{\rm lim}^{\alpha + 2} = x_{\rm lim}^{-|\alpha + 2|} \to \infty$ as $x_{\rm lim} \to 0$. The total luminosity diverges as a power law of the faint cutoff limit
+3. Steep power-law divergence ($\alpha < -2.0$) - The exponent $\alpha + 2 < 0$. The term $x_{\rm lim}^{\alpha + 2} = x_{\rm lim}^{-\lvert\alpha + 2\rvert} \to \infty$ as $x_{\rm lim} \to 0$. The total luminosity diverges as a power law of the faint cutoff limit
 $$\rho_{\rm UV} \propto L_{\rm lim}^{\alpha + 2} = 10^{0.4|\alpha + 2|(M_{\rm lim} - M^*)}$$
 
 #### Physical Meaning for the Early Universe ($z \ge 7$)

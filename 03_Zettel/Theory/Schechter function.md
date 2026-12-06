@@ -35,7 +35,7 @@ $$\frac{dL}{dM} = L^* \cdot (-0.4 \ln 10) \cdot 10^{-0.4(M - M^*)}$$
 
 $$\left|\frac{dL}{dM}\right| = 0.4 \ln(10)\, L^*\, 10^{-0.4(M - M^*)}$$
 
-Step 2 - Substitute $L/L^\ast$ and $|dL/dM|$ into the Schechter formula.
+Step 2 - Substitute $L/L^\ast$ and $\lvert dL/dM\rvert$ into the Schechter formula.
 
 $$\Phi(M) = \left[ \frac{\Phi^*}{L^*} \left(10^{-0.4(M - M^*)}\right)^\alpha \exp\left(-10^{-0.4(M - M^*)}\right) \right] \times \left[ 0.4 \ln(10)\, L^*\, 10^{-0.4(M - M^*)} \right]$$
 

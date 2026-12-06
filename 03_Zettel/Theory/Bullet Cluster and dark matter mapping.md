@@ -66,7 +66,7 @@ where the critical surface mass density depends on the cosmological angular diam
 $$\Sigma_{\rm crit} = \frac{c^2}{4\pi G} \frac{D_s}{D_l D_{ls}}$$
 The complex gravitational shear $\gamma(\mathbf{\theta}) = \gamma_1 + i \gamma_2$ is measured from the quadrupole shape distortions of thousands of faint background galaxies. Using the non-local Kaiser & Squires (1993) inversion
 $$\kappa(\mathbf{\theta}) = \frac{1}{\pi} \int \mathcal{D}^*(\mathbf{\theta} - \mathbf{\theta}') \gamma(\mathbf{\theta}') d^2\theta'$$
-where the convolution kernel is $\mathcal{D}(\mathbf{\theta}) = \frac{\theta_1^2 - \theta_2^2 + 2 i \theta_1 \theta_2}{|\mathbf{\theta}|^4}$.
+where the convolution kernel is $\mathcal{D}(\mathbf{\theta}) = \frac{\theta_1^2 - \theta_2^2 + 2 i \theta_1 \theta_2}{ \mid \mathbf{\theta}\vert^4}$.
 Strong gravitational lensing arcs observed with HST near the cluster core provide absolute calibration of $\Sigma(\mathbf{\theta})$ without mass-sheet degeneracy.
 
 ---

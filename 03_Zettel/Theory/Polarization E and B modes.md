@@ -12,7 +12,7 @@ the professor (course notes, Section 6; Chapter 6-b slides, slide 25): polarisat
 
 ## physical origin: Thomson scattering of a quadrupole
 
-Thomson scattering has differential cross-section $d\sigma/d\Omega \propto |\hat\epsilon_{\rm in}\cdot\hat\epsilon_{\rm out}|^2$. If an electron sees an isotropic or purely dipole radiation field, orthogonal polarisations cancel and the scattered light is unpolarised. Only a **quadrupole** ($\ell = 2$) anisotropy produces net linear polarisation. Before decoupling, frequent scattering isotropises the photon field and erases the quadrupole; during the brief window of decoupling (and again during reionisation), the photon mean free path grows, velocity gradients generate a quadrupole, and Thomson scattering imprints linear polarisation.
+Thomson scattering has differential cross-section $d\sigma/d\Omega \propto \mid \hat\epsilon_{\rm in}\cdot\hat\epsilon_{\rm out}\vert^2$. If an electron sees an isotropic or purely dipole radiation field, orthogonal polarisations cancel and the scattered light is unpolarised. Only a **quadrupole** ($\ell = 2$) anisotropy produces net linear polarisation. Before decoupling, frequent scattering isotropises the photon field and erases the quadrupole; during the brief window of decoupling (and again during reionisation), the photon mean free path grows, velocity gradients generate a quadrupole, and Thomson scattering imprints linear polarisation.
 
 ## E-modes vs B-modes
 

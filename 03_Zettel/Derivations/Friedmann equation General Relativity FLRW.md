@@ -15,7 +15,7 @@ $$ds^2 = g_{\mu\nu} dx^\mu dx^\nu = -c^2 dt^2 + a(t)^2 \left[ \frac{dr^2}{1 - k 
 where:
 - $t$ is cosmic proper time for a comoving observer. The coordinates are $x^\mu = (t, r, \theta, \phi)$ with $x^0 = t$ (not $ct$), so $g_{00} = -c^2$ and $\partial_0 = \partial/\partial t$.
 - $a(t)$ is the dimensionless cosmic scale factor ($a(t_0) = 1$ today).
-- $k$ is the spatial curvature constant, with units of length$^{-2}$ in this normalisation. $k < 0$ is open, $k = 0$ flat, $k > 0$ closed. Rescaling $r \to r/\sqrt{|k|}$ and $a \to a/\sqrt{|k|}$ gives the alternative convention $k \in \{-1, 0, +1\}$ with a dimensional $a$. Every formula below holds in both.
+- $k$ is the spatial curvature constant, with units of length$^{-2}$ in this normalisation. $k < 0$ is open, $k = 0$ flat, $k > 0$ closed. Rescaling $r \to r/\sqrt{\lvert k\rvert}$ and $a \to a/\sqrt{\lvert k\rvert}$ gives the alternative convention $k \in \{-1, 0, +1\}$ with a dimensional $a$. Every formula below holds in both.
 - Metric convention: $(-, +, +, +)$ signature.
 - Spatial indices $i, j, m$ run over $r, \theta, \phi$. $\tilde g_{ij}$ denotes the time-independent spatial metric, $g_{ij} = a^2(t)\,\tilde g_{ij}$.
 

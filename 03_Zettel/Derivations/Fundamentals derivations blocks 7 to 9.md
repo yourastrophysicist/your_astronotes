@@ -46,7 +46,7 @@ expand $a(t)$ around the present:
 
 $$a(t) = a_0 \left[1 + H_0 (t - t_0) - \frac{1}{2} q_0 H_0^2 (t - t_0)^2 + \cdots\right]$$
 
-where $q_0 \equiv -\ddot a a / \dot a^2|_{t_0}$ is the deceleration parameter. for nearby sources, $1 + z = a_0/a(t_e) \approx 1 + H_0 (t_0 - t_e)$, and $t_0 - t_e \approx d/c$, giving:
+where $q_0 \equiv -\ddot a a / \dot a^2\vert_{t_0}$ is the deceleration parameter. for nearby sources, $1 + z = a_0/a(t_e) \approx 1 + H_0 (t_0 - t_e)$, and $t_0 - t_e \approx d/c$, giving:
 
 $$\boxed{\,c z \approx H_0\, d \quad (\text{low } z)\,}$$
 
@@ -345,7 +345,7 @@ slow-roll parameters (with $M_{Pl}^{-2} = 8\pi G$):
 
 $$\epsilon = \frac{M_{Pl}^2}{2}\left(\frac{V'}{V}\right)^2, \qquad \eta_V = M_{Pl}^2 \frac{V''}{V}$$
 
-inflation lasts while $\epsilon, |\eta_V| \ll 1$, ends when $\epsilon \to 1$. number of e-folds from $\phi$ to end:
+inflation lasts while $\epsilon, \lvert\eta_V\rvert \ll 1$, ends when $\epsilon \to 1$. number of e-folds from $\phi$ to end:
 
 $$N = \int H\, dt = \frac{1}{M_{Pl}^2} \int_{\phi_{end}}^{\phi} \frac{V}{V'}\, d\phi$$
 
@@ -503,7 +503,7 @@ if I had to compress all of blocks 7-9 onto one page, this is what would be on i
 
 ## see also
 
-- [[Newtonian Friedmann derivation]], [[Friedmann equations with Lambda|Friedmann equations with Λ]], [[Friedmann models]]
+- [[Newtonian Friedmann derivation]], [[Friedmann equations with Lambda\|Friedmann equations with Λ]], [[Friedmann models]]
 - [[Cosmological distances derivation]], [[Hubble law derivation low-z]], [[Hubble law exact form]]
 - [[Robertson-Walker metric derivation]]
 - [[Brief thermal history]], [[Thermal equilibrium in the early universe]]

@@ -25,7 +25,7 @@ the acoustic spacing is $\ell_A = \pi/\theta_\ast \approx 302$, and phase-shifti
 
 ## parameter sensitivities (Chapter 6-b, slides 26-28)
 
-- **spatial curvature $\Omega_k$ (first peak position $\ell_1 \approx 220$):** in a closed universe ($k > 0$) geodesics converge, making $\theta_\ast$ larger and shifting all peaks to *lower* $\ell$; in an open universe ($k < 0$) peaks shift to *higher* $\ell$. Planck constrains $|\Omega_k| < 0.005$.
+- **spatial curvature $\Omega_k$ (first peak position $\ell_1 \approx 220$):** in a closed universe ($k > 0$) geodesics converge, making $\theta_\ast$ larger and shifting all peaks to *lower* $\ell$; in an open universe ($k < 0$) peaks shift to *higher* $\ell$. Planck constrains $\lvert\Omega_k\rvert < 0.005$.
 - **baryon density $\Omega_b h^2$ (odd vs even peak ratio $\ell_1/\ell_2$):** baryons add inertia to the fluid without pressure, deepening potential compressions (odd peaks 1, 3) relative to rarefactions (even peak 2). Planck gives $\Omega_b h^2 = 0.02237 \pm 0.00015$, matching BBN.
 - **cold dark matter density $\Omega_c h^2$ (third peak height and radiation driving):** higher $\Omega_c h^2$ moves matter-radiation equality earlier, shortening potential decay in the radiation era and lowering the overall boost of the first peaks relative to the Sachs-Wolfe plateau while raising the third peak relative to the second.
 - **spectral tilt $n_s$ and amplitude $A_s$:** set the overall slope ($n_s = 0.9649 \pm 0.0042$) and height ($A_s e^{-2\tau}$).

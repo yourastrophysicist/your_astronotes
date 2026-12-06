@@ -30,7 +30,7 @@ Because the total number of galaxies within an equivalent physical interval must
 
 $$dN = \Phi(L) \, |dL| \, dV = \Phi(M) \, |dM| \, dV \implies \Phi(M) = \Phi(L) \left| \frac{dL}{dM} \right|$$
 
-#### Step-by-Step Derivation of $|dL/dM|$:
+#### Step-by-Step Derivation of $\lvert dL/dM\rvert$:
 1. **Pogson's Relation**:
    $$M - M_0 = -2.5 \log_{10}\left(\frac{L}{L_0}\right) = -\frac{2.5}{\ln 10} \ln\left(\frac{L}{L_0}\right)$$
 2. **Inverting for Luminosity**:

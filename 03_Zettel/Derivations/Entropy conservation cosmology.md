@@ -24,7 +24,7 @@ natural units $c = \hbar = k_B = 1$. $P$ is the pressure.
 ## assumptions
 
 1. the fluid is in local thermal equilibrium, so $\rho$ and $P$ are functions of $T$ only.
-2. chemical potentials are negligible, $|\mu_i| \ll T$.
+2. chemical potentials are negligible, $\lvert\mu_i\rvert \ll T$.
 3. the expansion is slow compared with the interaction rates, so the evolution is quasi-static.
 
 ## derivation

@@ -26,7 +26,7 @@ In the outer regions of spiral galaxies, in low-surface-brightness galaxies, and
 
 In its pristine phenomenological formulation, the true physical acceleration $\mathbf{a}$ relates to the Newtonian gravitational acceleration $\mathbf{g}_N$ via an interpolation function $\mu(x)$
 $$\mu\left(\frac{a}{a_0}\right) \mathbf{a} = \mathbf{g}_N = -\nabla \Phi_N$$
-where $a = |\mathbf{a}|$, and $\Phi_N$ is the conventional Newtonian potential satisfying Poisson's equation $\nabla^2 \Phi_N = 4\pi G \rho_{\text{baryon}}$.
+where $a = \lvert\mathbf{a}\rvert$, and $\Phi_N$ is the conventional Newtonian potential satisfying Poisson's equation $\nabla^2 \Phi_N = 4\pi G \rho_{\text{baryon}}$.
 
 ### Properties of the Interpolation Function $\mu(x)$
 

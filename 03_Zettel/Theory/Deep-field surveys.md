@@ -77,7 +77,7 @@ where $s$ is the analytical flux normalization factor determined by setting $\fr
 $$s = \frac{\sum_{i=1}^{N_{\rm bands}} \frac{F_{\mathrm{obs}, i} F_{\mathrm{model}, i}}{\sigma_i^2}}{\sum_{i=1}^{N_{\rm bands}} \frac{F_{\mathrm{model}, i}^2}{\sigma_i^2}}$$
 The posterior probability density function of redshift is
 $$P(z | F_{\rm obs}) \propto \exp\left[ -\frac{1}{2} \chi_{\rm min}^2(z) \right] p(z | m_r)$$
-where $p(z | m_r)$ is a Bayesian prior on the apparent magnitude distribution preventing unphysical high-redshift solutions for bright galaxies.
+where $p(z \mid m_r)$ is a Bayesian prior on the apparent magnitude distribution preventing unphysical high-redshift solutions for bright galaxies.
 Accuracy achieved in modern deep surveys is $\sigma_{\Delta z / (1+z)} \approx 0.02 - 0.04$ with catastrophic outlier fractions $< 3\%$.
 
 ---

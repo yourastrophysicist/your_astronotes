@@ -61,7 +61,7 @@ Solving for the luminosity ratio -
 $$\frac{L}{L^*} = 10^{-0.4 (M - M^*)} = \exp\left[ -0.4 \ln(10) (M - M^*) \right]$$
 Differentiating both sides with respect to $M$ -
 $$\frac{dL}{L^*} = -0.4 \ln(10) \, 10^{-0.4(M - M^*)} \, dM$$
-Using number conservation $|\Phi(M) \, dM| = |\Phi(L) \, dL|$ -
+Using number conservation $\lvert\Phi(M) \, dM\rvert = \lvert\Phi(L) \, dL\rvert$ -
 $$\Phi(M) \, dM = \frac{\Phi^*}{\left[ 10^{-0.4(M - M^*)} \right]^\alpha + \left[ 10^{-0.4(M - M^*)} \right]^\beta} \cdot 0.4 \ln(10) \, 10^{-0.4(M - M^*)} \, dM$$
 Multiplying the numerator and denominator by $10^{0.4(M - M^\ast)}$ -
 $$\Phi(M) \, dM = \frac{0.4 \ln(10) \, \Phi^*}{10^{0.4(\alpha + 1)(M - M^*)} + 10^{0.4(\beta + 1)(M - M^*)}} \, dM$$

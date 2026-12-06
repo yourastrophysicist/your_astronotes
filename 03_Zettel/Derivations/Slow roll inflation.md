@@ -109,7 +109,7 @@ so $\epsilon \ll 1$ means the kinetic energy is a small fraction of the total, a
 two approximations.
 
 1. $\frac12\dot\phi^2 \ll V$, so that $H^2 \approx \dfrac{V}{3M_{\rm Pl}^2}$.
-2. $|\ddot\phi| \ll 3H|\dot\phi|$, so that $3H\dot\phi \approx -V'$. the field moves at the terminal velocity set by friction.
+2. $\lvert\ddot\phi\rvert \ll 3H\lvert\dot\phi\rvert$, so that $3H\dot\phi \approx -V'$. the field moves at the terminal velocity set by friction.
 
 with $V$ nearly constant, $H$ is nearly constant and $a(t) \propto e^{Ht}$, quasi-de Sitter expansion.
 
@@ -129,7 +129,7 @@ using $3H^2 = V/M_{\rm Pl}^2$ and defining
 
 $$\boxed{\, \eta_V \equiv M_{\rm Pl}^2\,\frac{V''}{V} \,}$$
 
-so approximation 2 holds when $|\eta_V - \epsilon_V| \ll 3$. the two conditions are
+so approximation 2 holds when $\lvert\eta_V - \epsilon_V\rvert \ll 3$. the two conditions are
 
 $$\epsilon_V \ll 1 \ \ (\text{the slope is small}), \qquad |\eta_V| \ll 1 \ \ (\text{the curvature is small})$$
 
@@ -173,7 +173,7 @@ $$\frac{d}{dt}\left(\frac{1}{aH}\right) = \frac{d}{dt}\left(\frac{1}{\dot a}\rig
 
 $$|\Omega_{\rm tot} - 1| = \frac{|k|}{a^2H^2}$$
 
-without inflation this grows (as $a^2$ in the radiation era and $a$ in the matter era), so $|\Omega - 1| \lesssim 10^{-2}$ today needs $|\Omega - 1| \lesssim 10^{-16}$ at BBN. during inflation $H$ is constant and $a$ grows as $e^{N}$, so $|\Omega - 1|$ falls by $e^{-2N}$.
+without inflation this grows (as $a^2$ in the radiation era and $a$ in the matter era), so $\lvert\Omega - 1\rvert \lesssim 10^{-2}$ today needs $\lvert\Omega - 1\rvert \lesssim 10^{-16}$ at BBN. during inflation $H$ is constant and $a$ grows as $e^{N}$, so $\lvert\Omega - 1\rvert$ falls by $e^{-2N}$.
 
 **how much.** the comoving Hubble radius at the start of inflation must exceed the present one, $(a_iH_i)^{-1} > (a_0H_0)^{-1}$. for a high inflationary energy scale this requires $N \gtrsim 60$.
 
@@ -206,7 +206,7 @@ these are the initial conditions for [[Linear perturbation master equation]].
 
 ## board summary (60 seconds)
 
-$T_{\mu\nu} = \partial_\mu\phi\partial_\nu\phi + g_{\mu\nu}\mathcal L$ gives $\rho = \frac12\dot\phi^2 + V$, $p = \frac12\dot\phi^2 - V$. continuity gives $\ddot\phi + 3H\dot\phi + V' = 0$. Friedmann gives $\dot H = -\dot\phi^2/(2M_{\rm Pl}^2)$, so $\epsilon = -\dot H/H^2$ and $\ddot a > 0 \Leftrightarrow \epsilon < 1$. slow roll, $H^2 \approx V/(3M_{\rm Pl}^2)$ and $3H\dot\phi \approx -V'$, which need $\epsilon_V = \frac{M_{\rm Pl}^2}{2}(V'/V)^2 \ll 1$ and $|\eta_V| = M_{\rm Pl}^2|V''|/V \ll 1$. $N = M_{\rm Pl}^{-2}\int_{\phi_{\rm end}}^{\phi_i}(V/V')\,d\phi \gtrsim 60$.
+$T_{\mu\nu} = \partial_\mu\phi\partial_\nu\phi + g_{\mu\nu}\mathcal L$ gives $\rho = \frac12\dot\phi^2 + V$, $p = \frac12\dot\phi^2 - V$. continuity gives $\ddot\phi + 3H\dot\phi + V' = 0$. Friedmann gives $\dot H = -\dot\phi^2/(2M_{\rm Pl}^2)$, so $\epsilon = -\dot H/H^2$ and $\ddot a > 0 \Leftrightarrow \epsilon < 1$. slow roll, $H^2 \approx V/(3M_{\rm Pl}^2)$ and $3H\dot\phi \approx -V'$, which need $\epsilon_V = \frac{M_{\rm Pl}^2}{2}(V'/V)^2 \ll 1$ and $\lvert\eta_V\rvert = M_{\rm Pl}^2\lvert V''\rvert/V \ll 1$. $N = M_{\rm Pl}^{-2}\int_{\phi_{\rm end}}^{\phi_i}(V/V')\,d\phi \gtrsim 60$.
 
 ## see also
 

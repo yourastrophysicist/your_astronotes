@@ -29,7 +29,7 @@ from [[Cosmic_inventory_photons_derivation]] at $T_0 = 2.7255$ K:
 - energy density $\rho_\gamma = (\pi^2/15)(k_B T_0)^4/(\hbar c)^3 \approx 4.17\times 10^{-13}$ erg cm$^{-3}$, giving $\Omega_\gamma h^2 = 2.47\times 10^{-5}$ (my check).
 - Wien frequency peak: $\nu_{\max} = 58.79\,\text{GHz/K} \times 2.7255\,\text{K} \approx 160.2$ GHz ($\lambda \approx 1.87$ mm, my check).
 
-small departures from a blackbody (**spectral distortions**) are tightly bounded by FIRAS ($|\mu| < 9\times 10^{-5}$, $|y| < 1.5\times 10^{-5}$): $\mu$-distortions trace energy injection at $5\times 10^4 \lesssim z \lesssim 2\times 10^6$ (chemical potential), while $y$-distortions trace late-time inverse-Compton scattering (thermal Sunyaev-Zel'dovich effect and reionisation).
+small departures from a blackbody (**spectral distortions**) are tightly bounded by FIRAS ($\lvert\mu\rvert < 9\times 10^{-5}$, $\lvert y\rvert < 1.5\times 10^{-5}$): $\mu$-distortions trace energy injection at $5\times 10^4 \lesssim z \lesssim 2\times 10^6$ (chemical potential), while $y$-distortions trace late-time inverse-Compton scattering (thermal Sunyaev-Zel'dovich effect and reionisation).
 
 ## what the professor stresses
 
@@ -40,7 +40,7 @@ small departures from a blackbody (**spectral distortions**) are tightly bounded
 ## likely oral questions
 
 - *why does cosmic expansion preserve the blackbody shape of the CMB?* each photon redshifts as $\nu \propto a^{-1}$ while phase-space occupation $f(\nu)$ is conserved along free-streaming geodesics, so $h\nu/(k_B T)$ stays invariant if $T \propto a^{-1}$.
-- *what are the FIRAS limits on spectral distortions and what do $\mu$ and $y$ measure?* $|\mu| < 9\times 10^{-5}$ (early energy release before $z \sim 5\times 10^4$ when double Compton scattering freezes out) and $|y| < 1.5\times 10^{-5}$ (late Compton scattering in hot gas / SZ effect).
+- *what are the FIRAS limits on spectral distortions and what do $\mu$ and $y$ measure?* $\lvert\mu\rvert < 9\times 10^{-5}$ (early energy release before $z \sim 5\times 10^4$ when double Compton scattering freezes out) and $\lvert y\rvert < 1.5\times 10^{-5}$ (late Compton scattering in hot gas / SZ effect).
 
 ## where it goes wrong
 

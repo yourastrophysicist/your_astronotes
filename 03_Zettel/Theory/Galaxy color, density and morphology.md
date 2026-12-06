@@ -96,7 +96,7 @@ In rich cluster cores, galaxies do not merge because their relative encounter ve
 Instead, galaxies undergo repeated, rapid, high-speed tidal encounters with other cluster members and with the global cluster tidal field. In the impulse approximation, the velocity perturbation delivered to stars during an encounter with impact parameter $b$ and relative speed $V$ is
 $$\Delta \mathbf{v} \approx \frac{2 G M_{\text{pert}}}{b^2 V} \mathbf{b}$$
 
-The energy injected per unit mass is $\Delta E \approx \frac{1}{2} |\Delta \mathbf{v}|^2 \propto b^{-4} V^{-2}$. Over billions of years, the cumulative effect of hundreds of impulsive encounters heats the disk dynamically
+The energy injected per unit mass is $\Delta E \approx \frac{1}{2} \mid \Delta \mathbf{v}\vert^2 \propto b^{-4} V^{-2}$. Over billions of years, the cumulative effect of hundreds of impulsive encounters heats the disk dynamically
 - Thickens the disk vertically, increasing vertical scale height $z_0$.
 - Drives gravitational bar instabilities that funnel remaining gas into the nucleus, feeding nuclear starbursts.
 - Strips loosely bound outer disk stars, transforming fragile, low-surface-brightness late-type spirals into dwarf ellipticals (dE) or dwarf spheroidals (dSph).
@@ -111,20 +111,20 @@ Since cosmological structure formation is hierarchical, rich clusters are contin
 
 To reconstruct the environmental history and infall trajectory of individual galaxies, modern cluster studies plot projected phase-space diagrams
 - Abscissa - Projected cluster-centric distance normalized to the virial radius, $R / R_{200}$.
-- Ordinate - Relative line-of-sight velocity normalized to cluster velocity dispersion, $|\Delta v| / \sigma_{\text{cl}} = |v_{\text{gal}} - v_{\text{cluster}}| / \sigma_{\text{cl}}$.
+- Ordinate - Relative line-of-sight velocity normalized to cluster velocity dispersion, $\lvert\Delta v\rvert / \sigma_{\text{cl}} = \lvert v_{\text{gal}} - v_{\text{cluster}}\rvert / \sigma_{\text{cl}}$.
 
 ### The Characteristic Regions of Projected Phase-Space
 
-1. The Virialized Core Trumpet ($R / R_{200} \lesssim 0.5$, $|\Delta v| / \sigma \lesssim 1.2$)
-   - Occupies the triangular or trumpet-shaped region bounded by the local escape velocity curve $v_{\text{esc}}(R) = \sqrt{2 |\Phi(R)|}$.
+1. The Virialized Core Trumpet ($R / R_{200} \lesssim 0.5$, $\lvert\Delta v\rvert / \sigma \lesssim 1.2$)
+   - Occupies the triangular or trumpet-shaped region bounded by the local escape velocity curve $v_{\text{esc}}(R) = \sqrt{2 \lvert\Phi(R)\rvert}$.
    - Galaxies here entered the cluster several gigayears ago ($t_{\text{infall}} > 3 - 5 \text{ Gyr}$) and are dynamically relaxed.
    - Dominated entirely by quiescent, red, gas-deficient E and S0 galaxies.
 
-2. Recent Infall Population ($R / R_{200} \sim 1.0 - 2.0$, $|\Delta v| / \sigma \sim 1.5 - 3.0$)
+2. Recent Infall Population ($R / R_{200} \sim 1.0 - 2.0$, $\lvert\Delta v\rvert / \sigma \sim 1.5 - 3.0$)
    - Galaxies falling into the cluster for the first time on radial or eccentric orbits.
    - Dominated by gas-rich, star-forming blue spirals experiencing the maximum onset of ram pressure and tidal compression.
 
-3. Backsplash Population ($R / R_{200} \sim 1.0 - 1.5$, $|\Delta v| / \sigma \lesssim 1.0$)
+3. Backsplash Population ($R / R_{200} \sim 1.0 - 1.5$, $\lvert\Delta v\rvert / \sigma \lesssim 1.0$)
    - Galaxies that have executed a pericentric passage through the dense cluster core and are now near their first orbital apocenter outside $R_{200}$.
    - Photometrically and kinematically distinct from true field galaxies - Although located at large cluster-centric radii, they are gas-poor, quenched, and exhibit disturbed morphologies from their previous core transit.
 
@@ -153,8 +153,8 @@ Blackboard presentation notes
 
 Key quantitative points for the blackboard
 - Inside $R / R_{200} \le 0.5$ - Virialized trumpet, ancient residents, 100% processed.
-- At $R / R_{200} \approx 1 - 2$, high $|\Delta v| / \sigma$ - Infalling field galaxies entering the ICM shock front.
-- At $R / R_{200} \approx 1 - 1.5$, low $|\Delta v| / \sigma$ - Backsplash galaxies, quenched in the core and flung outward.
+- At $R / R_{200} \approx 1 - 2$, high $\lvert\Delta v\rvert / \sigma$ - Infalling field galaxies entering the ICM shock front.
+- At $R / R_{200} \approx 1 - 1.5$, low $\lvert\Delta v\rvert / \sigma$ - Backsplash galaxies, quenched in the core and flung outward.
 
 ## 6. Exact Course Citations and Literature Provenance
 

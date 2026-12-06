@@ -75,7 +75,7 @@ so on the surface
 
 $$dl^2 = d\vec x^2 + \frac{(\vec x\cdot d\vec x)^2}{R_0^2 - |\vec x|^2}$$
 
-switch to spherical coordinates $(r, \theta, \phi)$ for $\vec x$, where $|\vec x| = r$, $d\vec x^2 = dr^2 + r^2 d\Omega^2$ and $\vec x \cdot d\vec x = r\, dr$.
+switch to spherical coordinates $(r, \theta, \phi)$ for $\vec x$, where $\lvert\vec x\rvert = r$, $d\vec x^2 = dr^2 + r^2 d\Omega^2$ and $\vec x \cdot d\vec x = r\, dr$.
 
 $$dl^2 = dr^2 + r^2 d\Omega^2 + \frac{r^2 dr^2}{R_0^2 - r^2} = \frac{R_0^2}{R_0^2 - r^2}\, dr^2 + r^2 d\Omega^2 = \frac{dr^2}{1 - r^2/R_0^2} + r^2 d\Omega^2$$
 
@@ -121,7 +121,7 @@ the two radial coordinates answer different questions. $a\,\chi$ is the proper d
 - $a(t)$ multiplies every spatial distance between comoving points. $H(t) \equiv \dot a/a$ is the Hubble parameter.
 - $r$, $\chi$, $\theta$, $\phi$ are comoving labels and stay fixed for a galaxy following the Hubble flow.
 - $k$ fixes the geometry of space. the physical curvature at time $t$ is $k/a^2(t)$, so curvature is diluted by expansion.
-- observationally $|\Omega_{k,0}| = |k| c^2/H_0^2 \lesssim 0.002$, which means $R_0 \gtrsim 20\, c/H_0$.
+- observationally $\lvert\Omega_{k,0}\rvert = \lvert k\rvert c^2/H_0^2 \lesssim 0.002$, which means $R_0 \gtrsim 20\, c/H_0$.
 
 ## questions I should be ready for
 

@@ -116,8 +116,8 @@ Statistical segregation of galaxies into active and quiescent families.
 ### Master Derivations & Mathematical Rigor (Block 2)
 1. **CAS Non-Parametric Metrics**:
    - $C = 5\log_{10}(r_{80}/r_{20})$ ($C \approx 2.7$ for exponential disk, $C \approx 5.2$ for de Vaucouleurs profile).
-   - Asymmetry: $A = \frac{\sum |I_0 - I_{180}|}{2\sum |I_0|} - B_{180}$. Minimization condition: rotation center $(x_0, y_0)$ satisfies $\partial A/\partial x_0 = 0, \partial A/\partial y_0 = 0$.
-   - Smoothness: $S = \frac{\sum |I_0 - I_s|}{\sum |I_0|} - B_s$ with filter scale $\sigma = 0.2 r_P$ and central core $r < \sigma$ masked.
+   - Asymmetry: $A = \frac{\sum \lvert I_0 - I_{180}\rvert}{2\sum \lvert I_0\rvert} - B_{180}$. Minimization condition: rotation center $(x_0, y_0)$ satisfies $\partial A/\partial x_0 = 0, \partial A/\partial y_0 = 0$.
+   - Smoothness: $S = \frac{\sum \lvert I_0 - I_s\rvert}{\sum \lvert I_0\rvert} - B_s$ with filter scale $\sigma = 0.2 r_P$ and central core $r < \sigma$ masked.
    - Merger criterion: $A > 0.35$ and $A > S$.
 2. **Madau-Dickinson Integral & Stellar Mass Accumulation**:
    $$\rho_{\rm SFR}(z) = \mathcal{K}_{\rm UV} \cdot \rho_{\rm UV, corr}(z) = \mathcal{K}_{\rm UV} \left[ 10^{0.4 A_{\rm UV}} \phi^*(z) L^*(z) \Gamma(\alpha(z)+2) \right]$$
@@ -361,10 +361,10 @@ Empirical relations revealing virial equilibrium, homology, and star formation e
 
 Canonical and modern arXiv astro-ph.GA/HE benchmark papers underlying the dark-matter halo, luminosity-function, and SMBH-scaling-relation physics above.
 
-- [[Navarro_Frenk_White_1997_NFW_Universal_Density_Profile|Navarro, Frenk & White (1997) - A Universal Density Profile]] - NFW profile, enclosed mass, mass-concentration relation
-- [[Schechter_1976_Galaxy_Luminosity_Function|Schechter (1976) - An Analytic Expression for the Luminosity Function of Galaxies]] - Schechter function, faint-end slope, bright-end cutoff
-- [[Kormendy_Ho_2013_SMBH_Host_Galaxy_Coevolution|Kormendy & Ho (2013) - Coevolution of SMBHs and Host Galaxies]] - $M_\bullet$-$\sigma$ relation, classical bulge vs. pseudobulge
-- [[Peterson_2014_SMBH_Reverberation_Mapping|Peterson (2014) - Measuring the Masses of Supermassive Black Holes]] - reverberation mapping, virial mass estimator, radius-luminosity relation
+- [[Navarro_Frenk_White_1997_NFW_Universal_Density_Profile\|Navarro, Frenk & White (1997) - A Universal Density Profile]] - NFW profile, enclosed mass, mass-concentration relation
+- [[Schechter_1976_Galaxy_Luminosity_Function\|Schechter (1976) - An Analytic Expression for the Luminosity Function of Galaxies]] - Schechter function, faint-end slope, bright-end cutoff
+- [[Kormendy_Ho_2013_SMBH_Host_Galaxy_Coevolution\|Kormendy & Ho (2013) - Coevolution of SMBHs and Host Galaxies]] - $M_\bullet$-$\sigma$ relation, classical bulge vs. pseudobulge
+- [[Peterson_2014_SMBH_Reverberation_Mapping\|Peterson (2014) - Measuring the Masses of Supermassive Black Holes]] - reverberation mapping, virial mass estimator, radius-luminosity relation
 
 ---
 

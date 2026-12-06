@@ -30,7 +30,7 @@ the pressure formula comes from kinetic theory. the momentum flux through a surf
 
 ### step 1 - angular integration
 
-$f$ depends only on $|\vec p| = p$, so $d^3p = 4\pi p^2\,dp$.
+$f$ depends only on $\lvert\vec p\rvert = p$, so $d^3p = 4\pi p^2\,dp$.
 
 $$n = \frac{g}{2\pi^2}\int_0^\infty p^2 f(p)\, dp, \qquad \rho = \frac{g}{2\pi^2}\int_0^\infty p^2 E(p) f(p)\, dp$$
 

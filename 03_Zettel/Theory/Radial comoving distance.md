@@ -16,7 +16,7 @@ the professor (notes Section 0, p. 0.23; Rodighiero slides, Chapter 0, slide 37)
 $$\frac{c\,dt}{a(t)} = \frac{c}{a(t)}\frac{dt}{dz}\,dz = \frac{dr}{\sqrt{1-kr^2}}$$
 2. **left side, geometry**:
 $$\int_0^{r_0}\frac{dr}{\sqrt{1-kr^2}} = \frac{1}{\sqrt{\lvert k\rvert}}\times\begin{cases}\arcsin(r_0\sqrt{\lvert k\rvert}) & k > 0\\ r_0\sqrt{\lvert k\rvert} & k = 0\\ \text{arcsinh}(r_0\sqrt{\lvert k\rvert}) & k < 0\end{cases}$$
-3. **right side, dynamics**, with $|dt/dz| = 1/[H_0(1+z)E(z)]$ from (0.15) and $1/a = 1+z$:
+3. **right side, dynamics**, with $\lvert dt/dz\rvert = 1/[H_0(1+z)E(z)]$ from (0.15) and $1/a = 1+z$:
 $$\int_0^{z_e}\frac{c}{a}\left|\frac{dt}{dz}\right|dz = \frac{c}{H_0}\int_0^{z_e}\frac{dz}{\left[(1+z)^3\Omega_m + \Omega_K(1+z)^2 + \Omega_\Lambda\right]^{1/2}}$$
 4. **invert**, (0.17), with $\Omega_K \equiv 1 - \Omega_m - \Omega_\Lambda$:
 $$\boxed{\,r_0(z_e) = \frac{c}{H_0}\frac{1}{\sqrt{\lvert\Omega_K\rvert}}\,\text{sinn}\left\{\sqrt{\lvert\Omega_K\rvert}\int_0^{z_e}\frac{dz}{\left[(1+z)^3\Omega_m + \Omega_K(1+z)^2 + \Omega_\Lambda\right]^{1/2}}\right\}\,}$$

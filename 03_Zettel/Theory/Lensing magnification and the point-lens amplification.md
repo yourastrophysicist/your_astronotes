@@ -31,7 +31,7 @@ checks:
 - $x \to \infty$: $\mu \to 1 + 2/x^4 \to 1$. no lens, no gain.
 - $x \to 0$: $\mu \to 1/x$. formally infinite on axis (the ring).
 - $x = 1$ (source on the Einstein radius): $\mu = 3/\sqrt5 = 1.34$ (my check). this is why the cross-section for "a detectable event" is usually taken as $\pi\theta_E^2$: inside it, $\mu > 1.34$, i.e. a brightening of at least 0.32 mag.
-- $\mu_+ - |\mu_-| = 1$ exactly (my check from step 3): the total is always above 1.
+- $\mu_+ - \lvert\mu_-\rvert = 1$ exactly (my check from step 3): the total is always above 1.
 
 ## worked numbers
 
@@ -71,7 +71,7 @@ likely oral questions:
 ## where it goes wrong
 
 - saying lensing makes the source "brighter per unit area". it does not; only the area grows.
-- adding signed magnifications. the parities differ; the observable flux uses $|\mu_-|$.
+- adding signed magnifications. the parities differ; the observable flux uses $\lvert\mu_-\rvert$.
 - reading $\mu = 1/x$ as exact. it is the $x \ll 1$ limit.
 - forgetting that a finite source size caps $\mu$ (the formal divergence at $x = 0$ is removed).
 

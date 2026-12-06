@@ -73,7 +73,7 @@ The transition probability leads to a damped harmonic oscillator with damping co
 Fourier transforming the exponentially decaying wave amplitude $e^{-\gamma t/2} e^{i\omega_0 t}$ yields the **Lorentzian profile**:
 $$\boxed{\phi_L(\nu) = \frac{\gamma / 4\pi^2}{(\nu - \nu_0)^2 + (\gamma / 4\pi)^2}}$$
 - Full Width at Half Maximum: $\text{FWHM}_L = \frac{\gamma}{2\pi}$.
-- Wing behavior: For $|\nu - \nu_0| \gg \gamma$, $\phi_L(\nu) \propto \frac{1}{(\nu - \nu_0)^2}$ (slow power-law drop-off).
+- Wing behavior: For $\lvert\nu - \nu_0\rvert \gg \gamma$, $\phi_L(\nu) \propto \frac{1}{(\nu - \nu_0)^2}$ (slow power-law drop-off).
 
 ### 2.2 Thermal Doppler Broadening, Gaussian
 Atoms in a gas at kinetic temperature $T$ move with a 1D Maxwell-Boltzmann velocity distribution along the line of sight ($v_z$):
@@ -89,7 +89,7 @@ The thermal Doppler profile is a **pure Gaussian**:
 $$\boxed{\phi_D(\nu) = \frac{1}{\sqrt{\pi} \Delta\nu_D} \exp\left[ -\left(\frac{\nu - \nu_0}{\Delta\nu_D}\right)^2 \right]}$$
 - Peak amplitude: $\phi_D(\nu_0) = \frac{1}{\sqrt{\pi}\Delta\nu_D}$.
 - Full Width at Half Maximum: $\text{FWHM}_D = 2\sqrt{\ln 2} \Delta\nu_D \approx 1.665 \Delta\nu_D$.
-- Wing behavior: For $|\nu - \nu_0| \gg \Delta\nu_D$, $\phi_D(\nu) \propto e^{-u^2}$, decaying exponentially fast.
+- Wing behavior: For $\lvert\nu - \nu_0\rvert \gg \Delta\nu_D$, $\phi_D(\nu) \propto e^{-u^2}$, decaying exponentially fast.
 
 ### 2.3 The Voigt Profile (Convolution)
 In a real stellar atmosphere, both thermal Doppler motion and radiative/collisional damping operate simultaneously.
@@ -103,8 +103,8 @@ $$\boxed{\phi_V(\nu) = \frac{1}{\sqrt{\pi} \Delta\nu_D} H(a, u), \quad H(a, u) \
 
 *Interpretation of the Voigt profile*:
 - In typical stellar atmospheres, $a \approx 10^{-3} - 10^{-1} \ll 1$.
-- **Line Core ($|u| \lesssim 3$)**: Gaussian dominates. Thermal motion determines the core width ($\sim \Delta\nu_D$).
-- **Line Wings ($|u| \gtrsim 3-5$)**: The Gaussian $e^{-u^2}$ drops to zero, while the Lorentzian wings $\frac{a}{\pi u^2}$ decay slowly as $1/u^2$. Therefore, the damping wings of strong absorption lines are completely governed by the Lorentzian component!
+- **Line Core ($\lvert u\rvert \lesssim 3$)**: Gaussian dominates. Thermal motion determines the core width ($\sim \Delta\nu_D$).
+- **Line Wings ($\lvert u\rvert \gtrsim 3-5$)**: The Gaussian $e^{-u^2}$ drops to zero, while the Lorentzian wings $\frac{a}{\pi u^2}$ decay slowly as $1/u^2$. Therefore, the damping wings of strong absorption lines are completely governed by the Lorentzian component!
 
 ---
 
@@ -141,7 +141,7 @@ However, the optical depth in the wings is still $< 1$.
 The line profile is dominated by the Gaussian Doppler core: $\tau(u) = \tau_0 e^{-u^2}$.
 Setting $\tau(u_c) = 1$ defines the saturation half-width $u_c$:
 $$\tau_0 e^{-u_c^2} = 1 \implies u_c = \sqrt{\ln \tau_0}$$
-Inside $|u| < u_c$, $1 - e^{-\tau(u)} \approx 1$. Outside, it drops rapidly to zero.
+Inside $\lvert u\rvert < u_c$, $1 - e^{-\tau(u)} \approx 1$. Outside, it drops rapidly to zero.
 Approximating the integral:
 $$W_\nu = \int_{-\infty}^\infty (1 - e^{-\tau_0 e^{-u^2}}) \Delta\nu_D du \approx 2 \Delta\nu_D u_c = 2 \Delta\nu_D \sqrt{\ln \tau_0}$$
 Converting to wavelength:
@@ -151,7 +151,7 @@ $$\boxed{W_\lambda \approx \frac{2 \lambda_0}{c} \Delta\nu_D \sqrt{\ln \tau_0} =
 
 #### Regime 3, The Damping (Square-Root) Regime (Strong, $\tau_0 \gg 10^4$)
 At extreme column densities, the Gaussian core is completely overwhelmed and the Lorentzian damping wings become optically thick ($\tau_\nu > 1$).
-In the wings ($|u| \gg 1$), the Hjerting function is $H(a, u) \approx \frac{a}{\pi u^2}$.
+In the wings ($\lvert u\rvert \gg 1$), the Hjerting function is $H(a, u) \approx \frac{a}{\pi u^2}$.
 The optical depth is:
 $$\tau(u) = \tau_0 \frac{a}{\pi u^2}$$
 The integral for equivalent width:

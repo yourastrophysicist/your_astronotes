@@ -58,7 +58,7 @@ Before opening the shutter: coordinate systems, transformations, and time standa
 - [[Alt-azimuth ↔ equatorial transformations]] — navigational spherical triangle, $\cos z = \sin\phi\sin\delta + \cos\phi\cos\delta\cos h$, parallactic angle $q$, field rotation (1.1 slides 23-25, 1.2 slide 31).
 - [[Sidereal vs solar time]] — sidereal day ($23^{\rm h}56^{\rm m}04^{\rm s}$) vs solar day ($24^{\rm h}$), Equation of Time, LST observing planning (1.1 slide 22, 1.2 slides 9-17).
 - [[Time keeping in astronomy]] — UT, UT1 ($\mathrm{UT1}=\mathrm{UTC}+\mathrm{DUT1}$), TAI, UTC, leap seconds, TT, TDB, JD, MJD, HJD, BJD (1.2 slides 9-13).
-- [[Precession nutation aberration parallax]] — general precession ($d\lambda/dt \approx 50''/\text{yr}$, $|\dot\delta|\le 20.04''/\text{yr}$), nutation ($9''$, 18.6 yr cycle), annual aberration ($\kappa = 20.4955''$), stellar parallax (1.2 slides 19-21).
+- [[Precession nutation aberration parallax]] — general precession ($d\lambda/dt \approx 50''/\text{yr}$, $\lvert\dot\delta\rvert\le 20.04''/\text{yr}$), nutation ($9''$, 18.6 yr cycle), annual aberration ($\kappa = 20.4955''$), stellar parallax (1.2 slides 19-21).
 - [[Ecliptic system]] — ecliptic latitude $\beta$, longitude $\lambda$, obliquity $\epsilon \approx 23.44^\circ$, transformation matrix (1.1 slide 58, 1.2 slides 2-4).
 - [[Galactic coordinate system]] — Galactic latitude $b$, longitude $l$, IAU 1958 standard North Galactic Pole and Galactic Center at Sgr A* (Spherical notes PDF).
 - [[Annual stellar parallax]] — trigonometric baseline 1 AU, definition of parsec, Gaia micro-arcsecond astrometry (1.2 slides 26-27, Deck 5 slides 7-9).
@@ -196,9 +196,9 @@ The inverse problem: decoding unresolved galaxy light into physical parameters. 
 
 Canonical and modern arXiv astro-ph.IM benchmark papers underlying the detector characterization, adaptive optics, and survey design covered above.
 
-- [[Janesick_2001_CCD_Photon_Transfer_Method|Janesick (2001) — Scientific CCDs and the Photon Transfer Method]] — empirical gain/read-noise/PRNU extraction from flat-field sequences
-- [[Guyon_2018_Extreme_Adaptive_Optics|Guyon (2018) — Extreme Adaptive Optics]] — Strehl ratio, wavefront-error budget, high-contrast imaging architectures
-- [[Ivezic_2019_LSST_Science_Drivers_Reference_Design|Ivezić et al. (2019) — LSST: Science Drivers to Reference Design]] — Rubin Observatory design, survey error budget, self-calibration
+- [[Janesick_2001_CCD_Photon_Transfer_Method\|Janesick (2001) — Scientific CCDs and the Photon Transfer Method]] — empirical gain/read-noise/PRNU extraction from flat-field sequences
+- [[Guyon_2018_Extreme_Adaptive_Optics\|Guyon (2018) — Extreme Adaptive Optics]] — Strehl ratio, wavefront-error budget, high-contrast imaging architectures
+- [[Ivezic_2019_LSST_Science_Drivers_Reference_Design\|Ivezić et al. (2019) — LSST: Science Drivers to Reference Design]] — Rubin Observatory design, survey error budget, self-calibration
 
 ---
 

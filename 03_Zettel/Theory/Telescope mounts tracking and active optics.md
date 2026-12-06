@@ -22,7 +22,7 @@ these five operations are distinct even when they use the same reference star:
 
 ## equatorial mount
 
-an **equatorial mount** aligns its primary **polar axis** (hour or right ascension axis) parallel to Earth's rotation axis, tilted at altitude $|\phi|$ above the visible pole horizon. the perpendicular second axis sets the declination $\delta$. (it is the polar axis, not the optical tube, that points at the celestial pole.)
+an **equatorial mount** aligns its primary **polar axis** (hour or right ascension axis) parallel to Earth's rotation axis, tilted at altitude $\lvert\phi\rvert$ above the visible pole horizon. the perpendicular second axis sets the declination $\delta$. (it is the polar axis, not the optical tube, that points at the celestial pole.)
 
 for a star with constant $(\alpha, \delta)$ during an exposure, $h(t) = \Theta(t) - \alpha$ increases uniformly. ideal tracking requires driving only the polar axis at constant angular speed:
 $$\frac{dh}{dt} = \omega_{\rm sid} = \frac{2\pi}{T_{\rm sid}}, \qquad T_{\rm sid} \approx 23^{\rm h}56^{\rm m}4^{\rm s}$$
@@ -66,7 +66,7 @@ de-rotation must run **during** the exposure: rotating a recorded image afterwar
 as a large telescope tilts and cools, gravity and thermal gradients deform the primary mirror and shift the secondary mirror alignment. **active optics** measures the resulting slow wavefront errors with a wavefront sensor and drives actuators behind the primary mirror plus secondary alignment corrections.
 
 - thin monolithic mirrors (such as each 8.2 m VLT Unit Telescope primary) use many controlled support actuators without being segmented; segmented mirrors are a separate engineering solution.
-- **active optics != adaptive optics**: active optics corrects slow deformations of the telescope optics (seconds to minutes); [[Adaptive optics overview|adaptive optics]] runs rapidly (up to kHz) to cancel atmospheric turbulence.
+- **active optics != adaptive optics**: active optics corrects slow deformations of the telescope optics (seconds to minutes); [[Adaptive optics overview\|adaptive optics]] runs rapidly (up to kHz) to cancel atmospheric turbulence.
 
 ---
 

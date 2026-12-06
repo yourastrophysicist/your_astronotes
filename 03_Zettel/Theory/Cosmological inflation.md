@@ -13,12 +13,12 @@ the professor (course notes, Section 7, pp. 7.1-7.136; Cassata Topic 3, slides 4
 ## three Hot Big Bang puzzles solved
 
 1. **horizon problem:** the comoving particle horizon at recombination subtends only $\sim 1.2^\circ$ on the CMB sky, yet opposite hemispheres share the same $2.7255$ K temperature to $10^{-5}$. Inflation stretches a single causally connected patch to larger than our entire observable universe.
-2. **flatness problem:** from Friedmann, $|\Omega(a) - 1| = |k|c^2/(aH)^2$. In radiation and matter eras $(aH)^{-1}$ grows, pushing $\Omega$ away from $1$. During inflation $(aH)^{-1} \propto e^{-Ht}$ shrinks exponentially, driving $|\Omega - 1| \to 0$.
+2. **flatness problem:** from Friedmann, $\lvert\Omega(a) - 1\rvert = \lvert k\rvert c^2/(aH)^2$. In radiation and matter eras $(aH)^{-1}$ grows, pushing $\Omega$ away from $1$. During inflation $(aH)^{-1} \propto e^{-Ht}$ shrinks exponentially, driving $\lvert\Omega - 1\rvert \to 0$.
 3. **monopole problem:** unwanted GUT topological relics are diluted by $e^{-3N} \lesssim 10^{-78}$.
 
 ## slow-roll dynamics and primordial perturbations
 
-a homogeneous scalar inflaton field $\phi$ has energy density $\rho_\phi = \frac{1}{2}\dot\phi^2 + V(\phi)$ and pressure $P_\phi = \frac{1}{2}\dot\phi^2 - V(\phi)$. When kinetic energy is negligible ($\frac{1}{2}\dot\phi^2 \ll V(\phi)$, slow-roll parameters $\epsilon, |\eta| \ll 1$), $w = P_\phi/\rho_\phi \approx -1$ and $H \approx \sqrt{8\pi G V / 3} \approx \text{const}$.
+a homogeneous scalar inflaton field $\phi$ has energy density $\rho_\phi = \frac{1}{2}\dot\phi^2 + V(\phi)$ and pressure $P_\phi = \frac{1}{2}\dot\phi^2 - V(\phi)$. When kinetic energy is negligible ($\frac{1}{2}\dot\phi^2 \ll V(\phi)$, slow-roll parameters $\epsilon, \lvert\eta\rvert \ll 1$), $w = P_\phi/\rho_\phi \approx -1$ and $H \approx \sqrt{8\pi G V / 3} \approx \text{const}$.
 
 quantum zero-point fluctuations of $\phi$ exit the Hubble horizon and freeze as classical, Gaussian, adiabatic, nearly scale-invariant scalar perturbations with power spectrum $P_{\rm prim}(k) = A_s (k/k_\ast)^{n_s - 1}$, predicting a slight red tilt ($n_s = 1 - 6\epsilon + 2\eta < 1$, confirmed by Planck: $n_s = 0.9649 \pm 0.0042$) and primordial tensor gravitational waves ($r = A_t/A_s = 16\epsilon$, bounded by BICEP/Keck + Planck at $r < 0.036$).
 
@@ -29,7 +29,7 @@ quantum zero-point fluctuations of $\phi$ exit the Hubble horizon and freeze as 
 
 ## likely oral questions
 
-- *how does inflation solve the flatness problem mathematically?* $|\Omega - 1| \propto (aH)^{-2}$; accelerated expansion ($\ddot a > 0$) means $\frac{d}{dt}(aH) > 0$, so $(aH)^{-1}$ shrinks exponentially and drives $\Omega \to 1$.
+- *how does inflation solve the flatness problem mathematically?* $\lvert\Omega - 1\rvert \propto (aH)^{-2}$; accelerated expansion ($\ddot a > 0$) means $\frac{d}{dt}(aH) > 0$, so $(aH)^{-1}$ shrinks exponentially and drives $\Omega \to 1$.
 - *what observational test would directly confirm the energy scale of inflation?* detecting primordial B-mode polarisation in the CMB, which measures $r = A_t/A_s \propto (E_{\rm inf}/10^{16}\,\text{GeV})^4$.
 
 ## where it goes wrong

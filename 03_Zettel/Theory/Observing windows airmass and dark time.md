@@ -46,7 +46,7 @@ plotting $X(h)$ as a function of hour angle $h$ for curves of constant $\delta$ 
 ![obs26_sph1-42.png](../../assets/images/obs26_sph1-42.png)
 *Airmass nomogram for Asiago ($\phi = 45^\circ$) showing curves of constant declination and the high-airmass no-go zone (Cassata, Observational Astrophysics 2026, Deck 1.1 slide 42).*
 
-most large telescopes cannot point below $a_0 \approx 30^\circ$ for mechanical and image-quality reasons. requiring $a_{\max} = 90^\circ - |\phi - \delta| \ge a_0$ gives the **accessible declination range**:
+most large telescopes cannot point below $a_0 \approx 30^\circ$ for mechanical and image-quality reasons. requiring $a_{\max} = 90^\circ - \lvert\phi - \delta\rvert \ge a_0$ gives the **accessible declination range**:
 $$|\phi - \delta| \le 90^\circ - a_0$$
 
 examples:
@@ -63,11 +63,11 @@ $$h_0 = \arccos\left(\frac{\sin a_0 - \sin\phi\sin\delta}{\cos\phi\cos\delta}\ri
 
 the declination $\delta_{\max}$ that maximizes $t$ is **not** in general the zenith declination $\delta = \phi$, because moving toward the visible celestial pole shrinks the diurnal circle. differentiating $\cos h_0(\delta)$ gives two regimes:
 
-1. **celestial pole below threshold ($|\phi| \le a_0$)**: interior maximum at
+1. **celestial pole below threshold ($\lvert\phi\rvert \le a_0$)**: interior maximum at
    $$\delta_{\max} = \arcsin\left(\frac{\sin\phi}{\sin a_0}\right)$$
    - Paranal ($\phi = -25^\circ, a_0 = 40^\circ$): $\delta_{\max} = -41.1^\circ$, $t_{\max} = 7.7$ h.
    - Mauna Kea ($\phi \approx 19.8^\circ, a_0 = 40^\circ$): $\delta_{\max} = +31.8^\circ$, $t_{\max} = 7.3$ h (note: Cassata's 2026 notes print $\phi \approx 30^\circ$ by typo in the bullet while quoting $\delta_{\max} \approx 32^\circ, t_{\max} \approx 7$ h).
-2. **celestial pole above threshold ($|\phi| > a_0$)**: no interior maximum; stars in the observer's hemisphere satisfying
+2. **celestial pole above threshold ($\lvert\phi\rvert > a_0$)**: no interior maximum; stars in the observer's hemisphere satisfying
    $$|\delta| \ge 90^\circ + a_0 - |\phi|$$
    stay above $a_0$ for all **24 sidereal hours** (a flat plateau). at Asiago ($\phi \approx 45^\circ$), this occurs for $\delta \ge 75^\circ$ ($a_0 = 30^\circ$) and $\delta \ge 85^\circ$ ($a_0 = 40^\circ$).
 

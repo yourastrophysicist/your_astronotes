@@ -37,7 +37,7 @@ along a light ray the notes define (p. 0.20) the **proper radial increment** at 
 
 $$dx = \frac{dr}{1+z} = -c\,\frac{dt}{dz}\,dz$$
 
-so $dx = c\,|dt|$: summed along the ray it gives the light-travel distance $c\,t_{\rm lookback}$, not $d_C$ (see [[Cosmic look-back time]]).
+so $dx = c\,\lvert dt\rvert$: summed along the ray it gives the light-travel distance $c\,t_{\rm lookback}$, not $d_C$ (see [[Cosmic look-back time]]).
 
 ## peculiar velocity
 

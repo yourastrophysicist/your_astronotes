@@ -21,7 +21,7 @@ A long review of the theory and applications of weak gravitational lensing. In t
 ## Key Equations & Theoretical Framework
 **Lens mapping and its Jacobian**: with the deflection potential $\psi$, $\beta = \theta - \nabla\psi$ and
 $$A = \begin{pmatrix}1-\kappa-\gamma_1 & -\gamma_2\\ -\gamma_2 & 1-\kappa+\gamma_1\end{pmatrix}, \qquad \kappa = \tfrac12\nabla^2\psi = \frac{\Sigma}{\Sigma_{\rm cr}}, \qquad \Sigma_{\rm cr} = \frac{c^2}{4\pi G}\frac{D_s}{D_d D_{ds}}$$
-$\gamma_1 = \frac12(\psi_{11}-\psi_{22})$, $\gamma_2 = \psi_{12}$; magnification $\mu = 1/\det A = 1/[(1-\kappa)^2 - |\gamma|^2]$.
+$\gamma_1 = \frac12(\psi_{11}-\psi_{22})$, $\gamma_2 = \psi_{12}$; magnification $\mu = 1/\det A = 1/[(1-\kappa)^2 - \mid \gamma\vert^2]$.
 
 **Shear measurement**: image ellipticities are unbiased estimators of the reduced shear $g = \gamma/(1-\kappa)$ for randomly oriented sources; noise per galaxy set by the intrinsic ellipticity dispersion.
 

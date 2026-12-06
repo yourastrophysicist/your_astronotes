@@ -67,7 +67,7 @@ modern cosmological weak lensing surveys (DES, KiDS, HSC, Euclid) measure $\kapp
 
 ## the EHT image of M87 + Sgr A$^\star$
 
-a special case: photon orbits around a black hole. the **photon sphere** at $r = 3GM$ produces a **bright ring** in EHT images (M87 in 2019, Sgr A$^\star$ in 2022). photons can complete one or more orbits before escaping, giving a sharp ring around the BH shadow. this is outside the weak-field approximation ($|\Phi| \ll c^2$) used in the whole course chapter.
+a special case: photon orbits around a black hole. the **photon sphere** at $r = 3GM$ produces a **bright ring** in EHT images (M87 in 2019, Sgr A$^\star$ in 2022). photons can complete one or more orbits before escaping, giving a sharp ring around the BH shadow. this is outside the weak-field approximation ($\lvert\Phi\rvert \ll c^2$) used in the whole course chapter.
 
 see [[Photon sphere]].
 

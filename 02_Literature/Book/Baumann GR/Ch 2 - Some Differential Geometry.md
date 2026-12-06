@@ -90,7 +90,7 @@ formally, if $\gamma(\lambda)$ is a curve through $p$ at $\lambda = 0$, the tang
 
 $$V_p(f) \equiv \frac{d}{d\lambda} f(\gamma(\lambda))\Big\vert_{\lambda = 0}$$
 
-in coordinates, $V_p(f) = (dx^\mu/d\lambda)\,\partial_\mu f|_p$, so the **components** of $V_p$ are $V^\mu = dx^\mu/d\lambda$.
+in coordinates, $V_p(f) = (dx^\mu/d\lambda)\,\partial_\mu f\vert_p$, so the **components** of $V_p$ are $V^\mu = dx^\mu/d\lambda$.
 
 > the conceptual jump: a "vector" is not the arrow, it is the operation of moving infinitesimally in some direction and seeing how things change. this captures everything about the arrow (direction and magnitude) without needing the arrow to lie anywhere in particular. and crucially, it generalizes to any manifold without modification.
 

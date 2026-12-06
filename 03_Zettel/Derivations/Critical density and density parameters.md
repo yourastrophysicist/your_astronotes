@@ -71,7 +71,7 @@ $$\Omega_{\rm tot} - 1 = -\Omega_k = \frac{k c^2}{a^2 H^2}$$
 | $\rho_{\rm tot} = \rho_c$ | $k = 0$ | flat |
 | $\rho_{\rm tot} < \rho_c$ | $k < 0$ | open |
 
-since $a^2H^2 > 0$, the sign of $\Omega_{\rm tot} - 1$ can never change. a universe that starts flat stays flat. evaluating today gives the curvature radius $R_0 = 1/\sqrt{|k|} = (c/H_0)/\sqrt{|\Omega_{k,0}|}$.
+since $a^2H^2 > 0$, the sign of $\Omega_{\rm tot} - 1$ can never change. a universe that starts flat stays flat. evaluating today gives the curvature radius $R_0 = 1/\sqrt{\lvert k\rvert} = (c/H_0)/\sqrt{\lvert\Omega_{k,0}\rvert}$.
 
 ### step 5 - expansion history
 
@@ -95,7 +95,7 @@ $\Omega_i(z) = \rho_i(z)/\rho_c(z)$, and both numerator and denominator change.
 
 $$\Omega_m(z) = \frac{\Omega_{m,0}(1+z)^3}{E^2(z)}, \qquad \Omega_\Lambda(z) = \frac{\Omega_{\Lambda,0}}{E^2(z)}, \qquad \Omega_k(z) = \frac{\Omega_{k,0}(1+z)^2}{E^2(z)}$$
 
-at high $z$ the matter and radiation terms dominate $E^2$, so $\Omega_k(z) \to 0$ and $\Omega_\Lambda(z) \to 0$. the early universe is always close to flat and matter- or radiation-dominated, whatever the values today. turned around, a small $|\Omega_k|$ today requires an extremely small one early on, which is the flatness problem addressed in [[Slow roll inflation]].
+at high $z$ the matter and radiation terms dominate $E^2$, so $\Omega_k(z) \to 0$ and $\Omega_\Lambda(z) \to 0$. the early universe is always close to flat and matter- or radiation-dominated, whatever the values today. turned around, a small $\lvert\Omega_k\rvert$ today requires an extremely small one early on, which is the flatness problem addressed in [[Slow roll inflation]].
 
 ## checks
 

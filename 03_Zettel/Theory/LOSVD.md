@@ -108,7 +108,7 @@ When illustrating LOSVD profiles on the blackboard.
 - **Horizontal Axis** - Dimensionless velocity $y = (v - V)/\sigma$ centered at $0$
 - **Vertical Axis** - Probability density $\mathcal{L}(v)$
 - **Gaussian Comparison** - Draw the standard bell curve ($h_3 = 0, h_4 = 0$) as reference
-- **Kurtosis Features** - Draw $h_4 > 0$ with a sharper central peak and higher tails at $|y| > 2$; draw $h_4 < 0$ with a rounded/flattened top and rapid decay
+- **Kurtosis Features** - Draw $h_4 > 0$ with a sharper central peak and higher tails at $\lvert y\rvert > 2$; draw $h_4 < 0$ with a rounded/flattened top and rapid decay
 - **Skewness Features** - Draw $h_3 > 0$ with a steep left edge and a long right-hand trailing wing
 
 ---

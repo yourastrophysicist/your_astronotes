@@ -109,7 +109,7 @@ The penalty parameter $\lambda$ prevents unphysical runaway values of $h_3$ and 
 
 ### Gas vs. Stellar Kinematics Decoupling
 Because IFS covers both stellar absorption lines (e.g., $\mathrm{Ca}\,\mathrm{H\&K}$, $\mathrm{Mg}\,b$, $\mathrm{Fe}\,5270$, $\mathrm{Na}\,\mathrm{D}$) and nebular emission lines ($\mathrm{H}\beta\,\lambda 4861$, $[\mathrm{O}\,\text{III}]\,\lambda\lambda 4959, 5007$, $[\mathrm{N}\,\text{II}]\,\lambda\lambda 6548, 6584$, $\mathrm{H}\alpha\,\lambda 6563$, $[\mathrm{S}\,\text{II}]\,\lambda\lambda 6716, 6731$), simultaneous fitting enables direct comparison:
-- **Kinematic Misalignment Angle $\Delta\Psi = |\mathrm{PA}_{\rm phot} - \mathrm{PA}_{\rm kin}|$**: Detects genuine triaxial shapes in ellipticals (Franx et al. 1991).
+- **Kinematic Misalignment Angle $\Delta\Psi = \lvert\mathrm{PA}_{\rm phot} - \mathrm{PA}_{\rm kin}\rvert$**: Detects genuine triaxial shapes in ellipticals (Franx et al. 1991).
 - **Gas vs. Star Counter-Rotation**: In $\sim 10\%$ of S0 and elliptical galaxies, ionized gas rotates in the exact opposite direction of stars ($\Delta\Psi_{\rm gas-star} \approx 180^\circ$), proving external gas accretion from minor mergers or cosmic filament infall.
 
 ---

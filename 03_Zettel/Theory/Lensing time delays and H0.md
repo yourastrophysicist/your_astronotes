@@ -27,7 +27,7 @@ and images form at its stationary points (Fermat's principle). the prefactor $D_
 1. **geometric path** (notes footnote 6). lens to observer: $\Delta p_1 = \sqrt{D_D^2 + \alpha^2D_D^2} - D_D \approx D_D\alpha^2/2$. source to lens: $\Delta p_2 = D_{DS}\alpha_2^2/2$ with $\alpha_2 = \alpha D_D/D_{DS}$.
 2. **sum**: $\Delta p = \frac{\alpha^2}{2}\left(D_D + \frac{D_D^2}{D_{DS}}\right) = \frac{\alpha^2}{2}\frac{D_DD_S}{D_{DS}}$ (with $D_D + D_{DS} = D_S$ in the sketch).
 3. **cosmological stretch**: the delay accumulates at the lens and is stretched by $(1+z_D)$ on its way to us, giving [2.52].
-4. **potential delay**: in the weak-field metric [2.1] the coordinate speed is $c' = c(1 - 2|\Phi|/c^2)$ (refractive index $n = 1 + 2|\Phi|/c^2$), so the extra time is $-\int 2\Phi\,dl/c^3$, again times $(1+z_D)$: [2.53]. the two terms add and are of the same order (p. 2.37).
+4. **potential delay**: in the weak-field metric [2.1] the coordinate speed is $c' = c(1 - 2\lvert\Phi\rvert/c^2)$ (refractive index $n = 1 + 2\lvert\Phi\rvert/c^2$), so the extra time is $-\int 2\Phi\,dl/c^3$, again times $(1+z_D)$: [2.53]. the two terms add and are of the same order (p. 2.37).
 5. **$H_0$ scaling**: at fixed redshifts and fixed observed angles, every $D \propto c/H_0$, so $\Delta t_g \propto 1/H_0$. with a lens model fixing $\Delta t_p$ in the same units, $H_0 \propto 1/\Delta t$.
 
 checks:

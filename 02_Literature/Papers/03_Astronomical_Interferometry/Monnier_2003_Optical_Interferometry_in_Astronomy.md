@@ -24,9 +24,9 @@ $$\mathcal{V}(u,v) = \frac{\iint I(l,m)\, e^{-2\pi i(ul+vm)}\, dl\, dm}{\iint I(
 where:
 - $I(l,m)$ is the sky brightness distribution in direction cosines $(l,m)$ relative to the phase center
 - $(u,v) = (B_x,B_y)/\lambda$ are the baseline coordinates projected onto the plane perpendicular to the line of sight, in units of wavelength
-- $\mathcal{V}(u,v)$ is the normalized complex visibility (coherence function), $|\mathcal{V}|\le 1$
+- $\mathcal{V}(u,v)$ is the normalized complex visibility (coherence function), $\lvert\mathcal{V}\rvert\le 1$
 
-The **fringe contrast** observed at the interferometer output directly measures $|\mathcal{V}|$:
+The **fringe contrast** observed at the interferometer output directly measures $\lvert\mathcal{V}\rvert$:
 $$\mathcal{V}_{\mathrm{contrast}} = \frac{I_{\max}-I_{\min}}{I_{\max}+I_{\min}} = |\mathcal{V}(u,v)|$$
 
 **Atmospheric phase corruption**: turbulent, time-variable refractive-index fluctuations along each telescope's line of sight impose a random phase error $\theta_i(t)$ at station $i$; the measured visibility phase on baseline $ij$ is corrupted as
@@ -39,13 +39,13 @@ since the station-based terms $(\theta_i-\theta_j)+(\theta_j-\theta_k)+(\theta_k
 
 **Closure amplitude**, the analogous quantity immune to station-based gain errors $g_i$, formed from four stations:
 $$A_{1234} = \frac{|V_{12}|\,|V_{34}|}{|V_{13}|\,|V_{24}|} = \frac{|V_{12}^{\mathrm{true}}|\,|V_{34}^{\mathrm{true}}|}{|V_{13}^{\mathrm{true}}|\,|V_{24}^{\mathrm{true}}|}$$
-since each measured $|V_{ij}^{\mathrm{meas}}| = g_i g_j |V_{ij}^{\mathrm{true}}|$ and the $g_i$ factors cancel exactly in the ratio.
+since each measured $\lvert V_{ij}^{\mathrm{meas}}\rvert = g_i g_j \lvert V_{ij}^{\mathrm{true}}\rvert$ and the $g_i$ factors cancel exactly in the ratio.
 
 **Counting argument**: for $N$ telescopes, there are $N(N-1)/2$ baselines but only $(N-1)(N-2)/2$ independent closure phases and $N(N-3)/2$ independent closure amplitudes — the remaining degrees of freedom are precisely the $N-1$ (phase) and $N$ (amplitude) station-based nuisance parameters removed by closure quantities.
 
 **Asymptotic regimes**:
 - Unresolved point source: $\mathcal{V}(u,v) = 1$ for all $(u,v)$ — zero closure phase for any triangle.
-- Fully resolved / incoherent limit ($B_{\max}\gg \lambda/\theta_{\mathrm{source}}$): $|\mathcal{V}|\to 0$, fringe contrast vanishes, no structural information recoverable on that baseline.
+- Fully resolved / incoherent limit ($B_{\max}\gg \lambda/\theta_{\mathrm{source}}$): $\lvert\mathcal{V}\rvert\to 0$, fringe contrast vanishes, no structural information recoverable on that baseline.
 - $N\to 2$ (minimum interferometer): no closed triangle exists, closure-phase technique is inapplicable — self-calibration requires $N\ge 3$ (phase) or $N\ge 4$ (amplitude).
 
 ---

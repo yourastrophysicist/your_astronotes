@@ -30,7 +30,7 @@ in this file $k$ is a wavenumber. it is not the curvature constant.
 
 1. **Newtonian fluid.** valid for non-relativistic matter on scales well inside the Hubble radius, $\lambda \ll c/H$.
 2. **single fluid** with pressure a function of density only (adiabatic perturbations).
-3. **linearity.** $|\delta| \ll 1$, and $\vec v$, $\phi$ are first-order small. products of perturbations are dropped.
+3. **linearity.** $\lvert\delta\rvert \ll 1$, and $\vec v$, $\phi$ are first-order small. products of perturbations are dropped.
 4. the background is matter with negligible pressure, so $\bar\rho \propto a^{-3}$.
 
 ## derivation
@@ -60,7 +60,7 @@ the expanding background is an exact solution of the fluid equations. this matte
 set $\vec r = a(t)\,\vec x$. the two derivative operators transform as follows.
 
 - spatial gradient at fixed $t$. $\nabla_r = \dfrac{1}{a}\nabla_x$.
-- time derivative. a function $F(\vec r, t)$ can be regarded as a function of $(\vec x, t)$. holding $\vec r$ fixed means $\vec x = \vec r/a$ changes at the rate $\partial_t\vec x|_{\vec r} = -H\vec x$. by the chain rule,
+- time derivative. a function $F(\vec r, t)$ can be regarded as a function of $(\vec x, t)$. holding $\vec r$ fixed means $\vec x = \vec r/a$ changes at the rate $\partial_t\vec x\vert_{\vec r} = -H\vec x$. by the chain rule,
 
 $$\frac{\partial}{\partial t}\bigg|_{\vec r} = \frac{\partial}{\partial t}\bigg|_{\vec x} - H\,\vec x\cdot\nabla_x$$
 
@@ -78,7 +78,7 @@ $$\rho = \bar\rho(t)\,[1 + \delta(\vec x, t)], \qquad \vec u = \dot a\,\vec x + 
 
 ### step 5 - continuity
 
-write continuity as $\left(\partial_t|_{\vec r} + \vec u\cdot\nabla_r\right)\rho + \rho\,\nabla_r\cdot\vec u = 0$ and use step 3. $\nabla_r\cdot\vec u = \frac1a\nabla\cdot(\dot a\vec x + \vec v) = 3H + \frac1a\nabla\cdot\vec v$.
+write continuity as $\left(\partial_t\vert_{\vec r} + \vec u\cdot\nabla_r\right)\rho + \rho\,\nabla_r\cdot\vec u = 0$ and use step 3. $\nabla_r\cdot\vec u = \frac1a\nabla\cdot(\dot a\vec x + \vec v) = 3H + \frac1a\nabla\cdot\vec v$.
 
 $$\dot{\bar\rho}(1 + \delta) + \bar\rho\,\dot\delta + \frac{\bar\rho}{a}\vec v\cdot\nabla\delta + \bar\rho(1 + \delta)\left(3H + \frac1a\nabla\cdot\vec v\right) = 0$$
 
@@ -186,7 +186,7 @@ the sign of the bracket decides between oscillation and growth, which defines th
 
 ## board summary (60 seconds)
 
-continuity, Euler, Poisson. background $\bar\rho(t)$, $\vec u = H\vec r$, $\bar\Phi = \frac{2\pi G}{3}\bar\rho r^2$. go to $\vec x = \vec r/a$, with $\nabla_r = \nabla_x/a$ and $\partial_t|_r = \partial_t|_x - H\vec x\cdot\nabla_x$. perturb and linearise, (C) $\dot\delta + \nabla\cdot\vec v/a = 0$, (E) $\dot{\vec v} + H\vec v = -\nabla\phi/a - c_s^2\nabla\delta/a$, (P) $\nabla^2\phi = 4\pi Ga^2\bar\rho\delta$. divergence of (E), use (C) for $\nabla\cdot\vec v$, use (P) for $\nabla^2\phi$. Fourier, $\ddot\delta_k + 2H\dot\delta_k + (c_s^2k^2/a^2 - 4\pi G\bar\rho)\delta_k = 0$.
+continuity, Euler, Poisson. background $\bar\rho(t)$, $\vec u = H\vec r$, $\bar\Phi = \frac{2\pi G}{3}\bar\rho r^2$. go to $\vec x = \vec r/a$, with $\nabla_r = \nabla_x/a$ and $\partial_t\vert_r = \partial_t\vert_x - H\vec x\cdot\nabla_x$. perturb and linearise, (C) $\dot\delta + \nabla\cdot\vec v/a = 0$, (E) $\dot{\vec v} + H\vec v = -\nabla\phi/a - c_s^2\nabla\delta/a$, (P) $\nabla^2\phi = 4\pi Ga^2\bar\rho\delta$. divergence of (E), use (C) for $\nabla\cdot\vec v$, use (P) for $\nabla^2\phi$. Fourier, $\ddot\delta_k + 2H\dot\delta_k + (c_s^2k^2/a^2 - 4\pi G\bar\rho)\delta_k = 0$.
 
 ## see also
 

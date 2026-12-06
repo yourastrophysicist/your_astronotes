@@ -107,7 +107,7 @@ because the exponents differ, the components dominate in a fixed order as $a$ gr
 
 ## why $w = 1/3$ for radiation and $w \approx 0$ for matter
 
-for a gas of particles with momentum $\vec p$ and energy $E$, kinetic theory gives $p_{\rm pressure} = \frac13 n\langle |\vec p|\, v\rangle$ and $\rho c^2 = n\langle E\rangle$. for photons $v = c$ and $E = |\vec p|c$, so $p = \frac13\rho c^2$. for non-relativistic particles $p = n k_B T$ and $\rho c^2 \approx n m c^2$, so $w = k_BT/(mc^2) \ll 1$.
+for a gas of particles with momentum $\vec p$ and energy $E$, kinetic theory gives $p_{\rm pressure} = \frac13 n\langle \lvert\vec p\rvert\, v\rangle$ and $\rho c^2 = n\langle E\rangle$. for photons $v = c$ and $E = \lvert\vec p\rvert c$, so $p = \frac13\rho c^2$. for non-relativistic particles $p = n k_B T$ and $\rho c^2 \approx n m c^2$, so $w = k_BT/(mc^2) \ll 1$.
 
 ## why $w = -1$ for the vacuum
 

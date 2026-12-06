@@ -12,16 +12,16 @@ the professor (course notes, Section 8, pp. 8.15-8.32; Cassata slides, Topic 3 `
 
 ## the derivation
 
-assumptions: zero-mean Gaussian linear density field $\delta_M$ smoothed on radius $R$ enclosing mass $M = \frac{4\pi}{3}\bar\rho R^3$, variance $\sigma^2(M, z) = \int \frac{k^2 dk}{2\pi^2} P(k, z) |W(kR)|^2$, spherical collapse threshold $\delta_c = 1.686$.
+assumptions: zero-mean Gaussian linear density field $\delta_M$ smoothed on radius $R$ enclosing mass $M = \frac{4\pi}{3}\bar\rho R^3$, variance $\sigma^2(M, z) = \int \frac{k^2 dk}{2\pi^2} P(k, z) \mid W(kR)\vert^2$, spherical collapse threshold $\delta_c = 1.686$.
 
 1. **collapsed mass fraction:** the probability that $\delta_M > \delta_c$ is $\frac{1}{2}\operatorname{erfc}(\delta_c/(\sqrt{2}\sigma(M)))$. As $M \to 0$, $\sigma(M) \to \infty$ and this tends to $1/2$ (the cloud-in-cloud problem: underdense regions embedded inside larger overdensities still collapse). Multiplying by the factor of $2$ (proved via excursion-set Brownian motion with an absorbing barrier at $\delta_c$ by Bond et al. 1991) gives
    $$F(>M) = \operatorname{erfc}\!\left(\frac{\delta_c}{\sqrt{2}\,\sigma(M, z)}\right)$$
 2. **differentiate with respect to $M$:** using $\frac{d}{dx}\operatorname{erfc}(x) = -\frac{2}{\sqrt{\pi}}e^{-x^2}$,
    $$-\frac{dF(>M)}{dM} = \sqrt{\frac{2}{\pi}}\,\frac{\delta_c}{\sigma^2(M, z)}\left|\frac{d\sigma}{dM}\right|\exp\!\left(-\frac{\delta_c^2}{2\sigma^2(M, z)}\right)$$
-3. **convert mass fraction to number density** via $M\,\frac{dn}{dM}\,dM = \bar\rho\,|dF/dM|\,dM$:
+3. **convert mass fraction to number density** via $M\,\frac{dn}{dM}\,dM = \bar\rho\,\lvert dF/dM\rvert\,dM$:
    $$\boxed{\frac{dn}{dM}(M, z) = \sqrt{\frac{2}{\pi}}\,\frac{\bar\rho}{M}\,\frac{\delta_c}{\sigma^2(M, z)}\left|\frac{d\sigma(M, z)}{dM}\right|\exp\!\left(-\frac{\delta_c^2}{2\sigma^2(M, z)}\right)}$$
 
-checks: units are $[\bar\rho/M][\sigma^{-2}|d\sigma/dM|] = \text{Mpc}^{-3}\,M_\odot^{-1}$. Defining the characteristic nonlinear mass $M^\ast(z)$ by $\sigma(M^\ast, z) = \delta_c$: for $M \ll M^\ast$ the exponential is $\approx 1$ (steep low-mass power law $\propto M^{-1.9}$); for $M \gg M^\ast$ the exponential cuts off massive halos sharply. Because $\sigma(M,z) \propto D(z)$ grows with time, $M^\ast(z)$ increases with time (hierarchical assembly).
+checks: units are $[\bar\rho/M][\sigma^{-2}\lvert d\sigma/dM\rvert] = \text{Mpc}^{-3}\,M_\odot^{-1}$. Defining the characteristic nonlinear mass $M^\ast(z)$ by $\sigma(M^\ast, z) = \delta_c$: for $M \ll M^\ast$ the exponential is $\approx 1$ (steep low-mass power law $\propto M^{-1.9}$); for $M \gg M^\ast$ the exponential cuts off massive halos sharply. Because $\sigma(M,z) \propto D(z)$ grows with time, $M^\ast(z)$ increases with time (hierarchical assembly).
 
 ## extensions and cosmological use
 
@@ -42,7 +42,7 @@ checks: units are $[\bar\rho/M][\sigma^{-2}|d\sigma/dM|] = \text{Mpc}^{-3}\,M_\o
 
 ## where it goes wrong
 
-- forgetting the $1/M$ factor when converting mass fraction $|dF/dM|$ into number density $dn/dM$.
+- forgetting the $1/M$ factor when converting mass fraction $\lvert dF/dM\rvert$ into number density $dn/dM$.
 
 ## sources
 

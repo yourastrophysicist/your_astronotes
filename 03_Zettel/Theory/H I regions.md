@@ -149,7 +149,7 @@ When an inclined spiral galaxy is observed with a single-dish radio telescope (s
 For an axisymmetric rotating thin disk with a flat rotation curve ($v_c(r) = v_{\text{flat}} \approx \text{const}$ for $r > R_{\text{turn}}$), the line-of-sight velocity is
 $$v_{\text{LOS}}(r, \theta) = v_{\text{sys}} + v_{\text{flat}} \sin i \cos \theta$$
 
-The amount of gas contributing to an observed velocity channel between $v$ and $v + dv$ is proportional to the area between iso-velocity contours $dA / dv \propto 1 / |\nabla v_{\text{LOS}}|$.
+The amount of gas contributing to an observed velocity channel between $v$ and $v + dv$ is proportional to the area between iso-velocity contours $dA / dv \propto 1 / \lvert\nabla v_{\text{LOS}}\rvert$.
 
 Along the major axis ($\cos \theta = \pm 1$), $\frac{d v_{\text{LOS}}}{d\theta} \propto \sin \theta = 0$. Because the velocity field is stationary with respect to azimuth, large geometric areas of the outer disk project onto the same extreme line-of-sight velocities $v_{\text{sys}} \pm v_{\text{flat}} \sin i$.
 

@@ -26,7 +26,7 @@ $$\theta_\pm = \tfrac12\left(\beta \pm \sqrt{\beta^2 + 4\theta_E^2}\right) \qqua
 
 ## the derivation
 
-assumptions (notes p. 2.7): RW geometry everywhere except in a thin lens plane; weak field $|\Phi| \ll c^2$; small angles; lens moving with $v \ll c$. all distances are angular diameter distances.
+assumptions (notes p. 2.7): RW geometry everywhere except in a thin lens plane; weak field $\lvert\Phi\rvert \ll c^2$; small angles; lens moving with $v \ll c$. all distances are angular diameter distances.
 
 1. **geometry on the source plane** (Fig. 5). the image direction $\theta$ projects to a length $\theta D_S$; the true source to $\beta D_S$; the bent ray is displaced by $\hat\alpha D_{DS}$. so $\theta D_S = \beta D_S + \hat\alpha D_{DS}$ ([2.8]).
 2. **define the reduced deflection**: divide by $D_S$, $\alpha \equiv \hat\alpha\, D_{DS}/D_S$ ([2.9]), giving $\beta = \theta - \alpha$.

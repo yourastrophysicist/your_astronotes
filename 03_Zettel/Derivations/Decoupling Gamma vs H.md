@@ -36,7 +36,7 @@ $1/\Gamma$ is the mean time between interactions.
 
 ### step 2 - the expansion timescale
 
-the temperature and the densities change on the timescale $1/H$, since $T \propto 1/a$ gives $|\dot T/T| = H$.
+the temperature and the densities change on the timescale $1/H$, since $T \propto 1/a$ gives $\lvert\dot T/T\rvert = H$.
 
 ### step 3 - compare
 
