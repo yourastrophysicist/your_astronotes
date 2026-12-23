@@ -10,7 +10,8 @@ simple in concept, but the physics has subtle features that matter: a $\pi$-phas
 
 ## the physical implementation
 
-![Beam_splitter_physics.png](../../assets/images/Beam_splitter_physics.png)
+![Beam splitter physics](../../assets/images/Beam_splitter_physics.png)
+
 
 three common types:
 

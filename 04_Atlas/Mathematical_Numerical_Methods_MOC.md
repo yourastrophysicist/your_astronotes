@@ -50,6 +50,7 @@ every blue link below drops into a single concept zettel. the structure I recomm
 1. **read this MOC top to bottom** to recover the dependency graph
 2. **for each block, read the linked zettels** in order, since they build on each other
 3. **for each block, write one toy script** that implements the central algorithm from scratch — this is the only way the algorithm sticks
+4. **practise on the past exam papers** in `05_Projects/Exam/First Year/Math Numerical Methods Exam 2026/`, since the exam *is* the practice
 
 every zettel follows the same pattern: motivation, math, algorithm in pseudocode, accuracy and stability remarks, when to use it, common bugs.
 
@@ -60,7 +61,6 @@ every zettel follows the same pattern: motivation, math, algorithm in pseudocode
 before any algorithm, just *what is this course, what is the exam, and how do I think about a numerical problem*.
 
 - [[Math Numerical Methods course intro]] — what the course is, who teaches it, how it connects to the other MOCs
-- [[Math Numerical Methods exam rules]] — four-exercise written exam, Python scripts uploaded, time pressure, rubric
 - [[Math Numerical Methods equation sheet]] — every formula I might want, organized for fast lookup
 - [[Numerical problem solving workflow]] — the meta-skill: define the math, pick the algorithm, validate with a known case, profile, productionize
 
@@ -339,49 +339,50 @@ Every single homework trajectory plot, Jacobi conservation diagnostic, exam pape
 
 | Image Asset | Diagnostic Category & Algorithmic Physics | Primary Zettel Note |
 |---|---|---|
-| `mapelli_fig01_p6.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig02_p8.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig03_p8.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig04_p9.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig05_p10.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig06_p16.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig07_p47.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig08_p49.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig09_p52.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig10_p53.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig11_p55.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig12_p56.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig13_p57.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig14_p58.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig15_p58.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig16_p59.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig17_p61.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig18_p61.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig19_p64.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig20_p66.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig21_p67.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig22_p69.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig23_p73.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig24_p75.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig25_p77.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig26_p86.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig27_p103.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig28_p108.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig29_p110.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mapelli_fig30_p114.png` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
-| `mnm_artemis_distances.png` | Artemis lunar mission simulation in rotating frame / Jacobi integral conservation diagnostic | [[Energy conservation as a diagnostic]] |
-| `mnm_artemis_trajectory.png` | Artemis lunar mission simulation in rotating frame / Jacobi integral conservation diagnostic | [[Energy conservation as a diagnostic]] |
-| `mnm_exam_2021_01_25_p1.png` | Official University of Padua Exam Paper: Numerical ODE integration, stability analysis, and floating-point precision | [[Euler method]] |
-| `mnm_exam_2021_06_24_p1.png` | Official University of Padua Exam Paper: Numerical ODE integration, stability analysis, and floating-point precision | [[Euler method]] |
-| `mnm_exam_2021_08_30_p1.png` | Official University of Padua Exam Paper: Numerical ODE integration, stability analysis, and floating-point precision | [[Euler method]] |
-| `mnm_exam_2026_09_01_p1.png` | Official University of Padua Exam Paper: Numerical ODE integration, stability analysis, and floating-point precision | [[Euler method]] |
-| `mnm_jacobi_conservation.png` | Artemis lunar mission simulation in rotating frame / Jacobi integral conservation diagnostic | [[Energy conservation as a diagnostic]] |
-| `mnm_random_walk_linear.png` | Monte Carlo 2D random walk displacement and diffusive scaling law $\sqrt{\langle R^2 \rangle} \propto N^{1/2}$ | [[Box-Muller transform for Gaussian random numbers]] |
-| `mnm_random_walk_loglog.png` | Monte Carlo 2D random walk displacement and diffusive scaling law $\sqrt{\langle R^2 \rangle} \propto N^{1/2}$ | [[Box-Muller transform for Gaussian random numbers]] |
-| `mnm_solution_p1_euler_rk.png` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
-| `mnm_solution_p2_leapfrog.png` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
-| `mnm_solution_p3_hermite.png` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
-| `mnm_solution_p4_nbody.png` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
+| `![[mapelli_fig01_p6.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig02_p8.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig03_p8.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig04_p9.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig05_p10.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig06_p16.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig07_p47.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig08_p49.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig09_p52.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig10_p53.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig11_p55.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig12_p56.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig13_p57.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig14_p58.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig15_p58.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig16_p59.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig17_p61.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig18_p61.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig19_p64.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig20_p66.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig21_p67.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig22_p69.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig23_p73.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig24_p75.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig25_p77.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig26_p86.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig27_p103.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig28_p108.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig29_p110.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mapelli_fig30_p114.png]]` | Prof. Michela Mapelli lecture diagram: Algorithm flow, spatial treecode, stability region, or HPC parallelization | [[Mathematical_Numerical_Methods_MOC]] |
+| `![[mnm_artemis_distances.png]]` | Artemis lunar mission simulation in rotating frame / Jacobi integral conservation diagnostic | [[Energy conservation as a diagnostic]] |
+| `![[mnm_artemis_trajectory.png]]` | Artemis lunar mission simulation in rotating frame / Jacobi integral conservation diagnostic | [[Energy conservation as a diagnostic]] |
+| `![[mnm_exam_2021_01_25_p1.png]]` | Official University of Padua Exam Paper: Numerical ODE integration, stability analysis, and floating-point precision | [[Euler method]] |
+| `![[mnm_exam_2021_06_24_p1.png]]` | Official University of Padua Exam Paper: Numerical ODE integration, stability analysis, and floating-point precision | [[Euler method]] |
+| `![[mnm_exam_2021_08_30_p1.png]]` | Official University of Padua Exam Paper: Numerical ODE integration, stability analysis, and floating-point precision | [[Euler method]] |
+| `![[mnm_exam_2026_09_01_p1.png]]` | Official University of Padua Exam Paper: Numerical ODE integration, stability analysis, and floating-point precision | [[Euler method]] |
+| `![[mnm_jacobi_conservation.png]]` | Artemis lunar mission simulation in rotating frame / Jacobi integral conservation diagnostic | [[Energy conservation as a diagnostic]] |
+| `![[mnm_random_walk_linear.png]]` | Monte Carlo 2D random walk displacement and diffusive scaling law $\sqrt{\langle R^2 \rangle} \propto N^{1/2}$ | [[Box-Muller transform for Gaussian random numbers]] |
+| `![[mnm_random_walk_loglog.png]]` | Monte Carlo 2D random walk displacement and diffusive scaling law $\sqrt{\langle R^2 \rangle} \propto N^{1/2}$ | [[Box-Muller transform for Gaussian random numbers]] |
+| `![[mnm_solution_p1_euler_rk.png]]` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
+| `![[mnm_solution_p2_leapfrog.png]]` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
+| `![[mnm_solution_p3_hermite.png]]` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
+| `![[mnm_solution_p4_nbody.png]]` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
+
 
 ---
 
@@ -443,6 +444,7 @@ This matrix details the core exam problems, algorithm implementations, and trap 
      $$\vec{a}_i \approx \frac{G M_{\rm cell}(\vec{R}_{\rm cm} - \vec{r}_i)}{\lvert\vec{R}_{\rm cm} - \vec{r}_i\rvert^3}$$
   5. If $\theta \ge \theta_{\rm crit}$, open the cell and recursively inspect its 8 child octants.
   6. Traversal requires traversing $\sim \log N$ tree levels for each of the $N$ particles, reducing computational cost from $\mathcal{O}(N^2)$ to $\mathcal{O}(N\log N)$.
+
 
 ---
 

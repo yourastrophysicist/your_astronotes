@@ -2,7 +2,7 @@
 layout: "default"
 title: "Population I and II stars"
 ---
-![L01_p23_stellar_pop_I_II-23.png](../../assets/images/L01_p23_stellar_pop_I_II-23.png)
+![L01 p23 stellar pop I II-23](../../assets/images/L01_p23_stellar_pop_I_II-23.png)
 *Pop I (open clusters, disk) vs Pop II (GCs, halo) in the Milky Way, the original schematic carrying Baade's 1944 distinction into modern terms.*
 
 the population concept was introduced by **walter baade in 1944** during the WWII blackout of mount wilson, when sky transparency over los angeles improved enough to resolve M31's bulge and inner disk into individual red giants. baade noticed that the blue-bright stars in the spiral arms and the red-giant population in the bulge looked like *two distinct stellar systems*, with different colours, different brightest-star luminosities, and different spatial distributions. he labelled them **population I** and **population II**.
@@ -28,21 +28,12 @@ the population scheme has aged into a *three-axis* picture: chemistry $[\mathrm{
 - [[Color-magnitude diagrams of clusters]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
-
-- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
-- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Globular clusters as SSP laboratories]]
 - [[Metallicity and chemical evolution]]
 - [[Open clusters as young SSP laboratories]]
 - [[Stellar_Astrophysics_MOC]]
+
 

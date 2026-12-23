@@ -133,20 +133,11 @@ amplitude-division interferometry has not stopped evolving. it is one of the mos
 
 ### Observational & Instrumental Diagnostics
 
-![Amplitude-division_interferometers.png](../../assets/images/Amplitude-division_interferometers.png)
+![Amplitude-division interferometers](../../assets/images/Amplitude-division_interferometers.png)
 *Optical schematic of amplitude-division stellar interferometry showing beam splitter, optical delay lines, and beam combination recombining split wavefronts.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Interferometry|500](https://commons.wikimedia.org/wiki/Special:FilePath/Interferometer.svg?width=600)
-*Simple Michelson interferometer diagram* ([Commons file page](https://commons.wikimedia.org/wiki/File:Interferometer.svg), User:Stannered, CC BY-SA 3.0, as used on the Wikipedia article [Interferometry](https://en.wikipedia.org/wiki/Interferometry))
-
-- **Interferometry**. "Interferometry is a technique which uses the interference of superimposed waves to extract information." ([Wikipedia](https://en.wikipedia.org/wiki/Interferometry))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Beam splitter physics]]
@@ -160,4 +151,5 @@ amplitude-division interferometry has not stopped evolving. it is one of the mos
 - [[Sagnac interferometer]]
 - [[Wavefront-division interferometers]]
 - [[Astronomical_Interferometry_MOC]]
+
 

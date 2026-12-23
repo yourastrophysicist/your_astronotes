@@ -12,7 +12,7 @@ the professor (course notes, Section 8, pp. 8.15-8.32; Cassata slides, Topic 3 `
 
 ## the derivation
 
-assumptions: zero-mean Gaussian linear density field $\delta_M$ smoothed on radius $R$ enclosing mass $M = \frac{4\pi}{3}\bar\rho R^3$, variance $\sigma^2(M, z) = \int \frac{k^2 dk}{2\pi^2} P(k, z) \mid W(kR)\vert^2$, spherical collapse threshold $\delta_c = 1.686$.
+assumptions: zero-mean Gaussian linear density field $\delta_M$ smoothed on radius $R$ enclosing mass $M = \frac{4\pi}{3}\bar\rho R^3$, variance $\sigma^2(M, z) = \int \frac{k^2 dk}{2\pi^2} P(k, z) \lvert W(kR)\rvert^2$, spherical collapse threshold $\delta_c = 1.686$.
 
 1. **collapsed mass fraction:** the probability that $\delta_M > \delta_c$ is $\frac{1}{2}\operatorname{erfc}(\delta_c/(\sqrt{2}\sigma(M)))$. As $M \to 0$, $\sigma(M) \to \infty$ and this tends to $1/2$ (the cloud-in-cloud problem: underdense regions embedded inside larger overdensities still collapse). Multiplying by the factor of $2$ (proved via excursion-set Brownian motion with an absorbing barrier at $\delta_c$ by Bond et al. 1991) gives
    $$F(>M) = \operatorname{erfc}\!\left(\frac{\delta_c}{\sqrt{2}\,\sigma(M, z)}\right)$$
@@ -66,15 +66,6 @@ checks: units are $[\bar\rho/M][\sigma^{-2}\lvert d\sigma/dM\rvert] = \text{Mpc}
 - [[N-body simulations]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Press–Schechter formalism**. "The Press–Schechter formalism is a mathematical model for predicting the number of objects (such as galaxies, galaxy clusters or dark matter halos) of a certain mass within a given volume of the Universe. It was described in an academic paper by William H. Press and Paul Schechter in 1974." ([Wikipedia](https://en.wikipedia.org/wiki/Press%E2%80%93Schechter_formalism))
-- **The Excursion Set Theory of Halo Mass Functions, Halo Clustering, and Halo Growth**. "I review the excursion set theory (EST) of dark matter halo formation and clustering. I recount the Press-Schechter argument for the mass function of bound objects and review the derivation of the Press-Schechter mass function in EST. The EST formalism is powerful and can be applied to numerous problems. I review the EST of halo bias and the properties of void regions." ([arXiv:astro-ph/0611454](https://arxiv.org/abs/astro-ph/0611454))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]

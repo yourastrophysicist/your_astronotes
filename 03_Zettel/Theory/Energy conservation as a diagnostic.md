@@ -100,23 +100,15 @@ for a cosmological simulation in an expanding background, energy is *not* conser
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mnm_jacobi_conservation.png](../../assets/images/mnm_jacobi_conservation.png)
+![mnm jacobi conservation](../../assets/images/mnm_jacobi_conservation.png)
 *Numerical Conservation of the Jacobi Integral $C_J$ in the Circular Restricted Three-Body Problem (CR3BP) along the Artemis Moon-Earth trajectory, demonstrating symplectic energy preservation within $\Delta C_J/C_J < 10^{-6}$.*
 
-![mapelli_fig05_p10.png](../../assets/images/mapelli_fig05_p10.png)
+
+![mapelli fig05 p10](../../assets/images/mapelli_fig05_p10.png)
 *Energy error growth $\Delta E/E$ vs integration time for non-symplectic Euler and RK4 vs symplectic Leapfrog.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Energy drift|500](https://commons.wikimedia.org/wiki/Special:FilePath/Euler_leapfrog_comparison.gif?width=600)
-*This is a simulation of 10.000 particles orbiting a point mass at the center integrated using Euler and leapfrog steps* ([Commons file page](https://commons.wikimedia.org/wiki/File:Euler_leapfrog_comparison.gif), Perossello, CC BY-SA 4.0, as used on the Wikipedia article [Energy drift](https://en.wikipedia.org/wiki/Energy_drift))
-
-- **Energy drift**. "In computer simulations of mechanical systems, energy drift is the gradual change in the total energy of a closed system over time. According to the laws of mechanics, the energy should be a constant of motion and should not change." ([Wikipedia](https://en.wikipedia.org/wiki/Energy_drift))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Astrophysical N-body problem formulation]]
@@ -130,4 +122,5 @@ for a cosmological simulation in an expanding background, energy is *not* conser
 - [[Systems of ODEs and higher-order ODEs]]
 - [[The Pythagorean three-body problem]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

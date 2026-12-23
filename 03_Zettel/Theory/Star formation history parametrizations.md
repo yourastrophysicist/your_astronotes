@@ -28,7 +28,7 @@ Pablo lists the forms that appear in Tantalo 2002, Lower 2020, Jain 2023:
 
 ## the fundamental problem
 
-photometry in the optical/NIR is integrated over stellar lifetimes, so there is an **age-metallicity degeneracy**: an old, metal-poor population can look like a young, metal-rich one. the SFH fit is sensitive to this.
+photometry in the optical/NIR is integrated over stellar lifetimes, so there is an **age–metallicity degeneracy**: an old, metal-poor population can look like a young, metal-rich one. the SFH fit is sensitive to this.
 
 additional degeneracies:
 - dust vs age (both redden the SED)
@@ -46,11 +46,7 @@ typical outputs of a code like BAGPIPES, Prospector, CIGALE, MAGPHYS, Rainbow (P
 - $\tau$ or its equivalent
 - $Z$, $A_V$, redshift, stellar mass
 
-typical uncertainties on $M_\ast$ are $\sim 0.1$ to $0.2$ dex, on SFR $\sim 0.3$ dex, on SFH shape much worse.
-
-## where it goes wrong
-
-- parametric forms impose a shape. non-parametric bins remove the bias but need a prior on smoothness.
+typical uncertainties on $M_\ast$ are $\sim 0.1$–$0.2$ dex, on SFR $\sim 0.3$ dex, on SFH shape much worse.
 
 ## connections
 
@@ -69,15 +65,6 @@ typical uncertainties on $M_\ast$ are $\sim 0.1$ to $0.2$ dex, on SFR $\sim 0.3$
 - Conroy 2013 ARAA
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

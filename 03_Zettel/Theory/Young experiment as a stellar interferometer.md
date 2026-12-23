@@ -76,7 +76,7 @@ for images, you need many baselines covering many spatial frequencies — see [[
 
 ## scientific figure
 
-![young_double_slit_interference.svg](../../assets/images/young_double_slit_interference.svg)
+![young double slit interference](../../assets/images/young_double_slit_interference.svg)
 
 reading cue: the two slits are the baby version of two telescope apertures. the baseline replaces the slit separation, and the fringe contrast becomes the observable that tells me about angular size.
 

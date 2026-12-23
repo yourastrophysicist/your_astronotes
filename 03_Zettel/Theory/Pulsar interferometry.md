@@ -12,7 +12,8 @@ pulsars are *the* radio interferometric target par excellence: small ($\sim 10$ 
 
 ## the typical observation
 
-![Pulsar_interferometry.jpg](../../assets/images/Pulsar_interferometry.jpg)
+![Pulsar interferometry](../../assets/images/Pulsar_interferometry.jpg)
+
 
 pulsars are observed:
 - continuously by single-dish radio telescopes (Parkes, GBT, Effelsberg) for *timing*

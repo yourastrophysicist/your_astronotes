@@ -111,7 +111,7 @@ $$\boxed{\, c z \approx H_0\, d \qquad (z \ll 1) \,}$$
 ## checks
 
 - **dimensions.** $c/H_0$ is a length, about $4450$ Mpc for $h = 0.674$.
-- **empty universe.** with $\rho = 0$ and $k<0$ the scale factor is linear in time, $q_0 = 0$, and $d_L = (c/H_0)(z + z^2/2)$, which is the known exact Milne result expanded to second order.
+- **empty universe.** with $\rho = 0$ and $k< 0$ the scale factor is linear in time, $q_0 = 0$, and $d_L = (c/H_0)(z + z^2/2)$, which is the known exact Milne result expanded to second order.
 - **Einstein-de Sitter.** $q_0 = 1/2$ gives $d_L = (c/H_0)(z + z^2/4)$. the exact formula $d_L = (2c/H_0)(1 + z)\left[1 - (1 + z)^{-1/2}\right]$ expands to the same thing.
 - **sign of the effect.** smaller $q_0$ means larger $d_L$ at fixed $z$, so sources look fainter. this is how the 1998 supernova results showed $q_0 < 0$.
 

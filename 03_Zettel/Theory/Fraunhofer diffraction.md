@@ -112,7 +112,7 @@ free-space propagation = Fourier transform = aperture function → diffraction p
 
 ## scientific figure
 
-![airy_pattern_generated.png](../../assets/images/airy_pattern_generated.png)
+![airy pattern generated](../../assets/images/airy_pattern_generated.png)
 
 reading cue: Fraunhofer diffraction means the far-field pattern is the Fourier transform of the aperture. for a circular aperture this gives the Airy pattern, with the first zero setting the familiar $1.22\lambda/D$ scale.
 

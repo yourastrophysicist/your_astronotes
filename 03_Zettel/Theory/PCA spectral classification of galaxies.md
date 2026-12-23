@@ -101,7 +101,7 @@ Based on $\eta$, the 2dFGRS sample is partitioned into four distinct physical ty
 
 When sketching the PCA spectral classification plane on the blackboard.
 
-![paper_connolly1995_fig6.png](../../assets/images/paper_connolly1995_fig6.png)
+![paper connolly1995 fig6](../../assets/images/paper_connolly1995_fig6.png)
 
 *The original eigenspectrum classification. Galaxy SEDs projected onto the first eigenspectra, (a) and (b) in the planes of the expansion coefficients, (c) the mixing angles: types from E and S0 through Sa, Sb, Sc to starbursts lie along a one-parameter sequence. Connolly et al. (1995), Fig. 6, [arXiv:astro-ph/9411044](https://arxiv.org/abs/astro-ph/9411044).*
 
@@ -147,68 +147,60 @@ The rotated axis $\eta = a_1\cos\theta + a_2\sin\theta$, with $\theta \approx -2
 
 ## 7. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![madgwick2002_PCA_a.png](../../assets/images/madgwick2002_PCA_a.png)
+![madgwick2002 PCA a](../../assets/images/madgwick2002_PCA_a.png)
 *First two principal components (eigenspectra PC1 and PC2) from Madgwick et al. (2002).*
 
-![madgwick2002_PCA_b.png](../../assets/images/madgwick2002_PCA_b.png)
+![madgwick2002 PCA b](../../assets/images/madgwick2002_PCA_b.png)
 *Spectral classification parameter eta defined from PC1 and PC2 plane (Madgwick et al. 2002).*
 
-![gal_pca-01.png](../../assets/images/gal_pca-01.png)
+![gal pca-01](../../assets/images/gal_pca-01.png)
 *Lecture 4 - Principal Component Analysis (PCA) of Galaxy Spectra (Prof. Alessandro Pizzella).*
 
-![gal_pca-02.png](../../assets/images/gal_pca-02.png)
+![gal pca-02](../../assets/images/gal_pca-02.png)
 *Dimensionality reduction - transforming high-dimensional spectra into orthogonal eigenspectra.*
 
-![gal_pca-03.png](../../assets/images/gal_pca-03.png)
+![gal pca-03](../../assets/images/gal_pca-03.png)
 *Covariance matrix of galaxy fluxes across rest-frame wavelengths.*
 
-![gal_pca-04.png](../../assets/images/gal_pca-04.png)
+![gal pca-04](../../assets/images/gal_pca-04.png)
 *First principal component (PC1) - overall continuum slope and mean stellar population age.*
 
-![gal_pca-05.png](../../assets/images/gal_pca-05.png)
+![gal pca-05](../../assets/images/gal_pca-05.png)
 *Second principal component (PC2) - emission lines (H-alpha, [OII], [OIII]) tracing instantaneous SFR.*
 
 ---
 
 ## 8. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_pca-06.png](../../assets/images/gal_pca-06.png)
+![gal pca-06](../../assets/images/gal_pca-06.png)
 
-![gal_pca-07.png](../../assets/images/gal_pca-07.png)
+![gal pca-07](../../assets/images/gal_pca-07.png)
 
-![gal_pca-08.png](../../assets/images/gal_pca-08.png)
+![gal pca-08](../../assets/images/gal_pca-08.png)
 
-![gal_pca-09.png](../../assets/images/gal_pca-09.png)
+![gal pca-09](../../assets/images/gal_pca-09.png)
 
-![gal_pca-10.png](../../assets/images/gal_pca-10.png)
+![gal pca-10](../../assets/images/gal_pca-10.png)
 
-![gal_pca-11.png](../../assets/images/gal_pca-11.png)
+![gal pca-11](../../assets/images/gal_pca-11.png)
 
-![gal_pca-12.png](../../assets/images/gal_pca-12.png)
+![gal pca-12](../../assets/images/gal_pca-12.png)
 
-![gal_pca-13.png](../../assets/images/gal_pca-13.png)
+![gal pca-13](../../assets/images/gal_pca-13.png)
 
-![gal_pca-14.png](../../assets/images/gal_pca-14.png)
+![gal pca-14](../../assets/images/gal_pca-14.png)
 
-![gal_pca-15.png](../../assets/images/gal_pca-15.png)
+![gal pca-15](../../assets/images/gal_pca-15.png)
 
-![gal_pca-16.png](../../assets/images/gal_pca-16.png)
+![gal pca-16](../../assets/images/gal_pca-16.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Principal component analysis|500](https://commons.wikimedia.org/wiki/Special:FilePath/GaussianScatterPCA.svg?width=600)
-*Lead figure of the Wikipedia article Principal component analysis* ([Commons file page](https://commons.wikimedia.org/wiki/File:GaussianScatterPCA.svg), Nicoguaro, CC BY 4.0, as used on the Wikipedia article [Principal component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis))
-
-- **Principal component analysis**. "Principal component analysis (PCA) is a linear dimensionality reduction technique with applications in exploratory data analysis, visualization and data preprocessing. The data are linearly transformed onto a new coordinate system such that the directions (principal components) capturing the largest variation in the data can be easily identified. PCA is a form of feature selection by collapsing correlated features." ([Wikipedia](https://en.wikipedia.org/wiki/Principal_component_analysis))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CAS galaxy classification]]
 - [[Color bimodality of galaxies]]
 - [[Eigenspectra and spectral types]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

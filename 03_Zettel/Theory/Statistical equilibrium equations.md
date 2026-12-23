@@ -66,7 +66,7 @@ this is the photoionisation equilibrium calculation (Cloudy, MAPPINGS V).
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-05_scheme_of_a_3_level_atom.png](../../assets/images/spec_notes_fig5-05_scheme_of_a_3_level_atom.png)
+![spec notes fig5-05 scheme of a 3 level atom](../../assets/images/spec_notes_fig5-05_scheme_of_a_3_level_atom.png)
 *Figure 5.5 of Ciroi's notes: Scheme of a 3–level atom: electrons at level 3 decay to level 2 and 1, electrons at level 2 decay to level 1.* (notes p. 69)
 <!-- /spec-figures -->
 
@@ -82,18 +82,12 @@ this is the photoionisation equilibrium calculation (Cloudy, MAPPINGS V).
 - [[Photoionisation balance]]
 - [[Source function]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 59, 60, 61, 64
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Detailed balance**. "In thermodynamics, the principle of detailed balance says that every process of energy transfer in one direction must also allow energy transfer in the opposite direction, and in equilibrium, the flux in both directions must be equal. For example, the principle can be used in kinetic systems which are decomposed into elementary processes (collisions, or steps, or elementary reactions)." ([Wikipedia](https://en.wikipedia.org/wiki/Detailed_balance))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional excitation rate]]
@@ -105,4 +99,5 @@ this is the photoionisation equilibrium calculation (Cloudy, MAPPINGS V).
 - [[Source function]]
 - [[Two-level atom]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

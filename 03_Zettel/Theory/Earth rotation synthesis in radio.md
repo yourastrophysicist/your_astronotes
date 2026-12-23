@@ -24,7 +24,8 @@ since the correlator runs in real time on digitized streams, every second of int
 
 ## the typical observation
 
-![Earth_rotation_synthesis_in_radio.svg](../../assets/images/Earth_rotation_synthesis_in_radio.svg)
+![Earth rotation synthesis in radio](../../assets/images/Earth_rotation_synthesis_in_radio.svg)
+
 
 a typical VLA observation:
 

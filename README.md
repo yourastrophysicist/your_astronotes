@@ -26,7 +26,7 @@ So instead of one long document per course, every idea gets its own note and lin
 
 ## The courses
 
-There are ten courses, each with its own map in `04_Atlas/`. A map is the best place to start, because it follows the order the course was taught.
+There are ten first-year courses and the Year 2 courses now in progress, each with its own map in `04_Atlas/`. A map is the best place to start, because it follows the order the course was taught.
 
 ### Semester 1
 
@@ -66,11 +66,11 @@ There are ten courses, each with its own map in `04_Atlas/`. A map is the best p
 
 ## What is in the folders
 
-* `04_Atlas/` has the ten course maps and the [[04_Atlas\|main hub]] that links them.
+* `04_Atlas/` has the course maps and the [[04_Atlas\|main hub]] that links them.
 * `02_Literature/` has the lecture write-ups and my notes on the papers each course used.
 * `03_Zettel/` has 1,130 short notes, one idea each, linked both ways.
 * `03_Zettel/Derivations/` has the 25 derivations of Fundamentals of Astrophysics and Cosmology, from the Robertson-Walker metric to the Press-Schechter mass function, with an [[Fundamentals Derivations\|index]] that puts them in the order you would build them on a board.
-* `assets/images/` has the figures, about 2,840 of them, from slides, papers and my own sketches.
+* `assets/images/` has the figures, about 3,400 of them, from slides, papers and my own sketches.
 
 ---
 

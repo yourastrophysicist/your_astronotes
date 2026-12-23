@@ -3,8 +3,8 @@ layout: "default"
 title: "2026_Earth_atmosphere"
 course: Observational Astrophysics
 sources:
-  - "C:\\Users\\snupido\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\2. Earth atmosphere.pdf"
-  - "C:\\Users\\snupido\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\Earths atmosphere - lecture notes.pdf"
+  - "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\2. Earth atmosphere.pdf"
+  - "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\Earths atmosphere - lecture notes.pdf"
 ---
 # Earth's Atmosphere - Prof. Paolo Cassata (2026/27)
 
@@ -76,7 +76,7 @@ Three main atmospheric loss channels:
 2. **Chemical sequestration (Urey reaction and carbonate-silicate cycle)**: $\mathrm{CO_2}$ dissolves in liquid water ($\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3}$), weathers silicates, and precipitates as carbonates:
    $$\mathrm{CaSiO_3 + CO_2 \longrightarrow CaCO_3 + SiO_2}.$$
    Volcanism and metamorphism return $\mathrm{CO_2}$ to the atmosphere, creating a long-term climate thermostat. Requires liquid water (absent on present-day Venus and Mars). Slide 14 highlights the Himalayan uplift ($\sim 50$ Myr ago) exposing fresh silicates and driving $\mathrm{CO_2}$ down from $\sim 2000$ ppm to $< 500$ ppm (Raymo & Ruddiman 1992; Clift 2017).
-   ![obs26_atm-14.png](../../../assets/images/obs26_atm-14.png)
+   ![obs26 atm-14](../../../assets/images/obs26_atm-14.png)
    *Urey reaction and Himalayan uplift silicate weathering (Cassata, Observational Astrophysics 2026, slide 14).*
 3. **Non-thermal escape (UV, stellar winds, magnetic fields)**: Earth's strong global magnetic dipole ($0.2$-$0.4$ G) creates a magnetosphere deflecting the solar wind (except near the poles, producing aurorae). Venus and Mars lack strong global dipoles; Venus retains a dense atmosphere and forms an induced magnetosphere, while lower-gravity Mars suffered substantial sputtering erosion. For close-in exoplanets around M dwarfs, the empirical **cosmic shoreline** (irradiation vs $v_{\rm esc}$) predicts strong erosion; JWST/MIRI observations of Gl 486b (Weiner Mansfield et al. 2024) rule out a thick atmosphere.
 
@@ -96,7 +96,7 @@ Balancing absorbed stellar power $L_{\rm abs} = (1-A)\pi R_p^2 F_{\rm inc}$ agai
 $$T_{\rm eff} = T_\odot \left(\frac{R_\odot}{2d}\right)^{1/2} (1-A)^{1/4} = \left[\frac{(1-A)F_{\rm inc}}{4\sigma}\right]^{1/4}.$$
 For Earth, $F_{\rm inc} = S \approx 1361\ \mathrm{W\,m^{-2}}$ (solar constant). With $A = 0.30$ and $\sigma = 5.67 \times 10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$, $(1-A)S/4 = 238.2\ \mathrm{W\,m^{-2}}$ and $T_{\rm eff} \approx 255$ K ($254.6$ K). If energy is emitted only from the dayside (tidally locked, no redistribution), $T_{\rm day} = 2^{1/4} T_{\rm eff}$.
 
-![obs26_atm-22.png](../../../assets/images/obs26_atm-22.png)
+![obs26 atm-22](../../../assets/images/obs26_atm-22.png)
 *Equilibrium temperature expressed via the solar constant $S$ (Cassata, Observational Astrophysics 2026, slide 22).*
 
 **One-layer greenhouse model**: an atmosphere transparent to solar shortwave radiation with infrared absorptivity/emissivity $\varepsilon$ obeys atmospheric balance $\varepsilon \sigma T_s^4 = 2 \varepsilon \sigma T_a^4 \implies T_a = 2^{-1/4} T_s$ and top-of-atmosphere balance $(1-A)S/4 = (1-\varepsilon)\sigma T_s^4 + \varepsilon \sigma T_a^4$, yielding
@@ -109,7 +109,7 @@ $$T_s = T_{\rm eff} \left(1 - \frac{\varepsilon}{2}\right)^{-1/4}.$$
 $$T_s = (N + 1)^{1/4} T_{\rm eff}.$$
 Venus ($T_s \approx 737$ K, $T_{\rm eff} \approx 230$ K) requires $N+1 = (737/230)^4 \approx 105$, i.e. $N \approx 104$ ideal layers. This is a visualization of large IR optical depth, not literal shells; real atmospheres saturate because of spectral windows, convection, pressure/temperature-dependent opacity, and clouds/aerosols. Homonuclear diatomics ($\mathrm{N_2, O_2}$) lack permanent electric dipoles and are IR-inactive, whereas $\mathrm{H_2O, CO_2, CH_4, O_3}$ have strong IR-active rotational-vibrational modes.
 
-Related zettels: [[Greenhouse effect one-layer and multi-layer models]], Planet equilibrium temperature from the Bond albedo, and the internal heat that lifts giant planets above it.
+Related zettels: [[Greenhouse effect one-layer and multi-layer models]], [[Planet equilibrium temperature from the Bond albedo, and the internal heat that lifts giant planets above it]].
 
 ---
 
@@ -123,10 +123,10 @@ with airmass $X \approx \sec\zeta = 1/\sin a$ (adequate away from the horizon). 
 $$m_{\rm inst} = m_{\rm inst,0} + k_\nu X, \qquad k_\nu = \frac{2.5}{\ln 10}\,\tau_{\nu,0} \approx 1.086\,\tau_{\nu,0}\ \mathrm{[mag/airmass]}.$$
 Typical optical extinction coefficients (Slide 32): $k_U \approx 0.60$, $k_B \approx 0.40$, $k_V \approx 0.20$, $k_R \approx 0.10$, $k_I \approx 0.08$ mag/airmass. Long-term La Palma monitoring (Slide 34; Notes fig. 16) shows a Rayleigh lower envelope of $\sim 0.10$-$0.15$ mag/airmass (~10-13% flux loss at zenith) plus variable aerosol spikes (e.g. El Chichon 1984, Mount Pinatubo 1991).
 
-![obs26_atm-31.png](../../../assets/images/obs26_atm-31.png)
+![obs26 atm-31](../../../assets/images/obs26_atm-31.png)
 *Worked Bouguer-line example relating slope $k$, vertical optical depth $\tau_{\nu,0}$, and flux loss (Cassata, Observational Astrophysics 2026, slide 31).*
 
-![obs26_atm-32.png](../../../assets/images/obs26_atm-32.png)
+![obs26 atm-32](../../../assets/images/obs26_atm-32.png)
 *Wavelength dependence of $k(\lambda)$ and comparison of U- and V-band Bouguer lines (Cassata, Observational Astrophysics 2026, slide 32).*
 
 Physical opacity mechanisms:
@@ -139,10 +139,10 @@ Physical opacity mechanisms:
 1. Telluric absorption ($\mathrm{H_2O, CO_2, O_2}$) is **multiplicative**; divide by a telluric standard star close in time and airmass or fit a synthetic transmission model. Saturated bands ($T \to 0$) cannot be recovered by division.
 2. Atmospheric emission (**airglow** and thermal continuum) is **additive**; remove via sky subtraction (nodding, sky fibres, dedicated sky frames).
 
-![obs26_atm-40.png](../../../assets/images/obs26_atm-40.png)
+![obs26 atm-40](../../../assets/images/obs26_atm-40.png)
 *Near-infrared spectrum of $\gamma$ Cas separating multiplicative telluric absorption from additive atmospheric emission (Cassata, Observational Astrophysics 2026, slide 40).*
 
-**Precipitable water vapour (PWV)**: depth of condensed vertical water column (mm). More relevant than local relative humidity, which can be high in cold air even with tiny PWV. Mean PWV (Notes Table 2): Chajnantor $<0.5$ mm, South Pole $<1.0$ mm (summer), Mauna Kea $2.2$ mm, Paranal $2.3$ mm, La Silla $3.9$ mm, Kitt Peak $7.1$ mm.
+**Precipitable water vapour (PWV)**: depth of condensed vertical water column (mm). More relevant than local relative humidity, which can be high in cold air even with tiny PWV. Mean PWV (Notes Table 2): Chajnantor $< 0.5$ mm, South Pole $< 1.0$ mm (summer), Mauna Kea $2.2$ mm, Paranal $2.3$ mm, La Silla $3.9$ mm, Kitt Peak $7.1$ mm.
 
 **Airglow mechanisms** (Slide 42; Notes sec. 5): daytime photoionization recombination ($\mathrm{[O\,I]}$ 557.7 nm green line), upper-atmosphere chemiluminescence (OH Meinel bands $0.7$-$2.5\ \mu\mathrm{m}$, dominant NIR sky forest), and resonant/atomic emission (Na D 589.0-589.6 nm at $\sim 90$ km, $\mathrm{[O\,I]}$ 630.0 nm red line).
 
@@ -177,7 +177,7 @@ Key requirements for premier sites:
 2. **High sky transparency**: low aerosol/dust load, long sightlines through clean free air (e.g. Paranal to Volcan Llullaillaco 188 km).
 3. **Dark sky**: natural sky backgrounds (airglow, zodiacal light, unresolved stars/galaxies, moonlight, IR thermal emission) remain even with zero artificial light. World artificial sky brightness maps (Falchi et al. 2016) show no location in the Mediterranean is $> 100$ km from artificial light sources, whereas northern Chile combines dark skies, dry air, and high terrain (housing VLT, ALMA, Gemini-S, Magellan, Rubin/LSST, GMT, ELT).
 
-![obs26_atm-59.png](../../../assets/images/obs26_atm-59.png)
+![obs26 atm-59](../../../assets/images/obs26_atm-59.png)
 *Comparison of artificial night-time light in the Mediterranean and northern Chile (Cassata, Observational Astrophysics 2026, slide 59).*
 
 A practical site-testing programme measures clear/photometric fractions, PWV/humidity/dust, seeing + vertical profile + $\tau_0$ + $\theta_0$, wind, extinction and colour dependence, sky brightness, and seismic/logistical constraints.
@@ -189,7 +189,7 @@ Related zettels: [[Astronomical site selection]].
 ## What changed vs 2025 deck
 
 Comparing the 2026 deck (60 slides) against the 2025 deck (55 slides):
-- **New slide 14**: Himalayan uplift ($\sim 50$ Myr ago) and silicate weathering via the Urey reaction reducing $\mathrm{CO_2}$ from 2000 ppm to $<500$ ppm (Raymo & Ruddiman 1992; Clift 2017).
+- **New slide 14**: Himalayan uplift ($\sim 50$ Myr ago) and silicate weathering via the Urey reaction reducing $\mathrm{CO_2}$ from 2000 ppm to $< 500$ ppm (Raymo & Ruddiman 1992; Clift 2017).
 - **New slide 22**: explicit derivation of $T_{\rm eff} = [(1-A)S/(4\sigma)]^{1/4}$ from the solar constant $S = 1361\ \mathrm{W\,m^{-2}}$.
 - **New slides 30, 31, 32**: full derivation of the Bouguer law $m_{\rm inst} = m_{\rm inst,0} + k_\nu X$ with $k_\nu = (2.5/\ln 10)\,\tau_{\nu,0} \approx 1.086\,\tau_{\nu,0}$, a worked two-airmass numerical example ($k \approx 0.16$), and a table/plot of $k(\lambda)$ across $UBVRI$ bands.
 - **New slide 40**: explicit contrast on the $\gamma$-Cas NIR spectrum between multiplicative telluric absorption removal and additive atmospheric emission subtraction.

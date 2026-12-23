@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Polarization_in_interferometry.png](../../assets/images/Polarization_in_interferometry.png)
+![Polarization in interferometry](../../assets/images/Polarization_in_interferometry.png)
+
 
 Light is an electromagnetic wave that carries polarization information, which is a direct tracer of magnetic fields in space. To capture this, radio antennas are equipped with two distinct feeds that are sensitive to orthogonal polarizations, either right and left circular or horizontal and vertical linear.
 

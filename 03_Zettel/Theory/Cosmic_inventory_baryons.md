@@ -15,7 +15,7 @@ how do we *weigh* the baryons in the universe? four independent methods, with va
 
 methods 3 and 4 are in **excellent agreement** with each other. method 1 historically gave a smaller number, leading to the **missing baryon problem**. about half the baryons were unaccounted for. recent work has located most of them in the **WHIM** (warm-hot intergalactic medium) in filaments connecting galaxies, too cold to emit X-rays brightly.
 
-![intro-14.png](../../assets/images/intro-14.png)
+![intro-14](../../assets/images/intro-14.png)
 
 ---
 
@@ -41,7 +41,7 @@ the height of the first acoustic peak is set by the **baryon loading**:
 
 so reading the relative heights of the peaks gives $\Omega_b h^2$.
 
-![intro-15.png](../../assets/images/intro-15.png)
+![intro-15](../../assets/images/intro-15.png)
 
 a low $\Omega_b h^2 \approx 0.02$ gives a moderate first peak. higher values pump up the first peak relative to the second. fitting the actual measured curve gives $\Omega_b h^2 = 0.0224$.
 
@@ -53,7 +53,7 @@ direct observations (method 1: counting baryons in stars, galaxies, hot gas) his
 
 recent observations have located most of them in **diffuse gas in filaments** connecting galaxies, too cold to emit detectable X-rays directly. read the New Scientist article: [Half the universe's missing matter has just been finally found](https://www.newscientist.com/article/2149742-half-the-universes-missing-matter-has-just-been-finally-found/).
  
-![intro-39.png](../../assets/images/intro-39.png)
+![intro-39](../../assets/images/intro-39.png)
 
 ---
 
@@ -72,16 +72,7 @@ recent observations have located most of them in **diffuse gas in filaments** co
 - [[Cosmic_inventory_dark_matter]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Baryon|500](https://commons.wikimedia.org/wiki/Special:FilePath/Standard_Model_of_Elementary_Particles.svg?width=600)
-*Lead figure of the Wikipedia article Baryon* ([Commons file page](https://commons.wikimedia.org/wiki/File:Standard_Model_of_Elementary_Particles.svg), Cush, Public domain, as used on the Wikipedia article [Baryon](https://en.wikipedia.org/wiki/Baryon))
-
-- **Baryon**. "In particle physics, a baryon is a type of composite subatomic particle that contains an odd number of valence quarks, conventionally three. Protons and neutrons are examples of baryons; because baryons are composed of quarks, they belong to the hadron family of particles. Baryons are also classified as fermions because they have half-integer spin." ([Wikipedia](https://en.wikipedia.org/wiki/Baryon))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_baryon_to_photon_ratio]]
@@ -97,4 +88,5 @@ recent observations have located most of them in **diffuse gas in filaments** co
 - [[Missing baryons]]
 - [[Reionization]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

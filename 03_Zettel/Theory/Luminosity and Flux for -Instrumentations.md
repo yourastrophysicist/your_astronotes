@@ -154,7 +154,7 @@ $$n_\nu = \frac{I_\nu}{h\nu} \qquad \left[\text{ph s}^{-1} \text{cm}^{-2} \text{
 for the **photon number density per energy**:
 $$n(E) = \frac{I_E}{E}$$
 
-![Screenshot 2026-04-04 at 19.34.51.png](../../assets/images/Screenshot%202026-04-04%20at%2019.34.51.png)
+![Screenshot 2026-04-04 at 19.34.51](../../assets/images/Screenshot%202026-04-04%20at%2019.34.51.png)
 
 ---
 
@@ -315,16 +315,7 @@ every step introduces uncertainty
 		with as few assumptions as possible
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Luminosity|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_in_white_light.jpg?width=600)
-*Lead figure of the Wikipedia article Luminosity* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg), Matúš Motlo, CC BY-SA 4.0, as used on the Wikipedia article [Luminosity](https://en.wikipedia.org/wiki/Luminosity))
-
-- **Luminosity**. "Luminosity is an absolute measure of radiated electromagnetic energy per unit time, and is synonymous with the radiant power emitted by a light-emitting object. In astronomy, luminosity is the total amount of electromagnetic energy emitted per unit of time by a star, galaxy, or other luminous astronomical object. In SI units, luminosity is measured in joules per second, or watts." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Effective Area]]
@@ -332,4 +323,5 @@ every step introduces uncertainty
 - [[Processes of photon-matter interaction]]
 - [[Specific intensity flux luminosity]]
 - [[Lab_High-Energy_MOC]]
+
 

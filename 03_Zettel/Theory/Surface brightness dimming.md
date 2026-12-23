@@ -25,7 +25,7 @@ $\sigma = S/\Omega$ with:
 $$\sigma_{\rm obs} = \frac{L}{4\pi d_L^2}\cdot\frac{d_A^2}{A} = \frac{L}{4\pi A}\cdot\frac{1}{(1+z)^4} = \frac{\sigma_{\rm int}}{(1+z)^4}$$
 using $d_L = (1+z)^2 d_A$ (0.28). the distance itself cancels: only $z$ remains.
 
-![obs_dist-75.png](../../assets/images/obs_dist-75.png)
+![obs dist-75](../../assets/images/obs_dist-75.png)
 *In a static universe flux and solid angle both fall as $1/d^2$, so surface brightness is constant; in an expanding one $F \propto L/D_L^2$ and $\Omega \propto A/D_A^2$ give $SB_{\rm obs} = SB_{\rm int}/(1+z)^4$ (distance lecture slides, slide 75).*
 
 ## the four factors of $(1+z)$
@@ -113,16 +113,7 @@ at sub-mm wavelengths the negative K-correction compensates the distance dimming
 - rewrote the garbled "four factors" list (only three items, wrong attribution); added the per-Hz $(1+z)^{-3}$ caveat to the notes' units, Tolman test definition, slides 75-76, sources; removed the unsourced KiDS/HSC claim and the claim that "only point sources can be detected".
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Tolman surface brightness test|500](https://commons.wikimedia.org/wiki/Special:FilePath/Tolman_surface_brightness_test.png?width=600)
-*Lead figure of the Wikipedia article Tolman surface brightness test* ([Commons file page](https://commons.wikimedia.org/wiki/File:Tolman_surface_brightness_test.png), Stigmatella aurantiaca, CC BY-SA 4.0, as used on the Wikipedia article [Tolman surface brightness test](https://en.wikipedia.org/wiki/Tolman_surface_brightness_test))
-
-- **Tolman surface brightness test**. "The Tolman surface brightness test is one out of six cosmological tests that were conceived in the 1930s to check the viability of and compare new cosmological models. Tolman's test compares the surface brightness of galaxies as a function of their redshift (measured as z). Such a comparison was first proposed in 1930 by Richard C. Tolman as a test of whether the universe is expanding or static." ([Wikipedia](https://en.wikipedia.org/wiki/Tolman_surface_brightness_test))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Angular diameter distance]]

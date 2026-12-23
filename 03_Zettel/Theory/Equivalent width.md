@@ -68,13 +68,17 @@ Ciroi (notes p. 42, notes p. 43):
 - The EW has nothing to do with the real width of the line, which is measured by the FWHM.
 <!-- /ciroi-sync -->
 
+## oral exam notes (2026-12-17)
+
+in the 2026-12-17 - Astronomical Spectroscopy Oral Exam, Prof. Ciroi asked why astronomers compute $W_\lambda$ instead of simply integrating the total flux inside an absorption line. sketching two lines with the **same integrated area** (one narrow and deep, one broad and shallow), he emphasised that raw flux depends on the continuum scale and flux calibration, whereas normalising to the local continuum $F_c$ gives an intrinsic measure (in Å) of how deep and strong the absorption is relative to the continuum.
+
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig4-02_this_sketch_shows_how_the_ew.png](../../assets/images/spec_notes_fig4-02_this_sketch_shows_how_the_ew.png)
+![spec notes fig4-02 this sketch shows how the ew](../../assets/images/spec_notes_fig4-02_this_sketch_shows_how_the_ew.png)
 *Figure 4.2 of Ciroi's notes: This sketch shows how the EW is calculated. The area inside the absorption line is equal to the area of the rectangle. The height of the rectangle is the continuum at the base of the spectral line, and the width is the EW.* (notes p. 43)
 
-![wiki_Definition_of_equivalent_width.png](../../assets/images/wiki_Definition_of_equivalent_width.png)
+![wiki Definition of equivalent width](../../assets/images/wiki_Definition_of_equivalent_width.png)
 *lead figure of the Wikipedia article [Equivalent width](https://en.wikipedia.org/wiki/Equivalent_width). [Definition of equivalent width.svg](https://commons.wikimedia.org/wiki/File:Definition_of_equivalent_width.svg), Д.Ильин: vectorization, CC0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -92,24 +96,15 @@ Ciroi (notes p. 42, notes p. 43):
 
 ### Astronomical Spectroscopy Diagnostic Panels
 
-![spec_theory_p85.png](../../assets/images/spec_theory_p85.png)
+![spec theory p85](../../assets/images/spec_theory_p85.png)
 *The Curve of Growth: linear regime ($W_\lambda \propto N f$), flat saturated Doppler core regime ($W_\lambda \propto \sqrt{\ln(N f)}$), and square-root damping wings regime ($W_\lambda \propto \sqrt{N f \gamma}$).*
+
+
 
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 42, 43
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Equivalent width|500](https://commons.wikimedia.org/wiki/Special:FilePath/Definition_of_equivalent_width.svg?width=600)
-*Definition of equivalent width* ([Commons file page](https://commons.wikimedia.org/wiki/File:Definition_of_equivalent_width.svg), Д.Ильин: vectorization, CC0, as used on the Wikipedia article [Equivalent width](https://en.wikipedia.org/wiki/Equivalent_width))
-
-- **Equivalent width**. "The equivalent width of a spectral absorption line is the width of the rectangle which has the same area as that between the intensity profile of the absorption line as a function of wavelength, and the continuum level, with the height of the rectangle being the magnitude of the continuum emission. It is a measure of the strength of spectral features that is primarily used in astronomy." ([Wikipedia](https://en.wikipedia.org/wiki/Equivalent_width))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Absorption coefficient and oscillator strength]]
@@ -128,4 +123,6 @@ Ciroi (notes p. 42, notes p. 43):
 - [[Thermal Doppler broadening]]
 - [[Voigt profile]]
 - [[Astronomical_Spectroscopy_MOC]]
+- 2026-12-17 - Astronomical Spectroscopy Oral Exam
+
 

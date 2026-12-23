@@ -4,7 +4,7 @@ title: "Main sequence, giants, supergiants, white dwarfs"
 ---
 the **Hertzsprung-Russell (HR) diagram**, discovered independently by Ejnar Hertzsprung (1911) and Henry Norris Russell (1913), is the central organizing framework of stellar astrophysics. it plots the intrinsic luminosity of stars against their surface temperature.
 
-![stellar-08.png](../../assets/images/stellar-08.png)
+![stellar-08](../../assets/images/stellar-08.png)
 
 ---
 
@@ -14,7 +14,7 @@ an HR diagram can be presented in two equivalent representations:
 1. **theoretical plane**: Logarithm of Luminosity $\log(L/L_\odot)$ (or absolute bolometric magnitude $M_{\text{bol}}$) on the vertical axis versus Effective Temperature $T_{\text{eff}}$ on the horizontal axis. **crucial convention**: temperature increases to the **left** (from $3000$ K on the right to $40,000$ K on the left).
 2. **observational plane (Color-Magnitude Diagram, CMD)**: Absolute magnitude $M_V$ (or apparent magnitude $V$ in a cluster) on the vertical axis versus Color Index (e.g. $B-V$ or $G_{BP} - G_{RP}$) on the horizontal axis. bluer (hotter) stars lie to the left, redder (cooler) stars to the right.
 
-![stellar-09.png](../../assets/images/stellar-09.png)
+![stellar-09](../../assets/images/stellar-09.png)
 
 ---
 
@@ -22,7 +22,7 @@ an HR diagram can be presented in two equivalent representations:
 
 stars do not populate the HR diagram randomly: over $99\%$ of stars fall into four distinct regions:
 
-![stellar-10.png](../../assets/images/stellar-10.png)
+![stellar-10](../../assets/images/stellar-10.png)
 
 1. **the Main Sequence (Sequenza Principale)**:
    - a continuous diagonal band running from the top-left (hot, luminous O/B stars) to the bottom-right (cool, faint M dwarfs).
@@ -41,7 +41,7 @@ stars do not populate the HR diagram randomly: over $99\%$ of stars fall into fo
    - hot surface but extremely faint, implying tiny Earth-sized radii ($R \sim 0.01 R_\odot$).
    - **physical state**: electron-degenerate compact stellar corpses with no ongoing nuclear fusion, cooling passively over cosmic time.
 
-![stellar-11.png](../../assets/images/stellar-11.png)
+![stellar-11](../../assets/images/stellar-11.png)
 
 ---
 
@@ -57,9 +57,9 @@ because the horizontal axis of the HR diagram runs backwards (temperature decrea
 - $R = 1 R_\odot$: cuts through the Sun on the main sequence.
 - $R = 0.01 R_\odot$: passes through the white dwarf sequence.
 
-![stellar-12.png](../../assets/images/stellar-12.png)
+![stellar-12](../../assets/images/stellar-12.png)
 
-![stellar-13.png](../../assets/images/stellar-13.png)
+![stellar-13](../../assets/images/stellar-13.png)
 
 ---
 
@@ -70,20 +70,20 @@ along the main sequence, stellar mass $M$ increases monotonically from bottom-ri
 - solar position: $M = 1.0 M_\odot$, $T_{\text{eff}} \approx 5800$ K, $L = 1 L_\odot$.
 - top-left: $M \sim 60-100 M_\odot$, $T_{\text{eff}} \sim 40,000-50,000$ K, $L \sim 10^6 L_\odot$.
 
-![stellar-14.png](../../assets/images/stellar-14.png)
+![stellar-14](../../assets/images/stellar-14.png)
 
 the duration of the main sequence phase is governed by nuclear fuel consumption:
 $$t_{\text{MS}} \approx 10^{10} \left(\frac{M}{M_\odot}\right) \left(\frac{L}{L_\odot}\right)^{-1} \approx 10^{10} \left(\frac{M}{M_\odot}\right)^{-2.5} \text{ yr}$$
 
-![stellar-15.png](../../assets/images/stellar-15.png)
+![stellar-15](../../assets/images/stellar-15.png)
 
-![stellar-16.png](../../assets/images/stellar-16.png)
+![stellar-16](../../assets/images/stellar-16.png)
 
-![stellar-17.png](../../assets/images/stellar-17.png)
+![stellar-17](../../assets/images/stellar-17.png)
 
-![stellar-18.png](../../assets/images/stellar-18.png)
+![stellar-18](../../assets/images/stellar-18.png)
 
-![stellar-19.png](../../assets/images/stellar-19.png)
+![stellar-19](../../assets/images/stellar-19.png)
 
 ---
 
@@ -99,41 +99,32 @@ $$t_{\text{MS}} \approx 10^{10} \left(\frac{M}{M_\odot}\right) \left(\frac{L}{L_
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-017.png](../../assets/images/obs_stars-017.png)
+![obs stars-017](../../assets/images/obs_stars-017.png)
 *Extinction correction in observational CMDs: reddening vector shifting points down-right.*
 
-![obs_stars-018.png](../../assets/images/obs_stars-018.png)
+![obs stars-018](../../assets/images/obs_stars-018.png)
 *De-reddened CMD morphology.*
 
-![obs_stars-019.png](../../assets/images/obs_stars-019.png)
+![obs stars-019](../../assets/images/obs_stars-019.png)
 *Main sequence core hydrogen fusion via pp-chain and CNO cycle.*
 
-![obs_stars-020.png](../../assets/images/obs_stars-020.png)
+![obs stars-020](../../assets/images/obs_stars-020.png)
 *Schonberg-Chandrasekhar limit: maximum isothermal core mass fraction ~10%.*
 
-![obs_stars-021.png](../../assets/images/obs_stars-021.png)
+![obs stars-021](../../assets/images/obs_stars-021.png)
 *Subgiant branch: contraction of inert helium core and expansion of hydrogen-burning envelope.*
 
-![obs_stars-022.png](../../assets/images/obs_stars-022.png)
+![obs stars-022](../../assets/images/obs_stars-022.png)
 *Red Giant Branch (RGB): Hayashi convective boundary and dredge-up episodes.*
 
-![obs_stars-023.png](../../assets/images/obs_stars-023.png)
+![obs stars-023](../../assets/images/obs_stars-023.png)
 *Core helium flash in low-mass stars (M < 2 M_Sun) due to electron degeneracy.*
 
-![obs_stars-024.png](../../assets/images/obs_stars-024.png)
+![obs stars-024](../../assets/images/obs_stars-024.png)
 *Horizontal Branch (HB) and Red Clump: quiescent core helium burning.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Main sequence|500](https://commons.wikimedia.org/wiki/Special:FilePath/HRDiagram.png?width=600)
-*Lead figure of the Wikipedia article Main sequence* ([Commons file page](https://commons.wikimedia.org/wiki/File:HRDiagram.png), Richard Powell, CC BY-SA 2.5, as used on the Wikipedia article [Main sequence](https://en.wikipedia.org/wiki/Main_sequence))
-
-- **Main sequence**. "In astronomy, the main sequence is a classification of stars which appear on plots of stellar color versus brightness as a continuous and distinctive band. Stars spend the majority of their lives on the main sequence, during which core hydrogen burning is dominant. These main-sequence stars, or sometimes interchangeably dwarf stars, are the most numerous true stars in the universe and include the Sun." ([Wikipedia](https://en.wikipedia.org/wiki/Main_sequence))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[HR diagram]]
@@ -143,4 +134,5 @@ $$t_{\text{MS}} \approx 10^{10} \left(\frac{M}{M_\odot}\right) \left(\frac{L}{L_
 - [[Stellar spectra and spectral classification]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

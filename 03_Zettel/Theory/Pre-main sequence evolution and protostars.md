@@ -4,7 +4,7 @@ title: "Pre-main sequence evolution and protostars"
 ---
 after a dense protostellar core fragments out of a molecular cloud, it undergoes pre-main sequence (PMS) contraction until central temperatures and pressures reach conditions sufficient for stable hydrogen fusion.
 
-![stellar-64.png](../../assets/images/stellar-64.png)
+![stellar-64](../../assets/images/stellar-64.png)
 
 ---
 
@@ -24,7 +24,7 @@ the protostar contracts along a nearly vertical path downward in the HR diagram 
 - luminosity $L = 4\pi R^2 \sigma T_{\text{eff}}^4$ plunges by orders of magnitude.
 - energy transport is **100% convective**.
 
-![stellar-65.png](../../assets/images/stellar-65.png)
+![stellar-65](../../assets/images/stellar-65.png)
 
 ### 3. the Henyey track:
 for stars with $M \gtrsim 0.5 M_\odot$, central temperature eventually rises sufficiently that core opacity drops (Kramer's opacity $\kappa \propto \rho T^{-7/2}$). convection ceases in the interior, and a **radiative core** develops.
@@ -36,16 +36,21 @@ the star turns horizontally to the left on the HR diagram along the **Henyey tra
 
 *(very low mass stars, $M < 0.5 M_\odot$, remain fully convective and follow the Hayashi track all the way down to the main sequence without a Henyey phase).*
 
-![stellar-66.png](../../assets/images/stellar-66.png)
+![stellar-66](../../assets/images/stellar-66.png)
 
 ### 4. arrival at the Zero-Age Main Sequence (ZAMS):
 when the central core reaches $T_c \approx 10^7$ K and $\rho_c \sim 100$ g/cm$^3$, thermonuclear fusion of hydrogen via the pp-chain (or CNO cycle) ignites. nuclear energy generation perfectly matches the surface luminosity loss ($L_{\text{nuc}} = L$). 
 
 gravitational contraction ceases, the star achieves complete thermal and hydrostatic equilibrium, and settles onto the **Zero-Age Main Sequence (ZAMS)**.
 
-![stellar-67.png](../../assets/images/stellar-67.png)
+![stellar-67](../../assets/images/stellar-67.png)
 
 ---
+
+## Observational Astrophysics 2026/27 Figures
+
+![obs26 stars-79](../../assets/images/obs26_stars-79.png)
+*Hayashi and Henyey pre-main-sequence tracks and the Hayashi forbidden zone (Sippel 2014; Observational Astrophysics 2026, Topic 6 slide 79).*
 
 ## see also
 
@@ -56,19 +61,11 @@ gravitational contraction ceases, the star achieves complete thermal and hydrost
 - [[Stellar evolution timescales]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Pre-main-sequence star|500](https://commons.wikimedia.org/wiki/Special:FilePath/LH_95.jpg?width=600)
-*LH 95 stellar nursery in the Large Magellanic Cloud* ([Commons file page](https://commons.wikimedia.org/wiki/File:LH_95.jpg), NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration, Public domain, as used on the Wikipedia article [Pre-main-sequence star](https://en.wikipedia.org/wiki/Pre-main-sequence_star))
-
-- **Pre-main-sequence star**. "A pre-main-sequence star (also known as a PMS star and PMS object) is a star in the stage when it has not yet reached the main sequence. Earlier in its life, the object is a protostar that grows by acquiring mass from its surrounding envelope of interstellar dust and gas. After the protostar blows away this envelope, it is optically visible, and appears on the stellar birthline in the Hertzsprung-Russell diagram." ([Wikipedia](https://en.wikipedia.org/wiki/Pre-main-sequence_star))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Jeans theory and protostellar formation]]
 - [[Stellar evolution timescales]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

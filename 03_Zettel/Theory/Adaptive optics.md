@@ -18,7 +18,8 @@ the loop runs at $\sim 1$ kHz. the residual wavefront error after correction is 
 
 ## the Strehl ratio
 
-![Adaptive_optics.gif](../../assets/images/Adaptive_optics.gif)
+![Adaptive optics](../../assets/images/Adaptive_optics.gif)
+
 
 quantifies AO performance. ratio of the peak intensity in the corrected PSF to that of an ideal diffraction-limited PSF:
 

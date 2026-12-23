@@ -93,7 +93,7 @@ the radiometer equation says sensitivity improves as $1/\sqrt{\Delta\nu t}$. for
 
 ## scientific figure
 
-![radiometer_noise_scaling.png](../../assets/images/radiometer_noise_scaling.png)
+![radiometer noise scaling](../../assets/images/radiometer_noise_scaling.png)
 
 reading cue: the painful but important memory: sensitivity improves only as the square root of bandwidth and time. to improve RMS by 10, I need 100 times more independent samples.
 

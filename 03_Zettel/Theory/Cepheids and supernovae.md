@@ -4,7 +4,7 @@ title: "Cepheids and supernovae"
 ---
 **Cepheid variable stars** (named after the prototype $\delta$ Cephei) are the primary standard candles of the extragalactic distance ladder. luminous pulsating yellow supergiants ($4 - 20 M_\odot$, $L \sim 10^3 - 10^5 L_\odot$), their radial pulsations obey a tight, direct correlation between pulsation period and intrinsic luminosity.
 
-![distancescale-08.png](../../assets/images/distancescale-08.png)
+![distancescale-08](../../assets/images/distancescale-08.png)
 
 ---
 
@@ -19,9 +19,9 @@ $$\boxed{\, M_V = -2.76 \log_{10}(P / 10\text{ days}) - 4.16 \,}$$
 
 measuring the pulsation period $P$ (simply by timing the light curve variations) yields the star's **absolute magnitude $M_V$**! comparing $M_V$ with observed apparent magnitude $m_V$ immediately returns the distance modulus $\mu = m_V - M_V$.
 
-![distancescale-09.png](../../assets/images/distancescale-09.png)
+![distancescale-09](../../assets/images/distancescale-09.png)
 
-![distancescale-10.png](../../assets/images/distancescale-10.png)
+![distancescale-10](../../assets/images/distancescale-10.png)
 
 ---
 
@@ -38,7 +38,7 @@ the natural period of this radial acoustic oscillation scales with the dynamical
 $$P \propto \frac{1}{\sqrt{G \bar{\rho}}} \propto \frac{R^{3/2}}{M^{1/2}}$$
 because more luminous supergiants have vastly larger radii $R$, their average density $\bar\rho$ is much lower, naturally explaining why **more luminous stars pulsate with longer periods**.
 
-![distancescale-11.png](../../assets/images/distancescale-11.png)
+![distancescale-11](../../assets/images/distancescale-11.png)
 
 ---
 
@@ -50,7 +50,7 @@ in October 1923, **Edwin Hubble** used the newly commissioned 100-inch Hooker te
 
 measuring its period ($P = 31.4$ days) and applying Leavitt's Period-Luminosity relation, Hubble calculated that Andromeda lay at a distance of **$d \sim 900,000$ light-years** (modern value: $2.5$ million light-years / $780$ kpc), far beyond the boundaries of the Milky Way! this single discovery proved that the universe was populated by billions of independent galaxies.
 
-![distancescale-12.png](../../assets/images/distancescale-12.png)
+![distancescale-12](../../assets/images/distancescale-12.png)
 
 ---
 
@@ -61,9 +61,9 @@ because Cepheids are luminous supergiants ($L > 10^4 L_\odot$), the **Hubble Spa
 the HST Key Project (Freedman et al. 2001) observed Cepheids in dozens of spiral galaxies, using them to calibrate secondary distance indicators (Type Ia supernovae, Tully-Fisher relation) and measuring the Hubble constant with an unprecedented $10\%$ precision:
 $$H_0 = 72 \pm 8 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
 
-![distancescale-13.png](../../assets/images/distancescale-13.png)
+![distancescale-13](../../assets/images/distancescale-13.png)
 
-![distancescale-14.png](../../assets/images/distancescale-14.png)
+![distancescale-14](../../assets/images/distancescale-14.png)
 
 ---
 
@@ -81,17 +81,7 @@ $$H_0 = 72 \pm 8 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
 - [[Distance ladder derivations]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Cosmic distance ladder|500](https://commons.wikimedia.org/wiki/Special:FilePath/Extragalactic_Distance_Ladder_en.svg?width=600)
-*Lead figure of the Wikipedia article Cosmic distance ladder* ([Commons file page](https://commons.wikimedia.org/wiki/File:Extragalactic_Distance_Ladder_en.svg), WilliamKF, TilmannR, CC BY-SA 3.0, as used on the Wikipedia article [Cosmic distance ladder](https://en.wikipedia.org/wiki/Cosmic_distance_ladder))
-
-- **Cosmic distance ladder**. "The cosmic distance ladder (also known as the extragalactic distance scale) is the succession of methods by which astronomers determine the distances to celestial objects. A direct distance measurement of an astronomical object is possible only for those objects that are "close enough" (within about a thousand parsecs or 3×1016 km) to Earth." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_distance_ladder))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Annual stellar parallax]]
@@ -105,4 +95,5 @@ $$H_0 = 72 \pm 8 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
 - [[Type Ia supernovae as standard candles]]
 - [[Variable stars as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

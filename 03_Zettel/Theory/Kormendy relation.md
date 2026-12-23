@@ -105,7 +105,7 @@ The Kormendy relation serves as an observational test for galaxy assembly histor
 
 A critical discovery in galaxy photometry (Kormendy 1985, Kormendy et al. 2009) is that dwarf spheroidal galaxies (dSph) and dwarf ellipticals (dE) do **not** follow the Kormendy relation of giant ellipticals.
 
-![paper_misgeld2011_fig1.png](../../assets/images/paper_misgeld2011_fig1.png)
+![paper misgeld2011 fig1](../../assets/images/paper_misgeld2011_fig1.png)
 
 *Effective radius against absolute V magnitude for all hot stellar systems: giant ellipticals and bulges, dwarf ellipticals and spheroidals, compact ellipticals (M32), ultra-compact dwarfs, nuclear clusters and globular clusters. Giants and dwarfs follow different sequences: the dichotomy. Misgeld & Hilker (2011), Fig. 1, [arXiv:1103.1628](https://arxiv.org/abs/1103.1628).*
 
@@ -153,47 +153,41 @@ This structural divergence proves that giant ellipticals and dwarf spheroidals a
 
 ## 8. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![gal_srs-08.png](../../assets/images/gal_srs-08.png)
+![gal srs-08](../../assets/images/gal_srs-08.png)
 *John Kormendy (1977) - projection of the Fundamental Plane on the (log R_e, <mu>_e) photometric plane.*
 
-![gal_srs-09.png](../../assets/images/gal_srs-09.png)
+![gal srs-09](../../assets/images/gal_srs-09.png)
 *Relation - <mu>_e = 3.02 * log R_e + 19.72 (brighter ellipticals have larger R_e and fainter surface brightness).*
 
 ---
 
 ## 9. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_srs-31.png](../../assets/images/gal_srs-31.png)
+![gal srs-31](../../assets/images/gal_srs-31.png)
 
-![gal_srs-32.png](../../assets/images/gal_srs-32.png)
+![gal srs-32](../../assets/images/gal_srs-32.png)
 
-![gal_srs-33.png](../../assets/images/gal_srs-33.png)
+![gal srs-33](../../assets/images/gal_srs-33.png)
 
-![gal_srs-34.png](../../assets/images/gal_srs-34.png)
+![gal srs-34](../../assets/images/gal_srs-34.png)
 
-![gal_srs-35.png](../../assets/images/gal_srs-35.png)
+![gal srs-35](../../assets/images/gal_srs-35.png)
 
-![gal_srs-36.png](../../assets/images/gal_srs-36.png)
+![gal srs-36](../../assets/images/gal_srs-36.png)
 
-![gal_srs-37.png](../../assets/images/gal_srs-37.png)
+![gal srs-37](../../assets/images/gal_srs-37.png)
 
-![gal_srs-38.png](../../assets/images/gal_srs-38.png)
+![gal srs-38](../../assets/images/gal_srs-38.png)
 
-![gal_srs-39.png](../../assets/images/gal_srs-39.png)
+![gal srs-39](../../assets/images/gal_srs-39.png)
 
-![gal_srs-40.png](../../assets/images/gal_srs-40.png)
+![gal srs-40](../../assets/images/gal_srs-40.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Fundamental plane (elliptical galaxies)**. "The fundamental plane is a set of bivariate correlations connecting some of the properties of normal elliptical galaxies. Some correlations have been empirically shown. The fundamental plane is usually expressed as a relationship between the effective radius, average surface brightness and central velocity dispersion of normal elliptical galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Fundamental_plane_%28elliptical_galaxies%29))
-- **Structure and Kinematics of Early-Type Galaxies from Integral-Field Spectroscopy**. "Observations of galaxy isophotes, longs-slit kinematics and high-resolution photometry suggested a possible dichotomy between two distinct classes of E galaxies. But these methods are expensive for large galaxy samples. Instead, integral-field spectroscopic can efficiently recognize the shape, dynamics and stellar population of complete samples of early-type galaxies (ETGs)." ([arXiv:1602.04267](https://arxiv.org/abs/1602.04267))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Faber-Jackson relation]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

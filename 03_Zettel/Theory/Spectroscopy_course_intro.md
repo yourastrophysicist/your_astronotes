@@ -39,10 +39,10 @@ oral exam questions almost always sit in one of these:
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide20_stellar_spectra_n_m_e.png](../../assets/images/spec_slide20_stellar_spectra_n_m_e.png)
+![spec slide20 stellar spectra n m e](../../assets/images/spec_slide20_stellar_spectra_n_m_e.png)
 *Stellar spectra, absorption from level n to m, Na I lines, Ciroi's slides* (slide 20)
 
-![spec_slide21_25000_50000_k_9000_10000.png](../../assets/images/spec_slide21_25000_50000_k_9000_10000.png)
+![spec slide21 25000 50000 k 9000 10000](../../assets/images/spec_slide21_25000_50000_k_9000_10000.png)
 *Spectra from 25000 to 3000 K, Ciroi's slides* (slide 21)
 <!-- /spec-figures -->
 
@@ -53,6 +53,8 @@ oral exam questions almost always sit in one of these:
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - Exams summer 2026 master plan
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf (37 slides) and notes_28Jul2021.pdf (119 pp.)
@@ -60,4 +62,5 @@ oral exam questions almost always sit in one of these:
 ## Linked References
 
 - [[Astronomical_Spectroscopy_MOC]]
+
 

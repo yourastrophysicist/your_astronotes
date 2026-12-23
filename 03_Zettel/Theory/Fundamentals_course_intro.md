@@ -5,15 +5,15 @@ title: "Fundamentals_course_intro"
 **Fundamentals of Astrophysics and Cosmology** - first-semester course, A.Y. 2025/2026, University of Padova.
 
 teachers:
-- **Prof. Nicola Bartolo** (cosmology block) - nicola.bartolo@unipd.it
-- **Prof. Giulia Rodighiero** (astrophysics / observations block) - giulia.rodighiero@unipd.it
-- tutor: **Dr. Ripalta Amoruso**, ripalta.amoruso@phd.unipd.it
+- **Prof. Nicola Bartolo** (cosmology block) - 
+- **Prof. Giulia Rodighiero** (astrophysics / observations block) - 
+- tutor: **Dr. Ripalta Amoruso**
 
-![sphereastro-01.png](../../assets/images/sphereastro-01.png)
+![sphereastro-01](../../assets/images/sphereastro-01.png)
 
-![sphereastro2-01.png](../../assets/images/sphereastro2-01.png)
+![sphereastro2-01](../../assets/images/sphereastro2-01.png)
 
-![intro-01.png](../../assets/images/intro-01.png)
+![intro-01](../../assets/images/intro-01.png)
 
 ---
 
@@ -66,7 +66,7 @@ the course is a foundation, in two halves: a *classical* astronomy and stellar e
 ### Fundamental concepts of cosmology
 - main components of the universe, observational evidence for dark matter and dark energy
 
-![intro-05.png](../../assets/images/intro-05.png)
+![intro-05](../../assets/images/intro-05.png)
 - expanding universe, cosmological principle
 - Robertson-Walker metric, geometrical properties
 - Hubble constant and deceleration parameter
@@ -103,11 +103,11 @@ the course is a foundation, in two halves: a *classical* astronomy and stellar e
 - spherical collapse of a protostructure
 - mass function of cosmic structures: Press-Schechter theory
 
-![sphereastro-02.png](../../assets/images/sphereastro-02.png)
+![sphereastro-02](../../assets/images/sphereastro-02.png)
 
-![sphereastro-03.png](../../assets/images/sphereastro-03.png)
+![sphereastro-03](../../assets/images/sphereastro-03.png)
 
-![sphereastro-04.png](../../assets/images/sphereastro-04.png)
+![sphereastro-04](../../assets/images/sphereastro-04.png)
 
 ---
 
@@ -122,7 +122,7 @@ the course is a foundation, in two halves: a *classical* astronomy and stellar e
 
 slides and lecture notes are posted on the e-learning platform [stem.elearning.unipd.it](https://stem.elearning.unipd.it/).
 
-![sphereastro-05.png](../../assets/images/sphereastro-05.png)
+![sphereastro-05](../../assets/images/sphereastro-05.png)
 
 ---
 
@@ -142,8 +142,11 @@ every later course (Observational Cosmology, High Energy Instrumentation, GR) is
 - [[BBN_overview]]
 - [[Baumann_reference]]
 
+
+
 ## Linked References
 
 - [[Obs_astro_course_intro]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

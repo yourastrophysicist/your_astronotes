@@ -47,104 +47,95 @@ the TO is also the foundation of the cluster age from main sequence turn-off der
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p02_01.png](../../assets/images/LAntonino_p02_01.png)
+![LAntonino p02 01](../../assets/images/LAntonino_p02_01.png)
 *Figure P02-01: LAntonino_p02_01.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_02.png](../../assets/images/LAntonino_p02_02.png)
+![LAntonino p02 02](../../assets/images/LAntonino_p02_02.png)
 *Figure P02-02: LAntonino_p02_02.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_03.png](../../assets/images/LAntonino_p02_03.png)
+![LAntonino p02 03](../../assets/images/LAntonino_p02_03.png)
 *Figure P02-03: LAntonino_p02_03.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_04.png](../../assets/images/LAntonino_p02_04.png)
+![LAntonino p02 04](../../assets/images/LAntonino_p02_04.png)
 *Figure P02-04: LAntonino_p02_04.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_05.png](../../assets/images/LAntonino_p02_05.png)
+![LAntonino p02 05](../../assets/images/LAntonino_p02_05.png)
 *Figure P02-05: LAntonino_p02_05.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_06.png](../../assets/images/LAntonino_p02_06.png)
+![LAntonino p02 06](../../assets/images/LAntonino_p02_06.png)
 *Figure P02-06: LAntonino_p02_06.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_07.png](../../assets/images/LAntonino_p02_07.png)
+![LAntonino p02 07](../../assets/images/LAntonino_p02_07.png)
 *Figure P02-07: LAntonino_p02_07.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_08.png](../../assets/images/LAntonino_p02_08.png)
+![LAntonino p02 08](../../assets/images/LAntonino_p02_08.png)
 *Figure P02-08: LAntonino_p02_08.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_09.png](../../assets/images/LAntonino_p02_09.png)
+![LAntonino p02 09](../../assets/images/LAntonino_p02_09.png)
 *Figure P02-09: LAntonino_p02_09.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_10.png](../../assets/images/LAntonino_p02_10.png)
+![LAntonino p02 10](../../assets/images/LAntonino_p02_10.png)
 *Figure P02-10: LAntonino_p02_10.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_11.png](../../assets/images/LAntonino_p02_11.png)
+![LAntonino p02 11](../../assets/images/LAntonino_p02_11.png)
 *Figure P02-11: LAntonino_p02_11.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_12.png](../../assets/images/LAntonino_p02_12.png)
+![LAntonino p02 12](../../assets/images/LAntonino_p02_12.png)
 *Figure P02-12: LAntonino_p02_12.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_13.png](../../assets/images/LAntonino_p02_13.png)
+![LAntonino p02 13](../../assets/images/LAntonino_p02_13.png)
 *Figure P02-13: LAntonino_p02_13.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_14.png](../../assets/images/LAntonino_p02_14.png)
+![LAntonino p02 14](../../assets/images/LAntonino_p02_14.png)
 *Figure P02-14: LAntonino_p02_14.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_15.png](../../assets/images/LAntonino_p02_15.png)
+![LAntonino p02 15](../../assets/images/LAntonino_p02_15.png)
 *Figure P02-15: LAntonino_p02_15.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_16.png](../../assets/images/LAntonino_p02_16.png)
+![LAntonino p02 16](../../assets/images/LAntonino_p02_16.png)
 *Figure P02-16: LAntonino_p02_16.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_17.png](../../assets/images/LAntonino_p02_17.png)
+![LAntonino p02 17](../../assets/images/LAntonino_p02_17.png)
 *Figure P02-17: LAntonino_p02_17.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_18.png](../../assets/images/LAntonino_p02_18.png)
+![LAntonino p02 18](../../assets/images/LAntonino_p02_18.png)
 *Figure P02-18: LAntonino_p02_18.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_19.png](../../assets/images/LAntonino_p02_19.png)
+![LAntonino p02 19](../../assets/images/LAntonino_p02_19.png)
 *Figure P02-19: LAntonino_p02_19.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_20.png](../../assets/images/LAntonino_p02_20.png)
+![LAntonino p02 20](../../assets/images/LAntonino_p02_20.png)
 *Figure P02-20: LAntonino_p02_20.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_21.png](../../assets/images/LAntonino_p02_21.png)
+![LAntonino p02 21](../../assets/images/LAntonino_p02_21.png)
 *Figure P02-21: LAntonino_p02_21.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_22.png](../../assets/images/LAntonino_p02_22.png)
+![LAntonino p02 22](../../assets/images/LAntonino_p02_22.png)
 *Figure P02-22: LAntonino_p02_22.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_23.png](../../assets/images/LAntonino_p02_23.png)
+![LAntonino p02 23](../../assets/images/LAntonino_p02_23.png)
 *Figure P02-23: LAntonino_p02_23.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_24.png](../../assets/images/LAntonino_p02_24.png)
+![LAntonino p02 24](../../assets/images/LAntonino_p02_24.png)
 *Figure P02-24: LAntonino_p02_24.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![LAntonino_p02_25.png](../../assets/images/LAntonino_p02_25.png)
+![LAntonino p02 25](../../assets/images/LAntonino_p02_25.png)
 *Figure P02-25: LAntonino_p02_25.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![Lecture02_p15-15.png](../../assets/images/Lecture02_p15-15.png)
+![Lecture02 p15-15](../../assets/images/Lecture02_p15-15.png)
 *Figure P02-26: Lecture02_p15-15.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![Lecture02_p25-25.png](../../assets/images/Lecture02_p25-25.png)
+![Lecture02 p25-25](../../assets/images/Lecture02_p25-25.png)
 *Figure P02-27: Lecture02_p25-25.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![Lecture02_p35-35.png](../../assets/images/Lecture02_p35-35.png)
+![Lecture02 p35-35](../../assets/images/Lecture02_p35-35.png)
 *Figure P02-28: Lecture02_p35-35.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
-![Lecture02_p5-05.png](../../assets/images/Lecture02_p5-05.png)
+![Lecture02 p5-05](../../assets/images/Lecture02_p5-05.png)
 *Figure P02-29: Lecture02_p5-05.png — Observational data, CMD morphology, and diagnostics from Lecture 02 — Reading the CMD II: Isochrones & Age Clocks.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Main sequence turnoff|500](https://commons.wikimedia.org/wiki/Special:FilePath/Open_cluster_HR_diagram_ages.gif?width=600)
-*HR diagrams for two open clusters, showing the main sequence turn-off at different ages* ([Commons file page](https://commons.wikimedia.org/wiki/File:Open_cluster_HR_diagram_ages.gif), Created by User:Worldtraveller, CC BY-SA 3.0, as used on the Wikipedia article [Main sequence turnoff](https://en.wikipedia.org/wiki/Main_sequence_turnoff))
-
-- **Main sequence turnoff**. "The turnoff point for a star refers to the point on the Hertzsprung–Russell diagram where it leaves the main sequence after its main fuel is exhausted – the main sequence turnoff. By plotting the turnoff points of individual stars in a star cluster one can estimate the cluster's age." ([Wikipedia](https://en.wikipedia.org/wiki/Main_sequence_turnoff))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Isochrones and isochrone fitting]]
@@ -153,4 +144,5 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Stellar evolutionary phases on the CMD]]
 - [[Subgiant branch SGB]]
 - [[Stellar_Astrophysics_MOC]]
+
 

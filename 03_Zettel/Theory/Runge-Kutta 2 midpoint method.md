@@ -50,14 +50,14 @@ def rk2(f, y0, t0, t_end, h):
 
 doubling the cost (Euler → RK2) buys *one extra order* of accuracy. for any sensible target accuracy, RK2 wins overwhelmingly.
 
-## the other RK2 - Heun's method (improved Euler)
+## the other RK2: Heun's method (improved Euler)
 
 Heun's method is also second-order. it averages the slope at the start and the slope at the *full step*:
 
 $$\mathbf{k}_1 = \mathbf{f}(\mathbf{y}_n, t_n), \quad \mathbf{k}_2 = \mathbf{f}(\mathbf{y}_n + h\mathbf{k}_1, t_n + h)$$
 $$\mathbf{y}_{n+1} = \mathbf{y}_n + \tfrac{h}{2}(\mathbf{k}_1 + \mathbf{k}_2)$$
 
-equivalent to a "predict with Euler, correct with trapezoidal." accuracy is the same $O(h^2)$ but the constant coefficient differs. for general use, the midpoint method is slightly more accurate. Heun's is sometimes preferred for boundary cases.
+equivalent to a "predict with Euler, correct with trapezoidal." accuracy is the same $O(h^2)$ but the constant coefficient differs. for general use, the midpoint method is slightly more accurate; Heun's is sometimes preferred for boundary cases.
 
 ## the Pythagorean three-body exam exercise
 
@@ -79,26 +79,15 @@ midpoint is conditionally stable: it is stable for $\lvert 1 + h\lambda + h^2 \l
 
 ## astrophysics use cases
 
-- **as a teaching tool for second-order accuracy** - the natural step up from Euler
+- **as a teaching tool for second-order accuracy** — the natural step up from Euler
 - **lightweight integrations** where RK4 is overkill but Euler is too inaccurate
 - **embedded RK pairs** (e.g. RK23) use a midpoint-class step plus a higher-order step to estimate error for adaptive control. see [[Adaptive step size control]]
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Midpoint method|500](https://commons.wikimedia.org/wiki/Special:FilePath/Midpoint_method_illustration.png?width=600)
-*Illustration of Midpoint method* ([Commons file page](https://commons.wikimedia.org/wiki/File:Midpoint_method_illustration.png), Oleg Alexandrov, Public domain, as used on the Wikipedia article [Midpoint method](https://en.wikipedia.org/wiki/Midpoint_method))
-
-- **Midpoint method**. "In numerical analysis, a branch of applied mathematics, the midpoint method is a one-step method for numerically solving the differential equation, y ′ ( t ) = f ( t , y ( t ) ) , y ( t 0 ) = y 0 . $y'(t)=f(t,y(t)),\quad y(t_{0})=y_{0}.$ The explicit midpoint method is given by the formula the implicit midpoint method by for n = 0 , 1 , 2 , … $n=0,1,2,\dots$ Here, h $h$ is the step size — a small positive number, t n = t 0 + n h , $t_{n}=t_{0}+nh,$ and y n $y_{n}$ is the computed approximate value of y ( t n ) . $y(t_{n}).$ The explicit midpoint method is sometimes also known as the modified Euler method, the implicit method is the most simple collocation method, and, applied to Hamiltonian dynamics, a symplectic integrator." ([Wikipedia](https://en.wikipedia.org/wiki/Midpoint_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
 - [[Euler method]]
 - [[Runge-Kutta 4 method]]
-- [[Leapfrog integrator]] - same order, symplectic, better for orbits
+- [[Leapfrog integrator]] — same order, symplectic, better for orbits
 - [[Energy conservation as a diagnostic]]
 - [[Astrophysical N-body problem formulation]]
 - [[Mathematical_Numerical_Methods_MOC]]

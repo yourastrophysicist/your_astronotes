@@ -20,15 +20,19 @@ $$k_{\text{QP}}(\Delta t) = A \exp\left( -\frac{\Delta t^2}{2 \ell^2} - \Gamma \
 Simultaneously fitting the GP covariance kernel alongside the physical transit model avoids biasing planetary transit parameters.
 
 ## Related Notes
-- Malavolta 10 - Light Curve Filtering and Detrending Techniques
+- [[Malavolta 10 - Light Curve Filtering and Detrending Techniques]]
 - [[Likelihood Function for Photometric Time Series]]
 
 
+
+## Vault Connections
+
+- **Prof source**: Filtering methods.pdf and lecture03_TESS_filtering.pdf
 
 ## Linked References
 
 - [[Multivariate Gaussian conditioning and marginalization]]
 - [[Stellar activity signals and radial velocity jitter mitigation]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

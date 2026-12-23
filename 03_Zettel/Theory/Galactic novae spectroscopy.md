@@ -56,20 +56,12 @@ novae are **single-degenerate analogs** of SN Ia progenitors, but at much lower 
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide30_example_of_galactic_nova_v2491.png](../../assets/images/spec_slide30_example_of_galactic_nova_v2491.png)
-*Galactic nova V2491 Cyg, Ciroi's slides* (Ciroi's slides, slide 30)
+![spec slide30 example of galactic nova v2491](../../assets/images/spec_slide30_example_of_galactic_nova_v2491.png)
+*Galactic nova V2491 Cyg, Ciroi's slides* (slide 30)
+
+![wiki Artist s Illustration of Extragalactic Recurrent Nova noirla](../../assets/images/wiki_Artist_s_Illustration_of_Extragalactic_Recurrent_Nova_noirla.png)
+*lead figure of the Wikipedia article [Nova](https://en.wikipedia.org/wiki/Nova). [Artist’s Illustration of Extragalactic Recurrent Nova (noirlab2509a).jpg](https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_(noirlab2509a).jpg), International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick, M. Zamani, CC BY 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Nova|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_%28noirlab2509a%29.jpg?width=600)
-*Lead figure of the Wikipedia article Nova* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_%28noirlab2509a%29.jpg), International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick, M. Zamani, CC BY 4.0, as used on the Wikipedia article [Nova](https://en.wikipedia.org/wiki/Nova))
-
-- **Nova**. "A nova is a transient astronomical event that causes the sudden appearance of a bright, apparently "new" star (hence the name "nova", Latin for "new"; the shortened form of "stella nova", Latin for "new star") that slowly fades over weeks or months." ([Wikipedia](https://en.wikipedia.org/wiki/Nova))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -83,6 +75,10 @@ novae are **single-degenerate analogs** of SN Ia progenitors, but at much lower 
 - [[Recombination continuum]]
 
 
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slide 30
 
 ## Linked References
 

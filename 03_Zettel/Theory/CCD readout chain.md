@@ -87,41 +87,32 @@ reading a $4096 \times 4096$ chip through one amplifier at 1 MHz takes 17 s, at 
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_ccd-09.png](../../assets/images/obs_ccd-09.png)
+![obs ccd-09](../../assets/images/obs_ccd-09.png)
 *2025 deck slide 9: CCD vs CMOS: summary of pros and cons (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-10.png](../../assets/images/obs_ccd-10.png)
+![obs ccd-10](../../assets/images/obs_ccd-10.png)
 *2025 deck slide 10: CCD efficiency: thinning gives QE near 90% at the peak, silicon transparent above 1 micron (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-11.png](../../assets/images/obs_ccd-11.png)
+![obs ccd-11](../../assets/images/obs_ccd-11.png)
 *2025 deck slide 11: CCD linearity in the full field and in single pixels, the fat pixel effect (Mellier et al. 1986) (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-12.png](../../assets/images/obs_ccd-12.png)
+![obs ccd-12](../../assets/images/obs_ccd-12.png)
 *2025 deck slide 12: references for the S/N of CCDs and for data calibration (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-13.png](../../assets/images/obs_ccd-13.png)
+![obs ccd-13](../../assets/images/obs_ccd-13.png)
 *2025 deck slide 13: preliminary conclusions: no pixel gaps, charge spill, stable gain, passbands differ between CCDs (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-14.png](../../assets/images/obs_ccd-14.png)
+![obs ccd-14](../../assets/images/obs_ccd-14.png)
 *2025 deck slide 14: flux losses: most photons are lost in telescope and instrument, not in the detector (Ortolani) (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-15.png](../../assets/images/obs_ccd-15.png)
+![obs ccd-15](../../assets/images/obs_ccd-15.png)
 *2025 deck slide 15: S/N definition and the four noise sources: RON, dark, shot noise, SPN (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-16.png](../../assets/images/obs_ccd-16.png)
+![obs ccd-16](../../assets/images/obs_ccd-16.png)
 *2025 deck slide 16: S/N as a measure of signal over noise; the sky is the largest noise to beat (Cassata, Observational Astrophysics 2025).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Charge-coupled device|500](https://commons.wikimedia.org/wiki/Special:FilePath/Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg?width=600)
-*Lead figure of the Wikipedia article Charge-coupled device* ([Commons file page](https://commons.wikimedia.org/wiki/File:Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg), see file page, Public domain, as used on the Wikipedia article [Charge-coupled device](https://en.wikipedia.org/wiki/Charge-coupled_device))
-
-- **Charge-coupled device**. "A charge-coupled device (CCD) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor. CCD sensors are a major technology used in digital imaging." ([Wikipedia](https://en.wikipedia.org/wiki/Charge-coupled_device))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD basics]]
@@ -131,4 +122,5 @@ reading a $4096 \times 4096$ chip through one amplifier at 1 MHz takes 17 s, at 
 - [[Linearity and saturation]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
+
 

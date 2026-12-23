@@ -48,7 +48,7 @@ this matches the scale of cluster arcs (Abell 2218, notes p. 2.25) and of galaxy
 
 ## figures
 
-![obscos_notes_s2_p091.png](../../assets/images/obscos_notes_s2_p091.png)
+![obscos notes s2 p091](../../assets/images/obscos_notes_s2_p091.png)
 *Strong lensing by massive elliptical galaxies: a nearly complete Einstein ring, the quadruply imaged quasar G2237+0305, and an arc; blue structures are the background sources (course notes, Section 2, Fig. 3, p. 2.6).*
 
 ## what the professor stresses
@@ -59,7 +59,7 @@ this matches the scale of cluster arcs (Abell 2218, notes p. 2.25) and of galaxy
 - Enia (Lesson 2, slide 27): lens modelling finds that the total (dark plus baryonic) density of ellipticals is close to isothermal, $\rho \propto r^{-2}$ (Koopmans et al. 2009; Bolton et al. 2012), the "bulge-halo conspiracy".
 
 likely oral questions:
-- *why is the SIS deflection constant?* $M(<\xi) \propto \xi$, so $M/\xi$ is constant.
+- *why is the SIS deflection constant?* $M(< \xi) \propto \xi$, so $M/\xi$ is constant.
 - *give $\theta_E$ for a cluster with $\sigma_v = 1000$ km/s.* about 15-30 arcsec depending on $D_{DS}/D_S$.
 - *how many images?* two (for $\beta < \theta_E$); a non-singular core adds a faint third central image, consistent with the odd-number theorem.
 

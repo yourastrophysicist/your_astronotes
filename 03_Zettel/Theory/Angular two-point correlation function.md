@@ -34,7 +34,7 @@ $$\boxed{\,w(\theta) \simeq A\,\theta^{-\delta}, \qquad \theta_{\min} \le \theta
 
 above $\theta_{\max}$ it steepens and must eventually go negative (the integral constraint, see the spatial note). the amplitude $A$ depends on the depth of the sample. the [[Limber equation]] links the slopes: $\delta = \gamma - 1$, so $\delta \simeq 0.8$ means $\gamma \simeq 1.8$.
 
-![obscos_deck_ch1_s13.png](../../assets/images/obscos_deck_ch1_s13.png)
+![obscos deck ch1 s13](../../assets/images/obscos_deck_ch1_s13.png)
 *Top: the 3-point estimator $\zeta = n_{DDD}/n_{RRR} - \xi_{12} - \xi_{13} - \xi_{23} - 1$. Bottom: APM angular correlation function (Maddox et al. 1990). (a) 0.5 mag slices, same shape at different amplitudes; (b) all slices rescaled to the Lick depth, collapsing onto one curve with slope $\propto \theta^{-0.8}$ and a steeper $\propto \theta^{-3}$ tail (Rodighiero slides, Chapter 1, slide 13; course notes Fig. 4, p. 1.9).*
 
 ## the derivation of the depth scaling [1.7]
@@ -51,7 +51,7 @@ $$\boxed{\,w(\theta,d) = \frac{d_0}{d}\,w_L\!\left(\theta\,\frac{d}{d_0},\,d_0\r
 
 check: deeper samples have lower amplitude ($\propto 1/d$) and the curve shifts to smaller angles ($\propto 1/d$). for a power law $w_L = A_0\theta^{-\delta}$, $A(d) = A_0 (d_0/d)^{1+\delta}$ (my check). [1.7] also follows from the [[Limber equation]].
 
-![obscos_deck_ch1_s14.png](../../assets/images/obscos_deck_ch1_s14.png)
+![obscos deck ch1 s14](../../assets/images/obscos_deck_ch1_s14.png)
 *The scaling relation [1.7] and the professor's hand sketch: the same length $l$ appears under $\theta$ at $d$ and under $\theta' = \theta d/d_0$ at $d_0$ (Rodighiero slides, Chapter 1, slide 14; course notes p. 1.10).*
 
 ## worked numbers

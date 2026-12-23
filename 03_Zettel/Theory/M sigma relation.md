@@ -147,63 +147,53 @@ Kormendy & Ho (2013) demonstrated that the tight $M_\bullet - \sigma$ relation a
 
 ## astrophysics of galaxies figures and slides (Prof. Alessandro Pizzella)
 
-![ferrarese2000_Msigma.png](../../assets/images/ferrarese2000_Msigma.png)
+![ferrarese2000 Msigma](../../assets/images/ferrarese2000_Msigma.png)
 *Discovery of the M_BH - sigma relation by Ferrarese & Merritt (2000).*
 
-![ferrarese2000_Msigma_fig1.png](../../assets/images/ferrarese2000_Msigma_fig1.png)
+![ferrarese2000 Msigma fig1](../../assets/images/ferrarese2000_Msigma_fig1.png)
 *Tight correlation between black hole mass and stellar velocity dispersion sigma.*
 
-![kormendy2013_Msigma.png](../../assets/images/kormendy2013_Msigma.png)
+![kormendy2013 Msigma](../../assets/images/kormendy2013_Msigma.png)
 *Comprehensive M_BH - sigma relation for classical bulges and ellipticals (Kormendy & Ho 2013).*
 
-![kormendy2013_ML.png](../../assets/images/kormendy2013_ML.png)
+![kormendy2013 ML](../../assets/images/kormendy2013_ML.png)
 *M_BH vs bulge luminosity and stellar mass relation (Kormendy & Ho 2013).*
 
-![mcconnell2013_Msigma.png](../../assets/images/mcconnell2013_Msigma.png)
+![mcconnell2013 Msigma](../../assets/images/mcconnell2013_Msigma.png)
 *M_BH - sigma relation from McConnell & Ma (2013) spanning 10^5 to 10^10 M_Sun.*
 
-![mcconnell2013_ML.png](../../assets/images/mcconnell2013_ML.png)
+![mcconnell2013 ML](../../assets/images/mcconnell2013_ML.png)
 *M_BH vs bulge mass from McConnell & Ma (2013).*
 
-![saglia2016_Msigma.png](../../assets/images/saglia2016_Msigma.png)
+![saglia2016 Msigma](../../assets/images/saglia2016_Msigma.png)
 *Saglia et al. (2016) calibration of M_BH - sigma across classical bulges vs pseudobulges.*
 
 ---
 
 ## lecture slides and reference figures (Prof. Alessandro Pizzella)
 
-![gal_bh-59.png](../../assets/images/gal_bh-59.png)
+![gal bh-59](../../assets/images/gal_bh-59.png)
 
-![gal_bh-60.png](../../assets/images/gal_bh-60.png)
+![gal bh-60](../../assets/images/gal_bh-60.png)
 
-![gal_bh-61.png](../../assets/images/gal_bh-61.png)
+![gal bh-61](../../assets/images/gal_bh-61.png)
 
-![gal_bh-62.png](../../assets/images/gal_bh-62.png)
+![gal bh-62](../../assets/images/gal_bh-62.png)
 
-![gal_bh-63.png](../../assets/images/gal_bh-63.png)
+![gal bh-63](../../assets/images/gal_bh-63.png)
 
-![gal_bh-64.png](../../assets/images/gal_bh-64.png)
+![gal bh-64](../../assets/images/gal_bh-64.png)
 
-![gal_bh-65.png](../../assets/images/gal_bh-65.png)
+![gal bh-65](../../assets/images/gal_bh-65.png)
 
-![gal_bh-66.png](../../assets/images/gal_bh-66.png)
+![gal bh-66](../../assets/images/gal_bh-66.png)
 
-![gal_bh-67.png](../../assets/images/gal_bh-67.png)
+![gal bh-67](../../assets/images/gal_bh-67.png)
 
-![gal_bh-68.png](../../assets/images/gal_bh-68.png)
+![gal bh-68](../../assets/images/gal_bh-68.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![M–sigma relation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Msigma.jpg?width=600)
-*The M-sigma relation* ([Commons file page](https://commons.wikimedia.org/wiki/File:Msigma.jpg), Msigma at English Wikipedia, CC BY-SA 3.0, as used on the Wikipedia article [M–sigma relation](https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation))
-
-- **M–sigma relation**. "The M–sigma (or M–σ) relation is an empirical correlation between the stellar velocity dispersion σ of a galaxy bulge and the mass M of the supermassive black hole at its center. The M–σ relation was first presented in 1999 during a conference at the Institut d'Astrophysique de Paris in France by David Merritt." ([Wikipedia](https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation))
-- **Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies**. "We review the observed demographics and inferred evolution of supermassive black holes (BHs) found by dynamical modeling of spatially resolved kinematics. Most influential was the discovery of a tight correlation between BH mass and the velocity dispersion of the host-galaxy bulge." ([arXiv:1304.7762](https://arxiv.org/abs/1304.7762))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Faber-Jackson relation]]
@@ -216,4 +206,5 @@ Kormendy & Ho (2013) demonstrated that the tight $M_\bullet - \sigma$ relation a
 - [[Stellar kinematics measurements]]
 - [[Water maser BH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

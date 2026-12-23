@@ -86,7 +86,7 @@ reported as $12 + \log_{10}(\mathrm{O}/\mathrm{H})$ (solar $8.69$, primordial $\
    - (iv) sum $\mathrm{O}/\mathrm{H} \simeq \mathrm{O}^+/\mathrm{H}^+ + \mathrm{O}^{++}/\mathrm{H}^+$. first-principles and most accurate, but auroral lines become very weak at high metallicity.
 2. **strong-line method (slides 124-125)**: uses bright nebular line ratios ($[\mathrm{O\,II}]$, $[\mathrm{O\,III}]$, $[\mathrm{N\,II}]$, $[\mathrm{S\,II}]$, $\mathrm{H}\alpha$, $\mathrm{H}\beta$) calibrated against direct-$T_e$ H II regions (Curti+20).
 
-![obs26_rad-123.png](../../assets/images/obs26_rad-123.png)
+![obs26 rad-123](../../assets/images/obs26_rad-123.png)
 *Direct electron-temperature diagnostics at z ~ 5 comparing density sensitivity of [O II] vs [O III] auroral ratios and the resulting mass-metallicity relation (Faisst+26; Cassata, Observational Astrophysics 2026, Deck 3 slide 123).*
 
 ## metallicity corrections in the distance ladder
@@ -112,78 +112,68 @@ unaccounted metallicity shifts standard candle zero-points:
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-097.png](../../assets/images/obs_rad-097.png)
+![obs rad-097](../../assets/images/obs_rad-097.png)
 *Metallicity definition: Z = mass fraction in elements heavier than He.*
 
-![obs_rad-098.png](../../assets/images/obs_rad-098.png)
+![obs rad-098](../../assets/images/obs_rad-098.png)
 *Spectroscopic bracket notation: [Fe/H] = log10(N_Fe / N_H)_star - log10(N_Fe / N_H)_Sun.*
 
-![obs_rad-099.png](../../assets/images/obs_rad-099.png)
+![obs rad-099](../../assets/images/obs_rad-099.png)
 *Stellar metallicity indicators: iron lines, UV excess delta(U - B).*
 
-![obs_rad-100.png](../../assets/images/obs_rad-100.png)
+![obs rad-100](../../assets/images/obs_rad-100.png)
 *UV excess mechanism: reduced metal line blanketing in UV for low-metallicity stars.*
 
-![obs_rad-101.png](../../assets/images/obs_rad-101.png)
+![obs rad-101](../../assets/images/obs_rad-101.png)
 *Stromgren four-color uvby-beta photometric system and m1 metallicity index.*
 
-![obs_rad-102.png](../../assets/images/obs_rad-102.png)
+![obs rad-102](../../assets/images/obs_rad-102.png)
 *Gas-phase metallicity indicators in HII regions.*
 
-![obs_rad-103.png](../../assets/images/obs_rad-103.png)
+![obs rad-103](../../assets/images/obs_rad-103.png)
 *The R23 index: ([OII] 3727 + [OIII] 4959,5007) / H-beta.*
 
-![obs_rad-104.png](../../assets/images/obs_rad-104.png)
+![obs rad-104](../../assets/images/obs_rad-104.png)
 *Direct T_e method using auroral [OIII] 4363 A line vs empirical strong-line calibrations.*
 
-![obs_rad-105.png](../../assets/images/obs_rad-105.png)
+![obs rad-105](../../assets/images/obs_rad-105.png)
 *N2 index ([NII] 6584 / H-alpha) and O3N2 index.*
 
-![obs_rad-106.png](../../assets/images/obs_rad-106.png)
+![obs rad-106](../../assets/images/obs_rad-106.png)
 *Mass-Metallicity Relation (MZR) in star-forming galaxies.*
 
-![obs_rad-107.png](../../assets/images/obs_rad-107.png)
+![obs rad-107](../../assets/images/obs_rad-107.png)
 *Fundamental Metallicity Relation (FMR) including star formation rate.*
 
-![obs_rad-108.png](../../assets/images/obs_rad-108.png)
+![obs rad-108](../../assets/images/obs_rad-108.png)
 *Simple closed-box chemical evolution model: Z(t) = -y ln mu_gas.*
 
-![obs_rad-109.png](../../assets/images/obs_rad-109.png)
+![obs rad-109](../../assets/images/obs_rad-109.png)
 *The G-dwarf problem in the solar neighborhood: deficiency of low-metallicity stars.*
 
-![obs_rad-110.png](../../assets/images/obs_rad-110.png)
+![obs rad-110](../../assets/images/obs_rad-110.png)
 *Infall and outflow models resolving the G-dwarf problem.*
 
-![obs_rad-111.png](../../assets/images/obs_rad-111.png)
+![obs rad-111](../../assets/images/obs_rad-111.png)
 *Alpha-element enhancement [alpha/Fe] as chronometer for star formation timescale.*
 
-![obs_rad-112.png](../../assets/images/obs_rad-112.png)
+![obs rad-112](../../assets/images/obs_rad-112.png)
 *Core-collapse supernovae (Type II) producing alpha elements on ~10 Myr timescale.*
 
-![obs_rad-113.png](../../assets/images/obs_rad-113.png)
+![obs rad-113](../../assets/images/obs_rad-113.png)
 *Type Ia supernovae producing iron-peak elements on ~1 Gyr delay timescale.*
 
-![obs_rad-114.png](../../assets/images/obs_rad-114.png)
+![obs rad-114](../../assets/images/obs_rad-114.png)
 *The [alpha/Fe] vs [Fe/H] knee diagram in Milky Way populations.*
 
-![obs_rad-115.png](../../assets/images/obs_rad-115.png)
+![obs rad-115](../../assets/images/obs_rad-115.png)
 *Radial metallicity gradients in spiral galaxy disks.*
 
-![obs_rad-116.png](../../assets/images/obs_rad-116.png)
+![obs rad-116](../../assets/images/obs_rad-116.png)
 *Summary of chemical evolution diagnostics.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Metallicity|500](https://commons.wikimedia.org/wiki/Special:FilePath/A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg?width=600)
-*Lead figure of the Wikipedia article Metallicity* ([Commons file page](https://commons.wikimedia.org/wiki/File:A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg), NASA, The Hubble Heritage Team, STScI, AURA, Public domain, as used on the Wikipedia article [Metallicity](https://en.wikipedia.org/wiki/Metallicity))
-
-- **Metallicity**. "In astronomy, metallicity is the abundance of elements present in an object that are heavier than hydrogen and helium. Most of the normal currently detectable (i.e. non-dark) matter in the universe is either hydrogen or helium, and astronomers use the word metals as convenient shorthand for all elements except hydrogen and helium." ([Wikipedia](https://en.wikipedia.org/wiki/Metallicity))
-- **Modelling the chemical evolution of the Milky Way**. "In this review I will discuss the comparison between model results and observational data for the Milky Way, the predictive power of such models as well as their limits." ([arXiv:2106.13145](https://arxiv.org/abs/2106.13145))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age-metallicity degeneracy]]
@@ -194,4 +184,5 @@ unaccounted metallicity shifts standard candle zero-points:
 - [[Lick indices]]
 - [[Spectroscopic Te diagnostics]]
 - [[Observational_Astrophysics_MOC]]
+
 

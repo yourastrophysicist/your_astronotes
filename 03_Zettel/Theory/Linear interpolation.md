@@ -20,7 +20,7 @@ if the underlying function is twice-differentiable, the error of linear interpol
 
 $$\lvert f(x) - L(x)\rvert \leq \frac{h^2}{8} \max \lvert f''\rvert$$
 
-so $O(h^2)$, same order as the trapezoidal rule, which is just integrated linear interpolation.
+so $O(h^2)$ — same order as the trapezoidal rule, which is just integrated linear interpolation.
 
 ## python (numpy)
 
@@ -35,7 +35,7 @@ y = np.interp(x_query, x_data, y_data)
 - **simple**: 3 lines of code
 - **monotonicity-preserving**: if data is monotonic, the interpolant is too. cubic splines do *not* have this property
 - **no oscillations**: linear cannot overshoot
-- **fast**: $O(\log N)$ per query with binary search. $O(N + Q)$ for $Q$ vectorized queries on sorted data
+- **fast**: $O(\log N)$ per query with binary search; $O(N + Q)$ for $Q$ vectorized queries on sorted data
 
 ## weaknesses
 
@@ -84,17 +84,6 @@ scipy: `scipy.interpolate.RegularGridInterpolator`.
 - if I will *differentiate* the interpolant: linear gives a step function for $f'$, which is typically useless. use cubic spline (smooth $f'$) or quintic (smooth $f''$)
 - if data is smoothly varying and I want $O(h^4)$ accuracy
 - if I am plotting the interpolant for presentation: cubic splines look better
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Linear interpolation|500](https://commons.wikimedia.org/wiki/Special:FilePath/LinearInterpolation.svg?width=600)
-*Illustration of linear interpolation* ([Commons file page](https://commons.wikimedia.org/wiki/File:LinearInterpolation.svg), Berland. Based on png-version Image:Linear_interpolation.png. Newer version by ElectroKid (☮ • ✍), Public domain, as used on the Wikipedia article [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation))
-
-- **Linear interpolation**. "In mathematics, linear interpolation is a method of function approximation using linear polynomials to construct new data points within the range of a discrete set of known data points." ([Wikipedia](https://en.wikipedia.org/wiki/Linear_interpolation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

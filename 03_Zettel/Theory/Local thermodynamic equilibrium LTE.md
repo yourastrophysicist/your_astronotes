@@ -70,21 +70,15 @@ so the rates of both directions are equal. this is what enforces $S_\nu = B_\nu$
 
 ### Astronomical Spectroscopy Diagnostic Panels
 
-![spec_theory_p104.png](../../assets/images/spec_theory_p104.png)
+![spec theory p104](../../assets/images/spec_theory_p104.png)
 *Emission line plasma diagnostics: $[{\rm O\,III}]\,(\lambda 4959 + \lambda 5007)/\lambda 4363$ electron temperature diagnostic and $[{\rm S\,II}]\,\lambda 6716/\lambda 6731$ electron density diagnostic.*
+
+
 
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, Chapter 3 (pp. 35 to 40)
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Thermodynamic equilibrium**. "Thermodynamic equilibrium is a notion of thermodynamics with axiomatic status referring to an internal state of a single thermodynamic system, or a relation between several thermodynamic systems connected by more or less permeable or impermeable walls. In thermodynamic equilibrium, there are no net macroscopic flows of mass nor of energy within a system or between systems." ([Wikipedia](https://en.wikipedia.org/wiki/Thermodynamic_equilibrium))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric parameters Teff log g feh vmicro]]
@@ -100,4 +94,5 @@ so the rates of both directions are equal. this is what enforces $S_\nu = B_\nu$
 - [[Statistical equilibrium equations]]
 - [[Stellar atmosphere structure]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

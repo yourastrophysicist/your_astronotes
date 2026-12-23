@@ -162,15 +162,10 @@ rbf = RBFInterpolator(points, values, kernel='thin_plate_spline')
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Interpolation**. "In the mathematical field of numerical analysis, interpolation is a type of estimation, a method of constructing (finding) new data points based on the range of a discrete set of known data points. In engineering and science, one often has a number of data points, obtained by sampling or experimentation, which represent the values of a function for a limited number of values of the independent variable." ([Wikipedia](https://en.wikipedia.org/wiki/Interpolation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Two-dimensional interpolation]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

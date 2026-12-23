@@ -93,13 +93,7 @@ after $e^\pm$ annihilation (everything settled), $g_{\ast s}$ is constant and $\
 - [[Baumann_reference]] - chapter 3.2.3 has the rigorous treatment
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Entropy (statistical thermodynamics)**. "The concept entropy was first developed by German physicist Rudolf Clausius in the mid-nineteenth century as a thermodynamic property that predicts that certain spontaneous processes are irreversible or impossible. In statistical mechanics, entropy is formulated as a statistical property using probability theory." ([Wikipedia](https://en.wikipedia.org/wiki/Entropy_%28statistical_thermodynamics%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_baryon_to_photon_ratio]]
@@ -112,4 +106,5 @@ after $e^\pm$ annihilation (everything settled), $g_{\ast s}$ is constant and $\
 - [[Temperature-time relation]]
 - [[Thermal equilibrium in the early universe]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

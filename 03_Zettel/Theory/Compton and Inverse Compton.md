@@ -8,7 +8,7 @@ In classical physics, when $h\nu \ll mc^2$ (photon energy much less than electro
 
 ---
 ## Compton scattering
-![Screenshot 2026-04-07 at 02.20.13.png](../../assets/images/Screenshot%202026-04-07%20at%2002.20.13.png)
+![Screenshot 2026-04-07 at 02.20.13](../../assets/images/Screenshot%202026-04-07%20at%2002.20.13.png)
 When $h\nu \gtrsim mc^2$, the interaction is no longer elastic, there is an **exchange of energy** between photon and electron, described by the **Klein-Nishina differential cross section**:
 $$\frac{d\sigma_{KN}}{d\Omega} = \frac{3}{16\pi}\sigma_T \left(\frac{\mathcal{E}_f}{\mathcal{E}_i}\right)^2 \left(\frac{\mathcal{E}_i}{\mathcal{E}_f} + \frac{\mathcal{E}_f}{\mathcal{E}_i} - \sin^2\theta\right)$$
 
@@ -123,20 +123,12 @@ For $\gamma \sim 1000$:
 - a visible photon ($\nu_0 = 4.8 \cdot 10^{14}~\text{Hz}$) $\rightarrow$ $\gamma$-ray photon ($2~\text{MeV}$)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Compton scattering|500](https://commons.wikimedia.org/wiki/Special:FilePath/Light-matter_interaction_-_schematic.svg?width=600)
-*Light-matter interaction diagrams* ([Commons file page](https://commons.wikimedia.org/wiki/File:Light-matter_interaction_-_schematic.svg), Ponor, CC BY-SA 4.0, as used on the Wikipedia article [Compton scattering](https://en.wikipedia.org/wiki/Compton_scattering))
-
-- **Compton scattering**. "Compton scattering (or the Compton effect) is the quantum theory of scattering of a high-frequency photon through an interaction with a charged particle, usually an electron. Specifically, when the photon interacts with a loosely bound electron, it releases the electron from an outer valence shell of an atom or molecule." ([Wikipedia](https://en.wikipedia.org/wiki/Compton_scattering))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cooling curve]]
 - [[Radiative Processes]]
 - [[Synchrotron continuum]]
 - [[Lab_High-Energy_MOC]]
+
 

@@ -24,7 +24,7 @@ the professor (course notes, Section 6; Chapter 6-a slides, slides 4-6, 25, 37-4
 
 recombination is not instantaneous; the visibility function has width $\Delta z \approx 120$ around $z_\ast \approx 1090$. That corresponds to a comoving thickness $\Delta r \approx 10\,(\Omega_m h^2)^{-1/2}\,\text{Mpc} \approx 23$ Mpc (proper thickness $\Delta x \approx 23$ kpc), enclosing a rich-cluster mass $M \approx 8\times 10^{14}\,M_\odot$ and subtending $\vartheta = \Delta x / d_A \approx 6'$ ($\ell \approx 2000$). Perturbations smaller than $6'$ are washed out by averaging along the line of sight and by **Silk diffusion damping** (random walk of photons with mean free path $\lambda_{\rm mfp} = (n_e \sigma_T)^{-1}$, Chapter 6-b slides 21-24).
 
-![obscos_deck_ch6a_s38.png](../../assets/images/obscos_deck_ch6a_s38.png)
+![obscos deck ch6a s38](../../assets/images/obscos_deck_ch6a_s38.png)
 *Thickness of the last-scattering surface ($\Delta z = 120$, comoving $\Delta r = 23$ Mpc, enclosed mass $\approx 8\times 10^{14}\,M_\odot$, angular scale $\vartheta \simeq 6'$ or $\ell \approx 2000$) (Chapter 6-a slides, slide 38).*
 
 ## secondary anisotropies
@@ -71,18 +71,6 @@ recombination is not instantaneous; the visibility function has width $\Delta z 
 - [[Decoupling]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Cosmic microwave background|500](https://commons.wikimedia.org/wiki/Special:FilePath/Cosmic_Microwave_Background_%28CMB%29.jpeg?width=600)
-*This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature fluctuations that correspond to regions of slightly different densities* ([Commons file page](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_%28CMB%29.jpeg), ESA and the Planck Collaboration, CC BY 4.0, as used on the Wikipedia article [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-
-- **Cosmic microwave background**. "The cosmic microwave background (CMB, CMBR), or relic radiation, is microwave radiation that fills all space in the observable universe. With a standard optical telescope, the background space between stars and galaxies is almost completely dark. However, a sufficiently sensitive radio telescope detects a faint background glow that is almost uniform and is not associated with any star, galaxy, or other object." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CMB - discovery and blackbody spectrum]]

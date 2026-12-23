@@ -127,54 +127,44 @@ two primary methodologies are employed to compare models to observational data:
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sps-01.png](../../assets/images/obs_sps-01.png)
+![obs sps-01](../../assets/images/obs_sps-01.png)
 *Lecture 7: Stellar Population Synthesis (SPS) (Prof. Paolo Cassata).*
 
-![obs_sps-02.png](../../assets/images/obs_sps-02.png)
+![obs sps-02](../../assets/images/obs_sps-02.png)
 *The forward problem of population synthesis: convolving star formation and chemical history.*
 
-![obs_sps-03.png](../../assets/images/obs_sps-03.png)
+![obs sps-03](../../assets/images/obs_sps-03.png)
 *Master convolution equation: L_lambda(t) = int_0^t psi(t - tau) * L_lambda,SSP(tau, Z(t - tau)) d tau.*
 
-![obs_sps-04.png](../../assets/images/obs_sps-04.png)
+![obs sps-04](../../assets/images/obs_sps-04.png)
 *Resolved stellar populations (CMD analysis) vs unresolved populations (integrated SED).*
 
-![obs_sps-05.png](../../assets/images/obs_sps-05.png)
+![obs sps-05](../../assets/images/obs_sps-05.png)
 *Spectral energy distribution (SED) features: 4000 A break (D_4000) and Balmer break (3646 A).*
 
-![obs_sps-06.png](../../assets/images/obs_sps-06.png)
+![obs sps-06](../../assets/images/obs_sps-06.png)
 *D_4000 as age and metallicity diagnostic in early-type galaxies.*
 
-![obs_sps-07.png](../../assets/images/obs_sps-07.png)
+![obs sps-07](../../assets/images/obs_sps-07.png)
 *Balmer break strength in post-starburst (A-type star dominated) galaxies.*
 
-![obs_sps-08.png](../../assets/images/obs_sps-08.png)
+![obs sps-08](../../assets/images/obs_sps-08.png)
 *UV continuum slope beta (f_lambda proportional to lambda^beta) as tracer of dust and young stars.*
 
-![obs_sps-09.png](../../assets/images/obs_sps-09.png)
+![obs sps-09](../../assets/images/obs_sps-09.png)
 *Optical-to-NIR color evolution as stars age along the isochrones.*
 
-![obs_sps-10.png](../../assets/images/obs_sps-10.png)
+![obs sps-10](../../assets/images/obs_sps-10.png)
 *Mass return fraction R(t): gas returned to ISM via stellar winds and supernovae (~30-40%).*
 
-![obs_sps-11.png](../../assets/images/obs_sps-11.png)
+![obs sps-11](../../assets/images/obs_sps-11.png)
 *Remnant mass fraction in white dwarfs, neutron stars, and black holes.*
 
-![obs_sps-12.png](../../assets/images/obs_sps-12.png)
+![obs sps-12](../../assets/images/obs_sps-12.png)
 *Panchromatic galaxy SED: stellar continuum, dust absorption, nebular emission lines, FIR emission.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
-
-- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
-- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -199,4 +189,5 @@ two primary methodologies are employed to compare models to observational data:
 - [[Why hot massive stars dominate luminosity]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

@@ -31,15 +31,19 @@ class AstronomicalPipeline:
 ```
 
 ## Related Notes
-- Malavolta 06 - Python Class Design for Photometry Pipelines
+- [[Malavolta 06 - Python Class Design for Photometry Pipelines]]
 - [[Science Frame Calibration and Variance Propagation]]
 
 
 
+## Vault Connections
+
+- **Prof source**: lecture06_python_classes.pdf (pp. 1 to 12)
+
 ## Linked References
 
 - [[Modular Python packaging and scientific software architecture]]
-- Astrophysics Laboratory 2
-- Computational Astrophysics
+- [[Astrophysics_Laboratory_2_MOC]]
+- [[Computational_Astrophysics_MOC]]
 
 

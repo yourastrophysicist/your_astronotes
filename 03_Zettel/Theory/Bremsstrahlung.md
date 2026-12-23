@@ -4,7 +4,7 @@ title: "Bremsstrahlung"
 ---
 When a free charge (in general an electron) passes nearby an ion, the electron changes velocity (magnitude and direction), losing kinetic energy that is converted into radiation, this is called **Bremsstrahlung** (= braking radiation) or **free-free radiation**
 
-![Screenshot 2026-04-07 at 02.17.40.png](../../assets/images/Screenshot%202026-04-07%20at%2002.17.40.png)
+![Screenshot 2026-04-07 at 02.17.40](../../assets/images/Screenshot%202026-04-07%20at%2002.17.40.png)
 
 ---
 ## Thermal Bremsstrahlung
@@ -44,21 +44,16 @@ As temperature increases, we move from the non-relativistic to the relativistic 
 
 Bremsstrahlung can be detected in visible, near-infrared, and ultraviolet, and in X-rays we can detect **free-free emission from a plasma**, for example in **clusters of galaxies**
 
+
+
+## oral exam notes (2026-12-17)
+
+in the 2026-12-17 - Astronomical Spectroscopy Oral Exam discussion of Fig. 9.1, Prof. Ciroi probed why free-free / Bremsstrahlung ("braking radiation") acts as a **cooling** mechanism in an H II region: when a free electron passes near a proton and radiates, it decelerates and loses velocity, hence loses **kinetic energy**. because the thermal kinetic energy of the electrons defines the **electron temperature $T_e$**, $T_e$ drops. this is physically distinct from collisionally excited forbidden-line cooling, though both lower $T_e$ by draining energy from the electron gas.
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, p. 82
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Bremsstrahlung|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bremsstrahlung.svg?width=600)
-*Lead figure of the Wikipedia article Bremsstrahlung* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bremsstrahlung.svg), No machine-readable author provided. Journey234 assumed (based on copyright claims)., Public domain, as used on the Wikipedia article [Bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung))
-
-- **Bremsstrahlung**. "In particle physics, bremsstrahlung (; German: [ˈbʁɛms.ʃtʁaːlʊŋ] ; from German bremsen 'to brake' and Strahlung 'radiation') is electromagnetic radiation produced by the deceleration of a charged particle when deflected by another charged particle, typically an electron by an atomic nucleus." ([Wikipedia](https://en.wikipedia.org/wiki/Bremsstrahlung))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Balmer continuum]]
@@ -74,4 +69,6 @@ Bremsstrahlung can be detected in visible, near-infrared, and ultraviolet, and i
 - [[Synchrotron continuum]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Lab_High-Energy_MOC]]
+- 2026-12-17 - Astronomical Spectroscopy Oral Exam
+
 

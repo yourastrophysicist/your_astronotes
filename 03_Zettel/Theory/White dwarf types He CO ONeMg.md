@@ -14,7 +14,7 @@ white dwarfs are not all the same inside. the chemical composition of the degene
 
 the progenitor mass that maps to a final WD mass is encoded in the [[Initial-final mass relation IFMR]]. mass loss on the RGB and AGB is the bottleneck: for a single star the mapping is $M_{\rm ZAMS} \to M_{\rm WD}$, and going from $\sim 1$ to $\sim 8\,M_\odot$ at the start gives a final mass between $\sim 0.5$ and $\sim 1\,M_\odot$ at the end.
 
-a useful summary picture is the post-MS evolutionary track of the sun in the [[HR diagram]]: it follows the RGB to the helium flash, descends to the HB to burn He, climbs the AGB, ejects a planetary nebula, and the exposed core contracts and cools as a CO white dwarf. ![L06_p11_white_dwarf_HRD-11.png](../../assets/images/L06_p11_white_dwarf_HRD-11.png)
+a useful summary picture is the post-MS evolutionary track of the sun in the [[HR diagram]]: it follows the RGB to the helium flash, descends to the HB to burn He, climbs the AGB, ejects a planetary nebula, and the exposed core contracts and cools as a CO white dwarf. ![L06 p11 white dwarf HRD-11](../../assets/images/L06_p11_white_dwarf_HRD-11.png)
 
 atmospheric composition is largely independent of core type: gravitational settling at $\log g \sim 8$ leaves a thin H layer (DA WDs, $\sim 80\%$) or a He-dominated atmosphere (DB, DO, etc.) sitting on top of any core composition.
 
@@ -28,17 +28,7 @@ atmospheric composition is largely independent of core type: gravitational settl
 - [[Stellar_Astrophysics_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![White dwarf|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_A_and_B_Hubble_photo.editted.PNG?width=600)
-*Placed pointer to Sirius B* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.editted.PNG), NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester); modified by Bokus, Public domain, as used on the Wikipedia article [White dwarf](https://en.wikipedia.org/wiki/White_dwarf))
-
-- **White dwarf**. "A white dwarf is a very dense type of star: in an Earth-sized volume, it packs a mass that is comparable to the Sun. A white dwarf radiates light from residual heat and eventual crystallization, not from nuclear fusion. Stars like the Sun, whose mass is not high enough to collapse into a neutron star or black hole, are expected to become white dwarf stars later in their evolution." ([Wikipedia](https://en.wikipedia.org/wiki/White_dwarf))
-- **Evolutionary and pulsational properties of white dwarf stars**. "Abridged. White dwarf stars are the final evolutionary stage of the vast majority of stars, including our Sun. The study of white dwarfs has potential applications to different fields of astrophysics." ([arXiv:1007.2659](https://arxiv.org/abs/1007.2659))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Chandrasekhar mass limit]]
@@ -47,4 +37,5 @@ atmospheric composition is largely independent of core type: gravitational settl
 - [[White dwarf mass-radius relation]]
 - [[White dwarf overview]]
 - [[Stellar_Astrophysics_MOC]]
+
 

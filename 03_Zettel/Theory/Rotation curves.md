@@ -91,11 +91,11 @@ Persic, Salucci & Stel (1996) synthesized over 1000 rotation curves into the Uni
 
 ## 4. Blackboard Blueprint and Observational Graph Literacy
 
-![velocity_field_spider_diagram.png](../../assets/images/velocity_field_spider_diagram.png)
+![velocity field spider diagram](../../assets/images/velocity_field_spider_diagram.png)
 
 *Velocity field of an inclined rotating disk (i = 60°, arctan rotation curve, v_max = 200 km/s), computed here. Isovelocity contours form the spider diagram: the systemic contour runs along the minor axis, and the contours pinch toward the centre along the major axis.*
 
-![rotation_curves_across_hubble_types.png](../../assets/images/rotation_curves_across_hubble_types.png)
+![rotation curves across hubble types](../../assets/images/rotation_curves_across_hubble_types.png)
 
 *Mass models for three types (illustrative parameters): an Sa with a bulge rises steeply and stays flat near 290 km/s, an Sc rises over about 2 R_d to about 175 km/s, and a dwarf irregular with a cored halo rises like a solid body. Compare the measured compilation in Sofue & Rubin (2001), [arXiv:astro-ph/0010594](https://arxiv.org/abs/astro-ph/0010594).*
 
@@ -139,30 +139,21 @@ Persic, Salucci & Stel (1996) synthesized over 1000 rotation curves into the Uni
 
 ## 7. Course Slides and Figures
 
-![gal_dm-01.png](../../assets/images/gal_dm-01.png)
+![gal dm-01](../../assets/images/gal_dm-01.png)
 *Figure 1 - Optical longslit spectra and H I 21 cm position-velocity diagrams of spiral galaxies.*
 
-![gal_dm-05.png](../../assets/images/gal_dm-05.png)
+![gal dm-05](../../assets/images/gal_dm-05.png)
 *Figure 2 - Spider diagram showing 2D line-of-sight velocity field and fitted tilted rings.*
 
-![gal_dm-08.png](../../assets/images/gal_dm-08.png)
+![gal dm-08](../../assets/images/gal_dm-08.png)
 *Figure 3 - Universal rotation curves across the Hubble sequence from Persic, Salucci & Stel (1996).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galaxy rotation curve|500](https://commons.wikimedia.org/wiki/Special:FilePath/Rotation_Curve_UGC11455.svg?width=600)
-*Rotation curve of UGC11455 extended by weak lensing using the matching KiDS mass bin* ([Commons file page](https://commons.wikimedia.org/wiki/File:Rotation_Curve_UGC11455.svg), ScienceDawns, CC BY-SA 4.0, as used on the Wikipedia article [Galaxy rotation curve](https://en.wikipedia.org/wiki/Galaxy_rotation_curve))
-
-- **Galaxy rotation curve**. "The rotation curve of a disc galaxy (also called a velocity curve) is a plot of the orbital speeds of visible stars or gas in that galaxy versus their radial distance from that galaxy's centre. It is typically rendered graphically as a plot, and the data observed from each side of a spiral galaxy are generally asymmetric, so that data from each side are averaged to create the curve." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_rotation_curve))
-- **Rotation Curves of Spiral Galaxies**. "Rotation curves of spiral galaxies are the major tool for determining the distribution of mass in spiral galaxies. They provide fundamental information for understanding the dynamics, evolution and formation of spiral galaxies. We describe various methods to derive rotation curves, and review the results obtained." ([arXiv:astro-ph/0010594](https://arxiv.org/abs/astro-ph/0010594))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
-- Galactic HI kinematics and Milky Way spiral structure
+- [[Galactic HI kinematics and Milky Way spiral structure]]
 - [[Ionized gas kinematics]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

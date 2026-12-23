@@ -9,17 +9,17 @@ a constructive procedure that turns a linearly independent set of vectors $\{\ma
 ## the geometric picture
 
 the first vector is just normalized:
-$$\mathbf{q}_0 = \mathbf{a}_0 / \lvert \mathbf{a}_0\rvert$$
+$$\mathbf{q}_0 = \mathbf{a}_0 / \\lvert \mathbf{a}_0\\rvert$$
 
 the second vector is what is left of $\mathbf{a}_1$ after removing its projection onto $\mathbf{q}_0$:
 $$\mathbf{u}_1 = \mathbf{a}_1 - (\mathbf{q}_0 \cdot \mathbf{a}_1)\mathbf{q}_0$$
-$$\mathbf{q}_1 = \mathbf{u}_1 / \lvert \mathbf{u}_1\rvert$$
+$$\mathbf{q}_1 = \mathbf{u}_1 / \\lvert \mathbf{u}_1\\rvert$$
 
 the third vector is $\mathbf{a}_2$ minus its projections onto $\mathbf{q}_0$ and $\mathbf{q}_1$, normalized. and so on.
 
 ## the formula
 
-$$\mathbf{u}_i = \mathbf{a}_i - \sum_{k=0}^{i-1}(\mathbf{q}_k \cdot \mathbf{a}_i)\mathbf{q}_k, \qquad \mathbf{q}_i = \frac{\mathbf{u}_i}{\lvert \mathbf{u}_i\rvert}$$
+$$\mathbf{u}_i = \mathbf{a}_i - \sum_{k=0}^{i-1}(\mathbf{q}_k \cdot \mathbf{a}_i)\mathbf{q}_k, \qquad \mathbf{q}_i = \frac{\mathbf{u}_i}{\\lvert \mathbf{u}_i\\rvert}$$
 
 each new $\mathbf{u}_i$ is the orthogonal complement of $\mathbf{a}_i$ relative to the span of the previous $\mathbf{q}$'s, then we normalize.
 
@@ -71,13 +71,13 @@ mathematically the two are identical. numerically the modified version preserves
 
 writing the recursion for $\mathbf{a}_i$ in terms of the $\mathbf{q}_k$:
 
-$$\mathbf{a}_i = \lvert \mathbf{u}_i\rvert\mathbf{q}_i + \sum_{k=0}^{i-1}(\mathbf{q}_k \cdot \mathbf{a}_i)\mathbf{q}_k$$
+$$\mathbf{a}_i = \\lvert \mathbf{u}_i\\rvert\mathbf{q}_i + \sum_{k=0}^{i-1}(\mathbf{q}_k \cdot \mathbf{a}_i)\mathbf{q}_k$$
 
 stack as columns:
 
 $$A = QR$$
 
-with $Q$ orthogonal ($Q^T Q = I$) and $R$ upper triangular with diagonal $\lvert \mathbf{u}_i\rvert$ and off-diagonal $(\mathbf{q}_k \cdot \mathbf{a}_i)$. this is [[QR decomposition]], Gram-Schmidt is *one* way to compute it.
+with $Q$ orthogonal ($Q^T Q = I$) and $R$ upper triangular with diagonal $\\lvert \mathbf{u}_i\\rvert$ and off-diagonal $(\mathbf{q}_k \cdot \mathbf{a}_i)$. this is [[QR decomposition]], Gram-Schmidt is *one* way to compute it.
 
 ## why it matters in physics
 
@@ -89,17 +89,6 @@ with $Q$ orthogonal ($Q^T Q = I$) and $R$ upper triangular with diagonal $\lvert
 ## complexity
 
 $O(N^3)$ for an $N \times N$ matrix (the dominant cost is the dot products and rescalings).
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Gram–Schmidt process|500](https://commons.wikimedia.org/wiki/Special:FilePath/Gram%E2%80%93Schmidt_process.svg?width=600)
-*Lead figure of the Wikipedia article Gram–Schmidt process* ([Commons file page](https://commons.wikimedia.org/wiki/File:Gram%E2%80%93Schmidt_process.svg), No machine-readable author provided. Gustavb assumed (based on copyright claims)., Public domain, as used on the Wikipedia article [Gram–Schmidt process](https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process))
-
-- **Gram–Schmidt process**. "In mathematics, particularly linear algebra and numerical analysis, the Gram–Schmidt process or Gram-Schmidt algorithm is a way of finding a set of two or more vectors that are perpendicular to each other." ([Wikipedia](https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

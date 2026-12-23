@@ -119,14 +119,7 @@ for $V = \frac{1}{2}m^2\phi^2$, $\epsilon = 2M_{\rm Pl}^2/\phi^2$ and $N \simeq 
 - [[Baumann_reference]] - chapters 2.3, 6.2, 6.3 are the rigorous treatment
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Inflaton**. "The inflaton field is a hypothetical scalar field that is conjectured to have driven cosmic inflation in the very early universe. The field, originally postulated by Alan Guth, provides a mechanism that can generate a period of rapid expansion from 10−35 to 10−34 seconds after the initial expansion, which consequently forms a universe consistent with observed spatial isotropy and homogeneity." ([Wikipedia](https://en.wikipedia.org/wiki/Inflaton))
-- **TASI Lectures on Inflation**. "In a series of five lectures I review inflationary cosmology. I begin with a description of the initial conditions problems of the Friedmann-Robertson-Walker (FRW) cosmology and then explain how inflation, an early period of accelerated expansion, solves these problems." ([arXiv:0907.5424](https://arxiv.org/abs/0907.5424))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Baumann_reference]]
@@ -135,4 +128,5 @@ for $V = \frac{1}{2}m^2\phi^2$, $\epsilon = 2M_{\rm Pl}^2/\phi^2$ and $N \simeq 
 - [[Old vs new vs chaotic inflation, slow-roll]]
 - [[Standard model problems]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

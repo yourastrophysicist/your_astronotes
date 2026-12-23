@@ -56,7 +56,7 @@ the ionized fraction drops over $\Delta z \sim 200$ around $z \sim 1080$. the ag
 
 the factor $\sim 27$ between 13.6 eV and the real ionization temperature is the "photon-to-baryon lever"; the notes reuse the same argument for the deuterium bottleneck in [[Big Bang nucleosynthesis]].
 
-![obscos_deck_ch5_s21.png](../../assets/images/obscos_deck_ch5_s21.png)
+![obscos deck ch5 s21](../../assets/images/obscos_deck_ch5_s21.png)
 *Figure 3(B) of the course: radiation and gas temperature against scale factor, with recombination at $z \sim 1080$, 380 000 yr after the Big Bang, where the gas leaves $T_\gamma \propto a^{-1}$ (Rodighiero slides, Chapter 5, slide 21).*
 
 ## the redshift + age
@@ -131,16 +131,10 @@ likely oral questions:
 - [[Observational_Cosmology_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Recombination (cosmology)**. "In cosmology, recombination refers to the epoch during which charged electrons and protons first became bound to form electrically neutral hydrogen atoms. Recombination occurred about 378000 years after the Big Bang (at a redshift of z = 1100)." ([Wikipedia](https://en.wikipedia.org/wiki/Recombination_%28cosmology%29))
-- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Decoupling]]
 - [[Observational_Cosmology_MOC]]
+
 

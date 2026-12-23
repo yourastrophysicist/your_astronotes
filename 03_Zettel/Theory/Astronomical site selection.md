@@ -40,7 +40,7 @@ altitude alone does not guarantee low extinction if a peak sits above a dusty or
 
 artificial light is scattered back into the telescope beam by air molecules and aerosols. the world atlas of artificial night-sky brightness (Falchi et al. 2016) shows that in the Mediterranean region no location lies more than $100$ km from artificial light sources, whereas northern Chile remains exceptionally dark.
 
-![obs26_atm-59.png](../../assets/images/obs26_atm-59.png)
+![obs26 atm-59](../../assets/images/obs26_atm-59.png)
 *Artificial night-time light in the Mediterranean versus northern Chile (Cassata, Observational Astrophysics 2026, slide 59).*
 
 even with zero artificial light, the sky is not black: natural airglow, zodiacal light, unresolved stars and galaxies, scattered moonlight, and thermal IR emission remain and vary with wavelength, direction, and time. satellite light-pollution maps are a screening tool, not a replacement for calibrated ground-based sky monitoring.

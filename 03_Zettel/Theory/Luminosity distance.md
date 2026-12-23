@@ -23,7 +23,7 @@ $$d_L(z) = (1+z)\frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega
 
 ## the derivation (notes pp. 0.25-0.26)
 
-![obscos_notes_s0_p025b.png](../../assets/images/obscos_notes_s0_p025b.png)
+![obscos notes s0 p025b](../../assets/images/obscos_notes_s0_p025b.png)
 *Geometry for the luminosity distance: the source Q at the origin emits at $t_e$; the telescope at comoving $r_0$ subtends $d\Omega$, with sides $r_0d\theta$ and $r_0\sin\theta\, d\phi$ (course notes, Section 0, p. 0.25).*
 
 assumptions: put the **source** at the origin and the observer at $r_0$ (the RW metric is homogeneous, so this is allowed); isotropic emission.
@@ -61,7 +61,7 @@ my check, astropy `Planck18` (flat, $H_0 = 67.66$, $\Omega_m = 0.3097$), $\mu = 
 
 so a SN Ia at $z = 1$ with $M = -19.3$ has $m \approx 24.9$ (before any K-correction).
 
-![obs_dist-69.png](../../assets/images/obs_dist-69.png)
+![obs dist-69](../../assets/images/obs_dist-69.png)
 *$D_L/D_H$ against $z$ for $(\Omega_M, \Omega_\Lambda) = (1,0), (0.05,0), (0.2,0.8), (0.3,0.7)$, after Hogg 1999, with $D_L = \sqrt{L/4\pi S} = (1+z)D_M = (1+z)^2D_A$; unlike $D_A$ it keeps increasing (distance lecture slides, slide 69).*
 
 ## monochromatic fluxes
@@ -124,13 +124,7 @@ surface brightness: $\sigma \propto S/\theta^2 \propto d_A^2/d_L^2 = (1+z)^{-4}$
 - table recomputed with one stated cosmology (old values were mixed); added the notes' derivation (source at origin, $dA = r_0^2 d\Omega$), monochromatic form, figures, sources, oral questions.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Luminosity distance**. "Luminosity distance DL is defined in terms of the relationship between the absolute magnitude M and apparent magnitude m of an astronomical object. M = m − 5 log 10 ⁡ D L 10 pc $M=m-5\log _{10}{\frac {D_{L}}{10\,{\text{pc}}}}\!\,$ which gives: D L = 10 ( m − M ) 5 + 1 $D_{L}=10^{ {\frac {(m-M)}{5}}+1}$ where DL is measured in parsecs." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity_distance))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Angular diameter distance]]

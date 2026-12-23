@@ -16,7 +16,7 @@ Wikipedia ([Shape of the universe](https://en.wikipedia.org/wiki/Shape_of_the_un
 
 the professor (notes Section 0, pp. 0.8-0.9; Rodighiero slides, Chapter 0, slide 10): "$k$ is the curvature constant, it does not vary with time, and for the time being can be set to either 0, -1 or +1 (corresponding to flat Euclidean, open hyperbolic, and closed spherical models). However its precise physical meaning and value will become clear after setting up the dynamical conditions". closed universes have finite volume, and a light ray sent in any direction is "deflected by gravity onto a circular orbit all around the Universe" (p. 0.9).
 
-![obscos_notes_s0_p008.png](../../assets/images/obscos_notes_s0_p008.png)
+![obscos notes s0 p008](../../assets/images/obscos_notes_s0_p008.png)
 *Triangles on surfaces of positive, negative and zero curvature: angle sums above, below and equal to 180 degrees (course notes, Section 0, p. 0.8).*
 
 ---
@@ -134,13 +134,7 @@ about seven times the comoving distance to the last scattering surface ($\approx
 - Planck $\Omega_K$ quoted with the paper's full value; added the professor's dimensional $k$ (0.7bis) and curvature radius (0.9); added figure, sources, oral questions.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Shape of the universe**. "In physical cosmology, the shape of the universe refers to both its local geometry and cosmic topology. Local geometry is defined primarily by its curvature, general relativity explains how spatial curvature (local geometry) is constrained by gravity." ([Wikipedia](https://en.wikipedia.org/wiki/Shape_of_the_universe))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Density parameters and flatness]]

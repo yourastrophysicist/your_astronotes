@@ -92,5 +92,5 @@ so aperture masking is "interferometry within a single telescope", same algorith
 
 ### Observational & Instrumental Diagnostics
 
-![Aperture_masking.jpg](../../assets/images/Aperture_masking.jpg)
+![Aperture masking](../../assets/images/Aperture_masking.jpg)
 *Non-redundant aperture mask (NRM) geometry placed in the pupil plane of a single telescope, converting the pupil into an interferometric array with unique baseline vectors.*

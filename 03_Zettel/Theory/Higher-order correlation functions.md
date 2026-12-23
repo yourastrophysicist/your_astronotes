@@ -46,7 +46,7 @@ with $Q$ roughly constant. it says triplets are built out of products of pairs, 
 - "If the source positional distributions are Gaussian-distributed, then they are completely characterized by their two-point correlation function, or equivalently, by their power spectrum... the 3-point correlation function (or its Fourier counterpart, the bi-spectrum) is important because it is the lowest-order statistic that can distinguish between Gaussian and non-Gaussian perturbations" (notes p. 1.7).
 - the bispectrum is "useful for looking for non-Gaussian fluctuation signatures in the statistics" (notes p. 1.33).
 
-![obscos_deck_ch1_s10.png](../../assets/images/obscos_deck_ch1_s10.png)
+![obscos deck ch1 s10](../../assets/images/obscos_deck_ch1_s10.png)
 *Extension to $n$-point correlation functions: the 3-point spatial and angular definitions with the reduced function $\zeta$ boxed in red, and the statements on completeness and statistical homogeneity (Rodighiero slides, Chapter 1, slide 10).*
 
 ## the ingredients behind measuring any of them
@@ -77,7 +77,7 @@ likely oral questions:
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
 - [[Counts-in-cells statistics]]
 - [[Topology of large-scale structure and the genus statistic]]
-- Primordial non-Gaussianity and bispectrum shapes
+- [[Primordial non-Gaussianity and bispectrum shapes]]
 - [[Bispectrum and triple correlation]]
 - [[Observational_Cosmology_MOC]]
 

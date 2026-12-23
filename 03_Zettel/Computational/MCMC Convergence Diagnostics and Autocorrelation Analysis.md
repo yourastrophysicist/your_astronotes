@@ -25,18 +25,26 @@ Compares between-chain variance to within-chain variance across independent walk
 $$\hat{R} = \sqrt{\frac{\text{Var}^+(\theta)}{W}} < 1.05$$
 Values close to 1.0 indicate proper mixing across the parameter space.
 
+## In our WASP-12 b report
+
+The 14-parameter joint TASTE+TESS fit uses `emcee` with 32 walkers for 100,000 steps; the longest integrated autocorrelation time is $\tau_{\mathrm{int}} = 375$ steps, giving a total chain length of $267\,\tau_{\mathrm{int}}$ ($> 50\,\tau_{\mathrm{int}}$), a discarded burn-in of 1126 steps, thinning by 65 ($48,672$ kept samples), and mean acceptance fraction $0.35$. See WASP-12 b Report Companion, every section and every choice explained.
+
 ## Related Notes
 - [[Affine-Invariant Ensemble MCMC with emcee]]
 - [[Marginalized Posterior Distributions and Corner Plots]]
 
 
 
+## Vault Connections
+
+- **Prof source**: Lesson 10 - MCMC.pdf
+
 ## Linked References
 
 - [[Laboratory Exercise - Joint Transit Modeling and MCMC Analysis]]
 - [[Affine-Invariant Ensemble MCMC with emcee]]
 - [[Marginalized Posterior Distributions and Corner Plots]]
-- Astrophysics Laboratory 2
-- Computational Astrophysics
+- [[Astrophysics_Laboratory_2_MOC]]
+- [[Computational_Astrophysics_MOC]]
 
 

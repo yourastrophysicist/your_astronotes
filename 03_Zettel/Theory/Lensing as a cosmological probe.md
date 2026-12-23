@@ -75,7 +75,7 @@ the fraction of strongly lensed sources rises with $\Omega_\Lambda$ (more volume
 
 ## figures
 
-![obscos_notes_s2_p131b.png](../../assets/images/obscos_notes_s2_p131b.png)
+![obscos notes s2 p131b](../../assets/images/obscos_notes_s2_p131b.png)
 *Constraints in the $\Omega_m$-$\sigma_8$ plane from the CFHT Legacy Survey weak lensing data (6.5 deg$^2$, 450,000 galaxies, $\Lambda = 0$ assumed): the elongated contour is the $\sigma_8$-$\Omega_m$ degeneracy (course notes, Section 2, Fig. 21, p. 2.46).*
 
 ## what the professor stresses
@@ -130,34 +130,24 @@ likely oral questions:
 
 ## lecture slides and reference figures (Prof. Alessandro Pizzella)
 
-![gal_dm-51.png](../../assets/images/gal_dm-51.png)
+![gal dm-51](../../assets/images/gal_dm-51.png)
 
-![gal_dm-52.png](../../assets/images/gal_dm-52.png)
+![gal dm-52](../../assets/images/gal_dm-52.png)
 
-![gal_dm-53.png](../../assets/images/gal_dm-53.png)
+![gal dm-53](../../assets/images/gal_dm-53.png)
 
-![gal_dm-54.png](../../assets/images/gal_dm-54.png)
+![gal dm-54](../../assets/images/gal_dm-54.png)
 
-![gal_dm-55.png](../../assets/images/gal_dm-55.png)
+![gal dm-55](../../assets/images/gal_dm-55.png)
 
-![gal_dm-56.png](../../assets/images/gal_dm-56.png)
+![gal dm-56](../../assets/images/gal_dm-56.png)
 
-![gal_dm-57.png](../../assets/images/gal_dm-57.png)
+![gal dm-57](../../assets/images/gal_dm-57.png)
 
-![gal_dm-58.png](../../assets/images/gal_dm-58.png)
+![gal dm-58](../../assets/images/gal_dm-58.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Gravitational lens|500](https://commons.wikimedia.org/wiki/Special:FilePath/A_Horseshoe_Einstein_Ring_from_Hubble.JPG?width=600)
-*Lead figure of the Wikipedia article Gravitational lens* ([Commons file page](https://commons.wikimedia.org/wiki/File:A_Horseshoe_Einstein_Ring_from_Hubble.JPG), Lensshoe_hubble.jpg: ESA/Hubble & NASA derivative work: Bulwersator (talk), Public domain, as used on the Wikipedia article [Gravitational lens](https://en.wikipedia.org/wiki/Gravitational_lens))
-
-- **Gravitational lens**. "A gravitational lens is matter, such as a cluster of galaxies or a point particle, in sufficient quantity and density to bend light noticeably from a distant source as it travels toward an observer. The amount of gravitational lensing is described by Albert Einstein's general theory of relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Gravitational_lens))
-- **Strong Lensing by Galaxies**. "Strong lensing is a powerful tool to address three major astrophysical issues: understanding the spatial distribution of mass at kpc and sub-kpc scale, where baryons and dark matter interact to shape galaxies as we see them; determining the overall geometry, content, and kinematics of the universe; studying distant galaxies, black holes, and active nuclei that are too small or too faint to be resolved or detected with current instrumentation." ([arXiv:1003.5567](https://arxiv.org/abs/1003.5567))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Gravitational lensing - intro]]
@@ -165,4 +155,5 @@ likely oral questions:
 - [[Strong vs weak lensing]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

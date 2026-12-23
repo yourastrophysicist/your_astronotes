@@ -53,10 +53,10 @@ in hotter stars (B, A, F), Na is mostly ionised; the Na I D lines are weak or ab
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide20_stellar_spectra_n_m_e.png](../../assets/images/spec_slide20_stellar_spectra_n_m_e.png)
+![spec slide20 stellar spectra n m e](../../assets/images/spec_slide20_stellar_spectra_n_m_e.png)
 *Stellar spectra, absorption from level n to m, Na I lines, Ciroi's slides* (slide 20)
 
-![wiki_Fraunhofer_lines.png](../../assets/images/wiki_Fraunhofer_lines.png)
+![wiki Fraunhofer lines](../../assets/images/wiki_Fraunhofer_lines.png)
 *[Fraunhofer lines.svg](https://commons.wikimedia.org/wiki/File:Fraunhofer_lines.svg), Fraunhofer_lines.jpg: nl:Gebruiker:MaureenV Spectrum-sRGB.svg: Phrood~commonswik, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -71,18 +71,12 @@ in hotter stars (B, A, F), Na is mostly ionised; the Na I D lines are weak or ab
 - [[MK luminosity classes]]
 - [[Why the Sequence OBAFGKM]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, p. 16
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Alkali metal**. "The alkali metals consist of the chemical elements lithium (Li), sodium (Na), potassium (K), rubidium (Rb), caesium (Cs), and francium (Fr). Together with hydrogen they constitute group 1, which lies in the s-block of the periodic table. All alkali metals have their outermost electron in an s-orbital: this shared electron configuration results in them having very similar characteristic properties." ([Wikipedia](https://en.wikipedia.org/wiki/Alkali_metal))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Energy level diagrams Grotrian]]
@@ -90,4 +84,5 @@ in hotter stars (B, A, F), Na is mostly ionised; the Na I D lines are weak or ab
 - [[Pauli principle and electron configurations]]
 - [[Sodium population vs T]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

@@ -6,19 +6,17 @@ scientific Python development requires structuring scripts into modular, install
 
 ## standard package directory layout
 
-```
-daneel/
-├── pyproject.toml         # unified package configuration and metadata
-├── src/
-│   └── daneel/            # importable source package
-│       ├── __init__.py
-│       ├── core/          # orbital mechanics and physics
-│       ├── models/        # Mandel & Agol transit models
-│       └── retrieval/     # TauREx wrappers and MCMC
-├── tests/                 # pytest test suite
-├── docs/                  # Sphinx documentation
-└── Dockerfile
-```
+- `daneel/`
+  - `pyproject.toml`, unified package configuration and metadata
+  - `src/`
+    - `daneel/`, the importable source package
+      - `__init__.py`
+      - `core/`, orbital mechanics and physics
+      - `models/`, Mandel & Agol transit models
+      - `retrieval/`, TauREx wrappers and MCMC
+  - `tests/`, pytest test suite
+  - `docs/`, Sphinx documentation
+  - `Dockerfile`
 
 ## modern pyproject.toml specification
 
@@ -61,17 +59,21 @@ favoring object-oriented encapsulation:
 
 ## see also
 
-- Computational Astrophysics
-- 03 Modular Python Software Architecture and Packaging
+- [[Computational_Astrophysics_MOC]]
+- [[03_Modular_Python_Software_Architecture_and_Packaging]]
 - [[Python Class Architecture for Astronomical Pipelines]]
 - [[Distributed version control DAG and GitLab workflows]]
 
 
 
+## Vault Connections
+
+- **Prof source**: POD_CA25_Laboratory_PyModule.pdf, slides 9 to 17
+
 ## Linked References
 
 - [[Distributed version control DAG and GitLab workflows]]
 - [[Linux containers and Docker architecture in astrophysics]]
-- Computational Astrophysics
+- [[Computational_Astrophysics_MOC]]
 
 

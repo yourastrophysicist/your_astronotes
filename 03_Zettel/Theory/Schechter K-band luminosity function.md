@@ -37,10 +37,6 @@ with $\phi^\ast = 0.0166\, h^3\, \text{Mpc}^{-3}$, the number density of $L^\ast
 
 $\alpha = -0.81$ is *flatter* than the typical optical LF ($\alpha \sim -1.2$). that is because K-band is biased toward older, more massive populations, so the dwarf-galaxy contribution to $\alpha$ is suppressed. the *intrinsic* faint-end slope at fixed stellar mass is steeper.
 
-## where it goes wrong
-
-- the K band follows stellar mass best, but the faint end is still incomplete for low surface brightness galaxies.
-
 ## connections
 
 - the form: [[Schechter function]], [[Schechter function in magnitudes]]
@@ -55,15 +51,6 @@ $\alpha = -0.81$ is *flatter* than the typical optical LF ($\alpha \sim -1.2$). 
 - Cirasuolo et al. 2010 (K-band LF to $z \sim 4$)
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Luminosity function (astronomy)**. "In astronomy, a luminosity function gives the number of stars or galaxies per luminosity interval. Luminosity functions are used to study the properties of large groups or classes of objects, such as the stars in clusters or the galaxies in the Local Group. Note that the term "function" is slightly misleading, and the luminosity function might better be described as a luminosity distribution." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29))
-- **Shedding Light on the Galaxy Luminosity Function**. "From as early as the 1930s, astronomers have tried to quantify the statistical nature of the evolution and large-scale structure of galaxies by studying their luminosity distribution as a function of redshift - known as the galaxy luminosity function (LF)." ([arXiv:1106.2039](https://arxiv.org/abs/1106.2039))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

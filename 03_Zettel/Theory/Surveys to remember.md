@@ -67,24 +67,16 @@ sources: course notes Section 1 (Franceschini/Rodighiero), p. 1.2, 1.5, 1.8 to 1
 - instruments: [[Space and ground facilities relevant for OC]]
 - science results: [[Supernova Hubble diagram]], [[Color bimodality of galaxies]], [[CMB power spectrum]]
 
+
+
 ## changes 2026-11-29
 
 - added the section on the historical LSS surveys of Section 1 with verified references; noted that the 2005 BAO detection was shared with SDSS.
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Astronomical survey|500](https://commons.wikimedia.org/wiki/Special:FilePath/GOODS-South_field.jpg?width=600)
-*Lead figure of the Wikipedia article Astronomical survey* ([Commons file page](https://commons.wikimedia.org/wiki/File:GOODS-South_field.jpg), ESO/M. Hayes, CC BY 4.0, as used on the Wikipedia article [Astronomical survey](https://en.wikipedia.org/wiki/Astronomical_survey))
-
-- **Astronomical survey**. "An astronomical survey is a general map or image of a region of the sky (or of the whole sky) that lacks a specific observational target. Alternatively, an astronomical survey may comprise a set of images, spectra, or other observations of objects that share a common type or feature." ([Wikipedia](https://en.wikipedia.org/wiki/Astronomical_survey))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[High-z galaxies with JWST]]
 - [[Space and ground facilities relevant for OC]]
 - [[Observational_Cosmology_MOC]]
+
 

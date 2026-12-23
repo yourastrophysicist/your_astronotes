@@ -37,7 +37,7 @@ checks:
 
 moments give only a "crude description". the alternative is the whole $P_n(V)$, compared with simulations because analytic forms are hard (notes p. 1.39). Fig. 22 (QDOT survey of IRAS galaxies) compares data, a Poisson model and a CDM simulation for spheres of increasing radius.
 
-![obscos_deck_ch1_s70.png](../../assets/images/obscos_deck_ch1_s70.png)
+![obscos deck ch1 s70](../../assets/images/obscos_deck_ch1_s70.png)
 *Counts-in-cells distributions (number of cells against relative density) for QDOT IRAS galaxies, a CDM simulation and a Poisson distribution, for Gaussian spheres of increasing radius from top (a, "small spheres") to bottom (c, "large spheres"). the Poisson curve is too narrow and peaked; the data are broad and skewed for small cells and become more symmetric for large ones (Rodighiero slides, Chapter 1, slide 70; course notes Fig. 22, p. 1.40).*
 
 ## worked numbers

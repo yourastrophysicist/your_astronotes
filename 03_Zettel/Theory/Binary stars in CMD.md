@@ -46,108 +46,100 @@ the same trick works for higher multiples. triples and quadruples shift even fur
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p11_01.png](../../assets/images/LAntonino_p11_01.png)
+![LAntonino p11 01](../../assets/images/LAntonino_p11_01.png)
 *Figure P11-01: LAntonino_p11_01.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_02.png](../../assets/images/LAntonino_p11_02.png)
+![LAntonino p11 02](../../assets/images/LAntonino_p11_02.png)
 *Figure P11-02: LAntonino_p11_02.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_03.png](../../assets/images/LAntonino_p11_03.png)
+![LAntonino p11 03](../../assets/images/LAntonino_p11_03.png)
 *Figure P11-03: LAntonino_p11_03.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_04.png](../../assets/images/LAntonino_p11_04.png)
+![LAntonino p11 04](../../assets/images/LAntonino_p11_04.png)
 *Figure P11-04: LAntonino_p11_04.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_05.png](../../assets/images/LAntonino_p11_05.png)
+![LAntonino p11 05](../../assets/images/LAntonino_p11_05.png)
 *Figure P11-05: LAntonino_p11_05.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_06.png](../../assets/images/LAntonino_p11_06.png)
+![LAntonino p11 06](../../assets/images/LAntonino_p11_06.png)
 *Figure P11-06: LAntonino_p11_06.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_07.png](../../assets/images/LAntonino_p11_07.png)
+![LAntonino p11 07](../../assets/images/LAntonino_p11_07.png)
 *Figure P11-07: LAntonino_p11_07.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_08.png](../../assets/images/LAntonino_p11_08.png)
+![LAntonino p11 08](../../assets/images/LAntonino_p11_08.png)
 *Figure P11-08: LAntonino_p11_08.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_09.png](../../assets/images/LAntonino_p11_09.png)
+![LAntonino p11 09](../../assets/images/LAntonino_p11_09.png)
 *Figure P11-09: LAntonino_p11_09.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_10.png](../../assets/images/LAntonino_p11_10.png)
+![LAntonino p11 10](../../assets/images/LAntonino_p11_10.png)
 *Figure P11-10: LAntonino_p11_10.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_11.png](../../assets/images/LAntonino_p11_11.png)
+![LAntonino p11 11](../../assets/images/LAntonino_p11_11.png)
 *Figure P11-11: LAntonino_p11_11.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_12.png](../../assets/images/LAntonino_p11_12.png)
+![LAntonino p11 12](../../assets/images/LAntonino_p11_12.png)
 *Figure P11-12: LAntonino_p11_12.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_13.png](../../assets/images/LAntonino_p11_13.png)
+![LAntonino p11 13](../../assets/images/LAntonino_p11_13.png)
 *Figure P11-13: LAntonino_p11_13.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_14.png](../../assets/images/LAntonino_p11_14.png)
+![LAntonino p11 14](../../assets/images/LAntonino_p11_14.png)
 *Figure P11-14: LAntonino_p11_14.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_15.png](../../assets/images/LAntonino_p11_15.png)
+![LAntonino p11 15](../../assets/images/LAntonino_p11_15.png)
 *Figure P11-15: LAntonino_p11_15.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_16.png](../../assets/images/LAntonino_p11_16.png)
+![LAntonino p11 16](../../assets/images/LAntonino_p11_16.png)
 *Figure P11-16: LAntonino_p11_16.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_17.png](../../assets/images/LAntonino_p11_17.png)
+![LAntonino p11 17](../../assets/images/LAntonino_p11_17.png)
 *Figure P11-17: LAntonino_p11_17.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_18.png](../../assets/images/LAntonino_p11_18.png)
+![LAntonino p11 18](../../assets/images/LAntonino_p11_18.png)
 *Figure P11-18: LAntonino_p11_18.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_19.png](../../assets/images/LAntonino_p11_19.png)
+![LAntonino p11 19](../../assets/images/LAntonino_p11_19.png)
 *Figure P11-19: LAntonino_p11_19.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_20.png](../../assets/images/LAntonino_p11_20.png)
+![LAntonino p11 20](../../assets/images/LAntonino_p11_20.png)
 *Figure P11-20: LAntonino_p11_20.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_21.png](../../assets/images/LAntonino_p11_21.png)
+![LAntonino p11 21](../../assets/images/LAntonino_p11_21.png)
 *Figure P11-21: LAntonino_p11_21.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_22.png](../../assets/images/LAntonino_p11_22.png)
+![LAntonino p11 22](../../assets/images/LAntonino_p11_22.png)
 *Figure P11-22: LAntonino_p11_22.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_23.png](../../assets/images/LAntonino_p11_23.png)
+![LAntonino p11 23](../../assets/images/LAntonino_p11_23.png)
 *Figure P11-23: LAntonino_p11_23.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_24.png](../../assets/images/LAntonino_p11_24.png)
+![LAntonino p11 24](../../assets/images/LAntonino_p11_24.png)
 *Figure P11-24: LAntonino_p11_24.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![LAntonino_p11_25.png](../../assets/images/LAntonino_p11_25.png)
+![LAntonino p11 25](../../assets/images/LAntonino_p11_25.png)
 *Figure P11-25: LAntonino_p11_25.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![Lecture11_p15-15.png](../../assets/images/Lecture11_p15-15.png)
+![Lecture11 p15-15](../../assets/images/Lecture11_p15-15.png)
 *Figure P11-26: Lecture11_p15-15.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![Lecture11_p25-25.png](../../assets/images/Lecture11_p25-25.png)
+![Lecture11 p25-25](../../assets/images/Lecture11_p25-25.png)
 *Figure P11-27: Lecture11_p25-25.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![Lecture11_p35-35.png](../../assets/images/Lecture11_p35-35.png)
+![Lecture11 p35-35](../../assets/images/Lecture11_p35-35.png)
 *Figure P11-28: Lecture11_p35-35.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
-![Lecture11_p5-05.png](../../assets/images/Lecture11_p5-05.png)
+![Lecture11 p5-05](../../assets/images/Lecture11_p5-05.png)
 *Figure P11-29: Lecture11_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 11 - Binaries in Star Clusters.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Binary star|500](https://commons.wikimedia.org/wiki/Special:FilePath/Best_image_of_Alpha_Centauri_A_and_B.jpg?width=600)
-*Lead figure of the Wikipedia article Binary star* ([Commons file page](https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg), ESA/Hubble & NASA, CC BY 4.0, as used on the Wikipedia article [Binary star](https://en.wikipedia.org/wiki/Binary_star))
-
-- **Binary star**. "A binary star or binary star system is a system of two stars that are gravitationally bound to and in orbit around each other. Binary stars are among the most important objects in astrophysics because they allow direct measurement of stellar masses and test theories of stellar evolution." ([Wikipedia](https://en.wikipedia.org/wiki/Binary_star))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cluster binary fraction methods]]
 - [[Initial vs present-day mass function]]
 - [[White dwarf cooling sequence on the CMD]]
 - [[Stellar_Astrophysics_MOC]]
+
 

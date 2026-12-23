@@ -4,7 +4,7 @@ title: "Annual stellar parallax"
 ---
 the second rung of the cosmic distance ladder, calibrated entirely by Euclidean geometry. **annual stellar parallax** is the only direct, assumption-free geometric method for measuring distances to stars outside the solar system. every subsequent rung of the distance scale rests upon it.
 
-![sphereastro2-21.png](../../assets/images/sphereastro2-21.png)
+![sphereastro2-21](../../assets/images/sphereastro2-21.png)
 
 ---
 
@@ -20,7 +20,7 @@ in real astrometry, proper motion (linear drift), annual parallax (periodic elli
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 7; 1.2 slides 26-27, 32.
 
-![sphereastro2-22.png](../../assets/images/sphereastro2-22.png)
+![sphereastro2-22](../../assets/images/sphereastro2-22.png)
 
 ---
 
@@ -41,7 +41,7 @@ $$\boxed{\, d(\text{pc}) = \frac{1}{p(\text{arcsec})} \,}$$
 - $d = 1000$ pc ($1$ kpc) $\implies p = 0.001'' = 1$ mas.
 - $d = 8$ kpc (Galactic Center) $\implies p = 0.125$ mas $= 125\,\mu$as.
 
-![sphereastro2-23.png](../../assets/images/sphereastro2-23.png)
+![sphereastro2-23](../../assets/images/sphereastro2-23.png)
 
 ---
 
@@ -53,7 +53,7 @@ similar to aberration, the annual motion of Earth causes a star to trace out a *
   - at the ecliptic pole ($\beta = 90^\circ$): a circle of radius $p$.
   - in the ecliptic plane ($\beta = 0^\circ$): an oscillating straight line segment of length $2p$.
 
-![sphereastro2-24.png](../../assets/images/sphereastro2-24.png)
+![sphereastro2-24](../../assets/images/sphereastro2-24.png)
 
 ---
 
@@ -99,29 +99,20 @@ Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 7-9)
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_dist-07.png](../../assets/images/obs_dist-07.png)
+![obs dist-07](../../assets/images/obs_dist-07.png)
 *Trigonometric parallax geometry: d(pc) = 1 / p(arcsec).*
 
-![obs_dist-08.png](../../assets/images/obs_dist-08.png)
+![obs dist-08](../../assets/images/obs_dist-08.png)
 *Historical breakthrough: Bessel 1838 measurement of 61 Cygni (p = 0.314 arcsec).*
 
-![obs_dist-09.png](../../assets/images/obs_dist-09.png)
+![obs dist-09](../../assets/images/obs_dist-09.png)
 *Space astrometry missions: Hipparcos (1 mas) and Gaia (10 micro-arcsec).*
 
-![obs_dist-10.png](../../assets/images/obs_dist-10.png)
+![obs dist-10](../../assets/images/obs_dist-10.png)
 *Lutz-Kelker statistical bias in parallax distance inversion d = 1/p.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar parallax|500](https://commons.wikimedia.org/wiki/Special:FilePath/Stellarparallax_parsec1.svg?width=600)
-*Lead figure of the Wikipedia article Stellar parallax* ([Commons file page](https://commons.wikimedia.org/wiki/File:Stellarparallax_parsec1.svg), Srain at English Wikipedia, Public domain, as used on the Wikipedia article [Stellar parallax](https://en.wikipedia.org/wiki/Stellar_parallax))
-
-- **Stellar parallax**. "Stellar parallax is the apparent shift of position (parallax) of any nearby star (or other object) against the background of distant stars. By extension, it is a method for determining the distance to the star through trigonometry, the stellar parallax method." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_parallax))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -139,4 +130,5 @@ Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 7-9)
 - [[Variable stars as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

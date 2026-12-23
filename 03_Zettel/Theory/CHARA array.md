@@ -16,7 +16,8 @@ the **Center for High Angular Resolution Astronomy** array on Mt. Wilson, Califo
 
 ## why six telescopes
 
-![CHARA_array.jpg](../../assets/images/CHARA_array.jpg)
+![CHARA array](../../assets/images/CHARA_array.jpg)
+
 
 with $N = 6$ telescopes:
 - $N(N-1)/2 = 15$ unique baselines simultaneously

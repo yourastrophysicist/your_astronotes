@@ -16,11 +16,11 @@ On the Color-Magnitude Diagram (CMD) of a cluster, the Main Sequence (MS) is typ
 *   The Main Sequence abruptly shifts or bends toward bluer colors by about $\Delta(m_{\text{F606W}} - m_{\text{F814W}}) \sim 0.05$ mag.
 *   A localized dip (deficiency) in stellar number counts occurs at this exact luminosity range.
 
-![Figure 6: CMD of NGC 2158 corrected for differential reddening. Panel (b) shows the zoom-in of the M-dwarf discontinuity on the low MS, and panel (c) shows the rotated CMD where the reference line is vertical.](../../assets/images/marchuk_2026_fig6.png)
+![marchuk 2026 fig6](../../assets/images/marchuk_2026_fig6.png)
 
 This gap is the cluster counterpart to the **Jao Gap**—a feature first identified by Jao et al. (2018) in the local Galactic field population. The discovery in NGC 2158 represents the first time this feature has been confirmed within a coeval (same age) and chemically homogeneous stellar cluster.
 
-![Figure 7: Zoomed-in view of the observed CMD (left) around the M-dwarf discontinuity compared to a simulated CMD (right) generated with artificial stars. The blue solid line is the MS fiducial, and the dashed line represents the binary sequence.](../../assets/images/marchuk_2026_fig7.png)
+![marchuk 2026 fig7](../../assets/images/marchuk_2026_fig7.png)
 
 ---
 
@@ -28,18 +28,9 @@ This gap is the cluster counterpart to the **Jao Gap**—a feature first identif
 
 This discontinuity is not an observational artifact; it is driven by a fundamental change in the interior structure of low-mass stars as they transition from being partly convective to **fully convective**.
 
-```
-    Partly Convective Star (> 0.35 M⊙)          Fully Convective Star (< 0.35 M⊙)
-        
-          /=========\  <- Envelope                   /=========\
-         /  ~~~~~~~  \    (Convective)              /  ~~~~~~~  \
-        |  ~~~~~~~~~  |                            |  ~~~~~~~~~  |
-        |   +-----+   |                            |  ~~~~~~~~~  |  Entire star
-        |   | (R) |   | <- Core                    |  ~~~~~~~~~  |  is convective
-        |   +-----+   |    (Radiative)             |  ~~~~~~~~~  |
-         \           /                              \  ~~~~~~~  /
-          \=========/                                \=========/
-```
+![m dwarf convective interiors](../../assets/images/m_dwarf_convective_interiors.png)
+
+*Schematic interiors. Above about 0.35 M☉ a radiative core sits inside a convective envelope; below it the star is convective throughout (Chabrier & Baraffe 1997).*
 
 ### Step 1: The Transition Zone
 Stars with masses $M > 0.35 M_\odot$ possess a radiative core surrounded by a convective envelope. Stars with $M < 0.35 M_\odot$ do not have a radiative core; they are convective from center to surface. The boundary between these regimes is governed by the Schwarzschild criterion:

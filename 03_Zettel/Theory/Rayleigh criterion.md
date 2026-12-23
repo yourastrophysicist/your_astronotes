@@ -9,7 +9,7 @@ The criterion states:
 	two point sources are just resolved when the **central maximum** of one source's Airy disk
 		coincides with the **first diffraction minimum** of the other source's Airy disk
 
-![Pasted image 20260405183557.png](../../assets/images/Pasted%20image%2020260405183557.png)
+![Pasted image 20260405183557](../../assets/images/Pasted%20image%2020260405183557.png)
 <font color="#bfbfbf">Left: two point sources well resolved. Centre: Rayleigh limit — the first minimum of one coincides with the maximum of the other. Right: unresolved — the two maxima blend into one.</font>
 
 ---
@@ -80,16 +80,7 @@ For **X-ray telescopes**:
 	see [[Angular Resolution]] and [[Point Spread Function (PSF)]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Angular resolution|500](https://commons.wikimedia.org/wiki/Special:FilePath/Event_Horizon_Telescope_and_Apollo_16.png?width=600)
-*Lead figure of the Wikipedia article Angular resolution* ([Commons file page](https://commons.wikimedia.org/wiki/File:Event_Horizon_Telescope_and_Apollo_16.png), Codehydro (Alexander Zhikun He), CC BY-SA 4.0, as used on the Wikipedia article [Angular resolution](https://en.wikipedia.org/wiki/Angular_resolution))
-
-- **Angular resolution**. "Angular resolution describes the ability of any image-forming device such as an optical or radio telescope, a microscope, a camera, or an eye, to distinguish small details of an object, thereby making it a major determinant of image resolution. It is used in optics applied to light waves, in antenna theory applied to radio waves, and in acoustics applied to sound waves." ([Wikipedia](https://en.wikipedia.org/wiki/Angular_resolution))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Adaptive optics overview]]
@@ -99,4 +90,5 @@ For **X-ray telescopes**:
 - [[Single slit diffraction]]
 - [[Telescope resolving power]]
 - [[Lab_High-Energy_MOC]]
+
 

@@ -51,7 +51,7 @@ Ca II also has a strong NIR triplet at $8498, 8542, 8662$ Å from $3\,^2D \to 4\
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ca II ($1s^22s^22p^63s^23p^64s^1$): ground $4\,^2S_{1/2}$, first excited $3\,^2D_{3/2,5/2}$ at 1.69 and 1.70 eV, then $4\,^2P_{1/2,3/2}$ at 3.12 and 3.15 eV. Levels 1 to 3 give H and K, levels 2 to 3 the red triplet CaT (Ciroi's notes, p. 30 to Ciroi's notes, p. 32). With $P_e = 1$ Pa, $N_1/N_0 \simeq 0.0666\,(u_1/u_0)T^{5/2}e^{-70935.128/T}$ ($\chi_0 = 6.113$ eV), $N_2/N_1 \simeq 0.0666\,(u_2/u_1)T^{5/2}e^{-137750.844/T}$ ($\chi_1 = 11.871$ eV), and for CaT $N_{12}/N_1 = (10/u_1)e^{-19726.765/T}$.
+Ca II ($1s^22s^22p^63s^23p^64s^1$): ground $4\,^2S_{1/2}$, first excited $3\,^2D_{3/2,5/2}$ at 1.69 and 1.70 eV, then $4\,^2P_{1/2,3/2}$ at 3.12 and 3.15 eV. Levels 1 to 3 give H and K, levels 2 to 3 the red triplet CaT (notes p. 30 to notes p. 32). With $P_e = 1$ Pa, $N_1/N_0 \simeq 0.0666\,(u_1/u_0)T^{5/2}e^{-70935.128/T}$ ($\chi_0 = 6.113$ eV), $N_2/N_1 \simeq 0.0666\,(u_2/u_1)T^{5/2}e^{-137750.844/T}$ ($\chi_1 = 11.871$ eV), and for CaT $N_{12}/N_1 = (10/u_1)e^{-19726.765/T}$.
 
 Two observational points from the notes:
 - In F, G and K stars K and H are both strong. Towards hotter stars K fades while H seems to strengthen, because H (3968.5 Å) blends with H$\varepsilon$ (3970.1 Å), which grows as the Balmer lines grow.
@@ -61,26 +61,18 @@ Two observational points from the notes:
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-14_the_calcium_partition_functions_calculated_by.png](../../assets/images/spec_notes_fig2-14_the_calcium_partition_functions_calculated_by.png)
-*Figure 2.14 of Ciroi's notes: The calcium partition functions calculated by Irwin (1981).* (Ciroi's notes, p. 33)
+![spec notes fig2-14 the calcium partition functions calculated by](../../assets/images/spec_notes_fig2-14_the_calcium_partition_functions_calculated_by.png)
+*Figure 2.14 of Ciroi's notes: The calcium partition functions calculated by Irwin (1981).* (notes p. 33)
 
-![spec_notes_fig2-15_the_population_of_the_fundamental_and.png](../../assets/images/spec_notes_fig2-15_the_population_of_the_fundamental_and.png)
-*Figure 2.15 of Ciroi's notes: The population of the fundamental and the first excited levels of Ca II.* (Ciroi's notes, p. 33)
+![spec notes fig2-15 the population of the fundamental and](../../assets/images/spec_notes_fig2-15_the_population_of_the_fundamental_and.png)
+*Figure 2.15 of Ciroi's notes: The population of the fundamental and the first excited levels of Ca II.* (notes p. 33)
 
-![spec_notes_fig2-16_ca_ii_k_and_h_lines.png](../../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png)
-*Figure 2.16 of Ciroi's notes: Ca II K and H lines in different spectral types. The dashed vertical lines indicate their positions. The Y axis is in arbitrary units to make the comparison easier.* (Ciroi's notes, p. 34)
+![spec notes fig2-16 ca ii k and h lines](../../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png)
+*Figure 2.16 of Ciroi's notes: Ca II K and H lines in different spectral types. The dashed vertical lines indicate their positions. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 34)
 
-![spec_notes_fig2-17_a_comparison_between_a_g_star.png](../../assets/images/spec_notes_fig2-17_a_comparison_between_a_g_star.png)
-*Figure 2.17 of Ciroi's notes: A comparison between a G star (red) and an A star (blue) in the region of CaT.* (Ciroi's notes, p. 34)
+![spec notes fig2-17 a comparison between a g star](../../assets/images/spec_notes_fig2-17_a_comparison_between_a_g_star.png)
+*Figure 2.17 of Ciroi's notes: A comparison between a G star (red) and an A star (blue) in the region of CaT.* (notes p. 34)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Saha ionization equation**. "In physics, the Saha ionization equation is an expression that relates the ionization state of a gas in thermal equilibrium to the temperature and pressure. The equation is a result of combining ideas of quantum mechanics and statistical mechanics and is used to explain the spectral classification of stars. The expression was developed by physicist Meghnad Saha in 1920." ([Wikipedia](https://en.wikipedia.org/wiki/Saha_ionization_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -92,6 +84,13 @@ Two observational points from the notes:
 - [[Stellar spectra and spectral classification]]
 - [[Color-magnitude diagrams of clusters]]
 - [[Single stellar population SSP]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 30, 32, 33, 34
+
 ## Linked References
 
 - [[Calcium and CaII H+K]]

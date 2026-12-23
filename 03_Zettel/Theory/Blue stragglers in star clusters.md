@@ -42,104 +42,95 @@ historical note: sandage's 1953 paper was for years just an oddity. the BSS phen
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p12_01.png](../../assets/images/LAntonino_p12_01.png)
+![LAntonino p12 01](../../assets/images/LAntonino_p12_01.png)
 *Figure P12-01: LAntonino_p12_01.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_02.png](../../assets/images/LAntonino_p12_02.png)
+![LAntonino p12 02](../../assets/images/LAntonino_p12_02.png)
 *Figure P12-02: LAntonino_p12_02.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_03.png](../../assets/images/LAntonino_p12_03.png)
+![LAntonino p12 03](../../assets/images/LAntonino_p12_03.png)
 *Figure P12-03: LAntonino_p12_03.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_04.png](../../assets/images/LAntonino_p12_04.png)
+![LAntonino p12 04](../../assets/images/LAntonino_p12_04.png)
 *Figure P12-04: LAntonino_p12_04.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_05.png](../../assets/images/LAntonino_p12_05.png)
+![LAntonino p12 05](../../assets/images/LAntonino_p12_05.png)
 *Figure P12-05: LAntonino_p12_05.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_06.png](../../assets/images/LAntonino_p12_06.png)
+![LAntonino p12 06](../../assets/images/LAntonino_p12_06.png)
 *Figure P12-06: LAntonino_p12_06.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_07.png](../../assets/images/LAntonino_p12_07.png)
+![LAntonino p12 07](../../assets/images/LAntonino_p12_07.png)
 *Figure P12-07: LAntonino_p12_07.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_08.png](../../assets/images/LAntonino_p12_08.png)
+![LAntonino p12 08](../../assets/images/LAntonino_p12_08.png)
 *Figure P12-08: LAntonino_p12_08.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_09.png](../../assets/images/LAntonino_p12_09.png)
+![LAntonino p12 09](../../assets/images/LAntonino_p12_09.png)
 *Figure P12-09: LAntonino_p12_09.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_10.png](../../assets/images/LAntonino_p12_10.png)
+![LAntonino p12 10](../../assets/images/LAntonino_p12_10.png)
 *Figure P12-10: LAntonino_p12_10.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_11.png](../../assets/images/LAntonino_p12_11.png)
+![LAntonino p12 11](../../assets/images/LAntonino_p12_11.png)
 *Figure P12-11: LAntonino_p12_11.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_12.png](../../assets/images/LAntonino_p12_12.png)
+![LAntonino p12 12](../../assets/images/LAntonino_p12_12.png)
 *Figure P12-12: LAntonino_p12_12.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_13.png](../../assets/images/LAntonino_p12_13.png)
+![LAntonino p12 13](../../assets/images/LAntonino_p12_13.png)
 *Figure P12-13: LAntonino_p12_13.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_14.png](../../assets/images/LAntonino_p12_14.png)
+![LAntonino p12 14](../../assets/images/LAntonino_p12_14.png)
 *Figure P12-14: LAntonino_p12_14.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_15.png](../../assets/images/LAntonino_p12_15.png)
+![LAntonino p12 15](../../assets/images/LAntonino_p12_15.png)
 *Figure P12-15: LAntonino_p12_15.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_16.png](../../assets/images/LAntonino_p12_16.png)
+![LAntonino p12 16](../../assets/images/LAntonino_p12_16.png)
 *Figure P12-16: LAntonino_p12_16.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_17.png](../../assets/images/LAntonino_p12_17.png)
+![LAntonino p12 17](../../assets/images/LAntonino_p12_17.png)
 *Figure P12-17: LAntonino_p12_17.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_18.png](../../assets/images/LAntonino_p12_18.png)
+![LAntonino p12 18](../../assets/images/LAntonino_p12_18.png)
 *Figure P12-18: LAntonino_p12_18.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_19.png](../../assets/images/LAntonino_p12_19.png)
+![LAntonino p12 19](../../assets/images/LAntonino_p12_19.png)
 *Figure P12-19: LAntonino_p12_19.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_20.png](../../assets/images/LAntonino_p12_20.png)
+![LAntonino p12 20](../../assets/images/LAntonino_p12_20.png)
 *Figure P12-20: LAntonino_p12_20.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_21.png](../../assets/images/LAntonino_p12_21.png)
+![LAntonino p12 21](../../assets/images/LAntonino_p12_21.png)
 *Figure P12-21: LAntonino_p12_21.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_22.png](../../assets/images/LAntonino_p12_22.png)
+![LAntonino p12 22](../../assets/images/LAntonino_p12_22.png)
 *Figure P12-22: LAntonino_p12_22.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_23.png](../../assets/images/LAntonino_p12_23.png)
+![LAntonino p12 23](../../assets/images/LAntonino_p12_23.png)
 *Figure P12-23: LAntonino_p12_23.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_24.png](../../assets/images/LAntonino_p12_24.png)
+![LAntonino p12 24](../../assets/images/LAntonino_p12_24.png)
 *Figure P12-24: LAntonino_p12_24.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![LAntonino_p12_25.png](../../assets/images/LAntonino_p12_25.png)
+![LAntonino p12 25](../../assets/images/LAntonino_p12_25.png)
 *Figure P12-25: LAntonino_p12_25.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![Lecture12_p15-15.png](../../assets/images/Lecture12_p15-15.png)
+![Lecture12 p15-15](../../assets/images/Lecture12_p15-15.png)
 *Figure P12-26: Lecture12_p15-15.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![Lecture12_p25-25.png](../../assets/images/Lecture12_p25-25.png)
+![Lecture12 p25-25](../../assets/images/Lecture12_p25-25.png)
 *Figure P12-27: Lecture12_p25-25.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![Lecture12_p35-35.png](../../assets/images/Lecture12_p35-35.png)
+![Lecture12 p35-35](../../assets/images/Lecture12_p35-35.png)
 *Figure P12-28: Lecture12_p35-35.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
-![Lecture12_p5-05.png](../../assets/images/Lecture12_p5-05.png)
+![Lecture12 p5-05](../../assets/images/Lecture12_p5-05.png)
 *Figure P12-29: Lecture12_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 12 - Blue Stragglers & Exotic Objects.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Blue straggler|500](https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Straggler_HRD_globular_cluster.svg?width=600)
-*Sketch of HRD of a globular cluster, showing blue stragglers* ([Commons file page](https://commons.wikimedia.org/wiki/File:Blue_Straggler_HRD_globular_cluster.svg), RicHard-59, CC BY-SA 3.0, as used on the Wikipedia article [Blue straggler](https://en.wikipedia.org/wiki/Blue_straggler))
-
-- **Blue straggler**. "A blue straggler is a type of star that is more luminous and bluer than expected. Typically identified in a stellar cluster, they have a higher effective temperature than the main sequence turnoff point for the cluster, where ordinary stars begin to evolve towards the red giant branch. Blue stragglers were first discovered by Allan Sandage in 1953 while performing photometry of the stars in the globular cluster M3." ([Wikipedia](https://en.wikipedia.org/wiki/Blue_straggler))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Blue straggler formation channels]]
@@ -148,4 +139,5 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Initial vs present-day mass function]]
 - [[Yellow stragglers and sub-subgiants]]
 - [[Stellar_Astrophysics_MOC]]
+
 

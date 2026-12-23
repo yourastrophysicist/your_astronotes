@@ -125,11 +125,11 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-![paper_wolfire2010_fig1.png](../../assets/images/paper_wolfire2010_fig1.png)
+![paper wolfire2010 fig1](../../assets/images/paper_wolfire2010_fig1.png)
 
 *Layered structure of an FUV-illuminated cloud: H I outside, then H₂ with C⁺ (the CO-dark gas), then C, and CO in the core inside R_CO. Wolfire, Hollenbach & McKee (2010), Fig. 1, [arXiv:1004.5401](https://arxiv.org/abs/1004.5401).*
 
-![paper_wolfire2010_fig4.png](../../assets/images/paper_wolfire2010_fig4.png)
+![paper wolfire2010 fig4](../../assets/images/paper_wolfire2010_fig4.png)
 
 *Computed PDR model for a 10⁶ M☉ cloud with G₀′ = 10: gas temperature (top) and abundances of C⁺, C⁰, OH and CO (bottom) against A_V. C⁺ converts to CO near A_V ≈ 1, and the H₂ layer starts further out. Wolfire et al. (2010), Fig. 4.*
 
@@ -172,19 +172,21 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
 
 ## 8. Course Slides and Figures
 
-![gal_ism-24.png](../../assets/images/gal_ism-24.png)
+![gal ism-24](../../assets/images/gal_ism-24.png)
 *Figure 1 - PDR onion-skin stratification diagram from Tielens & Hollenbach (1985).*
 
-![gal_ism-25.png](../../assets/images/gal_ism-25.png)
+![gal ism-25](../../assets/images/gal_ism-25.png)
 *Figure 2 - Fine-structure energy level diagrams for C II and O I.*
 
-![gal_ism-26.png](../../assets/images/gal_ism-26.png)
+![gal ism-26](../../assets/images/gal_ism-26.png)
 *Figure 3 - Heating and cooling rates as a function of depth into the cloud.*
+
+
 
 <!-- spec-figures -->
 ## Figures
 
-![wiki_STScI_01F686BHJ60D8GR8VVRMA21V8J.png](../../assets/images/wiki_STScI_01F686BHJ60D8GR8VVRMA21V8J.png)
+![wiki STScI 01F686BHJ60D8GR8VVRMA21V8J](../../assets/images/wiki_STScI_01F686BHJ60D8GR8VVRMA21V8J.png)
 *lead figure of the Wikipedia article [Photodissociation region](https://en.wikipedia.org/wiki/Photodissociation_region). [STScI-01F686BHJ60D8GR8VVRMA21V8J.png](https://commons.wikimedia.org/wiki/File:STScI-01F686BHJ60D8GR8VVRMA21V8J.png), Jason Champion (CNRS), Pam Jeffries (STScI), PDRs4ALL ERS Team, CC0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -192,17 +194,6 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Photodissociation region|500](https://commons.wikimedia.org/wiki/Special:FilePath/STScI-01F686BHJ60D8GR8VVRMA21V8J.png?width=600)
-*The image shows the 4 primary zones of a photodissociation region: the molecular zone, the dissociation front, the ionization front, and the fully ionized flow of gas* ([Commons file page](https://commons.wikimedia.org/wiki/File:STScI-01F686BHJ60D8GR8VVRMA21V8J.png), Jason Champion (CNRS), Pam Jeffries (STScI), PDRs4ALL ERS Team, CC0, as used on the Wikipedia article [Photodissociation region](https://en.wikipedia.org/wiki/Photodissociation_region))
-
-- **Photodissociation region**. "In astrophysics, photodissociation regions (or photon-dominated regions, PDRs) are predominantly neutral regions of the interstellar medium in which far ultraviolet photons strongly influence the gas chemistry and act as the most important source of heat." ([Wikipedia](https://en.wikipedia.org/wiki/Photodissociation_region))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cooling curve]]
@@ -211,4 +202,5 @@ $$\Gamma_{\rm tot}(A_V) = \Lambda_{\rm tot}(A_V, T_{\rm gas})$$
 - [[Molecular clouds]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

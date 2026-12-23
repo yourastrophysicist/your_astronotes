@@ -56,7 +56,7 @@ modern photoionisation codes (Cloudy, MAPPINGS V, MOCASSIN) solve the full ionis
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig8-01_the_ionization_degree_as_a_function.png](../../assets/images/spec_notes_fig8-01_the_ionization_degree_as_a_function.png)
+![spec notes fig8-01 the ionization degree as a function](../../assets/images/spec_notes_fig8-01_the_ionization_degree_as_a_function.png)
 *Figure 8.1 of Ciroi's notes: ionisation degree against distance for an O5 V and a B0 V star, CLOUDY models.* (notes p. 104)
 <!-- /spec-figures -->
 
@@ -70,21 +70,12 @@ modern photoionisation codes (Cloudy, MAPPINGS V, MOCASSIN) solve the full ionis
 - [[Ionisation stratification]]
 - [[Saha ionisation equation]] — LTE analogue
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf, slides 20 to 37
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Photoionization|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_green_filaments_20150402.jpg?width=600)
-*Lead figure of the Wikipedia article Photoionization* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hubble_green_filaments_20150402.jpg), NASA, ESA, Galaxy Zoo Team and William Keel (University of Alabama, USA), Public domain, as used on the Wikipedia article [Photoionization](https://en.wikipedia.org/wiki/Photoionization))
-
-- **Photoionization**. "Photoionization is the physical process in which an ion is formed from the interaction of a photon with an atom or molecule." ([Wikipedia](https://en.wikipedia.org/wiki/Photoionization))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BPT diagram]]
@@ -107,4 +98,5 @@ modern photoionisation codes (Cloudy, MAPPINGS V, MOCASSIN) solve the full ionis
 - [[Stromgren sphere]]
 - [[Supernova remnant spectroscopy]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

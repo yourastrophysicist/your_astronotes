@@ -10,12 +10,12 @@ Gibbs sampling (Geman & Geman 1984) is a special case of the Metropolis-Hastings
 
 Let $\theta = (\theta_1, \theta_2, \dots, \theta_k)^T$ be a $k$-dimensional parameter vector. At step $t+1$, the algorithm updates each coordinate sequentially while conditioning on the most recent values of all other coordinates:
 
-$$\theta_1^{(t+1)} \sim p\left(\theta_1 \,\middle \mid \, \theta_2^{(t)}, \theta_3^{(t)}, \dots, \theta_k^{(t)}, D\right)$$
-$$\theta_2^{(t+1)} \sim p\left(\theta_2 \,\middle \mid \, \theta_1^{(t+1)}, \theta_3^{(t)}, \dots, \theta_k^{(t)}, D\right)$$
+$$\theta_1^{(t+1)} \sim p\left(\theta_1 \,\middle\vert \, \theta_2^{(t)}, \theta_3^{(t)}, \dots, \theta_k^{(t)}, D\right)$$
+$$\theta_2^{(t+1)} \sim p\left(\theta_2 \,\middle\vert \, \theta_1^{(t+1)}, \theta_3^{(t)}, \dots, \theta_k^{(t)}, D\right)$$
 $$\vdots$$
-$$\theta_j^{(t+1)} \sim p\left(\theta_j \,\middle \mid \, \theta_{<j}^{(t+1)}, \theta_{>j}^{(t)}, D\right)$$
+$$\theta_j^{(t+1)} \sim p\left(\theta_j \,\middle\vert \, \theta_{<j}^{(t+1)}, \theta_{>j}^{(t)}, D\right)$$
 $$\vdots$$
-$$\theta_k^{(t+1)} \sim p\left(\theta_k \,\middle \mid \, \theta_1^{(t+1)}, \dots, \theta_{k-1}^{(t+1)}, D\right)$$
+$$\theta_k^{(t+1)} \sim p\left(\theta_k \,\middle\vert \, \theta_1^{(t+1)}, \dots, \theta_{k-1}^{(t+1)}, D\right)$$
 
 ## Proof as a Special Case of Metropolis-Hastings
 
@@ -42,17 +42,21 @@ Every proposed move in Gibbs sampling is accepted without rejection.
 - **Hierarchical Models**: Alternating between updating latent individual supernova distances and global cosmological parameters ($\Omega_m, w$).
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 05 Monte Carlo Metropolis Hastings and MCMC Convergence Diagnostics
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]]
 - [[Metropolis-Hastings algorithm and detailed balance]]
 - [[MCMC convergence diagnostics and Gelman-Rubin statistic]]
 
 
+
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 106 to 108 and notes_liguori_astrostatistics.pdf, Chapter 4
 
 ## Linked References
 
 - [[MCMC convergence diagnostics and Gelman-Rubin statistic]]
 - [[Metropolis-Hastings algorithm and detailed balance]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

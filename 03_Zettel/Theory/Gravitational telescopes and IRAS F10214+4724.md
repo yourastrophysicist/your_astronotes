@@ -32,7 +32,7 @@ checks:
 
 ## figures
 
-![obscos_notes_s2_p115.png](../../assets/images/obscos_notes_s2_p115.png)
+![obscos notes s2 p115](../../assets/images/obscos_notes_s2_p115.png)
 *HST Planetary Camera images of IRAS F10214+4724 at $z = 2.28$: wide field, zoom, and an isothermal lens model (panels e, f); component 2 is the elliptical lensing galaxy at $z \sim 1$, components 3 and 4 are field galaxies (course notes, Section 2, Fig. 14, p. 2.30).*
 
 ## other course examples

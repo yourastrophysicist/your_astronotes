@@ -273,6 +273,8 @@ if i had to compress chapter 5 into a paragraph for the oral:
 - previous: [[Ch 4 - Spacetime Curvature]]
 - next: [[Ch 6 - Black Holes]]
 
+
+
 ## Linked References
 
 - [[Bianchi identities]]
@@ -283,4 +285,5 @@ if i had to compress chapter 5 into a paragraph for the oral:
 - [[Stress-energy tensor]]
 - [[Trace-reversed Einstein equations]]
 - [[General_Relativity_MOC]]
+
 

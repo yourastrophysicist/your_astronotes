@@ -18,7 +18,7 @@ the procedure (originating with Hansen et al. 2007 for NGC 6397) is:
 
 ## NGC 6397 - the textbook case
 
-NGC 6397 is a metal-poor halo globular cluster ([Fe/H] $\approx -2.1$) and sits close enough that HST/ACS can reach its faint WDs. ![L06_p13_NGC6397_WDage.png](../../assets/images/L06_p13_NGC6397_WDage.png) Hansen et al. (2007) found
+NGC 6397 is a metal-poor halo globular cluster ([Fe/H] $\approx -2.1$) and sits close enough that HST/ACS can reach its faint WDs. ![L06 p13 NGC6397 WDage](../../assets/images/L06_p13_NGC6397_WDage.png) Hansen et al. (2007) found
 $$t_{\rm WDCS} = 11.47 \pm 0.47\;\text{Gyr},$$
 in striking agreement with the main-sequence turnoff age $t_{\rm MSTO} = 11.6 \pm 1.0$ Gyr. the agreement, derived from completely different stellar physics (degenerate cooling on one side, hydrogen burning and convective core overshooting on the other), is a strong validation of both methods.
 
@@ -50,17 +50,7 @@ at old ages, this is comparable to the sensitivity of the [[HR diagram]] main-se
 - [[Stellar_Astrophysics_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![White dwarf|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_A_and_B_Hubble_photo.editted.PNG?width=600)
-*Placed pointer to Sirius B* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.editted.PNG), NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester); modified by Bokus, Public domain, as used on the Wikipedia article [White dwarf](https://en.wikipedia.org/wiki/White_dwarf))
-
-- **White dwarf**. "A white dwarf is a very dense type of star: in an Earth-sized volume, it packs a mass that is comparable to the Sun. A white dwarf radiates light from residual heat and eventual crystallization, not from nuclear fusion. Stars like the Sun, whose mass is not high enough to collapse into a neutron star or black hole, are expected to become white dwarf stars later in their evolution." ([Wikipedia](https://en.wikipedia.org/wiki/White_dwarf))
-- **Evolutionary and pulsational properties of white dwarf stars**. "Abridged. White dwarf stars are the final evolutionary stage of the vast majority of stars, including our Sun. The study of white dwarfs has potential applications to different fields of astrophysics." ([arXiv:1007.2659](https://arxiv.org/abs/1007.2659))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Initial-final mass relation IFMR]]
@@ -70,4 +60,5 @@ at old ages, this is comparable to the sensitivity of the [[HR diagram]] main-se
 - [[White dwarf cooling theory]]
 - [[White dwarf mass-radius relation]]
 - [[Stellar_Astrophysics_MOC]]
+
 

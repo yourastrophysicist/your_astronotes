@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Temporal_coherence.gif](../../assets/images/Temporal_coherence.gif)
+![Temporal coherence](../../assets/images/Temporal_coherence.gif)
+
 
 No real light source emits a perfectly pure, single-frequency sine wave. Real light has a spread of frequencies (a bandwidth). Because different frequencies oscillate at slightly different rates, a wave only remains perfectly in step (coherent) with a delayed copy of itself for a short duration. 
 

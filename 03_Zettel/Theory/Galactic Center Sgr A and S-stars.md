@@ -153,11 +153,11 @@ The detection definitively confirmed prograde Schwarzschild precession, ruling o
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-![paper_gravity2018_fig2.png](../../assets/images/paper_gravity2018_fig2.png)
+![paper gravity2018 fig2](../../assets/images/paper_gravity2018_fig2.png)
 
 *The S2 orbit around Sgr A*, 1992 to 2018. Left, the projected orbit (SHARP, NACO, GRAVITY astrometry); top right, radial velocity (NIRC2, SINFONI); bottom right, the 2018 pericentre passage. GRAVITY Collaboration (2018), Fig. 2, [arXiv:1807.09409](https://arxiv.org/abs/1807.09409).*
 
-![paper_genzel2010_fig5_1_1.png](../../assets/images/paper_genzel2010_fig5_1_1.png)
+![paper genzel2010 fig5 1 1](../../assets/images/paper_genzel2010_fig5_1_1.png)
 
 *Enclosed mass against radius in the central parsecs (R₀ = 8.3 kpc): S2, the S-stars, the clockwise disk and the circumnuclear disk all sit on a flat line, a point mass of about 4×10⁶ M☉. The stellar cluster only adds mass beyond about 1 pc. Genzel, Eisenhauer & Gillessen (2010), Fig. 5.1.1, [arXiv:1006.0064](https://arxiv.org/abs/1006.0064).*
 
@@ -205,11 +205,11 @@ The detection definitively confirmed prograde Schwarzschild precession, ruling o
 
 ## 8. Course Slides and Figures
 
-![gal_bh-01.png](../../assets/images/gal_bh-01.png)
+![gal bh-01](../../assets/images/gal_bh-01.png)
 *Figure 1 - NACO and SINFONI adaptive optics imaging of the central arcsecond around Sgr A*.*
 
-![gal_bh-09.png](../../assets/images/gal_bh-09.png)
+![gal bh-09](../../assets/images/gal_bh-09.png)
 *Figure 2 - Astrometric orbit of S2 over full 16-year period (Gillessen et al. 2009).*
 
-![gal_bh-14.png](../../assets/images/gal_bh-14.png)
+![gal bh-14](../../assets/images/gal_bh-14.png)
 *Figure 3 - GRAVITY interferometric detection of gravitational redshift and orbital precession in S2.*

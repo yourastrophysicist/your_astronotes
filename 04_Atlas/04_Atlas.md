@@ -4,6 +4,8 @@ title: "04_Atlas Hub"
 ---
 # 04_Atlas — Master Maps of Content Hub (Academic Scope: Semesters 1 – 3)
 
+My own writing for every exam course lives in 00 Start Here.
+
 Welcome to the central cartography of the astrophysics second brain. This directory organizes the entire Master's in Astrophysics and Cosmology curriculum at the Università degli Studi di Padova across foundational coursework and advanced specializations.
 
 ---
@@ -12,11 +14,11 @@ Welcome to the central cartography of the astrophysics second brain. This direct
 
 | Course | Lecturers | Map of Content | Lecture Notes Directory |
 |---|---|---|---|
-| **Fundamentals of Astrophysics & Cosmology** | Prof. Nicola Bartolo & Prof. Giulia Rodighiero | **[[Fundamentals_Astrophysics_Cosmology_MOC]]** | 02_Literature/Lectures/ |
-| **Observational Astrophysics** | Prof. Paolo Cassata | **[[Observational_Astrophysics_MOC]]** | 02_Literature/Lectures/Cassata/ |
-| **General Relativity for Astrophysics and Cosmology** | Prof. Francesco D'Eramo | **[[General_Relativity_MOC]]** | 02_Literature/Baumann/ |
-| **Mathematical and Numerical Methods** | Prof. Michela Mapelli | **[[Mathematical_Numerical_Methods_MOC]]** | 02_Literature/Lectures/ |
-| **Astrophysics Laboratory 1 (High Energy)** | Prof. Stefano Ciroi | **[[Lab_High-Energy_MOC]]** | 02_Literature/Lectures/ |
+| **Fundamentals of Astrophysics & Cosmology** | Prof. G. Rodighiero & Prof. M. Viel | **[[Fundamentals_Astrophysics_Cosmology_MOC]]** | 02_Literature/Lectures/ |
+| **Observational Astrophysics** | Prof. E. Giro & Prof. G. Umbriaco | **[[Observational_Astrophysics_MOC]]** | 02_Literature/Lectures/Cassata/ |
+| **General Relativity for Astrophysics** | Prof. S. Matarrese & Cambridge Baumann | **[[General_Relativity_MOC]]** | 02_Literature/Baumann/ |
+| **Mathematical and Numerical Methods** | Prof. M. Mapelli | **[[Mathematical_Numerical_Methods_MOC]]** | 02_Literature/Lectures/ |
+| **Astrophysics Laboratory 1 (High Energy)** | Prof. L. Burderi | **[[Lab_High-Energy_MOC]]** | 02_Literature/Lectures/ |
 
 ---
 
@@ -24,11 +26,11 @@ Welcome to the central cartography of the astrophysics second brain. This direct
 
 | Course | Lecturers | Map of Content | Lecture Notes Directory |
 |---|---|---|---|
-| **Astrophysics of Galaxies** | Prof. Alessandro Pizzella | **[[Astrophysics_of_Galaxies_MOC]]** | 02_Literature/Lectures/ |
-| **Stellar Astrophysics** | Prof. Antonino Milone | **[[Stellar_Astrophysics_MOC]]** | 02_Literature/Lectures/ |
-| **Astronomical Interferometry** | Prof. Mauro D'Onofrio | **[[Astronomical_Interferometry_MOC]]** | 02_Literature/Lectures/ |
-| **Observational Cosmology** | Prof. Giulia Rodighiero & Prof. Paolo Cassata | **[[Observational_Cosmology_MOC]]** | 02_Literature/Lectures/ |
-| **Astronomical Spectroscopy** | Prof. Stefano Ciroi | **[[Astronomical_Spectroscopy_MOC]]** | 02_Literature/Lectures/ |
+| **Astrophysics of Galaxies** | Prof. A. Moretti | **[[Astrophysics_of_Galaxies_MOC]]** | 02_Literature/Lectures/ |
+| **Stellar Astrophysics** | Prof. A. Milone | **[[Stellar_Astrophysics_MOC]]** | 02_Literature/Lectures/ |
+| **Astronomical Interferometry** | Prof. C. Pernechele | **[[Astronomical_Interferometry_MOC]]** | 02_Literature/Lectures/ |
+| **Observational Cosmology** | Prof. M. Viel & Prof. P. Vielva | **[[Observational_Cosmology_MOC]]** | 02_Literature/Lectures/ |
+| **Astronomical Spectroscopy** | Prof. S. Ciroi | **[[Astronomical_Spectroscopy_MOC]]** | 02_Literature/Lectures/ |
 
 ---
 
@@ -36,10 +38,19 @@ Welcome to the central cartography of the astrophysics second brain. This direct
 
 | Course | Lecturers | Map of Content | Lecture Notes Directory |
 |---|---|---|---|
-| **Exoplanetary Astrophysics** | Prof. G. Piotto | **Exoplanetary Astrophysics** | 02_Literature/Lectures/Exoplanetary_Astrophysics/ |
-| **Astro-Statistics and Cosmology** | Prof. M. Liguori | **Astro-Statistics and Cosmology** | 02_Literature/Lectures/Astrostatistics/ |
-| **Astrophysics Laboratory 2** | Prof. L. Malavolta & Prof. G. Piotto | **Astrophysics Laboratory 2** | 02_Literature/Lectures/Astrophysics_Laboratory_2/ |
-| **Computational Astrophysics** | Prof. T. Zingales | **Computational Astrophysics** | 02_Literature/Lectures/Computational_Astrophysics/ |
+| **Exoplanetary Astrophysics** | Prof. G. Piotto | **[[Exoplanetary_Astrophysics_MOC]]** | 02_Literature/Lectures/Exoplanetary_Astrophysics/ |
+| **Astro-Statistics and Cosmology** | Prof. M. Liguori | **[[Astro-Statistics_and_Cosmology_MOC]]** | 02_Literature/Lectures/Astrostatistics/ |
+| **Astrophysics Laboratory 2** | Prof. L. Malavolta & Prof. G. Piotto | **[[Astrophysics_Laboratory_2_MOC]]** | 02_Literature/Lectures/Astrophysics_Laboratory_2/ |
+| **Computational Astrophysics** | Prof. T. Zingales | **[[Computational_Astrophysics_MOC]]** | 02_Literature/Lectures/Computational_Astrophysics/ |
+| **Fluid and Plasma Dynamics** | Prof. M. Giacomin | **[[Fluid_and_Plasma_Dynamics_MOC]]** | 02_Literature/Lectures/Fluid_and_Plasma_Dynamics/ |
+
+---
+
+## Thesis Track
+
+| Topic | Source | Map of Content | Notes Directory |
+|---|---|---|---|
+| **Gaia Data Release 4** | ESA/DPAC documentation 1.0 + 48 DR4 papers | **[[Gaia_DR4_MOC]]** | 02_Literature/Lectures/Gaia_DR4/, 02_Literature/Papers/18_Gaia_DR4/ |
 
 ---
 

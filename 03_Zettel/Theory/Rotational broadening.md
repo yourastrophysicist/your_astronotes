@@ -63,10 +63,10 @@ a planet transiting in front of a rotating star occults different velocity compo
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig4-03_p_and_q_are_the_poles.png](../../assets/images/spec_notes_fig4-03_p_and_q_are_the_poles.png)
+![spec notes fig4-03 p and q are the poles](../../assets/images/spec_notes_fig4-03_p_and_q_are_the_poles.png)
 *Figure 4.3 of Ciroi's notes: P and Q are the poles, AB is the stellar diameter, $R_\star$ is the stellar radius, CD is the diameter of a parallel at latitude $\vartheta$ and X is a point over this parallel with circular velocity $\vec{v}_X$.* (notes p. 50)
 
-![spec_notes_fig4-04_on_the_left_the_stellar_disk.png](../../assets/images/spec_notes_fig4-04_on_the_left_the_stellar_disk.png)
+![spec notes fig4-04 on the left the stellar disk](../../assets/images/spec_notes_fig4-04_on_the_left_the_stellar_disk.png)
 *Figure 4.4 of Ciroi's notes: On the left: the stellar disk projected on the sky. On the right: the pole P view of the star.* (notes p. 50)
 <!-- /spec-figures -->
 
@@ -81,21 +81,12 @@ a planet transiting in front of a rotating star occults different velocity compo
 - [[Stellar velocity from Doppler shift]]
 - [[Emission line stars]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 48, 49, 51, 52
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar rotation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Achernar.svg?width=600)
-*Shape of w:en:Achernar. there is a disk of gas near equator* ([Commons file page](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iThe source code of this SVG is valid. This vector image was created with Adobe Illustrator by v., CC BY-SA 4.0, as used on the Wikipedia article [Stellar rotation](https://en.wikipedia.org/wiki/Stellar_rotation))
-
-- **Stellar rotation**. "Stellar rotation is the angular motion of a star about its axis. The rate of rotation can be measured from the spectrum of the star, or by timing the movements of active features on the surface. The rotation of a star produces an equatorial bulge due to centrifugal force." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_rotation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Emission line stars]]
@@ -106,4 +97,5 @@ a planet transiting in front of a rotating star occults different velocity compo
 - [[Velocity dispersion from line width]]
 - [[Voigt profile]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

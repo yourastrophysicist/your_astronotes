@@ -101,5 +101,5 @@ planets famously do not twinkle (much). the difference is primary education's in
 
 ### Observational & Instrumental Diagnostics
 
-![Scintillation_and_twinkling.jpg](../../assets/images/Scintillation_and_twinkling.jpg)
+![Scintillation and twinkling](../../assets/images/Scintillation_and_twinkling.jpg)
 *Atmospheric scintillation and intensity fluctuations caused by high-altitude turbulent phase screens moving across the telescope aperture.*

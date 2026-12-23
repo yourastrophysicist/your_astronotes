@@ -58,7 +58,7 @@ a transmission curve $T(\lambda)$ is the input to any exposure-time calculator. 
 
 schematically, $F_{\lambda,\mathrm{det}} = F_{\lambda,0}\,T_\lambda(X, t) + F_{\lambda,\mathrm{sky}}(t)$. telluric molecular absorption ($\mathrm{H_2O, CO_2, O_2}$) is **multiplicative** and must be removed by dividing by a telluric standard star (close in time and airmass) or fitting an atmospheric transmission model. saturated bands ($T_\lambda \to 0$) cannot be recovered by division because the source photons are physically gone and noise is amplified. by contrast, OH airglow and thermal continuum are **additive** and require sky subtraction.
 
-![obs26_atm-40.png](../../assets/images/obs26_atm-40.png)
+![obs26 atm-40](../../assets/images/obs26_atm-40.png)
 *Near-infrared spectrum of $\gamma$ Cas illustrating multiplicative telluric absorption versus additive atmospheric emission (Cassata, Observational Astrophysics 2026, slide 40).*
 
 ## see also

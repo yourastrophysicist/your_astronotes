@@ -88,31 +88,26 @@ this version has a known expected mean $C_\mu$ and variance $C_\sigma^2$, if the
 
 ### High-Energy Laboratory Diagnostics & Instrument Panels
 
-![xmm_epic_p2_page.png](../../assets/images/xmm_epic_p2_page.png)
+![xmm epic p2 page](../../assets/images/xmm_epic_p2_page.png)
 *Forward folding spectral fitting in XSPEC: true sky photon spectrum $F(E)$ convolved with Ancillary Response File $A(E)$ and Redistribution Matrix File $R(I, E)$ into observed channel count spectrum $C(I)$.*
 
-![xmm_epic_p3_img1.png](../../assets/images/xmm_epic_p3_img1.png)
+
+![xmm epic p3 img1](../../assets/images/xmm_epic_p3_img1.png)
 *XMM-Newton EPIC pn spectrum: absorbed powerlaw fitting ($N_H$, $\Gamma$) with prominent neutral iron Fe K$\alpha$ fluorescence emission line at 6.4 keV.*
 
-![xmm_epic_p4_img1.png](../../assets/images/xmm_epic_p4_img1.png)
+
+![xmm epic p4 img1](../../assets/images/xmm_epic_p4_img1.png)
 *Residual analysis: $\chi = (C_{\rm obs} - C_{\rm model})/\sigma$ across energy bins from 0.3 to 10 keV, identifying systematic calibration features.*
 
-![xmm_epic_p5_img1.jpeg](../../assets/images/xmm_epic_p5_img1.jpeg)
+
+![xmm epic p5 img1](../../assets/images/xmm_epic_p5_img1.jpeg)
 *Cash statistic (C-stat) vs Pearson $\chi^2$ confidence contour maps in the $(N_H, \Gamma)$ parameter plane for Poisson low-count data.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Curve fitting|500](https://commons.wikimedia.org/wiki/Special:FilePath/Regression_pic_assymetrique.gif?width=600)
-*Lead figure of the Wikipedia article Curve fitting* ([Commons file page](https://commons.wikimedia.org/wiki/File:Regression_pic_assymetrique.gif), Cdang (Christophe Dang Ngoc Chan), CC BY-SA 3.0, as used on the Wikipedia article [Curve fitting](https://en.wikipedia.org/wiki/Curve_fitting))
-
-- **Curve fitting**. "Curve fitting is the process of constructing a curve, or mathematical function, that has the best fit to a series of data points, possibly subject to constraints. Curve fitting can involve either interpolation, where an exact fit to the data is required, or smoothing, in which a "smooth" function is constructed that approximately fits the data." ([Wikipedia](https://en.wikipedia.org/wiki/Curve_fitting))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Astrostatistics]]
 - [[Lab_High-Energy_MOC]]
+
 

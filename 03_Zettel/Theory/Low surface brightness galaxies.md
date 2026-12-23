@@ -119,17 +119,17 @@ This constant-density core ($\rho \propto R^0$, described by Burkert or pseudo-i
 ## 6. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - Optical Surface Brightness Profiles
-![lsb_surface_brightness_profiles.png](../../assets/images/lsb_surface_brightness_profiles.png)
+![lsb surface brightness profiles](../../assets/images/lsb_surface_brightness_profiles.png)
 
 *Exponential profiles μ(R) = μ₀ + 1.0857 R/h computed for a Freeman-type disk (μ₀ = 21.65), a classical LSB disk (μ₀ = 23.5) and an ultra-diffuse galaxy (μ₀ = 25), against a dark-sky B background of about 22.7 mag arcsec⁻². LSB disks sit below the sky almost everywhere.*
 
 ### Diagram 2 - Disney's Visibility Curve
-![disney_visibility_curve.png](../../assets/images/disney_visibility_curve.png)
+![disney visibility curve](../../assets/images/disney_visibility_curve.png)
 
 *Disney (1976) visibility, computed here: for an exponential disk of fixed luminosity, h ∝ 10^(0.2μ₀), so the isophotal diameter at μ_lim is D ∝ 10^(0.2μ₀)(μ_lim − μ₀). It peaks at μ₀ = μ_lim − 2/(ln10) ≈ μ_lim − 2.17. Compact galaxies look stellar, diffuse ones sink into the sky.*
 
 ### Diagram 3 - LSB Rotation Curve Decomposition
-![lsb_rotation_curve_decomposition.png](../../assets/images/lsb_rotation_curve_decomposition.png)
+![lsb rotation curve decomposition](../../assets/images/lsb_rotation_curve_decomposition.png)
 
 *LSB rotation curve decomposition computed here: a pseudo-isothermal halo (r_c = 2.5 kpc) dominates at all radii, H I gas exceeds the stars beyond a few kpc, and the stellar disk (1.5×10⁹ M☉) is negligible.*
 
@@ -189,18 +189,10 @@ When asked by Prof. Pizzella - *"What are Low Surface Brightness galaxies, why w
 - [[Dark matter in dwarf galaxies]] - Testing core versus cusp dark matter profiles in dwarf systems.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Low surface brightness galaxy|500](https://commons.wikimedia.org/wiki/Special:FilePath/NGC_45_GALEX_WikiSky.jpg?width=600)
-*NGC 45 galaxy by GALEX* ([Commons file page](https://commons.wikimedia.org/wiki/File:NGC_45_GALEX_WikiSky.jpg), en:NASA, en:WikiSky, Public domain, as used on the Wikipedia article [Low surface brightness galaxy](https://en.wikipedia.org/wiki/Low_surface_brightness_galaxy))
-
-- **Low surface brightness galaxy**. "A low-surface-brightness galaxy, or LSB galaxy, is a diffuse galaxy with a surface brightness that, when viewed from Earth, is at least one magnitude lower than the ambient night sky. Most LSBs are dwarf galaxies, and most of their baryonic matter is in the form of neutral gaseous hydrogen, rather than stars. They appear to have over 95% of their mass as non-baryonic dark matter." ([Wikipedia](https://en.wikipedia.org/wiki/Low_surface_brightness_galaxy))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Dark matter in dwarf galaxies]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

@@ -19,7 +19,8 @@ the problem is **ill-posed**: many $I_{\rm true}$ candidates produce the same $I
 
 ## the algorithms
 
-![Deconvolution_algorithms_compared.jpg](../../assets/images/Deconvolution_algorithms_compared.jpg)
+![Deconvolution algorithms compared](../../assets/images/Deconvolution_algorithms_compared.jpg)
+
 
 ### CLEAN (Högbom 1974)
 

@@ -9,7 +9,7 @@ star clusters (both **open clusters** like the Pleiades and **globular clusters*
 
 consequence: plotting a cluster's color-magnitude diagram (CMD) provides a direct snapshot of stellar evolution for stars of different masses at a single fixed age: an **isochrone**.
 
-![stellar-77.png](../../assets/images/stellar-77.png)
+![stellar-77](../../assets/images/stellar-77.png)
 
 ---
 
@@ -21,7 +21,7 @@ the highest, hottest, most luminous point still remaining on the main sequence i
 - stars with $M > M_{\text{TO}}$ have already exhausted their core hydrogen and evolved into red giants, supergiants, or compact remnants.
 - stars with $M < M_{\text{TO}}$ are still burning hydrogen on the main sequence.
 
-![stellar-78.png](../../assets/images/stellar-78.png)
+![stellar-78](../../assets/images/stellar-78.png)
 
 ### determining cluster age
 measuring the luminosity $L_{\text{TO}}$ or mass $M_{\text{TO}}$ of stars at the turnoff gives the cluster age directly:
@@ -88,41 +88,32 @@ both are independent of distance and reddening, but they need the metallicity.
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-069.png](../../assets/images/obs_stars-069.png)
+![obs stars-069](../../assets/images/obs_stars-069.png)
 *Main Sequence Turn-Off (MSTO) point: stars at the turn-off are exhausting core hydrogen.*
 
-![obs_stars-070.png](../../assets/images/obs_stars-070.png)
+![obs stars-070](../../assets/images/obs_stars-070.png)
 *Turn-off mass M_TO determines cluster age: age proportional to M_TO^(-2.5).*
 
-![obs_stars-071.png](../../assets/images/obs_stars-071.png)
+![obs stars-071](../../assets/images/obs_stars-071.png)
 *Isochrone fitting: theoretical curves of constant age overlaid on observational CMD.*
 
-![obs_stars-072.png](../../assets/images/obs_stars-072.png)
+![obs stars-072](../../assets/images/obs_stars-072.png)
 *Vertical method: Delta V_TO^HB (magnitude difference between turnoff and horizontal branch).*
 
-![obs_stars-073.png](../../assets/images/obs_stars-073.png)
+![obs stars-073](../../assets/images/obs_stars-073.png)
 *Horizontal method: delta(B - V) (color difference between turnoff and base of red giant branch).*
 
-![obs_stars-074.png](../../assets/images/obs_stars-074.png)
+![obs stars-074](../../assets/images/obs_stars-074.png)
 *Age of the oldest globular clusters (~12.8 +/- 0.5 Gyr) providing cosmic lower age bound.*
 
-![obs_stars-075.png](../../assets/images/obs_stars-075.png)
+![obs stars-075](../../assets/images/obs_stars-075.png)
 *Blue stragglers: stars above the turn-off formed by binary mass transfer or stellar collisions.*
 
-![obs_stars-076.png](../../assets/images/obs_stars-076.png)
+![obs stars-076](../../assets/images/obs_stars-076.png)
 *Multiple stellar populations in globular clusters (light element abundance anomalies).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Main sequence turnoff|500](https://commons.wikimedia.org/wiki/Special:FilePath/Open_cluster_HR_diagram_ages.gif?width=600)
-*HR diagrams for two open clusters, showing the main sequence turn-off at different ages* ([Commons file page](https://commons.wikimedia.org/wiki/File:Open_cluster_HR_diagram_ages.gif), Created by User:Worldtraveller, CC BY-SA 3.0, as used on the Wikipedia article [Main sequence turnoff](https://en.wikipedia.org/wiki/Main_sequence_turnoff))
-
-- **Main sequence turnoff**. "The turnoff point for a star refers to the point on the Hertzsprung–Russell diagram where it leaves the main sequence after its main fuel is exhausted – the main sequence turnoff. By plotting the turnoff points of individual stars in a star cluster one can estimate the cluster's age." ([Wikipedia](https://en.wikipedia.org/wiki/Main_sequence_turnoff))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -137,4 +128,5 @@ both are independent of distance and reddening, but they need the metallicity.
 - [[Stellar populations I II III]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

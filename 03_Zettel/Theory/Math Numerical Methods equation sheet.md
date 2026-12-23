@@ -24,7 +24,7 @@ a fast-lookup reference for everything I might need on the exam. organized by pr
 
 ## eigenvalues
 
-- **power iteration**: $\mathbf{v}_{k+1} = A\mathbf{v}_k / \lvert A\mathbf{v}_k\rvert$, finds dominant eigenvalue
+- **power iteration**: $\mathbf{v}_{k+1} = A\mathbf{v}_k / \\lvert A\mathbf{v}_k\\rvert$, finds dominant eigenvalue
 - **QR algorithm**: $A_k = Q_k R_k$, $A_{k+1} = R_k Q_k$, converges to diagonal
 - **scipy**: `np.linalg.eigh(A)` for symmetric, `np.linalg.eig(A)` general
 
@@ -148,7 +148,6 @@ def step(y, t, h, f):
 ## see also
 
 - [[Math Numerical Methods course intro]]
-- [[Math Numerical Methods exam rules]]
 - [[Numerical problem solving workflow]]
 - [[Mathematical_Numerical_Methods_MOC]]
 

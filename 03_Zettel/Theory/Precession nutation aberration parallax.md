@@ -18,7 +18,7 @@ historical detection: Hipparchus, $\sim 130$ BCE, comparing his star catalog wit
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 7; 1.2 slides 19-21, 23-28.
 
-![obs26_sph2-21.png](../../assets/images/obs26_sph2-21.png)
+![obs26 sph2-21](../../assets/images/obs26_sph2-21.png)
 *Precession of the equinoxes: stars remain fixed relative to the ecliptic while Earth's rotation axis precesses in 26,000 years, keeping $\beta$ constant and shifting $\lambda$ by $50''/\text{yr}$ (Cassata, Observational Astrophysics 2026, Deck 1.2 slide 21).*
 
 ## nutation
@@ -69,45 +69,37 @@ the correction chain in the 2026 notes (sec 7): catalog frame and epoch $\to$ pr
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph2-17.png](../../assets/images/obs_sph2-17.png)
+![obs sph2-17](../../assets/images/obs_sph2-17.png)
 *General precession of the equinoxes: 50.3 arcsec/yr.*
 
-![obs_sph2-18.png](../../assets/images/obs_sph2-18.png)
+![obs sph2-18](../../assets/images/obs_sph2-18.png)
 *Lunisolar torque on Earth oblate equatorial bulge.*
 
-![obs_sph2-19.png](../../assets/images/obs_sph2-19.png)
+![obs sph2-19](../../assets/images/obs_sph2-19.png)
 *Nutation: periodic 18.6 yr wobble from lunar orbit regression.*
 
-![obs_sph2-20.png](../../assets/images/obs_sph2-20.png)
+![obs sph2-20](../../assets/images/obs_sph2-20.png)
 *Mathematical transformation for precession and nutation matrix.*
 
-![obs_sph2-25.png](../../assets/images/obs_sph2-25.png)
+![obs sph2-25](../../assets/images/obs_sph2-25.png)
 *Stellar aberration: finite speed of light and Earth orbital velocity.*
 
-![obs_sph2-26.png](../../assets/images/obs_sph2-26.png)
+![obs sph2-26](../../assets/images/obs_sph2-26.png)
 *Aberration constant kappa = v_orb / c = 20.4955 arcsec.*
 
-![obs_sph2-27.png](../../assets/images/obs_sph2-27.png)
+![obs sph2-27](../../assets/images/obs_sph2-27.png)
 *Annual aberration ellipse vs diurnal aberration.*
 
-![obs_sph2-28.png](../../assets/images/obs_sph2-28.png)
+![obs sph2-28](../../assets/images/obs_sph2-28.png)
 *Comparison of astrometric displacements: precession vs nutation vs aberration vs parallax.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Axial precession|500](https://commons.wikimedia.org/wiki/Special:FilePath/Earth_precession.svg?width=600)
-*Precession of Earth's rotational axis due to the tidal force raised on Earth by the gravity of the Moon and Sun* ([Commons file page](https://commons.wikimedia.org/wiki/File:Earth_precession.svg), NASA, Mysid, Public domain, as used on the Wikipedia article [Axial precession](https://en.wikipedia.org/wiki/Axial_precession))
-
-- **Axial precession**. "In astronomy, axial precession is a gravity-induced, slow, and continuous change in the orientation of an astronomical body's rotational axis. In the absence of precession, the astronomical body's orbit would show axial parallelism. In particular, Earth's axial precession is the gradual shift in the orientation of Earth's axis of rotation." ([Wikipedia](https://en.wikipedia.org/wiki/Axial_precession))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
 - [[Time keeping in astronomy]]
 - [[Atmospheric refraction]]
 - [[Observational_Astrophysics_MOC]]
+
 

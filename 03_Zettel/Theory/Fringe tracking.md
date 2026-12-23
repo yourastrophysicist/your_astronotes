@@ -16,7 +16,8 @@ with fringe tracking: long integrations possible. the SNR scales as $\sqrt{\tau}
 
 ## the principle
 
-![Fringe_tracking.jpg](../../assets/images/Fringe_tracking.jpg)
+![Fringe tracking](../../assets/images/Fringe_tracking.jpg)
+
 
 a fast, sensitive instrument continuously measures the residual fringe position and commands the delay line (or a fast piezo) to stay locked. operates in **closed loop** at ~1 kHz, faster than the atmosphere.
 

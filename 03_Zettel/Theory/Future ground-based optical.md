@@ -40,7 +40,8 @@ ongoing operations of LBT's interferometric mode:
 
 ## the larger ambitions
 
-![Future_ground-based_optical.jpg](../../assets/images/Future_ground-based_optical.jpg)
+![Future ground-based optical](../../assets/images/Future_ground-based_optical.jpg)
+
 
 ### proposed Carlina hypertelescope
 

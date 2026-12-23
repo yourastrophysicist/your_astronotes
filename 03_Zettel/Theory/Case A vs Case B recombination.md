@@ -65,17 +65,9 @@ modern photoionisation codes (Cloudy, MAPPINGS) handle Cases A, B, C, and interm
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-02_figure_3_from_prozesky_smits_2018.png](../../assets/images/spec_notes_fig5-02_figure_3_from_prozesky_smits_2018.png)
-*Figure 5.2 of Ciroi's notes: Figure 3 from Prozesky & Smits (2018). The departure coefficient $b_n$ is calculated for different temperatures and assuming $N_e = 10^4$ cm$^{-3}$. Solid lines are the results by Prozesky & Smits (2018), while dashed lines from Storey & Hummer (1995).* (Ciroi's notes, p. 65)
+![spec notes fig5-02 figure 3 from prozesky smits 2018](../../assets/images/spec_notes_fig5-02_figure_3_from_prozesky_smits_2018.png)
+*Figure 5.2 of Ciroi's notes: Figure 3 from Prozesky & Smits (2018). The departure coefficient $b_n$ is calculated for different temperatures and assuming $N_e = 10^4$ cm$^{-3}$. Solid lines are the results by Prozesky & Smits (2018), while dashed lines from Storey & Hummer (1995).* (notes p. 65)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Carrier generation and recombination**. "In solid-state physics of semiconductors, carrier generation and carrier recombination are processes by which mobile charge carriers (electrons and electron holes) are created and eliminated. Carrier generation and recombination processes are fundamental to the operation of many optoelectronic semiconductor devices, such as photodiodes, light-emitting diodes and laser diodes." ([Wikipedia](https://en.wikipedia.org/wiki/Carrier_generation_and_recombination))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -89,6 +81,10 @@ modern photoionisation codes (Cloudy, MAPPINGS) handle Cases A, B, C, and interm
 - [[Photon decoupling and CMB]] - analogous Case-B-like problem in the cosmological recombination
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 65
 
 ## Linked References
 

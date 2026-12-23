@@ -8,7 +8,7 @@ reference plane: the **celestial equator** (the projection of the Earth's equato
 
 key reference point: the $\gamma$ **point** (vernal equinox, "punto gamma"), the spring intersection of the celestial equator with the ecliptic. equivalently, the apparent position of the Sun on the celestial sphere on March 21, when it crosses the equator going from south to north.
 
-![sphereastro-21.png](../../assets/images/sphereastro-21.png)
+![sphereastro-21](../../assets/images/sphereastro-21.png)
 
 ---
 
@@ -30,7 +30,7 @@ both $\alpha$ and $\delta$ are **independent of the Earth's rotation and of the 
 
 during the night the stars *appear* to rotate around the celestial pole. the height of the pole on the local horizon is the **observer's latitude** $\phi$.
 
-![sphereastro-22.png](../../assets/images/sphereastro-22.png)
+![sphereastro-22](../../assets/images/sphereastro-22.png)
 
 four categories, depending on declination $\delta$ and latitude $\phi$:
 
@@ -47,7 +47,7 @@ four categories, depending on declination $\delta$ and latitude $\phi$:
 
 extreme cases give clean intuition:
 
-![sphereastro-23.png](../../assets/images/sphereastro-23.png)
+![sphereastro-23](../../assets/images/sphereastro-23.png)
 
 - **at the north pole** ($\phi = 90°$): the celestial pole is at the zenith. only half the celestial sphere is visible. all visible stars are circumpolar and visible for 24 h. the celestial equator coincides with the horizon.
 - **at $30°$ S**: a generic latitude. some circumpolar stars (around the south pole), some rise/set. the celestial equator is tilted relative to the horizon by $90° - \lvert \phi\rvert = 60°$.
@@ -69,7 +69,7 @@ declination $\delta$ tells me **which circle of declination** the body sits on. 
 
 definition: the **hour angle** $h$ is the angle measured along the celestial equator clockwise from the south meridian to the body's hour circle (the great circle through the celestial poles and the body).
 
-![sphereastro-24.png](../../assets/images/sphereastro-24.png)
+![sphereastro-24](../../assets/images/sphereastro-24.png)
 
 so $h$ tells me how far past the meridian the star has gone. at the moment of upper culmination, $h = 0$. six hours after that, $h = 6$ h. when the star sets, $h = h_{s,t}$ given by Culmination and rise/set.
 
@@ -113,53 +113,44 @@ the star is east of the meridian and will culminate in 2 hours 45 minutes of sid
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph1-17.png](../../assets/images/obs_sph1-17.png)
+![obs sph1-17](../../assets/images/obs_sph1-17.png)
 *Equatorial coordinate system: celestial equator, vernal equinox gamma.*
 
-![obs_sph1-18.png](../../assets/images/obs_sph1-18.png)
+![obs sph1-18](../../assets/images/obs_sph1-18.png)
 *Right ascension alpha and declination delta definitions.*
 
-![obs_sph1-19.png](../../assets/images/obs_sph1-19.png)
+![obs sph1-19](../../assets/images/obs_sph1-19.png)
 *Hour angle h and local celestial meridian.*
 
-![obs_sph1-20.png](../../assets/images/obs_sph1-20.png)
+![obs sph1-20](../../assets/images/obs_sph1-20.png)
 *Relation between Local Sidereal Time, hour angle, and right ascension: Theta = h + alpha.*
 
-![obs_sph1-21.png](../../assets/images/obs_sph1-21.png)
+![obs sph1-21](../../assets/images/obs_sph1-21.png)
 *Declination delta determines visibility from observer latitude phi.*
 
-![obs_sph1-22.png](../../assets/images/obs_sph1-22.png)
+![obs sph1-22](../../assets/images/obs_sph1-22.png)
 *Polar distance p = 90 deg - delta.*
 
-![obs_sph1-23.png](../../assets/images/obs_sph1-23.png)
+![obs sph1-23](../../assets/images/obs_sph1-23.png)
 *Equatorial coordinate grid on the celestial sphere.*
 
-![obs_sph1-24.png](../../assets/images/obs_sph1-24.png)
+![obs sph1-24](../../assets/images/obs_sph1-24.png)
 *Apparent daily motion of celestial objects along diurnal circles.*
 
-![obs_sph1-25.png](../../assets/images/obs_sph1-25.png)
+![obs sph1-25](../../assets/images/obs_sph1-25.png)
 *Equatorial mount vs alt-azimuth mount tracking.*
 
-![obs_sph1-26.png](../../assets/images/obs_sph1-26.png)
+![obs sph1-26](../../assets/images/obs_sph1-26.png)
 *German equatorial mount and fork mount configurations.*
 
-![obs_sph1-27.png](../../assets/images/obs_sph1-27.png)
+![obs sph1-27](../../assets/images/obs_sph1-27.png)
 *Cataloging coordinates: why (alpha, delta) is observer-independent.*
 
-![obs_sph1-28.png](../../assets/images/obs_sph1-28.png)
+![obs sph1-28](../../assets/images/obs_sph1-28.png)
 *Standard epochs (B1950, J2000.0) for equatorial catalogs.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Equatorial coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Celestial_Sphere_-_Equatorial_Coordinate_System.png?width=600)
-*A 3D depiction of the celestial sphere with the sky "wrapped" around Earth at the center. The full equatorial coordinate system is shown, along with locations of the Sun in the sky at equinoxes and solstices* ([Commons file page](https://commons.wikimedia.org/wiki/File:Celestial_Sphere_-_Equatorial_Coordinate_System.png), ChristianReady, CC BY-SA 4.0, as used on the Wikipedia article [Equatorial coordinate system](https://en.wikipedia.org/wiki/Equatorial_coordinate_system))
-
-- **Equatorial coordinate system**. "The equatorial coordinate system is a celestial coordinate system widely used to specify the positions of celestial objects." ([Wikipedia](https://en.wikipedia.org/wiki/Equatorial_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aberration of light]]
@@ -178,4 +169,5 @@ the star is east of the meridian and will culminate in 2 hours 45 minutes of sid
 - [[Atmospheric refraction]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

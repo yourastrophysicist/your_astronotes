@@ -83,32 +83,26 @@ $$\tau_{\rm MS} \approx 10\,\text{Gyr}\,\left(\frac{M}{M_\odot}\right)^{-2.5}$$
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-031.png](../../assets/images/obs_stars-031.png)
+![obs stars-031](../../assets/images/obs_stars-031.png)
 *Empirical mass-luminosity relation from visual, interferometric, and eclipsing binaries.*
 
-![obs_stars-032.png](../../assets/images/obs_stars-032.png)
+![obs stars-032](../../assets/images/obs_stars-032.png)
 *Low-mass regime (M < 0.43 M_Sun): L proportional to M^2.3.*
 
-![obs_stars-033.png](../../assets/images/obs_stars-033.png)
+![obs stars-033](../../assets/images/obs_stars-033.png)
 *Intermediate-mass regime (0.43 M_Sun < M < 2 M_Sun): L proportional to M^4.*
 
-![obs_stars-034.png](../../assets/images/obs_stars-034.png)
+![obs stars-034](../../assets/images/obs_stars-034.png)
 *High-mass regime (2 M_Sun < M < 20 M_Sun): L proportional to M^3.5.*
 
-![obs_stars-035.png](../../assets/images/obs_stars-035.png)
+![obs stars-035](../../assets/images/obs_stars-035.png)
 *Very massive stars (M > 20 M_Sun): L proportional to M approaching Eddington limit.*
 
-![obs_stars-036.png](../../assets/images/obs_stars-036.png)
+![obs stars-036](../../assets/images/obs_stars-036.png)
 *Eddington luminosity limit: L_Edd = 4 pi G M c / kappa_es = 1.3 x 10^38 (M / M_Sun) erg/s.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Mass–luminosity relation**. "In astrophysics, the mass–luminosity relation is an empirical and theoretical relationship between a star's mass and its luminosity The relationship is represented by the equation: L L ⊙ = ( M M ⊙ ) a ${\frac {L}{L_{\odot }}}=\left({\frac {M}{M_{\odot }}}\right)^{a}$ where L☉ and M☉ are the luminosity and mass of the Sun and 1 < a < 6. The value a = 3.5 is commonly used for main-sequence stars." ([Wikipedia](https://en.wikipedia.org/wiki/Mass%E2%80%93luminosity_relation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[IMF from cluster luminosity functions]]
@@ -117,4 +111,5 @@ $$\tau_{\rm MS} \approx 10\,\text{Gyr}\,\left(\frac{M}{M_\odot}\right)^{-2.5}$$
 - [[Stellar mass estimation in unresolved populations]]
 - [[Why hot massive stars dominate luminosity]]
 - [[Observational_Astrophysics_MOC]]
+
 

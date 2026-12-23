@@ -15,7 +15,7 @@ $$\Omega_b h^2 = 0.0224 \pm 0.0001$$
 
 from the height of the acoustic peaks in the CMB temperature power spectrum, which is set by the baryon-photon fluid dynamics before recombination.
 
-![bbn-46.png](../../assets/images/bbn-46.png)
+![bbn-46](../../assets/images/bbn-46.png)
 
 from **BBN** (Cooke et al. 2018, primarily from D/H in high-z quasar absorbers):
 $$\Omega_b h^2 = 0.0224 \pm 0.0001$$
@@ -28,7 +28,7 @@ from the abundance of light elements forged when the universe was three minutes 
 
 the summary plot:
 
-![bbn-47.png](../../assets/images/bbn-47.png)
+![bbn-47](../../assets/images/bbn-47.png)
 
 (top) $Y_p^{\rm BBN}$ vs $\omega_b = \Omega_b h^2$, with the standard BBN prediction band (Aver et al. 2015 measurement bracketing the BBN curve) and the Planck CMB constraint (vertical red band).
 
@@ -38,11 +38,11 @@ both elements pin down $\omega_b$ at the *same* place that the CMB does, the ver
 
 ---
 
-![bbn-48.png](../../assets/images/bbn-48.png)
+![bbn-48](../../assets/images/bbn-48.png)
 
-![bbn-49.png](../../assets/images/bbn-49.png)
+![bbn-49](../../assets/images/bbn-49.png)
 
-![bbn-50.png](../../assets/images/bbn-50.png)
+![bbn-50](../../assets/images/bbn-50.png)
 
 ---
 
@@ -101,14 +101,7 @@ this remains an active area of research. but unlike the Hubble tension or the da
 - [[Cosmic_inventory_overview]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_observations]]
@@ -117,4 +110,5 @@ this remains an active area of research. but unlike the Hubble tension or the da
 - [[Big Bang nucleosynthesis]]
 - [[Missing baryons]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

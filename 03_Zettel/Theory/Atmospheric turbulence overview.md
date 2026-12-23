@@ -16,7 +16,8 @@ variations in $n$ across the wavefront produce variations in $\phi$. these are t
 
 ## three observable consequences
 
-![Atmospheric_turbulence_overview.jpg](../../assets/images/Atmospheric_turbulence_overview.jpg)
+![Atmospheric turbulence overview](../../assets/images/Atmospheric_turbulence_overview.jpg)
+
 
 each is described by its own length-scale parameter:
 

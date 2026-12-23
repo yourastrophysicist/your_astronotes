@@ -30,10 +30,14 @@ A corner plot (Foreman-Mackey 2016) displays:
 
 
 
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 109 to 110
+
 ## Linked References
 
 - [[MCMC Convergence Diagnostics and Autocorrelation Analysis]]
-- Astrophysics Laboratory 2
-- Computational Astrophysics
+- [[Astrophysics_Laboratory_2_MOC]]
+- [[Computational_Astrophysics_MOC]]
 
 

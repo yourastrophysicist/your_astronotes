@@ -4,12 +4,17 @@ title: "Observational_Astrophysics_MOC"
 ---
 # Observational Astrophysics — Map of Content
 
-A.Y. 2025/2026 (first semester) and **2026/2027 update (synced 30 Nov 2026)** at the University of Padova. Original 2025/26 decks from the Padova course decks (Decks 1.1 through 7, 542 lecture slides extracted to `07_Images/Observational_Astrophysics/`), plus oral exam answer drafts `obs1.pdf` through `obs7.pdf`. Updated 2026/27 decks, lecture notes, and problem sets from the Padova course decks (synced across Blocks 1, 2, 3, 4, and 5, with 2026 lecture notes and worked problem sets from the Padova course decks and rendered 2026 slides `obs26_*.png`).
+My own writing for this course: Observational Astrophysics, in my words | 00 Start Here
 
-> [!info] 2026/27 material at a glance (30 Nov 2026)
-> - Lecture notes: [[2026_Spherical_astronomy_notes]], [[2026_Earth_atmosphere]], [[2026_Radiative_mechanisms_photometry]], [[2026_CCD_and_SNR]], [[2026_Distance_ladder]]. Decks 6 and 7 have no 2026 version yet.
-> - Problem sets: [[2026_Earth_atmosphere_problems]] (checked against the official key), [[2026_Magnitude_flux_problems]], [[2026_Detectors_SNR_problems]] (my solutions, no key).
-> - New in 2026: spatial pattern noise in the S/N equation ([[Spatial pattern noise and its mitigation]]), greenhouse and atmospheric escape, site selection, telescope mounts, observing windows, Wilson-Bappu, eclipsing binaries.
+
+
+A.Y. 2025/2026 (first semester) and **2026/2027 update (synced 30 Nov, updated 21 Dec 2026)** at the University of Padova. Original 2025/26 decks in `~\Documents\Projects\1st_Semester\OBSERVATIONAL ASTROPHYSICS\` (Decks 1.1 through 7, 542 lecture slides extracted to `07_Images/Observational_Astrophysics/`), plus oral exam answer drafts `obs1.pdf` through `obs7.pdf`. Updated 2026/27 decks, lecture notes, and problem sets in `OBSERVATIONAL ASTROPHYSICS\2026-27\` and `02_Literature/Book/OBSERVATIONAL ASTROPHYSICS/` (synced across Blocks 1 through 6, with 2026 lecture notes and worked problem sets in `02_Literature/Lectures/Observational_Astrophysics/` and rendered 2026 slides `obs26_*.png`).
+
+> [!info] 2026/27 material at a glance (updated 21 Dec 2026)
+> - Lecture notes: [[2026_Spherical_astronomy_notes]], [[2026_Earth_atmosphere]], [[2026_Radiative_mechanisms_photometry]], [[2026_CCD_and_SNR]], [[2026_Distance_ladder]], [[2026_Stars_and_stellar_populations]]. Deck 7 has no 2026 version yet.
+> - Problem sets: [[2026_Earth_atmosphere_problems]] (checked against the official key), [[2026_Magnitude_flux_problems]], [[2026_Detectors_SNR_problems]] (my solutions, no key), [[2026_Distance_ladder_problems]] (my solutions, no key).
+> - Primary cosmology reference (Deck 5 slides 64-69): Hogg (2000) Distance measures in cosmology.
+> - New in 2026: spatial pattern noise in the S/N equation ([[Spatial pattern noise and its mitigation]]), greenhouse and atmospheric escape, site selection, telescope mounts, observing windows, Wilson-Bappu, eclipsing binaries, second-order broadband reddening on the HR diagram ([[Second-order interstellar reddening on the HR diagram]]), spectroscopic vs binary stellar mass comparison ([[Stellar mass determination methods]]), pre-MS evolution and seven young-star age indicators ([[Young star age indicators]]).
 > - Values changed from 2025: $H = 8.4$ km, $k_{U,B,V} = 0.60/0.40/0.20$, seeing $0.98\lambda/r_0$, full well 100-200 ke-, astronomical night $a_\odot < -18^\circ$, RR Lyrae $M_V = 0.34[\mathrm{Fe/H}] + 1.17$, SN Ia $M_V = -19.6$, TRGB reach about 20 Mpc, Hubble flow only at $z > 0.1$.
 > - Slide slips to know: atmosphere slides 25-26 use $A = 0.33$ (notes and key use 0.30), slide 27 $N \sim 105$ means $N + 1 \approx 105$; distance slide 50 2349 km/s should be 2339, slide 31 0.055 AU should be 0.052 AU; Mauna Kea latitude printed 30° (about 20°).
 
@@ -21,11 +26,6 @@ The foundational methodological thread:
 $$\text{coordinates} \to \text{atmosphere} \to \text{photons in filter} \to \text{counts on CCD} \to \text{magnitude with errors} \to \text{distance} \to \text{intrinsic properties of stars / populations}$$
 
 ---
-
-
-## Derivations, step by step
-
-The CCD signal-to-noise equation and the optimal aperture, the photon transfer curve for gain and read noise, atmospheric extinction with the Bouguer line, and the diffraction limit and plate scale are written out in [[Observational Astrophysics derivations]].
 
 ## Reference texts
 
@@ -137,7 +137,7 @@ The silicon workhorse: from photons to electrons to ADU counts and the master no
 
 ## Block 5 — The Cosmic Distance Ladder
 
-Anchoring physical distances from the Astronomical Unit outward to the Hubble flow. (2026/27: 5. Distance ladder.pdf (slides 1-77); new 2026 renders `obs26_dist-19,26,27,31,55,70,75`; incorporating `obs1.pdf`, `obs2.pdf`).
+Anchoring physical distances from the Astronomical Unit outward to the Hubble flow. (2026/27: 5. Distance ladder.pdf (slides 1-77) + 7 classroom problems + Hogg (2000); new 2026 renders `obs26_dist-19,26,27,31,55,70,75`; incorporating `obs1.pdf`, `obs2.pdf`).
 
 - [[AU calibration parallax and parsec]] — **`obs1.pdf` exam answer**: Venus transit, radar echo delay, Kepler third law, parallax angle, parsec definition, Gaia astrometry (Deck 5 slides 1-7).
 - [[Annual stellar parallax]] — trigonometric baseline 1 AU, Bessel 1838 (61 Cygni), Lutz-Kelker bias, Hipparcos to Gaia DR3 (1.2 slides 26-27, Deck 5 slides 7-9).
@@ -153,6 +153,7 @@ Anchoring physical distances from the Astronomical Unit outward to the Hubble fl
 - [[Hubble flow distances]] — **`obs2.pdf` exam answer part 3**: Hubble law $v = H_0 d$, peculiar velocity corrections, luminosity distance $d_L(z)$, Hubble tension (SH0ES vs Planck) (Deck 5 slides 45-62).
 - [[Distance ladder derivations]] — complete mathematical summary linking all rungs, error propagation down the chain, standard sirens (Deck 5 slides 1-77).
 - [[2026_Distance_ladder]] - 2026/27 Topic 5 lecture note, equations, and diff vs 2025 deck (Deck 5 slides 1-77).
+- [[2026_Distance_ladder_problems]] - 7 worked distance-ladder problems: parallax errors, Cepheids/TRGB + dust, visual/SB2 binaries, SN Ia dust bias, Hubble flow/peculiar velocity, cosmological distances & K-correction (problems PDF).
 - [[Wilson-Bappu effect]] - Ca II emission width vs $M_V = 33.2 - 18.0\log_{10}(W_0)$ in F/G/K/M stars (Deck 5 slide 14).
 - [[Dynamic parallax and eclipsing binaries]] - relative orbits, radial velocity $K_i$, Sirius/Atlas dynamic parallax, HD 23642 eclipsing binary (Deck 5 slides 23-31).
 
@@ -160,19 +161,25 @@ Anchoring physical distances from the Astronomical Unit outward to the Hubble fl
 
 ## Block 6 — Stars and Stellar Populations
 
-Stellar structure, scaling relations, evolution, CMDs, and population taxonomy. (Slides `obs_stars-001..106`).
+Stellar structure, scaling relations, evolution, CMDs, stellar ages, and population taxonomy. (2026/27: 6. Stars and stellar populations.pdf (slides 1-109), new 2026 renders `obs26_stars-17,18,20,35,48,57,79,87,103,108`; 2025/26 population slides `obs_stars-077..106`).
 
-- [[HR diagram]] — theoretical plane $(\log L, \log T_{\rm eff})$ vs observational CMD $(M_V, B-V)$, lines of constant radius $R \propto L^{1/2} T_{\rm eff}^{-2}$, stellar families (`obs_stars-001..016`).
-- [[Main sequence, giants, supergiants, white dwarfs]] — core H-fusion, Schönberg-Chandrasekhar limit, subgiant and red giant branch, core helium flash, horizontal branch, AGB (`obs_stars-017..024`).
+- [[HR diagram]] — theoretical plane $(\log L, \log T_{\rm eff})$ vs observational CMD $(M_V, B-V)$, lines of constant radius $R \propto L^{1/2} T_{\rm eff}^{-2}$, stellar families (Deck 6 slides 7-10, 24-25).
+- [[Second-order interstellar reddening on the HR diagram]] — broadband filter SED-slope dependence of $A_V$ and $E(B-V)$, $R_V = 3.0 + 0.14(B-V)_0 + 0.025 A_V$, roto-translation-stretching of CMDs (Deck 6 slides 11-23).
+- [[Stellar mass determination methods]] — eclipsing binaries (1%), resolved binaries (1-10%), HR diagram (5-15%), spectroscopy via Voigt $\log g$ + $T_{\rm eff}$ (20-40%) (Deck 6 slides 26-36).
+- [[Main sequence, giants, supergiants, white dwarfs]] — core H-fusion, Schönberg-Chandrasekhar limit, subgiant and red giant branch, core helium flash, horizontal branch, AGB (Deck 6 slides 58-64).
+- [[Stellar structure equations]] — hydrostatic equilibrium, mass continuity, energy conservation, radiative vs convective Schwarzschild gradient, interior zones ($0.5$ and $1.5\,M_\odot$), pp vs CNO (Deck 6 slides 43-54).
 - [[Stellar scaling relations]] — homology laws from hydrostatic equilibrium and radiative transport: $P_c \propto M^2/R^4$, $T_c \propto M/R$, $L \propto M^{3.5}$ (`obs_stars-025..030`).
-- [[Mass-luminosity relation]] — empirical piecewise relations across stellar mass regimes, Eddington limit $L_{\rm Edd} = 1.3 \times 10^{38}(M/M_\odot)$ erg/s (`obs_stars-031..036`).
-- [[Stellar evolution timescales]] — strict hierarchy: $t_{\rm dyn} \approx (G\rho)^{-1/2} \sim 30$ min $\ll t_{\rm KH} \approx GM^2/(RL) \sim 30$ Myr $\ll t_{\rm nuc} \propto M/L \propto M^{-2.5} \sim 10$ Gyr (`obs_stars-037..048`).
-- [[Solar evolution and final stages]] — $1 M_\odot$ post-MS evolution: MS $\to$ RGB $\to$ He-flash $\to$ HB $\to$ AGB $\to$ planetary nebula $\to$ degenerate CO white dwarf, Chandrasekhar limit $1.44 M_\odot$, Mestel cooling (`obs_stars-049..064`).
-- [[Color-magnitude diagrams of clusters]] — open clusters (young, disk, metal-rich) vs globular clusters (ancient, halo, metal-poor) (`obs_stars-065..068`).
-- [[Cluster ages from CMD turnoff]] — Main Sequence Turn-Off (MSTO) point $M_{\rm TO} \propto t_{\rm age}^{-0.4}$, isochrone fitting, vertical $\Delta V_{\rm TO}^{\rm HB}$ and horizontal $\delta(B-V)$ age indicators, cosmic lower age bound $>12.5$ Gyr (`obs_stars-069..076`).
+- [[Mass-luminosity relation]] — empirical piecewise relations across stellar mass regimes, Eddington limit $L_{\rm Edd} = 1.3 \times 10^{38}(M/M_\odot)$ erg/s (Deck 6 slide 33).
+- [[Stellar evolution timescales]] — strict hierarchy: $t_{\rm dyn} \approx (R^3/GM)^{1/2} \sim 30$ min $\ll t_{\rm KH} \approx 0.5 GM^2/(RL) \sim 30$ Myr $\ll t_{\rm nuc} \approx 0.007\times 0.1 Mc^2/L \sim 10$ Gyr, chondrite Solar age $4.567$ Gyr (Deck 6 slides 38-42, 55-57).
+- [[Solar evolution and final stages]] — $1 M_\odot$ post-MS evolution: MS $\to$ RGB $\to$ He-flash $\to$ HB $\to$ AGB $\to$ planetary nebula $\to$ degenerate CO white dwarf, Chandrasekhar limit $1.44 M_\odot$, Mestel cooling (Deck 6 slides 62-68).
+- [[Color-magnitude diagrams of clusters]] — open clusters (young, disk, metal-rich) vs globular clusters (ancient, halo, metal-poor) (Deck 6 slides 66, 70).
+- [[Cluster ages from CMD turnoff]] — Main Sequence Turn-Off (MSTO) point $M_{\rm TO} \propto t_{\rm age}^{-0.4}$, isochrone fitting, vertical $\Delta V_{\rm TO}^{\rm HB}$ and horizontal $\delta(B-V)$ age indicators, multiple-population $[\mathrm{Fe/H}]$ caveats (Deck 6 slides 70-73).
+- [[Pre-main sequence evolution and protostars]] — Hayashi line, Henyey track, Vogt-Russell theorem breakdown in pre-MS contraction (Deck 6 slides 75-81).
+- [[Young star age indicators]] — NIR JHK two-color diagram ($E(J-H)/E(H-K)\simeq 1.94$), disk fraction (Pfalzner+22 caveat), Li 6708 Å depletion, gyrochronology ($>500$ Myr), chromospheric activity, asteroseismology ($\delta\nu$ vs $\Delta\nu$), meteorites (Deck 6 slides 82-109).
 - [[Stellar populations I II III]] — Baade 1944 discovery, Pop I (disk, young, $Z \sim 0.02$, circular orbits) vs Pop II (halo, old, $Z < 0.001$, eccentric orbits) vs Pop III (pristine $Z=0$, massive, reionization drivers) (`obs_stars-077..092`).
 - [[Initial mass function]] — Salpeter 1955 single power law $\xi(M) \propto M^{-2.35}$, Kroupa 2001 broken power law, Chabrier 2003 log-normal IMF, impact on $M/L$ and ionizing photons (`obs_stars-093..100`).
 - [[Star formation history of a population]] — SFH $\psi(t)$, exponentially declining $\tau$-models, delayed-$\tau$ models, specific star formation rate $\text{sSFR} = \text{SFR}/M_\ast$, star-forming main sequence (`obs_stars-101..106`).
+- [[2026_Stars_and_stellar_populations]] - 2026/27 Topic 6 lecture note (109 slides), diff vs 2025 deck, second-order reddening, mass methods, stellar structure, and young-star age indicators (Deck 6 slides 1-109).
 
 ---
 
@@ -199,6 +206,7 @@ Canonical and modern arXiv astro-ph.IM benchmark papers underlying the detector 
 - [[Janesick_2001_CCD_Photon_Transfer_Method\|Janesick (2001) — Scientific CCDs and the Photon Transfer Method]] — empirical gain/read-noise/PRNU extraction from flat-field sequences
 - [[Guyon_2018_Extreme_Adaptive_Optics\|Guyon (2018) — Extreme Adaptive Optics]] — Strehl ratio, wavefront-error budget, high-contrast imaging architectures
 - [[Ivezic_2019_LSST_Science_Drivers_Reference_Design\|Ivezić et al. (2019) — LSST: Science Drivers to Reference Design]] — Rubin Observatory design, survey error budget, self-calibration
+- Hogg (2000) — Distance measures in cosmology ([arXiv:astro-ph/9905116](https://arxiv.org/abs/astro-ph/9905116)) — cosmographic distance formulas ($D_C, D_M, D_A, D_L$), $K$-correction, comoving volume, lookback time (Deck 5 slides 64-69)
 
 ---
 
@@ -338,549 +346,620 @@ $$\boxed{\Delta\log(\text{age}) \approx 1.5 \Delta\log Z} \qquad \text{(Worthey 
 
 ---
 
-## Master Figure Index: Observational Astrophysics (542 Slides)
+## Master Figure Index: Observational Astrophysics (2026/27 Renders + 542 Slides)
+
+### 2026/27 Updated Slide Renders (`obs26_*`, 37 Slides)
+
+| Slide Image | Originating 2026/27 Deck | Physical Topic Illustrated | Host Zettel / Lecture Note |
+| :--- | :--- | :--- | :--- |
+| `![[obs26_sph1-30.png]]` | 1.1 Spherical astronomy part 1 | Alt-az guiding vs nominal coordinate tracking | [[Telescope mounts tracking and active optics]] |
+| `![[obs26_sph1-42.png]]` | 1.1 Spherical astronomy part 1 | Asiago / Paranal airmass nomogram with no-go zone and declination curves | [[Observing windows airmass and dark time]] |
+| `![[obs26_sph2-05.png]]` | 1.2 Spherical astronomy part 2 | Astronomical night ($a_\odot < -18^\circ$) and airmass $< 1.5$ observability | [[Observing windows airmass and dark time]] |
+| `![[obs26_sph2-21.png]]` | 1.2 Spherical astronomy part 2 | Precession geometry: fixed ecliptic $\beta$, advancing $\lambda$ at $50''/\text{yr}$ | [[Precession nutation aberration parallax]] |
+| `![[obs26_atm-14.png]]` | 2. Earth atmosphere | Planetary atmospheric escape and thermal/non-thermal loss channels | [[Planetary atmospheric escape and evolution]] |
+| `![[obs26_atm-22.png]]` | 2. Earth atmosphere | Multi-layer radiative greenhouse equilibrium model | [[Greenhouse effect one-layer and multi-layer models]] |
+| `![[obs26_atm-31.png]]` | 2. Earth atmosphere | Atmospheric extinction curves and airmass scaling | [[Atmospheric extinction]] |
+| `![[obs26_atm-32.png]]` | 2. Earth atmosphere | Extinction coefficients $k_{U,B,V} = 0.60/0.40/0.20$ and Bouguer line | [[Atmospheric extinction]] |
+| `![[obs26_atm-40.png]]` | 2. Earth atmosphere | Telluric absorption windows across optical, NIR, and mid-IR | [[Atmospheric transparency windows]] |
+| `![[obs26_atm-59.png]]` | 2. Earth atmosphere | Site selection metrics: PWV, inversion layers, light pollution | [[Astronomical site selection]] |
+| `![[obs26_rad-100.png]]` | 3. Radiative mechanisms | JWST high-$z$ ($2 < z < 7$) attenuation curves and $2175$ Å UV bump | [[Interstellar absorption]] |
+| `![[obs26_rad-101.png]]` | 3. Radiative mechanisms | High-$z$ dust attenuation geometry (Rodighiero+26b/c) | [[Interstellar absorption]] |
+| `![[obs26_rad-123.png]]` | 3. Radiative mechanisms | Direct $T_e$ metallicity pipeline and mass-metallicity relation (Faisst+26) | [[Metallicity and chemical evolution]] |
+| `![[obs26_ccd-16.png]]` | 4. CCD and SNR | Binomial-to-Poisson limit and 50-exposure single-pixel histogram | [[2026_CCD_and_SNR]] |
+| `![[obs26_ccd-17.png]]` | 4. CCD and SNR | Poisson counting histograms across 1-1000 s exposure times | [[CCD noise sources]] |
+| `![[obs26_ccd-18.png]]` | 4. CCD and SNR | Gain conversion $e^- \to \text{ADU}$ and proof ADU counts are non-Poissonian | [[CCD noise sources]] |
+| `![[obs26_ccd-25.png]]` | 4. CCD and SNR | Spatial pattern noise (SPN) term in the master CCD variance equation | [[Spatial pattern noise and its mitigation]] |
+| `![[obs26_ccd-27.png]]` | 4. CCD and SNR | CCD SNR limiting regimes including SPN ceiling | [[The CCD equation]] |
+| `![[obs26_ccd-30.png]]` | 4. CCD and SNR | Limiting magnitude saturation plateau above $10^4$ s due to SPN | [[Spatial pattern noise and its mitigation]] |
+| `![[obs26_ccd-41.png]]` | 4. CCD and SNR | Spectroscopic SNR scaling with dispersion and emission-line accumulation | [[Spectroscopic signal-to-noise ratio]] |
+| `![[obs26_dist-19.png]]` | 5. Distance ladder | Gaia DR2 RR Lyrae luminosity-metallicity relation (Muraveva+18) | [[Variable stars as standard candles]] |
+| `![[obs26_dist-26.png]]` | 5. Distance ladder | Eccentric binary orbital relation $a_i \sin i = (K_i P/2\pi)\sqrt{1-e^2}$ | [[Dynamic parallax and eclipsing binaries]] |
+| `![[obs26_dist-27.png]]` | 5. Distance ladder | Radial velocity semi-amplitude $K_i$ and unresolved binary mass ratio | [[Dynamic parallax and eclipsing binaries]] |
+| `![[obs26_dist-31.png]]` | 5. Distance ladder | Eclipsing binary distance method (HD 23642 in Pleiades) | [[Dynamic parallax and eclipsing binaries]] |
+| `![[obs26_dist-55.png]]` | 5. Distance ladder | Hubble law distance modulus $DM = 5\log(cz/H_0) + 25$ (fixed Mpc units) | [[Hubble flow distances]] |
+| `![[obs26_dist-70.png]]` | 5. Distance ladder | Visual diagram of $K$-correction redward shift and $2\times$ stretch at $z=1$ | [[K-correction]] |
+| `![[obs26_dist-75.png]]` | 5. Distance ladder | Negative $K$-correction in sub-mm ($1100\,\mu$m) compensating dimming | [[K-correction]] |
+| `![[obs26_stars-17.png]]` | 6. Stars and stellar evolution | Second-order broadband reddening $R_V = 3.0 + 0.14(B-V)_0 + 0.025 A_V$ | [[Second-order interstellar reddening on the HR diagram]] |
+| `![[obs26_stars-18.png]]` | 6. Stars and stellar evolution | Schmidt-Kaler $R_V$ parameterization and O/A/G/M Table 1 values | [[2026_Stars_and_stellar_populations]] |
+| `![[obs26_stars-20.png]]` | 6. Stars and stellar evolution | Roto-translation-stretching of the HR diagram under broadband reddening | [[Second-order interstellar reddening on the HR diagram]] |
+| `![[obs26_stars-35.png]]` | 6. Stars and stellar evolution | Recap comparison of 4 stellar mass methods (binaries, HR, spectroscopy) | [[Stellar mass determination methods]] |
+| `![[obs26_stars-48.png]]` | 6. Stars and stellar evolution | Convective and radiative zones across $0.5\,M_\odot$ and $1.5\,M_\odot$ boundaries | [[Stellar structure equations]] |
+| `![[obs26_stars-57.png]]` | 6. Stars and stellar evolution | Dynamical, thermal, and nuclear timescales across O5 to M5 stars | [[Stellar evolution timescales]] |
+| `![[obs26_stars-79.png]]` | 6. Stars and stellar evolution | Hayashi and Henyey pre-MS tracks and Hayashi forbidden zone (Sippel 2014) | [[Pre-main sequence evolution and protostars]] |
+| `![[obs26_stars-87.png]]` | 6. Stars and stellar evolution | NIR $JHK$ two-color diagram (Fitzpatrick+99 slope 1.94, T Tauri disks) | [[Young star age indicators]] |
+| `![[obs26_stars-103.png]]` | 6. Stars and stellar evolution | Empirical Li I $6708$ Å EW vs $(V-I)_0$ depletion across 2-125 Myr clusters | [[Young star age indicators]] |
+| `![[obs26_stars-108.png]]` | 6. Stars and stellar evolution | Asteroseismology $\delta\nu$ vs $\Delta\nu$ tracing core H abundance $X_c$ | [[Young star age indicators]] |
+
+### 2026/27 Topic 6 Slide Map (`6. Stars and stellar populations.pdf`, 109 Slides)
+
+| Slides | Physical Topic Illustrated | Host Zettel / Lecture Note |
+| :--- | :--- | :--- |
+| Slides 1-6 | Stars as blackbodies, Harvard OBAFGKM spectral sequence, Cannon catalog | [[Stellar spectra and spectral classification]] |
+| Slides 7-10 | Stefan-Boltzmann $L = 4\pi R^2\sigma T_{\rm eff}^4$, $(U-B, B-V)$ color-color, HR diagram, $R_V=3.1$ | [[HR diagram]], [[Color indices]] |
+| Slides 11-23 | Second-order broadband reddening, $R_V((B-V)_0, A_V)$, roto-translation-stretching | [[Second-order interstellar reddening on the HR diagram]] |
+| Slides 24-25 | Four HR groups (MS, supergiants, giants, WDs) and constant-radius lines | [[HR diagram]] |
+| Slides 26-36 | Measuring masses: $\log g$, Voigt wings, Kurucz/MARCS/PHOENIX, binaries, $L\propto M^{3.5}$ | [[Stellar mass determination methods]], [[Mass-luminosity relation]] |
+| Slides 37-42 | Solar chondrite age ($4.567$ Gyr) and MS lifetime $t_{\rm MS} \approx 8\text{--}10\times 10^9 (M/M_\odot)^{-2.5}$ yr | [[Stellar evolution timescales]] |
+| Slides 43-54 | Four stellar structure equations, Schwarzschild convection, interior zones, pp/CNO/advanced burning | [[Stellar structure equations]] |
+| Slides 55-68 | Timescales ($t_d \ll t_t \ll t_n$), MS mass bounds, post-MS RGB/HB/AGB/WD/SN, M5 CMD | [[Stellar evolution timescales]], [[Solar evolution and final stages]] |
+| Slides 69-73 | Old population ages: M5 isochrone, MS turnoff, $[\mathrm{Fe/H}]$ multiple-population caveat | [[Cluster ages from CMD turnoff]], [[Color-magnitude diagrams of clusters]] |
+| Slides 74-81 | Young population contraction, Hayashi line & Henyey track, Vogt-Russell breakdown | [[Pre-main sequence evolution and protostars]] |
+| Slides 82-109 | Young star ages: PMS isochrones & NIR $JHK$, disk fraction, Li $6708$ Å, rotation, activity, asteroseismology | [[Young star age indicators]], [[2026_Stars_and_stellar_populations]] |
+
+### 2025/26 Full Slide Archive (542 Slides)
 
 | Slide Image | Originating Slide Deck | Physical Topic Illustrated | Host Zettel Note |
 | :--- | :--- | :--- | :--- |
-| `obs_atm-01.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-02.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-03.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-04.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-05.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-06.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-07.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-08.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-09.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-10.png` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
-| `obs_atm-11.png` | 2. Earth atmosphere | Atmospheric layers (troposphere, stratosphere, mesosphere, thermosphere) | [[Atmospheric layers]] |
-| `obs_atm-12.png` | 2. Earth atmosphere | Atmospheric layers (troposphere, stratosphere, mesosphere, thermosphere) | [[Atmospheric layers]] |
-| `obs_atm-13.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-14.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-15.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-16.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-17.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-18.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-19.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-20.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-21.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-22.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-23.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-24.png` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
-| `obs_atm-25.png` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
-| `obs_atm-26.png` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
-| `obs_atm-27.png` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
-| `obs_atm-28.png` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
-| `obs_atm-29.png` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
-| `obs_atm-30.png` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
-| `obs_atm-31.png` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
-| `obs_atm-32.png` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
-| `obs_atm-33.png` | 2. Earth atmosphere | Atmospheric scintillation, Young index, pupil-averaging D^(-2/3) | [[Atmospheric scintillation]] |
-| `obs_atm-34.png` | 2. Earth atmosphere | Atmospheric scintillation, Young index, pupil-averaging D^(-2/3) | [[Atmospheric scintillation]] |
-| `obs_atm-35.png` | 2. Earth atmosphere | Atmospheric scintillation, Young index, pupil-averaging D^(-2/3) | [[Atmospheric scintillation]] |
-| `obs_atm-36.png` | 2. Earth atmosphere | Atmospheric scintillation, Young index, pupil-averaging D^(-2/3) | [[Atmospheric scintillation]] |
-| `obs_atm-37.png` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
-| `obs_atm-38.png` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
-| `obs_atm-39.png` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
-| `obs_atm-40.png` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
-| `obs_atm-41.png` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
-| `obs_atm-42.png` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
-| `obs_atm-43.png` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
-| `obs_atm-44.png` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
-| `obs_atm-45.png` | 2. Earth atmosphere | Observatory site selection (Paranal, Mauna Kea, Asiago climate) | [[Earth atmosphere for observations]] |
-| `obs_atm-46.png` | 2. Earth atmosphere | Observatory site selection (Paranal, Mauna Kea, Asiago climate) | [[Earth atmosphere for observations]] |
-| `obs_atm-47.png` | 2. Earth atmosphere | Observatory site selection (Paranal, Mauna Kea, Asiago climate) | [[Earth atmosphere for observations]] |
-| `obs_atm-48.png` | 2. Earth atmosphere | Observatory site selection (Paranal, Mauna Kea, Asiago climate) | [[Earth atmosphere for observations]] |
-| `obs_atm-49.png` | 2. Earth atmosphere | Night sky brightness, airglow, zodiacal light, OH lines | [[Sky brightness]] |
-| `obs_atm-50.png` | 2. Earth atmosphere | Night sky brightness, airglow, zodiacal light, OH lines | [[Sky brightness]] |
-| `obs_atm-51.png` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
-| `obs_atm-52.png` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
-| `obs_atm-53.png` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
-| `obs_atm-54.png` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
-| `obs_atm-55.png` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
-| `obs_ccd-01.png` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
-| `obs_ccd-02.png` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
-| `obs_ccd-03.png` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
-| `obs_ccd-04.png` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
-| `obs_ccd-05.png` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
-| `obs_ccd-06.png` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
-| `obs_ccd-07.png` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
-| `obs_ccd-08.png` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
-| `obs_ccd-09.png` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
-| `obs_ccd-10.png` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
-| `obs_ccd-11.png` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
-| `obs_ccd-12.png` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
-| `obs_ccd-13.png` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
-| `obs_ccd-14.png` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
-| `obs_ccd-15.png` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
-| `obs_ccd-16.png` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
-| `obs_ccd-17.png` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
-| `obs_ccd-18.png` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
-| `obs_ccd-19.png` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
-| `obs_ccd-20.png` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
-| `obs_ccd-21.png` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
-| `obs_ccd-22.png` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
-| `obs_ccd-23.png` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
-| `obs_ccd-24.png` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
-| `obs_ccd-25.png` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
-| `obs_ccd-26.png` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
-| `obs_ccd-27.png` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
-| `obs_ccd-28.png` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
-| `obs_ccd-29.png` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
-| `obs_ccd-30.png` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
-| `obs_ccd-31.png` | 4. CCD and SNR | Aperture photometry, synthetic aperture, sky background annulus subtraction | [[Aperture photometry]] |
-| `obs_ccd-32.png` | 4. CCD and SNR | Aperture photometry, synthetic aperture, sky background annulus subtraction | [[Aperture photometry]] |
-| `obs_ccd-33.png` | 4. CCD and SNR | PSF photometry for crowded fields, DAOPHOT algorithms | [[PSF photometry]] |
-| `obs_ccd-34.png` | 4. CCD and SNR | PSF photometry for crowded fields, DAOPHOT algorithms | [[PSF photometry]] |
-| `obs_ccd-35.png` | 4. CCD and SNR | Calibration pipeline: master bias, dark subtraction, flat-fielding, defringing | [[CCD calibration steps]] |
-| `obs_ccd-36.png` | 4. CCD and SNR | Calibration pipeline: master bias, dark subtraction, flat-fielding, defringing | [[CCD calibration steps]] |
-| `obs_dist-01.png` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
-| `obs_dist-02.png` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
-| `obs_dist-03.png` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
-| `obs_dist-04.png` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
-| `obs_dist-05.png` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
-| `obs_dist-06.png` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
-| `obs_dist-07.png` | 5. Distance ladder | Annual stellar parallax, Hipparcos and Gaia micro-arcsecond astrometry | [[Annual stellar parallax]] |
-| `obs_dist-08.png` | 5. Distance ladder | Annual stellar parallax, Hipparcos and Gaia micro-arcsecond astrometry | [[Annual stellar parallax]] |
-| `obs_dist-09.png` | 5. Distance ladder | Annual stellar parallax, Hipparcos and Gaia micro-arcsecond astrometry | [[Annual stellar parallax]] |
-| `obs_dist-10.png` | 5. Distance ladder | Annual stellar parallax, Hipparcos and Gaia micro-arcsecond astrometry | [[Annual stellar parallax]] |
-| `obs_dist-11.png` | 5. Distance ladder | Definition of parsec d = 1/p, connection between AU and stellar distance | [[AU calibration parallax and parsec]] |
-| `obs_dist-12.png` | 5. Distance ladder | Definition of parsec d = 1/p, connection between AU and stellar distance | [[AU calibration parallax and parsec]] |
-| `obs_dist-13.png` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
-| `obs_dist-14.png` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
-| `obs_dist-15.png` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
-| `obs_dist-16.png` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
-| `obs_dist-17.png` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
-| `obs_dist-18.png` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
-| `obs_dist-19.png` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
-| `obs_dist-20.png` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
-| `obs_dist-21.png` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
-| `obs_dist-22.png` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
-| `obs_dist-23.png` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
-| `obs_dist-24.png` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
-| `obs_dist-25.png` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
-| `obs_dist-26.png` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
-| `obs_dist-27.png` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
-| `obs_dist-28.png` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
-| `obs_dist-29.png` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
-| `obs_dist-30.png` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
-| `obs_dist-31.png` | 5. Distance ladder | Moving cluster method, Hyades convergent point kinematics | [[Moving cluster method]] |
-| `obs_dist-32.png` | 5. Distance ladder | Moving cluster method, Hyades convergent point kinematics | [[Moving cluster method]] |
-| `obs_dist-33.png` | 5. Distance ladder | Moving cluster method, Hyades convergent point kinematics | [[Moving cluster method]] |
-| `obs_dist-34.png` | 5. Distance ladder | Moving cluster method, Hyades convergent point kinematics | [[Moving cluster method]] |
-| `obs_dist-35.png` | 5. Distance ladder | Tip of the Red Giant Branch (TRGB), core helium flash candle M_I ~ -4.0 | [[TRGB tip of the red giant branch]] |
-| `obs_dist-36.png` | 5. Distance ladder | Tip of the Red Giant Branch (TRGB), core helium flash candle M_I ~ -4.0 | [[TRGB tip of the red giant branch]] |
-| `obs_dist-37.png` | 5. Distance ladder | Surface Brightness Fluctuations (SBF), Poisson red giant counting statistics | [[Surface brightness fluctuations]] |
-| `obs_dist-38.png` | 5. Distance ladder | Surface Brightness Fluctuations (SBF), Poisson red giant counting statistics | [[Surface brightness fluctuations]] |
-| `obs_dist-39.png` | 5. Distance ladder | Surface Brightness Fluctuations (SBF), Poisson red giant counting statistics | [[Surface brightness fluctuations]] |
-| `obs_dist-40.png` | 5. Distance ladder | Surface Brightness Fluctuations (SBF), Poisson red giant counting statistics | [[Surface brightness fluctuations]] |
-| `obs_dist-41.png` | 5. Distance ladder | Tully-Fisher relation for spirals: L proportional to V_max^4 | [[Tully-Fisher relation]] |
-| `obs_dist-42.png` | 5. Distance ladder | Tully-Fisher relation for spirals: L proportional to V_max^4 | [[Tully-Fisher relation]] |
-| `obs_dist-43.png` | 5. Distance ladder | Fundamental Plane for early-type galaxies: R_e vs sigma vs <I>_e | [[Fundamental plane of ellipticals]] |
-| `obs_dist-44.png` | 5. Distance ladder | Fundamental Plane for early-type galaxies: R_e vs sigma vs <I>_e | [[Fundamental plane of ellipticals]] |
-| `obs_dist-45.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-46.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-47.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-48.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-49.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-50.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-51.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-52.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-53.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-54.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-55.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-56.png` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
-| `obs_dist-57.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-58.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-59.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-60.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-61.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-62.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-63.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-64.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-65.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-66.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-67.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-68.png` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
-| `obs_dist-69.png` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
-| `obs_dist-70.png` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
-| `obs_dist-71.png` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
-| `obs_dist-72.png` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
-| `obs_dist-73.png` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
-| `obs_dist-74.png` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
-| `obs_dist-75.png` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
-| `obs_dist-76.png` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
-| `obs_rad-001.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-002.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-003.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-004.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-005.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-006.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-007.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-008.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-009.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-010.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-011.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-012.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-013.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-014.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-015.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-016.png` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
-| `obs_rad-017.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-018.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-019.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-020.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-021.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-022.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-023.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-024.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-025.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-026.png` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
-| `obs_rad-027.png` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
-| `obs_rad-028.png` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
-| `obs_rad-029.png` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
-| `obs_rad-030.png` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
-| `obs_rad-031.png` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
-| `obs_rad-032.png` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
-| `obs_rad-033.png` | 3. Radiative mechanisms, photometric concepts | Obs3 question: Why hot massive stars dominate bolometric and UV luminosity | [[Why hot massive stars dominate luminosity]] |
-| `obs_rad-034.png` | 3. Radiative mechanisms, photometric concepts | Obs3 question: Why hot massive stars dominate bolometric and UV luminosity | [[Why hot massive stars dominate luminosity]] |
-| `obs_rad-035.png` | 3. Radiative mechanisms, photometric concepts | Obs3 question: Why hot massive stars dominate bolometric and UV luminosity | [[Why hot massive stars dominate luminosity]] |
-| `obs_rad-036.png` | 3. Radiative mechanisms, photometric concepts | Obs3 question: Why hot massive stars dominate bolometric and UV luminosity | [[Why hot massive stars dominate luminosity]] |
-| `obs_rad-037.png` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
-| `obs_rad-038.png` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
-| `obs_rad-039.png` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
-| `obs_rad-040.png` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
-| `obs_rad-041.png` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
-| `obs_rad-042.png` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
-| `obs_rad-043.png` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
-| `obs_rad-044.png` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
-| `obs_rad-045.png` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
-| `obs_rad-046.png` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
-| `obs_rad-047.png` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
-| `obs_rad-048.png` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
-| `obs_rad-049.png` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
-| `obs_rad-050.png` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
-| `obs_rad-051.png` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
-| `obs_rad-052.png` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
-| `obs_rad-053.png` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
-| `obs_rad-054.png` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
-| `obs_rad-055.png` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
-| `obs_rad-056.png` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
-| `obs_rad-057.png` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
-| `obs_rad-058.png` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
-| `obs_rad-059.png` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
-| `obs_rad-060.png` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
-| `obs_rad-061.png` | 3. Radiative mechanisms, photometric concepts | Filter systems: Johnson-Cousins UBVRI, SDSS ugriz, passband convolution | [[Filter systems and bandpasses]] |
-| `obs_rad-062.png` | 3. Radiative mechanisms, photometric concepts | Filter systems: Johnson-Cousins UBVRI, SDSS ugriz, passband convolution | [[Filter systems and bandpasses]] |
-| `obs_rad-063.png` | 3. Radiative mechanisms, photometric concepts | Filter systems: Johnson-Cousins UBVRI, SDSS ugriz, passband convolution | [[Filter systems and bandpasses]] |
-| `obs_rad-064.png` | 3. Radiative mechanisms, photometric concepts | Filter systems: Johnson-Cousins UBVRI, SDSS ugriz, passband convolution | [[Filter systems and bandpasses]] |
-| `obs_rad-065.png` | 3. Radiative mechanisms, photometric concepts | Color indices (B - V), blackbody colors, color-color diagrams | [[Color indices]] |
-| `obs_rad-066.png` | 3. Radiative mechanisms, photometric concepts | Color indices (B - V), blackbody colors, color-color diagrams | [[Color indices]] |
-| `obs_rad-067.png` | 3. Radiative mechanisms, photometric concepts | Color indices (B - V), blackbody colors, color-color diagrams | [[Color indices]] |
-| `obs_rad-068.png` | 3. Radiative mechanisms, photometric concepts | Color indices (B - V), blackbody colors, color-color diagrams | [[Color indices]] |
-| `obs_rad-069.png` | 3. Radiative mechanisms, photometric concepts | Obs6 question: Photometric system conversion and color terms (SDSS vs Cousins) | [[Photometric system conversion and color terms]] |
-| `obs_rad-070.png` | 3. Radiative mechanisms, photometric concepts | Obs6 question: Photometric system conversion and color terms (SDSS vs Cousins) | [[Photometric system conversion and color terms]] |
-| `obs_rad-071.png` | 3. Radiative mechanisms, photometric concepts | Obs6 question: Photometric system conversion and color terms (SDSS vs Cousins) | [[Photometric system conversion and color terms]] |
-| `obs_rad-072.png` | 3. Radiative mechanisms, photometric concepts | Obs6 question: Photometric system conversion and color terms (SDSS vs Cousins) | [[Photometric system conversion and color terms]] |
-| `obs_rad-073.png` | 3. Radiative mechanisms, photometric concepts | Bolometric correction BC, solar values, absolute magnitude | [[Bolometric correction and effective temperature]] |
-| `obs_rad-074.png` | 3. Radiative mechanisms, photometric concepts | Bolometric correction BC, solar values, absolute magnitude | [[Bolometric correction and effective temperature]] |
-| `obs_rad-075.png` | 3. Radiative mechanisms, photometric concepts | Bolometric correction BC, solar values, absolute magnitude | [[Bolometric correction and effective temperature]] |
-| `obs_rad-076.png` | 3. Radiative mechanisms, photometric concepts | Bolometric correction BC, solar values, absolute magnitude | [[Bolometric correction and effective temperature]] |
-| `obs_rad-077.png` | 3. Radiative mechanisms, photometric concepts | Obs2 question: Distance modulus mu = m - M = 5 log d - 5 + A_lambda | [[Distance modulus]] |
-| `obs_rad-078.png` | 3. Radiative mechanisms, photometric concepts | Obs2 question: Distance modulus mu = m - M = 5 log d - 5 + A_lambda | [[Distance modulus]] |
-| `obs_rad-079.png` | 3. Radiative mechanisms, photometric concepts | Obs2 question: Distance modulus mu = m - M = 5 log d - 5 + A_lambda | [[Distance modulus]] |
-| `obs_rad-080.png` | 3. Radiative mechanisms, photometric concepts | Obs2 question: Distance modulus mu = m - M = 5 log d - 5 + A_lambda | [[Distance modulus]] |
-| `obs_rad-081.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-082.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-083.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-084.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-085.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-086.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-087.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-088.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-089.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-090.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-091.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-092.png` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
-| `obs_rad-093.png` | 3. Radiative mechanisms, photometric concepts | Obs2/Obs5 question: Balmer decrement (H-alpha / H-beta), Case B, dust excess | [[Balmer decrement]] |
-| `obs_rad-094.png` | 3. Radiative mechanisms, photometric concepts | Obs2/Obs5 question: Balmer decrement (H-alpha / H-beta), Case B, dust excess | [[Balmer decrement]] |
-| `obs_rad-095.png` | 3. Radiative mechanisms, photometric concepts | Obs2/Obs5 question: Balmer decrement (H-alpha / H-beta), Case B, dust excess | [[Balmer decrement]] |
-| `obs_rad-096.png` | 3. Radiative mechanisms, photometric concepts | Obs2/Obs5 question: Balmer decrement (H-alpha / H-beta), Case B, dust excess | [[Balmer decrement]] |
-| `obs_rad-097.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-098.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-099.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-100.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-101.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-102.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-103.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-104.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-105.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-106.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-107.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-108.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-109.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-110.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-111.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-112.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-113.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-114.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-115.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-116.png` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
-| `obs_rad-117.png` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
-| `obs_rad-118.png` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
-| `obs_rad-119.png` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
-| `obs_rad-120.png` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
-| `obs_rad-121.png` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
-| `obs_rad-122.png` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
-| `obs_rad-123.png` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
-| `obs_sph1-01.png` | 1.1 Spherical astronomy part 1 | Celestial sphere, great vs small circles, spherical angles | [[Celestial sphere and great circles]] |
-| `obs_sph1-02.png` | 1.1 Spherical astronomy part 1 | Celestial sphere, great vs small circles, spherical angles | [[Celestial sphere and great circles]] |
-| `obs_sph1-03.png` | 1.1 Spherical astronomy part 1 | Celestial sphere, great vs small circles, spherical angles | [[Celestial sphere and great circles]] |
-| `obs_sph1-04.png` | 1.1 Spherical astronomy part 1 | Celestial sphere, great vs small circles, spherical angles | [[Celestial sphere and great circles]] |
-| `obs_sph1-05.png` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
-| `obs_sph1-06.png` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
-| `obs_sph1-07.png` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
-| `obs_sph1-08.png` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
-| `obs_sph1-09.png` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
-| `obs_sph1-10.png` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
-| `obs_sph1-11.png` | 1.1 Spherical astronomy part 1 | Spherical excess E = A + B + C - 180 deg, spherical area | [[Celestial sphere and great circles]] |
-| `obs_sph1-12.png` | 1.1 Spherical astronomy part 1 | Spherical excess E = A + B + C - 180 deg, spherical area | [[Celestial sphere and great circles]] |
-| `obs_sph1-13.png` | 1.1 Spherical astronomy part 1 | Earth geographic coordinates, latitude, longitude, spherical distance | [[Earth coordinates]] |
-| `obs_sph1-14.png` | 1.1 Spherical astronomy part 1 | Earth geographic coordinates, latitude, longitude, spherical distance | [[Earth coordinates]] |
-| `obs_sph1-15.png` | 1.1 Spherical astronomy part 1 | Earth geographic coordinates, latitude, longitude, spherical distance | [[Earth coordinates]] |
-| `obs_sph1-16.png` | 1.1 Spherical astronomy part 1 | Earth geographic coordinates, latitude, longitude, spherical distance | [[Earth coordinates]] |
-| `obs_sph1-17.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-18.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-19.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-20.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-21.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-22.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-23.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-24.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-25.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-26.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-27.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-28.png` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
-| `obs_sph1-29.png` | 1.1 Spherical astronomy part 1 | Horizontal alt-azimuth system, zenith, azimuth, altitude | [[Horizontal alt-azimuth system]] |
-| `obs_sph1-30.png` | 1.1 Spherical astronomy part 1 | Horizontal alt-azimuth system, zenith, azimuth, altitude | [[Horizontal alt-azimuth system]] |
-| `obs_sph1-31.png` | 1.1 Spherical astronomy part 1 | Horizontal alt-azimuth system, zenith, azimuth, altitude | [[Horizontal alt-azimuth system]] |
-| `obs_sph1-32.png` | 1.1 Spherical astronomy part 1 | Horizontal alt-azimuth system, zenith, azimuth, altitude | [[Horizontal alt-azimuth system]] |
-| `obs_sph1-33.png` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
-| `obs_sph1-34.png` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
-| `obs_sph1-35.png` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
-| `obs_sph1-36.png` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
-| `obs_sph1-37.png` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
-| `obs_sph1-38.png` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
-| `obs_sph1-39.png` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
-| `obs_sph1-40.png` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
-| `obs_sph1-41.png` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
-| `obs_sph1-42.png` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
-| `obs_sph1-43.png` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
-| `obs_sph1-44.png` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
-| `obs_sph1-45.png` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
-| `obs_sph1-46.png` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
-| `obs_sph1-47.png` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
-| `obs_sph1-48.png` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
-| `obs_sph1-49.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-50.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-51.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-52.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-53.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-54.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-55.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-56.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-57.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-58.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph1-59.png` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
-| `obs_sph2-01.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-02.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-03.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-04.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-05.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-06.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-07.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-08.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-09.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-10.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-11.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-12.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-13.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-14.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-15.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-16.png` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
-| `obs_sph2-17.png` | 1.2 Spherical astronomy part 2 | Precession of the equinoxes, lunisolar torque, nutation (18.6 yr) | [[Precession nutation aberration parallax]] |
-| `obs_sph2-18.png` | 1.2 Spherical astronomy part 2 | Precession of the equinoxes, lunisolar torque, nutation (18.6 yr) | [[Precession nutation aberration parallax]] |
-| `obs_sph2-19.png` | 1.2 Spherical astronomy part 2 | Precession of the equinoxes, lunisolar torque, nutation (18.6 yr) | [[Precession nutation aberration parallax]] |
-| `obs_sph2-20.png` | 1.2 Spherical astronomy part 2 | Precession of the equinoxes, lunisolar torque, nutation (18.6 yr) | [[Precession nutation aberration parallax]] |
-| `obs_sph2-21.png` | 1.2 Spherical astronomy part 2 | Ecliptic coordinate system, obliquity of the ecliptic | [[Ecliptic system]] |
-| `obs_sph2-22.png` | 1.2 Spherical astronomy part 2 | Ecliptic coordinate system, obliquity of the ecliptic | [[Ecliptic system]] |
-| `obs_sph2-23.png` | 1.2 Spherical astronomy part 2 | Galactic coordinate system, IAU 1958 standard pole and center | [[Galactic coordinate system]] |
-| `obs_sph2-24.png` | 1.2 Spherical astronomy part 2 | Galactic coordinate system, IAU 1958 standard pole and center | [[Galactic coordinate system]] |
-| `obs_sph2-25.png` | 1.2 Spherical astronomy part 2 | Stellar aberration, aberration constant, annual vs daily aberration | [[Precession nutation aberration parallax]] |
-| `obs_sph2-26.png` | 1.2 Spherical astronomy part 2 | Stellar aberration, aberration constant, annual vs daily aberration | [[Precession nutation aberration parallax]] |
-| `obs_sph2-27.png` | 1.2 Spherical astronomy part 2 | Stellar aberration, aberration constant, annual vs daily aberration | [[Precession nutation aberration parallax]] |
-| `obs_sph2-28.png` | 1.2 Spherical astronomy part 2 | Stellar aberration, aberration constant, annual vs daily aberration | [[Precession nutation aberration parallax]] |
-| `obs_sph2-29.png` | 1.2 Spherical astronomy part 2 | Atmospheric dispersion, differential refraction, ADC design | [[Atmospheric dispersion]] |
-| `obs_sph2-30.png` | 1.2 Spherical astronomy part 2 | Atmospheric dispersion, differential refraction, ADC design | [[Atmospheric dispersion]] |
-| `obs_sph2-31.png` | 1.2 Spherical astronomy part 2 | Atmospheric refraction, Snell law in plane-parallel atmosphere | [[Atmospheric refraction]] |
-| `obs_sph2-32.png` | 1.2 Spherical astronomy part 2 | Proper motion, tangential velocity, Doppler radial velocity, space velocity | [[Proper motion and stellar kinematics]] |
-| `obs_sph2-33.png` | 1.2 Spherical astronomy part 2 | Proper motion, tangential velocity, Doppler radial velocity, space velocity | [[Proper motion and stellar kinematics]] |
-| `obs_sps-01.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-02.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-03.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-04.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-05.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-06.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-07.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-08.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-09.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-10.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-11.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-12.png` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
-| `obs_sps-13.png` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
-| `obs_sps-14.png` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
-| `obs_sps-15.png` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
-| `obs_sps-16.png` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
-| `obs_sps-17.png` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
-| `obs_sps-18.png` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
-| `obs_sps-19.png` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
-| `obs_sps-20.png` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
-| `obs_sps-21.png` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
-| `obs_sps-22.png` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
-| `obs_sps-23.png` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
-| `obs_sps-24.png` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
-| `obs_sps-25.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-26.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-27.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-28.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-29.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-30.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-31.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-32.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-33.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-34.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-35.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-36.png` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
-| `obs_sps-37.png` | 7. Population synthesis | Lick/IDS index system, pseudo-equivalent widths (H-beta, Mg_b, Fe5270) | [[Lick indices]] |
-| `obs_sps-38.png` | 7. Population synthesis | Lick/IDS index system, pseudo-equivalent widths (H-beta, Mg_b, Fe5270) | [[Lick indices]] |
-| `obs_sps-39.png` | 7. Population synthesis | Lick/IDS index system, pseudo-equivalent widths (H-beta, Mg_b, Fe5270) | [[Lick indices]] |
-| `obs_sps-40.png` | 7. Population synthesis | Lick/IDS index system, pseudo-equivalent widths (H-beta, Mg_b, Fe5270) | [[Lick indices]] |
-| `obs_sps-41.png` | 7. Population synthesis | Age-metallicity degeneracy, Worthey 3/2 rule, [MgFe] prime index | [[Age-metallicity degeneracy]] |
-| `obs_sps-42.png` | 7. Population synthesis | Age-metallicity degeneracy, Worthey 3/2 rule, [MgFe] prime index | [[Age-metallicity degeneracy]] |
-| `obs_sps-43.png` | 7. Population synthesis | Age-metallicity degeneracy, Worthey 3/2 rule, [MgFe] prime index | [[Age-metallicity degeneracy]] |
-| `obs_sps-44.png` | 7. Population synthesis | Age-metallicity degeneracy, Worthey 3/2 rule, [MgFe] prime index | [[Age-metallicity degeneracy]] |
-| `obs_sps-45.png` | 7. Population synthesis | Photometric redshifts, template fitting, EAZY, catastrophic outliers | [[Photometric redshifts]] |
-| `obs_sps-46.png` | 7. Population synthesis | Photometric redshifts, template fitting, EAZY, catastrophic outliers | [[Photometric redshifts]] |
-| `obs_sps-47.png` | 7. Population synthesis | Photometric redshifts, template fitting, EAZY, catastrophic outliers | [[Photometric redshifts]] |
-| `obs_sps-48.png` | 7. Population synthesis | Photometric redshifts, template fitting, EAZY, catastrophic outliers | [[Photometric redshifts]] |
-| `obs_sps-49.png` | 7. Population synthesis | Obs5/Obs7 question: Star Formation Rate tracers across multi-wavelength regimes | [[SFR tracers from population synthesis]] |
-| `obs_sps-50.png` | 7. Population synthesis | Obs5/Obs7 question: Star Formation Rate tracers across multi-wavelength regimes | [[SFR tracers from population synthesis]] |
-| `obs_sps-51.png` | 7. Population synthesis | Obs5/Obs7 question: Star Formation Rate tracers across multi-wavelength regimes | [[SFR tracers from population synthesis]] |
-| `obs_sps-52.png` | 7. Population synthesis | Rest-frame non-ionizing UV continuum SFR tracer, dust attenuation slope beta | [[UV SFR tracer]] |
-| `obs_sps-53.png` | 7. Population synthesis | Rest-frame non-ionizing UV continuum SFR tracer, dust attenuation slope beta | [[UV SFR tracer]] |
-| `obs_sps-54.png` | 7. Population synthesis | Rest-frame non-ionizing UV continuum SFR tracer, dust attenuation slope beta | [[UV SFR tracer]] |
-| `obs_stars-001.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-002.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-003.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-004.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-005.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-006.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-007.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-008.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-009.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-010.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-011.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-012.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-013.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-014.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-015.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-016.png` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
-| `obs_stars-017.png` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
-| `obs_stars-018.png` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
-| `obs_stars-019.png` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
-| `obs_stars-020.png` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
-| `obs_stars-021.png` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
-| `obs_stars-022.png` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
-| `obs_stars-023.png` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
-| `obs_stars-024.png` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
-| `obs_stars-025.png` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
-| `obs_stars-026.png` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
-| `obs_stars-027.png` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
-| `obs_stars-028.png` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
-| `obs_stars-029.png` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
-| `obs_stars-030.png` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
-| `obs_stars-031.png` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
-| `obs_stars-032.png` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
-| `obs_stars-033.png` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
-| `obs_stars-034.png` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
-| `obs_stars-035.png` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
-| `obs_stars-036.png` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
-| `obs_stars-037.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-038.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-039.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-040.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-041.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-042.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-043.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-044.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-045.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-046.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-047.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-048.png` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
-| `obs_stars-049.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-050.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-051.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-052.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-053.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-054.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-055.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-056.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-057.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-058.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-059.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-060.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-061.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-062.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-063.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-064.png` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
-| `obs_stars-065.png` | 6. Stars and stellar populations | Color-magnitude diagrams of open and globular star clusters | [[Color-magnitude diagrams of clusters]] |
-| `obs_stars-066.png` | 6. Stars and stellar populations | Color-magnitude diagrams of open and globular star clusters | [[Color-magnitude diagrams of clusters]] |
-| `obs_stars-067.png` | 6. Stars and stellar populations | Color-magnitude diagrams of open and globular star clusters | [[Color-magnitude diagrams of clusters]] |
-| `obs_stars-068.png` | 6. Stars and stellar populations | Color-magnitude diagrams of open and globular star clusters | [[Color-magnitude diagrams of clusters]] |
-| `obs_stars-069.png` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
-| `obs_stars-070.png` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
-| `obs_stars-071.png` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
-| `obs_stars-072.png` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
-| `obs_stars-073.png` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
-| `obs_stars-074.png` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
-| `obs_stars-075.png` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
-| `obs_stars-076.png` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
-| `obs_stars-077.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-078.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-079.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-080.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-081.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-082.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-083.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-084.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-085.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-086.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-087.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-088.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-089.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-090.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-091.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-092.png` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
-| `obs_stars-093.png` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
-| `obs_stars-094.png` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
-| `obs_stars-095.png` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
-| `obs_stars-096.png` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
-| `obs_stars-097.png` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
-| `obs_stars-098.png` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
-| `obs_stars-099.png` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
-| `obs_stars-100.png` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
-| `obs_stars-101.png` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
-| `obs_stars-102.png` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
-| `obs_stars-103.png` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
-| `obs_stars-104.png` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
-| `obs_stars-105.png` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
-| `obs_stars-106.png` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
+| `![[obs_atm-01.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-02.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-03.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-04.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-05.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-06.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-07.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-08.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-09.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-10.png]]` | 2. Earth atmosphere | Atmospheric vertical structure, barometric law, scale height H ~ 8 km | [[Earth atmosphere for observations]] |
+| `![[obs_atm-11.png]]` | 2. Earth atmosphere | Atmospheric layers (troposphere, stratosphere, mesosphere, thermosphere) | [[Atmospheric layers]] |
+| `![[obs_atm-12.png]]` | 2. Earth atmosphere | Atmospheric layers (troposphere, stratosphere, mesosphere, thermosphere) | [[Atmospheric layers]] |
+| `![[obs_atm-13.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-14.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-15.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-16.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-17.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-18.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-19.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-20.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-21.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-22.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-23.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-24.png]]` | 2. Earth atmosphere | Transparency windows (optical, NIR, radio), molecular absorbers, telluric lines | [[Atmospheric transparency windows]] |
+| `![[obs_atm-25.png]]` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
+| `![[obs_atm-26.png]]` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
+| `![[obs_atm-27.png]]` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
+| `![[obs_atm-28.png]]` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
+| `![[obs_atm-29.png]]` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
+| `![[obs_atm-30.png]]` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
+| `![[obs_atm-31.png]]` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
+| `![[obs_atm-32.png]]` | 2. Earth atmosphere | Atmospheric extinction, Beer-Lambert law, airmass X = sec z, Bouguer line | [[Atmospheric extinction]] |
+| `![[obs_atm-33.png]]` | 2. Earth atmosphere | Atmospheric scintillation, Young index, pupil-averaging D^(-2/3) | [[Atmospheric scintillation]] |
+| `![[obs_atm-34.png]]` | 2. Earth atmosphere | Atmospheric scintillation, Young index, pupil-averaging D^(-2/3) | [[Atmospheric scintillation]] |
+| `![[obs_atm-35.png]]` | 2. Earth atmosphere | Atmospheric scintillation, Young index, pupil-averaging D^(-2/3) | [[Atmospheric scintillation]] |
+| `![[obs_atm-36.png]]` | 2. Earth atmosphere | Atmospheric scintillation, Young index, pupil-averaging D^(-2/3) | [[Atmospheric scintillation]] |
+| `![[obs_atm-37.png]]` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
+| `![[obs_atm-38.png]]` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
+| `![[obs_atm-39.png]]` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
+| `![[obs_atm-40.png]]` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
+| `![[obs_atm-41.png]]` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
+| `![[obs_atm-42.png]]` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
+| `![[obs_atm-43.png]]` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
+| `![[obs_atm-44.png]]` | 2. Earth atmosphere | Atmospheric seeing, Kolmogorov turbulence, Fried parameter r_0, FWHM ~ lambda/r_0 | [[Atmospheric seeing]] |
+| `![[obs_atm-45.png]]` | 2. Earth atmosphere | Observatory site selection (Paranal, Mauna Kea, Asiago climate) | [[Earth atmosphere for observations]] |
+| `![[obs_atm-46.png]]` | 2. Earth atmosphere | Observatory site selection (Paranal, Mauna Kea, Asiago climate) | [[Earth atmosphere for observations]] |
+| `![[obs_atm-47.png]]` | 2. Earth atmosphere | Observatory site selection (Paranal, Mauna Kea, Asiago climate) | [[Earth atmosphere for observations]] |
+| `![[obs_atm-48.png]]` | 2. Earth atmosphere | Observatory site selection (Paranal, Mauna Kea, Asiago climate) | [[Earth atmosphere for observations]] |
+| `![[obs_atm-49.png]]` | 2. Earth atmosphere | Night sky brightness, airglow, zodiacal light, OH lines | [[Sky brightness]] |
+| `![[obs_atm-50.png]]` | 2. Earth atmosphere | Night sky brightness, airglow, zodiacal light, OH lines | [[Sky brightness]] |
+| `![[obs_atm-51.png]]` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
+| `![[obs_atm-52.png]]` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
+| `![[obs_atm-53.png]]` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
+| `![[obs_atm-54.png]]` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
+| `![[obs_atm-55.png]]` | 2. Earth atmosphere | Adaptive optics, wavefront sensors, deformable mirrors, Strehl ratio, LGS | [[Adaptive optics overview]] |
+| `![[obs_ccd-01.png]]` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
+| `![[obs_ccd-02.png]]` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
+| `![[obs_ccd-03.png]]` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
+| `![[obs_ccd-04.png]]` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
+| `![[obs_ccd-05.png]]` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
+| `![[obs_ccd-06.png]]` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
+| `![[obs_ccd-07.png]]` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
+| `![[obs_ccd-08.png]]` | 4. CCD and SNR | CCD architecture, silicon bandgap 1.12 eV, MOS capacitors, full well capacity | [[CCD basics]] |
+| `![[obs_ccd-09.png]]` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
+| `![[obs_ccd-10.png]]` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
+| `![[obs_ccd-11.png]]` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
+| `![[obs_ccd-12.png]]` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
+| `![[obs_ccd-13.png]]` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
+| `![[obs_ccd-14.png]]` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
+| `![[obs_ccd-15.png]]` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
+| `![[obs_ccd-16.png]]` | 4. CCD and SNR | Readout chain, three-phase clocking, output amplifier, gain (e-/ADU), ADC | [[CCD readout chain]] |
+| `![[obs_ccd-17.png]]` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
+| `![[obs_ccd-18.png]]` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
+| `![[obs_ccd-19.png]]` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
+| `![[obs_ccd-20.png]]` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
+| `![[obs_ccd-21.png]]` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
+| `![[obs_ccd-22.png]]` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
+| `![[obs_ccd-23.png]]` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
+| `![[obs_ccd-24.png]]` | 4. CCD and SNR | Noise sources: photon shot noise, sky noise, dark current, readout noise | [[CCD noise sources]] |
+| `![[obs_ccd-25.png]]` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
+| `![[obs_ccd-26.png]]` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
+| `![[obs_ccd-27.png]]` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
+| `![[obs_ccd-28.png]]` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
+| `![[obs_ccd-29.png]]` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
+| `![[obs_ccd-30.png]]` | 4. CCD and SNR | Obs7 question: Master CCD Signal-to-Noise equation and 3 limiting regimes | [[The CCD equation]] |
+| `![[obs_ccd-31.png]]` | 4. CCD and SNR | Aperture photometry, synthetic aperture, sky background annulus subtraction | [[Aperture photometry]] |
+| `![[obs_ccd-32.png]]` | 4. CCD and SNR | Aperture photometry, synthetic aperture, sky background annulus subtraction | [[Aperture photometry]] |
+| `![[obs_ccd-33.png]]` | 4. CCD and SNR | PSF photometry for crowded fields, DAOPHOT algorithms | [[PSF photometry]] |
+| `![[obs_ccd-34.png]]` | 4. CCD and SNR | PSF photometry for crowded fields, DAOPHOT algorithms | [[PSF photometry]] |
+| `![[obs_ccd-35.png]]` | 4. CCD and SNR | Calibration pipeline: master bias, dark subtraction, flat-fielding, defringing | [[CCD calibration steps]] |
+| `![[obs_ccd-36.png]]` | 4. CCD and SNR | Calibration pipeline: master bias, dark subtraction, flat-fielding, defringing | [[CCD calibration steps]] |
+| `![[obs_dist-01.png]]` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
+| `![[obs_dist-02.png]]` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
+| `![[obs_dist-03.png]]` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
+| `![[obs_dist-04.png]]` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
+| `![[obs_dist-05.png]]` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
+| `![[obs_dist-06.png]]` | 5. Distance ladder | Obs1 question: AU calibration, Venus transit, radar ranging, Kepler 3rd law | [[AU calibration parallax and parsec]] |
+| `![[obs_dist-07.png]]` | 5. Distance ladder | Annual stellar parallax, Hipparcos and Gaia micro-arcsecond astrometry | [[Annual stellar parallax]] |
+| `![[obs_dist-08.png]]` | 5. Distance ladder | Annual stellar parallax, Hipparcos and Gaia micro-arcsecond astrometry | [[Annual stellar parallax]] |
+| `![[obs_dist-09.png]]` | 5. Distance ladder | Annual stellar parallax, Hipparcos and Gaia micro-arcsecond astrometry | [[Annual stellar parallax]] |
+| `![[obs_dist-10.png]]` | 5. Distance ladder | Annual stellar parallax, Hipparcos and Gaia micro-arcsecond astrometry | [[Annual stellar parallax]] |
+| `![[obs_dist-11.png]]` | 5. Distance ladder | Definition of parsec d = 1/p, connection between AU and stellar distance | [[AU calibration parallax and parsec]] |
+| `![[obs_dist-12.png]]` | 5. Distance ladder | Definition of parsec d = 1/p, connection between AU and stellar distance | [[AU calibration parallax and parsec]] |
+| `![[obs_dist-13.png]]` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
+| `![[obs_dist-14.png]]` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
+| `![[obs_dist-15.png]]` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
+| `![[obs_dist-16.png]]` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
+| `![[obs_dist-17.png]]` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
+| `![[obs_dist-18.png]]` | 5. Distance ladder | Cepheid variable stars, Henrietta Leavitt P-L relation, kappa-mechanism | [[Cepheid period-luminosity relation]] |
+| `![[obs_dist-19.png]]` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
+| `![[obs_dist-20.png]]` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
+| `![[obs_dist-21.png]]` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
+| `![[obs_dist-22.png]]` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
+| `![[obs_dist-23.png]]` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
+| `![[obs_dist-24.png]]` | 5. Distance ladder | Standard candles: RR Lyrae, Mira variables, detached eclipsing binaries | [[Variable stars as standard candles]] |
+| `![[obs_dist-25.png]]` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
+| `![[obs_dist-26.png]]` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
+| `![[obs_dist-27.png]]` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
+| `![[obs_dist-28.png]]` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
+| `![[obs_dist-29.png]]` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
+| `![[obs_dist-30.png]]` | 5. Distance ladder | Spectroscopic parallax, Main Sequence fitting for open star clusters | [[Spectroscopic parallax and main-sequence fitting]] |
+| `![[obs_dist-31.png]]` | 5. Distance ladder | Moving cluster method, Hyades convergent point kinematics | [[Moving cluster method]] |
+| `![[obs_dist-32.png]]` | 5. Distance ladder | Moving cluster method, Hyades convergent point kinematics | [[Moving cluster method]] |
+| `![[obs_dist-33.png]]` | 5. Distance ladder | Moving cluster method, Hyades convergent point kinematics | [[Moving cluster method]] |
+| `![[obs_dist-34.png]]` | 5. Distance ladder | Moving cluster method, Hyades convergent point kinematics | [[Moving cluster method]] |
+| `![[obs_dist-35.png]]` | 5. Distance ladder | Tip of the Red Giant Branch (TRGB), core helium flash candle M_I ~ -4.0 | [[TRGB tip of the red giant branch]] |
+| `![[obs_dist-36.png]]` | 5. Distance ladder | Tip of the Red Giant Branch (TRGB), core helium flash candle M_I ~ -4.0 | [[TRGB tip of the red giant branch]] |
+| `![[obs_dist-37.png]]` | 5. Distance ladder | Surface Brightness Fluctuations (SBF), Poisson red giant counting statistics | [[Surface brightness fluctuations]] |
+| `![[obs_dist-38.png]]` | 5. Distance ladder | Surface Brightness Fluctuations (SBF), Poisson red giant counting statistics | [[Surface brightness fluctuations]] |
+| `![[obs_dist-39.png]]` | 5. Distance ladder | Surface Brightness Fluctuations (SBF), Poisson red giant counting statistics | [[Surface brightness fluctuations]] |
+| `![[obs_dist-40.png]]` | 5. Distance ladder | Surface Brightness Fluctuations (SBF), Poisson red giant counting statistics | [[Surface brightness fluctuations]] |
+| `![[obs_dist-41.png]]` | 5. Distance ladder | Tully-Fisher relation for spirals: L proportional to V_max^4 | [[Tully-Fisher relation]] |
+| `![[obs_dist-42.png]]` | 5. Distance ladder | Tully-Fisher relation for spirals: L proportional to V_max^4 | [[Tully-Fisher relation]] |
+| `![[obs_dist-43.png]]` | 5. Distance ladder | Fundamental Plane for early-type galaxies: R_e vs sigma vs <I>_e | [[Fundamental plane of ellipticals]] |
+| `![[obs_dist-44.png]]` | 5. Distance ladder | Fundamental Plane for early-type galaxies: R_e vs sigma vs <I>_e | [[Fundamental plane of ellipticals]] |
+| `![[obs_dist-45.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-46.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-47.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-48.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-49.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-50.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-51.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-52.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-53.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-54.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-55.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-56.png]]` | 5. Distance ladder | Type Ia Supernovae, Chandrasekhar mass, Phillips relation, cosmic acceleration | [[Type Ia supernovae as standard candles]] |
+| `![[obs_dist-57.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-58.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-59.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-60.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-61.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-62.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-63.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-64.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-65.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-66.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-67.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-68.png]]` | 5. Distance ladder | Obs2 question: Hubble law v = H_0 d, cosmological redshift, Hubble tension | [[Hubble flow distances]] |
+| `![[obs_dist-69.png]]` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
+| `![[obs_dist-70.png]]` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
+| `![[obs_dist-71.png]]` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
+| `![[obs_dist-72.png]]` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
+| `![[obs_dist-73.png]]` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
+| `![[obs_dist-74.png]]` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
+| `![[obs_dist-75.png]]` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
+| `![[obs_dist-76.png]]` | 5. Distance ladder | Distance ladder synthesis, error propagation, cosmological standard rulers | [[Distance ladder derivations]] |
+| `![[obs_rad-001.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-002.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-003.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-004.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-005.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-006.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-007.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-008.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-009.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-010.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-011.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-012.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-013.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-014.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-015.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-016.png]]` | 3. Radiative mechanisms, photometric concepts | Specific intensity I_nu, flux F_nu, luminosity L, inverse square law | [[Specific intensity flux luminosity]] |
+| `![[obs_rad-017.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-018.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-019.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-020.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-021.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-022.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-023.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-024.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-025.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-026.png]]` | 3. Radiative mechanisms, photometric concepts | Blackbody radiation, Planck distribution, Stefan-Boltzmann law, T_eff | [[Blackbody radiation and Stefan-Boltzmann]] |
+| `![[obs_rad-027.png]]` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
+| `![[obs_rad-028.png]]` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
+| `![[obs_rad-029.png]]` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
+| `![[obs_rad-030.png]]` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
+| `![[obs_rad-031.png]]` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
+| `![[obs_rad-032.png]]` | 3. Radiative mechanisms, photometric concepts | Wien displacement law derivation, Stefan-Boltzmann derivation | [[Planck law Wien Stefan-Boltzmann]] |
+| `![[obs_rad-033.png]]` | 3. Radiative mechanisms, photometric concepts | Obs3 question: Why hot massive stars dominate bolometric and UV luminosity | [[Why hot massive stars dominate luminosity]] |
+| `![[obs_rad-034.png]]` | 3. Radiative mechanisms, photometric concepts | Obs3 question: Why hot massive stars dominate bolometric and UV luminosity | [[Why hot massive stars dominate luminosity]] |
+| `![[obs_rad-035.png]]` | 3. Radiative mechanisms, photometric concepts | Obs3 question: Why hot massive stars dominate bolometric and UV luminosity | [[Why hot massive stars dominate luminosity]] |
+| `![[obs_rad-036.png]]` | 3. Radiative mechanisms, photometric concepts | Obs3 question: Why hot massive stars dominate bolometric and UV luminosity | [[Why hot massive stars dominate luminosity]] |
+| `![[obs_rad-037.png]]` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
+| `![[obs_rad-038.png]]` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
+| `![[obs_rad-039.png]]` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
+| `![[obs_rad-040.png]]` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
+| `![[obs_rad-041.png]]` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
+| `![[obs_rad-042.png]]` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
+| `![[obs_rad-043.png]]` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
+| `![[obs_rad-044.png]]` | 3. Radiative mechanisms, photometric concepts | Stellar spectra, Harvard classification, Saha equation, Balmer line peak | [[Stellar spectra and spectral classification]] |
+| `![[obs_rad-045.png]]` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
+| `![[obs_rad-046.png]]` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
+| `![[obs_rad-047.png]]` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
+| `![[obs_rad-048.png]]` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
+| `![[obs_rad-049.png]]` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
+| `![[obs_rad-050.png]]` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
+| `![[obs_rad-051.png]]` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
+| `![[obs_rad-052.png]]` | 3. Radiative mechanisms, photometric concepts | Obs4 question: Pogson magnitudes, Delta m = 1 flux ratio, Delta m ~ 1.0857 Delta F/F | [[Pogson magnitudes and flux relation]] |
+| `![[obs_rad-053.png]]` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
+| `![[obs_rad-054.png]]` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
+| `![[obs_rad-055.png]]` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
+| `![[obs_rad-056.png]]` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
+| `![[obs_rad-057.png]]` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
+| `![[obs_rad-058.png]]` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
+| `![[obs_rad-059.png]]` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
+| `![[obs_rad-060.png]]` | 3. Radiative mechanisms, photometric concepts | Photometric systems: Vega, AB magnitude (3631 Jy), ST system | [[Magnitudes and photometric systems]] |
+| `![[obs_rad-061.png]]` | 3. Radiative mechanisms, photometric concepts | Filter systems: Johnson-Cousins UBVRI, SDSS ugriz, passband convolution | [[Filter systems and bandpasses]] |
+| `![[obs_rad-062.png]]` | 3. Radiative mechanisms, photometric concepts | Filter systems: Johnson-Cousins UBVRI, SDSS ugriz, passband convolution | [[Filter systems and bandpasses]] |
+| `![[obs_rad-063.png]]` | 3. Radiative mechanisms, photometric concepts | Filter systems: Johnson-Cousins UBVRI, SDSS ugriz, passband convolution | [[Filter systems and bandpasses]] |
+| `![[obs_rad-064.png]]` | 3. Radiative mechanisms, photometric concepts | Filter systems: Johnson-Cousins UBVRI, SDSS ugriz, passband convolution | [[Filter systems and bandpasses]] |
+| `![[obs_rad-065.png]]` | 3. Radiative mechanisms, photometric concepts | Color indices (B - V), blackbody colors, color-color diagrams | [[Color indices]] |
+| `![[obs_rad-066.png]]` | 3. Radiative mechanisms, photometric concepts | Color indices (B - V), blackbody colors, color-color diagrams | [[Color indices]] |
+| `![[obs_rad-067.png]]` | 3. Radiative mechanisms, photometric concepts | Color indices (B - V), blackbody colors, color-color diagrams | [[Color indices]] |
+| `![[obs_rad-068.png]]` | 3. Radiative mechanisms, photometric concepts | Color indices (B - V), blackbody colors, color-color diagrams | [[Color indices]] |
+| `![[obs_rad-069.png]]` | 3. Radiative mechanisms, photometric concepts | Obs6 question: Photometric system conversion and color terms (SDSS vs Cousins) | [[Photometric system conversion and color terms]] |
+| `![[obs_rad-070.png]]` | 3. Radiative mechanisms, photometric concepts | Obs6 question: Photometric system conversion and color terms (SDSS vs Cousins) | [[Photometric system conversion and color terms]] |
+| `![[obs_rad-071.png]]` | 3. Radiative mechanisms, photometric concepts | Obs6 question: Photometric system conversion and color terms (SDSS vs Cousins) | [[Photometric system conversion and color terms]] |
+| `![[obs_rad-072.png]]` | 3. Radiative mechanisms, photometric concepts | Obs6 question: Photometric system conversion and color terms (SDSS vs Cousins) | [[Photometric system conversion and color terms]] |
+| `![[obs_rad-073.png]]` | 3. Radiative mechanisms, photometric concepts | Bolometric correction BC, solar values, absolute magnitude | [[Bolometric correction and effective temperature]] |
+| `![[obs_rad-074.png]]` | 3. Radiative mechanisms, photometric concepts | Bolometric correction BC, solar values, absolute magnitude | [[Bolometric correction and effective temperature]] |
+| `![[obs_rad-075.png]]` | 3. Radiative mechanisms, photometric concepts | Bolometric correction BC, solar values, absolute magnitude | [[Bolometric correction and effective temperature]] |
+| `![[obs_rad-076.png]]` | 3. Radiative mechanisms, photometric concepts | Bolometric correction BC, solar values, absolute magnitude | [[Bolometric correction and effective temperature]] |
+| `![[obs_rad-077.png]]` | 3. Radiative mechanisms, photometric concepts | Obs2 question: Distance modulus mu = m - M = 5 log d - 5 + A_lambda | [[Distance modulus]] |
+| `![[obs_rad-078.png]]` | 3. Radiative mechanisms, photometric concepts | Obs2 question: Distance modulus mu = m - M = 5 log d - 5 + A_lambda | [[Distance modulus]] |
+| `![[obs_rad-079.png]]` | 3. Radiative mechanisms, photometric concepts | Obs2 question: Distance modulus mu = m - M = 5 log d - 5 + A_lambda | [[Distance modulus]] |
+| `![[obs_rad-080.png]]` | 3. Radiative mechanisms, photometric concepts | Obs2 question: Distance modulus mu = m - M = 5 log d - 5 + A_lambda | [[Distance modulus]] |
+| `![[obs_rad-081.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-082.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-083.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-084.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-085.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-086.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-087.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-088.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-089.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-090.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-091.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-092.png]]` | 3. Radiative mechanisms, photometric concepts | Interstellar dust absorption, Barnard 68, E(B-V), R_V = 3.1, extinction curves | [[Interstellar absorption]] |
+| `![[obs_rad-093.png]]` | 3. Radiative mechanisms, photometric concepts | Obs2/Obs5 question: Balmer decrement (H-alpha / H-beta), Case B, dust excess | [[Balmer decrement]] |
+| `![[obs_rad-094.png]]` | 3. Radiative mechanisms, photometric concepts | Obs2/Obs5 question: Balmer decrement (H-alpha / H-beta), Case B, dust excess | [[Balmer decrement]] |
+| `![[obs_rad-095.png]]` | 3. Radiative mechanisms, photometric concepts | Obs2/Obs5 question: Balmer decrement (H-alpha / H-beta), Case B, dust excess | [[Balmer decrement]] |
+| `![[obs_rad-096.png]]` | 3. Radiative mechanisms, photometric concepts | Obs2/Obs5 question: Balmer decrement (H-alpha / H-beta), Case B, dust excess | [[Balmer decrement]] |
+| `![[obs_rad-097.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-098.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-099.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-100.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-101.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-102.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-103.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-104.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-105.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-106.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-107.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-108.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-109.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-110.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-111.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-112.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-113.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-114.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-115.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-116.png]]` | 3. Radiative mechanisms, photometric concepts | Metallicity indicators, bracket notation [Fe/H], UV excess, R23, alpha/Fe | [[Metallicity and chemical evolution]] |
+| `![[obs_rad-117.png]]` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
+| `![[obs_rad-118.png]]` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
+| `![[obs_rad-119.png]]` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
+| `![[obs_rad-120.png]]` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
+| `![[obs_rad-121.png]]` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
+| `![[obs_rad-122.png]]` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
+| `![[obs_rad-123.png]]` | 3. Radiative mechanisms, photometric concepts | K-correction in optical vs negative K-correction in sub-mm | [[K-correction]] |
+| `![[obs_sph1-01.png]]` | 1.1 Spherical astronomy part 1 | Celestial sphere, great vs small circles, spherical angles | [[Celestial sphere and great circles]] |
+| `![[obs_sph1-02.png]]` | 1.1 Spherical astronomy part 1 | Celestial sphere, great vs small circles, spherical angles | [[Celestial sphere and great circles]] |
+| `![[obs_sph1-03.png]]` | 1.1 Spherical astronomy part 1 | Celestial sphere, great vs small circles, spherical angles | [[Celestial sphere and great circles]] |
+| `![[obs_sph1-04.png]]` | 1.1 Spherical astronomy part 1 | Celestial sphere, great vs small circles, spherical angles | [[Celestial sphere and great circles]] |
+| `![[obs_sph1-05.png]]` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
+| `![[obs_sph1-06.png]]` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
+| `![[obs_sph1-07.png]]` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
+| `![[obs_sph1-08.png]]` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
+| `![[obs_sph1-09.png]]` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
+| `![[obs_sph1-10.png]]` | 1.1 Spherical astronomy part 1 | Spherical trigonometry, law of cosines/sines, coordinate rotations | [[Spherical trigonometry]] |
+| `![[obs_sph1-11.png]]` | 1.1 Spherical astronomy part 1 | Spherical excess E = A + B + C - 180 deg, spherical area | [[Celestial sphere and great circles]] |
+| `![[obs_sph1-12.png]]` | 1.1 Spherical astronomy part 1 | Spherical excess E = A + B + C - 180 deg, spherical area | [[Celestial sphere and great circles]] |
+| `![[obs_sph1-13.png]]` | 1.1 Spherical astronomy part 1 | Earth geographic coordinates, latitude, longitude, spherical distance | [[Earth coordinates]] |
+| `![[obs_sph1-14.png]]` | 1.1 Spherical astronomy part 1 | Earth geographic coordinates, latitude, longitude, spherical distance | [[Earth coordinates]] |
+| `![[obs_sph1-15.png]]` | 1.1 Spherical astronomy part 1 | Earth geographic coordinates, latitude, longitude, spherical distance | [[Earth coordinates]] |
+| `![[obs_sph1-16.png]]` | 1.1 Spherical astronomy part 1 | Earth geographic coordinates, latitude, longitude, spherical distance | [[Earth coordinates]] |
+| `![[obs_sph1-17.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-18.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-19.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-20.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-21.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-22.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-23.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-24.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-25.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-26.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-27.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-28.png]]` | 1.1 Spherical astronomy part 1 | Equatorial coordinate system, RA, Dec, hour angle, local sidereal time | [[Equatorial system]] |
+| `![[obs_sph1-29.png]]` | 1.1 Spherical astronomy part 1 | Horizontal alt-azimuth system, zenith, azimuth, altitude | [[Horizontal alt-azimuth system]] |
+| `![[obs_sph1-30.png]]` | 1.1 Spherical astronomy part 1 | Horizontal alt-azimuth system, zenith, azimuth, altitude | [[Horizontal alt-azimuth system]] |
+| `![[obs_sph1-31.png]]` | 1.1 Spherical astronomy part 1 | Horizontal alt-azimuth system, zenith, azimuth, altitude | [[Horizontal alt-azimuth system]] |
+| `![[obs_sph1-32.png]]` | 1.1 Spherical astronomy part 1 | Horizontal alt-azimuth system, zenith, azimuth, altitude | [[Horizontal alt-azimuth system]] |
+| `![[obs_sph1-33.png]]` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
+| `![[obs_sph1-34.png]]` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
+| `![[obs_sph1-35.png]]` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
+| `![[obs_sph1-36.png]]` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
+| `![[obs_sph1-37.png]]` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
+| `![[obs_sph1-38.png]]` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
+| `![[obs_sph1-39.png]]` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
+| `![[obs_sph1-40.png]]` | 1.1 Spherical astronomy part 1 | Culmination, meridian transit, circumpolar stars, rise and set | [[Culmination and rise-set]] |
+| `![[obs_sph1-41.png]]` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
+| `![[obs_sph1-42.png]]` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
+| `![[obs_sph1-43.png]]` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
+| `![[obs_sph1-44.png]]` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
+| `![[obs_sph1-45.png]]` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
+| `![[obs_sph1-46.png]]` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
+| `![[obs_sph1-47.png]]` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
+| `![[obs_sph1-48.png]]` | 1.1 Spherical astronomy part 1 | Transformations between Alt-Az and Equatorial, parallactic angle | [[Alt-azimuth ↔ equatorial transformations]] |
+| `![[obs_sph1-49.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-50.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-51.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-52.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-53.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-54.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-55.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-56.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-57.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-58.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph1-59.png]]` | 1.1 Spherical astronomy part 1 | Sidereal vs solar time, Equation of Time, timekeeping | [[Sidereal vs solar time]] |
+| `![[obs_sph2-01.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-02.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-03.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-04.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-05.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-06.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-07.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-08.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-09.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-10.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-11.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-12.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-13.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-14.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-15.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-16.png]]` | 1.2 Spherical astronomy part 2 | Time standards (UT, UTC, TAI, TT, TDB), Julian dates, GMST, CIO | [[Time keeping in astronomy]] |
+| `![[obs_sph2-17.png]]` | 1.2 Spherical astronomy part 2 | Precession of the equinoxes, lunisolar torque, nutation (18.6 yr) | [[Precession nutation aberration parallax]] |
+| `![[obs_sph2-18.png]]` | 1.2 Spherical astronomy part 2 | Precession of the equinoxes, lunisolar torque, nutation (18.6 yr) | [[Precession nutation aberration parallax]] |
+| `![[obs_sph2-19.png]]` | 1.2 Spherical astronomy part 2 | Precession of the equinoxes, lunisolar torque, nutation (18.6 yr) | [[Precession nutation aberration parallax]] |
+| `![[obs_sph2-20.png]]` | 1.2 Spherical astronomy part 2 | Precession of the equinoxes, lunisolar torque, nutation (18.6 yr) | [[Precession nutation aberration parallax]] |
+| `![[obs_sph2-21.png]]` | 1.2 Spherical astronomy part 2 | Ecliptic coordinate system, obliquity of the ecliptic | [[Ecliptic system]] |
+| `![[obs_sph2-22.png]]` | 1.2 Spherical astronomy part 2 | Ecliptic coordinate system, obliquity of the ecliptic | [[Ecliptic system]] |
+| `![[obs_sph2-23.png]]` | 1.2 Spherical astronomy part 2 | Galactic coordinate system, IAU 1958 standard pole and center | [[Galactic coordinate system]] |
+| `![[obs_sph2-24.png]]` | 1.2 Spherical astronomy part 2 | Galactic coordinate system, IAU 1958 standard pole and center | [[Galactic coordinate system]] |
+| `![[obs_sph2-25.png]]` | 1.2 Spherical astronomy part 2 | Stellar aberration, aberration constant, annual vs daily aberration | [[Precession nutation aberration parallax]] |
+| `![[obs_sph2-26.png]]` | 1.2 Spherical astronomy part 2 | Stellar aberration, aberration constant, annual vs daily aberration | [[Precession nutation aberration parallax]] |
+| `![[obs_sph2-27.png]]` | 1.2 Spherical astronomy part 2 | Stellar aberration, aberration constant, annual vs daily aberration | [[Precession nutation aberration parallax]] |
+| `![[obs_sph2-28.png]]` | 1.2 Spherical astronomy part 2 | Stellar aberration, aberration constant, annual vs daily aberration | [[Precession nutation aberration parallax]] |
+| `![[obs_sph2-29.png]]` | 1.2 Spherical astronomy part 2 | Atmospheric dispersion, differential refraction, ADC design | [[Atmospheric dispersion]] |
+| `![[obs_sph2-30.png]]` | 1.2 Spherical astronomy part 2 | Atmospheric dispersion, differential refraction, ADC design | [[Atmospheric dispersion]] |
+| `![[obs_sph2-31.png]]` | 1.2 Spherical astronomy part 2 | Atmospheric refraction, Snell law in plane-parallel atmosphere | [[Atmospheric refraction]] |
+| `![[obs_sph2-32.png]]` | 1.2 Spherical astronomy part 2 | Proper motion, tangential velocity, Doppler radial velocity, space velocity | [[Proper motion and stellar kinematics]] |
+| `![[obs_sph2-33.png]]` | 1.2 Spherical astronomy part 2 | Proper motion, tangential velocity, Doppler radial velocity, space velocity | [[Proper motion and stellar kinematics]] |
+| `![[obs_sps-01.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-02.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-03.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-04.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-05.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-06.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-07.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-08.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-09.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-10.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-11.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-12.png]]` | 7. Population synthesis | Stellar population synthesis principles, convolution integral, D_4000 break | [[Stellar population synthesis]] |
+| `![[obs_sps-13.png]]` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
+| `![[obs_sps-14.png]]` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
+| `![[obs_sps-15.png]]` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
+| `![[obs_sps-16.png]]` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
+| `![[obs_sps-17.png]]` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
+| `![[obs_sps-18.png]]` | 7. Population synthesis | Simple Stellar Population (SSP) basis brick, isochrones, stellar libraries | [[Single stellar population SSP]] |
+| `![[obs_sps-19.png]]` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
+| `![[obs_sps-20.png]]` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
+| `![[obs_sps-21.png]]` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
+| `![[obs_sps-22.png]]` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
+| `![[obs_sps-23.png]]` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
+| `![[obs_sps-24.png]]` | 7. Population synthesis | SPS code taxonomy (BC03, Maraston M05, FSPS), TP-AGB fuel consumption | [[SPS code families]] |
+| `![[obs_sps-25.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-26.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-27.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-28.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-29.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-30.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-31.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-32.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-33.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-34.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-35.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-36.png]]` | 7. Population synthesis | SED fitting inverse modeling, dust energy balance, stellar mass from NIR | [[SED fitting basics]] |
+| `![[obs_sps-37.png]]` | 7. Population synthesis | Lick/IDS index system, pseudo-equivalent widths (H-beta, Mg_b, Fe5270) | [[Lick indices]] |
+| `![[obs_sps-38.png]]` | 7. Population synthesis | Lick/IDS index system, pseudo-equivalent widths (H-beta, Mg_b, Fe5270) | [[Lick indices]] |
+| `![[obs_sps-39.png]]` | 7. Population synthesis | Lick/IDS index system, pseudo-equivalent widths (H-beta, Mg_b, Fe5270) | [[Lick indices]] |
+| `![[obs_sps-40.png]]` | 7. Population synthesis | Lick/IDS index system, pseudo-equivalent widths (H-beta, Mg_b, Fe5270) | [[Lick indices]] |
+| `![[obs_sps-41.png]]` | 7. Population synthesis | Age-metallicity degeneracy, Worthey 3/2 rule, [MgFe] prime index | [[Age-metallicity degeneracy]] |
+| `![[obs_sps-42.png]]` | 7. Population synthesis | Age-metallicity degeneracy, Worthey 3/2 rule, [MgFe] prime index | [[Age-metallicity degeneracy]] |
+| `![[obs_sps-43.png]]` | 7. Population synthesis | Age-metallicity degeneracy, Worthey 3/2 rule, [MgFe] prime index | [[Age-metallicity degeneracy]] |
+| `![[obs_sps-44.png]]` | 7. Population synthesis | Age-metallicity degeneracy, Worthey 3/2 rule, [MgFe] prime index | [[Age-metallicity degeneracy]] |
+| `![[obs_sps-45.png]]` | 7. Population synthesis | Photometric redshifts, template fitting, EAZY, catastrophic outliers | [[Photometric redshifts]] |
+| `![[obs_sps-46.png]]` | 7. Population synthesis | Photometric redshifts, template fitting, EAZY, catastrophic outliers | [[Photometric redshifts]] |
+| `![[obs_sps-47.png]]` | 7. Population synthesis | Photometric redshifts, template fitting, EAZY, catastrophic outliers | [[Photometric redshifts]] |
+| `![[obs_sps-48.png]]` | 7. Population synthesis | Photometric redshifts, template fitting, EAZY, catastrophic outliers | [[Photometric redshifts]] |
+| `![[obs_sps-49.png]]` | 7. Population synthesis | Obs5/Obs7 question: Star Formation Rate tracers across multi-wavelength regimes | [[SFR tracers from population synthesis]] |
+| `![[obs_sps-50.png]]` | 7. Population synthesis | Obs5/Obs7 question: Star Formation Rate tracers across multi-wavelength regimes | [[SFR tracers from population synthesis]] |
+| `![[obs_sps-51.png]]` | 7. Population synthesis | Obs5/Obs7 question: Star Formation Rate tracers across multi-wavelength regimes | [[SFR tracers from population synthesis]] |
+| `![[obs_sps-52.png]]` | 7. Population synthesis | Rest-frame non-ionizing UV continuum SFR tracer, dust attenuation slope beta | [[UV SFR tracer]] |
+| `![[obs_sps-53.png]]` | 7. Population synthesis | Rest-frame non-ionizing UV continuum SFR tracer, dust attenuation slope beta | [[UV SFR tracer]] |
+| `![[obs_sps-54.png]]` | 7. Population synthesis | Rest-frame non-ionizing UV continuum SFR tracer, dust attenuation slope beta | [[UV SFR tracer]] |
+| `![[obs_stars-001.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-002.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-003.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-004.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-005.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-006.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-007.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-008.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-009.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-010.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-011.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-012.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-013.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-014.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-015.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-016.png]]` | 6. Stars and stellar populations | HR diagram, observational CMD, lines of constant radius, stellar families | [[HR diagram]] |
+| `![[obs_stars-017.png]]` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
+| `![[obs_stars-018.png]]` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
+| `![[obs_stars-019.png]]` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
+| `![[obs_stars-020.png]]` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
+| `![[obs_stars-021.png]]` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
+| `![[obs_stars-022.png]]` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
+| `![[obs_stars-023.png]]` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
+| `![[obs_stars-024.png]]` | 6. Stars and stellar populations | Main sequence, giants, supergiants, white dwarfs, Schonberg-Chandrasekhar limit | [[Main sequence, giants, supergiants, white dwarfs]] |
+| `![[obs_stars-025.png]]` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
+| `![[obs_stars-026.png]]` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
+| `![[obs_stars-027.png]]` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
+| `![[obs_stars-028.png]]` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
+| `![[obs_stars-029.png]]` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
+| `![[obs_stars-030.png]]` | 6. Stars and stellar populations | Stellar scaling relations, hydrostatic equilibrium P_c ~ M^2/R^4 | [[Stellar scaling relations]] |
+| `![[obs_stars-031.png]]` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
+| `![[obs_stars-032.png]]` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
+| `![[obs_stars-033.png]]` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
+| `![[obs_stars-034.png]]` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
+| `![[obs_stars-035.png]]` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
+| `![[obs_stars-036.png]]` | 6. Stars and stellar populations | Empirical Mass-Luminosity relation across mass regimes, Eddington limit | [[Mass-luminosity relation]] |
+| `![[obs_stars-037.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-038.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-039.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-040.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-041.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-042.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-043.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-044.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-045.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-046.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-047.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-048.png]]` | 6. Stars and stellar populations | Stellar timescales: t_dyn << t_KH << t_nuc, MS lifetime tau_MS ~ M^(-2.5) | [[Stellar evolution timescales]] |
+| `![[obs_stars-049.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-050.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-051.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-052.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-053.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-054.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-055.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-056.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-057.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-058.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-059.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-060.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-061.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-062.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-063.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-064.png]]` | 6. Stars and stellar populations | Post-MS solar evolution, RGB, helium flash, AGB, planetary nebula, white dwarf | [[Solar evolution and final stages]] |
+| `![[obs_stars-065.png]]` | 6. Stars and stellar populations | Color-magnitude diagrams of open and globular star clusters | [[Color-magnitude diagrams of clusters]] |
+| `![[obs_stars-066.png]]` | 6. Stars and stellar populations | Color-magnitude diagrams of open and globular star clusters | [[Color-magnitude diagrams of clusters]] |
+| `![[obs_stars-067.png]]` | 6. Stars and stellar populations | Color-magnitude diagrams of open and globular star clusters | [[Color-magnitude diagrams of clusters]] |
+| `![[obs_stars-068.png]]` | 6. Stars and stellar populations | Color-magnitude diagrams of open and globular star clusters | [[Color-magnitude diagrams of clusters]] |
+| `![[obs_stars-069.png]]` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
+| `![[obs_stars-070.png]]` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
+| `![[obs_stars-071.png]]` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
+| `![[obs_stars-072.png]]` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
+| `![[obs_stars-073.png]]` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
+| `![[obs_stars-074.png]]` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
+| `![[obs_stars-075.png]]` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
+| `![[obs_stars-076.png]]` | 6. Stars and stellar populations | Cluster age determination from Main Sequence Turn-Off (MSTO) point | [[Cluster ages from CMD turnoff]] |
+| `![[obs_stars-077.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-078.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-079.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-080.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-081.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-082.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-083.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-084.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-085.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-086.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-087.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-088.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-089.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-090.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-091.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-092.png]]` | 6. Stars and stellar populations | Stellar populations I, II, III, Baade dichotomy, kinematics, metallicity | [[Stellar populations I II III]] |
+| `![[obs_stars-093.png]]` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
+| `![[obs_stars-094.png]]` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
+| `![[obs_stars-095.png]]` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
+| `![[obs_stars-096.png]]` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
+| `![[obs_stars-097.png]]` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
+| `![[obs_stars-098.png]]` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
+| `![[obs_stars-099.png]]` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
+| `![[obs_stars-100.png]]` | 6. Stars and stellar populations | Initial Mass Function (IMF), Salpeter, Kroupa, Chabrier, M/L ratio | [[Initial mass function]] |
+| `![[obs_stars-101.png]]` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
+| `![[obs_stars-102.png]]` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
+| `![[obs_stars-103.png]]` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
+| `![[obs_stars-104.png]]` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
+| `![[obs_stars-105.png]]` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
+| `![[obs_stars-106.png]]` | 6. Stars and stellar populations | Star formation history psi(t), tau-models, sSFR, star-forming main sequence | [[Star formation history of a population]] |
+
+---
+
+## Dynamic Zettel Index (Dataview)
+
+```dataview
+LIST
+FROM "03_Zettel/Theory" OR "03_Zettel/Observations"
+WHERE contains(file.outlinks, this.file.link) OR contains(file.inlinks, this.file.link)
+SORT file.name ASC
+```

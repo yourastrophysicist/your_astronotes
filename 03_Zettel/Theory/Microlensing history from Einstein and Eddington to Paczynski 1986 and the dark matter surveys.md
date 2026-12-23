@@ -1,10 +1,9 @@
 ---
-layout: "default"
 title: "Microlensing history from Einstein and Eddington to Paczynski 1986 and the dark matter surveys"
 type: zettel
 created: 2026-10-26
 moc:
-  - "[[Observational_Cosmology_MOC]]"
+  - "[[Exoplanetary_Astrophysics_MOC]]"
 tags:
   - zettel
   - theory
@@ -43,8 +42,9 @@ Data taken for one question (dark matter) answered another (planets). Microlensi
 
 ## Figures from the slides
 
-![exo_2026-10-26_p13_microlensing_census.png](../../assets/images/exo_2026-10-26_p13_microlensing_census.png)
-*386 microlensing planets (19/10/2026), with cumulative discoveries by year* (p. 13 of `lecture_EP_26_10_2026.pdf`)
+![exo 2026-10-26 p13 microlensing census](../../assets/images/exo_2026-10-26_p13_microlensing_census.png)
+*386 microlensing planets (19/10/2026), with cumulative discoveries by year* (p. 13 of lecture_EP_26_10_2026.pdf)
+
 
 ---
 
@@ -69,7 +69,7 @@ course notes, Section 2.5.5 (pp. 2.39-2.45), and A. Enia, Lesson 2, slides 45-54
 - **quasar microlensing**: Hawkins (1993) attributed quasar variability to Jupiter-mass primordial black holes filling the critical density; the notes judge it "not completely convincing", because intrinsic quasar variability is neither shown to be achromatic nor symmetric (pp. 2.44-2.45).
 - **revival**: interest in compact dark matter returned with the LIGO detections of merging black holes (notes footnote 8).
 
-![obscos_notes_s2_p129.png](../../assets/images/obscos_notes_s2_p129.png)
+![obscos notes s2 p129](../../assets/images/obscos_notes_s2_p129.png)
 *Likelihood contours (60, 90, 95, 99%) from the MACHO experiment for one Milky Way halo model: MACHO mass versus fraction of the halo mass in MACHOs, peaking near 20% and about $0.5\,M_\odot$ (course notes, Section 2, p. 2.44, from Bartelmann 2005).*
 
 sources for this section: course notes Section 2, pp. 2.39-2.45, eqs. [2.55]-[2.60]; A. Enia, Lesson 1, slide 15, Lesson 2, slides 45-54; Paczynski B. 1986, ApJ 304, 1 (pre-arXiv). links: [[Gravitational lensing - intro]], [[Observational_Cosmology_MOC]].
@@ -82,6 +82,8 @@ sources for this section: course notes Section 2, pp. 2.39-2.45, eqs. [2.55]-[2.
 
 ## Vault Connections
 
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
+- **Source lecture note**: 2026-10-26 Exoplanetary Astrophysics
 - **Prof source**: lecture_EP_26_10_2026.pdf, slide 15
 - [[Gravitational microlensing of planetary systems]]
-- Free-floating planets found by microlensing
+- [[Free-floating planets found by microlensing]]

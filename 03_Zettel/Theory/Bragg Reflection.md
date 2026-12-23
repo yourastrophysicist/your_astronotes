@@ -44,7 +44,7 @@ where
 
 The correction factor $\sqrt{1 - 2\delta/\sin^2\theta}$ is significant at small $\theta$, it shifts the peak reflection to slightly different angles than the naive Bragg formula predicts
 
-![Pasted image 20260406205703.png](../../assets/images/Pasted%20image%2020260406205703.png)
+![Pasted image 20260406205703](../../assets/images/Pasted%20image%2020260406205703.png)
 <font color="#bfbfbf">Bragg reflection geometry: parallel rays reflecting from successive layer interfaces interfere constructively when the path difference $\Delta = 2d_M\sin\theta$ equals an integer multiple of the wavelength.</font>
 
 ---
@@ -93,15 +93,10 @@ The same physics, Bragg diffraction, is used in **X-ray crystal spectrometers**:
 - different wavelengths are diffracted at different angles → natural spectrometer, used in solar X-ray spectrometers and some lab instruments, but not in modern large-area X-ray telescopes (replaced by gratings for spectroscopy)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Bragg's law**. "In many areas of science, Bragg's law – also known as Wulff–Bragg's condition or Laue–Bragg interference – is a special case of Laue diffraction that gives the angles for coherent scattering of waves from a large crystal lattice. It describes how the superposition of wave fronts scattered by lattice planes leads to a strict relation between the wavelength and scattering angle." ([Wikipedia](https://en.wikipedia.org/wiki/Bragg%27s_law))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[A Brief History of X-ray and Gamma-ray Missions]]
 - [[Lab_High-Energy_MOC]]
+
 

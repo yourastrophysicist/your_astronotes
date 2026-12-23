@@ -45,10 +45,10 @@ deviations:
 - **meatball shift**: an excess of isolated high-density clumps; the curve moves left, negative genus already at moderate positive $\nu$. expected where non-linear collapse has acted.
 - **Swiss-cheese (bubble) shift**: an excess of isolated low-density regions in a high-density background; expected in the cosmic explosion scenario of Cowie and Ostriker (supernova-driven bubbles with galaxies on the walls).
 
-![obscos_notes_s1_p077.png](../../assets/images/obscos_notes_s1_p077.png)
+![obscos notes s1 p077](../../assets/images/obscos_notes_s1_p077.png)
 *Genus $g_S(\nu)$ against threshold $\nu$ for the Giovanelli and Haynes redshift survey and the CfA survey, with the Gaussian prediction [1.50] as the solid line. top: smoothing $\lambda = 1200$ km/s, Gaussian fit; middle (CfA): $\lambda = 650$ km/s, small meatball shift; bottom: $\lambda = 600$ km/s, stronger deviation (course notes, Section 1, Fig. 24, p. 1.45, from Gott et al. 1989).*
 
-![obscos_notes_s1_p074.png](../../assets/images/obscos_notes_s1_p074.png)
+![obscos notes s1 p074](../../assets/images/obscos_notes_s1_p074.png)
 *Excursion sets of a simulated CDM density field at thresholds $\nu = -1.0$, $0.0$, $1.0$, $1.7$: at $\nu = 0$ a sponge of interlocking tubes; at high $\nu$ isolated clumps (course notes, Section 1, Fig. 23, p. 1.42).*
 
 ## worked numbers
@@ -79,7 +79,7 @@ likely oral questions:
 - [[Large-scale structure of the present-day universe]]
 - [[Higher-order correlation functions]]
 - [[Counts-in-cells statistics]]
-- Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations
+- [[Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations]]
 - [[Observational_Cosmology_MOC]]
 
 ## sources

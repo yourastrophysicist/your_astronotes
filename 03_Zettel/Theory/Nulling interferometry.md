@@ -16,7 +16,8 @@ result: the bright central source is "nulled out" while faint surrounding featur
 
 ## the math
 
-![Nulling_interferometry.jpg](../../assets/images/Nulling_interferometry.jpg)
+![Nulling interferometry](../../assets/images/Nulling_interferometry.jpg)
+
 
 for a two-aperture nuller at baseline $B$, the response to an off-axis source at angle $\theta$ has transmission:
 

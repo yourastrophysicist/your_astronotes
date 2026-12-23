@@ -11,7 +11,7 @@ title: "Maiolino et al. (2024) — JADES: The Diverse Population of Infant Black
 - **Sub-field**: astro-ph.GA / astro-ph.SR
 - **Key Observatory / Code**: JWST/NIRSpec, JADES (JWST Advanced Deep Extragalactic Survey)
 
-**Provenance note**: the original enrichment brief described this paper generically as "JWST NIRSpec spectroscopy of early galaxies and low-metallicity broad-line AGN at z > 10"; the verified title/topic is the JADES infant-black-hole census across $4< z<11$, including the GN-z11 broad-line AGN and twelve additional broad-H$\alpha$ systems.
+**Provenance note**: the original enrichment brief described this paper generically as "JWST NIRSpec spectroscopy of early galaxies and low-metallicity broad-line AGN at z > 10"; the verified title/topic is the JADES infant-black-hole census across $4< z< 11$, including the GN-z11 broad-line AGN and twelve additional broad-H$\alpha$ systems.
 
 ---
 
@@ -55,6 +55,6 @@ several JADES sources show $M_\bullet/M_\star$ ratios $1$–$2$ orders of magnit
 ---
 
 ## Vault Cross-References
-- Core Theory: [[Reverberation mapping\|SMBH Reverberation Mapping]], [[AGN and supermassive black holes]]
+- Core Theory: SMBH Reverberation Mapping, [[AGN and supermassive black holes]]
 - Related: [[Stellar population synthesis]], [[Age dating from the WD luminosity function]]
 - Map of Content: [[Astronomical_Spectroscopy_MOC]], [[Astrophysics_of_Galaxies_MOC]], [[Observational_Cosmology_MOC]]

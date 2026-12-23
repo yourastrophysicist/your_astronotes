@@ -40,23 +40,15 @@ so $v_{\rm turb}$ tends to grow with luminosity (at fixed $T$) because lower-den
 
 ## physical origin
 
-probably **convective overshoot** + small-scale wave motions. in cool stars, granulation drives convective updrafts and downdrafts. the turbulent kinetic energy spectrum has a small-scale tail that broadens spectral lines.
+probably **convective overshoot** + small-scale wave motions. in cool stars, granulation drives convective updrafts and downdrafts; the turbulent kinetic energy spectrum has a small-scale tail that broadens spectral lines.
 
 3D radiative-MHD simulations (CO5BOLD, Stagger) reproduce observed $v_{\rm turb}$ from first principles in simple cases (the Sun), validating the picture.
 
-## consequence - $W$ at saturation depends on $v_{\rm turb}$
+## consequence: $W$ at saturation depends on $v_{\rm turb}$
 
 in the saturation regime of the curve of growth ([[Curve of growth]]), $W$ growth depends on $\Delta\lambda_D$, hence on $v_{\rm turb}$. so abundance estimates from saturated lines have built-in $v_{\rm turb}$ uncertainty.
 
 best practice: measure abundances from weak (linear-regime) lines, where $W \propto N \cdot f$ has no $v_{\rm turb}$ dependence.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Microturbulence**. "Microturbulence is a form of turbulence that varies over small distance scales." ([Wikipedia](https://en.wikipedia.org/wiki/Microturbulence))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -69,6 +61,10 @@ best practice: measure abundances from weak (linear-regime) lines, where $W \pro
 - [[Curve of growth abundance analysis]]
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 48
 
 ## Linked References
 

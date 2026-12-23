@@ -98,31 +98,6 @@ with $M_{\rm Pl} = (8\pi G)^{-1/2}$ the reduced Planck mass.
 
 ---
 
-## worked example
-
-photons at $T_0 = 2.725$ K, with $g = 2$:
-
-$$n_\gamma = \frac{2\zeta(3)}{\pi^2}\left(\frac{k_BT}{\hbar c}\right)^3 = 0.2436 \times (1.19 \times 10^{3}\ \text{m}^{-1})^3 = 4.1 \times 10^8\ \text{m}^{-3}$$
-
-410 photons per cm$^3$. the mean energy per photon is $2.70\,k_BT = 6.3 \times 10^{-4}$ eV.
-
-## where it goes wrong
-
-- fermions get $3/4$ in number and $7/8$ in energy relative to bosons with the same $g$.
-- these formulas are for relativistic species. non-relativistic ones are suppressed by $e^{-m/T}$.
-- $g$ counts internal states: 2 for the photon, 2 for each neutrino and antineutrino pair per flavour.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Maxwell–Boltzmann statistics|500](https://commons.wikimedia.org/wiki/Special:FilePath/Maxwell-Boltzmann_distribution_1.png?width=600)
-*Maxwell-Boltzmann distribution* ([Commons file page](https://commons.wikimedia.org/wiki/File:Maxwell-Boltzmann_distribution_1.png), User:Superborsuk, CC BY-SA 3.0, as used on the Wikipedia article [Maxwell–Boltzmann statistics](https://en.wikipedia.org/wiki/Maxwell%E2%80%93Boltzmann_statistics))
-
-- **Maxwell–Boltzmann statistics**. "In statistical mechanics, Maxwell–Boltzmann statistics describes the distribution of classical material particles over various energy states in thermal equilibrium. It is applicable when the temperature is high enough or the particle density is low enough to render quantum effects negligible." ([Wikipedia](https://en.wikipedia.org/wiki/Maxwell%E2%80%93Boltzmann_statistics))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]

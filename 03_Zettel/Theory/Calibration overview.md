@@ -139,7 +139,7 @@ BookAI's practical point: a final image is already determined by choices made be
 
 ## scientific figure
 
-![radio_observing_workflow.svg](../../assets/images/radio_observing_workflow.svg)
+![radio observing workflow](../../assets/images/radio_observing_workflow.svg)
 
 reading cue: calibration is the middle of the observing story. the raw visibility is not yet astrophysics. gains, bandpass, flux scale, and phase behavior must be solved before imaging.
 

@@ -10,7 +10,7 @@ Wikipedia ([Deceleration parameter](https://en.wikipedia.org/wiki/Deceleration_p
 
 the professor (notes Section 0, p. 0.17, eq. (0.8); Rodighiero slides, Chapter 0, slide 26): "a further cosmological parameter, measuring the deceleration or the acceleration of the cosmological expansion", "naturally positive (to indicate deceleration under self-gravity), but may become negative (acceleration) for a sufficiently large value of the cosmological constant."
 
-![obscos_notes_s0_p017.png](../../assets/images/obscos_notes_s0_p017.png)
+![obscos notes s0 p017](../../assets/images/obscos_notes_s0_p017.png)
 *Eq. (0.7) linking curvature to the density parameters and eq. (0.8) defining $q_0 = -\ddot a a/\dot a^2 = \Omega_m/2 - \Omega_\Lambda$ (course notes, Section 0, p. 0.17).*
 
 ## the formula
@@ -115,13 +115,7 @@ SN Ia at $z \sim 0.5$ are fainter than predicted for $q_0 \geq 0$. Riess et al. 
 - removed "Planck $q_0 = -0.527 \pm 0.011$" (not a Planck quoted parameter) and "1998 measured $q_0 \approx -0.6$" (not in the abstracts); replaced with the Riess 1998 and 2004 statements; added notes derivation, figure, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Deceleration parameter**. "The deceleration parameter q $q$ in cosmology is a dimensionless measure of the cosmic acceleration of the expansion of space in a Friedmann–Lemaître–Robertson–Walker universe. It is defined by: q = d e f − a ¨ a a ˙ 2 $q\ {\stackrel {\mathrm {def} }{=}}\ -{\frac { {\ddot {a}}a}{ {\dot {a}}^{2}}}$ where a $a$ is the scale factor of the universe and the dots indicate derivatives by proper time." ([Wikipedia](https://en.wikipedia.org/wiki/Deceleration_parameter))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[General_Relativity_MOC]]

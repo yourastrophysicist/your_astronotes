@@ -4,7 +4,7 @@ title: "Population III stars"
 ---
 **Population III stars** are the hypothetical first generation of stars in the universe, formed from primordial gas at $z \sim 20$-$30$ with $Z = 0$ (no metals beyond H, He, Li from BBN). they are the **bridge between the Big Bang and chemical evolution**: their nucleosynthesis seeded the universe with the first heavy elements, enabling all subsequent star formation.
 
-![L14_p05_first_stars-05.png](../../assets/images/L14_p05_first_stars-05.png)
+![L14 p05 first stars-05](../../assets/images/L14_p05_first_stars-05.png)
 
 ## the predicted IMF
 
@@ -99,105 +99,95 @@ the hunt for Pop III fossils is carried out by several ongoing survey programs (
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p14_01.png](../../assets/images/LAntonino_p14_01.png)
+![LAntonino p14 01](../../assets/images/LAntonino_p14_01.png)
 *Figure P14-01: LAntonino_p14_01.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_02.png](../../assets/images/LAntonino_p14_02.png)
+![LAntonino p14 02](../../assets/images/LAntonino_p14_02.png)
 *Figure P14-02: LAntonino_p14_02.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_03.png](../../assets/images/LAntonino_p14_03.png)
+![LAntonino p14 03](../../assets/images/LAntonino_p14_03.png)
 *Figure P14-03: LAntonino_p14_03.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_04.png](../../assets/images/LAntonino_p14_04.png)
+![LAntonino p14 04](../../assets/images/LAntonino_p14_04.png)
 *Figure P14-04: LAntonino_p14_04.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_05.png](../../assets/images/LAntonino_p14_05.png)
+![LAntonino p14 05](../../assets/images/LAntonino_p14_05.png)
 *Figure P14-05: LAntonino_p14_05.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_06.png](../../assets/images/LAntonino_p14_06.png)
+![LAntonino p14 06](../../assets/images/LAntonino_p14_06.png)
 *Figure P14-06: LAntonino_p14_06.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_07.png](../../assets/images/LAntonino_p14_07.png)
+![LAntonino p14 07](../../assets/images/LAntonino_p14_07.png)
 *Figure P14-07: LAntonino_p14_07.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_08.png](../../assets/images/LAntonino_p14_08.png)
+![LAntonino p14 08](../../assets/images/LAntonino_p14_08.png)
 *Figure P14-08: LAntonino_p14_08.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_09.png](../../assets/images/LAntonino_p14_09.png)
+![LAntonino p14 09](../../assets/images/LAntonino_p14_09.png)
 *Figure P14-09: LAntonino_p14_09.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_10.png](../../assets/images/LAntonino_p14_10.png)
+![LAntonino p14 10](../../assets/images/LAntonino_p14_10.png)
 *Figure P14-10: LAntonino_p14_10.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_11.png](../../assets/images/LAntonino_p14_11.png)
+![LAntonino p14 11](../../assets/images/LAntonino_p14_11.png)
 *Figure P14-11: LAntonino_p14_11.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_12.png](../../assets/images/LAntonino_p14_12.png)
+![LAntonino p14 12](../../assets/images/LAntonino_p14_12.png)
 *Figure P14-12: LAntonino_p14_12.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_13.png](../../assets/images/LAntonino_p14_13.png)
+![LAntonino p14 13](../../assets/images/LAntonino_p14_13.png)
 *Figure P14-13: LAntonino_p14_13.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_14.png](../../assets/images/LAntonino_p14_14.png)
+![LAntonino p14 14](../../assets/images/LAntonino_p14_14.png)
 *Figure P14-14: LAntonino_p14_14.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_15.png](../../assets/images/LAntonino_p14_15.png)
+![LAntonino p14 15](../../assets/images/LAntonino_p14_15.png)
 *Figure P14-15: LAntonino_p14_15.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_16.png](../../assets/images/LAntonino_p14_16.png)
+![LAntonino p14 16](../../assets/images/LAntonino_p14_16.png)
 *Figure P14-16: LAntonino_p14_16.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_17.png](../../assets/images/LAntonino_p14_17.png)
+![LAntonino p14 17](../../assets/images/LAntonino_p14_17.png)
 *Figure P14-17: LAntonino_p14_17.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_18.png](../../assets/images/LAntonino_p14_18.png)
+![LAntonino p14 18](../../assets/images/LAntonino_p14_18.png)
 *Figure P14-18: LAntonino_p14_18.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_19.png](../../assets/images/LAntonino_p14_19.png)
+![LAntonino p14 19](../../assets/images/LAntonino_p14_19.png)
 *Figure P14-19: LAntonino_p14_19.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_20.png](../../assets/images/LAntonino_p14_20.png)
+![LAntonino p14 20](../../assets/images/LAntonino_p14_20.png)
 *Figure P14-20: LAntonino_p14_20.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_21.png](../../assets/images/LAntonino_p14_21.png)
+![LAntonino p14 21](../../assets/images/LAntonino_p14_21.png)
 *Figure P14-21: LAntonino_p14_21.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_22.png](../../assets/images/LAntonino_p14_22.png)
+![LAntonino p14 22](../../assets/images/LAntonino_p14_22.png)
 *Figure P14-22: LAntonino_p14_22.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_23.png](../../assets/images/LAntonino_p14_23.png)
+![LAntonino p14 23](../../assets/images/LAntonino_p14_23.png)
 *Figure P14-23: LAntonino_p14_23.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_24.png](../../assets/images/LAntonino_p14_24.png)
+![LAntonino p14 24](../../assets/images/LAntonino_p14_24.png)
 *Figure P14-24: LAntonino_p14_24.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![LAntonino_p14_25.png](../../assets/images/LAntonino_p14_25.png)
+![LAntonino p14 25](../../assets/images/LAntonino_p14_25.png)
 *Figure P14-25: LAntonino_p14_25.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![Lecture14_p15-15.png](../../assets/images/Lecture14_p15-15.png)
+![Lecture14 p15-15](../../assets/images/Lecture14_p15-15.png)
 *Figure P14-26: Lecture14_p15-15.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![Lecture14_p25-25.png](../../assets/images/Lecture14_p25-25.png)
+![Lecture14 p25-25](../../assets/images/Lecture14_p25-25.png)
 *Figure P14-27: Lecture14_p25-25.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![Lecture14_p35-35.png](../../assets/images/Lecture14_p35-35.png)
+![Lecture14 p35-35](../../assets/images/Lecture14_p35-35.png)
 *Figure P14-28: Lecture14_p35-35.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
-![Lecture14_p5-05.png](../../assets/images/Lecture14_p5-05.png)
+![Lecture14 p5-05](../../assets/images/Lecture14_p5-05.png)
 *Figure P14-29: Lecture14_p5-05.png — Observational data, CMD morphology, and diagnostics from Lecture 14 — Population III & The First Stars.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
-
-- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
-- **The First Galaxies**. "We review our current understanding of how the first galaxies formed at the end of the cosmic dark ages, a few 100 million years after the Big Bang. Modern large telescopes discovered galaxies at redshifts greater than seven, whereas theoretical studies have just reached the degree of sophistication necessary to make meaningful predictions." ([arXiv:1102.4638](https://arxiv.org/abs/1102.4638))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Critical metallicity for fragmentation]]
@@ -208,4 +198,5 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Search for Pop III stars in dwarf galaxies]]
 - [[Stellar mass function xi(M)]]
 - [[Stellar_Astrophysics_MOC]]
+
 

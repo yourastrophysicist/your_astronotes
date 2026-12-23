@@ -7,7 +7,7 @@ in addition to the periodic reflex motions of parallax and aberration caused by 
 
 the projection of this 3D space velocity onto the plane of the sky is observed as an angular drift called **proper motion** (moto proprio).
 
-![sphereastro2-25.png](../../assets/images/sphereastro2-25.png)
+![sphereastro2-25](../../assets/images/sphereastro2-25.png)
 
 ---
 
@@ -19,7 +19,7 @@ the space velocity vector $\vec{v}$ of a star relative to the Sun is decomposed 
 
 $$v = \sqrt{v_r^2 + v_t^2}$$
 
-![sphereastro2-26.png](../../assets/images/sphereastro2-26.png)
+![sphereastro2-26](../../assets/images/sphereastro2-26.png)
 
 ### 1. radial velocity $v_r$:
 measured directly in physical units (km/s) from the Doppler shift of spectral absorption/emission lines. for $\lvert v_r\rvert \ll c$:
@@ -47,7 +47,7 @@ $$\boxed{\, v_t = 4.74047 \, d(\text{pc}) \, \mu(''/\text{yr}) \approx 4.74 \, \
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 7; 1.2 slides 33-34.
 
-![sphereastro2-27.png](../../assets/images/sphereastro2-27.png)
+![sphereastro2-27](../../assets/images/sphereastro2-27.png)
 
 ---
 
@@ -76,10 +76,10 @@ Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 7; 1.2
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph2-32.png](../../assets/images/obs_sph2-32.png)
+![obs sph2-32](../../assets/images/obs_sph2-32.png)
 *Proper motion mu (arcsec/yr) and tangential velocity v_t = 4.74 mu d.*
 
-![obs_sph2-33.png](../../assets/images/obs_sph2-33.png)
+![obs sph2-33](../../assets/images/obs_sph2-33.png)
 *Radial velocity v_r from Doppler shift and total space velocity v = sqrt(v_r^2 + v_t^2).*
 {% endraw %}
 
@@ -92,14 +92,3 @@ Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 7; 1.2
     <li class="backlink-item-wrap"><a href="../../04_Atlas/Observational_Astrophysics_MOC.html" class="backlink-item">Observational_Astrophysics_MOC</a></li>
   </ul>
 </div>
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Proper motion|500](https://commons.wikimedia.org/wiki/Special:FilePath/Proper_motion.svg?width=600)
-*Vectors showing relation between an object's proper motion and its velocity* ([Commons file page](https://commons.wikimedia.org/wiki/File:Proper_motion.svg), Original: Brews ohare Vectorisation: CheChe, CC BY-SA 3.0, as used on the Wikipedia article [Proper motion](https://en.wikipedia.org/wiki/Proper_motion))
-
-- **Proper motion**. "Proper motion is the angular speed of an astronomical object, such as a star, as it moves across the sky. It is an astrometric measure, giving an object's change in angular position over time relative to the center of mass of the Solar System. This parameter is measured relative to the distant stars or a stable reference such as the International Celestial Reference Frame (ICRF)." ([Wikipedia](https://en.wikipedia.org/wiki/Proper_motion))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->

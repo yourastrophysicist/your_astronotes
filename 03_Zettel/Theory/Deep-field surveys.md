@@ -77,7 +77,7 @@ where $s$ is the analytical flux normalization factor determined by setting $\fr
 $$s = \frac{\sum_{i=1}^{N_{\rm bands}} \frac{F_{\mathrm{obs}, i} F_{\mathrm{model}, i}}{\sigma_i^2}}{\sum_{i=1}^{N_{\rm bands}} \frac{F_{\mathrm{model}, i}^2}{\sigma_i^2}}$$
 The posterior probability density function of redshift is
 $$P(z | F_{\rm obs}) \propto \exp\left[ -\frac{1}{2} \chi_{\rm min}^2(z) \right] p(z | m_r)$$
-where $p(z \mid m_r)$ is a Bayesian prior on the apparent magnitude distribution preventing unphysical high-redshift solutions for bright galaxies.
+where $p(z \vert m_r)$ is a Bayesian prior on the apparent magnitude distribution preventing unphysical high-redshift solutions for bright galaxies.
 Accuracy achieved in modern deep surveys is $\sigma_{\Delta z / (1+z)} \approx 0.02 - 0.04$ with catastrophic outlier fractions $< 3\%$.
 
 ---
@@ -99,7 +99,7 @@ Conclusion - To derive robust cosmological luminosity functions and volume densi
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-![lyman_break_selection.png](../../assets/images/lyman_break_selection.png)
+![lyman break selection](../../assets/images/lyman_break_selection.png)
 
 *Lyman-break selection computed here. Left, a galaxy with a flat f_ν continuum at z = 3, absorbed by the Lyα forest (Madau 1995 optical depth, τ = 0.0036(λ/1216 Å)^3.46) and with no flux below rest 912 Å, seen through approximate U_n, G, R filters: it drops out of U_n. Right, the Steidel et al. (2003) colour cuts U_n − G ≥ G − R + 1.0 and G − R ≤ 1.2 [arXiv:astro-ph/0305378](https://arxiv.org/abs/astro-ph/0305378).*
 
@@ -148,29 +148,21 @@ Conclusion - To derive robust cosmological luminosity functions and volume densi
 
 ## 8. Course Slides and Figures
 
-![beckwith2006_HUDF.png](../../assets/images/beckwith2006_HUDF.png)
+![beckwith2006 HUDF](../../assets/images/beckwith2006_HUDF.png)
 *Figure 1 - Composite near-infrared and optical image of the Hubble Ultra Deep Field (Beckwith et al. 2006).*
 
-![steidel1996_LBG_spectra.png](../../assets/images/steidel1996_LBG_spectra.png)
+![steidel1996 LBG spectra](../../assets/images/steidel1996_LBG_spectra.png)
 *Figure 2 - Rest-frame UV composite spectra of Lyman-Break Galaxies showing the sharp drop at 912 A.*
 
-![madau2014_survey_sizes.png](../../assets/images/madau2014_survey_sizes.png)
+![madau2014 survey sizes](../../assets/images/madau2014_survey_sizes.png)
 *Figure 3 - Comparison of cosmic volumes and areas probed by pencil-beam vs wide-angle deep surveys.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Hubble Deep Field|500](https://commons.wikimedia.org/wiki/Special:FilePath/HubbleDeepField.800px.jpg?width=600)
-*The Hubble Deep Field, a picture taken over the course of ten consecutive days in December 1995, by the Hubble Space Telescope* ([Commons file page](https://commons.wikimedia.org/wiki/File:HubbleDeepField.800px.jpg), Robert Williams (NASA, ESA, STScI), Public domain, as used on the Wikipedia article [Hubble Deep Field](https://en.wikipedia.org/wiki/Hubble_Deep_Field))
-
-- **Hubble Deep Field**. "The Hubble Deep Field (HDF) is an image of a small region in the constellation Ursa Major, constructed from a series of observations by the Hubble Space Telescope. It covers an area about 2.6 arcminutes on a side, about one 24-millionth of the whole sky, which is equivalent in angular size to a tennis ball at a distance of 100 metres." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble_Deep_Field))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Protocluster detection techniques]]
 - [[UV luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

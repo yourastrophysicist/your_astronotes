@@ -192,59 +192,50 @@ the spine of any oral question on CCDs is:
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_ccd-01.png](../../assets/images/obs_ccd-01.png)
+![obs ccd-01](../../assets/images/obs_ccd-01.png)
 *2025 deck slide 1: title slide, Detectors and S/N, Topic 4 (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-02.png](../../assets/images/obs_ccd-02.png)
+![obs ccd-02](../../assets/images/obs_ccd-02.png)
 *2025 deck slide 2: CCD vs CMOS structure: electrodes, channel stops, one amplifier and ADC for a CCD, one amplifier per pixel for CMOS, gain in e-/ADU (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-03.png](../../assets/images/obs_ccd-03.png)
+![obs ccd-03](../../assets/images/obs_ccd-03.png)
 *2025 deck slide 3: CCD subpixel sensitivity: a single piece of silicon, no gaps between pixels, colour-dependent response (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-04.png](../../assets/images/obs_ccd-04.png)
+![obs ccd-04](../../assets/images/obs_ccd-04.png)
 *2025 deck slide 4: CCD vs CMOS non-uniformity (Peng Qiu et al. 2013): CMOS 0.95%, EMCCD 0.81%, FFCCD 0.52% (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-05.png](../../assets/images/obs_ccd-05.png)
+![obs ccd-05](../../assets/images/obs_ccd-05.png)
 *2025 deck slide 5: CCD vs CMOS: basic design and readout concept (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-06.png](../../assets/images/obs_ccd-06.png)
+![obs ccd-06](../../assets/images/obs_ccd-06.png)
 *2025 deck slide 6: CCD vs CMOS: consequences of design (speed, read noise, uniformity, dark current, PRNU) (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-07.png](../../assets/images/obs_ccd-07.png)
+![obs ccd-07](../../assets/images/obs_ccd-07.png)
 *2025 deck slide 7: CCD vs CMOS: applications in astronomy (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-08.png](../../assets/images/obs_ccd-08.png)
+![obs ccd-08](../../assets/images/obs_ccd-08.png)
 *2025 deck slide 8: CCD vs CMOS: some numbers (pixel size, read noise, dark current, full well, QE, frame rate) (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-31.png](../../assets/images/obs_ccd-31.png)
+![obs ccd-31](../../assets/images/obs_ccd-31.png)
 *2025 deck slide 31: de-focusing to average out SPN, used for transit photometry (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-32.png](../../assets/images/obs_ccd-32.png)
+![obs ccd-32](../../assets/images/obs_ccd-32.png)
 *2025 deck slide 32: need for 1 to 5% photometry: old clusters, turn-off and reddening (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-33.png](../../assets/images/obs_ccd-33.png)
+![obs ccd-33](../../assets/images/obs_ccd-33.png)
 *2025 deck slide 33: stacking: Dragonfly (Abraham et al. 2014) (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-34.png](../../assets/images/obs_ccd-34.png)
+![obs ccd-34](../../assets/images/obs_ccd-34.png)
 *2025 deck slide 34: practical S/N of a detection: random empty apertures give bkg and rms (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-35.png](../../assets/images/obs_ccd-35.png)
+![obs ccd-35](../../assets/images/obs_ccd-35.png)
 *2025 deck slide 35: S/N in spectroscopy: light spread over about 1000 spectral pixels, RON becomes a factor (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-36.png](../../assets/images/obs_ccd-36.png)
+![obs ccd-36](../../assets/images/obs_ccd-36.png)
 *2025 deck slide 36: S/N of a spectral line and its sqrt(2) gain when the time is doubled (Cassata, Observational Astrophysics 2025).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Signal-to-noise ratio|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sini_13_4_2012.png?width=600)
-*Lead figure of the Wikipedia article Signal-to-noise ratio* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sini_13_4_2012.png), Heikkihyvinkaa, CC BY-SA 3.0, as used on the Wikipedia article [Signal-to-noise ratio](https://en.wikipedia.org/wiki/Signal-to-noise_ratio))
-
-- **Signal-to-noise ratio**. "Signal-to-noise ratio (SNR or S/N) is a measure used in science and engineering that compares the level of a desired signal to the level of background noise. SNR is defined as the ratio of signal power to noise power, often expressed in decibels. A ratio higher than 1:1 (greater than 0 dB) indicates more signal than noise." ([Wikipedia](https://en.wikipedia.org/wiki/Signal-to-noise_ratio))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric scintillation]]
@@ -262,4 +253,5 @@ the spine of any oral question on CCDs is:
 - [[Spectrograph design]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
+
 

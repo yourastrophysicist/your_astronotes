@@ -68,10 +68,10 @@ in extended atmospheres (Betelgeuse, R Doradus), the plane-parallel approximatio
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig3-04_the_same_as_in_fig_3.png](../../assets/images/spec_notes_fig3-04_the_same_as_in_fig_3.png)
+![spec notes fig3-04 the same as in fig 3](../../assets/images/spec_notes_fig3-04_the_same_as_in_fig_3.png)
 *Figure 3.4 of Ciroi's notes: The same as in Fig. 3.1, with the azimuthal angle ϕ in addition.* (notes p. 39)
 
-![wiki_2012_Transit_of_Venus_from_SF.png](../../assets/images/wiki_2012_Transit_of_Venus_from_SF.png)
+![wiki 2012 Transit of Venus from SF](../../assets/images/wiki_2012_Transit_of_Venus_from_SF.png)
 *lead figure of the Wikipedia article [Limb darkening](https://en.wikipedia.org/wiki/Limb_darkening). [2012 Transit of Venus from SF.jpg](https://commons.wikimedia.org/wiki/File:2012_Transit_of_Venus_from_SF.jpg), Brocken Inaglory, CC BY 2.5, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -85,25 +85,17 @@ in extended atmospheres (Betelgeuse, R Doradus), the plane-parallel approximatio
 - [[Bolometric correction and effective temperature]]
 - [[Type Ia supernovae as standard candles]] — uses transit-like analysis
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, p. 39
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Limb darkening|500](https://commons.wikimedia.org/wiki/Special:FilePath/2012_Transit_of_Venus_from_SF.jpg?width=600)
-*Lead figure of the Wikipedia article Limb darkening* ([Commons file page](https://commons.wikimedia.org/wiki/File:2012_Transit_of_Venus_from_SF.jpg), Brocken Inaglory, CC BY 2.5, as used on the Wikipedia article [Limb darkening](https://en.wikipedia.org/wiki/Limb_darkening))
-
-- **Limb darkening**. "Limb darkening is an optical effect seen in stars (including the Sun) and planets, where the central part of the disk appears brighter than the edge, or limb. Its understanding offered early solar astronomers an opportunity to construct models with such gradients. This encouraged the development of the theory of radiative transfer." ([Wikipedia](https://en.wikipedia.org/wiki/Limb_darkening))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Eddington-Barbier approximation]]
 - [[Equation of radiative transfer]]
 - [[Stellar atmosphere structure]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

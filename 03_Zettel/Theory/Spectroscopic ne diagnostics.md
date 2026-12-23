@@ -59,7 +59,7 @@ precision: limited by line-flux measurement and instrumental resolution. typical
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-10_more_precise_calculations_made_with_the.png](../../assets/images/spec_notes_fig5-10_more_precise_calculations_made_with_the.png)
+![spec notes fig5-10 more precise calculations made with the](../../assets/images/spec_notes_fig5-10_more_precise_calculations_made_with_the.png)
 *Figure 5.10 of Ciroi's notes: More precise calculations made with the IRAF task TEMDEN show slightly different limits of the [S II] emission line ratio. This curve is useful for estimating electron density when $10^2 < N_e < 10^4$ cm$^{-3}$.* (notes p. 77)
 <!-- /spec-figures -->
 
@@ -75,18 +75,12 @@ precision: limited by line-flux measurement and instrumental resolution. typical
 - [[H II region spectroscopy]]
 - [[Planetary nebula spectroscopy]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Plasma diagnostics**. "Plasma diagnostics are a pool of methods, instruments, and experimental techniques used to measure properties of a plasma, such as plasma components' density, distribution function over energy (temperature), their spatial profiles and dynamics, which enable to derive plasma parameters." ([Wikipedia](https://en.wikipedia.org/wiki/Plasma_diagnostics))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Critical density]]
@@ -97,4 +91,5 @@ precision: limited by line-flux measurement and instrumental resolution. typical
 - [[Spectroscopic Te diagnostics]]
 - [[Two-level atom]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

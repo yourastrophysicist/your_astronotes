@@ -96,7 +96,7 @@ In rich cluster cores, galaxies do not merge because their relative encounter ve
 Instead, galaxies undergo repeated, rapid, high-speed tidal encounters with other cluster members and with the global cluster tidal field. In the impulse approximation, the velocity perturbation delivered to stars during an encounter with impact parameter $b$ and relative speed $V$ is
 $$\Delta \mathbf{v} \approx \frac{2 G M_{\text{pert}}}{b^2 V} \mathbf{b}$$
 
-The energy injected per unit mass is $\Delta E \approx \frac{1}{2} \mid \Delta \mathbf{v}\vert^2 \propto b^{-4} V^{-2}$. Over billions of years, the cumulative effect of hundreds of impulsive encounters heats the disk dynamically
+The energy injected per unit mass is $\Delta E \approx \frac{1}{2} \lvert\Delta \mathbf{v}\rvert^2 \propto b^{-4} V^{-2}$. Over billions of years, the cumulative effect of hundreds of impulsive encounters heats the disk dynamically
 - Thickens the disk vertically, increasing vertical scale height $z_0$.
 - Drives gravitational bar instabilities that funnel remaining gas into the nucleus, feeding nuclear starbursts.
 - Strips loosely bound outer disk stars, transforming fragile, low-surface-brightness late-type spirals into dwarf ellipticals (dE) or dwarf spheroidals (dSph).
@@ -136,7 +136,7 @@ To reconstruct the environmental history and infall trajectory of individual gal
 
 ### Graph 1. The Dressler (1980) Morphology-Density Relation
 
-![paper_goto2003_fig12.png](../../assets/images/paper_goto2003_fig12.png)
+![paper goto2003 fig12](../../assets/images/paper_goto2003_fig12.png)
 
 *Morphology-density relation from SDSS: fractions of early-type, intermediate-type, early-disc and late-disc galaxies against local galaxy density. Early types rise and late discs fall above about 1 galaxy Mpc⁻². Goto et al. (2003), Fig. 12, [arXiv:astro-ph/0312043](https://arxiv.org/abs/astro-ph/0312043). The original relation is Dressler (1980).*
 
@@ -147,7 +147,7 @@ Blackboard presentation notes
 
 ### Graph 2. Projected Phase-Space Diagram of a Rich Galaxy Cluster
 
-![cluster_projected_phase_space.png](../../assets/images/cluster_projected_phase_space.png)
+![cluster projected phase space](../../assets/images/cluster_projected_phase_space.png)
 
 *Projected phase space, |Δv|/σ_cl against R/R₂₀₀, with the NFW escape-velocity caustic (c = 5) computed here. Virialised early types sit at small R and small |Δv|. Recent infallers lie near the caustic, and backsplash galaxies at low |Δv| outside R₂₀₀. Regions are schematic.*
 
@@ -202,52 +202,42 @@ Key quantitative points for the blackboard
 
 ## Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![dressler1997_morph_density.png](../../assets/images/dressler1997_morph_density.png)
+![dressler1997 morph density](../../assets/images/dressler1997_morph_density.png)
 *Morphology-Density Relation from Dressler (1997) - fraction of E, S0, and Sp vs local galaxy density.*
 
-![fasano2012_morph_fractions.png](../../assets/images/fasano2012_morph_fractions.png)
+![fasano2012 morph fractions](../../assets/images/fasano2012_morph_fractions.png)
 *Evolution of morphological fractions in clusters from Fasano et al. (2012).*
 
-![fasano2012_morph_density.png](../../assets/images/fasano2012_morph_density.png)
+![fasano2012 morph density](../../assets/images/fasano2012_morph_density.png)
 *Morphology-density relation at low vs high redshift (Fasano et al. 2012).*
 
-![fasano2012_morph_radius.png](../../assets/images/fasano2012_morph_radius.png)
+![fasano2012 morph radius](../../assets/images/fasano2012_morph_radius.png)
 *Morphological fractions as a function of cluster-centric radius.*
 
 ---
 
 ## Additional Lecture Slides (Prof. Alessandro Pizzella)
 
-![gal_morph-40.png](../../assets/images/gal_morph-40.png)
+![gal morph-40](../../assets/images/gal_morph-40.png)
 
-![gal_morph-41.png](../../assets/images/gal_morph-41.png)
+![gal morph-41](../../assets/images/gal_morph-41.png)
 
-![gal_morph-42.png](../../assets/images/gal_morph-42.png)
+![gal morph-42](../../assets/images/gal_morph-42.png)
 
-![gal_morph-43.png](../../assets/images/gal_morph-43.png)
+![gal morph-43](../../assets/images/gal_morph-43.png)
 
-![gal_morph-44.png](../../assets/images/gal_morph-44.png)
+![gal morph-44](../../assets/images/gal_morph-44.png)
 
-![gal_morph-45.png](../../assets/images/gal_morph-45.png)
+![gal morph-45](../../assets/images/gal_morph-45.png)
 
-![gal_morph-46.png](../../assets/images/gal_morph-46.png)
+![gal morph-46](../../assets/images/gal_morph-46.png)
 
-![gal_morph-47.png](../../assets/images/gal_morph-47.png)
+![gal morph-47](../../assets/images/gal_morph-47.png)
 
-![dressler1997_cluster_images.png](../../assets/images/dressler1997_cluster_images.png)
+![dressler1997 cluster images](../../assets/images/dressler1997_cluster_images.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galaxy morphological classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_Tuning_Fork_diagram.svg?width=600)
-*Lead figure of the Wikipedia article Galaxy morphological classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hubble_Tuning_Fork_diagram.svg), Cosmogoblin, CC0, as used on the Wikipedia article [Galaxy morphological classification](https://en.wikipedia.org/wiki/Galaxy_morphological_classification))
-
-- **Galaxy morphological classification**. "Galaxy morphological classification is a system used by astronomers to divide galaxies into groups based on their visual appearance, shape, structure, and distribution of light. There are several schemes in use by which galaxies can be classified according to their morphologies, the most famous being the Hubble sequence, devised by Edwin Hubble and later expanded by Gérard de Vaucouleurs and Allan Sandage." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_morphological_classification))
-- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -265,4 +255,5 @@ Key quantitative points for the blackboard
 - [[Virgo cluster]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

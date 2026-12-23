@@ -5,7 +5,7 @@ title: "p-value"
 Best-fit parameters and error bars are often insufficient to test a hypothesis
 	an additional tool is the **p-value** (probability value)
 		used to understand whether the hypotheses are correct or not
-![Screenshot 2026-04-07 at 02.14.05.png](../../assets/images/Screenshot%202026-04-07%20at%2002.14.05.png)
+![Screenshot 2026-04-07 at 02.14.05](../../assets/images/Screenshot%202026-04-07%20at%2002.14.05.png)
 ---
 
 ## Definition
@@ -80,15 +80,10 @@ The null hypothesis test can **only reject** $H_0$
 		it says nothing about whether $H_1$ is the correct model
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **P-value**. "In null-hypothesis significance testing, the p-value is the probability of obtaining test results at least as extreme as the result actually observed, under the assumption that the null hypothesis is correct. A very small p-value means that such an extreme observed outcome would be very unlikely under the null hypothesis." ([Wikipedia](https://en.wikipedia.org/wiki/P-value))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Astrostatistics]]
 - [[Lab_High-Energy_MOC]]
+
 

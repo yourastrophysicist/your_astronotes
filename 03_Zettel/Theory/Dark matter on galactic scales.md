@@ -4,7 +4,7 @@ title: "Dark matter on galactic scales"
 ---
 one of the most consequential discoveries of 20th-century astrophysics is that the luminous matter (stars, gas, and dust) in galaxies is only a minor trace component of their total mass. the dynamics of spiral galaxies are overwhelmingly dominated by an invisible, non-baryonic component: **dark matter**.
 
-![milkyway-34.png](../../assets/images/milkyway-34.png)
+![milkyway-34](../../assets/images/milkyway-34.png)
 
 ---
 
@@ -20,7 +20,7 @@ with scale length $h_R \approx 3$ kpc. by $R \approx 10-15$ kpc, essentially all
 consequence: outside the optical disk, Newtonian gravity predicts that the rotation velocity must decline with the characteristic **Keplerian fall-off**:
 $$\boxed{\, V(R) \propto R^{-1/2} \quad (\text{Keplerian expectation}) \,}$$
 
-![milkyway-35.png](../../assets/images/milkyway-35.png)
+![milkyway-35](../../assets/images/milkyway-35.png)
 
 ---
 
@@ -31,7 +31,7 @@ $$\boxed{\, V(R) \approx \text{constant} \approx 220 \text{ km/s} \quad \text{ou
 
 in the Milky Way, HI and satellite dwarf galaxy kinematics confirm that $V(R) \approx 220$ km/s remains completely flat out to tens of kiloparsecs!
 
-![milkyway-36.png](../../assets/images/milkyway-36.png)
+![milkyway-36](../../assets/images/milkyway-36.png)
 
 ---
 
@@ -48,7 +48,7 @@ $$M(R) = \int_0^R 4\pi r^2 \rho(r) \, dr = \frac{V_0^2 R}{G} \implies 4\pi R^2 \
 
 this $R^{-2}$ density distribution corresponds to an **isothermal dark matter sphere** (or Navarro-Frenk-White NFW profile $\rho \propto r^{-1}(1 + r/r_s)^{-2}$ in modern $\Lambda$CDM simulations).
 
-![milkyway-37.png](../../assets/images/milkyway-37.png)
+![milkyway-37](../../assets/images/milkyway-37.png)
 
 ### mass breakdown of the Milky Way
 - total visible baryonic mass (stars + gas + dust): $M_{\text{vis}} \approx 6 \times 10^{10} M_\odot$.
@@ -84,21 +84,12 @@ about 2.4 times the mass inside the solar circle, while the light added beyond $
 - [[Cosmic_inventory_overview]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galaxy rotation curve|500](https://commons.wikimedia.org/wiki/Special:FilePath/Rotation_Curve_UGC11455.svg?width=600)
-*Rotation curve of UGC11455 extended by weak lensing using the matching KiDS mass bin* ([Commons file page](https://commons.wikimedia.org/wiki/File:Rotation_Curve_UGC11455.svg), ScienceDawns, CC BY-SA 4.0, as used on the Wikipedia article [Galaxy rotation curve](https://en.wikipedia.org/wiki/Galaxy_rotation_curve))
-
-- **Galaxy rotation curve**. "The rotation curve of a disc galaxy (also called a velocity curve) is a plot of the orbital speeds of visible stars or gas in that galaxy versus their radial distance from that galaxy's centre. It is typically rendered graphically as a plot, and the data observed from each side of a spiral galaxy are generally asymmetric, so that data from each side are averaged to create the curve." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_rotation_curve))
-- **Rotation Curves of Spiral Galaxies**. "Rotation curves of spiral galaxies are the major tool for determining the distribution of mass in spiral galaxies. They provide fundamental information for understanding the dynamics, evolution and formation of spiral galaxies. We describe various methods to derive rotation curves, and review the results obtained." ([arXiv:astro-ph/0010594](https://arxiv.org/abs/astro-ph/0010594))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Galactic coordinate system]]
 - [[Milky Way structure]]
 - [[Spiral arm kinematics]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

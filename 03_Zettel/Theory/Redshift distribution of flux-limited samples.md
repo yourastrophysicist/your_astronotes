@@ -33,16 +33,12 @@ the peak is the place these two curves cross.
 
 ## why this matters
 
-every survey analysis that quotes $\rho_{SFR}(z)$, $\phi(M_\ast, z)$, or any volume-limited quantity has to **invert this convolution**. the LF is the unknown. the observable is the $(m, z)$ density of sources. you need either:
+every survey analysis that quotes $\rho_{SFR}(z)$, $\phi(M_\ast, z)$, or any volume-limited quantity has to **invert this convolution**. the LF is the unknown; the observable is the $(m, z)$ density of sources. you need either:
 
 - a complete spectroscopic redshift for each source (expensive, doable only for $\sim 10^5$ to $10^6$ sources), or
 - [[Photometric redshifts]] (cheap, doable for $\sim 10^8$ sources but with biases).
 
 and both are subject to [[Malmquist bias]] at the sample edge.
-
-## where it goes wrong
-
-- the peak of $N(z)$ reflects the flux limit, not a real peak in galaxy numbers.
 
 ## connections
 
@@ -57,14 +53,6 @@ and both are subject to [[Malmquist bias]] at the sample edge.
 - Pozzetti et al. 2010 (zCOSMOS $N(z)$)
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Malmquist bias**. "The Malmquist bias is an effect in observational astronomy which leads to the preferential detection of intrinsically bright objects. It was first described in 1922 by Swedish astronomer Gunnar Malmquist (1893–1982), who then greatly elaborated upon this work in 1925. In statistics, this bias is referred to as a selection bias or data censoring." ([Wikipedia](https://en.wikipedia.org/wiki/Malmquist_bias))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

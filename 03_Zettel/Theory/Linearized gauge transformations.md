@@ -2,7 +2,7 @@
 layout: "default"
 title: "Linearized gauge transformations"
 ---
-**linearized GR has a gauge symmetry**, just like electromagnetism. an infinitesimal coordinate change $x^\mu \to x^\mu + \xi^\mu$ shifts $h_{\mu\nu}$ in a specific way that leaves all physics invariant. for understanding gravitational waves.
+**linearized GR has a gauge symmetry**, just like electromagnetism. an infinitesimal coordinate change $x^\mu \to x^\mu + \xi^\mu$ shifts $h_{\mu\nu}$ in a specific way that leaves all physics invariant. crucial for understanding gravitational waves.
 
 ## the transformation
 
@@ -45,15 +45,6 @@ the gauge choice is a calculational tool. all observables are invariant.
 after Lorenz gauge, **residual gauge transformations** are those $\xi^\mu$ with $\Box \xi^\mu = 0$. these are 4 free wave-equation solutions, fixing them in TT gauge gives 4 more conditions.
 
 altogether: 10 (original) - 4 (Lorenz) - 4 (residual) = 2 physical polarisations.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Linearized gravity**. "In the theory of general relativity, linearized gravity is the application of perturbation theory to the metric tensor that describes the geometry of spacetime. As a consequence, linearized gravity is an effective method for modeling the effects of gravity when the gravitational field is weak. The usage of linearized gravity is integral to the study of gravitational waves and weak-field gravitational lensing." ([Wikipedia](https://en.wikipedia.org/wiki/Linearized_gravity))
-- **The basics of gravitational wave theory**. "Einstein's special theory of relativity revolutionized physics by teaching us that space and time are not separate entities, but join as ``spacetime''." ([arXiv:gr-qc/0501041](https://arxiv.org/abs/gr-qc/0501041))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

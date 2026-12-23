@@ -261,6 +261,8 @@ if i had to compress chapter 6 into a paragraph for the oral:
 - previous: [[Ch 5 - The Einstein Equation]]
 - next: [[Ch 7 - Cosmology]]
 
+
+
 ## Linked References
 
 - [[Birkhoff theorem]]
@@ -277,4 +279,5 @@ if i had to compress chapter 6 into a paragraph for the oral:
 - [[Schwarzschild horizon]]
 - [[Schwarzschild metric]]
 - [[General_Relativity_MOC]]
+
 

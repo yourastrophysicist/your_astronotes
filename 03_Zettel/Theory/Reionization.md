@@ -16,10 +16,10 @@ a photon emitted blueward of rest-frame Ly$\alpha$ ($\lambda_\alpha = 1215.67\,\
 $$\tau_{\rm GP}(z) = \frac{\pi e^2 f_{12}\lambda_\alpha}{m_e c}\,\frac{n_{\rm HI}(z)}{H(z)} \approx 4.9\times 10^5\,x_{\rm HI}\left(\frac{\Omega_b h^2}{0.022}\right)\left(\frac{\Omega_m h^2}{0.14}\right)^{-1/2}\left(\frac{1+z}{7}\right)^{3/2}$$
 because the prefactor is $\sim 5\times 10^5$, even a tiny neutral fraction $x_{\rm HI} \sim 10^{-4}$ yields $\tau_{\rm GP} \approx 50$ and complete flux blackout ($e^{-\tau} \approx 0$). Conversely, transmitted flux at $z < 5.5$ proves $x_{\rm HI} < 10^{-5}$.
 
-![becker_GP_trough.png](../../assets/images/becker_GP_trough.png)
+![becker GP trough](../../assets/images/becker_GP_trough.png)
 *Keck/ESI spectrum of the $z = 6.28$ quasar SDSS J1030+0524 showing complete absorption (the Gunn-Peterson trough) immediately blueward of Ly$\alpha$ emission (Becker et al. 2001, arXiv:astro-ph/0108097).*
 
-![fan_optical_depth.png](../../assets/images/fan_optical_depth.png)
+![fan optical depth](../../assets/images/fan_optical_depth.png)
 *Effective Ly$\alpha$ optical depth $\tau_{\rm eff}$ vs redshift from 19 SDSS quasars (course notes Fig. 9.4, p. 9.10), rising sharply above $z \approx 5.7$ as reionisation finishes (Fan et al. 2006, arXiv:astro-ph/0512082).*
 
 ## CMB optical depth $\tau$ and 21 cm cosmology
@@ -30,7 +30,7 @@ because the prefactor is $\sim 5\times 10^5$, even a tiny neutral fraction $x_{\
   where spin temperature $T_S$ is coupled to gas kinetic temperature $T_K$ via collisions ($x_c$, Dark Ages $z \sim 30-200$) and resonant Ly$\alpha$ scattering ($x_\alpha$, Wouthuysen-Field effect at Cosmic Dawn $z \sim 15-25$), before X-ray heating drives $\delta T_b > 0$ (emission) and UV reionisation drives $x_{\rm HI} \to 0$.
 - **sources and He II reionisation:** faint, young star-forming galaxies at $z = 6-15$ provide the bulk of H I ionising photons (requiring escape fraction $f_{\rm esc} \sim 10\%-20\%$); harder quasar UV later drives He II reionisation ($\text{He}^+ \to \text{He}^{2+}$) around $z \sim 3$.
 
-![pritchard_loeb_21cm_fig1.png](../../assets/images/pritchard_loeb_21cm_fig1.png)
+![pritchard loeb 21cm fig1](../../assets/images/pritchard_loeb_21cm_fig1.png)
 *Global 21 cm differential brightness temperature $\delta T_b$ across the Dark Ages, Cosmic Dawn (Wouthuysen-Field trough), X-ray heating, and Reionisation (Pritchard & Loeb 2012, arXiv:1109.6012).*
 
 ## what the professor stresses
@@ -70,15 +70,6 @@ because the prefactor is $\sim 5\times 10^5$, even a tiny neutral fraction $x_{\
 - [[Cosmic dawn and high-redshift galaxies with JWST]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Reionization**. "In the fields of Big Bang theory and cosmology, reionization is the process that caused electrically neutral atoms in the primordial universe to reionize after the lapse of the "dark ages". Detecting and studying the reionization process is challenging but multiple avenues have been pursued. This reionization was driven by the formation of the first stars and galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Reionization))
-- **Observational constraints on Cosmic Reionization**. "Recent observations have set the first constraints on the epoch of reionization (EoR), corresponding to the formation epoch of the first luminous objects." ([arXiv:astro-ph/0602375](https://arxiv.org/abs/astro-ph/0602375))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Brief thermal history]]

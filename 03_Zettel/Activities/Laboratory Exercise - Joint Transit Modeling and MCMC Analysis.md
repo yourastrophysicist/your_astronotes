@@ -82,8 +82,12 @@ samples = sampler.get_chain(discard=burn, thin=int(np.max(tau)/2), flat=True)
 
 
 
+## Vault Connections
+
+- **Prof source**: Light curve modelling.pdf and Lesson 10 - MCMC.pdf
+
 ## Linked References
 
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

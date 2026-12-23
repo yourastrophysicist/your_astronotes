@@ -14,7 +14,8 @@ units: erg/s/cm$^2$/Å per ADU/s (or per electron/s).
 
 ## the standards
 
-![Flux_calibration.jpg](../../assets/images/Flux_calibration.jpg)
+![Flux calibration](../../assets/images/Flux_calibration.jpg)
+
 
 main libraries:
 - **CALSPEC** (HST): $\sim 100$ standards with $1\%$ absolute calibration. anchored to white dwarf models. covers $1000$ Å to $30\,\mu$m.
@@ -52,6 +53,10 @@ absolute calibration is essential for:
 - line fluxes (e.g. star formation rates from $H\alpha$ luminosity).
 - spectrophotometric typing (photo-$z$, classification).
 
+## oral exam notes (2026-12-17)
+
+in the 2026-12-17 - Astronomical Spectroscopy Oral Exam, Prof. Ciroi clarified a common confusion about ground-based vs space-based stellar spectra - Earth's atmosphere does **not** add random noise. instead, it systematically distorts the **spectral shape** via wavelength-dependent atmospheric extinction (suppressing blue flux more strongly as airmass increases toward the horizon, analogous in overall shape to interstellar dust reddening though driven by a different physical process) and imprints narrow **telluric absorption bands** (mostly $\mathrm{H_2O}$ and $\mathrm{O_2}$ in the optical/IR). space telescopes avoid both effects, leaving only interstellar dust along the line of sight.
+
 ## see also
 
 - [[Spectrograph design]]
@@ -61,3 +66,4 @@ absolute calibration is essential for:
 - [[Photometric standard stars]]
 - [[Magnitudes and photometric systems]]
 - [[Spectral Energy Distribution (SED)]]
+- 2026-12-17 - Astronomical Spectroscopy Oral Exam

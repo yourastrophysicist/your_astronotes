@@ -20,10 +20,10 @@ $$\frac{d^2\Delta}{dt^2} + 2\left(\frac{\dot a}{a}\right)\frac{d\Delta}{dt} = \f
 for a flat universe with matter and $\Lambda$, Heath's exact integral solution is
 $$D(a) \propto H(a)\int_0^a \frac{da'}{[a' H(a')]^3}$$
 
-![obscos_notes_s3_p154.png](../../assets/images/obscos_notes_s3_p154.png)
+![obscos notes s3 p154](../../assets/images/obscos_notes_s3_p154.png)
 *Linear perturbation growth $\log \Delta(a)$ against $\log a$ for flat models ($\Omega_0 + \Omega_\Lambda = 1$) with $\Omega_0 = 1, 0.3, 0.1$; flat $\Lambda$ universes grow substantially more than open universes of the same $\Omega_m$ (factor 575 vs 180 for $\Omega_m = 0.1$) because dark energy enters later than curvature (course notes, Section 3, Fig. 3.2, p. 3.21).*
 
-![linder_growth_history.png](../../assets/images/linder_growth_history.png)
+![linder growth history](../../assets/images/linder_growth_history.png)
 *Normalised linear growth $g(a) = D(a)/a$ for $\Lambda$CDM, a braneworld model, and a matched $(w_0, w_a)$ dark-energy model (Linder 2005, arXiv:astro-ph/0507263).*
 
 ## growth rate $f(z)$ and redshift-space distortions
@@ -47,6 +47,10 @@ with $\gamma \approx 0.55$ in general relativity ($\Lambda$CDM; Peebles 1980 use
 - confusing $D(z)$ and $f(z)$: RSD measures $f\sigma_8$, not $D\sigma_8$.
 - forgetting that $D(a) \propto a$ holds strictly only in Einstein-de Sitter ($\Omega_m = 1$).
 
+## the growth index as a model selection parameter (Astro-Statistics, 2026-12-09)
+
+Liguori used $\gamma$ as the extra parameter of a nested model comparison. $\gamma = 0.55$ collapses the modified gravity model into GR, and a forecast of $\ln B$ against $\Delta\gamma$ shows when a future survey could prefer modified gravity (his reading, $\Delta\gamma \approx 0.2$ with the best data combination, DGP as the example). See [[Forecasting the Bayes factor with the Fisher matrix and a shifted fiducial for the nested model]] and the 9 Dec note.
+
 ## sources
 
 - course notes, Section 3, Section 3.4, pp. 3.18-3.22, eq. (3.47), Figs. 3.1-3.2
@@ -68,15 +72,6 @@ with $\gamma \approx 0.55$ in general relativity ($\Lambda$CDM; Peebles 1980 use
 - [[Spherical collapse]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Structure formation**. "In physical cosmology, structure formation describes the creation of galaxies, galaxy clusters, and larger structures via gravitational and hydrodynamic processes operating on cosmological inhomogeneities. The universe, as is now known from observations of the cosmic microwave background radiation, began in a hot, dense, nearly uniform state approximately 13.8 billion years ago." ([Wikipedia](https://en.wikipedia.org/wiki/Structure_formation))
-- **Cosmological perturbations**. "We review the study of inhomogeneous perturbations about a homogeneous and isotropic background cosmology. We adopt a coordinate based approach, but give geometrical interpretations of metric perturbations in terms of the expansion, shear and curvature of constant-time hypersurfaces and the orthogonal timelike vector field." ([arXiv:0809.4944](https://arxiv.org/abs/0809.4944))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Baumann_reference]]

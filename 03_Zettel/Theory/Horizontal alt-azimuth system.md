@@ -16,7 +16,7 @@ the most natural coordinate system for someone standing on the Earth: take the l
 
 reference plane: the plane tangent to the Earth that passes through the observer (the local horizontal plane).
 
-![sphereastro-19.png](../../assets/images/sphereastro-19.png)
+![sphereastro-19](../../assets/images/sphereastro-19.png)
 
 ---
 
@@ -47,7 +47,7 @@ so I cannot tabulate stars in alt-azimuth coordinates. it is only useful for *im
 
 three stars A, B, C rising in the east, culminating in the meridian, and setting in the west have completely different $(A, a)$ values depending on the observer's latitude:
 
-![sphereastro-20.png](../../assets/images/sphereastro-20.png)
+![sphereastro-20](../../assets/images/sphereastro-20.png)
 
 at $\phi = 45°$ N (Padova) the picture is one thing. at $\phi = 10°$ N it's another. and within a single night, the same star moves continuously through different $(A, a)$ values.
 
@@ -90,29 +90,20 @@ from Padova, $\phi = 45.4^\circ$:
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph1-29.png](../../assets/images/obs_sph1-29.png)
+![obs sph1-29](../../assets/images/obs_sph1-29.png)
 *Horizontal coordinate system: zenith, nadir, horizon.*
 
-![obs_sph1-30.png](../../assets/images/obs_sph1-30.png)
+![obs sph1-30](../../assets/images/obs_sph1-30.png)
 *Altitude a and zenith distance z = 90 deg - a.*
 
-![obs_sph1-31.png](../../assets/images/obs_sph1-31.png)
+![obs sph1-31](../../assets/images/obs_sph1-31.png)
 *Azimuth A measurement conventions (North vs South origin).*
 
-![obs_sph1-32.png](../../assets/images/obs_sph1-32.png)
+![obs sph1-32](../../assets/images/obs_sph1-32.png)
 *Alt-azimuth telescope mounts and field rotation.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Horizontal coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Azimuth-Altitude_schematic.svg?width=600)
-*A schematic diagram of the terms "Azimuth" and "Altitude" as they relate to the viewing of celestial objects* ([Commons file page](https://commons.wikimedia.org/wiki/File:Azimuth-Altitude_schematic.svg), TWCarlson, CC BY-SA 3.0, as used on the Wikipedia article [Horizontal coordinate system](https://en.wikipedia.org/wiki/Horizontal_coordinate_system))
-
-- **Horizontal coordinate system**. "The horizontal coordinate system is a celestial coordinate system that uses the observer's local horizon as the fundamental plane to define two angles of a spherical coordinate system: altitude and azimuth. Therefore, the horizontal coordinate system is sometimes called the az/el system, the alt/az system, or the alt-azimuth system, among others." ([Wikipedia](https://en.wikipedia.org/wiki/Horizontal_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alt-azimuth equatorial transformations]]
@@ -121,4 +112,5 @@ from Padova, $\phi = 45.4^\circ$:
 - [[Spherical_astronomy_complete]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

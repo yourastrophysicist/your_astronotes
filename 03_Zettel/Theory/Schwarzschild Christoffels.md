@@ -40,7 +40,7 @@ $$\Gamma^\phi{}_{\theta\phi} = \Gamma^\phi{}_{\phi\theta} = \cot\theta$$
 - **symmetric in lower indices**: yes.
 - **all coordinate-dependent**: $\Gamma$ is not a tensor.
 - **sphere components** ($\Gamma^\theta{}_{\phi\phi}, \Gamma^\phi{}_{\theta\phi}$) are exactly the 2-sphere Christoffels: the $\theta\phi$ subspace is a 2-sphere of radius $r$.
-- $\Gamma^t{}_{tr}$ encodes time dilation. $\Gamma^r{}_{tt}$ encodes the gravitational acceleration.
+- $\Gamma^t{}_{tr}$ encodes time dilation; $\Gamma^r{}_{tt}$ encodes the gravitational acceleration.
 
 ## the practical use
 
@@ -51,15 +51,6 @@ with these, you can:
 - compute Christoffel-related observables (e.g. surface gravity, redshift factors).
 
 see Q11 - selected Schwarzschild Christoffels for the standard exam-style computation.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Schwarzschild metric**. "In Einstein's theory of general relativity, the Schwarzschild metric (also known as the Schwarzschild solution) is an exact solution to the Einstein field equations that describes the gravitational field outside a spherical mass, on the assumption that the electric charge of the mass, angular momentum of the mass, and universal cosmological constant are all zero." ([Wikipedia](https://en.wikipedia.org/wiki/Schwarzschild_metric))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

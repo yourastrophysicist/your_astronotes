@@ -128,68 +128,58 @@ For a de Vaucouleurs profile ($n=4$) - $\langle I \rangle_e \approx 3.607 I_e$, 
 
 ## astrophysics of galaxies figures and slides (Prof. Alessandro Pizzella)
 
-![gal_ell-01.png](../../assets/images/gal_ell-01.png)
+![gal ell-01](../../assets/images/gal_ell-01.png)
 *Lecture 2 - Ellipticals and Bulges (Prof. Alessandro Pizzella).*
 
-![gal_ell-02.png](../../assets/images/gal_ell-02.png)
+![gal ell-02](../../assets/images/gal_ell-02.png)
 *Jose Luis Sersic (1963, 1968) generalized radial surface brightness profile.*
 
-![gal_ell-03.png](../../assets/images/gal_ell-03.png)
+![gal ell-03](../../assets/images/gal_ell-03.png)
 *Formula - I(R) = I_e * exp[ -b_n * ( (R / R_e)^(1/n) - 1 ) ].*
 
-![gal_ell-04.png](../../assets/images/gal_ell-04.png)
+![gal ell-04](../../assets/images/gal_ell-04.png)
 *Effective radius R_e (half-light radius) and effective intensity I_e.*
 
-![gal_ell-05.png](../../assets/images/gal_ell-05.png)
+![gal ell-05](../../assets/images/gal_ell-05.png)
 *The b_n constant - approximation b_n ~ 2n - 1/3 + 0.0079/n for 0.5 < n < 10.*
 
-![gal_ell-06.png](../../assets/images/gal_ell-06.png)
+![gal ell-06](../../assets/images/gal_ell-06.png)
 *Sersic index n as structural parameter - n = 1 (exponential disk), n = 4 (de Vaucouleurs elliptical).*
 
 ---
 
 ## lecture slides and reference figures (Prof. Alessandro Pizzella)
 
-![gal_ell-07.png](../../assets/images/gal_ell-07.png)
+![gal ell-07](../../assets/images/gal_ell-07.png)
 
-![gal_ell-08.png](../../assets/images/gal_ell-08.png)
+![gal ell-08](../../assets/images/gal_ell-08.png)
 
-![gal_ell-09.png](../../assets/images/gal_ell-09.png)
+![gal ell-09](../../assets/images/gal_ell-09.png)
 
-![gal_ell-10.png](../../assets/images/gal_ell-10.png)
+![gal ell-10](../../assets/images/gal_ell-10.png)
 
-![gal_ell-11.png](../../assets/images/gal_ell-11.png)
+![gal ell-11](../../assets/images/gal_ell-11.png)
 
-![gal_ell-12.png](../../assets/images/gal_ell-12.png)
+![gal ell-12](../../assets/images/gal_ell-12.png)
 
-![gal_ell-13.png](../../assets/images/gal_ell-13.png)
+![gal ell-13](../../assets/images/gal_ell-13.png)
 
-![gal_ell-14.png](../../assets/images/gal_ell-14.png)
+![gal ell-14](../../assets/images/gal_ell-14.png)
 
-![gal_ell-15.png](../../assets/images/gal_ell-15.png)
+![gal ell-15](../../assets/images/gal_ell-15.png)
 
-![gal_ell-16.png](../../assets/images/gal_ell-16.png)
+![gal ell-16](../../assets/images/gal_ell-16.png)
 
-![gal_ell-17.png](../../assets/images/gal_ell-17.png)
+![gal ell-17](../../assets/images/gal_ell-17.png)
 
-![gal_ell-18.png](../../assets/images/gal_ell-18.png)
+![gal ell-18](../../assets/images/gal_ell-18.png)
 
-![gal_ell-19.png](../../assets/images/gal_ell-19.png)
+![gal ell-19](../../assets/images/gal_ell-19.png)
 
-![gal_ell-20.png](../../assets/images/gal_ell-20.png)
+![gal ell-20](../../assets/images/gal_ell-20.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Sérsic profile|500](https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%A9rsic_models_with_different_%28n%29_indices.jpg?width=600)
-*Lead figure of the Wikipedia article Sérsic profile* ([Commons file page](https://commons.wikimedia.org/wiki/File:S%C3%A9rsic_models_with_different_%28n%29_indices.jpg), User:Fbot, Public domain, as used on the Wikipedia article [Sérsic profile](https://en.wikipedia.org/wiki/S%C3%A9rsic_profile))
-
-- **Sérsic profile**. "The Sérsic profile (or Sérsic model or Sérsic's law) is a mathematical function that describes how the intensity I $I$ of a galaxy varies with distance R $R$ from its center. It is a generalization of de Vaucouleurs' law. José Luis Sérsic first published his law in 1963." ([Wikipedia](https://en.wikipedia.org/wiki/S%C3%A9rsic_profile))
-- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CAS galaxy classification]]
@@ -199,4 +189,5 @@ For a de Vaucouleurs profile ($n=4$) - $\langle I \rangle_e \approx 3.607 I_e$, 
 - [[Kormendy relation]]
 - [[Petrosian radius]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

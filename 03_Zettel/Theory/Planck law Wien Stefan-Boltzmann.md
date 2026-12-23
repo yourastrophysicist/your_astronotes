@@ -83,39 +83,31 @@ this is the answer to obs3.pdf and the foundation of UV-based SFR tracers (see [
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-027.png](../../assets/images/obs_rad-027.png)
+![obs rad-027](../../assets/images/obs_rad-027.png)
 *Wien displacement law: lambda_max * T = 2.8978 x 10^(-3) m K.*
 
-![obs_rad-028.png](../../assets/images/obs_rad-028.png)
+![obs rad-028](../../assets/images/obs_rad-028.png)
 *Peak frequency nu_max = 2.821 * k_B T / h (note difference between lambda and nu peaks).*
 
-![obs_rad-029.png](../../assets/images/obs_rad-029.png)
+![obs rad-029](../../assets/images/obs_rad-029.png)
 *Mathematical derivation of Wien displacement law by setting d B_lambda / d lambda = 0.*
 
-![obs_rad-030.png](../../assets/images/obs_rad-030.png)
+![obs rad-030](../../assets/images/obs_rad-030.png)
 *Transcendental equation x e^x / (e^x - 1) = 5 and solution x = 4.965.*
 
-![obs_rad-031.png](../../assets/images/obs_rad-031.png)
+![obs rad-031](../../assets/images/obs_rad-031.png)
 *Full derivation of Stefan-Boltzmann integral using Riemann zeta function.*
 
-![obs_rad-032.png](../../assets/images/obs_rad-032.png)
+![obs rad-032](../../assets/images/obs_rad-032.png)
 *Summary of thermal radiation laws.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Planck's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Black_body.svg?width=600)
-*Black body spectral radiance curves for various temperatures after Planck, and comparison with the classical theory of Rayleigh-Jeans (in cgs units)* ([Commons file page](https://commons.wikimedia.org/wiki/File:Black_body.svg), Darth Kule, Public domain, as used on the Wikipedia article [Planck's law](https://en.wikipedia.org/wiki/Planck%27s_law))
-
-- **Planck's law**. "In physics, Planck's law (also Planck radiation law) describes the spectral density of electromagnetic radiation emitted by a black body in thermal equilibrium at a given temperature T, when there is no net flow of matter or energy between the body and its environment." ([Wikipedia](https://en.wikipedia.org/wiki/Planck%27s_law))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bolometric correction and effective temperature]]
 - [[Thermal continuum from stellar photosphere]]
 - [[Why hot massive stars dominate luminosity]]
 - [[Observational_Astrophysics_MOC]]
+
 

@@ -12,12 +12,12 @@ In particular, when $n_1< n_2$ we have $a_r< a_i$, if we invert this this should
 What happens when $a_r=90°$ ? we can define the **critical angle**:
 $$\alpha_c=\text{arcsin}\frac{n_2}{n_1}$$
 
-![Screenshot 2026-04-06 at 17.43.21.png](../../assets/images/Screenshot%202026-04-06%20at%2017.43.21.png)
+![Screenshot 2026-04-06 at 17.43.21](../../assets/images/Screenshot%202026-04-06%20at%2017.43.21.png)
 <font color="#bfbfbf">(left) The effect of refraction: i and r indicate incidence and refraction, respectively. (center) The case of glass to water. (right) The case of the critical angle.</font> 
 
 Beyond the critical angle, the light ray is **reflected**.
 
-Therefore, taking into account that X-ray Telescopes are in space and that vacuum has refractive index $n_1=1$, it means that mirrors for X-rays must be coated with materials having $n_2<1$.
+Therefore, taking into account that X-ray Telescopes are in space and that vacuum has refractive index $n_1=1$, it means that mirrors for X-rays must be coated with materials having $n_2< 1$.
 
 The X-ray refractive index may be written in the form:
 $$n=1-\delta+i\beta$$ 
@@ -81,16 +81,7 @@ $$\theta_c \propto \frac{\sqrt{\rho}}{E}$$
   **Only a near-total reflection is really possible**
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Wolter telescope|500](https://commons.wikimedia.org/wiki/Special:FilePath/Wolter-I.svg?width=600)
-*Mirror arrangement of a Wolter telescope, type I* ([Commons file page](https://commons.wikimedia.org/wiki/File:Wolter-I.svg), Andreas 9384, CC BY-SA 4.0, as used on the Wikipedia article [Wolter telescope](https://en.wikipedia.org/wiki/Wolter_telescope))
-
-- **Wolter telescope**. "A Wolter telescope is a telescope for X-rays that only uses grazing incidence optics – mirrors that reflect X-rays at very shallow angles in the regime of total external reflection." ([Wikipedia](https://en.wikipedia.org/wiki/Wolter_telescope))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Effective Area]]
@@ -98,4 +89,5 @@ $$\theta_c \propto \frac{\sqrt{\rho}}{E}$$
 - [[Photoelectric absorption]]
 - [[Wolter Telescope]]
 - [[Lab_High-Energy_MOC]]
+
 

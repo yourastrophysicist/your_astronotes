@@ -56,7 +56,7 @@ key arguments:
 
 ## scipy.optimize.least_squares
 
-a more flexible alternative. takes a *residual function* $\mathbf{r}(\boldsymbol\theta) = \mathbf{y} - \mathbf{f}(\boldsymbol\theta)$ and minimizes $\lvert \mathbf{r}\rvert^2$:
+a more flexible alternative. takes a *residual function* $\mathbf{r}(\boldsymbol\theta) = \mathbf{y} - \mathbf{f}(\boldsymbol\theta)$ and minimizes $\\lvert \mathbf{r}\\rvert^2$:
 
 ```python
 from scipy.optimize import least_squares
@@ -133,17 +133,12 @@ popt, pcov = curve_fit(model, x, y, p0=p0, jac=jacobian)
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Non-linear least squares**. "Non-linear least squares is the form of least squares analysis used to fit a set of m observations with a model that is non-linear in n unknown parameters (m ≥ n). It is used in some forms of nonlinear regression. The basis of the method is to approximate the model by a linear one and to refine the parameters by successive iterations." ([Wikipedia](https://en.wikipedia.org/wiki/Non-linear_least_squares))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Fitting practical recipe]]
 - [[General linear least squares]]
 - [[What is machine learning]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

@@ -39,7 +39,7 @@ now look at the CMB. it is uniform to $\Delta T/T \sim 10^{-5}$ over the entire 
 
 → how did they thermalize to the same temperature?
 
-![intro-12.png](../../assets/images/intro-12.png)
+![intro-12](../../assets/images/intro-12.png)
 
 the **horizon problem**: the universe is much more uniform than causality allows. at face value this is impossible.
 
@@ -93,16 +93,7 @@ the price: a hypothetical scalar field (the **inflaton**) with a specific potent
 - [[Baumann_reference]] — chapter 2 has the full story
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Physics beyond the Standard Model|500](https://commons.wikimedia.org/wiki/Special:FilePath/CMS_Higgs-event.jpg?width=600)
-*Lead figure of the Wikipedia article Physics beyond the Standard Model* ([Commons file page](https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg), Lucas Taylor / CERN, CC BY-SA 3.0, as used on the Wikipedia article [Physics beyond the Standard Model](https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model))
-
-- **Physics beyond the Standard Model**. "Physics beyond the Standard Model (BSM) is the theoretical developments needed to explain the deficiencies of the Standard Model, such as the inability to explain the fundamental parameters of the Standard Model, the strong CP problem, neutrino oscillations, matter–antimatter asymmetry, and the nature of dark matter and dark energy." ([Wikipedia](https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmological inflation]]
@@ -114,4 +105,5 @@ the price: a hypothetical scalar field (the **inflaton**) with a specific potent
 - [[Photon decoupling and CMB]]
 - [[Robertson-Walker metric]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

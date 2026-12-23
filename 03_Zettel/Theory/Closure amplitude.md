@@ -26,7 +26,8 @@ $$A_{ijkl,\rm meas} = \frac{g_i g_j \lvert V_{ij,\rm true}\rvert \cdot g_k g_l \
 
 ## why four stations?
 
-![Closure_amplitude.jpg](../../assets/images/Closure_amplitude.jpg)
+![Closure amplitude](../../assets/images/Closure_amplitude.jpg)
+
 
 with three stations there are 3 baselines and 3 amplitudes. their product (or any ratio thereof) involves powers of every gain. closure happens only if I can construct a *ratio* whose gain dependence vanishes, and that requires 4 distinct stations.
 

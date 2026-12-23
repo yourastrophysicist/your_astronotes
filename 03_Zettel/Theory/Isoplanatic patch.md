@@ -16,7 +16,8 @@ note the extra factor of $z^{5/3}$ in the integrand compared to the $r_0$ formul
 
 ## typical values
 
-![Isoplanatic_patch.svg](../../assets/images/Isoplanatic_patch.svg)
+![Isoplanatic patch](../../assets/images/Isoplanatic_patch.svg)
+
 
 | wavelength | $\theta_0$ (good site) |
 |---|---|

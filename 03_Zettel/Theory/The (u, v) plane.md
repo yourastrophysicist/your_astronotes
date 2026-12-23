@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![The__u__v__plane.png](../../assets/images/The__u__v__plane.png)
+![The  u  v  plane](../../assets/images/The__u__v__plane.png)
+
 
 To build a high-resolution image of a source without a giant mirror, we construct the image by adding together its spatial Fourier components (like drawing a complex shape by adding different sine waves). The (u,v) plane is simply the 2D coordinate system for these spatial frequencies.
 

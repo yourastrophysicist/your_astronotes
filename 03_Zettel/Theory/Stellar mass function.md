@@ -8,14 +8,14 @@ up: [[Pablo_02_Statistical_properties_of_galaxies]]
 
 ## from luminosity to mass
 
-the LF $\phi(L)$ depends on the band. the **stellar mass function (SMF)** $\phi(M_\ast)$ does not. it is the more physical statistic. to convert, you need the mass-to-light ratio $\Upsilon = M_\ast/L$, which depends on:
+the LF $\phi(L)$ depends on the band; the **stellar mass function (SMF)** $\phi(M_\ast)$ does not. it is the more physical statistic. to convert, you need the mass-to-light ratio $\Upsilon = M_\ast/L$, which depends on:
 
 - stellar population age (older → larger $\Upsilon$)
 - metallicity (higher → larger $\Upsilon$)
 - IMF (Kroupa vs Salpeter vs top-heavy gives factor $\sim 2$ shifts)
-- dust attenuation (in optical bands, not in K)
+- dust attenuation (in optical bands; not in K)
 
-so SMFs are derived from SED fitting, and they carry a $\sim 0.2$ to $0.3$ dex systematic from those choices.
+so SMFs are derived from SED fitting, and they carry a $\sim 0.2$–$0.3$ dex systematic from those choices.
 
 ## the schechter parametrization
 
@@ -31,7 +31,7 @@ local SMF parameters (Cole et al. 2001 from 2MASS, Bell et al. 2003 from SDSS+2M
 - $\alpha \approx -1.2$
 - $\phi^\ast \approx 5 \times 10^{-3}\, h^3\, \text{Mpc}^{-3}$
 
-## bimodal SMF - passive vs star-forming
+## bimodal SMF: passive vs star-forming
 
 just like the [[Color bimodality of galaxies]], the SMF splits cleanly into two components:
 
@@ -50,13 +50,9 @@ the total SMF evolves modestly:
 
 the integrated stellar mass density $\rho_\ast(z)$ rises by a factor $\sim 5$ from $z \sim 3$ to today (see [[Cosmic stellar mass density growth]]).
 
-## SMF vs HMF - the mismatch
+## SMF vs HMF: the mismatch
 
 the predicted halo mass function (HMF) from $\Lambda$CDM is also Schechter-like (Press-Schechter), but with a *much* shallower exponential cutoff ($M^\ast_h \sim 10^{14}\,M_\odot$) and a *much* steeper faint-end slope ($\alpha_{\text{HMF}} \approx -1.9$). the two functions do not match in either parameter. the gap is the central puzzle of galaxy formation, see [[Halo mass function vs galaxy mass function]] and [[Stellar-to-halo mass ratio]].
-
-## where it goes wrong
-
-- mass functions inherit the IMF and SPS assumptions. a change of IMF shifts the whole function sideways.
 
 ## connections
 
@@ -73,15 +69,6 @@ the predicted halo mass function (HMF) from $\Lambda$CDM is also Schechter-like 
 - Ilbert et al. 2013 (COSMOS SMF evolution)
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Galaxy formation and evolution**. "In cosmology, the study of galaxy formation and evolution is concerned with the processes that formed a heterogeneous universe from a homogeneous beginning, the formation of the first galaxies, the way galaxies change over time, and the processes that have generated the variety of structures observed in nearby galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution))
-- **The Connection between Galaxies and their Dark Matter Halos**. "In our modern understanding of galaxy formation, every galaxy forms within a dark matter halo. The formation and growth of galaxies over time is connected to the growth of the halos in which they form." ([arXiv:1804.03097](https://arxiv.org/abs/1804.03097))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

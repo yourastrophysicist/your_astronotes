@@ -17,7 +17,7 @@ a scale $\lambda$ corresponds to a wavenumber $k \sim 1/\lambda$. small $k$ = la
 
 a single curve, stitched together from many surveys, covering five orders of magnitude in $k$:
 
-![intro-27.png](../../assets/images/intro-27.png)
+![intro-27](../../assets/images/intro-27.png)
 
 | dataset | $k$ range probed |
 |---|---|
@@ -47,7 +47,7 @@ so the position of the turnover is one of our handles on $\Omega_m h^2$.
 
 zoom in on the scale $k \sim 0.05\text{–}0.2\,h\,\text{Mpc}^{-1}$ and the smooth power-law has small wiggles superimposed on it: the **baryon acoustic oscillations** (BAO).
 
-![intro-28.png](../../assets/images/intro-28.png)
+![intro-28](../../assets/images/intro-28.png)
 
 physical origin: before recombination, baryons and photons were tightly coupled in a single relativistic plasma. small perturbations propagated as **acoustic waves** with sound speed $c_s \sim c/\sqrt 3$. at recombination, the photons free-stream away and the baryons are left at the radius reached by the sound wave at that moment, the **sound horizon** $r_s \sim 150$ Mpc comoving. this leaves a characteristic wiggle pattern in the baryon distribution, which gravitationally couples to dark matter and thus shows up in the matter (galaxy) distribution today.
 
@@ -88,7 +88,7 @@ all three pin down the same $r_s \approx 150$ Mpc, but at different epochs, so t
 
 once you allow these perturbations to grow gravitationally over 13.8 Gyr, the universe goes from $\Delta T/T \sim 10^{-5}$ at recombination to the cosmic web today. the Springel / Max Planck IllustrisTNG simulations show this beautifully:
 
-![intro-26.png](../../assets/images/intro-26.png)
+![intro-26](../../assets/images/intro-26.png)
 
 → video: [Volker Springel cosmological simulation](https://www.youtube.com/watch?v=FBkYIqtYb0I)
 
@@ -129,7 +129,7 @@ with a change of slope at $k \simeq 0.07\,h$ Mpc$^{-1}$ (about 20 Mpc): $P \prop
 
 CDM fits to the large-scale shape give $\Omega_m \simeq 0.25$ to $0.30$ with $H_0 = 70$ km s$^{-1}$ Mpc$^{-1}$, "a first indication in favour of a universal matter density definitely lower than the critical density" (notes p. 1.31). the normalisation in the same figure is $\sigma_8 \sim 1$, refined to $\sigma_8 \simeq 0.78$ [1.45b].
 
-![obscos_deck_ch1_s55.png](../../assets/images/obscos_deck_ch1_s55.png)
+![obscos deck ch1 s55](../../assets/images/obscos_deck_ch1_s55.png)
 *Left (notes Fig. 17): averaged local $\Delta^2(k)$ against CDM models with $\Gamma = 0.25$ for $\Omega = 0.3$, $\sigma_8 = 1$ and $\Omega = 1$, $\sigma_8 = 0.6$; arrows mark $k_1$ and $k_2$. Right (notes Fig. 18): 2dFGRS power spectrum (black points) against CDM models with and without baryons for $\Omega_m h$ from 0.1 to 0.3. Bottom: the two-power-law fitting form [1.40] (Rodighiero slides, Chapter 1, slide 55).*
 
 ### what the professor stresses
@@ -157,14 +157,6 @@ likely oral questions:
 - removed the section "Observational Cosmology Data Panels & Visual Evidence": its six images did not match their captions. `obscos_lec1a_p02/p10/p20/p30/p40.png` are slides of `lecture1A_statprop.pdf` showing the lecture goals, galaxy number counts, redshift-survey selection biases, luminosity-function integrals and the stellar-to-halo mass ratio (not $\xi$/$P(k)$, BAO, RSD, bias or cosmic shear), and `tegmark_power_spectrum.png` is not the Tegmark et al. 2004 SDSS $P(k)$. the BAO peak value "$105\,h^{-1}$ Mpc" in one caption had no source. replaced with the professor's material above.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Baryon acoustic oscillations**. "In cosmology, baryon acoustic oscillations (BAO) are fluctuations in the density of the visible baryonic matter (normal matter) of the universe, caused by acoustic density waves in the primordial plasma of the early universe. In the same way that supernovae provide a "standard candle" for astronomical observations, BAO matter clustering provides a "standard ruler" for length scale in cosmology." ([Wikipedia](https://en.wikipedia.org/wiki/Baryon_acoustic_oscillations))
-- **Observational Probes of Cosmic Acceleration**. "The accelerating expansion of the universe is the most surprising cosmological discovery in many decades, implying that the universe is dominated by some form of "dark energy" with exotic physical properties, or that Einstein's theory of gravity breaks down on cosmological scales." ([arXiv:1201.2434](https://arxiv.org/abs/1201.2434))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Angular diameter distance]]
@@ -189,4 +181,5 @@ likely oral questions:
 - [[Spherical collapse]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

@@ -14,7 +14,8 @@ solution: cover the source with multiple pointings, then *combine* them into a s
 
 ## the procedure
 
-![Mosaicking.jpg](../../assets/images/Mosaicking.jpg)
+![Mosaicking](../../assets/images/Mosaicking.jpg)
+
 
 1. **plan**: divide the target into a grid of pointings, with overlap (typically half a primary beam between centers)
 2. **observe**: cycle through the pointings, integrating each for an appropriate time

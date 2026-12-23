@@ -112,7 +112,7 @@ Because a log-normal function decays far more gradually than an exponential ($\e
 ## 6. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - Comparison of Schechter, Double Power-Law, and Saunders LFs
-![schechter_dpl_saunders.png](../../assets/images/schechter_dpl_saunders.png)
+![schechter dpl saunders](../../assets/images/schechter_dpl_saunders.png)
 
 *Three luminosity-function forms with the same faint end (M* = −21, α = −1.2), computed here. Schechter falls exponentially beyond M*. The double power law (bright slope β = −3.5) stays straight in log space with slope −0.4(β + 1). The Saunders et al. (1990) log-normal form (σ = 0.6) has an intermediate curved bright tail.*
 
@@ -167,22 +167,16 @@ When asked by Prof. Pizzella - *"Why does the Schechter function fail at the bri
 - [[UV luminosity function]] - Evolution of high-redshift star-forming galaxy populations across cosmic lookback time.
 - [[Luminosity function definition]] - Theoretical definitions, selection effects, and the $V_{\mathrm{max}}$ estimator.
 
+
+
 ## worked example
 
 a double power law $\phi(L) = \phi^\ast/[(L/L^\ast)^{-\alpha} + (L/L^\ast)^{-\beta}]$ falls more slowly than a Schechter function at the bright end. it fits quasars and the infrared luminosity function better.
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Luminosity function (astronomy)**. "In astronomy, a luminosity function gives the number of stars or galaxies per luminosity interval. Luminosity functions are used to study the properties of large groups or classes of objects, such as the stars in clusters or the galaxies in the Local Group. Note that the term "function" is slightly misleading, and the luminosity function might better be described as a luminosity distribution." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29))
-- **Shedding Light on the Galaxy Luminosity Function**. "From as early as the 1930s, astronomers have tried to quantify the statistical nature of the evolution and large-scale structure of galaxies by studying their luminosity distribution as a function of redshift - known as the galaxy luminosity function (LF)." ([arXiv:1106.2039](https://arxiv.org/abs/1106.2039))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[LF by morphology and SED]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

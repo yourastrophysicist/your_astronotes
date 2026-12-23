@@ -35,6 +35,8 @@ the LACHESIS numbers sit below the literature floors, and that is expected: swap
 
 the scatter is a property of the ensemble, not of one bad grid: dropping any one grid leaves it essentially unchanged.
 
+![2610.01931 fig4 intergrid scatter violin](../../assets/images/2610.01931_fig4_intergrid_scatter_violin.png)
+*vines & ware (2026), fig. 4. solid lines: median inter-grid scatter; dashed: the literature floors above.*
 
 ## no single grid is "the accurate one"
 
@@ -49,13 +51,15 @@ per-grid median age bias against the asteroseismic reference:
 | BaSTI | +6.3% | +6.8% |
 
 
+![2610.01931 fig5 pergrid age bias](../../assets/images/2610.01931_fig5_pergrid_age_bias.png)
+*vines & ware (2026), fig. 5. pink: with [Fe/H] prior, cyan: without.*
 
 MIST looks perfect with the metallicity prior and is the worst without it, so its near-zero bias is a coincidence. also the asteroseismic reference is itself model-derived, so the zero-point of the bias is not an absolute statement about isochrone ages. the trustworthy quantity is the inter-grid *scatter*.
 
 ## what to do about it
 
 * traditional: run several grids, quote the spread as a separate systematic
-* Bayesian model averaging: weight each grid by its evidence and marginalise, so the systematic lands inside one posterior. the split between data and model terms is given by the Law of total variance for mixture posteriors
+* [[Bayesian model averaging]]: weight each grid by its evidence and marginalise, so the systematic lands inside one posterior. the split between data and model terms is given by the [[Law of total variance for mixture posteriors]]
 
 for age the model term is about 11% of the total variance: real, but subdominant to the [[Photometric age degeneracy on the main sequence]].
 
@@ -68,6 +72,7 @@ for age the model term is about 11% of the total variance: real, but subdominant
 ## see also
 
 - [[Stellar_Astrophysics_MOC]]
+- [[Exoplanetary_Astrophysics_MOC]]
 - [[Isochrones and isochrone fitting]]
 - [[Equivalent evolutionary phase EEP]]
 - [[Age-metallicity degeneracy]]

@@ -92,17 +92,11 @@ prefer not-a-knot unless I have a physical reason for natural (e.g. genuinely fl
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mapelli_fig13_p57.png](../../assets/images/mapelli_fig13_p57.png)
+![mapelli fig13 p57](../../assets/images/mapelli_fig13_p57.png)
 *Cubic spline interpolation smoothing and continuity of second derivatives $S''(x)$.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Spline interpolation**. "In the mathematical field of numerical analysis, spline interpolation is a form of interpolation where the interpolant is a special type of piecewise polynomial called a spline." ([Wikipedia](https://en.wikipedia.org/wiki/Spline_interpolation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Derivatives of noisy data]]
@@ -113,4 +107,5 @@ prefer not-a-knot unless I have a physical reason for natural (e.g. genuinely fl
 - [[Scipy interpolation tools]]
 - [[Two-dimensional interpolation]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

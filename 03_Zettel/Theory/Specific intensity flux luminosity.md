@@ -82,62 +82,56 @@ $$F = \frac{L}{4\pi d^2} = \left(\frac{R}{d}\right)^2 \sigma_{SB} T^4$$
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-001.png](../../assets/images/obs_rad-001.png)
+![obs rad-001](../../assets/images/obs_rad-001.png)
 *Lecture 3: Photometric concepts and radiative mechanisms.*
 
-![obs_rad-002.png](../../assets/images/obs_rad-002.png)
+![obs rad-002](../../assets/images/obs_rad-002.png)
 *Specific intensity I_nu: definition per unit area, time, frequency, solid angle.*
 
-![obs_rad-003.png](../../assets/images/obs_rad-003.png)
+![obs rad-003](../../assets/images/obs_rad-003.png)
 *Conservation of specific intensity along rays in vacuum: d I_nu / d s = 0.*
 
-![obs_rad-004.png](../../assets/images/obs_rad-004.png)
+![obs rad-004](../../assets/images/obs_rad-004.png)
 *Flux F_nu: integral of specific intensity over hemisphere, F_nu = int I_nu cos theta d Omega.*
 
-![obs_rad-005.png](../../assets/images/obs_rad-005.png)
+![obs rad-005](../../assets/images/obs_rad-005.png)
 *Luminosity L: total radiated power across closed bounding surface.*
 
-![obs_rad-006.png](../../assets/images/obs_rad-006.png)
+![obs rad-006](../../assets/images/obs_rad-006.png)
 *Inverse square law: F = L / (4 pi d^2) for isotropic sources.*
 
-![obs_rad-007.png](../../assets/images/obs_rad-007.png)
+![obs rad-007](../../assets/images/obs_rad-007.png)
 *Surface brightness and independence of distance for resolved sources.*
 
-![obs_rad-008.png](../../assets/images/obs_rad-008.png)
+![obs rad-008](../../assets/images/obs_rad-008.png)
 *Mean intensity J_nu: angle-averaged intensity.*
 
-![obs_rad-009.png](../../assets/images/obs_rad-009.png)
+![obs rad-009](../../assets/images/obs_rad-009.png)
 *Radiation pressure P_rad = (1/c) int I_nu cos^2 theta d Omega.*
 
-![obs_rad-010.png](../../assets/images/obs_rad-010.png)
+![obs rad-010](../../assets/images/obs_rad-010.png)
 *Energy density u_nu = (1/c) int I_nu d Omega.*
 
-![obs_rad-011.png](../../assets/images/obs_rad-011.png)
+![obs rad-011](../../assets/images/obs_rad-011.png)
 *Radiation field tensors and moments.*
 
-![obs_rad-012.png](../../assets/images/obs_rad-012.png)
+![obs rad-012](../../assets/images/obs_rad-012.png)
 *Emission coefficient j_nu and absorption coefficient alpha_nu.*
 
-![obs_rad-013.png](../../assets/images/obs_rad-013.png)
+![obs rad-013](../../assets/images/obs_rad-013.png)
 *Source function S_nu = j_nu / alpha_nu.*
 
-![obs_rad-014.png](../../assets/images/obs_rad-014.png)
+![obs rad-014](../../assets/images/obs_rad-014.png)
 *Radiative transfer equation: d I_nu / d tau_nu = I_nu - S_nu.*
 
-![obs_rad-015.png](../../assets/images/obs_rad-015.png)
+![obs rad-015](../../assets/images/obs_rad-015.png)
 *Formal solution of radiative transfer equation.*
 
-![obs_rad-016.png](../../assets/images/obs_rad-016.png)
+![obs rad-016](../../assets/images/obs_rad-016.png)
 *Optically thin (tau << 1) vs optically thick (tau >> 1) limits.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Radiance**. "In radiometry, radiance is the radiant flux emitted, reflected, transmitted or received by a given surface, per unit solid angle per unit projected area. Radiance is used to characterize diffuse emission and reflection of electromagnetic radiation, and to quantify emission of neutrinos and other particles. The SI unit of radiance is the watt per steradian per square metre (W·sr−1·m−2)." ([Wikipedia](https://en.wikipedia.org/wiki/Radiance))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bolometric correction and effective temperature]]
@@ -146,4 +140,5 @@ $$F = \frac{L}{4\pi d^2} = \left(\frac{R}{d}\right)^2 \sigma_{SB} T^4$$
 - [[Planck law Wien Stefan-Boltzmann]]
 - [[Pogson magnitudes and flux relation]]
 - [[Observational_Astrophysics_MOC]]
+
 

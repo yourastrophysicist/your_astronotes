@@ -35,13 +35,17 @@ $$b = \frac{a}{R_\star} \cos i$$
 ## Related Notes
 - [[Transit Depth and Ingress-Egress Timescales]]
 - [[Stellar Limb Darkening Laws]]
-- Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling
+- [[Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling]]
 
 
+
+## Vault Connections
+
+- **Prof source**: Light curve modelling.pdf, p. 2
 
 ## Linked References
 
 - [[Transit Depth and Ingress-Egress Timescales]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

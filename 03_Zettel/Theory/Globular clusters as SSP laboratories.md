@@ -36,42 +36,32 @@ cite the paper: **Renzini & Buzzoni 1986**, "global properties of stellar popula
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p22_01.png](../../assets/images/LAntonino_p22_01.png)
+![LAntonino p22 01](../../assets/images/LAntonino_p22_01.png)
 *Figure P22-01: LAntonino_p22_01.png - Observational data, CMD morphology, and diagnostics from Lecture 22 - Course Synthesis & Observational Frontiers.*
 
-![LAntonino_p22_02.png](../../assets/images/LAntonino_p22_02.png)
+![LAntonino p22 02](../../assets/images/LAntonino_p22_02.png)
 *Figure P22-02: LAntonino_p22_02.png - Observational data, CMD morphology, and diagnostics from Lecture 22 - Course Synthesis & Observational Frontiers.*
 
-![LAntonino_p22_03.png](../../assets/images/LAntonino_p22_03.png)
+![LAntonino p22 03](../../assets/images/LAntonino_p22_03.png)
 *Figure P22-03: LAntonino_p22_03.png - Observational data, CMD morphology, and diagnostics from Lecture 22 - Course Synthesis & Observational Frontiers.*
 
-![LAntonino_p22_04.png](../../assets/images/LAntonino_p22_04.png)
+![LAntonino p22 04](../../assets/images/LAntonino_p22_04.png)
 *Figure P22-04: LAntonino_p22_04.png - Observational data, CMD morphology, and diagnostics from Lecture 22 - Course Synthesis & Observational Frontiers.*
 
-![LAntonino_p22_05.png](../../assets/images/LAntonino_p22_05.png)
+![LAntonino p22 05](../../assets/images/LAntonino_p22_05.png)
 *Figure P22-05: LAntonino_p22_05.png - Observational data, CMD morphology, and diagnostics from Lecture 22 - Course Synthesis & Observational Frontiers.*
 
-![LAntonino_p22_06.png](../../assets/images/LAntonino_p22_06.png)
+![LAntonino p22 06](../../assets/images/LAntonino_p22_06.png)
 *Figure P22-06: LAntonino_p22_06.png - Observational data, CMD morphology, and diagnostics from Lecture 22 - Course Synthesis & Observational Frontiers.*
 
-![LAntonino_p22_08.png](../../assets/images/LAntonino_p22_08.png)
+![LAntonino p22 08](../../assets/images/LAntonino_p22_08.png)
 *Figure P22-07: LAntonino_p22_08.png - Observational data, CMD morphology, and diagnostics from Lecture 22 - Course Synthesis & Observational Frontiers.*
 
-![LAntonino_p22_09.png](../../assets/images/LAntonino_p22_09.png)
+![LAntonino p22 09](../../assets/images/LAntonino_p22_09.png)
 *Figure P22-08: LAntonino_p22_09.png - Observational data, CMD morphology, and diagnostics from Lecture 22 - Course Synthesis & Observational Frontiers.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Globular cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Globular_Cluster_M2.jpg?width=600)
-*Lead figure of the Wikipedia article Globular cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Globular_Cluster_M2.jpg), NASA Hubble, CC BY 2.0, as used on the Wikipedia article [Globular cluster](https://en.wikipedia.org/wiki/Globular_cluster))
-
-- **Globular cluster**. "A globular cluster is a spheroidal conglomeration of stars that is bound together by gravity, with a higher concentration of stars towards its center. It can contain anywhere from tens of thousands to many millions of member stars, all orbiting in a stable, compact formation. This contrasts with open clusters, where the stars are only loosely bound and more easily disrupted." ([Wikipedia](https://en.wikipedia.org/wiki/Globular_cluster))
-- **Multiple Stellar Populations in Globular Clusters**. "Globular Clusters (GCs) exhibit star-to-star variations in specific elements (e.g., He, C, N, O, Na, Al) that bare the hallmark of high temperature H burning. These abundance variations can be observed spectroscopically and also photometrically, with the appropriate choice of filters, due to the changing of spectral features within the band pass." ([arXiv:1712.01286](https://arxiv.org/abs/1712.01286))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Extragalactic star clusters]]
@@ -79,4 +69,5 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Population I and II stars]]
 - [[Star cluster types]]
 - [[Stellar_Astrophysics_MOC]]
+
 

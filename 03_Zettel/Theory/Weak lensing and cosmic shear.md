@@ -47,13 +47,13 @@ checks:
 
 ## figures
 
-![obscos_notes_s2_p131.png](../../assets/images/obscos_notes_s2_p131.png)
+![obscos notes s2 p131](../../assets/images/obscos_notes_s2_p131.png)
 *Light rays from distant galaxies crossing a simulated cosmic web are deflected, so the shapes of neighbouring galaxies are distorted in a correlated way; right, the projected matter distribution (course notes, Section 2, Fig. 20, p. 2.46, from CFHT).*
 
-![obscos_notes_s2_p105.png](../../assets/images/obscos_notes_s2_p105.png)
+![obscos notes s2 p105](../../assets/images/obscos_notes_s2_p105.png)
 *Simulated weak lensing by a cluster: background galaxy ellipses align tangentially around the centre; local averages of ellipticity (sticks) trace the tidal field, from which the mass is reconstructed (course notes, Section 2, Fig. 10, p. 2.20, from C. Seitz and P. Schneider).*
 
-![obscos_enia_l2_s59.png](../../assets/images/obscos_enia_l2_s59.png)
+![obscos enia l2 s59](../../assets/images/obscos_enia_l2_s59.png)
 *Cosmological simulation: (A) effective convergence, (B) shear modulus $\gamma$, (C) and (D) shear components, next to the convergence power spectrum expression and the Euclid and Rubin missions (A. Enia, Lesson 2, slide 59).*
 
 ## what the professor stresses

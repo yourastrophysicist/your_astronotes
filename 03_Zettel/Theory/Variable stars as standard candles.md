@@ -25,7 +25,7 @@ with a metallicity dependence calibrated with Gaia DR2 (Muraveva et al. 2018, Ca
 $$M_V = (0.34 \pm 0.03)[\text{Fe/H}] + (1.17 \pm 0.04)$$
 (older globular cluster calibration cited on slide 21: $M_V = 0.15[\text{m/H}] + 0.84$, Harris 1976; Racine & Harris 1989; Caputo 2000 gave $0.21[\text{Fe/H}] + 0.95$). intrinsic scatter $\sim 0.1$ mag.
 
-![obs26_dist-19.png](../../assets/images/obs26_dist-19.png)
+![obs26 dist-19](../../assets/images/obs26_dist-19.png)
 *Luminosity-metallicity relation for RR Lyrae from Gaia DR2 (Muraveva et al. 2018) (Cassata, Observational Astrophysics 2026, slide 19).*
 
 range: reliable out to $\sim 100$ kpc, useful for resolved Galactic halo, globular clusters, and nearby dwarfs (LMC, SMC, Sgr dwarf). Shapley used globular cluster RR Lyrae to locate the Galactic Center $\sim 8$ kpc from the Sun (slides 21-22).
@@ -80,39 +80,31 @@ modern best practice: cross-check Cepheid + TRGB + Mira distances to the same ga
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_dist-19.png](../../assets/images/obs_dist-19.png)
+![obs dist-19](../../assets/images/obs_dist-19.png)
 *RR Lyrae variable stars: horizontal branch stars with P < 1 day, constant M_V ~ +0.6 mag.*
 
-![obs_dist-20.png](../../assets/images/obs_dist-20.png)
+![obs dist-20](../../assets/images/obs_dist-20.png)
 *RR Lyrae as distance indicators for globular clusters and Galactic halo.*
 
-![obs_dist-21.png](../../assets/images/obs_dist-21.png)
+![obs dist-21](../../assets/images/obs_dist-21.png)
 *Mira long-period variables (LPVs) on the Asymptotic Giant Branch.*
 
-![obs_dist-22.png](../../assets/images/obs_dist-22.png)
+![obs dist-22](../../assets/images/obs_dist-22.png)
 *Eclipsing binary stars: geometric distance determination via radial velocity and light curves.*
 
-![obs_dist-23.png](../../assets/images/obs_dist-23.png)
+![obs dist-23](../../assets/images/obs_dist-23.png)
 *Detached eclipsing binaries as distance anchors to the LMC and M31.*
 
-![obs_dist-24.png](../../assets/images/obs_dist-24.png)
+![obs dist-24](../../assets/images/obs_dist-24.png)
 *HST Key Project on Extragalactic Distance Scale (Freedman et al. 2001).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Variable star|500](https://commons.wikimedia.org/wiki/Special:FilePath/Eso2003c.jpg?width=600)
-*Lead figure of the Wikipedia article Variable star* ([Commons file page](https://commons.wikimedia.org/wiki/File:Eso2003c.jpg), ESO/M. Montargès et al., CC BY 4.0, as used on the Wikipedia article [Variable star](https://en.wikipedia.org/wiki/Variable_star))
-
-- **Variable star**. "A variable star is a star whose brightness as seen from Earth (its apparent magnitude) changes systematically with time. This variation may be caused by a change in emitted light or by something partly blocking the light, so variable stars are classified as either: Intrinsic variables, whose inherent luminosity changes; for example, because the star swells and shrinks." ([Wikipedia](https://en.wikipedia.org/wiki/Variable_star))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cepheid period-luminosity relation]]
 - [[Color-magnitude diagrams of clusters]]
 - [[TRGB tip of the red giant branch]]
 - [[Observational_Astrophysics_MOC]]
+
 

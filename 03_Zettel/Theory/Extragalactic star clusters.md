@@ -31,95 +31,87 @@ the take-home: the milky way's GCs are old, accreted, and chemically simple. M31
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p21_01.png](../../assets/images/LAntonino_p21_01.png)
+![LAntonino p21 01](../../assets/images/LAntonino_p21_01.png)
 *Figure P21-01: LAntonino_p21_01.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_02.png](../../assets/images/LAntonino_p21_02.png)
+![LAntonino p21 02](../../assets/images/LAntonino_p21_02.png)
 *Figure P21-02: LAntonino_p21_02.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_03.png](../../assets/images/LAntonino_p21_03.png)
+![LAntonino p21 03](../../assets/images/LAntonino_p21_03.png)
 *Figure P21-03: LAntonino_p21_03.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_04.png](../../assets/images/LAntonino_p21_04.png)
+![LAntonino p21 04](../../assets/images/LAntonino_p21_04.png)
 *Figure P21-04: LAntonino_p21_04.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_05.png](../../assets/images/LAntonino_p21_05.png)
+![LAntonino p21 05](../../assets/images/LAntonino_p21_05.png)
 *Figure P21-05: LAntonino_p21_05.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_06.png](../../assets/images/LAntonino_p21_06.png)
+![LAntonino p21 06](../../assets/images/LAntonino_p21_06.png)
 *Figure P21-06: LAntonino_p21_06.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_07.png](../../assets/images/LAntonino_p21_07.png)
+![LAntonino p21 07](../../assets/images/LAntonino_p21_07.png)
 *Figure P21-07: LAntonino_p21_07.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_08.png](../../assets/images/LAntonino_p21_08.png)
+![LAntonino p21 08](../../assets/images/LAntonino_p21_08.png)
 *Figure P21-08: LAntonino_p21_08.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_09.png](../../assets/images/LAntonino_p21_09.png)
+![LAntonino p21 09](../../assets/images/LAntonino_p21_09.png)
 *Figure P21-09: LAntonino_p21_09.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_10.png](../../assets/images/LAntonino_p21_10.png)
+![LAntonino p21 10](../../assets/images/LAntonino_p21_10.png)
 *Figure P21-10: LAntonino_p21_10.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_11.png](../../assets/images/LAntonino_p21_11.png)
+![LAntonino p21 11](../../assets/images/LAntonino_p21_11.png)
 *Figure P21-11: LAntonino_p21_11.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_12.png](../../assets/images/LAntonino_p21_12.png)
+![LAntonino p21 12](../../assets/images/LAntonino_p21_12.png)
 *Figure P21-12: LAntonino_p21_12.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_13.png](../../assets/images/LAntonino_p21_13.png)
+![LAntonino p21 13](../../assets/images/LAntonino_p21_13.png)
 *Figure P21-13: LAntonino_p21_13.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_14.png](../../assets/images/LAntonino_p21_14.png)
+![LAntonino p21 14](../../assets/images/LAntonino_p21_14.png)
 *Figure P21-14: LAntonino_p21_14.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_15.png](../../assets/images/LAntonino_p21_15.png)
+![LAntonino p21 15](../../assets/images/LAntonino_p21_15.png)
 *Figure P21-15: LAntonino_p21_15.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_16.png](../../assets/images/LAntonino_p21_16.png)
+![LAntonino p21 16](../../assets/images/LAntonino_p21_16.png)
 *Figure P21-16: LAntonino_p21_16.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_17.png](../../assets/images/LAntonino_p21_17.png)
+![LAntonino p21 17](../../assets/images/LAntonino_p21_17.png)
 *Figure P21-17: LAntonino_p21_17.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_18.png](../../assets/images/LAntonino_p21_18.png)
+![LAntonino p21 18](../../assets/images/LAntonino_p21_18.png)
 *Figure P21-18: LAntonino_p21_18.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_19.png](../../assets/images/LAntonino_p21_19.png)
+![LAntonino p21 19](../../assets/images/LAntonino_p21_19.png)
 *Figure P21-19: LAntonino_p21_19.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_20.png](../../assets/images/LAntonino_p21_20.png)
+![LAntonino p21 20](../../assets/images/LAntonino_p21_20.png)
 *Figure P21-20: LAntonino_p21_20.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_21.png](../../assets/images/LAntonino_p21_21.png)
+![LAntonino p21 21](../../assets/images/LAntonino_p21_21.png)
 *Figure P21-21: LAntonino_p21_21.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_22.png](../../assets/images/LAntonino_p21_22.png)
+![LAntonino p21 22](../../assets/images/LAntonino_p21_22.png)
 *Figure P21-22: LAntonino_p21_22.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_23.png](../../assets/images/LAntonino_p21_23.png)
+![LAntonino p21 23](../../assets/images/LAntonino_p21_23.png)
 *Figure P21-23: LAntonino_p21_23.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_24.png](../../assets/images/LAntonino_p21_24.png)
+![LAntonino p21 24](../../assets/images/LAntonino_p21_24.png)
 *Figure P21-24: LAntonino_p21_24.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
-![LAntonino_p21_25.png](../../assets/images/LAntonino_p21_25.png)
+![LAntonino p21 25](../../assets/images/LAntonino_p21_25.png)
 *Figure P21-25: LAntonino_p21_25.png - Observational data, CMD morphology, and diagnostics from Lecture 21 - Extragalactic Stellar Populations & Modern Telescopes.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Super star cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Grand_star-forming_region_R136_in_NGC_2070_%28captured_by_the_Hubble_Space_Telescope%29.jpg?width=600)
-*A Hubble Space Telescope image of the R136 super star cluster, near the center of the 30 Doradus Nebula, also known as the Tarantula Nebula or NGC 2070. (Converted to JPG from the source TIFF file)* ([Commons file page](https://commons.wikimedia.org/wiki/File:Grand_star-forming_region_R136_in_NGC_2070_%28captured_by_the_Hubble_Space_Telescope%29.jpg), NASA, ESA, F. Paresce (INAF-IASF, Bologna, Italy), R. O'Connell (University of Virginia, Charlottesville), and the Wide , Public domain, as used on the Wikipedia article [Super star cluster](https://en.wikipedia.org/wiki/Super_star_cluster))
-
-- **Super star cluster**. "A super star cluster (SSC) is a very massive young open cluster that is thought to be the precursor of a globular cluster. These clusters called "super" because they are relatively more luminous and contain more mass than other young star clusters. The SSC, however, does not have to physically be larger than other clusters of lower mass and luminosity." ([Wikipedia](https://en.wikipedia.org/wiki/Super_star_cluster))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[JWST and the first stars]]
 - [[Multiple populations in extragalactic GCs]]
 - [[Stellar_Astrophysics_MOC]]
+
 

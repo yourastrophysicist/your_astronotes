@@ -90,7 +90,8 @@ fix: better phase calibration (more frequent calibrator visits, self-calibration
 
 ## diagnosing artifacts
 
-![Imaging_artifacts.svg](../../assets/images/Imaging_artifacts.svg)
+![Imaging artifacts](../../assets/images/Imaging_artifacts.svg)
+
 
 three diagnostic plots:
 

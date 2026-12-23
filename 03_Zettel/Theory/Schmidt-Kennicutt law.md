@@ -135,7 +135,7 @@ $$t_{\rm depl} \equiv \frac{\Sigma_{\rm gas}}{\Sigma_{\rm SFR}}$$
 
 When sketching the Schmidt-Kennicutt law on the blackboard.
 
-![kennicutt_1998_schmidt_law.png](../../assets/images/kennicutt_1998_schmidt_law.png)
+![kennicutt 1998 schmidt law](../../assets/images/kennicutt_1998_schmidt_law.png)
 
 *Schmidt-Kennicutt law, Σ_SFR = 2.5×10⁻⁴ Σ_gas^1.4 (Kennicutt 1998, [arXiv:astro-ph/9712213](https://arxiv.org/abs/astro-ph/9712213)). Normal disks and circumnuclear starbursts lie on one power law. Below a threshold surface density of a few to 10 M☉ pc⁻² (Toomre Q ≳ 1) star formation drops sharply (Kennicutt 1989).*
 
@@ -180,52 +180,45 @@ When sketching the Schmidt-Kennicutt law on the blackboard.
 
 ## 9. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![kennicutt1998_SFR_Halpha.png](../../assets/images/kennicutt1998_SFR_Halpha.png)
+![kennicutt1998 SFR Halpha](../../assets/images/kennicutt1998_SFR_Halpha.png)
 *Star formation rate surface density vs gas surface density from Kennicutt (1998).*
 
-![kennicutt1998_SFR_density.png](../../assets/images/kennicutt1998_SFR_density.png)
+![kennicutt1998 SFR density](../../assets/images/kennicutt1998_SFR_density.png)
 *The Kennicutt-Schmidt Law - Sigma_SFR proportional to Sigma_gas^N with N = 1.4 +/- 0.15.*
 
-![gal_ism-01.png](../../assets/images/gal_ism-01.png)
+![gal ism-01](../../assets/images/gal_ism-01.png)
 *Lecture 10 - The Interstellar Medium of Galaxies (Prof. Alessandro Pizzella).*
 
-![gal_ism-02.png](../../assets/images/gal_ism-02.png)
+![gal ism-02](../../assets/images/gal_ism-02.png)
 *Total gas surface density Sigma_gas = Sigma_HI + Sigma_H2.*
 
-![gal_ism-03.png](../../assets/images/gal_ism-03.png)
+![gal ism-03](../../assets/images/gal_ism-03.png)
 *Depletion timescale t_dep = Sigma_gas / Sigma_SFR ~ 1-2 Gyr in normal spirals.*
 
 ---
 
 ## 10. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_ism-04.png](../../assets/images/gal_ism-04.png)
+![gal ism-04](../../assets/images/gal_ism-04.png)
 
-![gal_ism-05.png](../../assets/images/gal_ism-05.png)
+![gal ism-05](../../assets/images/gal_ism-05.png)
 
-![gal_ism-06.png](../../assets/images/gal_ism-06.png)
+![gal ism-06](../../assets/images/gal_ism-06.png)
 
-![gal_ism-07.png](../../assets/images/gal_ism-07.png)
+![gal ism-07](../../assets/images/gal_ism-07.png)
 
-![gal_ism-08.png](../../assets/images/gal_ism-08.png)
+![gal ism-08](../../assets/images/gal_ism-08.png)
 
-![gal_ism-09.png](../../assets/images/gal_ism-09.png)
+![gal ism-09](../../assets/images/gal_ism-09.png)
 
-![gal_ism-10.png](../../assets/images/gal_ism-10.png)
+![gal ism-10](../../assets/images/gal_ism-10.png)
 
-![gal_ism-11.png](../../assets/images/gal_ism-11.png)
+![gal ism-11](../../assets/images/gal_ism-11.png)
 
-![gal_ism-12.png](../../assets/images/gal_ism-12.png)
+![gal ism-12](../../assets/images/gal_ism-12.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Kennicutt–Schmidt law**. "In astronomy, the Kennicutt–Schmidt law is an empirical relation between the surface gas density and star formation rate (SFR) in a given region. The relation was first examined by Maarten Schmidt in a 1959 paper where he proposed a relationship between the surface density of gas and the rate at which stars are formed within that cloud." ([Wikipedia](https://en.wikipedia.org/wiki/Kennicutt%E2%80%93Schmidt_law))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Dark matter rotation curves]]
@@ -241,4 +234,5 @@ When sketching the Schmidt-Kennicutt law on the blackboard.
 - [[UV luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

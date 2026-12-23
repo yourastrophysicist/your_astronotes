@@ -29,7 +29,7 @@ a positive $q_0$ means deceleration (an EdS or matter-only universe). a negative
 
 at $z \sim 0.5$ to $1$, the second-order term is large enough to break the degeneracy between $H_0$ and $q_0$. when SN Ia were measured at these redshifts in 1998, they came out *fainter* than any matter-only model, sitting on a curve consistent with $\Omega_M = 0.28, \Omega_\Lambda = 0.72$, the discovery of dark energy.
 
-![intro-33.png](../../assets/images/intro-33.png)
+![intro-33](../../assets/images/intro-33.png)
 
 ---
 
@@ -47,7 +47,7 @@ related distances (all equal at low z, all different at high z):
 
 → see 03_Zettel/Theory/Cosmological distances for the full set.
 
-![intro-34.png](../../assets/images/intro-34.png)
+![intro-34](../../assets/images/intro-34.png)
 
 ---
 
@@ -74,17 +74,7 @@ so when an undergraduate first encounters $z = 0.5$ they often want to compute "
 - Friedmann equations with Λ
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Hubble's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Raisinbread.gif?width=600)
-*raisin bread model of the universe* ([Commons file page](https://commons.wikimedia.org/wiki/File:Raisinbread.gif), w:en:User:ScienceApologist, Public domain, as used on the Wikipedia article [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law))
-
-- **Hubble's law**. "Hubble's law, officially the Hubble–Lemaître law, is the observation in physical cosmology that galaxies are moving away from Earth at speeds proportional to their distance. Thus, the farther a galaxy is from the Earth, the faster it moves away. A galaxy's recessional velocity is typically determined by measuring its redshift, a shift in the frequency of light emitted by the galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble%27s_law))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic_inventory_dark_energy]]
@@ -94,4 +84,5 @@ so when an undergraduate first encounters $z = 0.5$ they often want to compute "
 - [[Hubble law derivation low-z]]
 - [[Hubble law]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

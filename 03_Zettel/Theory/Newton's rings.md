@@ -10,7 +10,8 @@ historically: the experiment that *should have* convinced Newton of the wave nat
 
 ## the geometry
 
-![Newton_s_rings.jpeg](../../assets/images/Newton_s_rings.jpeg)
+![Newton s rings](../../assets/images/Newton_s_rings.jpeg)
+
 
 place a plano-convex lens (typically with curvature radius $R$ of order meters) on top of a precision-flat reference glass. the air gap between them has thickness:
 

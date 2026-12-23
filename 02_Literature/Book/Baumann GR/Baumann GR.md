@@ -8,7 +8,7 @@ up: [[General_Relativity_MOC]] · 02_Literature
 
 *Daniel Baumann, **General Relativity**. lecture notes from his course at Amsterdam and Taiwan. roughly 110 pages of main text plus appendices and problem sets. Baumann is one of the best modern teachers of GR: he motivates every object physically, develops the math just-in-time, and lands every chapter with a real observational consequence.*
 
-PDF location: `/Users/sxafq/Documents/1/1st Semester/GENERAL RELATIVITY FOR ASTROPHYSICS AND COSMOLOGY/GR by Daniel Baumann.pdf`
+PDF location: `~/Documents/1/1st Semester/GENERAL RELATIVITY FOR ASTROPHYSICS AND COSMOLOGY/GR by Daniel Baumann.pdf`
 
 ---
 
@@ -144,6 +144,7 @@ i can use these as flash cards.
 
 - [[General_Relativity_MOC]] (the master map of the course)
 - GR exam rules · GR equation sheet
+- the 20 question walkthroughs in `05_Projects/Exam/First Year/GR Exam 2026/`
 - other recommended books: Carroll, **Spacetime and Geometry**; Hartle, **Gravity**; Schutz, **A First Course in General Relativity**
 
 ---

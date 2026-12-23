@@ -6,7 +6,7 @@ a **blackbody** (corpo nero) is an idealized physical object that absorbs 100% o
 
 Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 16-31) (Planck law, photon form, greybody, Stefan-Boltzmann) and slide 88 (thermal equilibrium $S_\nu = B_\nu(T)$).
 
-![radiative-15.png](../../assets/images/radiative-15.png)
+![radiative-15](../../assets/images/radiative-15.png)
 
 ---
 
@@ -16,7 +16,7 @@ Gustav Kirchhoff proved in 1859 that for any body in thermodynamic equilibrium, 
 $$\boxed{\, \frac{j_\nu}{\alpha_\nu} = B_\nu(T) \,}$$
 where $B_\nu(T)$ is the Planck function. a good absorber is necessarily an equally good emitter.
 
-![radiative-16.png](../../assets/images/radiative-16.png)
+![radiative-16](../../assets/images/radiative-16.png)
 
 ---
 
@@ -30,14 +30,14 @@ $$\boxed{\, B_\nu(T) = \frac{2h\nu^3}{c^2} \frac{1}{e^{\frac{h\nu}{k_B T}} - 1} 
 in terms of wavelength $\lambda$ (using $\lvert B_\lambda d\lambda\rvert = \lvert B_\nu d\nu\rvert$ with $\nu = c/\lambda$):
 $$\boxed{\, B_\lambda(T) = \frac{2hc^2}{\lambda^5} \frac{1}{e^{\frac{hc}{\lambda k_B T}} - 1} \qquad [\text{W m}^{-2}\text{ m}^{-1}\text{ sr}^{-1}] \,}$$
 
-![radiative-17.png](../../assets/images/radiative-17.png)
+![radiative-17](../../assets/images/radiative-17.png)
 
 ### properties of Planck curves
 1. **continuous**: smoothly defined across all wavelengths.
 2. **non-intersecting**: as temperature increases, the Planck curve at higher $T$ sits strictly above the curve at lower $T$ at **all** wavelengths. a hotter body emits more radiation per unit area at every wavelength than a colder body.
 3. **peak shift**: as temperature increases, the peak of the emission shifts toward higher frequencies / shorter wavelengths.
 
-![radiative-18.png](../../assets/images/radiative-18.png)
+![radiative-18](../../assets/images/radiative-18.png)
 
 ---
 
@@ -54,7 +54,7 @@ $$\boxed{\, \lambda_{\text{max}} \, T = b \approx 2.89777 \times 10^{-3} \text{ 
 - **cool M-dwarf ($T \approx 3000$ K)**: $\lambda_{\text{max}} \approx 970$ nm (near infrared).
 - **cosmic microwave background (CMB, $T = 2.725$ K)**: $\lambda_{\text{max}} \approx 1.06$ mm (microwave/sub-mm).
 
-![radiative-19.png](../../assets/images/radiative-19.png)
+![radiative-19](../../assets/images/radiative-19.png)
 
 ---
 
@@ -71,9 +71,9 @@ $$\boxed{\, L = 4\pi R^2 \sigma T_{\text{eff}}^4 \,}$$
 
 this defines the star's **effective temperature** $T_{\text{eff}}$: the temperature of an ideal blackbody that would radiate the same total luminosity per unit surface area as the real star.
 
-![radiative-20.png](../../assets/images/radiative-20.png)
+![radiative-20](../../assets/images/radiative-20.png)
 
-![radiative-21.png](../../assets/images/radiative-21.png)
+![radiative-21](../../assets/images/radiative-21.png)
 
 ---
 
@@ -85,7 +85,7 @@ $$B_\nu(T) \approx \frac{2\nu^2 k_B T}{c^2} = \frac{2 k_B T}{\lambda^2}$$
 - linear in temperature $T$ and quadratic in frequency $\nu^2$.
 - fundamental in **radio astronomy**, allowing radio astronomers to define the **brightness temperature** $T_b \equiv \frac{c^2 I_\nu}{2 k_B \nu^2}$.
 
-![radiative-22.png](../../assets/images/radiative-22.png)
+![radiative-22](../../assets/images/radiative-22.png)
 
 ### 2. Wien's approximation (high frequencies / short wavelengths - $h\nu \gg k_B T$)
 neglecting the $-1$ in the denominator:
@@ -96,7 +96,7 @@ $$B_\nu(T) \approx \frac{2h\nu^3}{c^2} e^{-\frac{h\nu}{k_B T}}$$
 - dividing by photon energy $h\nu = hc/\lambda$ changes the power-law prefactor: $N_\lambda(T) = \frac{2c}{\lambda^4}(e^{hc/\lambda k_B T}-1)^{-1}$ and $N_\nu(T) = \frac{2\nu^2}{c^2}(e^{h\nu/k_B T}-1)^{-1}$.
 - a **greybody** has $G_\lambda = \epsilon(\lambda) B_\lambda(T)$ with emissivity $\epsilon(\lambda) < 1$: constant $\epsilon$ leaves the peak unchanged, whereas $\epsilon_\lambda = \epsilon_0 (\lambda/\lambda_0)^{-\beta}$ shifts the peak to shorter wavelengths.
 
-![radiative-23.png](../../assets/images/radiative-23.png)
+![radiative-23](../../assets/images/radiative-23.png)
 
 ---
 
@@ -107,7 +107,7 @@ real stars are not perfect blackbodies because their atmospheres have wavelength
 - **color temperature** $T_c$: temperature of a blackbody whose spectrum best matches the observed slope/color across a specific bandpass (e.g. $B-V$).
 - **brightness temperature** $T_b$: temperature from the Rayleigh-Jeans equation for monochromatic intensity.
 
-![radiative-24.png](../../assets/images/radiative-24.png)
+![radiative-24](../../assets/images/radiative-24.png)
 
 ---
 
@@ -130,47 +130,38 @@ real stars are not perfect blackbodies because their atmospheres have wavelength
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-017.png](../../assets/images/obs_rad-017.png)
+![obs rad-017](../../assets/images/obs_rad-017.png)
 *Blackbody radiation: thermodynamic equilibrium cavity radiation.*
 
-![obs_rad-018.png](../../assets/images/obs_rad-018.png)
+![obs rad-018](../../assets/images/obs_rad-018.png)
 *Planck radiation law B_nu(T) and B_lambda(T).*
 
-![obs_rad-019.png](../../assets/images/obs_rad-019.png)
+![obs rad-019](../../assets/images/obs_rad-019.png)
 *Rayleigh-Jeans law at low frequencies (h nu << k_B T).*
 
-![obs_rad-020.png](../../assets/images/obs_rad-020.png)
+![obs rad-020](../../assets/images/obs_rad-020.png)
 *Wien approximation at high frequencies (h nu >> k_B T).*
 
-![obs_rad-021.png](../../assets/images/obs_rad-021.png)
+![obs rad-021](../../assets/images/obs_rad-021.png)
 *Stefan-Boltzmann law: integration over all frequencies, F = sigma T^4.*
 
-![obs_rad-022.png](../../assets/images/obs_rad-022.png)
+![obs rad-022](../../assets/images/obs_rad-022.png)
 *Stefan-Boltzmann constant sigma = 2 pi^5 k_B^4 / (15 c^2 h^3).*
 
-![obs_rad-023.png](../../assets/images/obs_rad-023.png)
+![obs rad-023](../../assets/images/obs_rad-023.png)
 *Stellar luminosity formula: L = 4 pi R^2 sigma T_eff^4.*
 
-![obs_rad-024.png](../../assets/images/obs_rad-024.png)
+![obs rad-024](../../assets/images/obs_rad-024.png)
 *Effective temperature T_eff definition for stars.*
 
-![obs_rad-025.png](../../assets/images/obs_rad-025.png)
+![obs rad-025](../../assets/images/obs_rad-025.png)
 *Blackbody radiation curves across stellar temperatures (3000 K to 30000 K).*
 
-![obs_rad-026.png](../../assets/images/obs_rad-026.png)
+![obs rad-026](../../assets/images/obs_rad-026.png)
 *Brightness temperature T_b and color temperature T_c.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stefan–Boltzmann law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Stefan_Boltzmann_001.svg?width=600)
-*Lead figure of the Wikipedia article Stefan–Boltzmann law* ([Commons file page](https://commons.wikimedia.org/wiki/File:Stefan_Boltzmann_001.svg), Netheril96, CC BY-SA 3.0, as used on the Wikipedia article [Stefan–Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law))
-
-- **Stefan–Boltzmann law**. "The Stefan–Boltzmann law, also known as Stefan's law, describes the intensity of the thermal radiation emitted by matter in terms of that matter's temperature. It is named for Josef Stefan, who empirically derived the relationship, and Ludwig Boltzmann who derived the law theoretically." ([Wikipedia](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic_inventory_photons_derivation]]
@@ -182,4 +173,5 @@ real stars are not perfect blackbodies because their atmospheres have wavelength
 - [[Stellar spectra and spectral classification]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

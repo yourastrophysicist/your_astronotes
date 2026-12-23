@@ -34,12 +34,12 @@ The depletion region for X-ray CCDs is on the order of $30$ to $300~\mu\text{m}$
 ---
 
 ## Grades
-![Screenshot 2026-04-07 at 01.52.35.png](../../assets/images/Screenshot%202026-04-07%20at%2001.52.35.png)
+![Screenshot 2026-04-07 at 01.52.35](../../assets/images/Screenshot%202026-04-07%20at%2001.52.35.png)
 A significant fraction of X-ray photons can interact with the material, depositing energy in **more than one pixel**, due to secondary ionization. A multiplet of pixel values is analyzed for each event, typically $3 \times 3$ pixels
 	
 When the event is limited to a single pixel and no charges are deposited around:
 - we have a **perfect single** situation, the quality of the signal is called **grade 0**
-![Screenshot 2026-04-07 at 01.52.35.png](../../assets/images/Screenshot%202026-04-07%20at%2001.52.35.png)
+![Screenshot 2026-04-07 at 01.52.35](../../assets/images/Screenshot%202026-04-07%20at%2001.52.35.png)
 Depending on the distribution of charges in the surrounding pixels,
 \tother grades are defined with an increasing number corresponding to progressively worse situations:
 - **Grade 0**: perfect single
@@ -79,7 +79,7 @@ where
 - $d$ is the depletion region depth
 
 The transmission $T$ is characterized by **absorption edges** caused by the photoelectric effect
-![Screenshot 2026-04-07 at 01.53.12.png](../../assets/images/Screenshot%202026-04-07%20at%2001.53.12.png)
+![Screenshot 2026-04-07 at 01.53.12](../../assets/images/Screenshot%202026-04-07%20at%2001.53.12.png)
 CCDs for X-rays are however sensitive to visible photons too, causing noise and calibration issues, materials like plastic or aluminum that absorb visible light, are applied as **optical blocking filters**, the consequence is a QE slightly lower, but at low energies ($< 0.5~\text{keV}$) there can be a $> 50\%$ reduction in efficiency
 
 ---
@@ -90,7 +90,7 @@ The **energy and angular resolution** of an instrument defines its ability, to d
 
 The **energy response function** is the energy distribution of the pulses generated in the detector, it is not a $\delta$ function but a **Gaussian function** due to errors, if $\Delta E = \text{FWHM}$ of the response function, the energy resolution is:
 $$R = \frac{\Delta E}{E} = \frac{\text{FWHM}}{E_0}$$
-![Screenshot 2026-04-07 at 01.53.44.png](../../assets/images/Screenshot%202026-04-07%20at%2001.53.44.png)
+![Screenshot 2026-04-07 at 01.53.44](../../assets/images/Screenshot%202026-04-07%20at%2001.53.44.png)
 The FWHM in eV is given by:
 $$\text{FWHM} = 2.35w\sqrt{\sigma^2_{RON} + 0.115\frac{E_{ph}}{w}}$$
 
@@ -100,35 +100,29 @@ where
 - $w = 3.68~\text{eV}$ is the energy per electron-hole pair
 
 The spectral resolution is **higher at lower energies**
-![Screenshot 2026-04-07 at 01.54.35.png](../../assets/images/Screenshot%202026-04-07%20at%2001.54.35.png)
+![Screenshot 2026-04-07 at 01.54.35](../../assets/images/Screenshot%202026-04-07%20at%2001.54.35.png)
 
 ---
 
 ### High-Energy Laboratory Diagnostics & Instrument Panels
 
-![xray_detector_p1_img1.png](../../assets/images/xray_detector_p1_img1.png)
+![xray detector p1 img1](../../assets/images/xray_detector_p1_img1.png)
 *X-ray CCD architecture: silicon band gap ($w = 3.68$ eV), photoelectric photon absorption creating electron cloud $N_e = E_{\rm ph}/w$, and charge packet collection.*
 
-![xray_detector_p2_img1.png](../../assets/images/xray_detector_p2_img1.png)
+
+![xray detector p2 img1](../../assets/images/xray_detector_p2_img1.png)
 *Split-event grades: single-pixel events (Grade 0), two-pixel horizontal/vertical splits, and 3-4 pixel split clusters.*
 
-![xray_detector_p2_img2.png](../../assets/images/xray_detector_p2_img2.png)
+
+![xray detector p2 img2](../../assets/images/xray_detector_p2_img2.png)
 *Photon pile-up: arrival of two or more X-ray photons in the same pixel or adjacent pixels during a single readout frame, causing spectral hardening and flux loss.*
 
-![xray_detector_p3_img1.png](../../assets/images/xray_detector_p3_img1.png)
+
+![xray detector p3 img1](../../assets/images/xray_detector_p3_img1.png)
 *CCD energy resolution: Fano factor $F \approx 0.115$ in silicon, theoretical FWHM $\Delta E = 2.355\sqrt{F w E_{\rm ph} + \sigma_{\rm RON}^2}$.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![X-ray telescope|500](https://commons.wikimedia.org/wiki/Special:FilePath/Chandra_artist_illustration.jpg?width=600)
-*Artist illustration of the Chandra X-ray Observatory. Chandra is the most sensitive X-ray telescope ever built* ([Commons file page](https://commons.wikimedia.org/wiki/File:Chandra_artist_illustration.jpg), NASA/CXC/NGST, Public domain, as used on the Wikipedia article [X-ray telescope](https://en.wikipedia.org/wiki/X-ray_telescope))
-
-- **X-ray telescope**. "An X-ray telescope (XRT) is a telescope that is designed to observe remote objects in the X-ray spectrum. X-rays are absorbed by the Earth's atmosphere, so instruments to detect X-rays must be taken to high altitude by balloons, sounding rockets, or satellites." ([Wikipedia](https://en.wikipedia.org/wiki/X-ray_telescope))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD readout]]
@@ -138,4 +132,5 @@ The spectral resolution is **higher at lower energies**
 - [[Photoelectric absorption]]
 - [[The p-n junction]]
 - [[Lab_High-Energy_MOC]]
+
 

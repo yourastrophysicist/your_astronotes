@@ -59,65 +59,60 @@ a single Julian Date can be ambiguous about which time scale it is in. always sp
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph2-01.png](../../assets/images/obs_sph2-01.png)
+![obs sph2-01](../../assets/images/obs_sph2-01.png)
 *Lecture 1.2: Spherical astronomy part 2 - timekeeping and corrections.*
 
-![obs_sph2-02.png](../../assets/images/obs_sph2-02.png)
+![obs sph2-02](../../assets/images/obs_sph2-02.png)
 *Atomic time standards: TAI (International Atomic Time).*
 
-![obs_sph2-03.png](../../assets/images/obs_sph2-03.png)
+![obs sph2-03](../../assets/images/obs_sph2-03.png)
 *UTC and leap seconds: keeping civil time aligned with Earth rotation.*
 
-![obs_sph2-04.png](../../assets/images/obs_sph2-04.png)
+![obs sph2-04](../../assets/images/obs_sph2-04.png)
 *Dynamical times: Terrestrial Time (TT) and Barycentric Dynamical Time (TDB).*
 
-![obs_sph2-05.png](../../assets/images/obs_sph2-05.png)
+![obs sph2-05](../../assets/images/obs_sph2-05.png)
 *Julian Date (JD) definition: continuous day count since Jan 1, 4713 BC.*
 
-![obs_sph2-06.png](../../assets/images/obs_sph2-06.png)
+![obs sph2-06](../../assets/images/obs_sph2-06.png)
 *Modified Julian Date (MJD = JD - 2400000.5) and Heliocentric Julian Date (HJD).*
 
-![obs_sph2-07.png](../../assets/images/obs_sph2-07.png)
+![obs sph2-07](../../assets/images/obs_sph2-07.png)
 *Barycentric Julian Date (BJD): correcting light-travel time to solar system barycenter.*
 
-![obs_sph2-08.png](../../assets/images/obs_sph2-08.png)
+![obs sph2-08](../../assets/images/obs_sph2-08.png)
 *Equation of time curve (analemma) throughout the calendar year.*
 
-![obs_sph2-09.png](../../assets/images/obs_sph2-09.png)
+![obs sph2-09](../../assets/images/obs_sph2-09.png)
 *Timekeeping summary table: TAI, UTC, UT1, TT, TDB.*
 
-![obs_sph2-10.png](../../assets/images/obs_sph2-10.png)
+![obs sph2-10](../../assets/images/obs_sph2-10.png)
 *Sidereal time at Greenwich (GMST and GAST).*
 
-![obs_sph2-11.png](../../assets/images/obs_sph2-11.png)
+![obs sph2-11](../../assets/images/obs_sph2-11.png)
 *Earth rotation angle (ERA) in modern IAU 2000/2006 resolutions.*
 
-![obs_sph2-12.png](../../assets/images/obs_sph2-12.png)
+![obs sph2-12](../../assets/images/obs_sph2-12.png)
 *Celestial Intermediate Pole (CIP) and Origin (CIO).*
 
-![obs_sph2-13.png](../../assets/images/obs_sph2-13.png)
+![obs sph2-13](../../assets/images/obs_sph2-13.png)
 *Local time calculation for telescope control systems.*
 
-![obs_sph2-14.png](../../assets/images/obs_sph2-14.png)
+![obs sph2-14](../../assets/images/obs_sph2-14.png)
 *Time conversion algorithms for astronomical pipelines.*
 
-![obs_sph2-15.png](../../assets/images/obs_sph2-15.png)
+![obs sph2-15](../../assets/images/obs_sph2-15.png)
 *Precision timing for pulsar astrometry and exoplanet transits.*
 
-![obs_sph2-16.png](../../assets/images/obs_sph2-16.png)
+![obs sph2-16](../../assets/images/obs_sph2-16.png)
 *Summary of time standards.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Time standard**. "A time standard is a specification for measuring time: either the rate at which time passes or points in time or both. In modern times, several time specifications have been officially recognized as standards, where formerly they were matters of custom and practice. An example of a kind of time standard can be a time scale, specifying a method for measuring divisions of time." ([Wikipedia](https://en.wikipedia.org/wiki/Time_standard))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Precession and nutation]]
 - [[Precession nutation aberration parallax]]
 - [[Observational_Astrophysics_MOC]]
+
 

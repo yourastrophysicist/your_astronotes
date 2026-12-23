@@ -84,26 +84,20 @@ at high $z$, an additional **K-correction** is needed because the observed band 
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-077.png](../../assets/images/obs_rad-077.png)
+![obs rad-077](../../assets/images/obs_rad-077.png)
 *Distance modulus formula: mu = m - M = 5 log10(d / pc) - 5.*
 
-![obs_rad-078.png](../../assets/images/obs_rad-078.png)
+![obs rad-078](../../assets/images/obs_rad-078.png)
 *Distance modulus in terms of 10 pc: mu = 5 log10(d / 10 pc).*
 
-![obs_rad-079.png](../../assets/images/obs_rad-079.png)
+![obs rad-079](../../assets/images/obs_rad-079.png)
 *Extinction-corrected distance modulus: m - M = 5 log10(d / pc) - 5 + A_lambda.*
 
-![obs_rad-080.png](../../assets/images/obs_rad-080.png)
+![obs rad-080](../../assets/images/obs_rad-080.png)
 *Obs2 exam question: How distance modulus connects apparent brightness to physical distance.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Distance modulus**. "The distance modulus is a way of expressing distances that is often used in astronomy. It describes distances on a logarithmic scale based on the astronomical magnitude system." ([Wikipedia](https://en.wikipedia.org/wiki/Distance_modulus))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -120,4 +114,5 @@ at high $z$, an additional **K-correction** is needed because the observed band 
 - [[Supernova Hubble diagram]]
 - [[Useful constants and conversions]]
 - [[Observational_Astrophysics_MOC]]
+
 

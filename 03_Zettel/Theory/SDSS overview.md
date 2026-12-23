@@ -85,12 +85,12 @@ In SDSS publications, absolute magnitudes are conventionally K-corrected to rest
 ## 5. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - SDSS ugriz Filter Response Curves and Spectral Energy Distribution
-![sdss_ugriz_filter_curves.png](../../assets/images/sdss_ugriz_filter_curves.png)
+![sdss ugriz filter curves](../../assets/images/sdss_ugriz_filter_curves.png)
 
 *The real SDSS ugriz response curves (quantum efficiency times transmission, point source at airmass 1.3), plotted from the SDSS filter files (Fukugita et al. 1996; Doi et al. 2010, [arXiv:1002.3701](https://arxiv.org/abs/1002.3701)).*
 
 ### Diagram 2 - SDSS Main Galaxy Sample Completeness and Redshift Histogram
-![sdss_main_sample_nz_model.png](../../assets/images/sdss_main_sample_nz_model.png)
+![sdss main sample nz model](../../assets/images/sdss_main_sample_nz_model.png)
 
 *Expected redshift distribution of a flux-limited sample with 14.5 < r < 17.77, computed from the Blanton et al. (2003) luminosity function (h = 0.7) and the comoving volume of flat ΛCDM, without K-corrections. The model median is z = 0.096; the measured median of the SDSS main galaxy sample is 0.104 (Strauss et al. 2002, [arXiv:astro-ph/0206225](https://arxiv.org/abs/astro-ph/0206225)).*
 
@@ -138,16 +138,7 @@ When asked by Prof. Pizzella - *"What is the SDSS, how did its photometric and s
 - [[CAS galaxy classification]] - Quantitative structural parameters measured for SDSS galaxies.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Sloan Digital Sky Survey|500](https://commons.wikimedia.org/wiki/Special:FilePath/NGC5681_-_SDSS_DR14.jpg?width=600)
-*Lead figure of the Wikipedia article Sloan Digital Sky Survey* ([Commons file page](https://commons.wikimedia.org/wiki/File:NGC5681_-_SDSS_DR14.jpg), Sloan Digital Sky Survey, CC BY 4.0, as used on the Wikipedia article [Sloan Digital Sky Survey](https://en.wikipedia.org/wiki/Sloan_Digital_Sky_Survey))
-
-- **Sloan Digital Sky Survey**. "The Sloan Digital Sky Survey (SDSS) is a major multi-spectral imaging and spectroscopic redshift survey using a dedicated 2.5-m wide-angle optical telescope at Apache Point Observatory in New Mexico, United States. The project was named after the Alfred P. Sloan Foundation, which contributed significant funding. Data collection began in 2000." ([Wikipedia](https://en.wikipedia.org/wiki/Sloan_Digital_Sky_Survey))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color bimodality of galaxies]]
@@ -159,4 +150,5 @@ When asked by Prof. Pizzella - *"What is the SDSS, how did its photometric and s
 - [[Red sequence and blue cloud]]
 - [[Schechter function in magnitudes]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

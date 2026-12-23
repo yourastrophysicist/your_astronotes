@@ -116,7 +116,7 @@ a wide-bandwidth signal has $\Gamma_{11}$ with rapidly oscillating exponentials 
 
 ## scientific figure
 
-![van_cittert_zernike_geometry.svg](../../assets/images/van_cittert_zernike_geometry.svg)
+![van cittert zernike geometry](../../assets/images/van_cittert_zernike_geometry.svg)
 
 reading cue: visibility is the normalized coherence between two points in the wave field. physically, it is what remains of the fringe contrast after the extended source has washed out some phase coherence.
 

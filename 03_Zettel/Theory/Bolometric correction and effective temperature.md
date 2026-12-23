@@ -91,29 +91,20 @@ without the correction I would have said 85.
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-073.png](../../assets/images/obs_rad-073.png)
+![obs rad-073](../../assets/images/obs_rad-073.png)
 *Bolometric magnitude m_bol and absolute bolometric magnitude M_bol.*
 
-![obs_rad-074.png](../../assets/images/obs_rad-074.png)
+![obs rad-074](../../assets/images/obs_rad-074.png)
 *Bolometric correction BC definition: BC = m_bol - m_V = M_bol - M_V (IAU sign convention).*
 
-![obs_rad-075.png](../../assets/images/obs_rad-075.png)
+![obs rad-075](../../assets/images/obs_rad-075.png)
 *Solar values: M_bol,Sun = 4.74 mag, L_Sun = 3.828 x 10^33 erg/s.*
 
-![obs_rad-076.png](../../assets/images/obs_rad-076.png)
+![obs rad-076](../../assets/images/obs_rad-076.png)
 *Bolometric correction as function of spectral type and effective temperature.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Bolometric correction|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bolometrische_Korrektur_versus_Spektraltyp.png?width=600)
-*Lead figure of the Wikipedia article Bolometric correction* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bolometrische_Korrektur_versus_Spektraltyp.png), Michael Oestreicher, CC BY-SA 4.0, as used on the Wikipedia article [Bolometric correction](https://en.wikipedia.org/wiki/Bolometric_correction))
-
-- **Bolometric correction**. "In astronomy, the bolometric correction is the correction made to the absolute visual magnitude of an object in order to convert it to an absolute bolometric magnitude. It is large for stars which radiate most of their energy outside of the visible range. A uniform scale for the correction has not yet been standardized." ([Wikipedia](https://en.wikipedia.org/wiki/Bolometric_correction))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color indices]]
@@ -125,4 +116,5 @@ without the correction I would have said 85.
 - [[Thermal continuum from stellar photosphere]]
 - [[Why the Sequence OBAFGKM]]
 - [[Observational_Astrophysics_MOC]]
+
 

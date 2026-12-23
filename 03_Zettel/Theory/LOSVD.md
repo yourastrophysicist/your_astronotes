@@ -100,7 +100,7 @@ Modern stellar kinematics are extracted from galaxy spectra using the **pPXF** m
 
 When illustrating LOSVD profiles on the blackboard.
 
-![losvd_gauss_hermite.png](../../assets/images/losvd_gauss_hermite.png)
+![losvd gauss hermite](../../assets/images/losvd_gauss_hermite.png)
 
 *Gauss-Hermite LOSVDs computed from van der Marel & Franx (1993): L(y) = G(y)[1 + h₃H₃(y) + h₄H₄(y)], y = (v − V)/σ. Left, h₃ = ±0.1 skews the profile toward one side. Right, h₄ > 0 is peaked with broad wings (leptokurtic), h₄ < 0 flat-topped (platykurtic).*
 
@@ -145,27 +145,17 @@ When illustrating LOSVD profiles on the blackboard.
 
 ## 8. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![cappellari2002_kinematics.png](../../assets/images/cappellari2002_kinematics.png)
+![cappellari2002 kinematics](../../assets/images/cappellari2002_kinematics.png)
 *Kinematic mapping of line-of-sight velocity distribution (LOSVD) from Cappellari et al. (2002).*
 
-![cappellari2002_kinematics_fig2.png](../../assets/images/cappellari2002_kinematics_fig2.png)
+![cappellari2002 kinematics fig2](../../assets/images/cappellari2002_kinematics_fig2.png)
 *Gauss-Hermite kinematic moments (v, sigma, h3, h4) across elliptical galaxy centers.*
 
-![gal_bh-01.png](../../assets/images/gal_bh-01.png)
+![gal bh-01](../../assets/images/gal_bh-01.png)
 *Line-of-Sight Velocity Distribution (LOSVD) definition - probability density of stellar velocities along line of sight.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar kinematics|500](https://commons.wikimedia.org/wiki/Special:FilePath/Barnard2005.gif?width=600)
-*Lead figure of the Wikipedia article Stellar kinematics* ([Commons file page](https://commons.wikimedia.org/wiki/File:Barnard2005.gif), Steve Quirk, Public domain, as used on the Wikipedia article [Stellar kinematics](https://en.wikipedia.org/wiki/Stellar_kinematics))
-
-- **Stellar kinematics**. "In astronomy, stellar kinematics is the observational study or measurement of the kinematics or motions of stars through space. Stellar kinematics encompasses the measurement of stellar velocities in the Milky Way and its satellites as well as the internal kinematics of more distant galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_kinematics))
-- **Structure and Kinematics of Early-Type Galaxies from Integral-Field Spectroscopy**. "Observations of galaxy isophotes, longs-slit kinematics and high-resolution photometry suggested a possible dichotomy between two distinct classes of E galaxies. But these methods are expensive for large galaxy samples. Instead, integral-field spectroscopic can efficiently recognize the shape, dynamics and stellar population of complete samples of early-type galaxies (ETGs)." ([arXiv:1602.04267](https://arxiv.org/abs/1602.04267))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Dark matter in elliptical galaxies]]
@@ -175,4 +165,5 @@ When illustrating LOSVD profiles on the blackboard.
 - [[Stellar dynamics SMBH masses]]
 - [[Stellar kinematics measurements]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

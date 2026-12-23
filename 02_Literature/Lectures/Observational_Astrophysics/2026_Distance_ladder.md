@@ -2,8 +2,11 @@
 layout: "default"
 title: "2026_Distance_ladder"
 course: "Observational Astrophysics"
+source: "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\5. Distance ladder.pdf"
 ---
 # 2026 Distance Ladder (Topic 5)
+
+Direct PDFs: 5. Distance ladder.pdf | Hogg (2000) Distance measures in cosmology | [[2026_Distance_ladder_problems\|Worked Problems (2026/27)]]
 
 Prof. Paolo Cassata, Observational Astrophysics, A.Y. 2026/27, University of Padova (77 slides).
 Primary textbook sources cited on slide 1: J. O. Bennett, M. O. Donahue, N. Schneider & M. Voit, *The Cosmic Perspective*, Chap. 20; P. Schneider, *Extragalactic Astronomy and Cosmology*, 2nd ed., Chap. 3; D. W. Hogg (2000), *Distance measures in Cosmology* (slides 64-69).
@@ -89,7 +92,7 @@ Limitations: F/G/K/M stars only; depends on metallicity and stellar activity.
   - $\delta$ Scuti / SX Phoenicis: hours, $M \sim +2$ to $+4$, kpc scale only.
 - **Galactic structure** (slides 21-22): Shapley used globular cluster RR Lyrae ($M_V = 0.15[\text{m/H}] + 0.84$, Harris 1976; Racine & Harris 1989) to show globular clusters are spherically distributed around a center $\sim 8$ kpc away, overturning Herschel's Sun-centered model (which was biased by disk dust). 21 cm radio observations trace spiral arms; stellar orbits combine Doppler radial velocity and proper motion (which requires distance to convert to tangential speed).
 
-![obs26_dist-19.png](../../../assets/images/obs26_dist-19.png)
+![obs26 dist-19](../../../assets/images/obs26_dist-19.png)
 *Luminosity-metallicity relation for RR Lyrae updated to Gaia DR2 Muraveva et al. (2018) (Cassata, Observational Astrophysics 2026, slide 19).*
 
 ---
@@ -125,7 +128,7 @@ See [[TRGB tip of the red giant branch]].
 
 See [[Type Ia supernovae as standard candles]].
 - Peak luminosity (slides 36-37): $L_{\rm peak} = 10^{43.25}\text{ erg/s} \approx 2 \times 10^{43}\text{ erg/s} \approx 5 \times 10^9\,L_\odot$; $M_{B,\max} = -19.3 \pm 0.3$ mag, $M_{V,\max} = -19.6 \pm 0.3$ mag. At $m_{\rm lim} = 27$ ($M_B = -19.3$), $\log d[\text{pc}] = 51.3/5 = 10.26 \implies d \approx 18$ Gpc (14-16 mag deeper in DM than Cepheids).
-- Physical mechanism (slides 38-39): low-mass binary ($<8\,M_\odot$; Raghavan+10: 44% of solar-type stars are in multiple systems, 33% in pairs). Star A evolves onto RGB, fills Roche lobe, loses envelope to become a C/O white dwarf; star B evolves onto RGB and transfers mass back onto the WD until it reaches the Chandrasekhar limit ($1.4\,M_\odot$), triggering degenerate carbon ignition and thermonuclear runaway.
+- Physical mechanism (slides 38-39): low-mass binary ($< 8\,M_\odot$; Raghavan+10: 44% of solar-type stars are in multiple systems, 33% in pairs). Star A evolves onto RGB, fills Roche lobe, loses envelope to become a C/O white dwarf; star B evolves onto RGB and transfers mass back onto the WD until it reaches the Chandrasekhar limit ($1.4\,M_\odot$), triggering degenerate carbon ignition and thermonuclear runaway.
 - Calibration and standardization (slides 40-41): calibrated in hosts with known DM (e.g. 27 Cepheids in IC 4182, Sandage+92). Peak brightness correlates with post-peak decline rate via $^{56}\text{Ni}$ yield (Phillips+93), making SNe Ia **standardizable** candles.
 - Rates and limitations (slides 43-44): $\sim 2 \times 10^{11}$ galaxies $\times (3 \times 10^{-3}\text{ yr}^{-1}) \sim 6 \times 10^8$ SN Ia/yr in the observable Universe, but only hundreds (nearby), thousands ($0.1 < z < 1$), or dozens ($z > 1$) are observed per year. Not every galaxy hosts a SN Ia, so redshifts are needed to go further.
 
@@ -169,10 +172,10 @@ Transverse comoving distance $D_M = D_C$ for a flat universe ($\Omega_k = 0$).
   $$K = -2.5\log_{10}\!\left[(1+z)\frac{L_{\nu(1+z)}}{L_\nu}\right] = -2.5\log_{10}\!\left[\frac{1}{1+z}\frac{L_{\lambda/(1+z)}}{L_\lambda}\right]$$
   - Notes (slides 74-75): always defined between two photometric bands (e.g. observed $K$-band at $2.2\,\mu$m samples rest $J$-band at $1.1\,\mu$m for $z \sim 1$); does not apply to integrated spectral line fluxes; **negative K-correction in the sub-mm** (1100 $\mu$m, C. Casey) makes high-$z$ dusty galaxies nearly constant in flux across $z \sim 1-8$.
 
-![obs26_dist-70.png](../../../assets/images/obs26_dist-70.png)
+![obs26 dist-70](../../../assets/images/obs26_dist-70.png)
 *Redshift shift and 2x wavelength stretch of a galaxy spectrum from $z=0$ to $z=1$ across fixed photometric bands (Cassata, Observational Astrophysics 2026, slide 70).*
 
-![obs26_dist-75.png](../../../assets/images/obs26_dist-75.png)
+![obs26 dist-75](../../../assets/images/obs26_dist-75.png)
 *Negative K-correction in the sub-millimeter (1100 micron) compensating distance dimming at high redshift (Cassata, Observational Astrophysics 2026, slide 75).*
 
 - **Surface brightness dimming** (slides 76-77; see [[Surface brightness dimming]]): in a static universe $SB \propto F/\Omega = \text{const}$, but in an expanding universe $F = L/(4\pi D_L^2)$ and $\Omega = A/D_A^2$ give
@@ -195,6 +198,7 @@ Dimming $\Delta\mu$: $3.0$ ($z=1$), $4.8$ ($z=2$), $7.8$ ($z=5$), $10.4\text{ ma
 - [[Distance ladder derivations]]
 - [[Radial comoving distance]]
 - [[Angular diameter distance]]
+- [[2026_Distance_ladder_problems]]
 - [[Luminosity distance]]
 - [[K-correction]]
 - [[Surface brightness dimming]]

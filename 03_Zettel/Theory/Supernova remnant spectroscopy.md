@@ -68,10 +68,10 @@ the Crab is **the** prototype pulsar wind nebula, key calibrator for high-energy
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide34_example_of_supernova_remnant_m1.png](../../assets/images/spec_slide34_example_of_supernova_remnant_m1.png)
+![spec slide34 example of supernova remnant m1](../../assets/images/spec_slide34_example_of_supernova_remnant_m1.png)
 *Supernova remnant M1, Ciroi's slides* (slide 34)
 
-![wiki_Crab_Nebula.png](../../assets/images/wiki_Crab_Nebula.png)
+![wiki Crab Nebula](../../assets/images/wiki_Crab_Nebula.png)
 *lead figure of the Wikipedia article [Supernova remnant](https://en.wikipedia.org/wiki/Supernova_remnant). [Crab Nebula.jpg](https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg), NASA, ESA, J. Hester and A. Loll (Arizona State University), Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -88,24 +88,16 @@ the Crab is **the** prototype pulsar wind nebula, key calibrator for high-energy
 - [[Photoionisation balance]]
 - [[Cosmic star formation history]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Supernova remnant|500](https://commons.wikimedia.org/wiki/Special:FilePath/Crab_Nebula.jpg?width=600)
-*Lead figure of the Wikipedia article Supernova remnant* ([Commons file page](https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg), NASA, ESA, J. Hester and A. Loll (Arizona State University), Public domain, as used on the Wikipedia article [Supernova remnant](https://en.wikipedia.org/wiki/Supernova_remnant))
-
-- **Supernova remnant**. "A supernova remnant (SNR) is the structure resulting from the explosion of a star in a supernova. The supernova remnant is bounded by an expanding shock wave. It consists of ejected material expanding from the explosion, and the interstellar material it sweeps up and shocks along the way." ([Wikipedia](https://en.wikipedia.org/wiki/Supernova_remnant))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Supernova spectroscopy]]
 - [[Synchrotron continuum]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

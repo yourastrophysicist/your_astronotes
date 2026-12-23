@@ -67,35 +67,24 @@ Cecilia Payne's insight: **stars are essentially the same composition. The diver
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide22_stellar_classification_padre_angelo_secchi.png](../../assets/images/spec_slide22_stellar_classification_padre_angelo_secchi.png)
-*Secchi's classes, Ciroi's slides* (Ciroi's slides, slide 22)
+![spec slide22 stellar classification padre angelo secchi](../../assets/images/spec_slide22_stellar_classification_padre_angelo_secchi.png)
+*Secchi's classes, Ciroi's slides* (slide 22)
 
-![spec_slide23_henry_draper_1837_1882_edward.png](../../assets/images/spec_slide23_henry_draper_1837_1882_edward.png)
-*Draper and Pickering, Harvard 1899, Ciroi's slides* (Ciroi's slides, slide 23)
+![spec slide23 henry draper 1837 1882 edward](../../assets/images/spec_slide23_henry_draper_1837_1882_edward.png)
+*Draper and Pickering, Harvard 1899, Ciroi's slides* (slide 23)
 
-![spec_slide24_1890_draper_catalogue_of_stellar.png](../../assets/images/spec_slide24_1890_draper_catalogue_of_stellar.png)
-*Draper Catalogue 1890 and Fleming's classes, Ciroi's slides* (Ciroi's slides, slide 24)
+![spec slide24 1890 draper catalogue of stellar](../../assets/images/spec_slide24_1890_draper_catalogue_of_stellar.png)
+*Draper Catalogue 1890 and Fleming's classes, Ciroi's slides* (slide 24)
 
-![spec_slide25_annie_jump_cannon_1863_1941.png](../../assets/images/spec_slide25_annie_jump_cannon_1863_1941.png)
-*Annie Jump Cannon, Ciroi's slides* (Ciroi's slides, slide 25)
+![spec slide25 annie jump cannon 1863 1941](../../assets/images/spec_slide25_annie_jump_cannon_1863_1941.png)
+*Annie Jump Cannon, Ciroi's slides* (slide 25)
 
-![spec_slide27_cecilia_payne_gaposchkin_1900_1979.png](../../assets/images/spec_slide27_cecilia_payne_gaposchkin_1900_1979.png)
-*Cecilia Payne-Gaposchkin, Ciroi's slides* (Ciroi's slides, slide 27)
+![spec slide27 cecilia payne gaposchkin 1900 1979](../../assets/images/spec_slide27_cecilia_payne_gaposchkin_1900_1979.png)
+*Cecilia Payne-Gaposchkin, Ciroi's slides* (slide 27)
 
-![spec_slide28_yerkes_observatory_staff_1938_philip.png](../../assets/images/spec_slide28_yerkes_observatory_staff_1938_philip.png)
-*Yerkes, Morgan, Keenan and Kellman (MK system), Ciroi's slides* (Ciroi's slides, slide 28)
+![spec slide28 yerkes observatory staff 1938 philip](../../assets/images/spec_slide28_yerkes_observatory_staff_1938_philip.png)
+*Yerkes, Morgan, Keenan and Kellman (MK system), Ciroi's slides* (slide 28)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/HR-diag-no-text-2.svg?width=600)
-*Lead figure of the Wikipedia article Stellar classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:HR-diag-no-text-2.svg), User:Spacepotato, CC BY-SA 3.0, as used on the Wikipedia article [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification))
-
-- **Stellar classification**. "In astronomy, stellar classification is the classification of stars based on their spectral characteristics. Electromagnetic radiation from the star is analyzed by splitting it with a prism or diffraction grating into a spectrum exhibiting the rainbow of colors interspersed with spectral lines." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -110,6 +99,10 @@ Cecilia Payne's insight: **stars are essentially the same composition. The diver
 - [[Calcium and CaII H+K]]
 
 
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slides 22, 23, 24, 25, 27, 28
 
 ## Linked References
 

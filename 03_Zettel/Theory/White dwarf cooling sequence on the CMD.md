@@ -4,7 +4,7 @@ title: "White dwarf cooling sequence on the CMD"
 ---
 the **white dwarf cooling sequence (WDCS)** is the locus of [[White dwarf overview\|white dwarfs]] on a [[Color-magnitude diagrams of clusters\|color-magnitude diagram]]. it appears below the main sequence at faint magnitudes, extending $\sim 5$-$8$ mag from $M_V \sim 10$ (newly formed hot WDs) to $M_V \sim 16$-$18$ (oldest cooled WDs). because WDs evolve by simple **passive cooling**, the WDCS provides an **independent age clock** that complements the main sequence turn-off.
 
-![L06_p05_stellar_evolution_CMD-05.png](../../assets/images/L06_p05_stellar_evolution_CMD-05.png)
+![L06 p05 stellar evolution CMD-05](../../assets/images/L06_p05_stellar_evolution_CMD-05.png)
 
 ## location on the CMD
 
@@ -15,7 +15,7 @@ a typical CMD of a globular cluster shows the WDCS as a faint, blueward-curving 
 - at $T_{\rm eff} < 5000$ K, hydrogen-rich atmospheres turn **bluer** again due to **collision-induced absorption (CIA)** of H$_2$ in the IR;
 - the WDCS thus has a characteristic **hook** at faint magnitudes (see [[WDCS turn to blue and CIA]]).
 
-![L06_p07_WD_blueturn-07.png](../../assets/images/L06_p07_WD_blueturn-07.png)
+![L06 p07 WD blueturn-07](../../assets/images/L06_p07_WD_blueturn-07.png)
 
 ## age dating from the WDCS luminosity function
 
@@ -27,7 +27,7 @@ the most powerful use of the WDCS is to date a cluster from the **luminosity fun
 
 this method is independent of the main sequence turn-off age (which depends on stellar interior physics) and provides a powerful cross-check.
 
-![L06_p13_NGC6397_WDage-13.png](../../assets/images/L06_p13_NGC6397_WDage-13.png)
+![L06 p13 NGC6397 WDage-13](../../assets/images/L06_p13_NGC6397_WDage-13.png)
 
 ## NGC 6397: the calibration cluster
 
@@ -53,7 +53,7 @@ the agreement is excellent + within the uncertainties. this is one of the **triu
 
 so the two methods are **complementary**, with different systematic errors. agreement between them gives confidence in absolute cluster ages.
 
-![L06_p21_age_FeH_relation-21.png](../../assets/images/L06_p21_age_FeH_relation-21.png)
+![L06 p21 age FeH relation-21](../../assets/images/L06_p21_age_FeH_relation-21.png)
 
 ## practical observational challenges
 
@@ -66,7 +66,7 @@ constructing the WDCS in a globular cluster is observationally extreme:
 
 clusters with published WDCS ages: NGC 6397, NGC 6791, M4, NGC 6752, 47 Tuc.
 
-![L06_p17_WDCS_47Tuc-17.png](../../assets/images/L06_p17_WDCS_47Tuc-17.png)
+![L06 p17 WDCS 47Tuc-17](../../assets/images/L06_p17_WDCS_47Tuc-17.png)
 
 ## the metallicity advantage
 
@@ -127,121 +127,112 @@ it also provides a key constraint on the early Galactic formation: GC ages tell 
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![L06_p07_WD_blueturn.png](../../assets/images/L06_p07_WD_blueturn.png)
+![L06 p07 WD blueturn](../../assets/images/L06_p07_WD_blueturn.png)
 *Figure P06-01: L06_p07_WD_blueturn.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![L06_p11_white_dwarf_HRD-11.png](../../assets/images/L06_p11_white_dwarf_HRD-11.png)
+![L06 p11 white dwarf HRD-11](../../assets/images/L06_p11_white_dwarf_HRD-11.png)
 *Figure P06-02: L06_p11_white_dwarf_HRD-11.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![L06_p12_WD_cooling_age-12.png](../../assets/images/L06_p12_WD_cooling_age-12.png)
+![L06 p12 WD cooling age-12](../../assets/images/L06_p12_WD_cooling_age-12.png)
 *Figure P06-03: L06_p12_WD_cooling_age-12.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![L06_p13_NGC6397_WDage.png](../../assets/images/L06_p13_NGC6397_WDage.png)
+![L06 p13 NGC6397 WDage](../../assets/images/L06_p13_NGC6397_WDage.png)
 *Figure P06-04: L06_p13_NGC6397_WDage.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![L06_p17_WDCS_47Tuc.png](../../assets/images/L06_p17_WDCS_47Tuc.png)
+![L06 p17 WDCS 47Tuc](../../assets/images/L06_p17_WDCS_47Tuc.png)
 *Figure P06-05: L06_p17_WDCS_47Tuc.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![L06_p19_isochrones_metallicity-19.png](../../assets/images/L06_p19_isochrones_metallicity-19.png)
+![L06 p19 isochrones metallicity-19](../../assets/images/L06_p19_isochrones_metallicity-19.png)
 *Figure P06-06: L06_p19_isochrones_metallicity-19.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![L06_p19_isochrones_metallicity.png](../../assets/images/L06_p19_isochrones_metallicity.png)
+![L06 p19 isochrones metallicity](../../assets/images/L06_p19_isochrones_metallicity.png)
 *Figure P06-07: L06_p19_isochrones_metallicity.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![L06_p21_age_FeH_relation.png](../../assets/images/L06_p21_age_FeH_relation.png)
+![L06 p21 age FeH relation](../../assets/images/L06_p21_age_FeH_relation.png)
 *Figure P06-08: L06_p21_age_FeH_relation.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_01.png](../../assets/images/LAntonino_p06_01.png)
+![LAntonino p06 01](../../assets/images/LAntonino_p06_01.png)
 *Figure P06-09: LAntonino_p06_01.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_02.png](../../assets/images/LAntonino_p06_02.png)
+![LAntonino p06 02](../../assets/images/LAntonino_p06_02.png)
 *Figure P06-10: LAntonino_p06_02.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_03.png](../../assets/images/LAntonino_p06_03.png)
+![LAntonino p06 03](../../assets/images/LAntonino_p06_03.png)
 *Figure P06-11: LAntonino_p06_03.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_04.png](../../assets/images/LAntonino_p06_04.png)
+![LAntonino p06 04](../../assets/images/LAntonino_p06_04.png)
 *Figure P06-12: LAntonino_p06_04.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_05.png](../../assets/images/LAntonino_p06_05.png)
+![LAntonino p06 05](../../assets/images/LAntonino_p06_05.png)
 *Figure P06-13: LAntonino_p06_05.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_06.png](../../assets/images/LAntonino_p06_06.png)
+![LAntonino p06 06](../../assets/images/LAntonino_p06_06.png)
 *Figure P06-14: LAntonino_p06_06.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_07.png](../../assets/images/LAntonino_p06_07.png)
+![LAntonino p06 07](../../assets/images/LAntonino_p06_07.png)
 *Figure P06-15: LAntonino_p06_07.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_08.png](../../assets/images/LAntonino_p06_08.png)
+![LAntonino p06 08](../../assets/images/LAntonino_p06_08.png)
 *Figure P06-16: LAntonino_p06_08.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_09.png](../../assets/images/LAntonino_p06_09.png)
+![LAntonino p06 09](../../assets/images/LAntonino_p06_09.png)
 *Figure P06-17: LAntonino_p06_09.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_10.png](../../assets/images/LAntonino_p06_10.png)
+![LAntonino p06 10](../../assets/images/LAntonino_p06_10.png)
 *Figure P06-18: LAntonino_p06_10.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_11.png](../../assets/images/LAntonino_p06_11.png)
+![LAntonino p06 11](../../assets/images/LAntonino_p06_11.png)
 *Figure P06-19: LAntonino_p06_11.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_12.png](../../assets/images/LAntonino_p06_12.png)
+![LAntonino p06 12](../../assets/images/LAntonino_p06_12.png)
 *Figure P06-20: LAntonino_p06_12.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_13.png](../../assets/images/LAntonino_p06_13.png)
+![LAntonino p06 13](../../assets/images/LAntonino_p06_13.png)
 *Figure P06-21: LAntonino_p06_13.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_14.png](../../assets/images/LAntonino_p06_14.png)
+![LAntonino p06 14](../../assets/images/LAntonino_p06_14.png)
 *Figure P06-22: LAntonino_p06_14.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_15.png](../../assets/images/LAntonino_p06_15.png)
+![LAntonino p06 15](../../assets/images/LAntonino_p06_15.png)
 *Figure P06-23: LAntonino_p06_15.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_16.png](../../assets/images/LAntonino_p06_16.png)
+![LAntonino p06 16](../../assets/images/LAntonino_p06_16.png)
 *Figure P06-24: LAntonino_p06_16.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_17.png](../../assets/images/LAntonino_p06_17.png)
+![LAntonino p06 17](../../assets/images/LAntonino_p06_17.png)
 *Figure P06-25: LAntonino_p06_17.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_18.png](../../assets/images/LAntonino_p06_18.png)
+![LAntonino p06 18](../../assets/images/LAntonino_p06_18.png)
 *Figure P06-26: LAntonino_p06_18.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_19.png](../../assets/images/LAntonino_p06_19.png)
+![LAntonino p06 19](../../assets/images/LAntonino_p06_19.png)
 *Figure P06-27: LAntonino_p06_19.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_20.png](../../assets/images/LAntonino_p06_20.png)
+![LAntonino p06 20](../../assets/images/LAntonino_p06_20.png)
 *Figure P06-28: LAntonino_p06_20.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_21.png](../../assets/images/LAntonino_p06_21.png)
+![LAntonino p06 21](../../assets/images/LAntonino_p06_21.png)
 *Figure P06-29: LAntonino_p06_21.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_22.png](../../assets/images/LAntonino_p06_22.png)
+![LAntonino p06 22](../../assets/images/LAntonino_p06_22.png)
 *Figure P06-30: LAntonino_p06_22.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_23.png](../../assets/images/LAntonino_p06_23.png)
+![LAntonino p06 23](../../assets/images/LAntonino_p06_23.png)
 *Figure P06-31: LAntonino_p06_23.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_24.png](../../assets/images/LAntonino_p06_24.png)
+![LAntonino p06 24](../../assets/images/LAntonino_p06_24.png)
 *Figure P06-32: LAntonino_p06_24.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
-![LAntonino_p06_25.png](../../assets/images/LAntonino_p06_25.png)
+![LAntonino p06 25](../../assets/images/LAntonino_p06_25.png)
 *Figure P06-33: LAntonino_p06_25.png — Observational data, CMD morphology, and diagnostics from Lecture 06 — White Dwarf Cooling Sequences & Cosmochronology.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![White dwarf|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_A_and_B_Hubble_photo.editted.PNG?width=600)
-*Placed pointer to Sirius B* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.editted.PNG), NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester); modified by Bokus, Public domain, as used on the Wikipedia article [White dwarf](https://en.wikipedia.org/wiki/White_dwarf))
-
-- **White dwarf**. "A white dwarf is a very dense type of star: in an Earth-sized volume, it packs a mass that is comparable to the Sun. A white dwarf radiates light from residual heat and eventual crystallization, not from nuclear fusion. Stars like the Sun, whose mass is not high enough to collapse into a neutron star or black hole, are expected to become white dwarf stars later in their evolution." ([Wikipedia](https://en.wikipedia.org/wiki/White_dwarf))
-- **Evolutionary and pulsational properties of white dwarf stars**. "Abridged. White dwarf stars are the final evolutionary stage of the vast majority of stars, including our Sun. The study of white dwarfs has potential applications to different fields of astrophysics." ([arXiv:1007.2659](https://arxiv.org/abs/1007.2659))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Asymptotic giant branch AGB]]
 - [[Binary stars in CMD]]
 - [[Stellar evolutionary phases on the CMD]]
 - [[Stellar_Astrophysics_MOC]]
+
 

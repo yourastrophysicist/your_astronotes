@@ -17,7 +17,8 @@ so ngVLA spans cm to mm. higher frequencies than SKA-Mid; lower than ALMA's mm r
 
 ## the science goals
 
-![ngVLA_Next_Generation_VLA.jpg](../../assets/images/ngVLA_Next_Generation_VLA.jpg)
+![ngVLA Next Generation VLA](../../assets/images/ngVLA_Next_Generation_VLA.jpg)
+
 
 complementary to SKA:
 

@@ -48,18 +48,22 @@ The source of the paradox lies in how each paradigm penalizes parameter space vo
 In cosmological tests (such as searching for non-zero spatial curvature $\Omega_k \ne 0$ or running of the spectral index $\alpha_s \ne 0$), large datasets can yield small $p$-values that actually support the simpler standard $\Lambda\text{CDM}$ model under Bayesian evidence.
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 04 Frequentist vs Bayesian Inference and Confidence Intervals
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[04_Frequentist_vs_Bayesian_Inference_and_Confidence_Intervals]]
 - [[Bayesian evidence and model selection]]
 - [[Savage-Dickey density ratio for nested model comparison]]
 
 
+
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 55 to 89
 
 ## Linked References
 
 - [[Bayesian evidence and model selection]]
 - [[Frequentist confidence intervals versus Bayesian credible regions]]
 - [[Savage-Dickey density ratio for nested model comparison]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

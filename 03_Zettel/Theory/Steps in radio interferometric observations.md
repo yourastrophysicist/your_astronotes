@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Steps_in_radio_interferometric_observations.jpg](../../assets/images/Steps_in_radio_interferometric_observations.jpg)
+![Steps in radio interferometric observations](../../assets/images/Steps_in_radio_interferometric_observations.jpg)
+
 
 Taking an image with a radio interferometer is not a simple point-and-shoot process. Because the array is spread across miles of terrain, the signals are heavily distorted by the atmosphere and by variations in the electronics of each individual antenna. To recover the true sky image, the observer must constantly switch away from their science target to look at known, bright reference sources.
 

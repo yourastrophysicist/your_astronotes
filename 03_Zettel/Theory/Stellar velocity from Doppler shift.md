@@ -77,7 +77,7 @@ at high $z$, the term "stellar velocity" is replaced by **redshift**. but veloci
 <!-- spec-figures -->
 ## Figures
 
-![wiki_Radialgeschwindigkeit.png](../../assets/images/wiki_Radialgeschwindigkeit.png)
+![wiki Radialgeschwindigkeit](../../assets/images/wiki_Radialgeschwindigkeit.png)
 *lead figure of the Wikipedia article [Radial velocity](https://en.wikipedia.org/wiki/Radial_velocity). [Radialgeschwindigkeit.gif](https://commons.wikimedia.org/wiki/File:Radialgeschwindigkeit.gif), Averse, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -92,21 +92,12 @@ at high $z$, the term "stellar velocity" is replaced by **redshift**. but veloci
 - [[Annual stellar parallax]]
 - [[Macroturbulence]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Radial velocity|500](https://commons.wikimedia.org/wiki/Special:FilePath/Radialgeschwindigkeit.gif?width=600)
-*Lead figure of the Wikipedia article Radial velocity* ([Commons file page](https://commons.wikimedia.org/wiki/File:Radialgeschwindigkeit.gif), Averse, Public domain, as used on the Wikipedia article [Radial velocity](https://en.wikipedia.org/wiki/Radial_velocity))
-
-- **Radial velocity**. "The radial velocity or line-of-sight velocity of a target with respect to an observer is the rate of change of the vector displacement between the two points. It is formulated as the vector projection of the target-observer relative velocity onto the relative direction or line-of-sight (LOS) connecting the two points. The radial speed or range rate is the temporal rate of the distance or range between the two points." ([Wikipedia](https://en.wikipedia.org/wiki/Radial_velocity))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Rotational broadening]]
@@ -115,4 +106,5 @@ at high $z$, the term "stellar velocity" is replaced by **redshift**. but veloci
 - [[Velocity dispersion from line width]]
 - [[Wavelength calibration]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

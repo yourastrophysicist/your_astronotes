@@ -4,7 +4,7 @@ title: "Galactic Center"
 ---
 at the exact dynamical center of the Milky Way, at a distance of $R_0 \approx 8.2$ kpc ($26,000$ light-years) in the constellation Sagittarius, sits **Sagittarius A*** (Sgr A*): a supermassive black hole of $4.15 \times 10^6 M_\odot$.
 
-![milkyway-38.png](../../assets/images/milkyway-38.png)
+![milkyway-38](../../assets/images/milkyway-38.png)
 
 ---
 
@@ -18,7 +18,7 @@ consequence: the Galactic Center was completely unobservable until the advent of
 1. **radio astronomy**: first detected by Karl Jansky in 1932. compact non-thermal radio source discovered in 1974 by Balick & Brown and named **Sgr A***.
 2. **near-infrared astronomy (NIR, $2.2\,\mu$m K-band)**: interstellar dust extinction drops to $A_K \approx 0.1 A_V \approx 3$ mag (dimming by only a factor of $15$).
 
-![milkyway-39.png](../../assets/images/milkyway-39.png)
+![milkyway-39](../../assets/images/milkyway-39.png)
 
 ---
 
@@ -30,7 +30,7 @@ starting in the early 1990s, two independent research teams tracked individual s
 
 using **diffraction-limited near-infrared speckle imaging** and **laser guide star adaptive optics** (compensating for atmospheric turbulence at $\sim 1000$ Hz), both teams tracked the closed Keplerian orbits of dozens of stars (the "S-stars").
 
-![milkyway-40.png](../../assets/images/milkyway-40.png)
+![milkyway-40](../../assets/images/milkyway-40.png)
 
 ---
 
@@ -61,7 +61,7 @@ subtending an angular diameter on the sky of $\sim 50\,\mu$as (directly imaged b
 
 for this landmark experimental proof, **Reinhard Genzel and Andrea Ghez were awarded the 2020 Nobel Prize in Physics** (shared with Roger Penrose).
 
-![milkyway-41.png](../../assets/images/milkyway-41.png)
+![milkyway-41](../../assets/images/milkyway-41.png)
 
 ---
 
@@ -82,17 +82,7 @@ the pericentre is 120 AU. no cluster of stars that massive can fit into that vol
 - [[Interstellar absorption]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galactic Center|500](https://commons.wikimedia.org/wiki/Special:FilePath/Galactic_Cntr_full_cropped.jpg?width=600)
-*Lead figure of the Wikipedia article Galactic Center* ([Commons file page](https://commons.wikimedia.org/wiki/File:Galactic_Cntr_full_cropped.jpg), 2MASS/G. Kopan, R. Hurt, Public domain, as used on the Wikipedia article [Galactic Center](https://en.wikipedia.org/wiki/Galactic_Center))
-
-- **Galactic Center**. "The Galactic Center is the barycenter of the Milky Way and a corresponding point on the rotational axis of the galaxy. Its central massive object is a supermassive black hole of about 4 million solar masses, which is called Sagittarius A*, part of which is a very compact radio source arising from a bright spot in the region around the black hole, near the event horizon." ([Wikipedia](https://en.wikipedia.org/wiki/Galactic_Center))
-- **The Galaxy in Context: Structural, Kinematic and Integrated Properties**. "Our Galaxy, the Milky Way, is a benchmark for understanding disk galaxies. It is the only galaxy whose formation history can be studied using the full distribution of stars from white dwarfs to supergiants. The oldest components provide us with unique insight into how galaxies form and evolve over billions of years." ([arXiv:1602.07702](https://arxiv.org/abs/1602.07702))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AGN spectroscopy]]
@@ -101,4 +91,5 @@ the pericentre is 120 AU. no cluster of stars that massive can fit into that vol
 - [[Supernovae and compact remnants]]
 - [[Velocity dispersion from line width]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

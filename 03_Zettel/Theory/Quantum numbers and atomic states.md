@@ -58,7 +58,7 @@ read as "principal $n$, multiplicity $2S+1$, term letter $L$, sublevel $J$, pari
 <!-- spec-figures -->
 ## Figures
 
-![wiki_Atomic_orbitals_n123_m_eigenstates.png](../../assets/images/wiki_Atomic_orbitals_n123_m_eigenstates.png)
+![wiki Atomic orbitals n123 m eigenstates](../../assets/images/wiki_Atomic_orbitals_n123_m_eigenstates.png)
 *lead figure of the Wikipedia article [Quantum number](https://en.wikipedia.org/wiki/Quantum_number). [Atomic orbitals n123 m-eigenstates.png](https://commons.wikimedia.org/wiki/File:Atomic_orbitals_n123_m-eigenstates.png), Geek3, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -78,27 +78,19 @@ read as "principal $n$, multiplicity $2S+1$, term letter $L$, sublevel $J$, pari
 
 ### Astronomical Spectroscopy Diagnostic Panels
 
-![spec_theory_p12.png](../../assets/images/spec_theory_p12.png)
+![spec theory p12](../../assets/images/spec_theory_p12.png)
 *Russell-Saunders LS coupling vector diagram: orbital angular momentum $\vec{L} = \sum \vec{\ell}_i$ and spin $\vec{S} = \sum \vec{s}_i$ coupling into total angular momentum $\vec{J} = \vec{L} + \vec{S}$.*
 
-![spec_theory_p28.png](../../assets/images/spec_theory_p28.png)
+
+![spec theory p28](../../assets/images/spec_theory_p28.png)
 *Grotrian energy level diagram of neutral and singly-ionized atoms, illustrating allowed electric dipole (E1) transitions.*
+
+
 
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 5, 6, 7
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Quantum number|500](https://commons.wikimedia.org/wiki/Special:FilePath/Atomic_orbitals_n123_m-eigenstates.png?width=600)
-*Lead figure of the Wikipedia article Quantum number* ([Commons file page](https://commons.wikimedia.org/wiki/File:Atomic_orbitals_n123_m-eigenstates.png), Geek3, CC BY-SA 4.0, as used on the Wikipedia article [Quantum number](https://en.wikipedia.org/wiki/Quantum_number))
-
-- **Quantum number**. "In quantum physics and chemistry, quantum numbers are quantities that characterize the possible states of the system. To fully specify the state of the electron in a hydrogen atom, four quantum numbers are needed. The traditional set of quantum numbers includes the principal, azimuthal, magnetic, and spin quantum numbers." ([Wikipedia](https://en.wikipedia.org/wiki/Quantum_number))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atomic term symbols]]
@@ -113,4 +105,5 @@ read as "principal $n$, multiplicity $2S+1$, term letter $L$, sublevel $J$, pari
 - [[Statistical weight g]]
 - [[jj coupling]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

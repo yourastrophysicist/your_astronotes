@@ -105,5 +105,5 @@ a common cause of bad images: incorrect bandpass leaves residual spectral struct
 
 ### Observational & Instrumental Diagnostics
 
-![Bandpass_calibration.jpg](../../assets/images/Bandpass_calibration.jpg)
+![Bandpass calibration](../../assets/images/Bandpass_calibration.jpg)
 *Interferometric bandpass calibration response curves across frequency channels, correcting instrumental gains and phase variations across the bandwidth.*

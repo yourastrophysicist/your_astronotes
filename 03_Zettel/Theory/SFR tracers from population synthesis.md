@@ -96,24 +96,17 @@ $$\log_{10} \mathrm{SFR}_{\rm Kroupa} = \log_{10} \mathrm{SFR}_{\rm Salpeter} - 
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sps-49.png](../../assets/images/obs_sps-49.png)
+![obs sps-49](../../assets/images/obs_sps-49.png)
 *Obs5 / Obs7 exam question: Estimating Star Formation Rate across multi-wavelength regimes.*
 
-![obs_sps-50.png](../../assets/images/obs_sps-50.png)
+![obs sps-50](../../assets/images/obs_sps-50.png)
 *Kennicutt (1998) calibrations: UV continuum, H-alpha emission, Far-Infrared (FIR) dust emission.*
 
-![obs_sps-51.png](../../assets/images/obs_sps-51.png)
+![obs sps-51](../../assets/images/obs_sps-51.png)
 *H-alpha SFR tracer: SFR(M_Sun/yr) = 7.9 x 10^(-42) * L(H-alpha) (erg/s), tracing ~10 Myr massive O/B stars.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Dust attenuation in synthetic populations]]
@@ -124,4 +117,5 @@ $$\log_{10} \mathrm{SFR}_{\rm Kroupa} = \log_{10} \mathrm{SFR}_{\rm Salpeter} - 
 - [[Stellar population synthesis]]
 - [[UV SFR tracer]]
 - [[Observational_Astrophysics_MOC]]
+
 

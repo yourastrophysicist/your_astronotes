@@ -376,32 +376,33 @@ Every single X-ray telescope diagram, detector schematic, XSPEC spectral fit, Sw
 
 | Image Asset | Diagnostic Category & Instrumental Physics | Primary Zettel Note |
 |---|---|---|
-| `j0529_quasar_p1_page.png` | Quasar J0529-4351 high-energy observations: $L_{\rm bol} \sim 10^{48}$ erg/s accretion disk, SED decomposition, and Eddington limit | [[Astrostatistics]] |
-| `j0529_quasar_p2_page.png` | Quasar J0529-4351 high-energy observations: $L_{\rm bol} \sim 10^{48}$ erg/s accretion disk, SED decomposition, and Eddington limit | [[Astrostatistics]] |
-| `j0529_quasar_p3_page.png` | Quasar J0529-4351 high-energy observations: $L_{\rm bol} \sim 10^{48}$ erg/s accretion disk, SED decomposition, and Eddington limit | [[Astrostatistics]] |
-| `j0529_quasar_p4_img1.png` | Quasar J0529-4351 high-energy observations: $L_{\rm bol} \sim 10^{48}$ erg/s accretion disk, SED decomposition, and Eddington limit | [[Astrostatistics]] |
-| `swift_m87_p1_page.png` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `swift_m87_p2_img1.jpeg` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `swift_m87_p2_img2.jpeg` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `swift_m87_p3_img1.png` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `swift_m87_p3_img2.png` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `swift_m87_p3_img3.png` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `swift_m87_p4_img1.png` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `swift_m87_p4_img2.png` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `swift_m87_p5_img1.png` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
-| `xmm_epic_p2_page.png` | XMM-Newton EPIC pn/MOS spectral fitting: ARF/RMF forward folding, Cash statistics, and Fe K$\alpha$ 6.4 keV line | [[Fitting]] |
-| `xmm_epic_p3_img1.png` | XMM-Newton EPIC pn/MOS spectral fitting: ARF/RMF forward folding, Cash statistics, and Fe K$\alpha$ 6.4 keV line | [[Fitting]] |
-| `xmm_epic_p4_img1.png` | XMM-Newton EPIC pn/MOS spectral fitting: ARF/RMF forward folding, Cash statistics, and Fe K$\alpha$ 6.4 keV line | [[Fitting]] |
-| `xmm_epic_p5_img1.jpeg` | XMM-Newton EPIC pn/MOS spectral fitting: ARF/RMF forward folding, Cash statistics, and Fe K$\alpha$ 6.4 keV line | [[Fitting]] |
-| `xray_detector_p1_img1.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
-| `xray_detector_p2_img1.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
-| `xray_detector_p2_img2.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
-| `xray_detector_p3_img1.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
-| `xray_detector_p3_img2.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
-| `xray_detector_p4_img1.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
-| `xray_detector_p4_img2.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
-| `xray_detector_p4_img3.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
-| `xray_detector_p5_page.png` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[j0529_quasar_p1_page.png]]` | Quasar J0529-4351 high-energy observations: $L_{\rm bol} \sim 10^{48}$ erg/s accretion disk, SED decomposition, and Eddington limit | [[Astrostatistics]] |
+| `![[j0529_quasar_p2_page.png]]` | Quasar J0529-4351 high-energy observations: $L_{\rm bol} \sim 10^{48}$ erg/s accretion disk, SED decomposition, and Eddington limit | [[Astrostatistics]] |
+| `![[j0529_quasar_p3_page.png]]` | Quasar J0529-4351 high-energy observations: $L_{\rm bol} \sim 10^{48}$ erg/s accretion disk, SED decomposition, and Eddington limit | [[Astrostatistics]] |
+| `![[j0529_quasar_p4_img1.png]]` | Quasar J0529-4351 high-energy observations: $L_{\rm bol} \sim 10^{48}$ erg/s accretion disk, SED decomposition, and Eddington limit | [[Astrostatistics]] |
+| `![[swift_m87_p1_page.png]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[swift_m87_p2_img1.jpeg]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[swift_m87_p2_img2.jpeg]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[swift_m87_p3_img1.png]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[swift_m87_p3_img2.png]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[swift_m87_p3_img3.png]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[swift_m87_p4_img1.png]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[swift_m87_p4_img2.png]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[swift_m87_p5_img1.png]]` | Swift XRT observation of M87: count map, PSF radial profile, light curve, or XSPEC powerlaw spectral fit | [[Point Spread Function (PSF)]] |
+| `![[xmm_epic_p2_page.png]]` | XMM-Newton EPIC pn/MOS spectral fitting: ARF/RMF forward folding, Cash statistics, and Fe K$\alpha$ 6.4 keV line | [[Fitting]] |
+| `![[xmm_epic_p3_img1.png]]` | XMM-Newton EPIC pn/MOS spectral fitting: ARF/RMF forward folding, Cash statistics, and Fe K$\alpha$ 6.4 keV line | [[Fitting]] |
+| `![[xmm_epic_p4_img1.png]]` | XMM-Newton EPIC pn/MOS spectral fitting: ARF/RMF forward folding, Cash statistics, and Fe K$\alpha$ 6.4 keV line | [[Fitting]] |
+| `![[xmm_epic_p5_img1.jpeg]]` | XMM-Newton EPIC pn/MOS spectral fitting: ARF/RMF forward folding, Cash statistics, and Fe K$\alpha$ 6.4 keV line | [[Fitting]] |
+| `![[xray_detector_p1_img1.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[xray_detector_p2_img1.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[xray_detector_p2_img2.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[xray_detector_p3_img1.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[xray_detector_p3_img2.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[xray_detector_p4_img1.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[xray_detector_p4_img2.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[xray_detector_p4_img3.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+| `![[xray_detector_p5_page.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
+
 
 ---
 
@@ -451,6 +452,7 @@ Every single X-ray telescope diagram, detector schematic, XSPEC spectral fit, Sw
   4. **Ancillary Response File (ARF)**, $A(E)$ [cm$^2$]: Contains the energy-dependent effective area: $A(E) = A_{\rm geo} \times R_{\rm mirror}^2(E) \times T_{\rm filter}(E) \times {\rm QE}(E) \times {\rm EEF}(r_{\rm src})$.
   5. **Redistribution Matrix File (RMF)**, $R(I, E)$ [dimensionless]: The probability that a photon of true energy $E$ is detected in instrumental channel $I$. Encodes detector gain, energy resolution, escape peaks, and fluorescent sub-threshold losses.
   6. **Fit Statistics**: For high counts ($C_I \ge 20$), use Pearson $\chi^2$: $\chi^2 = \sum_I \frac{(C_I - M_I)^2}{\sigma_I^2}$. For low counts ($C_I < 20$), Poisson statistics govern, use the **Cash statistic** (C-stat): $C = 2 \sum_I (M_I - C_I \ln M_I)$, which avoids bias from artificial data binning.
+
 
 ---
 

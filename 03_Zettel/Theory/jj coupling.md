@@ -42,16 +42,8 @@ most stellar spectroscopy is in the LS regime. but a few important cases:
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi's criterion is simple: spin-orbit coupling is weaker than spin-spin and orbit-orbit coupling in light atoms, generally $Z \le 30$, so LS holds. In heavier atoms, with a larger nuclear charge, spin-orbit becomes as strong as the other two and the $j$-$j$ scheme applies (Ciroi's notes, p. 6). The selection rules $\Delta L = 0, \pm1$ and $\Delta S = 0$ hold only in LS coupling (Ciroi's notes, p. 13).
+Ciroi's criterion is simple: spin-orbit coupling is weaker than spin-spin and orbit-orbit coupling in light atoms, generally $Z \le 30$, so LS holds. In heavier atoms, with a larger nuclear charge, spin-orbit becomes as strong as the other two and the $j$-$j$ scheme applies (notes p. 6). The selection rules $\Delta L = 0, \pm1$ and $\Delta S = 0$ hold only in LS coupling (notes p. 13).
 <!-- /ciroi-sync -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Angular momentum coupling**. "In quantum mechanics, angular momentum coupling is the procedure of constructing eigenstates of total angular momentum out of eigenstates of separate angular momenta. For instance, the orbit and spin of a single particle can interact through spin–orbit interaction, in which case the complete physical picture must include spin–orbit coupling." ([Wikipedia](https://en.wikipedia.org/wiki/Angular_momentum_coupling))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -60,6 +52,13 @@ Ciroi's criterion is simple: spin-orbit coupling is weaker than spin-spin and or
 - [[Atomic term symbols]]
 - [[Selection rules]]
 - [[Forbidden vs permitted vs semiforbidden transitions]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 6, 13
+
 ## Linked References
 
 - [[Forbidden vs permitted vs semiforbidden transitions]]

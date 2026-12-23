@@ -23,7 +23,7 @@ $$\boxed{\,K(z) \equiv (1+z)\,\frac{\int_{\rm band}\Phi(\nu)\,L[\nu(1+z)]\,d\nu}
 
 **checks.** $K = 1$ at $z = 0$. for $L_\nu \propto \nu^{-1}$ ($\nu L_\nu$ flat) $K = 1$ at all $z$. the notes' $K$ is multiplicative: $K > 1$ means the source is brighter than the naive estimate.
 
-![obscos_notes_s0_p027.png](../../assets/images/obscos_notes_s0_p027.png)
+![obscos notes s0 p027](../../assets/images/obscos_notes_s0_p027.png)
 *The K-correction definition (top) and a $z = 1$ galaxy SED: the band observed at the red arrow collects light emitted at shorter rest wavelengths, as the blue arrows show (course notes, Section 0, p. 0.27; Rodighiero slides, Chapter 0, slide 46).*
 
 ## in magnitudes
@@ -91,10 +91,10 @@ V band (550 nm) at $z = 0.5$: the photons were emitted at $550/1.5 = 367$ nm, th
 - Hogg et al. 2002, The K correction, [arXiv:astro-ph/0210394](https://arxiv.org/abs/astro-ph/0210394)
 - Blanton and Roweis 2007, [arXiv:astro-ph/0606170](https://arxiv.org/abs/astro-ph/0606170)
 
-![obs26_dist-70.png](../../assets/images/obs26_dist-70.png)
+![obs26 dist-70](../../assets/images/obs26_dist-70.png)
 *Spectrum shifted redward (R-band to J-band) and stretched by 2x at z = 1 across fixed photometric bands (Cassata, Observational Astrophysics 2026, slide 70).*
 
-![obs26_dist-75.png](../../assets/images/obs26_dist-75.png)
+![obs26 dist-75](../../assets/images/obs26_dist-75.png)
 *Negative K-correction in the sub-millimeter (1100 micron) (Cassata, Observational Astrophysics 2026, slide 75).*
 
 ## see also
@@ -113,25 +113,25 @@ V band (550 nm) at $z = 0.5$: the photons were emitted at $550/1.5 = 367$ nm, th
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-117.png](../../assets/images/obs_rad-117.png)
+![obs rad-117](../../assets/images/obs_rad-117.png)
 *K-correction concept: observing redshifted rest-frame spectrum through fixed bandpass.*
 
-![obs_rad-118.png](../../assets/images/obs_rad-118.png)
+![obs rad-118](../../assets/images/obs_rad-118.png)
 *Mathematical definition: m_obs(z) = M_rest + 5 log10(d_L / 10 pc) + K(z).*
 
-![obs_rad-119.png](../../assets/images/obs_rad-119.png)
+![obs rad-119](../../assets/images/obs_rad-119.png)
 *Filter bandpass compression factor (1 + z) in frequency.*
 
-![obs_rad-120.png](../../assets/images/obs_rad-120.png)
+![obs rad-120](../../assets/images/obs_rad-120.png)
 *K-correction across different galaxy spectral types (E/S0 vs Spiral vs Starburst).*
 
-![obs_rad-121.png](../../assets/images/obs_rad-121.png)
+![obs rad-121](../../assets/images/obs_rad-121.png)
 *Color-dependent K-correction curves in SDSS ugriz passbands.*
 
-![obs_rad-122.png](../../assets/images/obs_rad-122.png)
+![obs rad-122](../../assets/images/obs_rad-122.png)
 *Negative K-correction in sub-millimeter astronomy: Rayleigh-Jeans to Wien slope matching (1 + z)^4.*
 
-![obs_rad-123.png](../../assets/images/obs_rad-123.png)
+![obs rad-123](../../assets/images/obs_rad-123.png)
 *Sub-mm flux density remaining almost constant from z = 1 to z = 8.*
 
 ## changes 2026-11-29
@@ -139,13 +139,7 @@ V band (550 nm) at $z = 0.5$: the photons were emitted at $550/1.5 = 367$ nm, th
 - replaced the unchecked $F_\lambda$ formula with the notes' definition (frequency form) and the slide's magnitude form; fixed "Wien tail" to Rayleigh-Jeans side for the sub-mm case; added sign-convention note, figure, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **K correction**. "K correction is a process for converting measurements of astronomical objects into their respective rest frames. The correction acts on that object's observed magnitude (or equivalently, its flux). Because astronomical observations often measure through a single filter or bandpass, observers only measure a fraction of the total spectrum, redshifted into the frame of the observer." ([Wikipedia](https://en.wikipedia.org/wiki/K_correction))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[1Vmax estimator]]

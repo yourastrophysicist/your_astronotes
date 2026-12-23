@@ -79,11 +79,11 @@ Because of its moderate distance, Virgo played a pivotal role in resolving the 2
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-![virgo_cluster_subclusters_map.png](../../assets/images/virgo_cluster_subclusters_map.png)
+![virgo cluster subclusters map](../../assets/images/virgo_cluster_subclusters_map.png)
 
 *Virgo substructure on the sky. Galaxy positions are real (J2000). Circles mark the subclusters schematically: cluster A around M87 (v ≈ 1300 km/s, X-ray core, about 4×10¹⁴ M☉), cluster B around M49 (v ≈ 1000 km/s), and the M86 group (v ≈ −240 km/s), falling in from behind M87.*
 
-![ram_pressure_truncated_hi_disk.png](../../assets/images/ram_pressure_truncated_hi_disk.png)
+![ram pressure truncated hi disk](../../assets/images/ram_pressure_truncated_hi_disk.png)
 
 *Ram-pressure stripping in a Virgo spiral, schematic: the stellar disk is unperturbed, while H I is removed beyond R_HI ≈ 0.4 R₂₅, where P_ram exceeds the restoring force 2πGΣ*Σ_gas.*
 
@@ -131,29 +131,21 @@ Because of its moderate distance, Virgo played a pivotal role in resolving the 2
 
 ## 8. Course Slides and Figures
 
-![gal_lg-17.png](../../assets/images/gal_lg-17.png)
+![gal lg-17](../../assets/images/gal_lg-17.png)
 *Figure 1 - Large-scale optical image of the Virgo cluster core highlighting M87 and Markarian's Chain.*
 
-![gal_lg-20.png](../../assets/images/gal_lg-20.png)
+![gal lg-20](../../assets/images/gal_lg-20.png)
 *Figure 2 - X-ray map from ROSAT showing Cluster A and Cluster B sub-structures.*
 
-![gal_lg-25.png](../../assets/images/gal_lg-25.png)
+![gal lg-25](../../assets/images/gal_lg-25.png)
 *Figure 3 - VLA H I contours showing truncated disks and ram-pressure stripped tails in Virgo spirals.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Virgo Cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Virgo_Cluster_taken_by_Vera_C._Rubin_%28noirlab2521a%29.jpg?width=600)
-*Lead figure of the Wikipedia article Virgo Cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Virgo_Cluster_taken_by_Vera_C._Rubin_%28noirlab2521a%29.jpg), Credit: RubinObs/NOIRLab/SLAC/NSF/DOE/AURA, CC BY 4.0, as used on the Wikipedia article [Virgo Cluster](https://en.wikipedia.org/wiki/Virgo_Cluster))
-
-- **Virgo Cluster**. "The Virgo Cluster is a cluster of galaxies whose center is 53.8 ± 0.3 Mly (16.5 ± 0.1 Mpc) away in the constellation Virgo. Comprising approximately 1,300 (and possibly up to 2,000) member galaxies, the cluster forms the heart of the larger Virgo Supercluster, of which the Local Group (containing the Milky Way galaxy) is a member." ([Wikipedia](https://en.wikipedia.org/wiki/Virgo_Cluster))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Coma cluster]]
 - [[Local Group galaxies]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

@@ -15,7 +15,7 @@ at present, a $\Lambda$ term fits the most data.
 still our most direct evidence that the universe is expanding. at low redshift, the linear Hubble law:
 $$v = H_0 d, \qquad z \simeq v/c$$
 
-![intro-30.png](../../assets/images/intro-30.png)
+![intro-30](../../assets/images/intro-30.png)
 
 (Hubble's original 1929 plot. velocities should be in km/s, distances in Mpc. the solid line is the fit to corrected points.)
 
@@ -39,11 +39,11 @@ so $d_L(z)$ depends on the *content* of the universe. measuring $d_L$ at multipl
 
 to measure $d_L$ at high $z$ I need **standard candles**: objects of known intrinsic brightness. apparent brightness then gives distance.
 
-![intro-31.png](../../assets/images/intro-31.png)
+![intro-31](../../assets/images/intro-31.png)
 
 Cepheid variables have a period-luminosity relation calibrated to thousands of stars within $\sim 20$ Mpc by HST. they anchor distances to galaxies that host SN Ia. SN Ia in turn extend out to $z \sim 1$ and beyond.
 
-![intro-32.png](../../assets/images/intro-32.png)
+![intro-32](../../assets/images/intro-32.png)
 
 of all the candles (I-band Tully-Fisher, fundamental plane, surface brightness fluctuations, SN II, SN Ia), **SN Ia have the smallest dispersion and reach the highest redshifts**. the bottom panel shows that beyond $\sim 100$ Mpc, $H_0 \approx 72$ flattens out, confirming linear Hubble flow at low z.
 
@@ -53,7 +53,7 @@ of all the candles (I-band Tully-Fisher, fundamental plane, surface brightness f
 
 at high z the SN Ia turn out to be **fainter** than they should be in any matter-only or open universe. they sit on a curve with $\Omega_M = 0.28, \Omega_\Lambda = 0.72$. this is the 1998 Perlmutter / Riess / Schmidt result that earned the 2011 Nobel.
 
-![intro-33.png](../../assets/images/intro-33.png)
+![intro-33](../../assets/images/intro-33.png)
 
 small-z expansion of the luminosity distance:
 $$d_L = \frac{c}{H_0}\left[z + \tfrac12(1 - q_0) z^2 + \cdots\right], \qquad q_0 = -\frac{\ddot a(t_0) a_0}{\dot a(t_0)^2}$$
@@ -65,7 +65,7 @@ $$\boxed{\,\Omega_\Lambda = 0.6847 \pm 0.0073\,}$$
 
 cosmological constant. consistent across SN Ia, BAO, and CMB.
 
-![intro-34.png](../../assets/images/intro-34.png)
+![intro-34](../../assets/images/intro-34.png)
 
 ---
 
@@ -82,9 +82,9 @@ but matter + radiation + neutrinos add up to only about $1/3$ of the critical de
 
 a cosmological constant is the limit $p = -\rho$ exactly. dark energy refers to a more general component with $p < -\rho/3$ that can evolve in time/space.
 
-![intro-35.png](../../assets/images/intro-35.png)
+![intro-35](../../assets/images/intro-35.png)
 
-![intro-36.png](../../assets/images/intro-36.png)
+![intro-36](../../assets/images/intro-36.png)
 
 ---
 
@@ -102,7 +102,7 @@ this is **clearly at odds** with independent age measurements:
 
 → the universe is $13.8 \times 10^9$ yr old. a cosmological constant adds the missing few Gyr by slowing down deceleration earlier (and accelerating later).
 
-![intro-37.png](../../assets/images/intro-37.png)
+![intro-37](../../assets/images/intro-37.png)
 
 ---
 
@@ -138,14 +138,7 @@ the vacuum energy density today is $\rho_\Lambda = \Omega_\Lambda\rho_c = 0.685 
 - [[Hubble law exact form]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Dark energy**. "In physical cosmology and astronomy, dark energy is a proposed form of energy that affects the universe on its largest scales. Its primary effect is to drive the accelerating expansion of the universe. It also slows the rate of structure formation." ([Wikipedia](https://en.wikipedia.org/wiki/Dark_energy))
-- **Observational Probes of Cosmic Acceleration**. "The accelerating expansion of the universe is the most surprising cosmological discovery in many decades, implying that the universe is dominated by some form of "dark energy" with exotic physical properties, or that Einstein's theory of gravity breaks down on cosmological scales." ([arXiv:1201.2434](https://arxiv.org/abs/1201.2434))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic_inventory_overview]]
@@ -160,4 +153,5 @@ the vacuum energy density today is $\rho_\Lambda = \Omega_\Lambda\rho_c = 0.685 
 - [[Supernova Hubble diagram]]
 - [[Type Ia supernovae as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

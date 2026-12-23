@@ -22,7 +22,7 @@ $$\eta = \frac{n_B}{n_\gamma} \approx 10^{-9} \qquad [5.18]$$
 (my check: $3.1\times10^{-7}/411 = 7.6\times10^{-10}$; with Planck's $\Omega_bh^2 = 0.0224$, $6.1\times10^{-10}$.)
 4. **invariance.** $n_\gamma$ and $n_B$ both scale as $a^{-3}$, so $\eta$ is a cosmic invariant as long as photons are not created or destroyed.
 
-![obscos_deck_ch5_s22.png](../../assets/images/obscos_deck_ch5_s22.png)
+![obscos deck ch5 s22](../../assets/images/obscos_deck_ch5_s22.png)
 *Spectral intensity $\nu I_\nu$ of the extragalactic background radiations today, from radio to gamma rays (CMB, far-IR FIB, near-IR/optical NIB, X-ray XRB, gamma-ray GRB). the CMB peak dominates by orders of magnitude, which is why only the CMB counts for $n_\gamma$ (Rodighiero slides, Chapter 5, slide 22; course notes, Section 5, p. 5.11).*
 
 **why it matters in the course.** the same $10^9$ is used twice: it lowers the recombination temperature from 157 000 K to $\sim 3000$ K (see [[Recombination]]) and it delays deuterium survival from $2.5\times10^{10}$ K to $\sim 10^9$ K (see [[Big Bang nucleosynthesis]]). in both cases only one photon per baryon above threshold is enough, and the Wien tail holds that one photon down to $kT \approx E/20$-$27$.
@@ -31,6 +31,7 @@ likely oral questions:
 1. *how many photons per baryon, and how do you estimate it?* $\sim 10^9$, from $n_\gamma \approx 411$ cm$^{-3}$ and $n_B \approx 3\times10^{-7}$ cm$^{-3}$.
 2. *why is it called the entropy per baryon?* the photon number density is proportional to the entropy density ($s \approx 7\,n_\gamma$ today with neutrinos included, $s = 1.8\,g_{\ast s}\,n_\gamma$), so $n_\gamma/n_B$ is entropy per baryon up to a constant.
 3. *why is it constant?* both densities dilute as $a^{-3}$, after $e^\pm$ annihilation.
+
 
 ---
 
@@ -53,7 +54,7 @@ $$\eta \approx 6 \times 10^{-10}$$
 
 so the universe contains **about one nucleon per billion photons**. it is overwhelmingly photon-dominated by number.
 
-![bbn-12.png](../../assets/images/bbn-12.png)
+![bbn-12](../../assets/images/bbn-12.png)
 
 ---
 
@@ -74,9 +75,9 @@ it **is** constant after $e^\pm$ annihilation (which transfers $e^\pm$ entropy t
 
 since BBN happens at $T \sim 0.3$ to $0.1$ MeV (well after $e^\pm$ annihilation), we can treat $\eta$ as a constant equal to its present value during all of BBN.
 
-![bbn-13.png](../../assets/images/bbn-13.png)
+![bbn-13](../../assets/images/bbn-13.png)
 
-![bbn-14.png](../../assets/images/bbn-14.png)
+![bbn-14](../../assets/images/bbn-14.png)
 
 ---
 
@@ -143,17 +144,7 @@ $\eta = 2.74 \times 10^{-8}\,\Omega_bh^2$. with $\Omega_bh^2 = 0.0224$, $\eta = 
 - [[Conservation of entropy in a comoving volume]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Baryon asymmetry|500](https://commons.wikimedia.org/wiki/Special:FilePath/ElectronPositronAnnihilation.svg?width=600)
-*Annihilation of a electron and a positron creating an off shell photon which decays into an new electron positron pair* ([Commons file page](https://commons.wikimedia.org/wiki/File:ElectronPositronAnnihilation.svg), Dirk Hünniger, Joel Holdsworth, CC BY-SA 3.0, as used on the Wikipedia article [Baryon asymmetry](https://en.wikipedia.org/wiki/Baryon_asymmetry))
-
-- **Baryon asymmetry**. "In physical cosmology, the baryon asymmetry problem, also known as the matter asymmetry problem or the matter–antimatter asymmetry problem, is the observed imbalance in baryonic matter and antibaryonic matter in the observable universe." ([Wikipedia](https://en.wikipedia.org/wiki/Baryon_asymmetry))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_NSE_initial_conditions]]
@@ -167,4 +158,5 @@ $\eta = 2.74 \times 10^{-8}\,\Omega_bh^2$. with $\Omega_bh^2 = 0.0224$, $\eta = 
 - [[Cosmic_inventory_photons_derivation]]
 - [[Saha equation and recombination]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

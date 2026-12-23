@@ -100,7 +100,7 @@ Observational analyses (Kormendy & Ho 2013) demonstrate that the Magorrian relat
 
 When sketching the Magorrian relation during the oral examination.
 
-![kormendy_ho_2013_mbh_mbulge.png](../../assets/images/kormendy_ho_2013_mbh_mbulge.png)
+![kormendy ho 2013 mbh mbulge](../../assets/images/kormendy_ho_2013_mbh_mbulge.png)
 
 *Black hole mass against bulge mass, Kormendy & Ho (2013) eq. 10: M•/10⁹ M☉ = 0.49 (M_bulge/10¹¹ M☉)^1.17, intrinsic scatter 0.28 dex, fitted to classical bulges and ellipticals. Pseudobulges do not follow it. [arXiv:1304.7762](https://arxiv.org/abs/1304.7762).*
 
@@ -147,43 +147,33 @@ When sketching the Magorrian relation during the oral examination.
 
 ## 7. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![gal_bh-11.png](../../assets/images/gal_bh-11.png)
+![gal bh-11](../../assets/images/gal_bh-11.png)
 *John Magorrian et al. (1998) - correlation between black hole mass and host galaxy bulge mass.*
 
-![gal_bh-12.png](../../assets/images/gal_bh-12.png)
+![gal bh-12](../../assets/images/gal_bh-12.png)
 *Mean mass ratio M_BH ~ 0.001 to 0.002 M_bulge (~0.1-0.2% of bulge stellar mass).*
 
-![gal_bh-13.png](../../assets/images/gal_bh-13.png)
+![gal bh-13](../../assets/images/gal_bh-13.png)
 *Co-evolution of supermassive black holes and host galaxies - self-regulated growth via AGN feedback.*
 
 ---
 
 ## 8. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_bh-69.png](../../assets/images/gal_bh-69.png)
+![gal bh-69](../../assets/images/gal_bh-69.png)
 
-![gal_bh-70.png](../../assets/images/gal_bh-70.png)
+![gal bh-70](../../assets/images/gal_bh-70.png)
 
-![gal_bh-71.png](../../assets/images/gal_bh-71.png)
+![gal bh-71](../../assets/images/gal_bh-71.png)
 
-![gal_bh-72.png](../../assets/images/gal_bh-72.png)
+![gal bh-72](../../assets/images/gal_bh-72.png)
 
-![gal_bh-73.png](../../assets/images/gal_bh-73.png)
+![gal bh-73](../../assets/images/gal_bh-73.png)
 
-![gal_bh-74.png](../../assets/images/gal_bh-74.png)
+![gal bh-74](../../assets/images/gal_bh-74.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![M–sigma relation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Msigma.jpg?width=600)
-*The M-sigma relation* ([Commons file page](https://commons.wikimedia.org/wiki/File:Msigma.jpg), Msigma at English Wikipedia, CC BY-SA 3.0, as used on the Wikipedia article [M–sigma relation](https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation))
-
-- **M–sigma relation**. "The M–sigma (or M–σ) relation is an empirical correlation between the stellar velocity dispersion σ of a galaxy bulge and the mass M of the supermassive black hole at its center. The M–σ relation was first presented in 1999 during a conference at the Institut d'Astrophysique de Paris in France by David Merritt." ([Wikipedia](https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation))
-- **Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies**. "We review the observed demographics and inferred evolution of supermassive black holes (BHs) found by dynamical modeling of spatially resolved kinematics. Most influential was the discovery of a tight correlation between BH mass and the velocity dispersion of the host-galaxy bulge." ([arXiv:1304.7762](https://arxiv.org/abs/1304.7762))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Faber-Jackson relation]]
@@ -196,4 +186,5 @@ When sketching the Magorrian relation during the oral examination.
 - [[Water maser BH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

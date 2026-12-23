@@ -23,7 +23,7 @@ $H_0$ only shifts the curve vertically (degenerate with $M$); the **shape** meas
 
 ## the discovery
 
-![obscos_notes_s0_p028.png](../../assets/images/obscos_notes_s0_p028.png)
+![obscos notes s0 p028](../../assets/images/obscos_notes_s0_p028.png)
 *Effective $m_B$ against $z$ for the Calan/Tololo low-$z$ SNe (yellow) and the Supernova Cosmology Project high-$z$ SNe (red), with curves for flat models $(\Omega_M, \Omega_\Lambda) = (0,1), (0.5,0.5), (1,0), (1.5,-0.5)$ and $\Lambda = 0$ models (course notes, Section 0, p. 0.28; Rodighiero slides, Chapter 0, slide 53; the layout matches Perlmutter et al. 1999, Fig. 1a).*
 
 - **High-Z Supernova Search Team** (Riess et al. 1998): 16 high-$z$ and 34 nearby SNe Ia. the high-$z$ SNe are "10% to 15% farther than expected" for $\Omega_m = 0.2$ without $\Lambda$; $\Omega_\Lambda > 0$ at $3.0\sigma$-$4.0\sigma$ with only $\Omega_m > 0$ assumed, and at $7\sigma$-$9\sigma$ with a flat prior.
@@ -35,20 +35,20 @@ Nobel Prize 2011: Perlmutter, Schmidt, Riess.
 
 ## the residual diagram and earlier deceleration
 
-![obscos_notes_s0_p029.png](../../assets/images/obscos_notes_s0_p029.png)
+![obscos notes s0 p029](../../assets/images/obscos_notes_s0_p029.png)
 *Hubble residuals $\Delta(m-M)$ relative to the empty ($\Omega = 0$) model: ground-discovered and HST-discovered SNe (top), binned (bottom), against $\Omega_M = 0.27$, $\Omega_\Lambda = 0.73$ (dashed), $\Omega_M = 1$ (lower solid), and grey-dust and evolution alternatives (course notes, Section 0, p. 0.29; Rodighiero slides, Chapter 0, slide 54; the figure matches Riess et al. 2004).*
 
 relative to the coasting (Milne) line, the residuals rise to about $+0.2$ mag at $z \approx 0.5$ (acceleration now) and turn back down at $z \gtrsim 1$ (deceleration earlier). Riess et al. 2004 used HST SNe at $z > 1.25$ to show this turnover, place the deceleration-acceleration transition at $z = 0.46 \pm 0.13$ in a simple model, and exclude "a simple model of evolution or dust as an alternative to dark energy": grey dust or luminosity evolution would keep the residuals rising.
 
 ## the modern Hubble diagram
 
-![suzuki_hubble_fig4.png](../../assets/images/suzuki_hubble_fig4.png)
+![suzuki hubble fig4](../../assets/images/suzuki_hubble_fig4.png)
 *Suzuki et al. (2012), Union2.1 compilation: distance modulus against redshift for 580 SNe Ia out to $z \approx 1.4$, colour-coded by source survey, with the best-fit flat $\Lambda$CDM curve (Suzuki et al. 2012, arXiv:1105.3470, Fig. 4).*
 
-![suzuki_hubble_fig5.png](../../assets/images/suzuki_hubble_fig5.png)
+![suzuki hubble fig5](../../assets/images/suzuki_hubble_fig5.png)
 *Suzuki et al. (2012): 68.3, 95.4 and 99.7% confidence contours in the $(\Omega_m, \Omega_\Lambda)$ plane from SNe (blue), BAO (green) and CMB (orange), and their combination, statistical errors only; "No Big Bang" region and the flat line marked (Suzuki et al. 2012, arXiv:1105.3470, Fig. 5).*
 
-![suzuki_hubble_fig6.png](../../assets/images/suzuki_hubble_fig6.png)
+![suzuki hubble fig6](../../assets/images/suzuki_hubble_fig6.png)
 *The same $(\Omega_m, \Omega_\Lambda)$ contours with systematic errors included: the SN contours widen, the combined constraint stays near $\Omega_m \approx 0.3$, $\Omega_\Lambda \approx 0.7$ (Suzuki et al. 2012, arXiv:1105.3470, Fig. 6).*
 
 the figures show the point of combining probes: SNe constrain roughly $\Omega_\Lambda - \Omega_m$ (acceleration), the CMB constrains $\Omega_m + \Omega_\Lambda$ (geometry), BAO mostly $\Omega_m$; the three cross near the flat line.
@@ -119,14 +119,7 @@ SN Ia absolute magnitudes are calibrated by: parallaxes of Milky Way Cepheids; C
 - fixed the captions of `suzuki_hubble_fig5.png` and `suzuki_hubble_fig6.png`: both are $(\Omega_m, \Omega_\Lambda)$ contour plots (Fig. 5 statistical only, Fig. 6 with systematics), not a magnitude-residual plot; corrected sample sizes of the 1998-99 papers (16 + 34 and 42 + Calan/Tololo, not "$\sim 50$ each at $z \sim 0.5$"); replaced the unsourced modern parameter list with Union2.1 and Pantheon+ abstract values; rewrote the confused "$z \gtrsim 1$ brighter than constant $\Lambda$" sentence; added the notes' figures (pp. 0.28-0.29).
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Type Ia supernova**. "A Type Ia supernova (read: "type one-A") is a supernova that occurs in binary systems (two stars orbiting one another) in which one of the stars is a white dwarf. The other star can be anything from a giant star to an even smaller white dwarf. Physically, carbon–oxygen white dwarfs with a low rate of rotation are limited to below 1.44 solar masses (M☉)." ([Wikipedia](https://en.wikipedia.org/wiki/Type_Ia_supernova))
-- **Observational clues to the progenitors of Type-Ia supernovae**. "Type-Ia supernovae (SNe Ia) are important distance indicators, element factories, cosmic-ray accelerators, kinetic-energy sources in galaxy evolution, and endpoints of stellar binary evolution. It has long been clear that a SN Ia must be the runaway thermonuclear explosion of a degenerate carbon-oxygen stellar core, most likely a white dwarf (WD)." ([arXiv:1312.0628](https://arxiv.org/abs/1312.0628))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Deceleration parameter]]

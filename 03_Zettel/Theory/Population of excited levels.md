@@ -36,7 +36,7 @@ the peak temperatures of various species line up exactly with the OBAFGKM sequen
 
 ## the user has plots showing this
 
-at `course materials`, plots of $f(T)$ vs $T$ for various species:
+at `~/Documents/2/spectroscopy/Plots-20260501/`, plots of $f(T)$ vs $T$ for various species:
 - `HI_pop_T.png`: H I in $n = 2$ vs $T$, peak around $10\,000$ K.
 - `HeI_HeII_pop_T.png`: He I and He II vs $T$, peaks at $\sim 20\,000$ and $\sim 40\,000$ K.
 - `MgI_pop_T.png`: Mg I in some excited level, peak at $\sim 5000$ K.
@@ -68,10 +68,10 @@ this is the punchline of **Cecilia Payne 1925**: stars are mostly H + He, and th
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-04_the_number_density_of_hydrogen_atoms.png](../../assets/images/spec_notes_fig2-04_the_number_density_of_hydrogen_atoms.png)
+![spec notes fig2-04 the number density of hydrogen atoms](../../assets/images/spec_notes_fig2-04_the_number_density_of_hydrogen_atoms.png)
 *Figure 2.4 of Ciroi's notes: The number density of hydrogen atoms populated at level n = 2 over the total as a function of temperature (in K).* (notes p. 25)
 
-![wiki_Boltzmann_distribution_graph.png](../../assets/images/wiki_Boltzmann_distribution_graph.png)
+![wiki Boltzmann distribution graph](../../assets/images/wiki_Boltzmann_distribution_graph.png)
 *lead figure of the Wikipedia article [Boltzmann distribution](https://en.wikipedia.org/wiki/Boltzmann_distribution). [Boltzmann distribution graph.svg](https://commons.wikimedia.org/wiki/File:Boltzmann_distribution_graph.svg), sonium, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -89,21 +89,12 @@ this is the punchline of **Cecilia Payne 1925**: stars are mostly H + He, and th
 - [[Stellar spectra and spectral classification]]
 - [[History of stellar classification]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 30, 31, 32, 33
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Boltzmann distribution|500](https://commons.wikimedia.org/wiki/Special:FilePath/Boltzmann_distribution_graph.svg?width=600)
-*occupation probability following a Boltzmann distribution depeding on the energy difference and temperature* ([Commons file page](https://commons.wikimedia.org/wiki/File:Boltzmann_distribution_graph.svg), sonium, CC BY-SA 4.0, as used on the Wikipedia article [Boltzmann distribution](https://en.wikipedia.org/wiki/Boltzmann_distribution))
-
-- **Boltzmann distribution**. "In statistical mechanics and mathematics, a Boltzmann distribution (also called Gibbs distribution) is a probability distribution or probability measure that gives the probability that a system will be in a certain state as a function of that state's energy and the temperature of the system." ([Wikipedia](https://en.wikipedia.org/wiki/Boltzmann_distribution))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Boltzmann equation in spectroscopy]]
@@ -117,4 +108,5 @@ this is the punchline of **Cecilia Payne 1925**: stars are mostly H + He, and th
 - [[Sodium population vs T]]
 - [[Why the Sequence OBAFGKM]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

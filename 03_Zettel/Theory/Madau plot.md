@@ -101,7 +101,7 @@ $$\boxed{\rho_{\rm SFR}(z) = 0.015 \, \frac{(1+z)^{2.7}}{1 + \left( \frac{1+z}{2
 
 When sketching the Madau plot on the blackboard.
 
-![madau_dickinson_2014_sfrd.png](../../assets/images/madau_dickinson_2014_sfrd.png)
+![madau dickinson 2014 sfrd](../../assets/images/madau_dickinson_2014_sfrd.png)
 
 *Cosmic star formation rate density from the Madau & Dickinson (2014) fit, eq. 15: ψ(z) = 0.015 (1+z)^2.7 / [1 + ((1+z)/2.9)^5.6] M☉ yr⁻¹ Mpc⁻³ (Salpeter IMF, dust corrected). The peak is at z = 1.86 with ψ = 0.13, about 3.5 Gyr after the Big Bang. Lookback times computed for flat ΛCDM, H₀ = 70, Ωm = 0.3. [arXiv:1403.0007](https://arxiv.org/abs/1403.0007).*
 
@@ -146,24 +146,17 @@ When sketching the Madau plot on the blackboard.
 
 ## 8. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![madau2014_SFR_history.png](../../assets/images/madau2014_SFR_history.png)
+![madau2014 SFR history](../../assets/images/madau2014_SFR_history.png)
 *The Cosmic Star Formation History (Madau Plot) - SFR density rho_SFR(z) from Madau & Dickinson (2014).*
 
-![bouwens2015_SFR_density.png](../../assets/images/bouwens2015_SFR_density.png)
+![bouwens2015 SFR density](../../assets/images/bouwens2015_SFR_density.png)
 *High-redshift cosmic SFR density evolution up to z ~ 10 (Bouwens et al. 2015).*
 
-![madau2014_stellar_mass.png](../../assets/images/madau2014_stellar_mass.png)
+![madau2014 stellar mass](../../assets/images/madau2014_stellar_mass.png)
 *Cosmic stellar mass density growth rho_*(z) obtained by integrating the Madau curve.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Cosmic Star Formation History**. "Over the past two decades, an avalanche of data from multiwavelength imaging and spectroscopic surveys has revolutionized our view of galaxy formation and evolution." ([arXiv:1403.0007](https://arxiv.org/abs/1403.0007))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Deep-field surveys]]
@@ -171,4 +164,5 @@ When sketching the Madau plot on the blackboard.
 - [[Schmidt-Kennicutt law]]
 - [[UV luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

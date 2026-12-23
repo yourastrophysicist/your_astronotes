@@ -4,9 +4,9 @@ title: "Stellar scaling relations"
 ---
 a star is a self-gravitating sphere of hot plasma held in long-term structural equilibrium by a delicate balance between inward gravitational force and outward thermal and radiation pressure gradients.
 
-![stellar-01.png](../../assets/images/stellar-01.png)
+![stellar-01](../../assets/images/stellar-01.png)
 
-![stellar-02.png](../../assets/images/stellar-02.png)
+![stellar-02](../../assets/images/stellar-02.png)
 
 ---
 
@@ -18,7 +18,7 @@ four fundamental macroscopic parameters completely characterize a non-rotating, 
 3. **Luminosity** $L$: total energy radiated into space per unit time ($L_\odot \approx 3.828 \times 10^{26}$ W).
 4. **Effective Temperature** $T_{\text{eff}}$: surface temperature defined by the Stefan-Boltzmann law.
 
-![stellar-03.png](../../assets/images/stellar-03.png)
+![stellar-03](../../assets/images/stellar-03.png)
 
 ---
 
@@ -32,11 +32,11 @@ $$\frac{L}{L_\odot} = \left(\frac{R}{R_\odot}\right)^2 \left(\frac{T_{\text{eff}
 
 consequence: if any two quantities of $(L, R, T_{\text{eff}})$ are known (e.g. $L$ from distance modulus and flux, $T_{\text{eff}}$ from spectral type or color index), the stellar radius $R$ is uniquely determined.
 
-![stellar-04.png](../../assets/images/stellar-04.png)
+![stellar-04](../../assets/images/stellar-04.png)
 
-![stellar-05.png](../../assets/images/stellar-05.png)
+![stellar-05](../../assets/images/stellar-05.png)
 
-![stellar-06.png](../../assets/images/stellar-06.png)
+![stellar-06](../../assets/images/stellar-06.png)
 
 ---
 
@@ -51,7 +51,7 @@ where the exponent $\alpha$ depends on the stellar mass range:
 - for low-mass stars ($0.43 M_\odot < M < 2 M_\odot$): $\alpha \approx 4.0$.
 - for very massive stars ($M > 20 M_\odot$): radiation pressure becomes significant in the core, flattening the relation toward $L \propto M^1$ (the Eddington limit).
 
-![stellar-07.png](../../assets/images/stellar-07.png)
+![stellar-07](../../assets/images/stellar-07.png)
 
 ### profound consequences of the steep mass-luminosity relation:
 1. **extreme brightness contrast**: a $10 M_\odot$ B-star has $L \approx 10^{3.5} L_\odot \approx 3160 L_\odot$. a $50 M_\odot$ O-star has $L > 10^5 L_\odot$. conversely, an $0.1 M_\odot$ M-dwarf has $L \approx 10^{-3.5} L_\odot \approx 3 \times 10^{-4} L_\odot$.
@@ -73,32 +73,26 @@ where the exponent $\alpha$ depends on the stellar mass range:
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-025.png](../../assets/images/obs_stars-025.png)
+![obs stars-025](../../assets/images/obs_stars-025.png)
 *Homology scaling relations from fundamental equations of stellar structure.*
 
-![obs_stars-026.png](../../assets/images/obs_stars-026.png)
+![obs stars-026](../../assets/images/obs_stars-026.png)
 *Hydrostatic equilibrium scaling: central pressure P_c proportional to M^2 / R^4.*
 
-![obs_stars-027.png](../../assets/images/obs_stars-027.png)
+![obs stars-027](../../assets/images/obs_stars-027.png)
 *Ideal gas law scaling: central temperature T_c proportional to M / R.*
 
-![obs_stars-028.png](../../assets/images/obs_stars-028.png)
+![obs stars-028](../../assets/images/obs_stars-028.png)
 *Radiative transport scaling with Kramers opacity: L proportional to M^5.5 R^(-0.5).*
 
-![obs_stars-029.png](../../assets/images/obs_stars-029.png)
+![obs stars-029](../../assets/images/obs_stars-029.png)
 *Radiative transport scaling with electron scattering opacity: L proportional to M^3.*
 
-![obs_stars-030.png](../../assets/images/obs_stars-030.png)
+![obs stars-030](../../assets/images/obs_stars-030.png)
 *Observed Mass-Luminosity relation: L proportional to M^3.5 for intermediate-mass stars.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Mass–luminosity relation**. "In astrophysics, the mass–luminosity relation is an empirical and theoretical relationship between a star's mass and its luminosity The relationship is represented by the equation: L L ⊙ = ( M M ⊙ ) a ${\frac {L}{L_{\odot }}}=\left({\frac {M}{M_{\odot }}}\right)^{a}$ where L☉ and M☉ are the luminosity and mass of the Sun and 1 < a < 6. The value a = 3.5 is commonly used for main-sequence stars." ([Wikipedia](https://en.wikipedia.org/wiki/Mass%E2%80%93luminosity_relation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Binary star evolution and mass transfer]]
@@ -116,4 +110,5 @@ where the exponent $\alpha$ depends on the stellar mass range:
 - [[Why hot massive stars dominate luminosity]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

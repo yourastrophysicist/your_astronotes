@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Theory_of_speckle_interferometry.jpg](../../assets/images/Theory_of_speckle_interferometry.jpg)
+![Theory of speckle interferometry](../../assets/images/Theory_of_speckle_interferometry.jpg)
+
 
 Normally a long exposure image through the atmosphere smears out into a blurry seeing disk. Labeyrie realized in 1970 that if you take an exposure fast enough to freeze the atmospheric motion, the resulting image is broken up into a random pattern of tiny speckles. Each individual speckle is actually a distorted copy of the diffraction-limited image.
 

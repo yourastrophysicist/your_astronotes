@@ -31,16 +31,20 @@ $$\sigma_{F_\star}^2 = \sum_{i \in \text{ap}} \sigma_I^2(x_i, y_i) + N_{\text{ap
 
 ## Related Notes
 - [[Curve of Growth in Stellar Photometry]]
-- Malavolta 05 - Local Background Subtraction and Aperture Photometry
+- [[Malavolta 05 - Local Background Subtraction and Aperture Photometry]]
 - [[Differential Photometry and Comparison Star Selection]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture05_aperture_photometry.pdf, pp. 6 to 9 and lecture_13_10_2026.pdf, slides 38 to 40
 
 ## Linked References
 
 - [[Laboratory Exercise - Star Centroiding and Aperture Photometry Pipeline]]
 - [[Star Centroiding via Marginal Profiles and 2D Gaussian Fitting]]
 - [[Curve of Growth in Stellar Photometry]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

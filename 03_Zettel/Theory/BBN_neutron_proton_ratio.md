@@ -18,7 +18,7 @@ $$e^+ + n \leftrightarrow p + \bar\nu_e$$
 while the rates $\Gamma_i$ for these are $\Gamma_i \gg H$, chemical equilibrium also holds:
 $$\mu_n + \mu_\nu = \mu_p + \mu_e$$
 
-![bbn-16.png](../../assets/images/bbn-16.png)
+![bbn-16](../../assets/images/bbn-16.png)
 
 ---
 
@@ -40,7 +40,7 @@ where $Q = m_n - m_p = 1.293$ MeV (the neutron-proton mass difference).
 both terms negligible, so:
 $$\boxed{\,\left(\frac{n}{p}\right)_{\rm EQ} = e^{-Q/T}\,}$$
 
-![bbn-17.png](../../assets/images/bbn-17.png)
+![bbn-17](../../assets/images/bbn-17.png)
 
 ---
 
@@ -51,7 +51,7 @@ $$\frac{\Gamma_w}{H} \sim \left(\frac{T}{1\,\text{MeV}}\right)^3$$
 
 so as long as $T \gg 1$ MeV, weak interactions are fast and $(n/p)$ tracks its equilibrium value of 1.
 
-![bbn-18.png](../../assets/images/bbn-18.png)
+![bbn-18](../../assets/images/bbn-18.png)
 
 ---
 
@@ -63,7 +63,7 @@ $$\left(\frac{n}{p}\right)_{\rm freeze-out} = e^{-Q/T_F} = e^{-1.293/0.8} \appro
 
 this is one of the most important examples in cosmology of a process that goes out of equilibrium. it is exactly why we spend so much time on the conditions for departure from equilibrium ([[Decoupling and freeze-out]]).
 
-![bbn-24.png](../../assets/images/bbn-24.png)
+![bbn-24](../../assets/images/bbn-24.png)
 
 ---
 
@@ -77,7 +77,7 @@ $$\left(\frac{n}{p}\right)_{\rm NUCL} \approx \frac{1}{7}$$
 
 (more rigorously, we should solve the time evolution of $(n/p)$ with the decay rate built in, but this is a good approximation.)
 
-![bbn-26.png](../../assets/images/bbn-26.png)
+![bbn-26](../../assets/images/bbn-26.png)
 
 ---
 
@@ -92,7 +92,7 @@ $$X_4 \simeq \frac{2(1/7)}{1 + 1/7} = \frac{2}{8} = \frac{1}{4} = 25\%$$
 
 → **the famous prediction of BBN: about 25% of the universe's baryonic mass locked into $^4$He, primordially**.
 
-![bbn-29.png](../../assets/images/bbn-29.png)
+![bbn-29](../../assets/images/bbn-29.png)
 
 ---
 
@@ -159,14 +159,7 @@ over the next three minutes free decay ($\tau_n = 879$ s) reduces it to $0.20 \t
 - [[Observational_Cosmology_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_NSE_initial_conditions]]
@@ -176,4 +169,5 @@ over the next three minutes free decay ($\tau_n = 879$ s) reduces it to $0.20 \t
 - [[Decoupling and freeze-out]]
 - [[Pop III remnants in UFDGs]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

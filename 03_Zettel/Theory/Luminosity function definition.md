@@ -268,7 +268,7 @@ Replaces the assumed parametric Schechter form with a series of discrete step fu
 
 When illustrating the luminosity function and $V_{\rm max}$ method on the blackboard.
 
-![vmax_distance_limit.png](../../assets/images/vmax_distance_limit.png)
+![vmax distance limit](../../assets/images/vmax_distance_limit.png)
 
 *1/V_max weighting for a flux-limited survey (r_lim = 17.77, no K-correction): d_max = 10^(0.2(m_lim − M − 25)) Mpc, so V_max ∝ 10^(−0.6M). A dwarf at M = −14 is visible over a volume about 10⁶ times smaller than a giant at M = −24, and each galaxy is weighted by w_i = 1/V_max,i.*
 
@@ -314,54 +314,47 @@ When illustrating the luminosity function and $V_{\rm max}$ method on the blackb
 
 ## 8. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![gal_lf1-01.png](../../assets/images/gal_lf1-01.png)
+![gal lf1-01](../../assets/images/gal_lf1-01.png)
 *Lecture 1 - The Galaxy Luminosity Function (Prof. Alessandro Pizzella).*
 
-![gal_lf1-02.png](../../assets/images/gal_lf1-02.png)
+![gal lf1-02](../../assets/images/gal_lf1-02.png)
 *Luminosity function definition - Phi(L) dL = number density of galaxies in interval [L, L+dL].*
 
-![gal_lf1-03.png](../../assets/images/gal_lf1-03.png)
+![gal lf1-03](../../assets/images/gal_lf1-03.png)
 *Differential vs cumulative luminosity function.*
 
-![gal_lf1-04.png](../../assets/images/gal_lf1-04.png)
+![gal lf1-04](../../assets/images/gal_lf1-04.png)
 *Volume element and selection effects in magnitude-limited surveys (V_max method).*
 
-![gal_lf1-05.png](../../assets/images/gal_lf1-05.png)
+![gal lf1-05](../../assets/images/gal_lf1-05.png)
 *Malmquist bias - intrinsically brighter galaxies detected over much larger cosmic volumes.*
 
 ---
 
 ## 9. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_lf1-06.png](../../assets/images/gal_lf1-06.png)
+![gal lf1-06](../../assets/images/gal_lf1-06.png)
 
-![gal_lf1-07.png](../../assets/images/gal_lf1-07.png)
+![gal lf1-07](../../assets/images/gal_lf1-07.png)
 
-![gal_lf1-08.png](../../assets/images/gal_lf1-08.png)
+![gal lf1-08](../../assets/images/gal_lf1-08.png)
 
-![gal_lf1-09.png](../../assets/images/gal_lf1-09.png)
+![gal lf1-09](../../assets/images/gal_lf1-09.png)
 
-![gal_lf1-10.png](../../assets/images/gal_lf1-10.png)
+![gal lf1-10](../../assets/images/gal_lf1-10.png)
 
-![gal_lf1-11.png](../../assets/images/gal_lf1-11.png)
+![gal lf1-11](../../assets/images/gal_lf1-11.png)
 
-![gal_lf1-12.png](../../assets/images/gal_lf1-12.png)
+![gal lf1-12](../../assets/images/gal_lf1-12.png)
 
-![gal_lf1-13.png](../../assets/images/gal_lf1-13.png)
+![gal lf1-13](../../assets/images/gal_lf1-13.png)
 
-![gal_lf1-14.png](../../assets/images/gal_lf1-14.png)
+![gal lf1-14](../../assets/images/gal_lf1-14.png)
 
-![gal_lf1-15.png](../../assets/images/gal_lf1-15.png)
+![gal lf1-15](../../assets/images/gal_lf1-15.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Luminosity function (astronomy)**. "In astronomy, a luminosity function gives the number of stars or galaxies per luminosity interval. Luminosity functions are used to study the properties of large groups or classes of objects, such as the stars in clusters or the galaxies in the Local Group. Note that the term "function" is slightly misleading, and the luminosity function might better be described as a luminosity distribution." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29))
-- **Shedding Light on the Galaxy Luminosity Function**. "From as early as the 1930s, astronomers have tried to quantify the statistical nature of the evolution and large-scale structure of galaxies by studying their luminosity distribution as a function of redshift - known as the galaxy luminosity function (LF)." ([arXiv:1106.2039](https://arxiv.org/abs/1106.2039))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[1Vmax estimator]]
@@ -373,4 +366,5 @@ When illustrating the luminosity function and $V_{\rm max}$ method on the blackb
 - [[Stellar mass function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

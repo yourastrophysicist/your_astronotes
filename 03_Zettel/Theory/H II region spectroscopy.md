@@ -164,7 +164,7 @@ Galaxies between the two curves are called composite, a mix of star formation an
 
 The radial structure of the ionised sphere around the star is shown by Ciroi's photoionisation models below. The gas stays almost fully ionised out to the Strömgren radius ($R_S \sim 15$ pc for an O7 V star at $n_H \sim 10$ cm$^{-3}$) and then becomes neutral within a thin ionisation front, $\Delta r \sim 0.1$ pc, about one photon mean free path. Inside, $T_e \sim 10^4$ K and $n_e \simeq n_p \simeq n_H$. Outside lies the neutral envelope at $T \sim 100$ K.
 
-![spec_notes_fig8-01_the_ionization_degree_as_a_function.png](../../assets/images/spec_notes_fig8-01_the_ionization_degree_as_a_function.png)
+![spec notes fig8-01 the ionization degree as a function](../../assets/images/spec_notes_fig8-01_the_ionization_degree_as_a_function.png)
 *Figure 8.1 of Ciroi's notes: ionisation degree against distance for an O5 V and a B0 V star, CLOUDY models.* (notes p. 104)
 
 ### Blackboard Presentation Script for the Oral Examination
@@ -209,19 +209,21 @@ The radial structure of the ionised sphere around the star is shown by Ciroi's p
 
 ## 9. Course Slides and Figures
 
-![gal_ism-28.png](../../assets/images/gal_ism-28.png)
+![gal ism-28](../../assets/images/gal_ism-28.png)
 *Figure 1 - Optical emission-line spectrum of a classic H II region showing Balmer lines and forbidden transitions.*
 
-![gal_ism-29.png](../../assets/images/gal_ism-29.png)
+![gal ism-29](../../assets/images/gal_ism-29.png)
 *Figure 2 - Atomic level diagrams for [O III] and [S II] illustrating temperature and density sensitive transitions.*
 
-![gal_ism-30.png](../../assets/images/gal_ism-30.png)
+![gal ism-30](../../assets/images/gal_ism-30.png)
 *Figure 3 - The BPT diagram separating star-forming galaxies, composites, Seyferts, and LINERs.*
+
+
 
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide33_example_of_planetary_nebula_m57.png](../../assets/images/spec_slide33_example_of_planetary_nebula_m57.png)
+![spec slide33 example of planetary nebula m57](../../assets/images/spec_slide33_example_of_planetary_nebula_m57.png)
 *Planetary nebula M57 and H II regions, Ciroi's slides* (slide 33)
 <!-- /spec-figures -->
 
@@ -229,18 +231,6 @@ The radial structure of the ionised sphere around the star is shown by Ciroi's p
 
 - **Prof source**: notes_28Jul2021.pdf, p. 104 and intro_spec.pdf, slide 33
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![H II region|500](https://commons.wikimedia.org/wiki/Special:FilePath/Nursery_of_New_Stars_-_GPN-2000-000972.jpg?width=600)
-*Lead figure of the Wikipedia article H II region* ([Commons file page](https://commons.wikimedia.org/wiki/File:Nursery_of_New_Stars_-_GPN-2000-000972.jpg), Hui Yang (University of Illinois) and NASA/ESA, Public domain, as used on the Wikipedia article [H II region](https://en.wikipedia.org/wiki/H_II_region))
-
-- **H II region**. "An H II region is a region of interstellar atomic hydrogen that is ionized. It is typically in a molecular cloud of partially ionized gas in which star formation has recently taken place, with a size ranging from one to hundreds of light years, and density from a few to about a million particles per cubic centimetre." ([Wikipedia](https://en.wikipedia.org/wiki/H_II_region))
-- **Understanding Galaxy Evolution through Emission Lines**. "We review the use of emission-lines for understanding galaxy evolution, focusing on excitation source, metallicity, ionization parameter, ISM pressure and electron density. We show that the UV, optical and infrared contain complementary diagnostics that can probe the conditions within different nebular ionization zones." ([arXiv:1910.09730](https://arxiv.org/abs/1910.09730))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BPT diagram]]
@@ -263,4 +253,5 @@ The radial structure of the ionised sphere around the star is shown by Ciroi's p
 - [[Two-photon emission]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

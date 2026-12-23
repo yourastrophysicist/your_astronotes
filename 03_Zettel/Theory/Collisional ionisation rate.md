@@ -61,20 +61,12 @@ at HII region temperatures, almost all atoms are in the lowest ionisation stage.
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig7-01_the_f_e_function_for_different.png](../../assets/images/spec_notes_fig7-01_the_f_e_function_for_different.png)
-*Figure 7.1 of Ciroi's notes: The f(E) function for different electron temperatures. The dashed line shows the lower ionization energy limit for hydrogen.* (Ciroi's notes, p. 95)
+![spec notes fig7-01 the f e function for different](../../assets/images/spec_notes_fig7-01_the_f_e_function_for_different.png)
+*Figure 7.1 of Ciroi's notes: The f(E) function for different electron temperatures. The dashed line shows the lower ionization energy limit for hydrogen.* (notes p. 95)
+
+![wiki Electron Ionization](../../assets/images/wiki_Electron_Ionization.png)
+*lead figure of the Wikipedia article [Electron ionization](https://en.wikipedia.org/wiki/Electron_ionization). [Electron Ionization.svg](https://commons.wikimedia.org/wiki/File:Electron_Ionization.svg), Evan Mason, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Electron ionization|500](https://commons.wikimedia.org/wiki/Special:FilePath/Electron_Ionization.svg?width=600)
-*Diagram of Electron Ionization, prepared with reference to Wikipedia article and http://schwinger.caltech.edu/~carl/ionization.html* ([Commons file page](https://commons.wikimedia.org/wiki/File:Electron_Ionization.svg), Evan Mason, CC BY-SA 4.0, as used on the Wikipedia article [Electron ionization](https://en.wikipedia.org/wiki/Electron_ionization))
-
-- **Electron ionization**. "Electron ionization (EI, formerly known as electron impact ionization and electron bombardment ionization) is an ionization method in which energetic electrons interact with solid or gas phase atoms or molecules to produce ions. EI was one of the first ionization techniques developed for mass spectrometry. However, this method is still a popular ionization technique." ([Wikipedia](https://en.wikipedia.org/wiki/Electron_ionization))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -86,6 +78,10 @@ at HII region temperatures, almost all atoms are in the lowest ionisation stage.
 - [[Bremsstrahlung]]
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 95
 
 ## Linked References
 

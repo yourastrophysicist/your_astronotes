@@ -97,42 +97,34 @@ Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 1-7)
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_dist-01.png](../../assets/images/obs_dist-01.png)
+![obs dist-01](../../assets/images/obs_dist-01.png)
 *Lecture 5: The Cosmic Distance Ladder.*
 
-![obs_dist-02.png](../../assets/images/obs_dist-02.png)
+![obs dist-02](../../assets/images/obs_dist-02.png)
 *Principle of the distance ladder: each rung calibrates the next.*
 
-![obs_dist-03.png](../../assets/images/obs_dist-03.png)
+![obs dist-03](../../assets/images/obs_dist-03.png)
 *Rung 0: Astronomical Unit (AU) determination via Venus transit and radar ranging.*
 
-![obs_dist-04.png](../../assets/images/obs_dist-04.png)
+![obs dist-04](../../assets/images/obs_dist-04.png)
 *Kepler third law: a^3 / P^2 = G (M_Sun + M_planet) / (4 pi^2).*
 
-![obs_dist-05.png](../../assets/images/obs_dist-05.png)
+![obs dist-05](../../assets/images/obs_dist-05.png)
 *Radar echo time delay Delta t: distance = c * Delta t / 2.*
 
-![obs_dist-06.png](../../assets/images/obs_dist-06.png)
+![obs dist-06](../../assets/images/obs_dist-06.png)
 *Current IAU definition: 1 AU = 149,597,870,700 m exactly.*
 
-![obs_dist-11.png](../../assets/images/obs_dist-11.png)
+![obs dist-11](../../assets/images/obs_dist-11.png)
 *Definition of parsec: baseline of 1 AU subtending an angle of 1 arcsecond.*
 
-![obs_dist-12.png](../../assets/images/obs_dist-12.png)
+![obs dist-12](../../assets/images/obs_dist-12.png)
 *Obs1 exam question: Full model answer on AU calibration, parallax, and parsec definition.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Parsec|500](https://commons.wikimedia.org/wiki/Special:FilePath/Stellarparallax_parsec1.svg?width=600)
-*Lead figure of the Wikipedia article Parsec* ([Commons file page](https://commons.wikimedia.org/wiki/File:Stellarparallax_parsec1.svg), Srain at English Wikipedia, Public domain, as used on the Wikipedia article [Parsec](https://en.wikipedia.org/wiki/Parsec))
-
-- **Parsec**. "The parsec (symbol: pc) is a unit of length used to measure the large distances to astronomical objects outside the Solar System, approximately equal to 3.26 light-years, 206,265 astronomical units (au), or 30.9 trillion kilometres (19.2 trillion miles)." ([Wikipedia](https://en.wikipedia.org/wiki/Parsec))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Astrophysics_MOC]]
+
 

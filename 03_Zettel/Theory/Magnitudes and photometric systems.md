@@ -6,7 +6,7 @@ the magnitude system is astronomy's logarithmic scale for measuring the flux (ap
 
 Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 41-54) (operational magnitude definition, throughput convolution, Vega negative zeropoints on slide 51, AB zeropoints in $f_\lambda$ and $f_\nu$ on slides 52-54); [[2026_Magnitude_flux_problems]] (Questions 1 to 5); [[2026_CCD_and_SNR]] slide 13 (wide-band passband systems differ between CCDs even with identical filters because system response is filter transmission times detector QE).
 
-![radiative-39.png](../../assets/images/radiative-39.png)
+![radiative-39](../../assets/images/radiative-39.png)
 
 ---
 
@@ -18,13 +18,13 @@ around 150 BCE, the Greek astronomer **Hipparchus** cataloged naked-eye stars in
 
 in the 19th century, physiological experiments by Weber and Fechner demonstrated that the human eye's response to sensory stimuli is logarithmic: equal increments in perceived brightness correspond to equal multiplicative ratios in physical photon flux.
 
-![radiative-40.png](../../assets/images/radiative-40.png)
+![radiative-40](../../assets/images/radiative-40.png)
 
 in 1856, **Norman Pogson** standardized the scale by defining that a difference of **5 magnitudes corresponds exactly to a factor of 100 in flux ratio**:
 $$100^{1/5} = 10^{2/5} = 10^{0.4} \approx 2.511886...$$
 so 1 magnitude corresponds to a flux ratio of $\approx 2.512$.
 
-![radiative-41.png](../../assets/images/radiative-41.png)
+![radiative-41](../../assets/images/radiative-41.png)
 
 ---
 
@@ -47,12 +47,12 @@ $$\frac{F_1}{F_2} = 10^{-0.4 (m_1 - m_2)}$$
    - naked-eye limit: $m \approx +6.0$
    - Hubble Space Telescope limit: $m \approx +31$
 
-![radiative-42.png](../../assets/images/radiative-42.png)
+![radiative-42](../../assets/images/radiative-42.png)
 
 for a single star, defining an instrumental zero-point $C$:
 $$m = -2.5 \log_{10} F + C$$
 
-![radiative-43.png](../../assets/images/radiative-43.png)
+![radiative-43](../../assets/images/radiative-43.png)
 
 ---
 
@@ -69,9 +69,9 @@ this defines the fundamental **distance modulus** $\mu$:
 $$\boxed{\, \mu \equiv m - M = 5 \log_{10} d - 5 = 5 \log_{10}\left(\frac{d}{10\text{ pc}}\right) \,}$$
 (where distance $d$ is strictly in parsecs).
 
-![radiative-44.png](../../assets/images/radiative-44.png)
+![radiative-44](../../assets/images/radiative-44.png)
 
-![radiative-45.png](../../assets/images/radiative-45.png)
+![radiative-45](../../assets/images/radiative-45.png)
 
 ### distance modulus lookup table:
 | distance $d$ | distance modulus $\mu = m - M$ | typical astronomical scale |
@@ -84,7 +84,7 @@ $$\boxed{\, \mu \equiv m - M = 5 \log_{10} d - 5 = 5 \log_{10}\left(\frac{d}{10\
 | $780$ kpc | $+24.5$ | Andromeda Galaxy (M31) |
 | $16$ Mpc | $+31.0$ | Virgo Galaxy Cluster |
 
-![radiative-46.png](../../assets/images/radiative-46.png)
+![radiative-46](../../assets/images/radiative-46.png)
 
 ---
 
@@ -97,14 +97,14 @@ $$M_{\text{bol}} - M_{\text{bol},\odot} = -2.5 \log_{10}\left(\frac{L}{L_\odot}\
 taking $M_{\text{bol},\odot} = +4.74$ mag:
 $$M_{\text{bol}} = 4.74 - 2.5 \log_{10}\left(\frac{L}{L_\odot}\right)$$
 
-![radiative-47.png](../../assets/images/radiative-47.png)
+![radiative-47](../../assets/images/radiative-47.png)
 
 ### bolometric correction (BC):
 optical filters only sample a fraction of the total spectrum. the **bolometric correction** translates standard V-band magnitude to bolometric magnitude:
 $$\boxed{\, BC \equiv m_{\text{bol}} - V = M_{\text{bol}} - M_V \,}$$
 (by convention, $BC \le 0$ always in modern usage, because a star always emits more total bolometric flux than through the V-filter alone). $BC$ is large and negative for very hot stars (which emit predominantly in UV) and very cool stars (which emit in infrared), and minimal near G-type stars ($BC_\odot \approx -0.07$).
 
-![radiative-48.png](../../assets/images/radiative-48.png)
+![radiative-48](../../assets/images/radiative-48.png)
 
 ---
 
@@ -112,12 +112,12 @@ $$\boxed{\, BC \equiv m_{\text{bol}} - V = M_{\text{bol}} - M_V \,}$$
 
 telescopes use optical filters to measure flux in specific wavelength windows. the most widely used standard is the **Johnson-Cousins UBVRI system**:
 
-![radiative-49.png](../../assets/images/radiative-49.png)
+![radiative-49](../../assets/images/radiative-49.png)
 
 each filter is defined by a transmission function $S_X(\lambda)$ characterizing the fraction of light transmitted at each wavelength:
 $$F_X = \int_0^\infty F_\lambda(\lambda) \, S_X(\lambda) \, d\lambda$$
 
-![radiative-50.png](../../assets/images/radiative-50.png)
+![radiative-50](../../assets/images/radiative-50.png)
 
 | filter | band name | central wavelength $\lambda_{\text{eff}}$ | bandpass FWHM $\Delta\lambda$ | physical feature tracked |
 |---|---|---|---|---|
@@ -127,7 +127,7 @@ $$F_X = \int_0^\infty F_\lambda(\lambda) \, S_X(\lambda) \, d\lambda$$
 | **R** | Red (Cousins) | $640$ nm ($6400$ Å) | $160$ nm | $H\alpha$, intermediate-age stars |
 | **I** | Infrared (Cousins) | $790$ nm ($7900$ Å) | $150$ nm | cool stars, lower dust extinction |
 
-![radiative-51.png](../../assets/images/radiative-51.png)
+![radiative-51](../../assets/images/radiative-51.png)
 
 ---
 
@@ -137,7 +137,7 @@ the difference between magnitudes measured in two different filters is a **color
 $$B - V = m_B - m_V = -2.5 \log_{10}\left(\frac{F_B}{F_V}\right) + \text{const}$$
 $$U - B = m_U - m_B = -2.5 \log_{10}\left(\frac{F_U}{F_B}\right) + \text{const}$$
 
-![radiative-52.png](../../assets/images/radiative-52.png)
+![radiative-52](../../assets/images/radiative-52.png)
 
 ### color index as an intrinsic thermometer:
 because distance cancels out in the ratio $F_B / F_V = (L_B / 4\pi d^2) / (L_V / 4\pi d^2) = L_B / L_V$, a **color index is completely independent of distance** (in the absence of dust extinction)!
@@ -146,22 +146,22 @@ because distance cancels out in the ratio $F_B / F_V = (L_B / 4\pi d^2) / (L_V /
 - **cool stars ($T < 4000$ K)**: emit predominantly in yellow/red $\implies F_B < F_V \implies B - V > 0$ (e.g. M dwarfs have $B - V \approx +1.5$).
 - the Sun ($T_{\text{eff}} \approx 5778$ K): $B - V = +0.65$.
 
-![radiative-53.png](../../assets/images/radiative-53.png)
+![radiative-53](../../assets/images/radiative-53.png)
 
 ---
 
 ## photometric zero-points: Vega vs AB systems
 
-1. **the Vega system**: historically defines the bright standard star **Vega** ($\alpha$ Lyr, A0V) to have magnitude $\approx 0$ in all filters ($U \approx B \approx V \approx R \approx I \approx 0$; in the historical Johnson-Cousins calibration Vega is not strictly zero in every band). writing $m(\lambda) = m_0(\lambda) - 2.5\log_{10} F(\lambda)$ gives $\mathrm{ZP} = m_0(\lambda) = +2.5\log_{10} F_{\rm Vega}$ (all negative in 2026: e.g. $B$-band $F_\lambda = 6.1 \times 10^{-9}\text{ erg cm}^{-2}\text{ s}^{-1}\text{Å}^{-1}$, $\mathrm{ZP}_{\lambda,B} = -20.54$; $V$-band $F_\lambda = 3.67 \times 10^{-9}$, $\mathrm{ZP}_{\lambda,V} = -21.09$).
+1. **the Vega system**: historically defines the bright standard star **Vega** ($\alpha$ Lyr, A0V) to have magnitude $\approx 0$ in all filters ($U \approx B \approx V \approx R \approx I \approx 0$; in the historical Johnson-Cousins calibration Vega is not strictly zero in every band). writing $m(\lambda) = m_0(\lambda) - 2.5\log_{10} F(\lambda)$ gives $\mathrm{ZP} = m_0(\lambda) = +2.5\log_{10} F_{\rm Vega}$ (all negative in 2026: e.g. $B$-band $F_\lambda = 6.1 \times 10^{-9}\text{ erg cm}^{-2}\text{ s}^{-1}\text{ Å}^{-1}$, $\mathrm{ZP}_{\lambda,B} = -20.54$; $V$-band $F_\lambda = 3.67 \times 10^{-9}$, $\mathrm{ZP}_{\lambda,V} = -21.09$).
 2. **the AB magnitude system (Oke & Gunn 1983)**: defined directly in physical units of monochromatic flux density:
    $$m_{\text{AB}}(\nu) = -2.5 \log_{10}\left(\frac{f_\nu}{1\text{ Jy}}\right) + 8.90 = -2.5 \log_{10}\left(f_\nu [\text{erg s}^{-1}\text{ cm}^{-2}\text{ Hz}^{-1}]\right) - 48.60$$
    where $m_{\text{AB}} = 0$ corresponds to a constant flux density $f_\nu = 3631\text{ Jy} = 3.631 \times 10^{-20}\text{ erg s}^{-1}\text{ cm}^{-2}\text{ Hz}^{-1}$ across all frequencies ($\mathrm{ZP}_{\nu,\rm AB} = -48.60$ in every band). modern large-scale sky surveys (SDSS, Pan-STARRS, DES, LSST, Euclid) use AB magnitudes. from $m_{\rm AB} - m_{\rm Vega} = 2.5\log_{10}(F_{\nu,\rm AB}/F_{\nu,\rm Vega}) = \mathrm{ZP}_{\nu,\rm AB} - \mathrm{ZP}_{\nu,\rm Vega}$ (Cassata 2026 slide 54): $U: +0.64$, $B: -0.11$, $V: -0.01$, $R: +0.20$, $I: +0.48$.
 
-![radiative-54.png](../../assets/images/radiative-54.png)
+![radiative-54](../../assets/images/radiative-54.png)
 
-![radiative-55.png](../../assets/images/radiative-55.png)
+![radiative-55](../../assets/images/radiative-55.png)
 
-![radiative-56.png](../../assets/images/radiative-56.png)
+![radiative-56](../../assets/images/radiative-56.png)
 
 ---
 
@@ -178,38 +178,32 @@ because distance cancels out in the ratio $F_B / F_V = (L_B / 4\pi d^2) / (L_V /
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-053.png](../../assets/images/obs_rad-053.png)
+![obs rad-053](../../assets/images/obs_rad-053.png)
 *Vega magnitude system: alpha Lyr defined as m = 0 across all optical/NIR passbands.*
 
-![obs_rad-054.png](../../assets/images/obs_rad-054.png)
+![obs rad-054](../../assets/images/obs_rad-054.png)
 *AB magnitude system: monochromatic flux zero-point f_nu,0 = 3631 Jy.*
 
-![obs_rad-055.png](../../assets/images/obs_rad-055.png)
+![obs rad-055](../../assets/images/obs_rad-055.png)
 *AB magnitude formula: m_AB = -2.5 log10(f_nu / Jy) + 8.90.*
 
-![obs_rad-056.png](../../assets/images/obs_rad-056.png)
+![obs rad-056](../../assets/images/obs_rad-056.png)
 *ST magnitude system: defined per unit wavelength flux density f_lambda.*
 
-![obs_rad-057.png](../../assets/images/obs_rad-057.png)
+![obs rad-057](../../assets/images/obs_rad-057.png)
 *Comparison of Vega, AB, and ST zero-points.*
 
-![obs_rad-058.png](../../assets/images/obs_rad-058.png)
+![obs rad-058](../../assets/images/obs_rad-058.png)
 *Synthetic photometry: integrating SED over filter transmission curve T(lambda).*
 
-![obs_rad-059.png](../../assets/images/obs_rad-059.png)
+![obs rad-059](../../assets/images/obs_rad-059.png)
 *Effective flux and pivot wavelength of photometric bandpasses.*
 
-![obs_rad-060.png](../../assets/images/obs_rad-060.png)
+![obs rad-060](../../assets/images/obs_rad-060.png)
 *Photometric catalogs and standardized star standards (Landolt, Stetson).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Photometric system**. "In astronomy, a photometric system is a set of well-defined passbands (or optical filters), with a known sensitivity to incident radiation. The sensitivity usually depends on the optical system, detectors and filters used. For each photometric system a set of primary standard stars is provided." ([Wikipedia](https://en.wikipedia.org/wiki/Photometric_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aperture photometry]]
@@ -233,4 +227,5 @@ because distance cancels out in the ratio $F_B / F_V = (L_B / 4\pi d^2) / (L_V /
 - [[Useful constants and conversions]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

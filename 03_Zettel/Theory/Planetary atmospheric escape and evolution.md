@@ -39,7 +39,7 @@ the net schematic balance is the **Urey reaction**:
 $$\mathrm{CaSiO_3 + CO_2 \longrightarrow CaCO_3 + SiO_2}$$
 burial, subduction, metamorphism, and volcanic outgassing eventually return $\mathrm{CO_2}$ to the atmosphere. because warmer climates accelerate rainfall and weathering (removing $\mathrm{CO_2}$ and cooling the planet) while colder climates slow weathering (letting volcanic $\mathrm{CO_2}$ build up), the cycle acts as a long-term negative feedback thermostat. it requires **liquid water** and exposed silicates, so it does not operate on present-day Venus or Mars. tectonic uplift events such as the rise of the Himalayas ($\sim 50\ \mathrm{Myr}$ ago) exposed fresh silicates and helped draw atmospheric $\mathrm{CO_2}$ down from $\sim 2000\ \mathrm{ppm}$ to $< 500\ \mathrm{ppm}$ (Raymo & Ruddiman 1992; Clift 2017).
 
-![obs26_atm-14.png](../../assets/images/obs26_atm-14.png)
+![obs26 atm-14](../../assets/images/obs26_atm-14.png)
 *Urey reaction and Himalayan silicate weathering (Cassata, Observational Astrophysics 2026, slide 14).*
 
 ## 3. isotopic tracers: D/H ratio
@@ -60,6 +60,6 @@ for close-in terrestrial exoplanets around M dwarfs (easy to detect in transit b
 - [[Earth atmosphere for observations]]
 - [[Atmospheric layers]]
 - [[Greenhouse effect one-layer and multi-layer models]]
-- Venus and Mars as comparative planetology, atmosphere, volcanism and tectonics
+- [[Venus and Mars as comparative planetology, atmosphere, volcanism and tectonics]]
 - [[2026_Earth_atmosphere]]
 - [[2026_Earth_atmosphere_problems]]

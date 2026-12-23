@@ -10,7 +10,8 @@ contrast with [[Amplitude-division interferometers]], where the same wavefront i
 
 ## the four classical examples
 
-![Wavefront-division_interferometers.svg](../../assets/images/Wavefront-division_interferometers.svg)
+![Wavefront-division interferometers](../../assets/images/Wavefront-division_interferometers.svg)
+
 
 ### 1. Young's double slit (1801)
 

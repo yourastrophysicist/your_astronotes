@@ -113,11 +113,11 @@ Consequence - In massive ellipticals, stellar masses derived using a universal M
 
 ## 6. Blackboard Blueprint and Observational Graph Literacy
 
-![paper_thomas2005_fig2.png](../../assets/images/paper_thomas2005_fig2.png)
+![paper thomas2005 fig2](../../assets/images/paper_thomas2005_fig2.png)
 
 *Lick index diagnostics with real data. Top, Hβ against [MgFe]′ with model grids of constant age and [Z/H]; bottom, Mg b against ⟨Fe⟩ with grids of [α/Fe]. Early-type galaxies in high- and low-density environments. Thomas, Maraston, Bender & Mendes de Oliveira (2005), Fig. 2, [arXiv:astro-ph/0410209](https://arxiv.org/abs/astro-ph/0410209).*
 
-![early_type_population_gradients.png](../../assets/images/early_type_population_gradients.png)
+![early type population gradients](../../assets/images/early_type_population_gradients.png)
 
 *Radial gradients quoted in this note drawn to scale: [Z/H] falls by about 0.3 dex per decade in radius, while age and [α/Fe] stay flat.*
 
@@ -166,29 +166,20 @@ Consequence - In massive ellipticals, stellar masses derived using a universal M
 
 ## 9. Course Slides and Figures
 
-![gal_sre-01.png](../../assets/images/gal_sre-01.png)
+![gal sre-01](../../assets/images/gal_sre-01.png)
 *Figure 1 - Lecture 8 - Stellar Populations in Early-Type Galaxies (Prof. Alessandro Pizzella).*
 
-![gal_sre-02.png](../../assets/images/gal_sre-02.png)
+![gal sre-02](../../assets/images/gal_sre-02.png)
 *Figure 2 - Monolithic collapse (ELS 1962) versus two-phase assembly paradigms.*
 
-![gal_sre-03.png](../../assets/images/gal_sre-03.png)
+![gal sre-03](../../assets/images/gal_sre-03.png)
 *Figure 3 - Downsizing - age, metallicity, and [alpha/Fe] enhancement as functions of velocity dispersion sigma.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Elliptical galaxy|500](https://commons.wikimedia.org/wiki/Special:FilePath/IC_1101_in_Abell_2029_%28hst_06228_03_wfpc2_f702w_pc%29.jpg?width=600)
-*Image of the giant galaxy IC 1101, taken by the Hubble Space Telescope's Wide Field and Planetary Camera 2 at 702 nm* ([Commons file page](https://commons.wikimedia.org/wiki/File:IC_1101_in_Abell_2029_%28hst_06228_03_wfpc2_f702w_pc%29.jpg), NASA/ESA/Hubble Space Telescope, Public domain, as used on the Wikipedia article [Elliptical galaxy](https://en.wikipedia.org/wiki/Elliptical_galaxy))
-
-- **Elliptical galaxy**. "An elliptical galaxy is a type of galaxy with an approximately ellipsoidal shape and a smooth, nearly featureless image. They are one of the three main classes of galaxy described by Edwin Hubble in his Hubble sequence and 1936 work The Realm of the Nebulae, along with spiral and lenticular galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Elliptical_galaxy))
-- **Structure and Kinematics of Early-Type Galaxies from Integral-Field Spectroscopy**. "Observations of galaxy isophotes, longs-slit kinematics and high-resolution photometry suggested a possible dichotomy between two distinct classes of E galaxies. But these methods are expensive for large galaxy samples. Instead, integral-field spectroscopic can efficiently recognize the shape, dynamics and stellar population of complete samples of early-type galaxies (ETGs)." ([arXiv:1602.04267](https://arxiv.org/abs/1602.04267))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color gradients in ellipticals]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

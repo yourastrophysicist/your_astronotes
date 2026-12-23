@@ -229,6 +229,8 @@ if i had to compress chapter 7 into a paragraph for the oral:
 - previous: [[Ch 6 - Black Holes]]
 - next: [[Ch 8 - Gravitational Waves]]
 
+
+
 ## Linked References
 
 - [[Continuity equation]]
@@ -240,4 +242,5 @@ if i had to compress chapter 7 into a paragraph for the oral:
 - [[Matter radiation equality]]
 - [[Spatial curvature parameter k]]
 - [[General_Relativity_MOC]]
+
 

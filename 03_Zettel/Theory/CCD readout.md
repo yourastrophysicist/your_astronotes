@@ -4,7 +4,7 @@ title: "CCD readout"
 ---
 A CCD pixel is based on a **MOS capacitor** (Metal-Oxide-Semiconductor), the bottom layer is p-type silicon, topped by an insulator (SiO$_2$), with a metal gate on top, when a positive voltage is applied to the gate, it repels the holes in the p-type silicon, and creates a **potential well**, the depletion region, which collects and stores electrons
 
-![Screenshot 2026-04-07 at 01.50.01.png](../../assets/images/Screenshot%202026-04-07%20at%2001.50.01.png)
+![Screenshot 2026-04-07 at 01.50.01](../../assets/images/Screenshot%202026-04-07%20at%2001.50.01.png)
 <font color="#bfbfbf">MOS capacitor structure: metal gate on top, silicon dioxide insulator in the middle, and p-type silicon at the bottom. A positive voltage on the gate creates a potential well that traps electrons produced by ionizing radiation.</font>
 
 ---
@@ -24,7 +24,7 @@ To move the charges one pixel along the column:
 
 Repeating this three-voltage sequence shifts the charge packet by one pixel, after $N$ shifts, the charge reaches the **serial register** at the edge of the CCD
 
-![Screenshot 2026-04-07 at 01.50.45.png](../../assets/images/Screenshot%202026-04-07%20at%2001.50.45.png)
+![Screenshot 2026-04-07 at 01.50.45](../../assets/images/Screenshot%202026-04-07%20at%2001.50.45.png)
 <font color="#bfbfbf">Three-phase CCD: three gates per pixel with sequentially applied voltages move the charge packet one pixel per clock cycle.</font>
 
 ---
@@ -92,16 +92,7 @@ $$\text{FWHM} = 2.35w\sqrt{\sigma_{RON}^2 + F \cdot \frac{E_{ph}}{w}}$$
 where $F = 0.115$ is the Fano factor for silicon, see [[CCDs for X-rays]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Charge-coupled device|500](https://commons.wikimedia.org/wiki/Special:FilePath/Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg?width=600)
-*Lead figure of the Wikipedia article Charge-coupled device* ([Commons file page](https://commons.wikimedia.org/wiki/File:Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg), see file page, Public domain, as used on the Wikipedia article [Charge-coupled device](https://en.wikipedia.org/wiki/Charge-coupled_device))
-
-- **Charge-coupled device**. "A charge-coupled device (CCD) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor. CCD sensors are a major technology used in digital imaging." ([Wikipedia](https://en.wikipedia.org/wiki/Charge-coupled_device))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD basics]]
@@ -109,4 +100,5 @@ where $F = 0.115$ is the Fano factor for silicon, see [[CCDs for X-rays]]
 - [[Charge-Coupled Device]]
 - [[The p-n junction]]
 - [[Lab_High-Energy_MOC]]
+
 

@@ -36,7 +36,7 @@ where $D_M(z)$ is the comoving angular-diameter distance — the ratio $D_V(z)/r
 ---
 
 ## Observational Data & Methodology
-- **Target / Sample**: 46,748 SDSS luminous red galaxies, $0.16< z<0.47$, selected as strongly clustered, highly biased tracers optimal for large-scale structure measurement.
+- **Target / Sample**: 46,748 SDSS luminous red galaxies, $0.16< z< 0.47$, selected as strongly clustered, highly biased tracers optimal for large-scale structure measurement.
 - **Instrument Setup**: SDSS 2.5 m telescope, spectroscopic redshift survey.
 - **Reduction & Detrending Pipeline**: two-point correlation function estimation with random-catalog subtraction to control survey geometry/selection effects, compared against $\Lambda$CDM linear-theory correlation function templates with and without the acoustic peak.
 

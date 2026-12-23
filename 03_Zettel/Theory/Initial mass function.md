@@ -97,42 +97,32 @@ the mean stellar mass is $0.35\,M_\odot$, and there is one future supernova for 
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-093.png](../../assets/images/obs_stars-093.png)
+![obs stars-093](../../assets/images/obs_stars-093.png)
 *Initial Mass Function (IMF) definition: xi(M) dM = number of stars born per unit mass interval.*
 
-![obs_stars-094.png](../../assets/images/obs_stars-094.png)
+![obs stars-094](../../assets/images/obs_stars-094.png)
 *Edwin Salpeter 1955 single power-law IMF: xi(M) proportional to M^(-2.35) (alpha = 2.35).*
 
-![obs_stars-095.png](../../assets/images/obs_stars-095.png)
+![obs stars-095](../../assets/images/obs_stars-095.png)
 *Present Day Mass Function (PDMF) vs IMF: correction for stellar evolutionary lifetimes.*
 
-![obs_stars-096.png](../../assets/images/obs_stars-096.png)
+![obs stars-096](../../assets/images/obs_stars-096.png)
 *Pavel Kroupa (2001) broken power-law IMF: alpha = 0.3 for M < 0.08 M_Sun, 1.3 for 0.08-0.5, 2.3 for M > 0.5.*
 
-![obs_stars-097.png](../../assets/images/obs_stars-097.png)
+![obs stars-097](../../assets/images/obs_stars-097.png)
 *Gilles Chabrier (2003) log-normal IMF for low-mass stars combined with power-law tail.*
 
-![obs_stars-098.png](../../assets/images/obs_stars-098.png)
+![obs stars-098](../../assets/images/obs_stars-098.png)
 *Top-heavy vs bottom-heavy IMFs and universality of the IMF across environments.*
 
-![obs_stars-099.png](../../assets/images/obs_stars-099.png)
+![obs stars-099](../../assets/images/obs_stars-099.png)
 *Total stellar mass integral and mass-to-light ratio M/L sensitivity to IMF low-mass cut-off.*
 
-![obs_stars-100.png](../../assets/images/obs_stars-100.png)
+![obs stars-100](../../assets/images/obs_stars-100.png)
 *Ionizing photon production rate Q(H0) sensitivity to IMF high-mass slope.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Initial mass function|500](https://commons.wikimedia.org/wiki/Special:FilePath/LH_95.jpg?width=600)
-*LH 95 stellar nursery in the Large Magellanic Cloud* ([Commons file page](https://commons.wikimedia.org/wiki/File:LH_95.jpg), NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration, Public domain, as used on the Wikipedia article [Initial mass function](https://en.wikipedia.org/wiki/Initial_mass_function))
-
-- **Initial mass function**. "In astronomy, the initial mass function (IMF) is an empirical function that describes the initial distribution of masses for a population of stars during star formation. IMF not only describes the formation and evolution of individual stars, it also serves as an important link that describes the formation and evolution of galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Initial_mass_function))
-- **A Universal Stellar Initial Mass Function? A Critical Look at Variations**. "Few topics in astronomy initiate such vigorous discussion as whether or not the initial mass function (IMF) of stars is universal, or instead sensitive to the initial conditions of star formation." ([arXiv:1001.2965](https://arxiv.org/abs/1001.2965))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Chemical evolution of galaxies]]
@@ -154,4 +144,5 @@ the mean stellar mass is $0.35\,M_\odot$, and there is one future supernova for 
 - [[Why hot massive stars dominate luminosity]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

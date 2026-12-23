@@ -33,28 +33,32 @@ $$\frac{B}{N} = \frac{1}{M-1}\sum_{m=1}^M (\bar{\theta}_m - \bar{\theta}_{\bulle
 $$s_m^2 = \frac{1}{N-1}\sum_{n=1}^N (\theta_{m, n} - \bar{\theta}_m)^2$$
 $$W = \frac{1}{M}\sum_{m=1}^M s_m^2$$
 
-5. **Pooled marginal posterior variance estimate ($\widehat{\text{Var}}(\theta\midD)$)**:
-$$\widehat{\text{Var}}(\theta\midD) = \frac{N-1}{N} W + \frac{1}{N} B$$
+5. **Pooled marginal posterior variance estimate ($\widehat{\text{Var}}(\theta \mid D)$)**:
+$$\widehat{\text{Var}}(\theta \mid D) = \frac{N-1}{N} W + \frac{1}{N} B$$
 
 The potential scale reduction factor $\hat{R}$ is defined as:
-$$\hat{R} = \sqrt{\frac{\widehat{\text{Var}}(\theta\midD)}{W}} = \sqrt{\frac{N-1}{N} + \frac{1}{N}\frac{B}{W}}$$
+$$\hat{R} = \sqrt{\frac{\widehat{\text{Var}}(\theta \mid D)}{W}} = \sqrt{\frac{N-1}{N} + \frac{1}{N}\frac{B}{W}}$$
 
 ### Convergence Threshold
 - If the chains have converged and mixed thoroughly, the between-chain variance matches the within-chain variance ($B/N \to 0$), and $\hat{R} \to 1.0$.
 - A standard convergence threshold in modern cosmological analysis is $\hat{R} < 1.01$ (or at minimum $\hat{R} < 1.05$) across all monitored cosmological and nuisance parameters.
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 05 Monte Carlo Metropolis Hastings and MCMC Convergence Diagnostics
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]]
 - [[Metropolis-Hastings algorithm and detailed balance]]
 - [[Gibbs sampling and conditional state transitions]]
 
 
+
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 111 to 124 and notes_liguori_astrostatistics.pdf, Section 4.4.9 (pp. 68 to 87)
 
 ## Linked References
 
 - [[Gibbs sampling and conditional state transitions]]
 - [[Metropolis-Hastings algorithm and detailed balance]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

@@ -25,6 +25,10 @@ Because the proposal moves along vectors defined by the walker distribution itse
 
 
 
+## Vault Connections
+
+- **Prof source**: Lesson 10 - MCMC.pdf
+
 ## Linked References
 
 - [[Laboratory Exercise - Joint Transit Modeling and MCMC Analysis]]
@@ -33,7 +37,7 @@ Because the proposal moves along vectors defined by the walker distribution itse
 - [[Nested sampling algorithm and Bayesian evidence computation]]
 - [[Goodman-Weare Affine Invariant Ensemble Sampler]]
 - [[Metropolis-Hastings Algorithm]]
-- Astrophysics Laboratory 2
-- Computational Astrophysics
+- [[Astrophysics_Laboratory_2_MOC]]
+- [[Computational_Astrophysics_MOC]]
 
 

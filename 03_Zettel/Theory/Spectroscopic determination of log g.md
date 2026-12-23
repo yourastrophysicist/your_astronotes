@@ -24,7 +24,7 @@ classic gravity diagnostics:
 
 - **Mg I b triplet** at 5167-5183 Å: dominant pressure-broadened lines in FGK dwarfs.
 - **Ca I 6162** and other strong neutral metal lines.
-- **H Balmer wings** (H$\alpha$ wings for hot stars, in dwarfs H$\beta$ and H$\gamma$ are usable).
+- **H Balmer wings** (H$\alpha$ wings for hot stars; in dwarfs H$\beta$ and H$\gamma$ are usable).
 - **Ca II H & K** in solar-type and metal-rich stars.
 
 for white dwarfs, Stark-broadened H Balmer lines give $\log g$ to $\sim 0.05$ dex, since the wings sit on extreme damping at $\log g \sim 8$.
@@ -33,7 +33,7 @@ for white dwarfs, Stark-broadened H Balmer lines give $\log g$ to $\sim 0.05$ de
 
 scaling relations from solar-like oscillations give
 $$g \propto \nu_{\rm max}\sqrt{T_{\rm eff}}$$
-to $\sim 0.05$ dex precision, calibrated against the sun. with Kepler/TESS this is now the standard for FGK giants and dwarfs.
+to $\sim 0.05$ dex precision, calibrated against the sun. with Kepler/TESS this is now the gold standard for FGK giants and dwarfs.
 
 ## 4. parallax + photometry (the "Gaia gravity")
 
@@ -48,14 +48,6 @@ $\log g$ separates dwarfs from giants of the same $T_{\rm eff}$ in the [[HR diag
 - ionisation balance: 0.1-1.0 dex (sensitive to non-LTE, S/N, and Fe II line count).
 - strong-line wings: 0.1-0.3 dex.
 - asteroseismic: 0.02-0.05 dex.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Surface gravity**. "The surface gravity, g, of an astronomical object is the gravitational acceleration experienced at its surface at the equator, including the effects of rotation. Surface gravity may be understood as the acceleration due to gravity experienced by a hypothetical test particle located very close to the object's surface, which has negligible mass so as not to disturb the system." ([Wikipedia](https://en.wikipedia.org/wiki/Surface_gravity))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 - [[Atmospheric parameters Teff log g feh vmicro]]

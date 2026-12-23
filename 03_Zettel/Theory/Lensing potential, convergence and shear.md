@@ -30,7 +30,7 @@ assumptions: thin lens, weak field, small angles (notes p. 2.7).
 2. **change variables** $\xi = D_D\theta$, so $\nabla_\theta = D_D\nabla_\xi$. applying $\nabla_\theta$ to [2.19] gives $\frac{D_D}{D'}\frac{2}{c^2}\int\nabla_\perp\Phi\,dz = \frac{D_{DS}}{D_S}\hat\alpha = \alpha$ ([2.20]).
 3. **second derivative**: $\nabla_\theta^2\psi = \frac{D_D D_{DS}}{D_S}\frac{2}{c^2}\int\nabla_\perp^2\Phi\,dz$. write $\nabla_\perp^2 = \nabla^2 - \partial_z^2$; the $\partial_z^2$ term integrates to $[\partial_z\Phi]_{-\infty}^{+\infty} = 0$ for a bounded lens (the notes argue by forward-backward symmetry).
 4. **Poisson** $\nabla^2\Phi = 4\pi G\rho$ and $\int\rho\,dz = \Sigma$: $\nabla_\theta^2\psi = \frac{8\pi G D}{c^2}\Sigma = 2\Sigma/\Sigma^\ast$ ([2.21]-[2.23]). a two-dimensional Poisson equation.
-5. **invert it** with the 2D Green function $\ln\lvert\theta\rvert/2\pi$: $\psi = \frac1\pi\int\kappa(\theta')\ln\lvert\theta-\theta'\rvert\,d^2\theta'$ and $\alpha = \frac1\pi\int\kappa(\theta')\frac{\theta-\theta'}{ \mid \theta-\theta'\vert^2}d^2\theta'$ ([2.24]). in practice a grid of $\Sigma$ and FFTs (p. 2.18).
+5. **invert it** with the 2D Green function $\ln\lvert\theta\rvert/2\pi$: $\psi = \frac1\pi\int\kappa(\theta')\ln\lvert\theta-\theta'\rvert\,d^2\theta'$ and $\alpha = \frac1\pi\int\kappa(\theta')\frac{\theta-\theta'}{\lvert\theta-\theta'\rvert^2}d^2\theta'$ ([2.24]). in practice a grid of $\Sigma$ and FFTs (p. 2.18).
 6. **Jacobian**: from $\beta = \theta - \nabla\psi$, $A_{ij} = \delta_{ij} - \psi_{ij}$ ([2.25]). split the symmetric matrix into trace ($\kappa$) and trace-free ($\gamma_1, \gamma_2$) parts ([2.30]-[2.32]).
 7. **circular source of radius $R$** (Enia Lesson 1, slides 48-51): with $\gamma = 0$ the image is a circle of radius $R/(1-\kappa)$; with shear, an ellipse with axes $a = R/(1-\kappa-\gamma)$, $b = R/(1-\kappa+\gamma)$.
 
@@ -46,10 +46,10 @@ $\Sigma^\ast$ (my check, following Narayan and Bartelmann's scaling): $\Sigma^\a
 
 ## figures
 
-![obscos_notes_s2_p104.png](../../assets/images/obscos_notes_s2_p104.png)
+![obscos notes s2 p104](../../assets/images/obscos_notes_s2_p104.png)
 *A circular source mapped by convergence alone (larger circle) and by convergence plus shear (ellipse): $\kappa$ magnifies isotropically, $\gamma$ distorts (course notes, Section 2, Fig. 9, p. 2.19).*
 
-![obscos_enia_l1_s52.png](../../assets/images/obscos_enia_l1_s52.png)
+![obscos enia l1 s52](../../assets/images/obscos_enia_l1_s52.png)
 *Maps for a simulated lens of the convergence, the lensing potential, and the two shear components $\gamma_1, \gamma_2$: "convergence closely follows the lens mass distribution", "potential immediately gives an intuition on deflection angle", "shear is just a mess" (A. Enia, Lesson 1, slide 52).*
 
 ## what the professor stresses

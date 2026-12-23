@@ -45,10 +45,6 @@ once consistent, the cosmic SFR history *predicts* the stellar mass density evol
 
 it is the simplest possible identity in cosmic galaxy evolution. it matters because it ties together the two main statistical objects (SFR-LF and SMF) and acts as a sanity check on the global census.
 
-## where it goes wrong
-
-- $\rho_\ast(z) = (1 - R)\int \psi\,dt$ with $R \approx 0.4$ for Chabrier.
-
 ## connections
 
 - one side: [[Cosmic star formation history]]
@@ -62,15 +58,6 @@ it is the simplest possible identity in cosmic galaxy evolution. it matters beca
 - Wilkins et al. 2008 (the original tension)
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Cosmic Star Formation History**. "Over the past two decades, an avalanche of data from multiwavelength imaging and spectroscopic surveys has revolutionized our view of galaxy formation and evolution." ([arXiv:1403.0007](https://arxiv.org/abs/1403.0007))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

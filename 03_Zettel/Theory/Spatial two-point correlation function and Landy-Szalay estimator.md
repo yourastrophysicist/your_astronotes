@@ -88,7 +88,7 @@ $$\xi(r) \propto \begin{cases} r^{-1.8} & \text{small } r \\ r^{-4} & \text{larg
 
 the $r^{-4}$ tail is what fixes the large-scale spectral index $n \simeq 1$ ([[Mass fluctuation spectrum and the Harrison-Zeldovich spectrum]]).
 
-![obscos_deck_ch1_s19.png](../../assets/images/obscos_deck_ch1_s19.png)
+![obscos deck ch1 s19](../../assets/images/obscos_deck_ch1_s19.png)
 *Galaxy $\xi(r)$ at the present epoch over $0.1$ to $100\,h^{-1}$ Mpc: model galaxies (red), 2dFGRS data (blue), and the dark matter (dashed green), with $\xi = 1$ reached at $r_0 \sim 6\,h^{-1}$ Mpc. the slide's caption notes that the galaxy $\xi$ is close to a power law below $20\,h^{-1}$ Mpc while the dark matter one is not (Rodighiero slides, Chapter 1, slide 19).*
 
 ### dependence on luminosity and colour
@@ -121,13 +121,14 @@ likely oral questions:
 3. *what is the difference between DD/RR and Landy-Szalay?* LS cancels the first-order error from the mean density and edges, so it has lower variance.
 
 ## See Also
+- [[Astro-Statistics_and_Cosmology_MOC]]
 - [[Observational_Cosmology_MOC]]
 - [[Large-scale structure of the present-day universe]]
 - [[Angular two-point correlation function]]
 - [[Limber equation]]
 - [[Redshift-space distortions]]
 - [[Higher-order correlation functions]]
-- 08 Galaxy Clustering Point Processes and Shot Noise
+- [[08_Galaxy_Clustering_Point_Processes_and_Shot_Noise]]
 - [[Galaxy power spectrum and Poisson shot noise]]
 - [[Feldman-Kaiser-Peacock optimal weighting for galaxy surveys]]
 
@@ -152,3 +153,4 @@ likely oral questions:
 
 - [[Feldman-Kaiser-Peacock optimal weighting for galaxy surveys]]
 - [[Galaxy power spectrum and Poisson shot noise]]
+- [[Astro-Statistics_and_Cosmology_MOC]]

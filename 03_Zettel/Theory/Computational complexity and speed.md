@@ -103,23 +103,19 @@ before writing code, mentally compute: what is $N$, what is the algorithm comple
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mapelli_fig28_p108.png](../../assets/images/mapelli_fig28_p108.png)
+![mapelli fig28 p108](../../assets/images/mapelli_fig28_p108.png)
 *Parallel scaling: Amdahl law vs Gustafson law for strong and weak scaling in HPC clusters.*
 
-![mapelli_fig29_p110.png](../../assets/images/mapelli_fig29_p110.png)
+
+![mapelli fig29 p110](../../assets/images/mapelli_fig29_p110.png)
 *MPI domain decomposition and ghost cell (halo) communication exchange between nodes.*
 
-![mapelli_fig30_p114.png](../../assets/images/mapelli_fig30_p114.png)
+
+![mapelli fig30 p114](../../assets/images/mapelli_fig30_p114.png)
 *GPU acceleration with CUDA: grid, block, and thread hierarchy for vectorized gravity loops.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Computational complexity**. "In computer science, the computational complexity or simply complexity of an algorithm is the amount of resources required to run it. Particular focus is given to computation time (generally measured by the number of needed elementary operations) and memory storage requirements. The complexity of a problem is the complexity of the best algorithms that allow solving the problem." ([Wikipedia](https://en.wikipedia.org/wiki/Computational_complexity))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Fast Fourier transform algorithm]]
@@ -128,4 +124,5 @@ before writing code, mentally compute: what is $N$, what is the algorithm comple
 - [[Sorting algorithms overview]]
 - [[Vectorization and python speed]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

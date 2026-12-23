@@ -4,6 +4,11 @@ title: "Fundamentals_Astrophysics_Cosmology_MOC"
 ---
 # Fundamentals of Astrophysics and Cosmology - Map of Content
 
+My own writing for this course: Fundamentals of Astrophysics and Cosmology, in my words | 00 Start Here
+
+
+
+
 A.Y. 2025/2026 - **Prof. Nicola Bartolo** (cosmology block) and **Prof. Giulia Rodighiero** (astrophysics / observations block), with tutor Dr. Ripalta Amoruso. University of Padova.
 
 This is the first-semester foundation course. It sits underneath everything else: it teaches the *language* in which the rest of my degree is written. spherical astronomy gives me the coordinates to point at the sky. radiative mechanisms give me the photons. stellar evolution and the Milky Way give me the actors. external galaxies and the distance scale give me the stage. and then cosmology comes in and asks the dangerous question, *what is the stage made of, and why is it expanding?*
@@ -14,11 +19,6 @@ $$\text{coordinates} \to \text{distances} \to \text{flux and magnitudes} \to \te
 Every later course (Observational Cosmology, High Energy Instrumentation, GR) is some specialized refinement of one piece of this chain. So this MOC is the **trunk**, and the other MOCs ([[Observational_Cosmology_MOC]], [[Lab_High-Energy_MOC]], [[General_Relativity_MOC]]) are the **branches**.
 
 ---
-
-
-## Derivations, step by step
-
-The 25 derivations of the course, from the Robertson-Walker metric to the Press-Schechter mass function, are written out one per file in [[Fundamentals Derivations]]. Each one lists its symbols and assumptions, names the operation in every step, and ends with checks and a short board summary.
 
 ## Reference texts and course materials
 
@@ -213,14 +213,18 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 
 ## Derivation deck
 
-- [[Fundamentals Derivations]] - the complete step-by-step derivation index in board order, with units and dependencies.
+One derivation per file, rewritten for rigor on 2026-10-08. Every file has the same build: target equation, conventions and symbols, numbered assumptions, numbered derivation steps, checks, questions I should be ready for, and a 60-second board summary. The deck lives in `05_Projects/Exam/First Year/Fundamentals Exam 2026/derivations/` and covers Blocks 7, 8 and 9.
+
+- 00 index - the spine in board order, the units used, and the chains of dependence between files.
 
 ### Geometry and kinematics (Block 7)
+1. Robertson-Walker metric (derivation) - the line element of a homogeneous, isotropic spacetime by embedding, pure geometry with no field equation. Zettel: [[Robertson-Walker metric]].
 2. [[Cosmological redshift derivation]] - $1 + z = \lambda_o/\lambda_e = a(t_o)/a(t_e)$ from a null geodesic with two crests. Zettel: [[Hubble's law and cosmological redshift]].
 3. [[Hubble law derivation]] - the three statements called Hubble's law kept apart: exact $v_p = H d_p$, the low-redshift law $cz \approx H_0 d$, and $d_L$ to second order. Zettels: [[Hubble law derivation low-z]], [[Hubble law exact form]].
+4. Cosmological distances (derivation) - $d_C$, $d_M = S_k(d_C)$, $d_A = d_M/(1+z)$, $d_L = (1+z)\,d_M$ and the two factors of $(1+z)$. Zettel: [[Cosmological distances]].
 
 ### Dynamics (Block 7)
-5. [[Friedmann equation Newtonian shell]] - $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$ from energy conservation of a shell. Zettel: [[Newtonian Friedmann derivation]].
+5. [[Friedmann equation Newtonian shell]] - $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$ from energy conservation of a shell. This is the September exam question, with the three rigor points marked. Zettel: [[Newtonian Friedmann derivation]].
 6. [[Friedmann equation General Relativity FLRW]] - both Friedmann equations and continuity from the Einstein equations. Zettel: [[Friedmann equations with Lambda\|Friedmann equations with Λ]].
 7. [[Continuity equation cosmology]] - $\dot\rho + 3H(\rho + p/c^2) = 0$ and $\rho \propto a^{-3(1+w)}$. Zettel: [[Friedmann models]].
 8. [[Acceleration equation]] - $\ddot a/a = -\frac{4\pi G}{3}(\rho + 3p/c^2) + \frac{\Lambda c^2}{3}$, pressure gravitates. Zettel: [[Friedmann equations with Lambda\|Friedmann equations with Λ]].
@@ -247,6 +251,13 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 23. [[Meszaros suppression]] - logarithmic growth in the radiation era, $\delta_m \propto 1 + \frac{3}{2}\,a/a_{\rm eq}$, the turnover of $P(k)$. Zettel: [[Matter power spectrum and BAO]].
 24. [[Spherical collapse delta_c]] - the cycloid solution, $\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686$, $\Delta_{\rm vir} = 18\pi^2$. Zettel: [[Spherical collapse]].
 25. [[Press Schechter mass function]] - the halo abundance from a Gaussian field, with the factor of 2. Zettel: [[Press-Schechter halo mass function]].
+
+### Around the deck
+- derivations blocks 7 8 9 - the original combined file, kept for one-glance review.
+- practice_questions - practice questions for the oral.
+- Study plan freeform - the study plan I follow on Freeform.
+- The full story (Fundamentals) - the course told as one narrative.
+- Fundamentals Exam 2026 README - the exam project folder.
 
 ---
 
@@ -414,6 +425,7 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 ### Prof. Nicola Bartolo's favorite blackboard topics (Cosmology)
 1. **Cosmic Inventory**: State the current $\Lambda$CDM budget ($\Omega_b h^2 = 0.0224$, $\Omega_{dm} h^2 = 0.120$, $\Omega_\Lambda = 0.685$, $\Omega_k \approx 0$, $H_0 = 67.4$). List the 4 ways to weigh baryons and the missing baryon resolution (WHIM). Deck: [[Critical density and density parameters]], [[Baryon to photon ratio]].
 2. **Newtonian & Relativistic Friedmann Equations**: Derive the 1st Friedmann equation from a Newtonian expanding sphere. Write both Friedmann equations with $\Lambda$. Show density scaling: $\rho_r \propto a^{-4}$, $\rho_m \propto a^{-3}$, $\rho_\Lambda = \text{const}$. Deck: [[Friedmann equation Newtonian shell]], [[Friedmann equation General Relativity FLRW]], [[Continuity equation cosmology]], [[Acceleration equation]].
+3. **Cosmological Redshift & Distances**: Prove $1+z = a_0/a(t)$. Derive the relationship between luminosity distance $d_L$ and angular diameter distance $d_A = d_L / (1+z)^2$. Deck: [[Cosmological redshift derivation]], [[Hubble law derivation]], Cosmological distances (derivation).
 4. **Thermal History & Freeze-out**: Explain the decoupling condition $\Gamma \sim H$. Derive $n \propto T^3$ and $\rho \propto T^4$. Explain why entropy conservation $s a^3 = \text{const}$ heats photons to $T_\gamma = (11/4)^{1/3}T_\nu$ during $e^+ e^-$ annihilation. Deck: [[Decoupling Gamma vs H]], [[Equilibrium distributions]], [[Relativistic number and energy density]], [[Entropy conservation cosmology]], [[Neutrino temperature ratio]], [[Temperature time relation]].
 5. **Big Bang Nucleosynthesis**:
    - Write the NSE equation for $n_A$.
@@ -460,3 +472,14 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 | **Neutrino Temperature Ratio** | $\frac{T_\nu}{T_\gamma} = \left(\frac{4}{11}\right)^{1/3}$ | cosmic neutrino background at $1.945$ K |
 | **Temperature-Time Relation** | $t \approx \frac{2.42}{\sqrt{g_\ast}}\left(\frac{1\ \text{MeV}}{T}\right)^2$ s | timing of freeze-out and BBN |
 | **Spherical Collapse Threshold** | $\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686$ | Press-Schechter halo abundance |
+
+---
+
+## Dynamic Zettel Index (Dataview)
+
+```dataview
+LIST
+FROM "03_Zettel/Theory"
+WHERE contains(file.outlinks, this.file.link) OR contains(file.inlinks, this.file.link)
+SORT file.name ASC
+```

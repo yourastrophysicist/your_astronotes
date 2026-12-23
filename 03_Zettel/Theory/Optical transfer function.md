@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Optical_transfer_function.svg](../../assets/images/Optical_transfer_function.svg)
+![Optical transfer function](../../assets/images/Optical_transfer_function.svg)
+
 
 If you look at the sky as a complex tapestry of sine waves of varying spatial frequencies (broad blobs are low frequencies, sharp edges are high frequencies), any optical system acts as a filter. It cannot perfectly capture all details. 
 

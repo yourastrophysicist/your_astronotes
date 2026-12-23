@@ -17,7 +17,7 @@ $$x = \cos\psi\cos\theta, \quad y = \sin\psi\cos\theta, \quad z = \sin\theta$$
 
 now consider a second system $(x', y', z')$ obtained by rotating around the $x$-axis by an angle $\chi$:
 
-![sphereastro-11.png](../../assets/images/sphereastro-11.png)
+![sphereastro-11](../../assets/images/sphereastro-11.png)
 
 ---
 
@@ -39,7 +39,7 @@ $$\boxed{\,\sin\theta' = \sin\theta\cos\chi - \sin\chi\sin\psi\cos\theta\,}$$
 
 useful for coordinate transformations.
 
-![sphereastro-12.png](../../assets/images/sphereastro-12.png)
+![sphereastro-12](../../assets/images/sphereastro-12.png)
 
 ---
 
@@ -47,7 +47,7 @@ useful for coordinate transformations.
 
 now reinterpret the same setup as a spherical triangle on the celestial sphere, with $z$ pointing at vertex $A$ and $z'$ pointing at vertex $B$:
 
-![sphereastro-13.png](../../assets/images/sphereastro-13.png)
+![sphereastro-13](../../assets/images/sphereastro-13.png)
 
 reading the triangle:
 $$\psi = A - 90°, \qquad \theta = 90° - b, \qquad \chi = c$$
@@ -59,7 +59,7 @@ $$\cos(90° - B)\cos(90° - a) = \cos(A - 90°)\cos(90° - b)$$
 $$\sin(90° - B)\cos(90° - a) = \sin(A - 90°)\cos(90° - b)\cos c + \sin(90° - b)\sin c$$
 $$\sin(90° - a) = -\sin(A - 90°)\cos(90° - b)\sin c + \sin(90° - b)\cos c$$
 
-![sphereastro-14.png](../../assets/images/sphereastro-14.png)
+![sphereastro-14](../../assets/images/sphereastro-14.png)
 
 cleaning up:
 
@@ -79,7 +79,7 @@ $$\boxed{\,\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
 
 this is the spherical analog of the planar sine rule. useful for computing distances (i.e. arc lengths) between points on the sphere when the angles are known.
 
-![sphereastro-15.png](../../assets/images/sphereastro-15.png)
+![sphereastro-15](../../assets/images/sphereastro-15.png)
 
 ---
 
@@ -122,35 +122,26 @@ Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 1; 1.1
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph1-05.png](../../assets/images/obs_sph1-05.png)
+![obs sph1-05](../../assets/images/obs_sph1-05.png)
 *Spherical triangle definition and vertices.*
 
-![obs_sph1-06.png](../../assets/images/obs_sph1-06.png)
+![obs sph1-06](../../assets/images/obs_sph1-06.png)
 *Spherical law of cosines for sides: cos a = cos b cos c + sin b sin c cos A.*
 
-![obs_sph1-07.png](../../assets/images/obs_sph1-07.png)
+![obs sph1-07](../../assets/images/obs_sph1-07.png)
 *Spherical law of sines: sin a / sin A = sin b / sin B = sin c / sin C.*
 
-![obs_sph1-08.png](../../assets/images/obs_sph1-08.png)
+![obs sph1-08](../../assets/images/obs_sph1-08.png)
 *Spherical law of cosines for angles: cos A = -cos B cos C + sin B sin C cos a.*
 
-![obs_sph1-09.png](../../assets/images/obs_sph1-09.png)
+![obs sph1-09](../../assets/images/obs_sph1-09.png)
 *Coordinate rotation by angle chi on spherical surfaces.*
 
-![obs_sph1-10.png](../../assets/images/obs_sph1-10.png)
+![obs sph1-10](../../assets/images/obs_sph1-10.png)
 *Working rotation equations for transformation between spherical frames.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Spherical trigonometry|500](https://commons.wikimedia.org/wiki/Special:FilePath/Triangle_trirectangle.png?width=600)
-*Lead figure of the Wikipedia article Spherical trigonometry* ([Commons file page](https://commons.wikimedia.org/wiki/File:Triangle_trirectangle.png), Coyau, CC BY-SA 3.0, as used on the Wikipedia article [Spherical trigonometry](https://en.wikipedia.org/wiki/Spherical_trigonometry))
-
-- **Spherical trigonometry**. "Spherical trigonometry is the branch of spherical geometry and trigonometry that deals with the metrical relationships between the sides and angles of spherical triangles, traditionally expressed using trigonometric functions. On the sphere, geodesics are great circles. Spherical trigonometry is of great importance for calculations in astronomy, geodesy, and navigation." ([Wikipedia](https://en.wikipedia.org/wiki/Spherical_trigonometry))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alt-azimuth equatorial transformations]]
@@ -161,4 +152,5 @@ Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 1; 1.1
 - [[Precession nutation aberration parallax]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

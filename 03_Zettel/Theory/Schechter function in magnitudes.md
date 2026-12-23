@@ -144,7 +144,7 @@ Notice that $M^\ast$ brightens systematically from $u$ through $z$ by more than 
 
 When sketching the Schechter function in magnitudes on the blackboard.
 
-![schechter_blanton_2003_r_band.png](../../assets/images/schechter_blanton_2003_r_band.png)
+![schechter blanton 2003 r band](../../assets/images/schechter_blanton_2003_r_band.png)
 
 *Schechter function in magnitudes, Φ(M) = 0.4 ln10 Φ* x^(α+1) e^(−x) with x = 10^(0.4(M*−M)), using the SDSS ^0.1r-band fit of Blanton et al. (2003): M* − 5 log h = −20.44, Φ* = 1.49×10⁻² h³ Mpc⁻³, α = −1.05. [arXiv:astro-ph/0210215](https://arxiv.org/abs/astro-ph/0210215).*
 
@@ -190,50 +190,43 @@ When sketching the Schechter function in magnitudes on the blackboard.
 
 ## 8. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![blanton2003_LF_ugiz.png](../../assets/images/blanton2003_LF_ugiz.png)
+![blanton2003 LF ugiz](../../assets/images/blanton2003_LF_ugiz.png)
 *Schechter luminosity functions across SDSS ugriz filter bands from Blanton et al. (2003).*
 
-![gal_lf2-01.png](../../assets/images/gal_lf2-01.png)
+![gal lf2-01](../../assets/images/gal_lf2-01.png)
 *Conversion from luminosity to absolute magnitude using Pogson formula.*
 
-![gal_lf2-02.png](../../assets/images/gal_lf2-02.png)
+![gal lf2-02](../../assets/images/gal_lf2-02.png)
 *Magnitude form - Phi(M) dM = 0.4 ln(10) * Phi* * 10^[0.4(alpha+1)(M* - M)] * exp[-10^[0.4(M* - M)]] dM.*
 
-![gal_lf2-03.png](../../assets/images/gal_lf2-03.png)
+![gal lf2-03](../../assets/images/gal_lf2-03.png)
 *Faint-end slope in magnitudes - d log Phi / dM = 0.4 * (alpha + 1).*
 
-![gal_lf2-04.png](../../assets/images/gal_lf2-04.png)
+![gal lf2-04](../../assets/images/gal_lf2-04.png)
 *Exponential drop at the bright end - M << M*.*
 
 ---
 
 ## 9. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_lf2-05.png](../../assets/images/gal_lf2-05.png)
+![gal lf2-05](../../assets/images/gal_lf2-05.png)
 
-![gal_lf2-06.png](../../assets/images/gal_lf2-06.png)
+![gal lf2-06](../../assets/images/gal_lf2-06.png)
 
-![gal_lf2-07.png](../../assets/images/gal_lf2-07.png)
+![gal lf2-07](../../assets/images/gal_lf2-07.png)
 
-![gal_lf2-08.png](../../assets/images/gal_lf2-08.png)
+![gal lf2-08](../../assets/images/gal_lf2-08.png)
 
-![gal_lf2-09.png](../../assets/images/gal_lf2-09.png)
+![gal lf2-09](../../assets/images/gal_lf2-09.png)
 
-![gal_lf2-10.png](../../assets/images/gal_lf2-10.png)
+![gal lf2-10](../../assets/images/gal_lf2-10.png)
 
-![gal_lf2-11.png](../../assets/images/gal_lf2-11.png)
+![gal lf2-11](../../assets/images/gal_lf2-11.png)
 
-![gal_lf2-12.png](../../assets/images/gal_lf2-12.png)
+![gal lf2-12](../../assets/images/gal_lf2-12.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Luminosity function (astronomy)**. "In astronomy, a luminosity function gives the number of stars or galaxies per luminosity interval. Luminosity functions are used to study the properties of large groups or classes of objects, such as the stars in clusters or the galaxies in the Local Group. Note that the term "function" is slightly misleading, and the luminosity function might better be described as a luminosity distribution." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29))
-- **Shedding Light on the Galaxy Luminosity Function**. "From as early as the 1930s, astronomers have tried to quantify the statistical nature of the evolution and large-scale structure of galaxies by studying their luminosity distribution as a function of redshift - known as the galaxy luminosity function (LF)." ([arXiv:1106.2039](https://arxiv.org/abs/1106.2039))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Double power-law modified Schechter]]
@@ -242,4 +235,5 @@ When sketching the Schechter function in magnitudes on the blackboard.
 - [[Schechter K-band luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

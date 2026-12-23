@@ -86,93 +86,83 @@ the helium constraint, combined with the mass budget, is the single hardest test
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p16_01.png](../../assets/images/LAntonino_p16_01.png)
+![LAntonino p16 01](../../assets/images/LAntonino_p16_01.png)
 *Figure P16-01: LAntonino_p16_01.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_02.png](../../assets/images/LAntonino_p16_02.png)
+![LAntonino p16 02](../../assets/images/LAntonino_p16_02.png)
 *Figure P16-02: LAntonino_p16_02.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_03.png](../../assets/images/LAntonino_p16_03.png)
+![LAntonino p16 03](../../assets/images/LAntonino_p16_03.png)
 *Figure P16-03: LAntonino_p16_03.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_04.png](../../assets/images/LAntonino_p16_04.png)
+![LAntonino p16 04](../../assets/images/LAntonino_p16_04.png)
 *Figure P16-04: LAntonino_p16_04.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_05.png](../../assets/images/LAntonino_p16_05.png)
+![LAntonino p16 05](../../assets/images/LAntonino_p16_05.png)
 *Figure P16-05: LAntonino_p16_05.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_06.png](../../assets/images/LAntonino_p16_06.png)
+![LAntonino p16 06](../../assets/images/LAntonino_p16_06.png)
 *Figure P16-06: LAntonino_p16_06.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_07.png](../../assets/images/LAntonino_p16_07.png)
+![LAntonino p16 07](../../assets/images/LAntonino_p16_07.png)
 *Figure P16-07: LAntonino_p16_07.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_08.png](../../assets/images/LAntonino_p16_08.png)
+![LAntonino p16 08](../../assets/images/LAntonino_p16_08.png)
 *Figure P16-08: LAntonino_p16_08.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_09.png](../../assets/images/LAntonino_p16_09.png)
+![LAntonino p16 09](../../assets/images/LAntonino_p16_09.png)
 *Figure P16-09: LAntonino_p16_09.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_10.png](../../assets/images/LAntonino_p16_10.png)
+![LAntonino p16 10](../../assets/images/LAntonino_p16_10.png)
 *Figure P16-10: LAntonino_p16_10.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_11.png](../../assets/images/LAntonino_p16_11.png)
+![LAntonino p16 11](../../assets/images/LAntonino_p16_11.png)
 *Figure P16-11: LAntonino_p16_11.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_12.png](../../assets/images/LAntonino_p16_12.png)
+![LAntonino p16 12](../../assets/images/LAntonino_p16_12.png)
 *Figure P16-12: LAntonino_p16_12.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_13.png](../../assets/images/LAntonino_p16_13.png)
+![LAntonino p16 13](../../assets/images/LAntonino_p16_13.png)
 *Figure P16-13: LAntonino_p16_13.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_14.png](../../assets/images/LAntonino_p16_14.png)
+![LAntonino p16 14](../../assets/images/LAntonino_p16_14.png)
 *Figure P16-14: LAntonino_p16_14.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_15.png](../../assets/images/LAntonino_p16_15.png)
+![LAntonino p16 15](../../assets/images/LAntonino_p16_15.png)
 *Figure P16-15: LAntonino_p16_15.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_16.png](../../assets/images/LAntonino_p16_16.png)
+![LAntonino p16 16](../../assets/images/LAntonino_p16_16.png)
 *Figure P16-16: LAntonino_p16_16.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_17.png](../../assets/images/LAntonino_p16_17.png)
+![LAntonino p16 17](../../assets/images/LAntonino_p16_17.png)
 *Figure P16-17: LAntonino_p16_17.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_18.png](../../assets/images/LAntonino_p16_18.png)
+![LAntonino p16 18](../../assets/images/LAntonino_p16_18.png)
 *Figure P16-18: LAntonino_p16_18.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_19.png](../../assets/images/LAntonino_p16_19.png)
+![LAntonino p16 19](../../assets/images/LAntonino_p16_19.png)
 *Figure P16-19: LAntonino_p16_19.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_20.png](../../assets/images/LAntonino_p16_20.png)
+![LAntonino p16 20](../../assets/images/LAntonino_p16_20.png)
 *Figure P16-20: LAntonino_p16_20.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_21.png](../../assets/images/LAntonino_p16_21.png)
+![LAntonino p16 21](../../assets/images/LAntonino_p16_21.png)
 *Figure P16-21: LAntonino_p16_21.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_22.png](../../assets/images/LAntonino_p16_22.png)
+![LAntonino p16 22](../../assets/images/LAntonino_p16_22.png)
 *Figure P16-22: LAntonino_p16_22.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_23.png](../../assets/images/LAntonino_p16_23.png)
+![LAntonino p16 23](../../assets/images/LAntonino_p16_23.png)
 *Figure P16-23: LAntonino_p16_23.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_24.png](../../assets/images/LAntonino_p16_24.png)
+![LAntonino p16 24](../../assets/images/LAntonino_p16_24.png)
 *Figure P16-24: LAntonino_p16_24.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
-![LAntonino_p16_25.png](../../assets/images/LAntonino_p16_25.png)
+![LAntonino p16 25](../../assets/images/LAntonino_p16_25.png)
 *Figure P16-25: LAntonino_p16_25.png - Observational data, CMD morphology, and diagnostics from Lecture 16 - Multiple Stellar Populations: Helium Enrichment & Polluters.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Globular cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Globular_Cluster_M2.jpg?width=600)
-*Lead figure of the Wikipedia article Globular cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Globular_Cluster_M2.jpg), NASA Hubble, CC BY 2.0, as used on the Wikipedia article [Globular cluster](https://en.wikipedia.org/wiki/Globular_cluster))
-
-- **Globular cluster**. "A globular cluster is a spheroidal conglomeration of stars that is bound together by gravity, with a higher concentration of stars towards its center. It can contain anywhere from tens of thousands to many millions of member stars, all orbiting in a stable, compact formation. This contrasts with open clusters, where the stars are only loosely bound and more easily disrupted." ([Wikipedia](https://en.wikipedia.org/wiki/Globular_cluster))
-- **Multiple populations in globular clusters. Lessons learned from the Milky Way globular clusters**. "Recent progress in studies of globular clusters has shown that they are not simple stellar populations, being rather made of multiple generations. Evidence stems both from photometry and spectroscopy. A new paradigm is then arising for the formation of massive star clusters, which includes several episodes of star formation." ([arXiv:1201.6526](https://arxiv.org/abs/1201.6526))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CN CH MgAl anticorrelations]]
@@ -190,4 +180,5 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Type I and Type II GCs]]
 - [[eMSTO and multiple populations connection]]
 - [[Stellar_Astrophysics_MOC]]
+
 

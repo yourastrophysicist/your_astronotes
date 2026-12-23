@@ -82,23 +82,14 @@ so at faint magnitudes a small telescope at a dark site can outperform a big one
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_atm-49.png](../../assets/images/obs_atm-49.png)
+![obs atm-49](../../assets/images/obs_atm-49.png)
 *Sky transparency: Monte Rosa seen from Milan, 118 km away (2025 deck, slide 49; 2026 slide 55).*
 
-![obs_atm-50.png](../../assets/images/obs_atm-50.png)
+![obs atm-50](../../assets/images/obs_atm-50.png)
 *Sky transparency: Pale di San Martino, 95 km away (2025 deck, slide 50; 2026 slide 56).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Sky brightness|500](https://commons.wikimedia.org/wiki/Special:FilePath/Orion1_big.jpg?width=600)
-*Lead figure of the Wikipedia article Sky brightness* ([Commons file page](https://commons.wikimedia.org/wiki/File:Orion1_big.jpg), The original uploader was Albester at English Wikipedia., Public domain, as used on the Wikipedia article [Sky brightness](https://en.wikipedia.org/wiki/Sky_brightness))
-
-- **Sky brightness**. "Sky brightness refers to the visual perception of the sky and how it scatters and diffuses light. The fact that the sky is not completely dark at night is easily visible. If light sources (e.g." ([Wikipedia](https://en.wikipedia.org/wiki/Sky_brightness))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aperture photometry]]
@@ -110,4 +101,5 @@ so at faint magnitudes a small telescope at a dark site can outperform a big one
 - [[Spectrum reduction pipeline]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
+
 

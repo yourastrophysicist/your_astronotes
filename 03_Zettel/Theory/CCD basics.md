@@ -79,35 +79,26 @@ a full well of $100\,000$ e$^-$ with a gain of $1.5$ e$^-$/ADU fills a 16-bit co
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_ccd-01.png](../../assets/images/obs_ccd-01.png)
+![obs ccd-01](../../assets/images/obs_ccd-01.png)
 *2025 deck slide 1: title slide, Detectors and S/N, Topic 4 (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-04.png](../../assets/images/obs_ccd-04.png)
+![obs ccd-04](../../assets/images/obs_ccd-04.png)
 *2025 deck slide 4: CCD vs CMOS non-uniformity (Peng Qiu et al. 2013): CMOS 0.95%, EMCCD 0.81%, FFCCD 0.52% (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-05.png](../../assets/images/obs_ccd-05.png)
+![obs ccd-05](../../assets/images/obs_ccd-05.png)
 *2025 deck slide 5: CCD vs CMOS: basic design and readout concept (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-06.png](../../assets/images/obs_ccd-06.png)
+![obs ccd-06](../../assets/images/obs_ccd-06.png)
 *2025 deck slide 6: CCD vs CMOS: consequences of design (speed, read noise, uniformity, dark current, PRNU) (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-07.png](../../assets/images/obs_ccd-07.png)
+![obs ccd-07](../../assets/images/obs_ccd-07.png)
 *2025 deck slide 7: CCD vs CMOS: applications in astronomy (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-08.png](../../assets/images/obs_ccd-08.png)
+![obs ccd-08](../../assets/images/obs_ccd-08.png)
 *2025 deck slide 8: CCD vs CMOS: some numbers (pixel size, read noise, dark current, full well, QE, frame rate) (Cassata, Observational Astrophysics 2025).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Charge-coupled device|500](https://commons.wikimedia.org/wiki/Special:FilePath/Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg?width=600)
-*Lead figure of the Wikipedia article Charge-coupled device* ([Commons file page](https://commons.wikimedia.org/wiki/File:Delta-Doped_Charged_Coupled_Devices_%28CCD%29_for_Ultra-Violet_and_Visible_Detection.jpg), see file page, Public domain, as used on the Wikipedia article [Charge-coupled device](https://en.wikipedia.org/wiki/Charge-coupled_device))
-
-- **Charge-coupled device**. "A charge-coupled device (CCD) is an integrated circuit containing an array of linked, or coupled, capacitors. Under the control of an external circuit, each capacitor can transfer its electric charge to a neighboring capacitor. CCD sensors are a major technology used in digital imaging." ([Wikipedia](https://en.wikipedia.org/wiki/Charge-coupled_device))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD calibration steps]]
@@ -118,4 +109,5 @@ a full well of $100\,000$ e$^-$ with a gain of $1.5$ e$^-$/ADU fills a 16-bit co
 - [[Other detectors]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
+
 

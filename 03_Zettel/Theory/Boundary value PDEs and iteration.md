@@ -114,29 +114,23 @@ every elliptic problem in computational astrophysics reduces to this iterative-r
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mapelli_fig22_p69.png](../../assets/images/mapelli_fig22_p69.png)
+![mapelli fig22 p69](../../assets/images/mapelli_fig22_p69.png)
 *Partial Differential Equation (PDE) classification: elliptic (Poisson), parabolic (diffusion), hyperbolic (wave).*
 
-![mapelli_fig23_p73.png](../../assets/images/mapelli_fig23_p73.png)
+
+![mapelli fig23 p73](../../assets/images/mapelli_fig23_p73.png)
 *Courant-Friedrichs-Lewy (CFL) numerical stability condition for hyperbolic wave equations: $C = \frac{u \Delta t}{\Delta x} \le 1$.*
 
-![mapelli_fig24_p75.png](../../assets/images/mapelli_fig24_p75.png)
+
+![mapelli fig24 p75](../../assets/images/mapelli_fig24_p75.png)
 *Hydrodynamic shock tube (Sod shock) test problem: shock front, contact discontinuity, and rarefaction fan.*
 
-![mapelli_fig27_p103.png](../../assets/images/mapelli_fig27_p103.png)
+
+![mapelli fig27 p103](../../assets/images/mapelli_fig27_p103.png)
 *Adaptive Mesh Refinement (AMR): hierarchical grid refinement on density gradients.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Boundary value problem|500](https://commons.wikimedia.org/wiki/Special:FilePath/Boundary_value_problem-en.svg?width=600)
-*Boundary value problem for an arbitrary shape* ([Commons file page](https://commons.wikimedia.org/wiki/File:Boundary_value_problem-en.svg), Bounday_value_problem.PNG: User:Rex the first derivative work: Mircalla22 (talk), CC BY-SA 3.0, as used on the Wikipedia article [Boundary value problem](https://en.wikipedia.org/wiki/Boundary_value_problem))
-
-- **Boundary value problem**. "In the study of differential equations, a boundary-value problem is a differential equation subjected to constraints called boundary conditions. A solution to a boundary value problem is a solution to the differential equation which also satisfies the boundary conditions. Boundary value problems arise in several branches of physics as any physical differential equation will have them." ([Wikipedia](https://en.wikipedia.org/wiki/Boundary_value_problem))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Finite difference discretization]]
@@ -146,4 +140,5 @@ every elliptic problem in computational astrophysics reduces to this iterative-r
 - [[Overrelaxation]]
 - [[Stability and the Courant condition]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

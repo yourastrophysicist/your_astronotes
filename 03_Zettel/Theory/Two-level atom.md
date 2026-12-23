@@ -71,7 +71,7 @@ permitted lines have $n_c \sim 10^{14}$ cm$^{-3}$, so they're always in the low-
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-01_an_observer_in_p_receives_the.png](../../assets/images/spec_notes_fig5-01_an_observer_in_p_receives_the.png)
+![spec notes fig5-01 an observer in p receives the](../../assets/images/spec_notes_fig5-01_an_observer_in_p_receives_the.png)
 *Figure 5.1 of Ciroi's notes: An observer in P receives the radiation from the star.* (notes p. 60)
 <!-- /spec-figures -->
 
@@ -87,21 +87,12 @@ permitted lines have $n_c \sim 10^{14}$ cm$^{-3}$, so they're always in the low-
 - [[Spectroscopic Te diagnostics]]
 - [[Spectroscopic ne diagnostics]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 63, 69, 70, 73
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Two-state quantum system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Stern-Gerlach_experiment.svg?width=600)
-*Lead figure of the Wikipedia article Two-state quantum system* ([Commons file page](https://commons.wikimedia.org/wiki/File:Stern-Gerlach_experiment.svg), Tatoute, CC BY-SA 4.0, as used on the Wikipedia article [Two-state quantum system](https://en.wikipedia.org/wiki/Two-state_quantum_system))
-
-- **Two-state quantum system**. "In quantum mechanics, a two-state system (also known as a two-level system) is a quantum system that can exist in any quantum superposition of two independent (physically distinguishable) quantum states. The Hilbert space describing such a system is two-dimensional. Therefore, a complete basis spanning the space will consist of two independent states." ([Wikipedia](https://en.wikipedia.org/wiki/Two-state_quantum_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional excitation rate]]
@@ -119,4 +110,5 @@ permitted lines have $n_c \sim 10^{14}$ cm$^{-3}$, so they're always in the low-
 - [[Spectroscopic ne diagnostics]]
 - [[Statistical equilibrium equations]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

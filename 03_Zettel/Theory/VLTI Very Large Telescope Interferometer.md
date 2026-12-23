@@ -113,7 +113,7 @@ VLTI dominates faint-target science (sensitivity from the UTs); CHARA dominates 
 
 ## scientific figure
 
-![vlti_delay_line_eso9811a.jpg](../../assets/images/vlti_delay_line_eso9811a.jpg)
+![vlti delay line eso9811a](../../assets/images/vlti_delay_line_eso9811a.jpg)
 
 reading cue: VLTI depends on delay lines because the telescopes are separated across Paranal but the beams must meet with matched optical path length in the interferometric laboratory.
 

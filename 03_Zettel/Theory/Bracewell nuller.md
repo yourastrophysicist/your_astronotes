@@ -24,7 +24,8 @@ so the nuller acts as a *band-pass filter* on the sky: rejects on-axis sources, 
 
 ## the transmission pattern
 
-![Bracewell_nuller.svg](../../assets/images/Bracewell_nuller.svg)
+![Bracewell nuller](../../assets/images/Bracewell_nuller.svg)
+
 
 for the simplest two-element Bracewell:
 $$T(\theta) = \sin^2(\pi B \theta/\lambda)$$

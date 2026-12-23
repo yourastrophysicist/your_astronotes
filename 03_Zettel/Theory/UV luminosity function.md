@@ -126,11 +126,11 @@ This proves that star-forming dwarf galaxies alone produced sufficient Lyman con
 
 ## 6. Blackboard Blueprint and Observational Graph Literacy
 
-![uv_luminosity_function_evolution.png](../../assets/images/uv_luminosity_function_evolution.png)
+![uv luminosity function evolution](../../assets/images/uv_luminosity_function_evolution.png)
 
 *Schechter fits to the rest-UV luminosity function: z ≈ 0 from GALEX (Arnouts et al. 2005; M* = −18.05, Φ* = 4.07×10⁻³, α = −1.21) and z ≈ 4, 6, 8 from Bouwens et al. (2015) [arXiv:1403.4295](https://arxiv.org/abs/1403.4295). Note: Bouwens et al. give Φ* = 1.97×10⁻³ at z ≈ 4, higher than the 1.3 in the table above. The faint end steepens with redshift.*
 
-![lyman_break_selection.png](../../assets/images/lyman_break_selection.png)
+![lyman break selection](../../assets/images/lyman_break_selection.png)
 
 *Lyman-break selection computed here. Left, a galaxy with a flat f_ν continuum at z = 3, absorbed by the Lyα forest (Madau 1995 optical depth, τ = 0.0036(λ/1216 Å)^3.46) and with no flux below rest 912 Å, seen through approximate U_n, G, R filters: it drops out of U_n. Right, the Steidel et al. (2003) colour cuts U_n − G ≥ G − R + 1.0 and G − R ≤ 1.2 [arXiv:astro-ph/0305378](https://arxiv.org/abs/astro-ph/0305378).*
 
@@ -174,28 +174,22 @@ This proves that star-forming dwarf galaxies alone produced sufficient Lyman con
 
 ## 9. Course Slides and Figures
 
-![madau2014_UV_LF_evol.png](../../assets/images/madau2014_UV_LF_evol.png)
+![madau2014 UV LF evol](../../assets/images/madau2014_UV_LF_evol.png)
 *Figure 1 - Evolution of the rest-frame UV luminosity function from z = 0 to z = 8 (Madau & Dickinson 2014).*
 
-![bouwens2015_UV_LF.png](../../assets/images/bouwens2015_UV_LF.png)
+![bouwens2015 UV LF](../../assets/images/bouwens2015_UV_LF.png)
 *Figure 2 - Schechter function fits to HST and JWST galaxy samples from z = 4 to 10 (Bouwens et al. 2015).*
 
-![madau2014_SED_templates.png](../../assets/images/madau2014_SED_templates.png)
+![madau2014 SED templates](../../assets/images/madau2014_SED_templates.png)
 *Figure 3 - Synthetic star-forming galaxy SED templates demonstrating the Lyman break at 912 A and Lyman-alpha drop.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Luminosity function (astronomy)**. "In astronomy, a luminosity function gives the number of stars or galaxies per luminosity interval. Luminosity functions are used to study the properties of large groups or classes of objects, such as the stars in clusters or the galaxies in the Local Group. Note that the term "function" is slightly misleading, and the luminosity function might better be described as a luminosity distribution." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29))
-- **Shedding Light on the Galaxy Luminosity Function**. "From as early as the 1930s, astronomers have tried to quantify the statistical nature of the evolution and large-scale structure of galaxies by studying their luminosity distribution as a function of redshift - known as the galaxy luminosity function (LF)." ([arXiv:1106.2039](https://arxiv.org/abs/1106.2039))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Deep-field surveys]]
 - [[Double power-law modified Schechter]]
 - [[Madau plot]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

@@ -21,7 +21,7 @@ complementary high-$z$ selections covered in Pablo Lecture 3:
 - **Lyman-$\alpha$ emitters (LAEs):** narrow-band excess at $1216(1+z)\,\text{Å}$, selecting low-mass, dust-poor starbursts.
 - **Sub-millimetre galaxies (SMGs):** dust-obscured starbursts ($L_{\rm IR} > 10^{12}\,L_\odot$) selected at $850\,\mu$m / $1.1$ mm via the negative $K$-correction.
 
-![obscos_lec3_p22.png](../../assets/images/obscos_lec3_p22.png)
+![obscos lec3 p22](../../assets/images/obscos_lec3_p22.png)
 *One-colour high-redshift selection at $z > 1$ for Distant Red Galaxies (DRGs, Brammer et al. 2007), complementing Lyman-break dropouts (Perez-Gonzalez slides, Lecture 3, slide 22).*
 
 ## what the professor stresses
@@ -58,18 +58,6 @@ complementary high-$z$ selections covered in Pablo Lecture 3:
 - [[Protocluster detection techniques]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Lyman-break galaxy|500](https://commons.wikimedia.org/wiki/Special:FilePath/UNCOVER-z13_galaxy.png?width=600)
-*The UNCOVER-z13 galaxy, the second-furthest galaxy ever observed. It has a redshift of 13.079 and is of the Lyman-Break type* ([Commons file page](https://commons.wikimedia.org/wiki/File:UNCOVER-z13_galaxy.png), NASA/JWST Project, Public domain, as used on the Wikipedia article [Lyman-break galaxy](https://en.wikipedia.org/wiki/Lyman-break_galaxy))
-
-- **Lyman-break galaxy**. "Lyman-break galaxies are star-forming galaxies at high redshift that are selected using the differing appearance of the galaxy in several imaging filters due to the position of the Lyman limit." ([Wikipedia](https://en.wikipedia.org/wiki/Lyman-break_galaxy))
-- **Observing the first galaxies**. "I endeavour to provide a thorough overview of our current knowledge of high-redshift galaxies and their evolution during the first billion years of cosmic time, corresponding to redshifts z > 5." ([arXiv:1205.1543](https://arxiv.org/abs/1205.1543))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic dawn and high-redshift galaxies with JWST]]

@@ -7,7 +7,7 @@ $$v = H_0\, d, \qquad z \simeq \frac{v}{c}$$
 
 a straight line through the origin in the $v$-$d$ plot. this is the celebrated 1929 Hubble result.
 
-![intro-30.png](../../assets/images/intro-30.png)
+![intro-30](../../assets/images/intro-30.png)
 
 ---
 
@@ -70,7 +70,7 @@ $$H_0 = 73.04 \pm 1.04~\text{km/s/Mpc} \quad \text{(Riess et al. 2022)}$$
 
 inconsistent at $\sim 5\sigma$ with the CMB-anchored value $67.4 \pm 0.5$. this is the **Hubble tension**.
 
-![intro-32.png](../../assets/images/intro-32.png)
+![intro-32](../../assets/images/intro-32.png)
 
 ---
 
@@ -89,17 +89,7 @@ inconsistent at $\sim 5\sigma$ with the CMB-anchored value $67.4 \pm 0.5$. this 
 - [[Cepheids and supernovae]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Hubble's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Raisinbread.gif?width=600)
-*raisin bread model of the universe* ([Commons file page](https://commons.wikimedia.org/wiki/File:Raisinbread.gif), w:en:User:ScienceApologist, Public domain, as used on the Wikipedia article [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law))
-
-- **Hubble's law**. "Hubble's law, officially the Hubble–Lemaître law, is the observation in physical cosmology that galaxies are moving away from Earth at speeds proportional to their distance. Thus, the farther a galaxy is from the Earth, the faster it moves away. A galaxy's recessional velocity is typically determined by measuring its redshift, a shift in the frequency of light emitted by the galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble%27s_law))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Baumann_reference]]
@@ -107,4 +97,5 @@ inconsistent at $\sim 5\sigma$ with the CMB-anchored value $67.4 \pm 0.5$. this 
 - [[Hubble flow distances]]
 - [[Hubble law exact form]]
 - [[Hubble law]]
+
 

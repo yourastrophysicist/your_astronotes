@@ -83,18 +83,12 @@ sources: course notes, Section 5, pp. 5.10, 5.15-5.23; Rodighiero slides, Chapte
 - [[ΛCDM current parameters]]
 - [[Observational_Cosmology_MOC]]
 
+
+
 ## changes 2026-11-29
 
 - matter-$\Lambda$ equality age $\sim 10$ Gyr, not 9 Gyr; the era boundaries now use $t_{\rm eq} \approx 50\,000$ yr consistently (the old text said 100 000 yr in one place).
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Chronology of the universe**. "The chronology of the universe describes the history and future of the universe according to the current understanding of physical cosmology. In this model, the earliest stage that is supported by observational evidence is known as inflation, which occurred 13.8 billion years ago. During this epoch, space underwent a period of extremely rapid expansion in a tiny fraction of a second." ([Wikipedia](https://en.wikipedia.org/wiki/Chronology_of_the_universe))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Big Bang nucleosynthesis]]
@@ -102,4 +96,5 @@ sources: course notes, Section 5, pp. 5.10, 5.15-5.23; Rodighiero slides, Chapte
 - [[Phase transitions]]
 - [[Recombination]]
 - [[Observational_Cosmology_MOC]]
+
 

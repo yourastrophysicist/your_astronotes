@@ -4,7 +4,7 @@ title: "Stellar evolutionary phases on the CMD"
 ---
 reading the [[Color-magnitude diagrams of clusters]] of an old, populous cluster means recognising six evolutionary loci that each correspond to a specific interior burning configuration. the same six loci appear, suitably shifted, in the [[HR diagram]] $(\log L, \log T_\mathrm{eff})$.
 
-![L01_p14_CMD_evolutionary_phases-14.png](../../assets/images/L01_p14_CMD_evolutionary_phases-14.png)
+![L01 p14 CMD evolutionary phases-14](../../assets/images/L01_p14_CMD_evolutionary_phases-14.png)
 *the canonical CMD of an old globular cluster (Milone et al. 2025) showing all six evolutionary phases: MS, TO, SGB, RGB, HB, AGB, and the WD cooling sequence below.*
 
 **main sequence (MS).** the diagonal locus from the faint-red lower MS to the bright-blue upper MS. interior physics: stable core hydrogen burning via the pp chain (low-mass, $M \lesssim 1.2 \, M_\odot$) or the CNO cycle (higher mass, with a convective core). lifetime $\tau_\mathrm{MS} \approx 10 \, (M/M_\odot)^{-2.5}$ Gyr. for an old GC the upper MS is empty because everything above $M_\mathrm{TO}$ has already evolved off (see [[Main sequence on the CMD]]).
@@ -41,16 +41,7 @@ each transition has a *clock-like* duration that the cluster CMD samples in prop
 - [[Single stellar population SSP]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar evolution|500](https://commons.wikimedia.org/wiki/Special:FilePath/Triangle_of_everything_-_Stellar_Evolution.png?width=600)
-*Lead figure of the Wikipedia article Stellar evolution* ([Commons file page](https://commons.wikimedia.org/wiki/File:Triangle_of_everything_-_Stellar_Evolution.png), Avsa, CC BY-SA 4.0, as used on the Wikipedia article [Stellar evolution](https://en.wikipedia.org/wiki/Stellar_evolution))
-
-- **Stellar evolution**. "Stellar evolution is the process by which a star changes over the course of time. Depending on the mass of the star, its lifetime can range from a few million years for the most massive to trillions of years for the least massive, which is considerably longer than the current age of the universe. The table shows the lifetimes of stars as a function of their masses." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_evolution))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Asymptotic giant branch AGB]]
@@ -59,4 +50,5 @@ each transition has a *clock-like* duration that the cluster CMD samples in prop
 - [[Red giant branch RGB]]
 - [[Subgiant branch SGB]]
 - [[Stellar_Astrophysics_MOC]]
+
 

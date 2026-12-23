@@ -30,7 +30,7 @@ the second is the Friedmann equation; models built on them are "Friedmann univer
 $$\rho_{\rm matter} \propto a^{-3}, \qquad \rho_{\rm radiation} \propto a^{-4}$$
 4. **check.** without $p$ and $\Lambda$ these reduce to the Newtonian result (p. 0.14, [[Newtonian derivation of Friedmann]]). setting $p = 0$ gives the "dust universes".
 
-![obscos_deck_ch0_s21.png](../../assets/images/obscos_deck_ch0_s21.png)
+![obscos deck ch0 s21](../../assets/images/obscos_deck_ch0_s21.png)
 *Eqs. (0.2) with the cosmological constant and the curvature constant ("same as in R-W!!") circled, and the scalings $\rho_m \propto a^{-3}$, $\rho_r \propto a^{-4}$ with their crossing at equivalence (Rodighiero slides, Chapter 0, slide 21).*
 
 ## the Einstein tensor, explicitly
@@ -115,13 +115,7 @@ the Newtonian derivation gives the Friedmann equation but not:
 - rewrote the derivation along the notes' route (kept the Einstein tensor components); added the units remark on $\Lambda$, eqs. (0.3)-(0.6), figure, sources. removed broken link "Q18".
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Time-redshift relation]]

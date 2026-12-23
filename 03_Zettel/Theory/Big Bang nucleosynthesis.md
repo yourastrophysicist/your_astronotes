@@ -22,7 +22,7 @@ $$n + p \to {\rm D} + \gamma,\quad {\rm D} + {\rm D} \to {}^3{\rm He} + n,\quad 
 6. **deuterium bottleneck** (below).
 7. **stop at helium.** no stable nuclei with $A = 5$ or $A = 8$, and $^4$He is very tightly bound (28 MeV), so only $^7$Li follows in significant amounts. BBN is over by $\sim 15$ min (Fig. 4).
 
-![obscos_notes_s5_p209.png](../../assets/images/obscos_notes_s5_p209.png)
+![obscos notes s5 p209](../../assets/images/obscos_notes_s5_p209.png)
 *Figure 4 of the notes: mass fractions of p, n, $^2$H, $^3$H, $^3$He, $^4$He, $^7$Be, $^7$Li, $^6$Li against time (top axis, s) and temperature $T_9$ (bottom axis, $10^9$ K), with the falling baryon density (dashed, right axis). neutrons are captured into $^4$He in a sharp step at a few hundred seconds, $T_9 \approx 0.8$. from Wagoner (1973, ApJ 179, 343) (course notes, Section 5, p. 5.22; also Rodighiero slides, Chapter 5, slide 43).*
 
 ## the timeline
@@ -64,7 +64,7 @@ each $^4$He has two neutrons and two protons of nearly equal mass, so the helium
 $$Y \equiv X_{\rm He} \simeq 2\times0.12 = 0.24 \qquad [5.38]$$
 and by number $n_{\rm He}/(n_{\rm He} + n_H) \simeq 0.06$. (footnote 6 of the notes works this through: all neutrons sit in helium, which is half neutrons by mass, so $X_{\rm He} = 2X_n$.) check (my check): $0.16\,e^{-200/886} = 0.128$, so $Y \approx 0.25$ before rounding.
 
-observed: helium in hot stars (UV lines) and in HII regions, extrapolated to zero metallicity because stars add helium. Fig. 5 of the notes (Olive 2000) gives $Y = 0.238 \pm 0.005$, "spectacularly consistent". the professor calls it a test with no free parameter, resting only on the CMB photon number and temperature and on laboratory cross sections (notes p. 5.24). method: Primordial helium abundance from HII regions.
+observed: helium in hot stars (UV lines) and in HII regions, extrapolated to zero metallicity because stars add helium. Fig. 5 of the notes (Olive 2000) gives $Y = 0.238 \pm 0.005$, "spectacularly consistent". the professor calls it a test with no free parameter, resting only on the CMB photon number and temperature and on laboratory cross sections (notes p. 5.24). method: [[Primordial helium abundance from HII regions]].
 
 ## the baryometer: D, $^3$He, $^7$Li
 
@@ -74,7 +74,7 @@ i.e. $\Omega_b h^2 \simeq 0.021$ (my check), about 10 times the baryons in stars
 
 modern D/H: $(2.527 \pm 0.030)\times10^{-5}$ from quasar absorbers (Cooke, Pettini & Steidel 2018, arXiv:1710.11129).
 
-![obscos_notes_s5_p212.png](../../assets/images/obscos_notes_s5_p212.png)
+![obscos notes s5 p212](../../assets/images/obscos_notes_s5_p212.png)
 *Figure 6 of the notes: predicted $^4$He mass fraction (green), D/H (red), $^3$He/H (blue) and $^7$Li/H (purple) against baryon density ($10^{-31}$ g cm$^{-3}$; top axis as fraction of critical density). boxes are observed ranges, the vertical band the concordant baryon density. from Schneider, Extragalactic Astronomy and Cosmology (course notes, Section 5, p. 5.25; Rodighiero slides, Chapter 5, slide 47).*
 
 ## the baryon-to-photon ratio $\eta$
@@ -154,7 +154,7 @@ likely oral questions:
 - [[BBN_NSE_initial_conditions]]
 - [[BBN_neutron_proton_ratio]]
 - [[Brief thermal history]]
-- Primordial helium abundance from HII regions
+- [[Primordial helium abundance from HII regions]]
 - [[Recombination]]
 - 07_Lithium Cosmological Problem
 - [[Transition epochs]]
@@ -162,19 +162,12 @@ likely oral questions:
 - [[ΛCDM current parameters]]
 - [[Observational_Cosmology_MOC]]
 
+
+
 ## changes 2026-11-29
 
 - fixed: $Y_p$ is set by n/p, not dominantly by $\eta$; $e^\pm$ annihilation is at a few s (notes 1-4 s), not 30 s; the unsourced $N_{\rm eff} = 2.99 \pm 0.34$ replaced by verified values (Fields et al. 2020 BBN+CMB, Planck 2018).
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Critical metallicity for fragmentation]]
@@ -184,4 +177,5 @@ likely oral questions:
 - [[Pop III remnants in UFDGs]]
 - [[Population III stars]]
 - [[Observational_Cosmology_MOC]]
+
 

@@ -5,7 +5,7 @@ title: "Radiation quantities and inverse square law"
 {% raw %}
 to describe how energy flows from astrophysical sources through space to an observer's telescope, astronomy relies on four fundamental radiometric quantities: **luminosity**, **flux**, **specific intensity**, and **energy density**.
 
-![radiative-07.png](../../assets/images/radiative-07.png)
+![radiative-07](../../assets/images/radiative-07.png)
 
 ---
 
@@ -17,7 +17,7 @@ $$\boxed{\, dE_\nu = I_\nu(\vec{r}, \hat{n}, t) \, \cos\theta \, dA \, dt \, d\n
 
 - **SI units**: $\text{W} \cdot \text{m}^{-2} \cdot \text{Hz}^{-1} \cdot \text{sr}^{-1}$ (or $\text{erg} \cdot \text{s}^{-1} \cdot \text{cm}^{-2} \cdot \text{Hz}^{-1} \cdot \text{sr}^{-1}$).
 
-![radiative-08.png](../../assets/images/radiative-08.png)
+![radiative-08](../../assets/images/radiative-08.png)
 
 ### the invariance of specific intensity along a ray:
 in vacuum (or any transparent medium without absorption, emission, or scattering), Liouville's theorem for photon phase-space density guarantees that:
@@ -25,7 +25,7 @@ $$\boxed{\, \frac{dI_\nu}{ds} = 0 \implies I_\nu = \text{constant along a ray} \
 
 **profound astrophysical consequence**: the surface brightness of an extended resolved object (like the surface of the Sun, the Moon, or a nearby galaxy) does **not** depend on distance! as distance $d$ increases, the received flux from each square arcsecond drops as $1/d^2$, but the physical area subtended by one square arcsecond grows as $d^2$, perfectly canceling out.
 
-![radiative-09.png](../../assets/images/radiative-09.png)
+![radiative-09](../../assets/images/radiative-09.png)
 
 ---
 
@@ -40,7 +40,7 @@ $$1\text{ Jy} = 10^{-26} \text{ W m}^{-2}\text{ Hz}^{-1} = 10^{-23} \text{ erg s
 the **total bolometric flux** $F$ is integrated over all frequencies:
 $$\boxed{\, F = \int_0^\infty F_\nu \, d\nu \qquad [\text{W m}^{-2}] \,}$$
 
-![radiative-10.png](../../assets/images/radiative-10.png)
+![radiative-10](../../assets/images/radiative-10.png)
 
 ---
 
@@ -55,7 +55,7 @@ $$\boxed{\, L = 4\pi R^2 F_{\text{surf}} \,}$$
 solar luminosity benchmark:
 $$L_\odot \approx 3.828 \times 10^{26} \text{ W} = 3.828 \times 10^{33} \text{ erg/s}$$
 
-![radiative-11.png](../../assets/images/radiative-11.png)
+![radiative-11](../../assets/images/radiative-11.png)
 
 ### the inverse-square law:
 conservation of energy through concentric spherical shells of radius $d$ centered on an isotropic source gives:
@@ -63,7 +63,7 @@ $$L = 4\pi d^2 F(d) \implies \boxed{\, F = \frac{L}{4\pi d^2} \,}$$
 
 this $1/d^2$ geometric fall-off is the fundamental basis for all **standard candles** in the cosmic distance ladder.
 
-![radiative-12.png](../../assets/images/radiative-12.png)
+![radiative-12](../../assets/images/radiative-12.png)
 
 ---
 
@@ -75,7 +75,7 @@ $$u_\nu = \frac{1}{c} \int_{4\pi} I_\nu \, d\Omega$$
 for an isotropic radiation field ($I_\nu$ independent of direction):
 $$u_\nu = \frac{4\pi}{c} I_\nu, \qquad u = \int_0^\infty u_\nu \, d\nu = \frac{4\pi}{c} I$$
 
-![radiative-13.png](../../assets/images/radiative-13.png)
+![radiative-13](../../assets/images/radiative-13.png)
 
 ### radiation pressure:
 photons carry momentum $p = E/c$. the momentum flux transferred to a surface normal to the beam yields the **radiation pressure**:
@@ -86,7 +86,7 @@ $$\boxed{\, P_{\text{rad}} = \frac{1}{3} u \,}$$
 
 in the hot cores of massive stars ($M \gtrsim 20 M_\odot$) and in the radiation-dominated early universe, radiation pressure $P_{\text{rad}} = \frac{1}{3} a T^4$ dominates over gas thermal pressure $P_{\text{gas}} = n k_B T$.
 
-![radiative-14.png](../../assets/images/radiative-14.png)
+![radiative-14](../../assets/images/radiative-14.png)
 
 ---
 
@@ -107,14 +107,3 @@ in the hot cores of massive stars ($M \gtrsim 20 M_\odot$) and in the radiation-
     <li class="backlink-item-wrap"><a href="../../04_Atlas/Fundamentals_Astrophysics_Cosmology_MOC.html" class="backlink-item">Fundamentals_Astrophysics_Cosmology_MOC</a></li>
   </ul>
 </div>
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Inverse-square law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Inverse_square_law.svg?width=600)
-*My second attempt at illustrating the Inverse Square Law. S represents an ideal source of electromagnetic radiation and A represents an arbitrary segment of the surface of a sphere of radius r* ([Commons file page](https://commons.wikimedia.org/wiki/File:Inverse_square_law.svg), Borb (talk · contribs), CC BY-SA 3.0, as used on the Wikipedia article [Inverse-square law](https://en.wikipedia.org/wiki/Inverse-square_law))
-
-- **Inverse-square law**. "In physical science, an inverse-square law is any scientific law stating that the observed "intensity" of a specified physical quantity (being nothing more than the value of the physical quantity) is inversely proportional to the square of the distance from the source of that physical quantity." ([Wikipedia](https://en.wikipedia.org/wiki/Inverse-square_law))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->

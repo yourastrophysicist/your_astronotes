@@ -171,64 +171,57 @@ $$M_\bullet = A \left[ \lambda L_\lambda(5100\text{ Å}) \right]^{0.533} \left[ 
 
 ## astrophysics of galaxies figures and slides (Prof. Alessandro Pizzella)
 
-![peterson2004_table.png](../../assets/images/peterson2004_table.png)
+![peterson2004 table](../../assets/images/peterson2004_table.png)
 *Summary table of AGN reverberation mapping measurements from Peterson et al. (2004).*
 
-![peterson2004_RL.png](../../assets/images/peterson2004_RL.png)
+![peterson2004 RL](../../assets/images/peterson2004_RL.png)
 *Broad-Line Region size vs optical luminosity (R_BLR - L relation) from Peterson et al. (2004).*
 
-![bentz2009_RL.png](../../assets/images/bentz2009_RL.png)
+![bentz2009 RL](../../assets/images/bentz2009_RL.png)
 *HST recalibration of the R_BLR - L relation by Bentz et al. (2009) correcting for host galaxy starlight.*
 
-![bentz2010_RL.png](../../assets/images/bentz2010_RL.png)
+![bentz2010 RL](../../assets/images/bentz2010_RL.png)
 *Refined radius-luminosity relation - R_BLR proportional to L^0.533 (Bentz et al. 2010).*
 
-![bentz2010_velocitydelay.png](../../assets/images/bentz2010_velocitydelay.png)
+![bentz2010 velocitydelay](../../assets/images/bentz2010_velocitydelay.png)
 *Velocity-delay map of Arp 151 showing virialized inflowing gas kinematics (Bentz et al. 2010).*
 
-![gal_bh-09.png](../../assets/images/gal_bh-09.png)
+![gal bh-09](../../assets/images/gal_bh-09.png)
 *Reverberation mapping principle - light travel time delay tau = R_BLR / c between continuum and emission lines.*
 
-![gal_bh-10.png](../../assets/images/gal_bh-10.png)
+![gal bh-10](../../assets/images/gal_bh-10.png)
 *Virial black hole mass formula - M_BH = f * (c * tau * Delta V^2) / G, where f is the virial factor.*
 
 ---
 
 ## lecture slides and reference figures (Prof. Alessandro Pizzella)
 
-![gal_bh-29.png](../../assets/images/gal_bh-29.png)
+![gal bh-29](../../assets/images/gal_bh-29.png)
 
-![gal_bh-30.png](../../assets/images/gal_bh-30.png)
+![gal bh-30](../../assets/images/gal_bh-30.png)
 
-![gal_bh-31.png](../../assets/images/gal_bh-31.png)
+![gal bh-31](../../assets/images/gal_bh-31.png)
 
-![gal_bh-32.png](../../assets/images/gal_bh-32.png)
+![gal bh-32](../../assets/images/gal_bh-32.png)
 
-![gal_bh-33.png](../../assets/images/gal_bh-33.png)
+![gal bh-33](../../assets/images/gal_bh-33.png)
 
-![gal_bh-34.png](../../assets/images/gal_bh-34.png)
+![gal bh-34](../../assets/images/gal_bh-34.png)
 
-![gal_bh-35.png](../../assets/images/gal_bh-35.png)
+![gal bh-35](../../assets/images/gal_bh-35.png)
 
-![gal_bh-36.png](../../assets/images/gal_bh-36.png)
+![gal bh-36](../../assets/images/gal_bh-36.png)
 
-![gal_bh-37.png](../../assets/images/gal_bh-37.png)
+![gal bh-37](../../assets/images/gal_bh-37.png)
 
-![gal_bh-38.png](../../assets/images/gal_bh-38.png)
+![gal bh-38](../../assets/images/gal_bh-38.png)
 
-![gal_bh-39.png](../../assets/images/gal_bh-39.png)
+![gal bh-39](../../assets/images/gal_bh-39.png)
 
-![gal_bh-40.png](../../assets/images/gal_bh-40.png)
+![gal bh-40](../../assets/images/gal_bh-40.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Reverberation mapping**. "Reverberation mapping (or Echo mapping) is an astrophysical technique for measuring the structure of the broad-line region (BLR) around a supermassive black hole at the center of an active galaxy, and thus estimating the hole's mass. It is considered a "primary" mass estimation technique, i.e., the mass is measured directly from the motion that its gravitational force induces in the nearby gas." ([Wikipedia](https://en.wikipedia.org/wiki/Reverberation_mapping))
-- **Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies**. "We review the observed demographics and inferred evolution of supermassive black holes (BHs) found by dynamical modeling of spatially resolved kinematics. Most influential was the discovery of a tight correlation between BH mass and the velocity dispersion of the host-galaxy bulge." ([arXiv:1304.7762](https://arxiv.org/abs/1304.7762))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Ionized gas SMBH masses]]
@@ -236,4 +229,5 @@ $$M_\bullet = A \left[ \lambda L_\lambda(5100\text{ Å}) \right]^{0.533} \left[ 
 - [[Magorrian relation]]
 - [[Water maser BH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

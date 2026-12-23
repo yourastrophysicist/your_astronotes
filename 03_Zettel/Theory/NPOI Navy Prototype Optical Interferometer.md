@@ -16,7 +16,8 @@ a U.S. Navy / USNO interferometer at Anderson Mesa, Arizona. designed for **astr
 
 ## the dual mission
 
-![NPOI_Navy_Prototype_Optical_Interferometer.jpg](../../assets/images/NPOI_Navy_Prototype_Optical_Interferometer.jpg)
+![NPOI Navy Prototype Optical Interferometer](../../assets/images/NPOI_Navy_Prototype_Optical_Interferometer.jpg)
+
 
 ### astrometry
 

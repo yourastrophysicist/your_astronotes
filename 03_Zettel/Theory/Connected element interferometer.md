@@ -16,7 +16,8 @@ result: phase coherence is maintained across all antennas automatically. no post
 
 ## the advantages
 
-![Connected_element_interferometer.jpg](../../assets/images/Connected_element_interferometer.jpg)
+![Connected element interferometer](../../assets/images/Connected_element_interferometer.jpg)
+
 
 three:
 

@@ -53,7 +53,7 @@ a direct ratio bypasses the absolute Saha and gives $T$ from line ratios alone, 
 
 ## my plots
 
-![HeI_HeII_pop_T.png](../../assets/images/HeI_HeII_pop_T.png) ![HeI_pop_T.png](../../assets/images/HeI_pop_T.png)
+![HeI HeII pop T](../../assets/images/HeI_HeII_pop_T.png) ![HeI pop T](../../assets/images/HeI_pop_T.png)
 
 He I and He II together, peaks about a factor 2 apart in $T$, and He I alone.
 
@@ -66,26 +66,18 @@ both singlet (para-) and triplet (ortho-) He I lines come from levels at similar
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi uses the He I lines λ4026, λ4471, λ4713 and λ5876, all with lower level $2\,^3P_{2,1,0}$ at 20.964 eV, $g = 9$, $u_0 = 1$: $N_{02}/N_0 = 9e^{-243266.848/T}$. Ionisation with $P_e = 20$ Pa, $\chi_0 = 24.587$ eV, $\chi_1 = 54.416$ eV gives $N_1/N_0 \simeq 6.66\times10^{-3}T^{5/2}e^{-285307/T}$ and $N_2/N_1 \simeq 1.665\times10^{-3}T^{5/2}e^{-631442/T}$, the last one negligible below about 25\,000 K. For He II λ4686 the lower level $n = 3$ sits 48.372 eV above the He$^+$ ground ($g = 18$, $u_1 = 2$), so $N_{13}/N_1 = 9e^{-561307.7/T}$ (Ciroi's notes, p. 25, Ciroi's notes, p. 26). Result: He I maximum at $T \simeq 15\,800$ K (B5), He II at $T \simeq 34\,000$ K (O), confirmed by the spectra in Fig. 2.7 (Ciroi's notes, p. 27). My recomputation gives 15\,790 K and 34\,270 K.
+Ciroi uses the He I lines λ4026, λ4471, λ4713 and λ5876, all with lower level $2\,^3P_{2,1,0}$ at 20.964 eV, $g = 9$, $u_0 = 1$: $N_{02}/N_0 = 9e^{-243266.848/T}$. Ionisation with $P_e = 20$ Pa, $\chi_0 = 24.587$ eV, $\chi_1 = 54.416$ eV gives $N_1/N_0 \simeq 6.66\times10^{-3}T^{5/2}e^{-285307/T}$ and $N_2/N_1 \simeq 1.665\times10^{-3}T^{5/2}e^{-631442/T}$, the last one negligible below about 25\,000 K. For He II λ4686 the lower level $n = 3$ sits 48.372 eV above the He$^+$ ground ($g = 18$, $u_1 = 2$), so $N_{13}/N_1 = 9e^{-561307.7/T}$ (notes p. 25, notes p. 26). Result: He I maximum at $T \simeq 15\,800$ K (B5), He II at $T \simeq 34\,000$ K (O), confirmed by the spectra in Fig. 2.7 (notes p. 27). My recomputation gives 15\,790 K and 34\,270 K.
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-06_the_population_of_level_2_in.png](../../assets/images/spec_notes_fig2-06_the_population_of_level_2_in.png)
-*Figure 2.6 of Ciroi's notes: The population of level 2 in He I and level 3 in He II over the total as a function of temperature.* (Ciroi's notes, p. 27)
+![spec notes fig2-06 the population of level 2 in](../../assets/images/spec_notes_fig2-06_the_population_of_level_2_in.png)
+*Figure 2.6 of Ciroi's notes: The population of level 2 in He I and level 3 in He II over the total as a function of temperature.* (notes p. 27)
 
-![spec_notes_fig2-07_helium_lines_in_different_spectral_types.png](../../assets/images/spec_notes_fig2-07_helium_lines_in_different_spectral_types.png)
-*Figure 2.7 of Ciroi's notes: Helium lines in different spectral types. The dashed vertical lines indicate the positions of He I λ4471, He II λ4686, and He I λ4713. The Y axis is in arbitrary units to make the comparison easier.* (Ciroi's notes, p. 27)
+![spec notes fig2-07 helium lines in different spectral types](../../assets/images/spec_notes_fig2-07_helium_lines_in_different_spectral_types.png)
+*Figure 2.7 of Ciroi's notes: Helium lines in different spectral types. The dashed vertical lines indicate the positions of He I λ4471, He II λ4686, and He I λ4713. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 27)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Saha ionization equation**. "In physics, the Saha ionization equation is an expression that relates the ionization state of a gas in thermal equilibrium to the temperature and pressure. The equation is a result of combining ideas of quantum mechanics and statistical mechanics and is used to explain the spectral classification of stars. The expression was developed by physicist Meghnad Saha in 1920." ([Wikipedia](https://en.wikipedia.org/wiki/Saha_ionization_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -96,6 +88,13 @@ Ciroi uses the He I lines λ4026, λ4471, λ4713 and λ5876, all with lower leve
 - [[Population of excited levels]]
 - [[Why the Sequence OBAFGKM]]
 - [[Stellar spectra and spectral classification]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 25, 26, 27
+
 ## Linked References
 
 - [[Boltzmann equation in spectroscopy]]

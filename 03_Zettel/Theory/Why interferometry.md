@@ -21,7 +21,8 @@ numerical examples:
 
 ## the limits of single apertures
 
-![Why_interferometry.svg](../../assets/images/Why_interferometry.svg)
+![Why interferometry](../../assets/images/Why_interferometry.svg)
+
 
 three reasons single telescopes plateau in achievable resolution:
 

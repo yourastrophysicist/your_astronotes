@@ -14,7 +14,7 @@ the professor's framing: "Lenses for which $\Sigma > \Sigma^\ast$ are said to be
 
 course derivation, [2.9bis]-[2.11]:
 
-1. uniform sheet $\Sigma = $ const, so $M(<\xi) = \pi\xi^2\Sigma$ and $\hat\alpha = 4GM/(c^2\xi) = 4\pi G\Sigma\xi/c^2$.
+1. uniform sheet $\Sigma = $ const, so $M(< \xi) = \pi\xi^2\Sigma$ and $\hat\alpha = 4GM/(c^2\xi) = 4\pi G\Sigma\xi/c^2$.
 2. with $\xi = D_D\theta$ and $\alpha = \hat\alpha D_{DS}/D_S$: $\alpha(\theta) = \frac{4\pi G\Sigma}{c^2}D\,\theta$, $D = D_D D_{DS}/D_S$ ([2.10]).
 3. $\alpha = \theta$ for every $\theta$ (all rays focused on the observer, $\beta = 0$, the "perfect lens") when $\Sigma = \Sigma^\ast = \frac{c^2}{4\pi G D}$ ([2.11]).
 4. a lens denser than this somewhere can fold the map: multiple images. below it everywhere, the map stays one-to-one.
@@ -84,7 +84,7 @@ both are essential complementary probes.
 
 ## figures
 
-![obscos_enia_l2_s56.png](../../assets/images/obscos_enia_l2_s56.png)
+![obscos enia l2 s56](../../assets/images/obscos_enia_l2_s56.png)
 *Weak lensing in a cartoon: light from background galaxies crossing foreground mass; unlensed versus lensed galaxy shapes, with and without intrinsic shape noise, show the small coherent alignment that survives only in averages (A. Enia, Lesson 2, slide 56, figure from Wikipedia).*
 
 ## what the professor stresses
@@ -130,20 +130,11 @@ likely oral questions:
 - added definition, $\Sigma^\ast$ derivation, figure, exam section; Euclid "launching 2023, all-sky" corrected to launched July 2023, about half the sky; the plain-text intro reference made a working link.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Weak gravitational lensing|500](https://commons.wikimedia.org/wiki/Special:FilePath/A_Horseshoe_Einstein_Ring_from_Hubble.JPG?width=600)
-*Lead figure of the Wikipedia article Weak gravitational lensing* ([Commons file page](https://commons.wikimedia.org/wiki/File:A_Horseshoe_Einstein_Ring_from_Hubble.JPG), Lensshoe_hubble.jpg: ESA/Hubble & NASA derivative work: Bulwersator (talk), Public domain, as used on the Wikipedia article [Weak gravitational lensing](https://en.wikipedia.org/wiki/Weak_gravitational_lensing))
-
-- **Weak gravitational lensing**. "In astronomy, weak gravitational lensing is a technique to map the mass distribution of astronomical objects. As predicted by general relativity, the presence of any mass bends the path of light passing near it, producing gravitational lensing. This effect rarely produces the giant arcs and multiple images associated with strong gravitational lensing." ([Wikipedia](https://en.wikipedia.org/wiki/Weak_gravitational_lensing))
-- **Weak Gravitational Lensing**. "We review theory and applications of weak gravitational lensing. After summarising Friedmann-Lemaitre cosmological models, we present the formalism of gravitational lensing and light propagation in arbitrary space-times. We discuss how weak-lensing effects can be measured." ([arXiv:astro-ph/9912508](https://arxiv.org/abs/astro-ph/9912508))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Gravitational lensing - intro]]
 - [[Lensing as a cosmological probe]]
 - [[Observational_Cosmology_MOC]]
+
 

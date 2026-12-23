@@ -58,13 +58,17 @@ at moderate redshift, Ca II H + K shifts to redder optical wavelengths ($\sim 58
 Ciroi lists Ca II K as $4\,^2S_{1/2} \to 4\,^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66 Å, and H as $4\,^2S_{1/2} \to 4\,^2P_{1/2}$, 3968.47 Å (notes p. 32). Fig. 2.17 compares a G and an A star around the Ca triplet (CaT), where the Paschen lines of the A star fall right next to the Ca II lines, see [[Calcium population vs T]].
 <!-- /ciroi-sync -->
 
+## oral exam notes (2026-12-17)
+
+in the 2026-12-17 - Astronomical Spectroscopy Oral Exam discussion of Fig. 2.16, Prof. Ciroi stressed why Ca II H ($\lambda 3968.47$ Å) stays deep in hot A and B stars while Ca II K ($\lambda 3933.66$ Å) fades - Ca II H coincides with Balmer $\mathrm{H}\epsilon$ ($\lambda 3970$ Å). raising temperature ionises Ca II into Ca III (suppressing calcium) while populating $n=2$ hydrogen (strengthening Balmer absorption), so cool stars show Ca II H, hot stars show $\mathrm{H}\epsilon$, and Ca II K remains unblended to track calcium alone.
+
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-16_ca_ii_k_and_h_lines.png](../../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png)
+![spec notes fig2-16 ca ii k and h lines](../../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png)
 *Figure 2.16 of Ciroi's notes: Ca II K and H lines in different spectral types. The dashed vertical lines indicate their positions. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 34)
 
-![wiki_Spectrum_of_blue_sky.png](../../assets/images/wiki_Spectrum_of_blue_sky.png)
+![wiki Spectrum of blue sky](../../assets/images/wiki_Spectrum_of_blue_sky.png)
 *lead figure of the Wikipedia article [Fraunhofer lines](https://en.wikipedia.org/wiki/Fraunhofer_lines). [Spectrum of blue sky.svg](https://commons.wikimedia.org/wiki/File:Spectrum_of_blue_sky.svg), This derivative work : Eric Bajart Which is a derivative of: File:Spectrum of blue sky.png, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -80,21 +84,12 @@ Ciroi lists Ca II K as $4\,^2S_{1/2} \to 4\,^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66
 - [[Why the Sequence OBAFGKM]]
 - [[Spectroscopic redshift from line shifts]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 32, 34
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Fraunhofer lines|500](https://commons.wikimedia.org/wiki/Special:FilePath/Spectrum_of_blue_sky.svg?width=600)
-*Lead figure of the Wikipedia article Fraunhofer lines* ([Commons file page](https://commons.wikimedia.org/wiki/File:Spectrum_of_blue_sky.svg), This derivative work : Eric Bajart Which is a derivative of: File:Spectrum of blue sky.png by Remember the dot Which is , CC BY-SA 4.0, as used on the Wikipedia article [Fraunhofer lines](https://en.wikipedia.org/wiki/Fraunhofer_lines))
-
-- **Fraunhofer lines**. "The Fraunhofer lines are a set of spectral absorption lines. They are dark absorption lines, seen in the optical spectrum of the Sun, and are formed when atoms in the solar atmosphere absorb light being emitted by the solar photosphere. The lines are named after German physicist Joseph von Fraunhofer, who observed them in 1814." ([Wikipedia](https://en.wikipedia.org/wiki/Fraunhofer_lines))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Calcium population vs T]]
@@ -107,4 +102,6 @@ Ciroi lists Ca II K as $4\,^2S_{1/2} \to 4\,^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66
 - [[Velocity dispersion from line width]]
 - [[Why the Sequence OBAFGKM]]
 - [[Astronomical_Spectroscopy_MOC]]
+- 2026-12-17 - Astronomical Spectroscopy Oral Exam
+
 

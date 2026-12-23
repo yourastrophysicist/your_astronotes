@@ -118,26 +118,20 @@ before any loss in the atmosphere, the optics or the detector.
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-061.png](../../assets/images/obs_rad-061.png)
+![obs rad-061](../../assets/images/obs_rad-061.png)
 *Johnson-Morgan UBV and Cousins RI filter system (UBVRI).*
 
-![obs_rad-062.png](../../assets/images/obs_rad-062.png)
+![obs rad-062](../../assets/images/obs_rad-062.png)
 *SDSS filter system: u, g, r, i, z with high throughput and sharp cut-offs.*
 
-![obs_rad-063.png](../../assets/images/obs_rad-063.png)
+![obs rad-063](../../assets/images/obs_rad-063.png)
 *HST and JWST NIRCam filter sets (wide, medium, narrow bands).*
 
-![obs_rad-064.png](../../assets/images/obs_rad-064.png)
+![obs rad-064](../../assets/images/obs_rad-064.png)
 *Filter transmission curves and detector quantum efficiency convolution.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Photometric system**. "In astronomy, a photometric system is a set of well-defined passbands (or optical filters), with a known sensitivity to incident radiation. The sensitivity usually depends on the optical system, detectors and filters used. For each photometric system a set of primary standard stars is provided." ([Wikipedia](https://en.wikipedia.org/wiki/Photometric_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric dispersion]]
@@ -152,4 +146,5 @@ before any loss in the atmosphere, the optics or the detector.
 - [[Survey resources for Obs Astro]]
 - [[Useful constants and conversions]]
 - [[Observational_Astrophysics_MOC]]
+
 

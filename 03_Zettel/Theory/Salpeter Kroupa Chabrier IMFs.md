@@ -27,7 +27,7 @@ M^{-2.3}, & 0.5 < M/M_\odot.
 \end{cases}
 $$
 
-the high-mass segment recovers salpeter. the low-mass slope is much shallower. the substellar segment (brown dwarfs) is nearly flat. the break at $0.5\,M_\odot$ is the empirical "low-mass turnover" of the IMF.
+the high-mass segment recovers salpeter; the low-mass slope is much shallower; the substellar segment (brown dwarfs) is nearly flat. the break at $0.5\,M_\odot$ is the empirical "low-mass turnover" of the IMF.
 
 **Chabrier (2003) lognormal + power-law**
 
@@ -47,7 +47,7 @@ with $M_c \approx 0.22\,M_\odot$ (system) or $0.08\,M_\odot$ (single stars) and 
 
 - at $M \gtrsim 1\,M_\odot$: all three agree, salpeter slope.
 - at $M \sim 0.1\text{--}1\,M_\odot$: kroupa is slightly bottom-heavier than chabrier, because the broken power-law has a sharper transition.
-- at $M \lesssim 0.1\,M_\odot$ (substellar): kroupa flattens, chabrier rolls over via the lognormal. data are sparse and JWST is now extending direct counts down to $\sim 5\,M_{\text{Jup}}$ in young clusters (e.g. trapezium).
+- at $M \lesssim 0.1\,M_\odot$ (substellar): kroupa flattens, chabrier rolls over via the lognormal; data are sparse and JWST is now extending direct counts down to $\sim 5\,M_{\text{Jup}}$ in young clusters (e.g. trapezium).
 
 **which to use?**
 
@@ -60,18 +60,6 @@ with $M_c \approx 0.22\,M_\odot$ (system) or $0.08\,M_\odot$ (single stars) and 
 - **top-heavy IMF**: shallower high-mass slope $\Gamma < 1.35$, expected for [[Population III stars\|Pop III]] and maybe for starburst galaxies and the galactic-centre arches cluster.
 - **bottom-heavy IMF**: steeper low-mass slope, claimed for massive ellipticals from gravity-sensitive absorption features (van dokkum & conroy 2010), still debated.
 - **integrated galactic IMF (IGIMF)**: kroupa & weidner argue the IMF integrated over a galaxy depends on its star-formation rate.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Initial mass function|500](https://commons.wikimedia.org/wiki/Special:FilePath/LH_95.jpg?width=600)
-*LH 95 stellar nursery in the Large Magellanic Cloud* ([Commons file page](https://commons.wikimedia.org/wiki/File:LH_95.jpg), NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration, Public domain, as used on the Wikipedia article [Initial mass function](https://en.wikipedia.org/wiki/Initial_mass_function))
-
-- **Initial mass function**. "In astronomy, the initial mass function (IMF) is an empirical function that describes the initial distribution of masses for a population of stars during star formation. IMF not only describes the formation and evolution of individual stars, it also serves as an important link that describes the formation and evolution of galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Initial_mass_function))
-- **A Universal Stellar Initial Mass Function? A Critical Look at Variations**. "Few topics in astronomy initiate such vigorous discussion as whether or not the initial mass function (IMF) of stars is universal, or instead sensitive to the initial conditions of star formation." ([arXiv:1001.2965](https://arxiv.org/abs/1001.2965))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 - [[Stellar_Astrophysics_MOC]]

@@ -74,108 +74,98 @@ see also [[UFDG dark matter content]], [[UFDG star formation histories]], [[UFDG
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![L05_p05_UFDG-05.png](../../assets/images/L05_p05_UFDG-05.png)
+![L05 p05 UFDG-05](../../assets/images/L05_p05_UFDG-05.png)
 *Figure P05-01: L05_p05_UFDG-05.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_01.png](../../assets/images/LAntonino_p05_01.png)
+![LAntonino p05 01](../../assets/images/LAntonino_p05_01.png)
 *Figure P05-02: LAntonino_p05_01.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_02.png](../../assets/images/LAntonino_p05_02.png)
+![LAntonino p05 02](../../assets/images/LAntonino_p05_02.png)
 *Figure P05-03: LAntonino_p05_02.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_03.png](../../assets/images/LAntonino_p05_03.png)
+![LAntonino p05 03](../../assets/images/LAntonino_p05_03.png)
 *Figure P05-04: LAntonino_p05_03.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_04.png](../../assets/images/LAntonino_p05_04.png)
+![LAntonino p05 04](../../assets/images/LAntonino_p05_04.png)
 *Figure P05-05: LAntonino_p05_04.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_05.png](../../assets/images/LAntonino_p05_05.png)
+![LAntonino p05 05](../../assets/images/LAntonino_p05_05.png)
 *Figure P05-06: LAntonino_p05_05.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_06.png](../../assets/images/LAntonino_p05_06.png)
+![LAntonino p05 06](../../assets/images/LAntonino_p05_06.png)
 *Figure P05-07: LAntonino_p05_06.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_07.png](../../assets/images/LAntonino_p05_07.png)
+![LAntonino p05 07](../../assets/images/LAntonino_p05_07.png)
 *Figure P05-08: LAntonino_p05_07.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_08.png](../../assets/images/LAntonino_p05_08.png)
+![LAntonino p05 08](../../assets/images/LAntonino_p05_08.png)
 *Figure P05-09: LAntonino_p05_08.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_09.png](../../assets/images/LAntonino_p05_09.png)
+![LAntonino p05 09](../../assets/images/LAntonino_p05_09.png)
 *Figure P05-10: LAntonino_p05_09.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_10.png](../../assets/images/LAntonino_p05_10.png)
+![LAntonino p05 10](../../assets/images/LAntonino_p05_10.png)
 *Figure P05-11: LAntonino_p05_10.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_11.png](../../assets/images/LAntonino_p05_11.png)
+![LAntonino p05 11](../../assets/images/LAntonino_p05_11.png)
 *Figure P05-12: LAntonino_p05_11.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_12.png](../../assets/images/LAntonino_p05_12.png)
+![LAntonino p05 12](../../assets/images/LAntonino_p05_12.png)
 *Figure P05-13: LAntonino_p05_12.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_13.png](../../assets/images/LAntonino_p05_13.png)
+![LAntonino p05 13](../../assets/images/LAntonino_p05_13.png)
 *Figure P05-14: LAntonino_p05_13.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_14.png](../../assets/images/LAntonino_p05_14.png)
+![LAntonino p05 14](../../assets/images/LAntonino_p05_14.png)
 *Figure P05-15: LAntonino_p05_14.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_15.png](../../assets/images/LAntonino_p05_15.png)
+![LAntonino p05 15](../../assets/images/LAntonino_p05_15.png)
 *Figure P05-16: LAntonino_p05_15.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_16.png](../../assets/images/LAntonino_p05_16.png)
+![LAntonino p05 16](../../assets/images/LAntonino_p05_16.png)
 *Figure P05-17: LAntonino_p05_16.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_17.png](../../assets/images/LAntonino_p05_17.png)
+![LAntonino p05 17](../../assets/images/LAntonino_p05_17.png)
 *Figure P05-18: LAntonino_p05_17.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_18.png](../../assets/images/LAntonino_p05_18.png)
+![LAntonino p05 18](../../assets/images/LAntonino_p05_18.png)
 *Figure P05-19: LAntonino_p05_18.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_19.png](../../assets/images/LAntonino_p05_19.png)
+![LAntonino p05 19](../../assets/images/LAntonino_p05_19.png)
 *Figure P05-20: LAntonino_p05_19.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_20.png](../../assets/images/LAntonino_p05_20.png)
+![LAntonino p05 20](../../assets/images/LAntonino_p05_20.png)
 *Figure P05-21: LAntonino_p05_20.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_21.png](../../assets/images/LAntonino_p05_21.png)
+![LAntonino p05 21](../../assets/images/LAntonino_p05_21.png)
 *Figure P05-22: LAntonino_p05_21.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_22.png](../../assets/images/LAntonino_p05_22.png)
+![LAntonino p05 22](../../assets/images/LAntonino_p05_22.png)
 *Figure P05-23: LAntonino_p05_22.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_23.png](../../assets/images/LAntonino_p05_23.png)
+![LAntonino p05 23](../../assets/images/LAntonino_p05_23.png)
 *Figure P05-24: LAntonino_p05_23.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_24.png](../../assets/images/LAntonino_p05_24.png)
+![LAntonino p05 24](../../assets/images/LAntonino_p05_24.png)
 *Figure P05-25: LAntonino_p05_24.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![LAntonino_p05_25.png](../../assets/images/LAntonino_p05_25.png)
+![LAntonino p05 25](../../assets/images/LAntonino_p05_25.png)
 *Figure P05-26: LAntonino_p05_25.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![Lecture05pI_p15-15.png](../../assets/images/Lecture05pI_p15-15.png)
+![Lecture05pI p15-15](../../assets/images/Lecture05pI_p15-15.png)
 *Figure P05-27: Lecture05pI_p15-15.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![Lecture05pI_p25-25.png](../../assets/images/Lecture05pI_p25-25.png)
+![Lecture05pI p25-25](../../assets/images/Lecture05pI_p25-25.png)
 *Figure P05-28: Lecture05pI_p25-25.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![Lecture05pI_p35-35.png](../../assets/images/Lecture05pI_p35-35.png)
+![Lecture05pI p35-35](../../assets/images/Lecture05pI_p35-35.png)
 *Figure P05-29: Lecture05pI_p35-35.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
-![Lecture05pI_p5-05.png](../../assets/images/Lecture05pI_p5-05.png)
+![Lecture05pI p5-05](../../assets/images/Lecture05pI_p5-05.png)
 *Figure P05-30: Lecture05pI_p5-05.png — Observational data, CMD morphology, and diagnostics from Lecture 05 — Ultra-Faint Dwarf Galaxies & Dark Matter.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Dwarf galaxy|500](https://commons.wikimedia.org/wiki/Special:FilePath/Large.mc.arp.750pix.jpg?width=600)
-*Image of the Large Magellanic Cloud and Supernova 1987A taken by the Kuiper Airborne Observatory (NASA 714) during its New Zealand deployment in 1987* ([Commons file page](https://commons.wikimedia.org/wiki/File:Large.mc.arp.750pix.jpg), NASA/Ames Research Center, Public domain, as used on the Wikipedia article [Dwarf galaxy](https://en.wikipedia.org/wiki/Dwarf_galaxy))
-
-- **Dwarf galaxy**. "A dwarf galaxy is a small galaxy composed of about 1,000 up to several billion stars, as compared to the Milky Way's 100–400 billion stars. The Large Magellanic Cloud, which closely orbits the Milky Way and contains over 30 billion stars, is sometimes classified as a dwarf galaxy; others consider it a full-fledged galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Dwarf_galaxy))
-- **The Faintest Dwarf Galaxies**. "The lowest luminosity (L < 10^5 L_sun) Milky Way satellite galaxies represent the extreme lower limit of the galaxy luminosity function. These ultra-faint dwarfs are the oldest, most dark matter-dominated, most metal-poor, and least chemically evolved stellar systems known." ([arXiv:1901.05465](https://arxiv.org/abs/1901.05465))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Halo accretion from dwarf galaxies]]
@@ -187,4 +177,5 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[UFDG search via deep CMD]]
 - [[UFDG star formation histories]]
 - [[Stellar_Astrophysics_MOC]]
+
 

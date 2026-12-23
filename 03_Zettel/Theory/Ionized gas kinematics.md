@@ -108,12 +108,12 @@ In approximately 5 to 10 percent of early-type galaxies and lenticulars, ionized
 ## 6. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - 2D Isovelocity Contour Map (Spider Diagram)
-![velocity_field_spider_diagram.png](../../assets/images/velocity_field_spider_diagram.png)
+![velocity field spider diagram](../../assets/images/velocity_field_spider_diagram.png)
 
 *Velocity field of an inclined rotating disk (i = 60°, arctan rotation curve, v_max = 200 km/s), computed here. Blueshifted on the approaching side and redshifted on the receding side; the systemic contour runs along the minor axis, perpendicular to the major axis for circular motion.*
 
 ### Diagram 2 - Major-Axis Position-Velocity (P-V) Diagram
-![position_velocity_diagram_beam_smearing.png](../../assets/images/position_velocity_diagram_beam_smearing.png)
+![position velocity diagram beam smearing](../../assets/images/position_velocity_diagram_beam_smearing.png)
 
 *Major-axis position-velocity diagram computed for the same disk with 2″ seeing. The intrinsic curve (red) rises like a solid body and then flattens, and beam smearing spreads the light at the nucleus over a wide velocity range. See Sofue & Rubin (2001), Fig. 2, for the same effect.*
 
@@ -168,17 +168,7 @@ When asked by Prof. Pizzella - *"How do we measure ionized gas kinematics, deriv
 - [[Ionized gas SMBH masses]] - Measuring central black hole masses from keplerian thin gas disks.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Supermassive black hole|500](https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87.jpg?width=600)
-*Lead figure of the Wikipedia article Supermassive black hole* ([Commons file page](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg), Event Horizon Telescope, CC BY 4.0, as used on the Wikipedia article [Supermassive black hole](https://en.wikipedia.org/wiki/Supermassive_black_hole))
-
-- **Supermassive black hole**. "A supermassive black hole (SMBH or sometimes SBH) is the largest type of black hole, with its mass being on the order of hundreds of thousands, or millions to billions, of times the mass of the Sun (M☉). Black holes are a class of astronomical objects that have undergone gravitational collapse, leaving behind spheroidal regions of space that nothing, not even light, can escape." ([Wikipedia](https://en.wikipedia.org/wiki/Supermassive_black_hole))
-- **Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies**. "We review the observed demographics and inferred evolution of supermassive black holes (BHs) found by dynamical modeling of spatially resolved kinematics. Most influential was the discovery of a tight correlation between BH mass and the velocity dispersion of the host-galaxy bulge." ([arXiv:1304.7762](https://arxiv.org/abs/1304.7762))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Datacube redshift measurement]]
@@ -189,4 +179,5 @@ When asked by Prof. Pizzella - *"How do we measure ionized gas kinematics, deriv
 - [[Rotation curves]]
 - [[Stellar kinematics measurements]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

@@ -93,36 +93,26 @@ $\mu = 25.0 + 5.21 = 30.21$, so $d = 10^{(30.21 + 5)/5} = 11$ Mpc, before correc
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_dist-13.png](../../assets/images/obs_dist-13.png)
+![obs dist-13](../../assets/images/obs_dist-13.png)
 *Henrietta Leavitt 1912 discovery: Period-Luminosity (P-L) relation in SMC Cepheids.*
 
-![obs_dist-14.png](../../assets/images/obs_dist-14.png)
+![obs dist-14](../../assets/images/obs_dist-14.png)
 *Classical (Type I) Cepheids vs Type II (W Virginis) Cepheids.*
 
-![obs_dist-15.png](../../assets/images/obs_dist-15.png)
+![obs dist-15](../../assets/images/obs_dist-15.png)
 *Pulsation mechanism: Eddington kappa-mechanism in the He II partial ionization zone.*
 
-![obs_dist-16.png](../../assets/images/obs_dist-16.png)
+![obs dist-16](../../assets/images/obs_dist-16.png)
 *The Instability Strip in the HR diagram: temperature bounds of Cepheid pulsation.*
 
-![obs_dist-17.png](../../assets/images/obs_dist-17.png)
+![obs dist-17](../../assets/images/obs_dist-17.png)
 *Empirical Leavitt law: M_V = -2.76 log10(P / days) - 1.40.*
 
-![obs_dist-18.png](../../assets/images/obs_dist-18.png)
+![obs dist-18](../../assets/images/obs_dist-18.png)
 *Wesenheit index W = V - R_V * (B - V): extinction-free Period-Luminosity relation.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Cepheid variable|500](https://commons.wikimedia.org/wiki/Special:FilePath/Heic1323a_-1243686232.jpg?width=600)
-*Lead figure of the Wikipedia article Cepheid variable* ([Commons file page](https://commons.wikimedia.org/wiki/File:Heic1323a_-1243686232.jpg), NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-Hubble/Europe Collaboration; Acknowledgment: H. Bond (STScI and Pen, Public domain, as used on the Wikipedia article [Cepheid variable](https://en.wikipedia.org/wiki/Cepheid_variable))
-
-- **Cepheid variable**. "A Cepheid variable () is a type of variable star that pulsates radially, varying in both diameter and temperature. It changes in brightness, with a well-defined stable period (typically 1–100 days) and amplitude. Cepheids are important cosmic benchmarks for scaling galactic and extragalactic distances; a strong direct relationship exists between a Cepheid variable's luminosity and its pulsation period." ([Wikipedia](https://en.wikipedia.org/wiki/Cepheid_variable))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -134,4 +124,5 @@ $\mu = 25.0 + 5.21 = 30.21$, so $d = 10^{(30.21 + 5)/5} = 11$ Mpc, before correc
 - [[TRGB tip of the red giant branch]]
 - [[Variable stars as standard candles]]
 - [[Observational_Astrophysics_MOC]]
+
 

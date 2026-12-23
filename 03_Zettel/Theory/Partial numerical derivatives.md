@@ -66,7 +66,7 @@ for analytic $f$, computing the imaginary part of $f$ evaluated at a complex per
 
 $$\text{Im}[f(x + ih)]/h = f'(x) + O(h^2)$$
 
-since the numerator is one number's imaginary part, no subtraction. so $h$ can be tiny, even $10^{-200}$, without roundoff blowup. accuracy reaches machine precision.
+since the numerator is one number's imaginary part, no subtraction. so $h$ can be tiny — even $10^{-200}$ — without roundoff blowup. accuracy reaches machine precision.
 
 generalize to partials by perturbing one component at a time complexly:
 
@@ -82,7 +82,7 @@ def complex_step_jacobian(f, x, h=1e-30):
     return J
 ```
 
-caveat: $f$ must accept complex inputs. fine for analytic functions. not always for functions with conditionals (`np.where`, `np.abs`, `np.maximum`).
+caveat: $f$ must accept complex inputs. fine for analytic functions; not always for functions with conditionals (`np.where`, `np.abs`, `np.maximum`).
 
 ## automatic differentiation, the right answer
 
@@ -100,7 +100,7 @@ J = jacfwd(f)
 H = jacfwd(grad(f))
 ```
 
-cost: forward-mode AD costs $\sim n$ evaluations for an $n$-input gradient (similar to finite differences). reverse-mode AD costs *one* evaluation regardless of $n$, the workhorse of deep learning.
+cost: forward-mode AD costs $\sim n$ evaluations for an $n$-input gradient (similar to finite differences). reverse-mode AD costs *one* evaluation regardless of $n$ — the workhorse of deep learning.
 
 for moderate $n$, AD is usually a 10× speedup over finite differences and machine-precision accurate. **prefer AD whenever it is available**.
 
@@ -108,20 +108,9 @@ for moderate $n$, AD is usually a 10× speedup over finite differences and machi
 
 - **Newton-Raphson on a system of equations**: Jacobian needed each step
 - **maximum-likelihood fitting**: gradient of the log-likelihood for parameter estimation
-- **Hessian for parameter uncertainties**: Fisher matrix is the expected Hessian of the log-likelihood. Its inverse gives parameter covariances
+- **Hessian for parameter uncertainties**: Fisher matrix is the expected Hessian of the log-likelihood; its inverse gives parameter covariances
 - **shooting methods for stellar structure**: sensitivities $\partial(\text{boundary residual})/\partial(\text{initial guess})$
 - **gravity-wave parameter estimation**: gradient of the matched-filter likelihood
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Numerical differentiation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Derivative.svg?width=600)
-*A visual representation of the concept of derivative, using a tangent on a two-dimensional graph* ([Commons file page](https://commons.wikimedia.org/wiki/File:Derivative.svg), Olivier Cleynen, CC0, as used on the Wikipedia article [Numerical differentiation](https://en.wikipedia.org/wiki/Numerical_differentiation))
-
-- **Numerical differentiation**. "In numerical analysis, numerical differentiation algorithms estimate the derivative of a mathematical function or subroutine using values of the function. Unlike analytical differentiation, which provides exact expressions for derivatives, numerical differentiation relies on the function's values at a set of discrete points to estimate the derivative's value at those points or at intermediate points." ([Wikipedia](https://en.wikipedia.org/wiki/Numerical_differentiation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

@@ -24,7 +24,8 @@ no atmosphere, no weather, very stable temperature. sub-mm precision over kilome
 
 ## the typical concept
 
-![Lunar_interferometry_concepts.jpg](../../assets/images/Lunar_interferometry_concepts.jpg)
+![Lunar interferometry concepts](../../assets/images/Lunar_interferometry_concepts.jpg)
+
 
 a lunar far-side radio telescope:
 - one or more antennas (single dish or distributed)

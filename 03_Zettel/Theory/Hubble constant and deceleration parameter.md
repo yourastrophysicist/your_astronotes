@@ -65,7 +65,7 @@ so:
 
 it is exactly this $z^2$ correction that the SN Ia Hubble diagram resolved in 1998. data with $z \sim 0.5$ to $1$ break the degeneracy between $H_0$ and $q_0$, and the result was $q_0 < 0$. this was the discovery of dark energy.
 
-![intro-34.png](../../assets/images/intro-34.png)
+![intro-34](../../assets/images/intro-34.png)
 
 ---
 
@@ -95,13 +95,7 @@ a cosmological constant has $w = -1$ exactly. observed $w \approx -1$ to $\sim 1
 - [[Hubble law exact form]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Deceleration parameter**. "The deceleration parameter q $q$ in cosmology is a dimensionless measure of the cosmic acceleration of the expansion of space in a Friedmann–Lemaître–Robertson–Walker universe. It is defined by: q = d e f − a ¨ a a ˙ 2 $q\ {\stackrel {\mathrm {def} }{=}}\ -{\frac { {\ddot {a}}a}{ {\dot {a}}^{2}}}$ where a $a$ is the scale factor of the universe and the dots indicate derivatives by proper time." ([Wikipedia](https://en.wikipedia.org/wiki/Deceleration_parameter))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic eras]]
@@ -120,4 +114,5 @@ a cosmological constant has $w = -1$ exactly. observed $w \approx -1$ to $\sim 1
 - [[Robertson-Walker metric]]
 - [[Spatial curvature parameter k]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

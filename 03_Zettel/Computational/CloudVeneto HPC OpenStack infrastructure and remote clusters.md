@@ -20,7 +20,7 @@ configured in `~/.ssh/config` using `ProxyJump`:
 ```ssh-config
 Host bastion-unipd
     HostName gate.dei.unipd.it
-    User snupido
+    User user
     IdentityFile ~/.ssh/id_ed25519
 
 Host cloudveneto-node
@@ -49,18 +49,22 @@ interactive development on remote HPC nodes requires forwarding graphical and we
 
 ## see also
 
-- Computational Astrophysics
-- 13 CloudVeneto HPC Infrastructure and OpenStack Deployment
+- [[Computational_Astrophysics_MOC]]
+- [[13_CloudVeneto_HPC_Infrastructure_and_OpenStack_Deployment]]
 - [[Linux containers and Docker architecture in astrophysics]]
 - [[Parallel computing architectures and Amdahl scaling laws]]
 
 
+
+## Vault Connections
+
+- **Prof source**: POD_CA25_Lecture0.pdf, slides 33 and 35 and POD_CA25_Laboratory0.pdf, slide 9
 
 ## Linked References
 
 - [[Linux containers and Docker architecture in astrophysics]]
 - [[MPI distributed memory programming with mpi4py]]
 - [[Parallel computing architectures and Amdahl scaling laws]]
-- Computational Astrophysics
+- [[Computational_Astrophysics_MOC]]
 
 

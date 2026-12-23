@@ -65,23 +65,15 @@ modeled by Charlot & Fall 2000 with two attenuation components.
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-03_the_cardelli_et_al_1989_extinction.png](../../assets/images/spec_notes_fig5-03_the_cardelli_et_al_1989_extinction.png)
-*Figure 5.3 of Ciroi's notes: The Cardelli et al. (1989) extinction law in the visible wavelength domain.* (Ciroi's notes, p. 68)
+![spec notes fig5-03 the cardelli et al 1989 extinction](../../assets/images/spec_notes_fig5-03_the_cardelli_et_al_1989_extinction.png)
+*Figure 5.3 of Ciroi's notes: The Cardelli et al. (1989) extinction law in the visible wavelength domain.* (notes p. 68)
 
-![spec_notes_fig5-04_in_black_the_spectrum_of_an.png](../../assets/images/spec_notes_fig5-04_in_black_the_spectrum_of_an.png)
-*Figure 5.4 of Ciroi's notes: In black the spectrum of an A0 star, in red the same spectrum reddened by A(V) = 1 mag.* (Ciroi's notes, p. 68)
+![spec notes fig5-04 in black the spectrum of an](../../assets/images/spec_notes_fig5-04_in_black_the_spectrum_of_an.png)
+*Figure 5.4 of Ciroi's notes: In black the spectrum of an A0 star, in red the same spectrum reddened by A(V) = 1 mag.* (notes p. 68)
+
+![wiki The dark nebula LDN 483](../../assets/images/wiki_The_dark_nebula_LDN_483.png)
+*lead figure of the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29). [The dark nebula LDN 483.jpg](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Extinction (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_dark_nebula_LDN_483.jpg?width=600)
-*Lead figure of the Wikipedia article Extinction (astronomy)* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, as used on the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-- **Extinction (astronomy)**. "In astronomy, extinction is the absorption and scattering of electromagnetic radiation by dust and gas between an emitting astronomical object and the observer. Interstellar extinction was first documented as such in 1930 by Robert Julius Trumpler." ([Wikipedia](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -96,6 +88,10 @@ modeled by Charlot & Fall 2000 with two attenuation components.
 - [[H-alpha SFR tracer]]
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 68
 
 ## Linked References
 

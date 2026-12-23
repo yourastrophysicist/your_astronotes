@@ -10,7 +10,7 @@ up: [[Pablo_03_Star_formation_in_galaxies]]
 
 different SFR tracers probe different stellar populations, different timescales, and suffer different systematics. when a galaxy has SFR(Hα) ≠ SFR(UV) ≠ SFR(IR), is one of them wrong, or are they all right and telling me about the galaxy's recent history?
 
-## the Pablo slide - Cardiel 2003
+## the Pablo slide: Cardiel 2003
 
 Pablo shows a plot of SFR(IR) / SFR(Hα) vs $L_{\text{IR}}$ for galaxies at $z \sim 0$, $z \sim 0.4$, and $z \sim 0.8$ (Cardiel et al. 2003). key features:
 
@@ -30,7 +30,7 @@ if a galaxy has:
 
 then UV, Hα, IR, and radio all return the same SFR to within $\sim 0.2$ dex.
 
-## when they disagree - diagnostic value
+## when they disagree: diagnostic value
 
 - **Hα > UV**: recent burst (last $\sim 10$ Myr), UV still catching up
 - **UV > Hα**: recent quench (Hα from dying O stars vanishes in 10 Myr, UV persists for $\sim 100$ Myr). post-starburst regime
@@ -56,10 +56,6 @@ if no IR, use UV + IRX-β. if no β, use Balmer-decrement-corrected Hα. in all 
 - Sullivan et al. 2000: Hα vs UV in deep-field SFGs
 - Cardiel et al. 2003: tracer ratios vs $L_{\text{IR}}$ and $z$
 
-## where it goes wrong
-
-- agreement within a factor of two between tracers is normal, not a failure.
-
 ## connections
 
 - individual tracers: [[UV SFR tracer]], [[H-alpha SFR tracer]], [[IR SFR tracer]], [[Radio SFR tracer]], [[X-ray SFR tracer]]
@@ -75,15 +71,6 @@ if no IR, use UV + IRX-β. if no β, use Balmer-decrement-corrected Hα. in all 
 - Salim et al. 2007 ApJS 173, 267
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

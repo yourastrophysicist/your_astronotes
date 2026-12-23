@@ -73,7 +73,7 @@ $$\ln b \approx 0.74 \, \eta - 0.88$$
 ## 4. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - The PCA Spectral Plane $(a_1, a_2)$ and the Rotated $\eta$ Classification
-![paper_connolly1995_fig6.png](../../assets/images/paper_connolly1995_fig6.png)
+![paper connolly1995 fig6](../../assets/images/paper_connolly1995_fig6.png)
 
 *The original eigenspectrum classification. Galaxy SEDs projected onto the first eigenspectra, (a) and (b) in the planes of the expansion coefficients, (c) the mixing angles: types from E and S0 through Sa, Sb, Sc to starbursts lie along a one-parameter sequence. Connolly et al. (1995), Fig. 6, [arXiv:astro-ph/9411044](https://arxiv.org/abs/astro-ph/9411044).*
 
@@ -120,18 +120,10 @@ When asked by Prof. Pizzella - *"How do we classify galaxy spectra using Princip
 - [[Galaxy color, density and morphology]] - Environmental variation of spectral types in clusters.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Principal component analysis|500](https://commons.wikimedia.org/wiki/Special:FilePath/GaussianScatterPCA.svg?width=600)
-*Lead figure of the Wikipedia article Principal component analysis* ([Commons file page](https://commons.wikimedia.org/wiki/File:GaussianScatterPCA.svg), Nicoguaro, CC BY 4.0, as used on the Wikipedia article [Principal component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis))
-
-- **Principal component analysis**. "Principal component analysis (PCA) is a linear dimensionality reduction technique with applications in exploratory data analysis, visualization and data preprocessing. The data are linearly transformed onto a new coordinate system such that the directions (principal components) capturing the largest variation in the data can be easily identified. PCA is a form of feature selection by collapsing correlated features." ([Wikipedia](https://en.wikipedia.org/wiki/Principal_component_analysis))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Quenching and passive galaxies at high z]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

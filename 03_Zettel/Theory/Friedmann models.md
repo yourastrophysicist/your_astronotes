@@ -82,7 +82,7 @@ three regimes in $a(t)$:
 | **matter-dominated** | $0.7 \lesssim z \lesssim 3300$ | $a \propto t^{2/3}$ |
 | **Λ-dominated** | $z \lesssim 0.7$ | $a \propto e^{Ht}$ |
 
-![intro-07.png](../../assets/images/intro-07.png)
+![intro-07](../../assets/images/intro-07.png)
 
 the various models converge at small $t$ (early universe is matter+radiation dominated, regardless of $\Lambda$) but diverge dramatically at large $t$.
 
@@ -127,13 +127,7 @@ the oldest globular clusters, 12 to 13 Gyr, rule out Einstein-de Sitter.
 - [[Cosmic_inventory_dark_energy]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Friedmann–Lemaître–Robertson–Walker metric**. "The Friedmann–Lemaître–Robertson–Walker metric (FLRW; ) is a metric that describes a homogeneous, isotropic, expanding (or otherwise, contracting, oscillating or constant) universe that is path-connected, but not necessarily simply connected. The general form of the metric follows from the geometric properties of homogeneity and isotropy." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann%E2%80%93Lema%C3%AEtre%E2%80%93Robertson%E2%80%93Walker_metric))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic_inventory_dark_energy]]
@@ -144,4 +138,5 @@ the oldest globular clusters, 12 to 13 Gyr, rule out Einstein-de Sitter.
 - [[Temperature-time relation]]
 - [[Various models of the universe]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

@@ -6,7 +6,7 @@ light rays from extraterrestrial astronomical sources travel through vacuum unti
 
 consequence: **all celestial objects appear higher above the horizon than their true geometric position**.
 
-![sphereastro2-14.png](../../assets/images/sphereastro2-14.png)
+![sphereastro2-14](../../assets/images/sphereastro2-14.png)
 
 ---
 
@@ -20,7 +20,7 @@ the total **refraction angle** $R$ is defined as the difference between the true
 $$\boxed{\, R = z_{\text{true}} - z_{\text{app}} = a_{\text{app}} - a_{\text{true}} > 0 \,}$$
 so the true altitude is always lower: $a_{\text{true}} = a_{\text{app}} - R$.
 
-![sphereastro2-15.png](../../assets/images/sphereastro2-15.png)
+![sphereastro2-15](../../assets/images/sphereastro2-15.png)
 
 ---
 
@@ -38,7 +38,7 @@ $$\boxed{\, R \approx 1' \tan z_{\text{app}} \approx 60'' \tan z_{\text{app}} \,
 - at $z = 60^\circ$ ($a = 30^\circ$): $R \approx 1.73' \approx 104''$.
 - at $z = 70^\circ$ ($a = 20^\circ$): $R \approx 2.75' \approx 165''$.
 
-![sphereastro2-16.png](../../assets/images/sphereastro2-16.png)
+![sphereastro2-16](../../assets/images/sphereastro2-16.png)
 
 ---
 
@@ -54,7 +54,7 @@ Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 4 and 
 1. **geometric vs apparent sunrise/sunset**: the angular diameter of both the Sun and the Moon is $\sim 31'-32'$. because $R \approx 35' > 32'$, **when the lower limb of the Sun appears to just touch the horizon, the entire solar disk is already geometrically below the horizon!** atmospheric refraction lengthens daytime by about $4$ to $8$ minutes at mid-latitudes.
 2. **vertical flattening of the solar/lunar disk**: because $R$ increases very steeply near the horizon, the lower limb of the Sun ($z \approx 90^\circ$) is refracted by $\sim 35'$, whereas the upper limb ($z \approx 89.5^\circ$) is refracted by only $\sim 29'$. this $6'$ differential refraction compresses the vertical diameter of the Sun, giving setting/rising celestial bodies their characteristic oval, squashed appearance.
 
-![sphereastro2-17.png](../../assets/images/sphereastro2-17.png)
+![sphereastro2-17](../../assets/images/sphereastro2-17.png)
 
 ---
 

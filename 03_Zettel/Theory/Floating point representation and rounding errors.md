@@ -109,24 +109,20 @@ def isclose(a, b, rtol=1e-12, atol=1e-15):
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mapelli_fig01_p6.png](../../assets/images/mapelli_fig01_p6.png)
+![mapelli fig01 p6](../../assets/images/mapelli_fig01_p6.png)
 *IEEE 754 floating-point standard: sign bit, exponent, and mantissa for single (float32) and double (float64) precision, and catastrophic cancellation error boundaries.*
 
-![mnm_exam_2026_09_01_p1.png](../../assets/images/mnm_exam_2026_09_01_p1.png)
+
+![mnm exam 2026 09 01 p1](../../assets/images/mnm_exam_2026_09_01_p1.png)
 *Official Exam Paper: Machine precision $\epsilon_{\rm mach}$, roundoff vs truncation error trade-off, and optimal step size determination.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Floating-point arithmetic**. "In computing, floating-point arithmetic (FP) is arithmetic on subsets of real numbers formed by a significand (a signed sequence of a fixed number of digits in some base) multiplied by an integer power of that base. Numbers of this form are called floating-point numbers." ([Wikipedia](https://en.wikipedia.org/wiki/Floating-point_arithmetic))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Optimal step size for derivatives]]
 - [[Roundoff vs truncation balance]]
 - [[Truncation error and order of accuracy]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

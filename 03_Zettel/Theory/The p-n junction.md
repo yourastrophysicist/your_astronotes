@@ -40,7 +40,7 @@ When diffusion and the built-in field reach equilibrium:
 		any electron appearing in this zone is immediately swept toward the n-type side
 			any hole is swept toward the p-type side
 
-![Screenshot 2026-04-07 at 01.48.55.png](../../assets/images/Screenshot%202026-04-07%20at%2001.48.55.png)
+![Screenshot 2026-04-07 at 01.48.55](../../assets/images/Screenshot%202026-04-07%20at%2001.48.55.png)
 <font color="#bfbfbf">The p-n junction in equilibrium. Diffusion of carriers creates a depletion region with a built-in electric field. The potential barrier prevents further diffusion.</font>
 
 ---
@@ -59,7 +59,7 @@ Applying an external voltage modifies the depletion region:
 		fewer carriers cross → very small leakage current (ideal: no current)
 		depletion region becomes **wider**
 
-![Screenshot 2026-04-07 at 01.49.24.png](../../assets/images/Screenshot%202026-04-07%20at%2001.49.24.png)
+![Screenshot 2026-04-07 at 01.49.24](../../assets/images/Screenshot%202026-04-07%20at%2001.49.24.png)
 <font color="#bfbfbf">Left: forward bias narrows the depletion region. Right: reverse bias widens the depletion region, which is the operating condition for detector applications.</font>
 
 ---
@@ -106,19 +106,11 @@ The p-n junction is the fundamental detecting unit
 				and the energy is recovered as in [[CCDs for X-rays]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![P–n junction|500](https://commons.wikimedia.org/wiki/Special:FilePath/PN_diode_with_electrical_symbol.svg?width=600)
-*a PN diode that display the electrical symbol associated with it. The triangle corresponds to the p side, while the other side is the n side* ([Commons file page](https://commons.wikimedia.org/wiki/File:PN_diode_with_electrical_symbol.svg), Raffamaiden, CC BY-SA 3.0, as used on the Wikipedia article [P–n junction](https://en.wikipedia.org/wiki/P%E2%80%93n_junction))
-
-- **P–n junction**. "A p–n junction is a combination of two types of semiconductor materials, p-type and n-type, in a single crystal. The "n" (negative) side contains freely-moving electrons, while the "p" (positive) side contains freely-moving electron holes." ([Wikipedia](https://en.wikipedia.org/wiki/P%E2%80%93n_junction))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD basics]]
 - [[Charge-Coupled Device]]
 - [[Lab_High-Energy_MOC]]
+
 

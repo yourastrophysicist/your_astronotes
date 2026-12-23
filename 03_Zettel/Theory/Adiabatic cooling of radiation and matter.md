@@ -45,7 +45,7 @@ the notes give a second argument that does not need the word "adiabatic". peculi
 - the general rule: a gas with adiabatic index $\gamma$ cools as $a^{-3(\gamma-1)}$. $\gamma = 4/3$ (radiation) gives $a^{-1}$, $\gamma = 5/3$ gives $a^{-2}$. one formula, two limits.
 - at $z = 30$: $T_\gamma = 2.728 \times 31 \approx 85$ K, $T_m = 3000\,(31/1000)^2 \approx 2.9$ K (my check). the notes call this "virtually zero".
 
-![obscos_deck_ch5_s21.png](../../assets/images/obscos_deck_ch5_s21.png)
+![obscos deck ch5 s21](../../assets/images/obscos_deck_ch5_s21.png)
 *Figure 3(B) of the course: temperature against scale factor. $T_\gamma \propto a^{-1}$ (blue) and the gas temperature (red), equal until recombination at $z \sim 1080$ (380 000 yr), then falling as $a^{-2}$, then heated again at reionization, $z \sim 10$ (Rodighiero slides, Chapter 5, slide 21; also course notes, Section 5, p. 5.14).*
 
 ## where it goes wrong
@@ -80,6 +80,6 @@ likely oral questions:
 - [[Recombination]]
 - [[Decoupling]]
 - [[CMB - discovery and blackbody spectrum]]
-- Spin temperature and 21 cm radiative transfer
+- [[Spin temperature and 21 cm radiative transfer]]
 - [[Reionization]]
 - [[Observational_Cosmology_MOC]]

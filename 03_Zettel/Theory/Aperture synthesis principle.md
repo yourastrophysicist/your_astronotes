@@ -90,7 +90,7 @@ so historically, radio aperture synthesis is a mature technique (since 1960s). o
 
 ## scientific figure
 
-![uv_coverage_dirty_beam_demo.png](../../assets/images/uv_coverage_dirty_beam_demo.png)
+![uv coverage dirty beam demo](../../assets/images/uv_coverage_dirty_beam_demo.png)
 
 reading cue: aperture synthesis is the act of collecting many Fourier samples. the image quality is not only about the longest baseline. it is about how well the sampled $(u,v)$ plane constrains the Fourier transform.
 

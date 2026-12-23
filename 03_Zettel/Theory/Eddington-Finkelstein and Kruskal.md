@@ -49,11 +49,11 @@ properties:
   - **II**: inside the BH (future).
   - **III**: another asymptotically-flat universe ("parallel universe").
   - **IV**: white hole (past).
-![Pasted image 20260620132508.png](../../assets/images/Pasted%20image%2020260620132508.png)
+![Pasted image 20260620132508](../../assets/images/Pasted%20image%2020260620132508.png)
 regions III and IV are **mathematical artefacts** of the maximal extension. they don't exist in physical BHs (which form from gravitational collapse and never have a past horizon).
 
 ## Penrose diagrams
-![Pasted image 20260620134402.png](../../assets/images/Pasted%20image%2020260620134402.png)
+![Pasted image 20260620134402](../../assets/images/Pasted%20image%2020260620134402.png)
 
 a conformal compactification of Kruskal: maps the entire (infinite) Kruskal spacetime to a finite diagram. light cones still at 45°, but null infinity is finite. used to draw global causal structure.
 
@@ -73,24 +73,15 @@ for Schwarzschild, the Penrose diagram is a square divided into four triangles (
 
 ### General Relativity Mathematical & Oral Defense Panel
 
-![gr_q12_solution.png](../../assets/images/gr_q12_solution.png)
+![gr q12 solution](../../assets/images/gr_q12_solution.png)
 *Question 12 Oral Exam Model Solution: Radial free fall of a massive test particle from rest at $r_0$, proper time to reach the horizon $\Delta\tau = \frac{4}{3}\sqrt{\frac{r_0^3}{2GM}}$, and coordinate time divergence $t \to \infty$ due to coordinate singularity.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Kruskal–Szekeres coordinates|500](https://commons.wikimedia.org/wiki/Special:FilePath/Kruskal_diagram_of_Schwarzschild_chart.svg?width=600)
-*Kruskal diagram showing Schwarzschild chart* ([Commons file page](https://commons.wikimedia.org/wiki/File:Kruskal_diagram_of_Schwarzschild_chart.svg), Dr Greg, CC BY-SA 3.0, as used on the Wikipedia article [Kruskal–Szekeres coordinates](https://en.wikipedia.org/wiki/Kruskal%E2%80%93Szekeres_coordinates))
-
-- **Kruskal–Szekeres coordinates**. "In general relativity, Kruskal–Szekeres coordinates, named after Martin Kruskal and George Szekeres, are a coordinate system for the Schwarzschild geometry for a black hole. These coordinates have the advantage that they cover the entire spacetime manifold of the maximally extended Schwarzschild solution and are well-behaved everywhere outside the physical singularity." ([Wikipedia](https://en.wikipedia.org/wiki/Kruskal%E2%80%93Szekeres_coordinates))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Schwarzschild horizon]]
 - [[Schwarzschild metric]]
 - [[General_Relativity_MOC]]
+
 

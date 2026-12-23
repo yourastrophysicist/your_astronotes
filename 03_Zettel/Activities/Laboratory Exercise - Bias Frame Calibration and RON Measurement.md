@@ -63,13 +63,17 @@ print(f"Readout Noise in Physical Units: {ron_electrons:.3f} e- rms")
 ## Related Notes
 - [[Bias Frame and Electronic Offset]]
 - [[Janesick Photon Transfer Method for Gain and Readout Noise]]
-- Malavolta 01 - Bias Analysis and Detector Calibration
+- [[Malavolta 01 - Bias Analysis and Detector Calibration]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture01_bias_analysis.pdf (pp. 1 to 17)
 
 ## Linked References
 
 - [[Bias Frame and Electronic Offset]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

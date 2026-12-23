@@ -72,8 +72,12 @@ bjd_tdb = (t_utc.tdb + ltt).jd
 
 
 
+## Vault Connections
+
+- **Prof source**: lecture03_science_analysis.pdf (pp. 1 to 12)
+
 ## Linked References
 
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

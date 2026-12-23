@@ -12,7 +12,7 @@ the professor (notes Section 0, p. 0.8; Rodighiero slides, Chapter 0, slide 11):
 
 $$d = a(t)\cdot r$$
 
-![obscos_deck_ch0_s11.png](../../assets/images/obscos_deck_ch0_s11.png)
+![obscos deck ch0 s11](../../assets/images/obscos_deck_ch0_s11.png)
 *Comoving grid at two times: the coordinate labels of the two galaxies stay fixed while the physical separation grows as $R(t)$; the metric coordinates are comoving and $d = a(t)\,r$ (Rodighiero slides, Chapter 0, slide 11).*
 
 ## the definitions
@@ -104,13 +104,7 @@ a galaxy at $z = 1$ in Planck 2018 $\Lambda$CDM: $d_C = 3.40$ Gpc. when the ligh
 - worked example recomputed with one consistent cosmology (old one mixed $d_C$ for $H_0 = 70$ with $H_0 = 67.4$); added the notes' proper radial increment, figure, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Comoving and proper distances**. "In standard cosmology, comoving distance and proper distance (or physical distance) are two closely related distance measures used by cosmologists to define distances between objects. Comoving distance factors out the expansion of the universe, giving a distance that does not change in time except due to local factors, such as the motion of a galaxy within a cluster." ([Wikipedia](https://en.wikipedia.org/wiki/Comoving_and_proper_distances))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmological redshift]]

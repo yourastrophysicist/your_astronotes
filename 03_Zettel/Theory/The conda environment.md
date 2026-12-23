@@ -4,7 +4,7 @@ title: "The conda environment"
 ---
 # The conda environment
 
-conda is python's environment manager. it lets me have one isolated python installation per project, each with its own version of numpy, scipy, etc. the alternative is the chaos of "everything in the system python", works for a week, breaks the moment two projects need different package versions.
+conda is python's environment manager. it lets me have one isolated python installation per project, each with its own version of numpy, scipy, etc. the alternative is the chaos of "everything in the system python" — works for a week, breaks the moment two projects need different package versions.
 
 ## the problem it solves
 
@@ -17,7 +17,7 @@ without environments, installing the wrong version for one breaks the other two.
 
 ## installation
 
-I install **miniconda** (or miniforge), not full Anaconda. miniconda gives me the package manager only. I install what I need per environment.
+I install **miniconda** (or miniforge), not full Anaconda. miniconda gives me the package manager only; I install what I need per environment.
 
 ```bash
 # macOS (apple silicon, miniforge recommended)
@@ -87,9 +87,9 @@ now in jupyter lab, "Kernel → Change kernel" lets me pick which env runs the n
 
 ## the trap to avoid
 
-never `conda install` in `(base)`. base should stay minimal, only `conda` itself and a system python. mixing project packages into base poisons the well.
+never `conda install` in `(base)`. base should stay minimal — only `conda` itself and a system python. mixing project packages into base poisons the well.
 
-similarly: don't run `pip install` system-wide outside of an environment. on macOS this is more or less blocked by default. on Linux it can hose the system python.
+similarly: don't run `pip install` system-wide outside of an environment. on macOS this is more or less blocked by default; on Linux it can hose the system python.
 
 ## the modern alternatives
 
@@ -114,14 +114,6 @@ conda install scikit-learn
 conda env export > environment.yml
 git add environment.yml; git commit -m "add scikit-learn"
 ```
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Conda (package manager)**. "Conda is an open-source, cross-platform, language-agnostic package manager and environment management system. It was originally developed to solve package management challenges faced by Python data scientists. It is a free use package manager for Python and R. Anaconda Python distribution was developed by Anaconda Inc.; then later spun out as a separate package, released under the BSD license." ([Wikipedia](https://en.wikipedia.org/wiki/Conda_%28package_manager%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

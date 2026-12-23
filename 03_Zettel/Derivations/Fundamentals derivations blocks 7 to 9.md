@@ -503,7 +503,7 @@ if I had to compress all of blocks 7-9 onto one page, this is what would be on i
 
 ## see also
 
-- [[Newtonian Friedmann derivation]], [[Friedmann equations with Lambda\|Friedmann equations with Λ]], [[Friedmann models]]
+- [[Newtonian Friedmann derivation]], Friedmann equations with Λ, [[Friedmann models]]
 - [[Cosmological distances derivation]], [[Hubble law derivation low-z]], [[Hubble law exact form]]
 - [[Robertson-Walker metric derivation]]
 - [[Brief thermal history]], [[Thermal equilibrium in the early universe]]

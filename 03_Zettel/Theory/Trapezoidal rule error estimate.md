@@ -79,9 +79,9 @@ remedies:
 - **change of variable** that smooths the integrand
 - **use a method designed for singular endpoints**: tanh-sinh quadrature, Gauss-Jacobi for endpoint singularities
 
-## periodic integrands - spectral accuracy
+## periodic integrands: spectral accuracy
 
-a fact: when integrating a smooth periodic function over a full period, the trapezoidal rule has error decaying *faster than any power* of $h$, exponentially fast. the $f''$ contributions cancel by periodicity.
+a remarkable fact: when integrating a smooth periodic function over a full period, the trapezoidal rule has error decaying *faster than any power* of $h$ — exponentially fast. the $f''$ contributions cancel by periodicity.
 
 so for periodic integrands, plain trapezoidal *beats Simpson's rule* at large $N$. this is why FFT-based numerical integration uses uniform sampling on a periodic interval.
 
@@ -90,17 +90,6 @@ so for periodic integrands, plain trapezoidal *beats Simpson's rule* at large $N
 - **luminosity from a tabulated spectrum** $\int F_\nu d\nu$: smooth, low-D, trapezoidal
 - **integration over a CMB sky map** with periodic boundaries
 - **comoving distance integral** $\int dz/E(z)$ for cosmology: smooth, trapezoidal works fine, but I usually use Simpson or scipy.integrate.quad
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Trapezoidal rule|500](https://commons.wikimedia.org/wiki/Special:FilePath/Trapezoidal_rule_illustration.svg?width=600)
-*Lead figure of the Wikipedia article Trapezoidal rule* ([Commons file page](https://commons.wikimedia.org/wiki/File:Trapezoidal_rule_illustration.svg), see file page, Public domain, as used on the Wikipedia article [Trapezoidal rule](https://en.wikipedia.org/wiki/Trapezoidal_rule))
-
-- **Trapezoidal rule**. "In calculus, the trapezoidal rule (informally trapezoid rule; or in British English trapezium rule) is a technique for numerical integration, i.e. approximating the definite integral: ∫ a b f ( x ) d x . $\int _{a}^{b}f(x)\,dx.$ The trapezoidal rule works by approximating the region under the graph of the function f ( x ) $f(x)$ as a trapezoid and calculating its area." ([Wikipedia](https://en.wikipedia.org/wiki/Trapezoidal_rule))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

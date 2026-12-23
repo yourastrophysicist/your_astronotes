@@ -22,7 +22,7 @@ for a spherical overdensity of mean contrast $\Delta$ (Virgo infall model, Cassa
 $$\frac{v_{\rm pec}}{v_{\rm Hubble}} = \frac{f(\Omega_m)}{3}\Delta \simeq \frac{\Omega_m^{0.6}}{3}\Delta$$
 the fractional deviation from the Hubble flow depends linearly on $\Omega_m^{0.6}$ and $\Delta$, and **does not depend on scale**.
 
-![obscos_deck_ch4_s16.png](../../assets/images/obscos_deck_ch4_s16.png)
+![obscos deck ch4 s16](../../assets/images/obscos_deck_ch4_s16.png)
 *Virgo cluster infall relation showing that the fractional peculiar velocity $v_{\rm pec}/v_{\rm Hubble} = \frac{f(\Omega_m)}{3}\Delta \simeq \frac{\Omega_m^{0.6}}{3}\Delta$ depends linearly on the density parameter and density contrast, independent of scale (Cassata slides, Peculiar velocity field, slide 16).*
 
 ## observations: Virgo infall, CMB dipole, and redshift-space distortions
@@ -34,7 +34,7 @@ the fractional deviation from the Hubble flow depends linearly on $\Omega_m^{0.6
 - **cosmic virial theorem** (Cassata slides 8-9): small-scale pairwise velocity dispersions scale as $v_{\rm pec} \sim 1000\,\text{km/s}\,\Omega_m^{1/2}$ on cluster scales.
 - **redshift-space distortions (RSD):** coherent infall squashes large-scale structures along the line of sight (Kaiser effect), while virialised cluster motions stretch them radially (Fingers of God); see [[Redshift-space distortions]].
 
-![obscos_deck_ch4_s20.png](../../assets/images/obscos_deck_ch4_s20.png)
+![obscos deck ch4 s20](../../assets/images/obscos_deck_ch4_s20.png)
 *Application of linear peculiar velocity theory to the CMB dipole ($\pm 3354\,\mu$K), connecting $\vec v_{\rm pec}$ to the dipole integral of galaxy number counts $dN/dS$ out to $\gtrsim 300$ Mpc via $\beta = f(\Omega_m)/b$ (Cassata slides, Peculiar velocity field, slide 20).*
 
 ## what the professor stresses
@@ -76,14 +76,6 @@ the fractional deviation from the Hubble flow depends linearly on $\Omega_m^{0.6
 - [[Fundamental plane of ellipticals]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Peculiar velocity**. "Peculiar velocity or peculiar motion refers to the velocity of an object relative to a rest frame—usually a frame in which the average velocity of some objects is zero." ([Wikipedia](https://en.wikipedia.org/wiki/Peculiar_velocity))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Comoving vs proper coordinates]]

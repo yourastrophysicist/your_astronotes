@@ -99,51 +99,44 @@ the physical properties extracted from SED fitting exhibit a strict hierarchy of
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sps-25.png](../../assets/images/obs_sps-25.png)
+![obs sps-25](../../assets/images/obs_sps-25.png)
 *Inverse modeling via SED fitting: inferring physical parameters (M_*, SFR, age, Z, A_V, z).*
 
-![obs_sps-26.png](../../assets/images/obs_sps-26.png)
+![obs sps-26](../../assets/images/obs_sps-26.png)
 *Grid-based chi-square minimization vs Bayesian Markov Chain Monte Carlo (MCMC) sampling.*
 
-![obs_sps-27.png](../../assets/images/obs_sps-27.png)
+![obs sps-27](../../assets/images/obs_sps-27.png)
 *Priors on age (t_age < age of Universe), metallicity, dust extinction.*
 
-![obs_sps-28.png](../../assets/images/obs_sps-28.png)
+![obs sps-28](../../assets/images/obs_sps-28.png)
 *Degeneracies in SED fitting: age-dust-metallicity degeneracy in broadband filters.*
 
-![obs_sps-29.png](../../assets/images/obs_sps-29.png)
+![obs sps-29](../../assets/images/obs_sps-29.png)
 *Dust attenuation laws: Calzetti starburst curve vs Charlot & Fall (2000) two-component model.*
 
-![obs_sps-30.png](../../assets/images/obs_sps-30.png)
+![obs sps-30](../../assets/images/obs_sps-30.png)
 *Energy balance principle in SED fitting (MAGPHYS, CIGALE): L_dust,absorbed = L_dust,emitted.*
 
-![obs_sps-31.png](../../assets/images/obs_sps-31.png)
+![obs sps-31](../../assets/images/obs_sps-31.png)
 *Stellar mass estimation: stability of rest-frame NIR K-band and 3.6 um mass-to-light ratio.*
 
-![obs_sps-32.png](../../assets/images/obs_sps-32.png)
+![obs sps-32](../../assets/images/obs_sps-32.png)
 *M_* / L_K variation across stellar ages and SFHs.*
 
-![obs_sps-33.png](../../assets/images/obs_sps-33.png)
+![obs sps-33](../../assets/images/obs_sps-33.png)
 *Systematic uncertainties in stellar mass determinations (~0.2-0.3 dex due to IMF and SPS modeling).*
 
-![obs_sps-34.png](../../assets/images/obs_sps-34.png)
+![obs sps-34](../../assets/images/obs_sps-34.png)
 *SED fitting software packages: FAST, Prospector, CIGALE, Bagpipes.*
 
-![obs_sps-35.png](../../assets/images/obs_sps-35.png)
+![obs sps-35](../../assets/images/obs_sps-35.png)
 *Emission line contamination in broadband filters at high redshift.*
 
-![obs_sps-36.png](../../assets/images/obs_sps-36.png)
+![obs sps-36](../../assets/images/obs_sps-36.png)
 *Summary of SED fitting parameter inference.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Spectral energy distribution**. "A spectral energy distribution (SED) is a plot of energy versus frequency or wavelength of electromagnetic or mechanical radiation, most commonly light (not to be confused with a 'spectrum' of flux density vs frequency or wavelength). It is used in many branches of astronomy to characterize astronomical sources." ([Wikipedia](https://en.wikipedia.org/wiki/Spectral_energy_distribution))
-- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -159,4 +152,5 @@ the physical properties extracted from SED fitting exhibit a strict hierarchy of
 - [[Stellar population synthesis]]
 - [[UV SFR tracer]]
 - [[Observational_Astrophysics_MOC]]
+
 

@@ -67,7 +67,7 @@ other stars are point sources, but Sun-as-a-star spectroscopy + interferometric 
 <!-- spec-figures -->
 ## Figures
 
-![wiki_Solar_eclipse_1999_4.png](../../assets/images/wiki_Solar_eclipse_1999_4.png)
+![wiki Solar eclipse 1999 4](../../assets/images/wiki_Solar_eclipse_1999_4.png)
 *lead figure of the Wikipedia article [Stellar atmosphere](https://en.wikipedia.org/wiki/Stellar_atmosphere). [Solar eclipse 1999 4.jpg](https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg), Luc Viatour, CC BY-SA 3.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -88,17 +88,6 @@ other stars are point sources, but Sun-as-a-star spectroscopy + interferometric 
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 38, 39, 40
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar atmosphere|500](https://commons.wikimedia.org/wiki/Special:FilePath/Solar_eclipse_1999_4.jpg?width=600)
-*Total Solar eclipse in France* ([Commons file page](https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg), Luc Viatour, CC BY-SA 3.0, as used on the Wikipedia article [Stellar atmosphere](https://en.wikipedia.org/wiki/Stellar_atmosphere))
-
-- **Stellar atmosphere**. "The stellar atmosphere is the outer region of the volume of a star, lying above the stellar core, radiation zone and convection zone." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_atmosphere))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric parameters Teff log g feh vmicro]]
@@ -119,4 +108,5 @@ other stars are point sources, but Sun-as-a-star spectroscopy + interferometric 
 - [[Thermal continuum from stellar photosphere]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Stellar_Astrophysics_MOC]]
+
 

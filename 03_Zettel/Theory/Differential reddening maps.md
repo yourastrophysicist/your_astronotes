@@ -96,107 +96,99 @@ modern variants use Gaia-based field stars + RC stars + multiple stars per pixel
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p10_01.png](../../assets/images/LAntonino_p10_01.png)
+![LAntonino p10 01](../../assets/images/LAntonino_p10_01.png)
 *Figure P10-01: LAntonino_p10_01.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_02.png](../../assets/images/LAntonino_p10_02.png)
+![LAntonino p10 02](../../assets/images/LAntonino_p10_02.png)
 *Figure P10-02: LAntonino_p10_02.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_03.png](../../assets/images/LAntonino_p10_03.png)
+![LAntonino p10 03](../../assets/images/LAntonino_p10_03.png)
 *Figure P10-03: LAntonino_p10_03.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_04.png](../../assets/images/LAntonino_p10_04.png)
+![LAntonino p10 04](../../assets/images/LAntonino_p10_04.png)
 *Figure P10-04: LAntonino_p10_04.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_05.png](../../assets/images/LAntonino_p10_05.png)
+![LAntonino p10 05](../../assets/images/LAntonino_p10_05.png)
 *Figure P10-05: LAntonino_p10_05.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_06.png](../../assets/images/LAntonino_p10_06.png)
+![LAntonino p10 06](../../assets/images/LAntonino_p10_06.png)
 *Figure P10-06: LAntonino_p10_06.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_07.png](../../assets/images/LAntonino_p10_07.png)
+![LAntonino p10 07](../../assets/images/LAntonino_p10_07.png)
 *Figure P10-07: LAntonino_p10_07.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_08.png](../../assets/images/LAntonino_p10_08.png)
+![LAntonino p10 08](../../assets/images/LAntonino_p10_08.png)
 *Figure P10-08: LAntonino_p10_08.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_09.png](../../assets/images/LAntonino_p10_09.png)
+![LAntonino p10 09](../../assets/images/LAntonino_p10_09.png)
 *Figure P10-09: LAntonino_p10_09.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_10.png](../../assets/images/LAntonino_p10_10.png)
+![LAntonino p10 10](../../assets/images/LAntonino_p10_10.png)
 *Figure P10-10: LAntonino_p10_10.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_11.png](../../assets/images/LAntonino_p10_11.png)
+![LAntonino p10 11](../../assets/images/LAntonino_p10_11.png)
 *Figure P10-11: LAntonino_p10_11.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_12.png](../../assets/images/LAntonino_p10_12.png)
+![LAntonino p10 12](../../assets/images/LAntonino_p10_12.png)
 *Figure P10-12: LAntonino_p10_12.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_13.png](../../assets/images/LAntonino_p10_13.png)
+![LAntonino p10 13](../../assets/images/LAntonino_p10_13.png)
 *Figure P10-13: LAntonino_p10_13.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_14.png](../../assets/images/LAntonino_p10_14.png)
+![LAntonino p10 14](../../assets/images/LAntonino_p10_14.png)
 *Figure P10-14: LAntonino_p10_14.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_15.png](../../assets/images/LAntonino_p10_15.png)
+![LAntonino p10 15](../../assets/images/LAntonino_p10_15.png)
 *Figure P10-15: LAntonino_p10_15.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_16.png](../../assets/images/LAntonino_p10_16.png)
+![LAntonino p10 16](../../assets/images/LAntonino_p10_16.png)
 *Figure P10-16: LAntonino_p10_16.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_17.png](../../assets/images/LAntonino_p10_17.png)
+![LAntonino p10 17](../../assets/images/LAntonino_p10_17.png)
 *Figure P10-17: LAntonino_p10_17.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_18.png](../../assets/images/LAntonino_p10_18.png)
+![LAntonino p10 18](../../assets/images/LAntonino_p10_18.png)
 *Figure P10-18: LAntonino_p10_18.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_19.png](../../assets/images/LAntonino_p10_19.png)
+![LAntonino p10 19](../../assets/images/LAntonino_p10_19.png)
 *Figure P10-19: LAntonino_p10_19.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_20.png](../../assets/images/LAntonino_p10_20.png)
+![LAntonino p10 20](../../assets/images/LAntonino_p10_20.png)
 *Figure P10-20: LAntonino_p10_20.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_21.png](../../assets/images/LAntonino_p10_21.png)
+![LAntonino p10 21](../../assets/images/LAntonino_p10_21.png)
 *Figure P10-21: LAntonino_p10_21.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_22.png](../../assets/images/LAntonino_p10_22.png)
+![LAntonino p10 22](../../assets/images/LAntonino_p10_22.png)
 *Figure P10-22: LAntonino_p10_22.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_23.png](../../assets/images/LAntonino_p10_23.png)
+![LAntonino p10 23](../../assets/images/LAntonino_p10_23.png)
 *Figure P10-23: LAntonino_p10_23.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_24.png](../../assets/images/LAntonino_p10_24.png)
+![LAntonino p10 24](../../assets/images/LAntonino_p10_24.png)
 *Figure P10-24: LAntonino_p10_24.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![LAntonino_p10_25.png](../../assets/images/LAntonino_p10_25.png)
+![LAntonino p10 25](../../assets/images/LAntonino_p10_25.png)
 *Figure P10-25: LAntonino_p10_25.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![Lecture10_p15-15.png](../../assets/images/Lecture10_p15-15.png)
+![Lecture10 p15-15](../../assets/images/Lecture10_p15-15.png)
 *Figure P10-26: Lecture10_p15-15.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![Lecture10_p25-25.png](../../assets/images/Lecture10_p25-25.png)
+![Lecture10 p25-25](../../assets/images/Lecture10_p25-25.png)
 *Figure P10-27: Lecture10_p25-25.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![Lecture10_p35-35.png](../../assets/images/Lecture10_p35-35.png)
+![Lecture10 p35-35](../../assets/images/Lecture10_p35-35.png)
 *Figure P10-28: Lecture10_p35-35.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
-![Lecture10_p5-05.png](../../assets/images/Lecture10_p5-05.png)
+![Lecture10 p5-05](../../assets/images/Lecture10_p5-05.png)
 *Figure P10-29: Lecture10_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 10 - Differential Reddening Correction Techniques.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Extinction (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/The_dark_nebula_LDN_483.jpg?width=600)
-*Lead figure of the Wikipedia article Extinction (astronomy)* ([Commons file page](https://commons.wikimedia.org/wiki/File:The_dark_nebula_LDN_483.jpg), ESO, CC BY 4.0, as used on the Wikipedia article [Extinction (astronomy)](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-- **Extinction (astronomy)**. "In astronomy, extinction is the absorption and scattering of electromagnetic radiation by dust and gas between an emitting astronomical object and the observer. Interstellar extinction was first documented as such in 1930 by Robert Julius Trumpler." ([Wikipedia](https://en.wikipedia.org/wiki/Extinction_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bulge CMD complications]]
 - [[Effects of differential reddening on CMD analysis]]
 - [[Stellar_Astrophysics_MOC]]
+
 

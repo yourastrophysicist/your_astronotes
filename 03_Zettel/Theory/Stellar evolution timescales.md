@@ -4,7 +4,7 @@ title: "Stellar evolution timescales"
 ---
 stellar evolution is governed by the hierarchical interplay of three fundamentally distinct physical timescales spanning from seconds to billions of years: the **dynamical timescale**, the **thermal (Kelvin-Helmholtz) timescale**, and the **nuclear timescale**.
 
-![stellar-32.png](../../assets/images/stellar-32.png)
+![stellar-32](../../assets/images/stellar-32.png)
 
 ---
 
@@ -37,7 +37,7 @@ $$t_{\text{KH},\odot} \approx \frac{(6.674 \times 10^{-11}) (1.989 \times 10^{30
 - governs pre-main-sequence contraction (Hayashi and Henyey tracks).
 - governs rapid transition phases between core nuclear burning stages (e.g. crossing the Hertzsprung gap from the main sequence to the red giant branch).
 
-![stellar-33.png](../../assets/images/stellar-33.png)
+![stellar-33](../../assets/images/stellar-33.png)
 
 ---
 
@@ -51,7 +51,7 @@ $$\boxed{\, t_{\text{nuc}} = \frac{E_{\text{nuc}}}{L} \approx 10^{10} \left(\fra
 for the Sun:
 $$t_{\text{nuc},\odot} \approx 10^{10} \text{ years} = 10 \text{ Gyr}$$
 
-![stellar-34.png](../../assets/images/stellar-34.png)
+![stellar-34](../../assets/images/stellar-34.png)
 
 ---
 
@@ -77,53 +77,47 @@ because $t_{\text{nuc}}$ exceeds $t_{\text{KH}}$ by a factor of 300, and exceeds
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-037.png](../../assets/images/obs_stars-037.png)
+![obs stars-037](../../assets/images/obs_stars-037.png)
 *Main sequence lifetime derivation: tau_MS proportional to M / L proportional to M^(-2.5).*
 
-![obs_stars-038.png](../../assets/images/obs_stars-038.png)
+![obs stars-038](../../assets/images/obs_stars-038.png)
 *Nuclear fuel available: E_nuc = 0.007 * (M_core / M) * M * c^2 ~ 0.1 * 0.007 * M c^2.*
 
-![obs_stars-039.png](../../assets/images/obs_stars-039.png)
+![obs stars-039](../../assets/images/obs_stars-039.png)
 *Main sequence lifetime formula: tau_MS ~ 10^10 * (M / M_Sun)^(-2.5) yr.*
 
-![obs_stars-040.png](../../assets/images/obs_stars-040.png)
+![obs stars-040](../../assets/images/obs_stars-040.png)
 *Lifetimes across stellar masses: 20 M_Sun star lives ~10 Myr; 1 M_Sun star lives ~10 Gyr; 0.1 M_Sun star lives ~trillion yr.*
 
-![obs_stars-041.png](../../assets/images/obs_stars-041.png)
+![obs stars-041](../../assets/images/obs_stars-041.png)
 *Dynamical timescale: t_dyn = 1 / sqrt(G rho) ~ 30 min for the Sun.*
 
-![obs_stars-042.png](../../assets/images/obs_stars-042.png)
+![obs stars-042](../../assets/images/obs_stars-042.png)
 *Thermal (Kelvin-Helmholtz) timescale: t_KH = G M^2 / (R L) ~ 30 Myr for the Sun.*
 
-![obs_stars-043.png](../../assets/images/obs_stars-043.png)
+![obs stars-043](../../assets/images/obs_stars-043.png)
 *Hierarchy of stellar timescales: t_dyn << t_KH << t_nuc.*
 
-![obs_stars-044.png](../../assets/images/obs_stars-044.png)
+![obs stars-044](../../assets/images/obs_stars-044.png)
 *Implications for stellar interior equilibrium and CMD morphology.*
 
-![obs_stars-045.png](../../assets/images/obs_stars-045.png)
+![obs stars-045](../../assets/images/obs_stars-045.png)
 *Post-MS evolutionary phase durations proportional to nuclear energy yields.*
 
-![obs_stars-046.png](../../assets/images/obs_stars-046.png)
+![obs stars-046](../../assets/images/obs_stars-046.png)
 *Helium burning phase duration ~ 10% of main sequence lifetime.*
 
-![obs_stars-047.png](../../assets/images/obs_stars-047.png)
+![obs stars-047](../../assets/images/obs_stars-047.png)
 *Advanced burning stages (C, Ne, O, Si) lasting from years down to days.*
 
-![obs_stars-048.png](../../assets/images/obs_stars-048.png)
-*Timescales summary table.*
+![obs stars-048](../../assets/images/obs_stars-048.png)
+*Timescales summary table (2025/26 deck).*
+
+![obs26 stars-57](../../assets/images/obs26_stars-57.png)
+*Dynamical, thermal, and nuclear timescales across O5 to M5 stars (Cassata, Observational Astrophysics 2026, Topic 6 slide 57).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar evolution|500](https://commons.wikimedia.org/wiki/Special:FilePath/Triangle_of_everything_-_Stellar_Evolution.png?width=600)
-*Lead figure of the Wikipedia article Stellar evolution* ([Commons file page](https://commons.wikimedia.org/wiki/File:Triangle_of_everything_-_Stellar_Evolution.png), Avsa, CC BY-SA 4.0, as used on the Wikipedia article [Stellar evolution](https://en.wikipedia.org/wiki/Stellar_evolution))
-
-- **Stellar evolution**. "Stellar evolution is the process by which a star changes over the course of time. Depending on the mass of the star, its lifetime can range from a few million years for the most massive to trillions of years for the least massive, which is considerably longer than the current age of the universe. The table shows the lifetimes of stars as a function of their masses." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_evolution))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color-magnitude diagrams of clusters]]
@@ -138,4 +132,5 @@ because $t_{\text{nuc}}$ exceeds $t_{\text{KH}}$ by a factor of 300, and exceeds
 - [[Stellar structure equations]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

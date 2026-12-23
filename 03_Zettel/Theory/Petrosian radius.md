@@ -154,13 +154,13 @@ In the SDSS photometric pipeline (Stoughton et al. 2002; Blanton et al. 2001).
 
 When illustrating the Petrosian radius on the blackboard.
 
-![petrosian_ratio_and_flux.png](../../assets/images/petrosian_ratio_and_flux.png)
+![petrosian ratio and flux](../../assets/images/petrosian_ratio_and_flux.png)
 
 *Petrosian ratio η(r) = I(r)/⟨I⟩(<r), computed exactly for Sérsic profiles. With η = 0.2, r_P = 2.16 R_e = 3.62 h for an exponential disk and 1.82 R_e for a de Vaucouleurs profile. Within 2r_P the exponential encloses 99.4% of its light and the de Vaucouleurs profile 82.9%.*
 
 ### Key Blackboard Features
 - **Top Panel** - Vertical axis $\eta(r)$ from $0$ to $1.0$; horizontal axis radius $r$. Show monotonic decline starting at $(0, 1.0)$, crossing the horizontal dashed line $\eta = 0.20$ at $r_P \approx 3.62 h$ for an exponential disk.
-- **Bottom Panel** - Curve of growth $F(< r)/L_{\rm tot}$ showing asymptotic saturation. Mark $F(< r_P) \approx 88\%$ and $F(<2 r_P) \approx 99.4\%$ for spirals; mark $F(<2 r_P) \approx 82\%$ for ellipticals.
+- **Bottom Panel** - Curve of growth $F(< r)/L_{\rm tot}$ showing asymptotic saturation. Mark $F(< r_P) \approx 88\%$ and $F(< 2 r_P) \approx 99.4\%$ for spirals; mark $F(< 2 r_P) \approx 82\%$ for ellipticals.
 - **Cosmological Proof** - Write the cancellation $\eta(r, z) = \frac{\mathcal{D}(z) I_0}{\mathcal{D}(z) \langle I_0 \rangle} = \eta_0(r)$ clearly on the side.
 
 ---
@@ -196,33 +196,35 @@ When illustrating the Petrosian radius on the blackboard.
 
 ## 9. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![gal_lf2-05.png](../../assets/images/gal_lf2-05.png)
+![gal lf2-05](../../assets/images/gal_lf2-05.png)
 *Petrosian (1976) photometric radius - aperture definition independent of cosmological surface brightness dimming (1+z)^4.*
 
-![gal_lf2-06.png](../../assets/images/gal_lf2-06.png)
+![gal lf2-06](../../assets/images/gal_lf2-06.png)
 *Petrosian ratio eta(r) - ratio of local surface brightness at radius r to average surface brightness inside r.*
 
-![gal_lf2-07.png](../../assets/images/gal_lf2-07.png)
+![gal lf2-07](../../assets/images/gal_lf2-07.png)
 *Standard SDSS Petrosian radius - radius r_P where eta(r_P) = 0.2.*
 
-![gal_lf2-08.png](../../assets/images/gal_lf2-08.png)
+![gal lf2-08](../../assets/images/gal_lf2-08.png)
 *Petrosian flux - total flux enclosed within 2 * r_P (recovers ~98% of light for exponential disk, ~80% for de Vaucouleurs).*
 
 ---
 
 ## 10. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_lf2-13.png](../../assets/images/gal_lf2-13.png)
+![gal lf2-13](../../assets/images/gal_lf2-13.png)
 
-![gal_lf2-14.png](../../assets/images/gal_lf2-14.png)
+![gal lf2-14](../../assets/images/gal_lf2-14.png)
 
-![gal_lf2-15.png](../../assets/images/gal_lf2-15.png)
+![gal lf2-15](../../assets/images/gal_lf2-15.png)
 
-![gal_lf2-16.png](../../assets/images/gal_lf2-16.png)
+![gal lf2-16](../../assets/images/gal_lf2-16.png)
 
-![gal_lf2-17.png](../../assets/images/gal_lf2-17.png)
+![gal lf2-17](../../assets/images/gal_lf2-17.png)
 
-![gal_lf2-18.png](../../assets/images/gal_lf2-18.png)
+![gal lf2-18](../../assets/images/gal_lf2-18.png)
+
+
 
 ## Linked References
 
@@ -234,4 +236,5 @@ When illustrating the Petrosian radius on the blackboard.
 - [[Schechter function in magnitudes]]
 - [[Sersic profile]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

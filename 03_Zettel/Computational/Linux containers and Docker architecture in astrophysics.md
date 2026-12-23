@@ -28,24 +28,28 @@ in high-performance computing (HPC) centers (e.g. CloudVeneto, CINECA), root-own
 
 ```bash
 # convert Docker image to Singularity SIF on HPC
-apptainer build daneel_env.sif docker://snupido/daneel:latest
+apptainer build daneel_env.sif docker://user/daneel:latest
 apptainer run --bind /scratch:/scratch daneel_env.sif python run_retrieval.py
 ```
 
 ## see also
 
-- Computational Astrophysics
-- 01 Linux Containers and Docker Architecture
+- [[Computational_Astrophysics_MOC]]
+- [[01_Linux_Containers_and_Docker_Architecture]]
 - [[Distributed version control DAG and GitLab workflows]]
 - [[Modular Python packaging and scientific software architecture]]
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
 
 
 
+## Vault Connections
+
+- **Prof source**: POD_CA25_Laboratory_Docker.pdf, slides 1 to 16
+
 ## Linked References
 
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
 - [[Distributed version control DAG and GitLab workflows]]
-- Computational Astrophysics
+- [[Computational_Astrophysics_MOC]]
 
 

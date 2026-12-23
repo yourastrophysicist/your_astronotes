@@ -4,17 +4,17 @@ title: "Linux for the astrophysicist"
 ---
 # Linux for the astrophysicist
 
-every astrophysics computing environment runs on Linux (or macOS, which is unix-like). production telescopes, supercomputer clusters, my laptop's terminal, same shell, same command set. fluency in bash is non-negotiable for research, and it underwrites Mapelli's chapter 1 of the course notes.
+every astrophysics computing environment runs on Linux (or macOS, which is unix-like). production telescopes, supercomputer clusters, my laptop's terminal — same shell, same command set. fluency in bash is non-negotiable for research, and it underwrites Mapelli's chapter 1 of the course notes.
 
 ## the shell is bash
 
-when I open a terminal, I am talking to a **shell** (almost always `bash` or `zsh`). it interprets my commands and runs programs. the shell is itself a programming language, but I almost never write big shell scripts. I write python that *calls* shell tools when needed.
+when I open a terminal, I am talking to a **shell** (almost always `bash` or `zsh`). it interprets my commands and runs programs. the shell is itself a programming language, but I almost never write big shell scripts — I write python that *calls* shell tools when needed.
 
 ## the file system
 
 unix is "everything is a file." a tree rooted at `/`:
 
-- `/home/sxafq/` (Linux) or `/Users/sxafq/` (macOS): my home directory, abbreviated `~`
+- `~/` (Linux) or `~/` (macOS): my home directory, abbreviated `~`
 - `/usr/local/`: programs I (or homebrew) installed
 - `/tmp/`: scratch space, wiped on reboot
 - `/dev/`: device files (the camera, the disk, `/dev/null`)
@@ -111,14 +111,6 @@ nohup python long_job.py &          # run in background, survives logout
 ## why this matters for the exam
 
 the exam happens at a real computer running Linux/macOS. when I write a python script, I am also operating in this environment: navigating to my work folder, running `python ex1.py`, viewing the plot, copying files to the upload location. fluency saves minutes that compound across four exercises.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Linux**. "Linux ( LIN-uuks) is a family of free and open-source software Unix-like operating systems based on the Linux kernel, which was first released on 17 September 1991 by Linus Torvalds." ([Wikipedia](https://en.wikipedia.org/wiki/Linux))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

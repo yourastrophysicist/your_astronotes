@@ -66,7 +66,7 @@ where the critical surface mass density depends on the cosmological angular diam
 $$\Sigma_{\rm crit} = \frac{c^2}{4\pi G} \frac{D_s}{D_l D_{ls}}$$
 The complex gravitational shear $\gamma(\mathbf{\theta}) = \gamma_1 + i \gamma_2$ is measured from the quadrupole shape distortions of thousands of faint background galaxies. Using the non-local Kaiser & Squires (1993) inversion
 $$\kappa(\mathbf{\theta}) = \frac{1}{\pi} \int \mathcal{D}^*(\mathbf{\theta} - \mathbf{\theta}') \gamma(\mathbf{\theta}') d^2\theta'$$
-where the convolution kernel is $\mathcal{D}(\mathbf{\theta}) = \frac{\theta_1^2 - \theta_2^2 + 2 i \theta_1 \theta_2}{ \mid \mathbf{\theta}\vert^4}$.
+where the convolution kernel is $\mathcal{D}(\mathbf{\theta}) = \frac{\theta_1^2 - \theta_2^2 + 2 i \theta_1 \theta_2}{\lvert\mathbf{\theta}\rvert^4}$.
 Strong gravitational lensing arcs observed with HST near the cluster core provide absolute calibration of $\Sigma(\mathbf{\theta})$ without mass-sheet degeneracy.
 
 ---
@@ -86,7 +86,7 @@ In any modified gravity theory where dark matter particles do not exist (includi
 $$\nabla \cdot \left[ \mu\left(\frac{|\nabla\Phi|}{a_0}\right) \nabla\Phi \right] = 4\pi G \rho_{\rm baryon}$$
 Because $\rho_{\rm baryon}$ is heavily dominated by the X-ray plasma ($85-90\%$), the center of the gravitational potential well $\Phi$ MUST coincide with the center of the X-ray gas distribution.
 
-![paper_clowe2006_fig1.png](../../assets/images/paper_clowe2006_fig1.png)
+![paper clowe2006 fig1](../../assets/images/paper_clowe2006_fig1.png)
 
 *The Bullet Cluster 1E 0657−558. Left, Magellan optical image; right, Chandra X-ray image of the hot gas. Green contours are the weak-lensing mass reconstruction: the mass peaks follow the galaxies, not the X-ray gas that holds most of the baryons, offset at 8σ. Clowe et al. (2006), Fig. 1, [arXiv:astro-ph/0608407](https://arxiv.org/abs/astro-ph/0608407).*
 
@@ -169,30 +169,21 @@ The same figure shows the merger geometry: the bullet subcluster moved through t
 
 ## 8. Course Slides and Figures
 
-![gal_dm-10.png](../../assets/images/gal_dm-10.png)
+![gal dm-10](../../assets/images/gal_dm-10.png)
 *Figure 1 - Composite image of 1E 0657-56 showing optical galaxies (HST), X-ray plasma (Chandra, pink), and gravitational lensing mass contours (blue) from Clowe et al. (2006).*
 
-![gal_dm-41.png](../../assets/images/gal_dm-41.png)
+![gal dm-41](../../assets/images/gal_dm-41.png)
 *Figure 2 - Chandra 500 ks exposure showing the bullet bow shock and temperature discontinuity.*
 
-![gal_dm-49.png](../../assets/images/gal_dm-49.png)
+![gal dm-49](../../assets/images/gal_dm-49.png)
 *Figure 3 - Comparison between modified gravity predictions and observed gravitational shear.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Bullet Cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bullet_cluster.jpg?width=600)
-*Lead figure of the Wikipedia article Bullet Cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bullet_cluster.jpg), User:Mac_Davis, Public domain, as used on the Wikipedia article [Bullet Cluster](https://en.wikipedia.org/wiki/Bullet_Cluster))
-
-- **Bullet Cluster**. "The Bullet Cluster (1E 0657-56) consists of two colliding clusters of galaxies. Strictly speaking, the name Bullet Cluster refers to the smaller subcluster, moving away from the larger one. It is at a comoving radial distance of 1.141 Gpc (3.72 billion light-years)." ([Wikipedia](https://en.wikipedia.org/wiki/Bullet_Cluster))
-- **Particle Dark Matter: Evidence, Candidates and Constraints**. "In this review article, we discuss the current status of particle dark matter, including experimental evidence and theoretical motivations. We discuss a wide array of candidates for particle dark matter, but focus on neutralinos in models of supersymmetry and Kaluza-Klein dark matter in models of universal extra dimensions." ([arXiv:hep-ph/0404175](https://arxiv.org/abs/hep-ph/0404175))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Coma cluster]]
 - [[Modified gravity alternatives]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

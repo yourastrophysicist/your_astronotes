@@ -11,7 +11,7 @@ what we *do* know:
 
 even though we cannot detect the CνB directly, neutrinos leave specific imprints on the CMB and on small-scale structure formation. these imprints constrain neutrino properties.
 
-![intro-29.png](../../assets/images/intro-29.png)
+![intro-29](../../assets/images/intro-29.png)
 
 ---
 
@@ -94,13 +94,7 @@ for the minimum mass from oscillations, $\sum m_\nu = 0.06$ eV, $\Omega_\nu = 0.
 - [[BBN_predictions]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Cosmic neutrino background**. "The cosmic neutrino background is a proposed background particle radiation composed of neutrinos. They are sometimes known as relic neutrinos or sometimes abbreviated CNB or CνB, where the symbol ν is the Greek letter nu, standard particle physics symbol for a neutrino." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_neutrino_background))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Conservation of entropy in a comoving volume]]
@@ -109,4 +103,5 @@ for the minimum mass from oscillations, $\sum m_\nu = 0.06$ eV, $\Omega_\nu = 0.
 - [[Decoupling]]
 - [[Hot vs cold dark matter]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

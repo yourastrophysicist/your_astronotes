@@ -43,7 +43,7 @@ each term has its own scaling, from $\rho_m \propto a^{-3}$, $\rho_\gamma \propt
 
 ## time evolution of the parameters
 
-![obscos_notes_s0_p022b.png](../../assets/images/obscos_notes_s0_p022b.png)
+![obscos notes s0 p022b](../../assets/images/obscos_notes_s0_p022b.png)
 *$\Omega_\Lambda(z)$, $\Omega_m(z)$ and $\Omega_r(z)$ as fractions of the critical density against $1+z$ for a flat universe, with $t_0$, recombination and equality marked; the sum stays 1 at all times (course notes, Section 0, p. 0.22).*
 
 the notes' point (p. 0.22): the sum "remains constant to unity in spite that all quantities vary with time. This is also required by the constancy of the $k$ parameter." if the universe is flat today, it was flat always, with $\Omega_{\rm tot}(t) = 1$ at every $t$. for a non-flat universe $\lvert\Omega_{\rm tot}(t) - 1\rvert$ grows with time in the matter and radiation eras (the flatness problem).
@@ -108,13 +108,7 @@ the CMB measures physical densities $\Omega h^2$ directly (Planck 2018): $\Omega
 - fixed $\rho_c$ in protons per m$^3$ ($11.2\,h^2$, not $5.1\,h^2$); flagged the notes' $\Omega_m(t) = \rho_m(t)/\rho_C(t_0)$ and their $\Omega_\gamma$ values; added time evolution figure, sources, oral questions; tension size corrected to about 8%.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Curvature-dynamics relation]]

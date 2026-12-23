@@ -4,7 +4,7 @@ title: "HR diagram"
 ---
 the **Hertzsprung-Russell (HR) diagram**, discovered independently by Ejnar Hertzsprung (1911) and Henry Norris Russell (1913), is the central organizing framework of stellar astrophysics. it plots the intrinsic luminosity of stars against their surface temperature.
 
-![stellar-08.png](../../assets/images/stellar-08.png)
+![stellar-08](../../assets/images/stellar-08.png)
 
 ---
 
@@ -14,7 +14,7 @@ an HR diagram can be presented in two equivalent representations:
 1. **theoretical plane**: Logarithm of Luminosity $\log(L/L_\odot)$ (or absolute bolometric magnitude $M_{\text{bol}}$) on the vertical axis versus Effective Temperature $T_{\text{eff}}$ on the horizontal axis. **convention**: temperature increases to the **left** (from $3000$ K on the right to $40,000$ K on the left).
 2. **observational plane (Color-Magnitude Diagram, CMD)**: Absolute magnitude $M_V$ (or apparent magnitude $V$ in a cluster) on the vertical axis versus Color Index (e.g. $B-V$ or $G_{BP} - G_{RP}$) on the horizontal axis. bluer (hotter) stars lie to the left, redder (cooler) stars to the right.
 
-![stellar-09.png](../../assets/images/stellar-09.png)
+![stellar-09](../../assets/images/stellar-09.png)
 
 ---
 
@@ -22,7 +22,7 @@ an HR diagram can be presented in two equivalent representations:
 
 stars do not populate the HR diagram randomly: over $99\%$ of stars fall into four distinct regions:
 
-![stellar-10.png](../../assets/images/stellar-10.png)
+![stellar-10](../../assets/images/stellar-10.png)
 
 1. **the Main Sequence (Sequenza Principale)**:
    - a continuous diagonal band running from the top-left (hot, luminous O/B stars) to the bottom-right (cool, faint M dwarfs).
@@ -41,7 +41,7 @@ stars do not populate the HR diagram randomly: over $99\%$ of stars fall into fo
    - hot surface but extremely faint, implying tiny Earth-sized radii ($R \sim 0.01 R_\odot$).
    - **physical state**: electron-degenerate compact stellar corpses with no ongoing nuclear fusion, cooling passively over cosmic time.
 
-![stellar-11.png](../../assets/images/stellar-11.png)
+![stellar-11](../../assets/images/stellar-11.png)
 
 ---
 
@@ -57,9 +57,9 @@ because the horizontal axis of the HR diagram runs backwards (temperature decrea
 - $R = 1 R_\odot$: cuts through the Sun on the main sequence.
 - $R = 0.01 R_\odot$: passes through the white dwarf sequence.
 
-![stellar-12.png](../../assets/images/stellar-12.png)
+![stellar-12](../../assets/images/stellar-12.png)
 
-![stellar-13.png](../../assets/images/stellar-13.png)
+![stellar-13](../../assets/images/stellar-13.png)
 
 ---
 
@@ -70,20 +70,20 @@ along the main sequence, stellar mass $M$ increases monotonically from bottom-ri
 - solar position: $M = 1.0 M_\odot$, $T_{\text{eff}} \approx 5800$ K, $L = 1 L_\odot$.
 - top-left: $M \sim 60-100 M_\odot$, $T_{\text{eff}} \sim 40,000-50,000$ K, $L \sim 10^6 L_\odot$.
 
-![stellar-14.png](../../assets/images/stellar-14.png)
+![stellar-14](../../assets/images/stellar-14.png)
 
 the duration of the main sequence phase is governed by nuclear fuel consumption:
 $$t_{\text{MS}} \approx 10^{10} \left(\frac{M}{M_\odot}\right) \left(\frac{L}{L_\odot}\right)^{-1} \approx 10^{10} \left(\frac{M}{M_\odot}\right)^{-2.5} \text{ yr}$$
 
-![stellar-15.png](../../assets/images/stellar-15.png)
+![stellar-15](../../assets/images/stellar-15.png)
 
-![stellar-16.png](../../assets/images/stellar-16.png)
+![stellar-16](../../assets/images/stellar-16.png)
 
-![stellar-17.png](../../assets/images/stellar-17.png)
+![stellar-17](../../assets/images/stellar-17.png)
 
-![stellar-18.png](../../assets/images/stellar-18.png)
+![stellar-18](../../assets/images/stellar-18.png)
 
-![stellar-19.png](../../assets/images/stellar-19.png)
+![stellar-19](../../assets/images/stellar-19.png)
 
 ---
 
@@ -113,65 +113,56 @@ the lines of constant radius come from $L = 4\pi R^2\sigma T^4$, so $R/R_\odot =
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-001.png](../../assets/images/obs_stars-001.png)
+![obs stars-001](../../assets/images/obs_stars-001.png)
 *Lecture 6: Stars and Stellar Populations.*
 
-![obs_stars-002.png](../../assets/images/obs_stars-002.png)
+![obs stars-002](../../assets/images/obs_stars-002.png)
 *Hertzsprung-Russell (HR) diagram: theoretical plane log L vs log T_eff.*
 
-![obs_stars-003.png](../../assets/images/obs_stars-003.png)
+![obs stars-003](../../assets/images/obs_stars-003.png)
 *Observational Color-Magnitude Diagram (CMD): absolute magnitude M_V vs color index B - V.*
 
-![obs_stars-004.png](../../assets/images/obs_stars-004.png)
+![obs stars-004](../../assets/images/obs_stars-004.png)
 *Lines of constant stellar radius: R proportional to L^(1/2) * T_eff^(-2).*
 
-![obs_stars-005.png](../../assets/images/obs_stars-005.png)
+![obs stars-005](../../assets/images/obs_stars-005.png)
 *Parallel diagonal lines of constant radius from 0.01 R_Sun to 1000 R_Sun.*
 
-![obs_stars-006.png](../../assets/images/obs_stars-006.png)
+![obs stars-006](../../assets/images/obs_stars-006.png)
 *Four principal stellar families: Main Sequence, Giants, Supergiants, White Dwarfs.*
 
-![obs_stars-007.png](../../assets/images/obs_stars-007.png)
+![obs stars-007](../../assets/images/obs_stars-007.png)
 *Main sequence contains ~90% of all observed stars.*
 
-![obs_stars-008.png](../../assets/images/obs_stars-008.png)
+![obs stars-008](../../assets/images/obs_stars-008.png)
 *Solar position on the HR diagram: G2V, T_eff = 5778 K, M_V = +4.83 mag.*
 
-![obs_stars-009.png](../../assets/images/obs_stars-009.png)
+![obs stars-009](../../assets/images/obs_stars-009.png)
 *Mass distribution along the main sequence: massive stars at upper left, low-mass at lower right.*
 
-![obs_stars-010.png](../../assets/images/obs_stars-010.png)
+![obs stars-010](../../assets/images/obs_stars-010.png)
 *Stellar surface gravity g = G M / R^2 and spectroscopic luminosity classes.*
 
-![obs_stars-011.png](../../assets/images/obs_stars-011.png)
+![obs stars-011](../../assets/images/obs_stars-011.png)
 *Hipparcos HR diagram of ~20,000 nearby stars: real-world observational scatter.*
 
-![obs_stars-012.png](../../assets/images/obs_stars-012.png)
+![obs stars-012](../../assets/images/obs_stars-012.png)
 *Gaia DR3 color-magnitude diagram of over 1 million stars.*
 
-![obs_stars-013.png](../../assets/images/obs_stars-013.png)
+![obs stars-013](../../assets/images/obs_stars-013.png)
 *White dwarf cooling sequence in the lower-left corner.*
 
-![obs_stars-014.png](../../assets/images/obs_stars-014.png)
+![obs stars-014](../../assets/images/obs_stars-014.png)
 *Red giant clump and horizontal branch in field star CMDs.*
 
-![obs_stars-015.png](../../assets/images/obs_stars-015.png)
+![obs stars-015](../../assets/images/obs_stars-015.png)
 *Asymptotic Giant Branch (AGB) and thermally pulsing stars.*
 
-![obs_stars-016.png](../../assets/images/obs_stars-016.png)
+![obs stars-016](../../assets/images/obs_stars-016.png)
 *Summary of HR diagram regions and evolutionary pathways.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Hertzsprung–Russell diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/HRDiagram.png?width=600)
-*Lead figure of the Wikipedia article Hertzsprung–Russell diagram* ([Commons file page](https://commons.wikimedia.org/wiki/File:HRDiagram.png), Richard Powell, CC BY-SA 2.5, as used on the Wikipedia article [Hertzsprung–Russell diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
-
-- **Hertzsprung–Russell diagram**. "A Hertzsprung–Russell diagram (abbreviated as H–R diagram, HR diagram or HRD) is a scatter plot of stars showing the relationship between the stars' absolute magnitudes or luminosities and their stellar classifications or effective temperatures. It is also sometimes called a color magnitude diagram." ([Wikipedia](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age dating from the WD luminosity function]]
@@ -207,4 +198,5 @@ the lines of constant radius come from $L = 4\pi R^2\sigma T^4$, so $R/R_\odot =
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Stellar_Astrophysics_MOC]]
+
 

@@ -20,7 +20,8 @@ with $\lvert \gamma_{12}\rvert \in [0, 1]$. this is the **complex degree of spat
 
 ## the link to visibility
 
-![Spatial_coherence.gif](../../assets/images/Spatial_coherence.gif)
+![Spatial coherence](../../assets/images/Spatial_coherence.gif)
+
 
 for an interferometer with two sub-apertures at $\mathbf r_1, \mathbf r_2$:
 

@@ -51,7 +51,7 @@ so high $\Gamma$ or low $n_e$ (high $U$) means more ionised; low $\Gamma$ or hig
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig7-02_the_j_function_data_have_been.png](../../assets/images/spec_notes_fig7-02_the_j_function_data_have_been.png)
+![spec notes fig7-02 the j function data have been](../../assets/images/spec_notes_fig7-02_the_j_function_data_have_been.png)
 *Figure 7.2 of Ciroi's notes: The $\varphi_j$ function. Data have been taken from Spitzer (2004, Table 5.2).* (notes p. 98)
 <!-- /spec-figures -->
 
@@ -66,18 +66,12 @@ so high $\Gamma$ or low $n_e$ (high $U$) means more ionised; low $\Gamma$ or hig
 - [[Case A vs Case B recombination]]
 - Strömgren sphere
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf, slides 20 to 37
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Carrier generation and recombination**. "In solid-state physics of semiconductors, carrier generation and carrier recombination are processes by which mobile charge carriers (electrons and electron holes) are created and eliminated. Carrier generation and recombination processes are fundamental to the operation of many optoelectronic semiconductor devices, such as photodiodes, light-emitting diodes and laser diodes." ([Wikipedia](https://en.wikipedia.org/wiki/Carrier_generation_and_recombination))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional ionisation rate]]
@@ -88,4 +82,5 @@ so high $\Gamma$ or low $n_e$ (high $U$) means more ionised; low $\Gamma$ or hig
 - [[Stromgren sphere derivation]]
 - [[Stromgren sphere]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

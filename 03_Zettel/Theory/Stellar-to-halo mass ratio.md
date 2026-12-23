@@ -36,7 +36,7 @@ at high mass:
 
 ## evolution with $z$
 
-very, the SHMR shape is *roughly constant* with redshift: the peak halo mass stays at $\sim 10^{12}\,M_\odot$ from $z = 0$ to $z \sim 4$, with the peak amplitude rising mildly. this is because the feedback physics is local to halos, not cosmic-time-dependent.
+remarkably, the SHMR shape is *roughly constant* with redshift: the peak halo mass stays at $\sim 10^{12}\,M_\odot$ from $z = 0$ to $z \sim 4$, with the peak amplitude rising mildly. this is because the feedback physics is local to halos, not cosmic-time-dependent.
 
 what *does* evolve: the halo mass function shifts to lower masses at high $z$ (fewer halos at $10^{14}$, more at $10^{10}$), so the *galaxy population* you observe at high $z$ is dominated by lower-mass halos.
 
@@ -52,10 +52,6 @@ modern variants relax these (HOD models, conditional luminosity functions, splas
 
 every galaxy formation model lives or dies on this plot. you have one curve, one peak, two falloffs, and two distinct feedback channels you have to invoke to explain it. it is the empirical proof that galaxies are *not* a passive product of gravity.
 
-## where it goes wrong
-
-- the ratio peaks near $M_h \approx 10^{12}\,M_\odot$ at a few percent. galaxy formation is inefficient everywhere.
-
 ## connections
 
 - function pair: [[Halo mass function vs galaxy mass function]]
@@ -70,15 +66,6 @@ every galaxy formation model lives or dies on this plot. you have one curve, one
 - Wechsler & Tinker 2018, ARAA 56, 435 (galaxy-halo connection review)
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Halo occupation distribution**. "The halo occupation distribution (HOD) is a parameter of the halo model of galaxy clustering. The halo model provides one view of the large scale structure of the universe as clumps of dark matter, while the HOD provides a view of how galactic matter is distributed within each of the dark matter clumps." ([Wikipedia](https://en.wikipedia.org/wiki/Halo_occupation_distribution))
-- **The Connection between Galaxies and their Dark Matter Halos**. "In our modern understanding of galaxy formation, every galaxy forms within a dark matter halo. The formation and growth of galaxies over time is connected to the growth of the halos in which they form." ([arXiv:1804.03097](https://arxiv.org/abs/1804.03097))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

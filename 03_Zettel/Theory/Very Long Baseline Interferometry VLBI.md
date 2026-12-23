@@ -110,7 +110,7 @@ extending baselines beyond Earth's diameter:
 
 ## scientific figure
 
-![eht_planet_scale_array_eso1907j.jpg](../../assets/images/eht_planet_scale_array_eso1907j.jpg)
+![eht planet scale array eso1907j](../../assets/images/eht_planet_scale_array_eso1907j.jpg)
 
 reading cue: VLBI is the extreme radio version of aperture synthesis: the baselines are continental or planetary, and timing is preserved by atomic clocks rather than by physical cables.
 
@@ -128,8 +128,9 @@ source: ESO image eso1907j, EHT planet-scale array illustration.
 
 ### Observational & Instrumental Diagnostics
 
-![AGN_and_supermassive_black_holes.jpg](../../assets/images/AGN_and_supermassive_black_holes.jpg)
+![AGN and supermassive black holes](../../assets/images/AGN_and_supermassive_black_holes.jpg)
 *VLBI microarcsecond imaging of AGN relativistic jets and supermassive black hole shadows using continental and global baselines.*
 
-![Keck_interferometer.jpg](../../assets/images/Keck_interferometer.jpg)
+
+![Keck interferometer](../../assets/images/Keck_interferometer.jpg)
 *The Keck Interferometer dual 10-meter telescope baseline configuration with underground delay line tunnels and nulling instrument.*

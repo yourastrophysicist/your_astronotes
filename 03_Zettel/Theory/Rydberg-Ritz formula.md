@@ -56,10 +56,10 @@ all states with the same $n$ are degenerate (Coulomb degeneracy, removed only by
 <!-- spec-figures -->
 ## Figures
 
-![wiki_Bohr_atom_model.png](../../assets/images/wiki_Bohr_atom_model.png)
+![wiki Bohr atom model](../../assets/images/wiki_Bohr_atom_model.png)
 *[Bohr atom model.svg](https://commons.wikimedia.org/wiki/File:Bohr_atom_model.svg), JabberWok at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons.*
 
-![wiki_Hydrogen_transitions.png](../../assets/images/wiki_Hydrogen_transitions.png)
+![wiki Hydrogen transitions](../../assets/images/wiki_Hydrogen_transitions.png)
 *[Hydrogen transitions.svg](https://commons.wikimedia.org/wiki/File:Hydrogen_transitions.svg), A_hidrogen_szinkepei.jpg: User:Szdori derivative work: OrangeDog (talk • contrib, CC BY 2.5, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -74,21 +74,16 @@ all states with the same $n$ are degenerate (Coulomb degeneracy, removed only by
 - [[Optically thin recombination lines]]
 - [[Photon decoupling and CMB]] — Lyman recombination at cosmological scale
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, p. 14
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Rydberg–Ritz combination principle**. "The Rydberg–Ritz combination principle is an empirical rule proposed by Walther Ritz in 1908 to describe the relationship of the spectral lines for all atoms, as a generalization of an earlier rule by Johannes Rydberg for the hydrogen atom and the alkali metals." ([Wikipedia](https://en.wikipedia.org/wiki/Rydberg%E2%80%93Ritz_combination_principle))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Energy level diagrams Grotrian]]
 - [[Hydrogen spectral series]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

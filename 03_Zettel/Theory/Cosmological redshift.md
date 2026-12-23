@@ -36,7 +36,7 @@ $$\boxed{(1+z) = a(t_e)^{-1} = \nu_e/\nu_0}$$
 
 **checks.** at low $z$ it gives back $v \simeq cz$ (p. 0.10). $k$ dropped out: the redshift depends only on the ratio of scale factors, not on the geometry or the path.
 
-![obscos_deck_ch0_s12.png](../../assets/images/obscos_deck_ch0_s12.png)
+![obscos deck ch0 s12](../../assets/images/obscos_deck_ch0_s12.png)
 *Set-up of the derivation: photons sent from source Q at comoving coordinate $r_e$ and time $t_e$ to a fundamental observer at $r = 0$, with the null-geodesic integral (Rodighiero slides, Chapter 0, slide 12; notes p. 0.9).*
 
 ## Doppler or not?
@@ -104,16 +104,7 @@ once $z$ is measured from line shifts:
 - derivation rewritten in the notes' form (keeping $k$, two wave crests, eq. 0.01); "not a Doppler effect" softened per Bunn and Hogg 2009; figure and sources added.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Redshift|500](https://commons.wikimedia.org/wiki/Special:FilePath/Redshift.svg?width=600)
-*Absorption lines in the optical spectrum of a supercluster of distant galaxies (BAS11) (right), as compared to those in the optical spectrum of the Sun (left). Arrows indicating Redshift* ([Commons file page](https://commons.wikimedia.org/wiki/File:Redshift.svg), Georg Wiora (Dr. Schorsch) created this image from the original JPG. Derivative work:Kes47 (talk), CC BY-SA 3.0, as used on the Wikipedia article [Redshift](https://en.wikipedia.org/wiki/Redshift))
-
-- **Redshift**. "In physics, a redshift is an increase in the wavelength, or equivalently, a decrease in the frequency, of electromagnetic radiation (such as light). The opposite change, a decrease in wavelength and increase in frequency and energy, is known as a blueshift." ([Wikipedia](https://en.wikipedia.org/wiki/Redshift))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Comoving vs proper coordinates]]

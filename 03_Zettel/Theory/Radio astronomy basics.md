@@ -147,7 +147,7 @@ for the detailed pieces, see [[Specific intensity and flux density]], [[Antenna 
 
 ## scientific figure
 
-![specific_intensity_flux_beam.svg](../../assets/images/specific_intensity_flux_beam.svg)
+![specific intensity flux beam](../../assets/images/specific_intensity_flux_beam.svg)
 
 reading cue: radio astronomy begins with brightness and flux density, but the instrument always sees a beam-weighted sky. this figure is the mental bridge between $I_\nu$, Jy, antenna temperature, and interferometric imaging.
 

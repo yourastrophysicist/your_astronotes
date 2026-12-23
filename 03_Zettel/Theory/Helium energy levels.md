@@ -54,7 +54,7 @@ so the He I / He II ratio is a temperature thermometer for early-type stars. plu
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-The first excited level above the ground is $2\,^3S_1$ at 19.82 eV, the second $2\,^1S_0$ at 20.62 eV (Ciroi's notes, p. 15). Ciroi's table of He I lines in the visible and near IR (Ciroi's notes, p. 16):
+The first excited level above the ground is $2\,^3S_1$ at 19.82 eV, the second $2\,^1S_0$ at 20.62 eV (notes p. 15). Ciroi's table of He I lines in the visible and near IR (notes p. 16):
 
 | Lower | Upper | $E_n$ (eV) | $E_m$ (eV) | $\lambda$ (Å) | Line |
 |---|---|---|---|---|---|
@@ -77,20 +77,9 @@ He II λ4686 is the Pa$\alpha$-like $4 \to 3$ transition of hydrogenic He$^+$.
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-07_helium_lines_in_different_spectral_types.png](../../assets/images/spec_notes_fig2-07_helium_lines_in_different_spectral_types.png)
-*Figure 2.7 of Ciroi's notes: Helium lines in different spectral types. The dashed vertical lines indicate the positions of He I λ4471, He II λ4686, and He I λ4713. The Y axis is in arbitrary units to make the comparison easier.* (Ciroi's notes, p. 27)
+![spec notes fig2-07 helium lines in different spectral types](../../assets/images/spec_notes_fig2-07_helium_lines_in_different_spectral_types.png)
+*Figure 2.7 of Ciroi's notes: Helium lines in different spectral types. The dashed vertical lines indicate the positions of He I λ4471, He II λ4686, and He I λ4713. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 27)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Helium atom|500](https://commons.wikimedia.org/wiki/Special:FilePath/Helium_atom_%28not_to_scale%29.svg?width=600)
-*Helium atom (not to scale)* ([Commons file page](https://commons.wikimedia.org/wiki/File:Helium_atom_%28not_to_scale%29.svg), Original: Svdmolen and Jeanot Vector: King of Hearts, CC BY-SA 3.0, as used on the Wikipedia article [Helium atom](https://en.wikipedia.org/wiki/Helium_atom))
-
-- **Helium atom**. "A helium atom is an atom of the chemical element helium. Helium is composed of two electrons bound by the electromagnetic force to a nucleus containing two protons along with two neutrons, depending on the isotope, held together by the strong force. Unlike for the hydrogen atom, a closed-form solution to the Schrödinger equation for the helium atom has not been found." ([Wikipedia](https://en.wikipedia.org/wiki/Helium_atom))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -103,6 +92,13 @@ He II λ4686 is the Pa$\alpha$-like $4 \to 3$ transition of hydrogenic He$^+$.
 - [[Helium population vs T]]
 - [[Why the Sequence OBAFGKM]]
 - [[Stellar spectra and spectral classification]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 15, 16, 27
+
 ## Linked References
 
 - [[AGN spectroscopy]]

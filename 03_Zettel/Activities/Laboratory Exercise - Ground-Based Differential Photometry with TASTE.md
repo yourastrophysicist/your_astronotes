@@ -53,13 +53,17 @@ print(f"Out-of-transit RMS: {rms * 1e3:.2f} ppt, MAD: {mad * 1e3:.2f} ppt")
 ## Related Notes
 - [[Differential Photometry and Comparison Star Selection]]
 - [[Airmass and Atmospheric Extinction Correction]]
-- Malavolta 07 - Differential Photometry and Atmospheric Detrending
+- [[Malavolta 07 - Differential Photometry and Atmospheric Detrending]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture07_differential_photometry.pdf (pp. 1 to 26)
 
 ## Linked References
 
 - [[Differential Photometry and Comparison Star Selection]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

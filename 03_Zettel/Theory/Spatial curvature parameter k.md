@@ -6,21 +6,21 @@ the **spatial curvature parameter** $k$ in the FLRW metric specifies the curvatu
 
 ## the three options
 
-### $k = 0$ - flat
-spatial slices are **3-Euclidean** ($\mathbb{R}^3$). infinite extent, zero curvature. parallel lines stay parallel. angles in triangles sum to $180°$.
+### $k = 0$: flat
+spatial slices are **3-Euclidean** ($\mathbb{R}^3$). infinite extent, zero curvature. parallel lines stay parallel; angles in triangles sum to $180°$.
 
 spatial metric: $\gamma_{ij}\,dx^i\,dx^j = dr^2 + r^2 d\Omega^2$.
 
 current universe: observed to be flat to $\Omega_k < 0.005$ (Planck CMB). within errors, flat is consistent.
 
-### $k = +1$ - closed
+### $k = +1$: closed
 spatial slices are a **3-sphere $S^3$**. finite volume, positive curvature. parallel lines converge, like geodesics on a 2-sphere meeting at the poles. triangle angles sum to $> 180°$.
 
 spatial metric: $\gamma_{ij}\,dx^i\,dx^j = (dr^2 + \sin^2 r \,d\Omega^2)$ in a "polar" parametrisation.
 
 closed universes can re-collapse if $\Omega_{\rm tot} > 1$. our universe is **not** closed within observational error.
 
-### $k = -1$ - open
+### $k = -1$: open
 spatial slices are **3-hyperbolic**. infinite extent, negative curvature. parallel lines diverge. triangle angles sum to $< 180°$.
 
 spatial metric: $\gamma_{ij}\,dx^i\,dx^j = dr^2 + \sinh^2 r\,d\Omega^2$.
@@ -69,14 +69,6 @@ this is consistent with **inflation**: inflation drives $\Omega_k \to 0$ exponen
 ## physical scales
 
 even at $\lvert \Omega_k\rvert < 0.005$, the curvature radius $R \gtrsim 14$ Gpc. so the universe is curved on scales larger than the Hubble radius. within the observable universe, curvature is negligible.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Shape of the universe**. "In physical cosmology, the shape of the universe refers to both its local geometry and cosmic topology. Local geometry is defined primarily by its curvature, general relativity explains how spatial curvature (local geometry) is constrained by gravity." ([Wikipedia](https://en.wikipedia.org/wiki/Shape_of_the_universe))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

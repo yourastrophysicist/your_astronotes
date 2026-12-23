@@ -35,7 +35,7 @@ $$t_{\rm eq} \approx 50\,000\,\text{years}$$
 
 very early in cosmic history.
 
-## why it matters - structure formation
+## why it matters: structure formation
 
 before equality (radiation era):
 - linear matter perturbations $\delta_m$ are **driven** by the photon-baryon fluid's pressure. matter perturbations grow only logarithmically.
@@ -45,7 +45,7 @@ after equality (matter era):
 - matter perturbations grow as $\delta_m \propto a$.
 - this is the regime in which all structures (galaxies, clusters) form.
 
-so $a_{\rm eq}$ sets the **transfer function** for cosmological perturbations: scales that entered the horizon during radiation domination are suppressed. scales that entered during matter domination grow normally. the transition gives the **break in the matter power spectrum** at the equality scale.
+so $a_{\rm eq}$ sets the **transfer function** for cosmological perturbations: scales that entered the horizon during radiation domination are suppressed; scales that entered during matter domination grow normally. the transition gives the **break in the matter power spectrum** at the equality scale.
 
 equality scale (comoving):
 $$k_{\rm eq} = a_{\rm eq} H_{\rm eq}/c \approx 0.01\,h\,\text{Mpc}^{-1}$$
@@ -58,14 +58,6 @@ a key fact: matter dominated **before** recombination ($z_{\rm eq} \approx 3400 
 - at recombination, matter dominates the cosmic energy budget.
 - the gravitational potential at recombination is set by matter, not radiation.
 - this matters for the **CMB acoustic peaks**: the locations of peaks reflect the matter-dominated background.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Scale factor (cosmology)**. "The expansion of the universe is parametrized by a dimensionless scale factor a $a$ . Also known as the cosmic scale factor or sometimes the Robertson–Walker scale factor, this is a key parameter of the Friedmann equations. In the early stages of the Big Bang, most of the energy was in the form of radiation, and that radiation was the dominant influence on the expansion of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Scale_factor_%28cosmology%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

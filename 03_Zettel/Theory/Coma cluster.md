@@ -141,7 +141,7 @@ Because galaxy clusters are the largest gravitationally collapsed structures in 
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-![coma_mass_profiles_beta_model.png](../../assets/images/coma_mass_profiles_beta_model.png)
+![coma mass profiles beta model](../../assets/images/coma_mass_profiles_beta_model.png)
 
 *Coma model computed with the numbers in this note. Left, cumulative mass: NFW total (M₂₀₀ = 1.6×10¹⁵ M☉, c = 4, giving R₂₀₀ = 2.4 Mpc for H₀ = 70), β-model gas normalised to 2×10¹⁴ M☉ within R₂₀₀, and stars at 2%. Right, the isothermal β-model with r_c = 250 kpc and β = 0.75: gas density slope −3β = −2.25 and X-ray brightness slope −6β + 1 at large radius.*
 
@@ -192,30 +192,22 @@ Because galaxy clusters are the largest gravitationally collapsed structures in 
 
 ## 8. Course Slides and Figures
 
-![gal_lg-27.png](../../assets/images/gal_lg-27.png)
+![gal lg-27](../../assets/images/gal_lg-27.png)
 *Figure 1 - Optical photograph of the Coma Cluster core dominated by giant cD galaxies NGC 4874 and NGC 4889.*
 
-![gal_lg-31.png](../../assets/images/gal_lg-31.png)
+![gal lg-31](../../assets/images/gal_lg-31.png)
 *Figure 2 - ROSAT and XMM-Newton X-ray contours overlaid on the optical galaxy distribution.*
 
-![gal_lg-35.png](../../assets/images/gal_lg-35.png)
+![gal lg-35](../../assets/images/gal_lg-35.png)
 *Figure 3 - Velocity distribution of Coma galaxies and Zwicky's 1933 virial theorem mass evaluation.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Coma Cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/Coma_cluster_from_Estonia.jpg?width=600)
-*Lead figure of the Wikipedia article Coma Cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:Coma_cluster_from_Estonia.jpg), Taavi Niittee/Tõrva Astronoomiaklubi/Tõrva Astronomy Club, CC BY 4.0, as used on the Wikipedia article [Coma Cluster](https://en.wikipedia.org/wiki/Coma_Cluster))
-
-- **Coma Cluster**. "The Coma Cluster (Abell 1656) is a large cluster of galaxies that contains over 1,000 identified galaxies. Along with the Leo Cluster (Abell 1367), it is one of the two major clusters comprising the Coma Supercluster. It is located in and takes its name from the constellation Coma Berenices." ([Wikipedia](https://en.wikipedia.org/wiki/Coma_Cluster))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
 - [[Local Group galaxies]]
 - [[Virgo cluster]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

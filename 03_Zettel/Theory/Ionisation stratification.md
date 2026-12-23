@@ -63,29 +63,21 @@ matter-bounded vs ionisation-bounded affects the integrated line ratios. matter-
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig8-03_this_plot_taken_from_osterbrock_ferland.png](../../assets/images/spec_notes_fig8-03_this_plot_taken_from_osterbrock_ferland.png)
-*Figure 8.3 of Ciroi's notes: This plot, taken from Osterbrock & Ferland (2006, Fig. 2.2), shows the photoionization cross-sections of H$^0$, He$^0$ and He$^+$.* (Ciroi's notes, p. 106)
+![spec notes fig8-03 this plot taken from osterbrock ferland](../../assets/images/spec_notes_fig8-03_this_plot_taken_from_osterbrock_ferland.png)
+*Figure 8.3 of Ciroi's notes: This plot, taken from Osterbrock & Ferland (2006, Fig. 2.2), shows the photoionization cross-sections of H$^0$, He$^0$ and He$^+$.* (notes p. 106)
 
-![spec_notes_fig8-04_the_ionization_degree_as_a_function.png](../../assets/images/spec_notes_fig8-04_the_ionization_degree_as_a_function.png)
-*Figure 8.4 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 30000 K and a radius of 7 $R_\odot$ (B0 V type star). The red solid line corresponds to H II, while the blue dashed line corresponds He II. A hydrogen density $N_H = 10^3$ cm$^{-3}$ has been used. These models have been calculated with CLOUDY (version C17.01).* (Ciroi's notes, p. 106)
+![spec notes fig8-04 the ionization degree as a function](../../assets/images/spec_notes_fig8-04_the_ionization_degree_as_a_function.png)
+*Figure 8.4 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 30000 K and a radius of 7 $R_\odot$ (B0 V type star). The red solid line corresponds to H II, while the blue dashed line corresponds He II. A hydrogen density $N_H = 10^3$ cm$^{-3}$ has been used. These models have been calculated with CLOUDY (version C17.01).* (notes p. 106)
 
-![spec_notes_fig8-05_the_ionization_degree_as_a_function.png](../../assets/images/spec_notes_fig8-05_the_ionization_degree_as_a_function.png)
-*Figure 8.5 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 47000 K and a radius of 15 $R_\odot$ (O3 V type star). The red solid line corresponds to H II, the blue dashed line corresponds He II, and the green dot-dashed line corresponds to He III. A hydrogen density $N_H = 10^3$ cm$^{-3}$ has been used. These models have been calculated with CLOUDY (version C17.01).* (Ciroi's notes, p. 107)
+![spec notes fig8-05 the ionization degree as a function](../../assets/images/spec_notes_fig8-05_the_ionization_degree_as_a_function.png)
+*Figure 8.5 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 47000 K and a radius of 15 $R_\odot$ (O3 V type star). The red solid line corresponds to H II, the blue dashed line corresponds He II, and the green dot-dashed line corresponds to He III. A hydrogen density $N_H = 10^3$ cm$^{-3}$ has been used. These models have been calculated with CLOUDY (version C17.01).* (notes p. 107)
 
-![spec_notes_fig8-06_the_ionization_degree_as_a_function.png](../../assets/images/spec_notes_fig8-06_the_ionization_degree_as_a_function.png)
-*Figure 8.6 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 120000 K and a radius of 0.1 $R_\odot$ (WD star). The red solid line corresponds to H II, the blue dashed line corresponds He II, and the green dot-dashed line corresponds to He III. A hydrogen density $N_H = 10^3$ cm$^{-3}$ has been used. These models have been calculated with CLOUDY (version C17.01).* (Ciroi's notes, p. 108)
+![spec notes fig8-06 the ionization degree as a function](../../assets/images/spec_notes_fig8-06_the_ionization_degree_as_a_function.png)
+*Figure 8.6 of Ciroi's notes: The ionization degree as a function of the distance in pc units. The ionizing source is a black-body of 120000 K and a radius of 0.1 $R_\odot$ (WD star). The red solid line corresponds to H II, the blue dashed line corresponds He II, and the green dot-dashed line corresponds to He III. A hydrogen density $N_H = 10^3$ cm$^{-3}$ has been used. These models have been calculated with CLOUDY (version C17.01).* (notes p. 108)
+
+![wiki Rosette nebula Lanoue](../../assets/images/wiki_Rosette_nebula_Lanoue.png)
+*lead figure of the Wikipedia article [Strömgren sphere](https://en.wikipedia.org/wiki/Str%C3%B6mgren_sphere). [Rosette nebula Lanoue.png](https://commons.wikimedia.org/wiki/File:Rosette_nebula_Lanoue.png), John Lanoue, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Strömgren sphere|500](https://commons.wikimedia.org/wiki/Special:FilePath/Rosette_nebula_Lanoue.png?width=600)
-*Lead figure of the Wikipedia article Strömgren sphere* ([Commons file page](https://commons.wikimedia.org/wiki/File:Rosette_nebula_Lanoue.png), John Lanoue, Public domain, as used on the Wikipedia article [Strömgren sphere](https://en.wikipedia.org/wiki/Str%C3%B6mgren_sphere))
-
-- **Strömgren sphere**. "The Strömgren sphere is an idealized model of ionized hydrogen shells around young OB stars or quasars. Though ideally symmetrical, common examples demonstrate asymmetry as a result of environmental factors like gas inhomogeneity, bow shocks, anisotropic stellar emission, or relativistic effects. The Strömgren sphere is named after Bengt Strömgren, who first described it in 1937." ([Wikipedia](https://en.wikipedia.org/wiki/Str%C3%B6mgren_sphere))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -99,6 +91,10 @@ matter-bounded vs ionisation-bounded affects the integrated line ratios. matter-
 - [[Planetary nebula spectroscopy]]
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 106, 107, 108
 
 ## Linked References
 

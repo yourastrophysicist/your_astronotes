@@ -42,16 +42,20 @@ $$d_i \equiv \frac{\sigma_{\rm marginalized}(\theta_i)}{\sigma_{\rm conditional}
 In cosmological models, severe geometric degeneracies (such as between dark energy equation of state $w_0, w_a$ and matter density $\Omega_m$) can cause $d_i \sim 10 - 100$, demonstrating why multi-probe combinations (e.g. CMB + BAO + SNIa) are required to break Fisher degeneracy axes.
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 06 Fisher Information Matrix Cramer Rao Bound and Survey Forecasting
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[06_Fisher_Information_Matrix_Cramer_Rao_Bound_and_Survey_Forecasting]]
 - [[Fisher information matrix and Cramer-Rao bound]]
 - [[Multivariate Gaussian conditioning and marginalization]]
 
 
 
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 194 to 197 and notes_liguori_astrostatistics.pdf, Chapter 6 (pp. 100 to 106)
+
 ## Linked References
 
 - [[Fisher information matrix and Cramer-Rao bound]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

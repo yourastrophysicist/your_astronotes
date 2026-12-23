@@ -65,7 +65,7 @@ caveat: must subtract macro/microturbulence and rotational broadening first.
 <!-- spec-figures -->
 ## Figures
 
-![wiki_Doppler_Broadening_Example.png](../../assets/images/wiki_Doppler_Broadening_Example.png)
+![wiki Doppler Broadening Example](../../assets/images/wiki_Doppler_Broadening_Example.png)
 *lead figure of the Wikipedia article [Doppler broadening](https://en.wikipedia.org/wiki/Doppler_broadening). [Doppler Broadening Example.png](https://commons.wikimedia.org/wiki/File:Doppler_Broadening_Example.png), Planetphysicsguy, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -80,21 +80,12 @@ caveat: must subtract macro/microturbulence and rotational broadening first.
 - [[Equivalent width]]
 - [[Stellar v sin i from line shape]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 46, 47, 48, 51
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Doppler broadening|500](https://commons.wikimedia.org/wiki/Special:FilePath/Doppler_Broadening_Example.png?width=600)
-*An example of doppler broadening. The solid line represents an unbroadened emission profile, and the dashed line represents a broadened emission profile* ([Commons file page](https://commons.wikimedia.org/wiki/File:Doppler_Broadening_Example.png), Planetphysicsguy, CC BY-SA 4.0, as used on the Wikipedia article [Doppler broadening](https://en.wikipedia.org/wiki/Doppler_broadening))
-
-- **Doppler broadening**. "In atomic physics, Doppler broadening is broadening of spectral lines due to the Doppler effect caused by a distribution of velocities of atoms or molecules. Different velocities of the emitting (or absorbing) particles result in different Doppler shifts, the cumulative effect of which is the emission (absorption) line broadening. This resulting line profile is known as a Doppler profile." ([Wikipedia](https://en.wikipedia.org/wiki/Doppler_broadening))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional pressure broadening]]
@@ -105,4 +96,5 @@ caveat: must subtract macro/microturbulence and rotational broadening first.
 - [[Natural broadening Lorentzian]]
 - [[Voigt profile]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

@@ -80,7 +80,7 @@ so AGN are not just targets but **probes** of cosmology.
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide37_examples_of_agn.png](../../assets/images/spec_slide37_examples_of_agn.png)
+![spec slide37 examples of agn](../../assets/images/spec_slide37_examples_of_agn.png)
 *AGN spectra, Ciroi's slides* (slide 37)
 <!-- /spec-figures -->
 
@@ -101,29 +101,22 @@ so AGN are not just targets but **probes** of cosmology.
 
 ## lecture slides and reference figures (Prof. Alessandro Pizzella)
 
-![gal_bh-41.png](../../assets/images/gal_bh-41.png)
+![gal bh-41](../../assets/images/gal_bh-41.png)
 
-![gal_bh-42.png](../../assets/images/gal_bh-42.png)
+![gal bh-42](../../assets/images/gal_bh-42.png)
 
-![gal_bh-43.png](../../assets/images/gal_bh-43.png)
+![gal bh-43](../../assets/images/gal_bh-43.png)
 
-![gal_bh-44.png](../../assets/images/gal_bh-44.png)
+![gal bh-44](../../assets/images/gal_bh-44.png)
 
-![gal_bh-45.png](../../assets/images/gal_bh-45.png)
+![gal bh-45](../../assets/images/gal_bh-45.png)
+
+
 
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf, slide 37
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Active galactic nucleus**. "An active galactic nucleus (AGN) is a compact region at the center of a galaxy that emits a significant amount of energy across the electromagnetic spectrum, with characteristics indicating that this luminosity is not produced by the stars. Such excess, non-stellar emissions have been observed in the radio, microwave, infrared, optical, ultra-violet, X-ray, and gamma ray wavebands." ([Wikipedia](https://en.wikipedia.org/wiki/Active_galactic_nucleus))
-- **Revisiting the Unified Model of Active Galactic Nuclei**. "This review describes recent developments related to the unified model of active galactic nuclei (AGN). It focuses on new ideas about the origin and properties of the central obscurer (torus), and the connection with its surrounding. The review does not address radio unification. AGN tori must be clumpy but the uncertainties about their properties are still large." ([arXiv:1505.00811](https://arxiv.org/abs/1505.00811))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BPT diagram]]
@@ -136,4 +129,5 @@ so AGN are not just targets but **probes** of cosmology.
 - [[Synchrotron continuum]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

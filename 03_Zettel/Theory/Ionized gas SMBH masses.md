@@ -114,7 +114,7 @@ This definitive measurement confirmed the stellar dynamical mass and proved that
 
 ### Graph 1. The S-Shaped Keplerian Rotation Curve Along the Slit
 
-![gas_disk_smbh_rotation_and_dispersion.png](../../assets/images/gas_disk_smbh_rotation_and_dispersion.png)
+![gas disk smbh rotation and dispersion](../../assets/images/gas_disk_smbh_rotation_and_dispersion.png)
 
 *Gas-disk model of M87 computed here (M• = 6.5×10⁹ M☉, D = 16.8 Mpc, i = 42°, inner edge at 3 pc, 0.1″ FWHM PSF along the slit). Left, the S-shaped Keplerian curve, whose peak is lowered and moved outward by the PSF. Right, the observed dispersion: the PSF blends both sides of the disk at the centre into a peak far above the intrinsic 40 km/s.*
 
@@ -160,77 +160,68 @@ Key quantitative points for the blackboard
 
 ## Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![eht2019_M87_image_1.png](../../assets/images/eht2019_M87_image_1.png)
+![eht2019 M87 image 1](../../assets/images/eht2019_M87_image_1.png)
 *First direct image of a black hole shadow - M87* from the Event Horizon Telescope (EHT 2019).*
 
-![gal_bh-14.png](../../assets/images/gal_bh-14.png)
+![gal bh-14](../../assets/images/gal_bh-14.png)
 *Gas dynamical modeling of nuclear Keplerian disks (HST STIS spectroscopy).*
 
-![gal_bh-15.png](../../assets/images/gal_bh-15.png)
+![gal bh-15](../../assets/images/gal_bh-15.png)
 *Sphere of influence of the black hole - r_infl = G * M_BH / sigma^2.*
 
 ---
 
 ## Additional Lecture Slides (Prof. Alessandro Pizzella)
 
-![gal_bh-54.png](../../assets/images/gal_bh-54.png)
+![gal bh-54](../../assets/images/gal_bh-54.png)
 
-![gal_bh-55.png](../../assets/images/gal_bh-55.png)
+![gal bh-55](../../assets/images/gal_bh-55.png)
 
-![gal_bh-56.png](../../assets/images/gal_bh-56.png)
+![gal bh-56](../../assets/images/gal_bh-56.png)
 
-![gal_bh-57.png](../../assets/images/gal_bh-57.png)
+![gal bh-57](../../assets/images/gal_bh-57.png)
 
-![gal_bh-58.png](../../assets/images/gal_bh-58.png)
+![gal bh-58](../../assets/images/gal_bh-58.png)
 
-![eht2019_M87_image_2.png](../../assets/images/eht2019_M87_image_2.png)
+![eht2019 M87 image 2](../../assets/images/eht2019_M87_image_2.png)
 
-![eht2019_M87_image_3.png](../../assets/images/eht2019_M87_image_3.png)
+![eht2019 M87 image 3](../../assets/images/eht2019_M87_image_3.png)
 
-![eht2019_M87_image_4.png](../../assets/images/eht2019_M87_image_4.png)
+![eht2019 M87 image 4](../../assets/images/eht2019_M87_image_4.png)
 
-![eht2019_M87_image_5.png](../../assets/images/eht2019_M87_image_5.png)
+![eht2019 M87 image 5](../../assets/images/eht2019_M87_image_5.png)
 
-![eht2019_M87_image_6.png](../../assets/images/eht2019_M87_image_6.png)
+![eht2019 M87 image 6](../../assets/images/eht2019_M87_image_6.png)
 
-![eht2019_M87_image_7.png](../../assets/images/eht2019_M87_image_7.png)
+![eht2019 M87 image 7](../../assets/images/eht2019_M87_image_7.png)
 
-![eht2019_M87_image_8.png](../../assets/images/eht2019_M87_image_8.png)
+![eht2019 M87 image 8](../../assets/images/eht2019_M87_image_8.png)
 
-![eht2019_M87_image_9.png](../../assets/images/eht2019_M87_image_9.png)
+![eht2019 M87 image 9](../../assets/images/eht2019_M87_image_9.png)
 
-![eht2019_M87_image_10.png](../../assets/images/eht2019_M87_image_10.png)
+![eht2019 M87 image 10](../../assets/images/eht2019_M87_image_10.png)
 
-![eht2019_M87_image_11.png](../../assets/images/eht2019_M87_image_11.png)
+![eht2019 M87 image 11](../../assets/images/eht2019_M87_image_11.png)
 
-![eht2019_M87_image_12.png](../../assets/images/eht2019_M87_image_12.png)
+![eht2019 M87 image 12](../../assets/images/eht2019_M87_image_12.png)
 
-![eht2019_M87_image_13.png](../../assets/images/eht2019_M87_image_13.png)
+![eht2019 M87 image 13](../../assets/images/eht2019_M87_image_13.png)
 
-![eht2019_M87_image_14.png](../../assets/images/eht2019_M87_image_14.png)
+![eht2019 M87 image 14](../../assets/images/eht2019_M87_image_14.png)
 
-![eht2019_M87_image_15.png](../../assets/images/eht2019_M87_image_15.png)
+![eht2019 M87 image 15](../../assets/images/eht2019_M87_image_15.png)
 
-![eht2019_M87_image_16.png](../../assets/images/eht2019_M87_image_16.png)
+![eht2019 M87 image 16](../../assets/images/eht2019_M87_image_16.png)
 
-![eht2019_M87_image_17.png](../../assets/images/eht2019_M87_image_17.png)
+![eht2019 M87 image 17](../../assets/images/eht2019_M87_image_17.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Supermassive black hole|500](https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87.jpg?width=600)
-*Lead figure of the Wikipedia article Supermassive black hole* ([Commons file page](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg), Event Horizon Telescope, CC BY 4.0, as used on the Wikipedia article [Supermassive black hole](https://en.wikipedia.org/wiki/Supermassive_black_hole))
-
-- **Supermassive black hole**. "A supermassive black hole (SMBH or sometimes SBH) is the largest type of black hole, with its mass being on the order of hundreds of thousands, or millions to billions, of times the mass of the Sun (M☉). Black holes are a class of astronomical objects that have undergone gravitational collapse, leaving behind spheroidal regions of space that nothing, not even light, can escape." ([Wikipedia](https://en.wikipedia.org/wiki/Supermassive_black_hole))
-- **Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies**. "We review the observed demographics and inferred evolution of supermassive black holes (BHs) found by dynamical modeling of spatially resolved kinematics. Most influential was the discovery of a tight correlation between BH mass and the velocity dispersion of the host-galaxy bulge." ([arXiv:1304.7762](https://arxiv.org/abs/1304.7762))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Galactic Center Sgr A and S-stars]]
 - [[Ionized gas kinematics]]
 - [[Stellar dynamics SMBH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

@@ -4,7 +4,7 @@ title: "The Galactic Bulge"
 ---
 the **Galactic bulge** is the central stellar component of the Milky Way, located within the inner few kiloparsecs around the Galactic centre. it is a dense, gravitationally bound stellar system dominated by old stars. the bulge is one of the three main baryonic components of the Galaxy together with the disk and the halo, and its age + metallicity tell us about the **inner Galactic formation history**.
 
-![L19_p02_bulge_mass-02.png](../../assets/images/L19_p02_bulge_mass-02.png)
+![L19 p02 bulge mass-02](../../assets/images/L19_p02_bulge_mass-02.png)
 
 ## mass budget of the Milky Way
 
@@ -36,7 +36,7 @@ reading the CMD of the bulge is hard. two challenges dominate:
 
 the bulge sits behind the Galactic disk along our line of sight. the bulge CMD is significantly contaminated by foreground disk stars, contaminating the bulge MS turn-off region. critically, this affects accurate age estimates of the bulge population (Zoccali, with bulge-TO + disk-MS + disk-RC + bulge-RC + RGB all visible).
 
-![L19_p06_bulge_CMD_disk_contam-06.png](../../assets/images/L19_p06_bulge_CMD_disk_contam-06.png)
+![L19 p06 bulge CMD disk contam-06](../../assets/images/L19_p06_bulge_CMD_disk_contam-06.png)
 
 ### 2. differential reddening
 
@@ -48,21 +48,21 @@ two complementary approaches handle the field contamination problem:
 
 **(I) statistical decontamination** (Valenti et al. 2013): subtract a control field CMD from the bulge field CMD, leaving only the bulge population. this approach gives a clean bulge CMD on average but loses individual-star information.
 
-![L19_p07_decontamination_Valenti-07.png](../../assets/images/L19_p07_decontamination_Valenti-07.png)
+![L19 p07 decontamination Valenti-07](../../assets/images/L19_p07_decontamination_Valenti-07.png)
 
 **(II) proper motions** (Clarkson et al. 2008): bulge stars and disk stars have distinct kinematics. relative proper motions from multi-epoch HST imaging show two distinct distributions in the proper-motion diagram, which can be used to select bulge members with high purity. this is now the gold-standard method.
 
-![L19_p09_PM_Clarkson-09.png](../../assets/images/L19_p09_PM_Clarkson-09.png)
+![L19 p09 PM Clarkson-09](../../assets/images/L19_p09_PM_Clarkson-09.png)
 
 ## the Clarkson et al. 2008 result: an old bulge
 
 using HST proper-motion-cleaned CMDs of $\sim 15{,}000$ bulge stars in the SWEEPS field (with $\mu_l < -2.0$ mas/yr selection), Clarkson et al. 2008 fit isochrones of varying age + metallicity to the bulge MS turn-off. the conclusion: the bulge is largely composed of **old stellar populations** ($\geq 10$ Gyr), and stars younger than $\sim 5$ Gyr, if present, constitute $< 5\%$ of the total bulge stellar content.
 
-![L19_p11_bulge_old-11.png](../../assets/images/L19_p11_bulge_old-11.png)
+![L19 p11 bulge old-11](../../assets/images/L19_p11_bulge_old-11.png)
 
 this is the single strongest piece of CMD evidence that the bulge formed rapidly + early.
 
-![L19_p11_bulge_old-11.png](../../assets/images/L19_p11_bulge_old-11.png)
+![L19 p11 bulge old-11](../../assets/images/L19_p11_bulge_old-11.png)
 *Clarkson et al. 2008: bulge MS turn-off compared with isochrones at varying age + [Fe/H]; bulk old, $< 5\%$ younger than 5 Gyr.*
 
 ## the Lagioia et al. 2014 NGC 6528 + Baade Window study
@@ -73,7 +73,7 @@ Lagioia et al. 2014 used the globular cluster NGC 6528 (which sits in the Baade 
 2. derived a high-resolution differential-reddening map from the cluster member ridge,
 3. corrected the bulge CMD for differential reddening using this map.
 
-![L19_p12_NGC6528_Lagioia-12.png](../../assets/images/L19_p12_NGC6528_Lagioia-12.png)
+![L19 p12 NGC6528 Lagioia-12](../../assets/images/L19_p12_NGC6528_Lagioia-12.png)
 
 the result: after PM selection + DR correction, isochrone fits to NGC 6528 + bulge stars in the same field both give ages $\sim 10$-$12$ Gyr at $[{\rm Fe/H}] = +0.20$, $[\alpha/{\rm Fe}] = 0$, supporting rapid star formation in the bulge.
 
@@ -144,124 +144,115 @@ connections to the rest of the course:
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![L19_p01_title-01.png](../../assets/images/L19_p01_title-01.png)
+![L19 p01 title-01](../../assets/images/L19_p01_title-01.png)
 *Figure P19-01: L19_p01_title-01.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![L19_p05-05.png](../../assets/images/L19_p05-05.png)
+![L19 p05-05](../../assets/images/L19_p05-05.png)
 *Figure P19-02: L19_p05-05.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![L19_p17_alpha_Fe-17.png](../../assets/images/L19_p17_alpha_Fe-17.png)
+![L19 p17 alpha Fe-17](../../assets/images/L19_p17_alpha_Fe-17.png)
 *Figure P19-03: L19_p17_alpha_Fe-17.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![L19_p19_old_bulge_Zoccali-19.png](../../assets/images/L19_p19_old_bulge_Zoccali-19.png)
+![L19 p19 old bulge Zoccali-19](../../assets/images/L19_p19_old_bulge_Zoccali-19.png)
 *Figure P19-04: L19_p19_old_bulge_Zoccali-19.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![L19_p22_Terzan5_Ferraro-22.png](../../assets/images/L19_p22_Terzan5_Ferraro-22.png)
+![L19 p22 Terzan5 Ferraro-22](../../assets/images/L19_p22_Terzan5_Ferraro-22.png)
 *Figure P19-05: L19_p22_Terzan5_Ferraro-22.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_01.png](../../assets/images/LAntonino_p19_01.png)
+![LAntonino p19 01](../../assets/images/LAntonino_p19_01.png)
 *Figure P19-06: LAntonino_p19_01.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_02.png](../../assets/images/LAntonino_p19_02.png)
+![LAntonino p19 02](../../assets/images/LAntonino_p19_02.png)
 *Figure P19-07: LAntonino_p19_02.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_03.png](../../assets/images/LAntonino_p19_03.png)
+![LAntonino p19 03](../../assets/images/LAntonino_p19_03.png)
 *Figure P19-08: LAntonino_p19_03.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_04.png](../../assets/images/LAntonino_p19_04.png)
+![LAntonino p19 04](../../assets/images/LAntonino_p19_04.png)
 *Figure P19-09: LAntonino_p19_04.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_05.png](../../assets/images/LAntonino_p19_05.png)
+![LAntonino p19 05](../../assets/images/LAntonino_p19_05.png)
 *Figure P19-10: LAntonino_p19_05.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_06.png](../../assets/images/LAntonino_p19_06.png)
+![LAntonino p19 06](../../assets/images/LAntonino_p19_06.png)
 *Figure P19-11: LAntonino_p19_06.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_07.png](../../assets/images/LAntonino_p19_07.png)
+![LAntonino p19 07](../../assets/images/LAntonino_p19_07.png)
 *Figure P19-12: LAntonino_p19_07.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_08.png](../../assets/images/LAntonino_p19_08.png)
+![LAntonino p19 08](../../assets/images/LAntonino_p19_08.png)
 *Figure P19-13: LAntonino_p19_08.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_09.png](../../assets/images/LAntonino_p19_09.png)
+![LAntonino p19 09](../../assets/images/LAntonino_p19_09.png)
 *Figure P19-14: LAntonino_p19_09.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_10.png](../../assets/images/LAntonino_p19_10.png)
+![LAntonino p19 10](../../assets/images/LAntonino_p19_10.png)
 *Figure P19-15: LAntonino_p19_10.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_11.png](../../assets/images/LAntonino_p19_11.png)
+![LAntonino p19 11](../../assets/images/LAntonino_p19_11.png)
 *Figure P19-16: LAntonino_p19_11.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_12.png](../../assets/images/LAntonino_p19_12.png)
+![LAntonino p19 12](../../assets/images/LAntonino_p19_12.png)
 *Figure P19-17: LAntonino_p19_12.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_13.png](../../assets/images/LAntonino_p19_13.png)
+![LAntonino p19 13](../../assets/images/LAntonino_p19_13.png)
 *Figure P19-18: LAntonino_p19_13.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_14.png](../../assets/images/LAntonino_p19_14.png)
+![LAntonino p19 14](../../assets/images/LAntonino_p19_14.png)
 *Figure P19-19: LAntonino_p19_14.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_15.png](../../assets/images/LAntonino_p19_15.png)
+![LAntonino p19 15](../../assets/images/LAntonino_p19_15.png)
 *Figure P19-20: LAntonino_p19_15.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_16.png](../../assets/images/LAntonino_p19_16.png)
+![LAntonino p19 16](../../assets/images/LAntonino_p19_16.png)
 *Figure P19-21: LAntonino_p19_16.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_17.png](../../assets/images/LAntonino_p19_17.png)
+![LAntonino p19 17](../../assets/images/LAntonino_p19_17.png)
 *Figure P19-22: LAntonino_p19_17.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_18.png](../../assets/images/LAntonino_p19_18.png)
+![LAntonino p19 18](../../assets/images/LAntonino_p19_18.png)
 *Figure P19-23: LAntonino_p19_18.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_19.png](../../assets/images/LAntonino_p19_19.png)
+![LAntonino p19 19](../../assets/images/LAntonino_p19_19.png)
 *Figure P19-24: LAntonino_p19_19.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_20.png](../../assets/images/LAntonino_p19_20.png)
+![LAntonino p19 20](../../assets/images/LAntonino_p19_20.png)
 *Figure P19-25: LAntonino_p19_20.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_21.png](../../assets/images/LAntonino_p19_21.png)
+![LAntonino p19 21](../../assets/images/LAntonino_p19_21.png)
 *Figure P19-26: LAntonino_p19_21.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_22.png](../../assets/images/LAntonino_p19_22.png)
+![LAntonino p19 22](../../assets/images/LAntonino_p19_22.png)
 *Figure P19-27: LAntonino_p19_22.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_23.png](../../assets/images/LAntonino_p19_23.png)
+![LAntonino p19 23](../../assets/images/LAntonino_p19_23.png)
 *Figure P19-28: LAntonino_p19_23.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_24.png](../../assets/images/LAntonino_p19_24.png)
+![LAntonino p19 24](../../assets/images/LAntonino_p19_24.png)
 *Figure P19-29: LAntonino_p19_24.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![LAntonino_p19_25.png](../../assets/images/LAntonino_p19_25.png)
+![LAntonino p19 25](../../assets/images/LAntonino_p19_25.png)
 *Figure P19-30: LAntonino_p19_25.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![Lecture19_p15-15.png](../../assets/images/Lecture19_p15-15.png)
+![Lecture19 p15-15](../../assets/images/Lecture19_p15-15.png)
 *Figure P19-31: Lecture19_p15-15.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![Lecture19_p25-25.png](../../assets/images/Lecture19_p25-25.png)
+![Lecture19 p25-25](../../assets/images/Lecture19_p25-25.png)
 *Figure P19-32: Lecture19_p25-25.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![Lecture19_p35-35.png](../../assets/images/Lecture19_p35-35.png)
+![Lecture19 p35-35](../../assets/images/Lecture19_p35-35.png)
 *Figure P19-33: Lecture19_p35-35.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
-![Lecture19_p5-05.png](../../assets/images/Lecture19_p5-05.png)
+![Lecture19 p5-05](../../assets/images/Lecture19_p5-05.png)
 *Figure P19-34: Lecture19_p5-05.png — Observational data, CMD morphology, and diagnostics from Lecture 19 — The Galactic Bulge & Milky Way Structure.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galactic bulge|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_central_bulge_of_the_Milky_Way.jpg?width=600)
-*Lead figure of the Wikipedia article Galactic bulge* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_central_bulge_of_the_Milky_Way.jpg), ESO/NASA/JPL-Caltech/M. Kornmesser/R. Hurt, CC BY 4.0, as used on the Wikipedia article [Galactic bulge](https://en.wikipedia.org/wiki/Galactic_bulge))
-
-- **Galactic bulge**. "In astronomy, a galactic bulge (or simply bulge) is a tightly packed group of stars within a larger star formation. The term almost exclusively refers to the group of stars found near the center of most spiral galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Galactic_bulge))
-- **The Galaxy in Context: Structural, Kinematic and Integrated Properties**. "Our Galaxy, the Milky Way, is a benchmark for understanding disk galaxies. It is the only galaxy whose formation history can be studied using the full distribution of stars from white dwarfs to supergiants. The oldest components provide us with unique insight into how galaxies form and evolve over billions of years." ([arXiv:1602.07702](https://arxiv.org/abs/1602.07702))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bulge CMD complications]]
 - [[Bulge microlensing surveys]]
 - [[Stellar Astrophysics research citations index]]
 - [[Stellar_Astrophysics_MOC]]
+
 

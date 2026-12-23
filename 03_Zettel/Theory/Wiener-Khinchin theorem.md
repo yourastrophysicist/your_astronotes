@@ -22,7 +22,8 @@ $$R_x(\tau)=\int_{-\infty}^{\infty}S_x(\nu)e^{2\pi i\nu\tau}\,d\nu$$
 
 ## physical meaning
 
-![Wiener-Khinchin_theorem.svg](../../assets/images/Wiener-Khinchin_theorem.svg)
+![Wiener-Khinchin theorem](../../assets/images/Wiener-Khinchin_theorem.svg)
+
 
 correlation in time contains information about frequency content.
 

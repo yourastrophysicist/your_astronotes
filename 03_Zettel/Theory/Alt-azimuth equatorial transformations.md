@@ -6,7 +6,7 @@ the spherical triangle linking the zenith $Z$, the celestial pole $P$, and the b
 
 so the alt-azimuth ↔ equatorial transformation is just the master spherical-trig equations applied with specific substitutions.
 
-![sphereastro-26.png](../../assets/images/sphereastro-26.png)
+![sphereastro-26](../../assets/images/sphereastro-26.png)
 
 ---
 
@@ -42,7 +42,7 @@ $$\boxed{\,\sin a = \cos h\cos\delta\cos\phi + \sin\delta\sin\phi\,}$$
 
 given $(h, \delta, \phi)$ I get $(A, a)$.
 
-![sphereastro-27.png](../../assets/images/sphereastro-27.png)
+![sphereastro-27](../../assets/images/sphereastro-27.png)
 
 ---
 
@@ -80,14 +80,3 @@ and $\cos A\cos a = \cos h\cos\delta\sin\phi - \sin\delta\cos\phi = +0.334 > 0$,
 - [[Equatorial system]]
 - [[Horizontal alt-azimuth system]]
 - Culmination and rise/set
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Astronomical coordinate systems|500](https://commons.wikimedia.org/wiki/Special:FilePath/Ecliptic_equator_galactic_anim.gif?width=600)
-*Animated depiction of equatorial, ecliptic, and galactic coordinates on the celestial sphere. Each set of coordinates is displayed for a few seconds* ([Commons file page](https://commons.wikimedia.org/wiki/File:Ecliptic_equator_galactic_anim.gif), Tfr000 (talk) 16:32, 25 June 2012 (UTC), CC BY-SA 3.0, as used on the Wikipedia article [Astronomical coordinate systems](https://en.wikipedia.org/wiki/Astronomical_coordinate_systems))
-
-- **Astronomical coordinate systems**. "In astronomy, coordinate systems are used for specifying positions of celestial objects (satellites, planets, stars, galaxies, etc.) relative to a given reference frame, based on physical reference points available to a situated observer (e.g. the true horizon and north to an observer on Earth's surface)." ([Wikipedia](https://en.wikipedia.org/wiki/Astronomical_coordinate_systems))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->

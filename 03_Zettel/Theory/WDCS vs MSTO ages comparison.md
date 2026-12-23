@@ -9,7 +9,7 @@ dating a stellar population using the white dwarf cooling sequence (WDCS) and us
 ## the two clocks
 
 **MSTO age:**
-- the position of the turnoff in the CMD depends strongly on metallicity. ![L06_p19_isochrones_metallicity.png](../../assets/images/L06_p19_isochrones_metallicity.png) at fixed age, [Fe/H] from $-2$ to $+0.5$ shifts the turnoff colour by $\sim 1$ mag.
+- the position of the turnoff in the CMD depends strongly on metallicity. ![L06 p19 isochrones metallicity](../../assets/images/L06_p19_isochrones_metallicity.png) at fixed age, [Fe/H] from $-2$ to $+0.5$ shifts the turnoff colour by $\sim 1$ mag.
 - accurate ages require accurate spectroscopic [Fe/H] (see [[Spectroscopic determination of metallicity]]) and reddening (see [[Effects of differential reddening on CMD analysis]]).
 - subject to systematic uncertainties from convective core overshooting, helium abundance, and isochrone calibration.
 
@@ -26,7 +26,7 @@ Hansen et al. (2007) found $t_{\rm WDCS} = 11.47 \pm 0.47$ Gyr, while the MSTO g
 
 ## case 2: 47 Tuc (metal-rich GC, younger by 2 Gyr)
 
-a comparison of the deep WDCS LFs of 47 Tuc and NGC 6397, scaled to the same distance and reddening, shows that **47 Tuc is about 2 Gyr younger** than NGC 6397. ![L06_p17_WDCS_47Tuc.png](../../assets/images/L06_p17_WDCS_47Tuc.png) this fits a picture in which the metal-rich (inner-halo / disk) clusters formed later than the metal-poor (outer-halo) clusters, consistent with rapid chemical enrichment in the inner Galaxy followed by prolonged accretion of metal-poor outer-halo clusters from dwarf-galaxy progenitors. ![L06_p21_age_FeH_relation.png](../../assets/images/L06_p21_age_FeH_relation.png)
+a comparison of the deep WDCS LFs of 47 Tuc and NGC 6397, scaled to the same distance and reddening, shows that **47 Tuc is about 2 Gyr younger** than NGC 6397. ![L06 p17 WDCS 47Tuc](../../assets/images/L06_p17_WDCS_47Tuc.png) this fits a picture in which the metal-rich (inner-halo / disk) clusters formed later than the metal-poor (outer-halo) clusters, consistent with rapid chemical enrichment in the inner Galaxy followed by prolonged accretion of metal-poor outer-halo clusters from dwarf-galaxy progenitors. ![L06 p21 age FeH relation](../../assets/images/L06_p21_age_FeH_relation.png)
 
 ## case 3: NGC 6791 (the strange case)
 
@@ -57,17 +57,7 @@ the two together provide robust, cross-validated ages of the oldest stellar popu
 - [[Stellar_Astrophysics_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![White dwarf|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_A_and_B_Hubble_photo.editted.PNG?width=600)
-*Placed pointer to Sirius B* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.editted.PNG), NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester); modified by Bokus, Public domain, as used on the Wikipedia article [White dwarf](https://en.wikipedia.org/wiki/White_dwarf))
-
-- **White dwarf**. "A white dwarf is a very dense type of star: in an Earth-sized volume, it packs a mass that is comparable to the Sun. A white dwarf radiates light from residual heat and eventual crystallization, not from nuclear fusion. Stars like the Sun, whose mass is not high enough to collapse into a neutron star or black hole, are expected to become white dwarf stars later in their evolution." ([Wikipedia](https://en.wikipedia.org/wiki/White_dwarf))
-- **Evolutionary and pulsational properties of white dwarf stars**. "Abridged. White dwarf stars are the final evolutionary stage of the vast majority of stars, including our Sun. The study of white dwarfs has potential applications to different fields of astrophysics." ([arXiv:1007.2659](https://arxiv.org/abs/1007.2659))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age dating from the WD luminosity function]]
@@ -75,4 +65,5 @@ the two together provide robust, cross-validated ages of the oldest stellar popu
 - [[White dwarf cooling theory]]
 - [[White dwarf types He CO ONeMg]]
 - [[Stellar_Astrophysics_MOC]]
+
 

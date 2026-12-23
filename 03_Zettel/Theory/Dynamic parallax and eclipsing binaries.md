@@ -19,10 +19,10 @@ the ratio of semi-amplitudes directly gives the mass ratio:
 $$q = \frac{K_1}{K_2} = \frac{v_1 \sin i}{v_2 \sin i} = \frac{a_1}{a_2} = \frac{m_2}{m_1}$$
 worked example (slide 27): if a star's radial velocity varies between $v_{r,\max} = +56$ km/s and $v_{r,\min} = -22$ km/s, then $K_A = \frac{56 - (-22)}{2} = 39$ km/s.
 
-![obs26_dist-26.png](../../assets/images/obs26_dist-26.png)
+![obs26 dist-26](../../assets/images/obs26_dist-26.png)
 *Orbital inclination and line-of-sight velocity projection, including the eccentric-orbit relation (Cassata, Observational Astrophysics 2026, slide 26).*
 
-![obs26_dist-27.png](../../assets/images/obs26_dist-27.png)
+![obs26 dist-27](../../assets/images/obs26_dist-27.png)
 *Measuring radial velocity semi-amplitudes $K_i$ and mass ratio without spatially resolving the binary (Cassata, Observational Astrophysics 2026, slide 27).*
 
 ## dynamic parallax
@@ -56,7 +56,7 @@ from a 28 cm telescope (photometry) and 1.93 m telescope at OHP (spectroscopy): 
 
 check on the slide numbers: with $\sin i = 1$, $a = (K_1 + K_2)P/2\pi$ gives $0.052$ AU for the 2026 values ($95 + 135$ km/s), while $0.055$ AU matches the 2025 values ($100 + 140$ km/s give $0.054$ AU). the slide updated $K_1, K_2$ and $M_2$ but kept $a$ and $M_{\rm tot}$, so quote the slide chain as written and know that the new $K$ values alone would lower $M_{\rm tot}$.
 
-![obs26_dist-31.png](../../assets/images/obs26_dist-31.png)
+![obs26 dist-31](../../assets/images/obs26_dist-31.png)
 *Eclipsing binary distance determination applied to HD 23642 in the Pleiades (Cassata, Observational Astrophysics 2026, slide 31).*
 
 ## where it goes wrong

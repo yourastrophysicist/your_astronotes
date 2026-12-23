@@ -23,7 +23,7 @@ $$\Gamma \propto G_F^2 T^5, \qquad \tau_{1/2}(n) \propto (G_F^2 m_n^5)^{-1} \qua
 
 an **increase** in $\tau_{1/2}(n)$ (longer-lived neutron) decreases all weak interaction rates, leading to **earlier freeze-out** of n/p (because $\Gamma_w \sim H$ is satisfied at higher $T$), and thus a **larger frozen n/p ratio** and consequently **more $^4$He**.
 
-![bbn-32.png](../../assets/images/bbn-32.png)
+![bbn-32](../../assets/images/bbn-32.png)
 
 ---
 
@@ -39,7 +39,7 @@ so the corresponding interaction rates $\Gamma = n_A \sigma v = \Gamma(\eta, T)$
 
 note: $\eta = (n_N/n_\gamma) = 2.68 \times 10^{-8}\, (\Omega_{0b} h^2)$, see [[BBN_baryon_to_photon_ratio]].
 
-![bbn-33.png](../../assets/images/bbn-33.png)
+![bbn-33](../../assets/images/bbn-33.png)
 
 ---
 
@@ -62,7 +62,7 @@ finally, for $^7$Li there is a "trough" at $\eta \sim 3 \times 10^{-10}$ because
 
 so $^7$Li is a particularly **sensitive probe of $\eta$**.
 
-![bbn-34.png](../../assets/images/bbn-34.png)
+![bbn-34](../../assets/images/bbn-34.png)
 
 ---
 
@@ -70,11 +70,11 @@ so $^7$Li is a particularly **sensitive probe of $\eta$**.
 
 the development of primordial nucleosynthesis as a function of $T$ for $\eta = 3 \times 10^{-10}$, $\tau_{1/2} = 10.6$ min, $N_\nu = 3$:
 
-![bbn-35.png](../../assets/images/bbn-35.png)
+![bbn-35](../../assets/images/bbn-35.png)
 
 a more modern version with all the species labeled:
 
-![bbn-36.png](../../assets/images/bbn-36.png)
+![bbn-36](../../assets/images/bbn-36.png)
 
 (Pradler & Pospelov 1011.1054.) you can see deuterium burning (D b.n.), neutrino decoupling, n/p decoupling, $e^\pm$ annihilation, and finally standard BBN freeze-out (SBBN f.o.) on a single timeline.
 
@@ -84,7 +84,7 @@ a more modern version with all the species labeled:
 
 the famous "schramm plot":
 
-![bbn-37.png](../../assets/images/bbn-37.png)
+![bbn-37](../../assets/images/bbn-37.png)
 
 the $^4$He mass fraction $Y_p = 4n_4/n_N$ slowly increases with $\eta$ (and with $N_\nu$). curves for D, $^3$He, $^7$Li are sensitive in different ways. the **$^7$Li trough** at $\eta \sim 3 \times 10^{-10}$ is visible.
 
@@ -119,14 +119,7 @@ these specific dependences are what make BBN such a sharp probe:
 - [[BBN_concordance_with_CMB]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_concordance_with_CMB]]
@@ -138,4 +131,5 @@ these specific dependences are what make BBN such a sharp probe:
 - [[Cosmic_inventory_neutrinos]]
 - [[Temperature-time relation]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

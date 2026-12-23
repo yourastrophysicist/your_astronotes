@@ -10,7 +10,7 @@ Wikipedia ([Friedmann equations, Density parameter](https://en.wikipedia.org/wik
 
 the professor (notes Section 0, pp. 0.17-0.18; Rodighiero slides, Chapter 0, slide 25) calls it "the profound relationship between the geometrical and dynamical properties of the Universe, and their relation with its kinematical properties".
 
-![obscos_deck_ch0_s25.png](../../assets/images/obscos_deck_ch0_s25.png)
+![obscos deck ch0 s25](../../assets/images/obscos_deck_ch0_s25.png)
 *Eq. (0.7) boxed, the flatness condition $\Omega_m + \Omega_\Lambda = 1$, and $k$ with dimensions of length$^{-2}$, $k = 1/R_c(t_0)^2$ (Rodighiero slides, Chapter 0, slide 25).*
 
 ## the derivation (notes p. 0.17)
@@ -102,13 +102,7 @@ inflation drives $\Omega_K \to 0$ exponentially, whatever the initial curvature.
 - fixed the curvature radius bound (63 Gpc for $\lvert\Omega_K\rvert < 0.005$, not 14 Gpc); replaced the unverified "$\ell_1 = 219.4 \pm 0.4$" with Planck's $100\theta_\ast = 1.0411 \pm 0.0003$; acoustic angle now uses $D_M$; added notes derivation, figure, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]

@@ -36,10 +36,10 @@ typical values at a good site (and Cassata 2026 slide 32 representative optical 
 
 values are wavelength-dependent and night-dependent (aerosols, humidity). long-term monitoring at Roque de los Muchachos (La Palma) shows an irreducible Rayleigh lower envelope of $\sim 0.10$-$0.15$ mag/airmass ($\sim 10$-$13\%$ flux loss even at zenith) plus variable aerosol spikes, including multi-year stratospheric enhancements after major eruptions such as El Chichon (1984) and Mount Pinatubo (1991).
 
-![obs26_atm-31.png](../../assets/images/obs26_atm-31.png)
+![obs26 atm-31](../../assets/images/obs26_atm-31.png)
 *Worked Bouguer-line example relating slope $k$, vertical optical depth $\tau_{\nu,0}$, and fractional flux loss (Cassata, Observational Astrophysics 2026, slide 31).*
 
-![obs26_atm-32.png](../../assets/images/obs26_atm-32.png)
+![obs26 atm-32](../../assets/images/obs26_atm-32.png)
 *Wavelength dependence of extinction $k(\lambda)$ and U- vs V-band Bouguer lines (Cassata, Observational Astrophysics 2026, slide 32).*
 
 ## the physical breakdown

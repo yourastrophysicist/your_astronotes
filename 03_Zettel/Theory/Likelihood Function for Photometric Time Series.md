@@ -23,9 +23,13 @@ Maximizing the log-likelihood is identical to least-squares $\chi^2$ minimizatio
 ## Related Notes
 - [[Bayesian Inference and Bayes Theorem in Astronomy]]
 - [[Prior Probability Distributions in Exoplanet Fitting]]
-- Malavolta 12 - Transit Parameter Estimation and Likelihood Optimization
+- [[Malavolta 12 - Transit Parameter Estimation and Likelihood Optimization]]
 
 
+
+## Vault Connections
+
+- **Prof source**: Lesson 10 - MCMC.pdf, p. 8
 
 ## Linked References
 
@@ -33,6 +37,6 @@ Maximizing the log-likelihood is identical to least-squares $\chi^2$ minimizatio
 - [[Gaussian Process Regression in Light Curve Detrending]]
 - [[Bayesian Inference and Bayes Theorem in Astronomy]]
 - [[Prior Probability Distributions in Exoplanet Fitting]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

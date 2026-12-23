@@ -56,7 +56,7 @@ so the entire framework of nebular diagnostics ($T_e$, $n_e$, abundances) hinges
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png](../../assets/images/spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png)
+![spec notes fig5-06 the grotrian diagram of o iii](../../assets/images/spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png)
 *Figure 5.6 of Ciroi's notes: The Grotrian diagram of [O III]λ2321, λ4363, λ4959, λ5007.* (notes p. 70)
 <!-- /spec-figures -->
 
@@ -76,21 +76,15 @@ so the entire framework of nebular diagnostics ($T_e$, $n_e$, abundances) hinges
 
 ### Astronomical Spectroscopy Diagnostic Panels
 
-![spec_theory_p62.png](../../assets/images/spec_theory_p62.png)
+![spec theory p62](../../assets/images/spec_theory_p62.png)
 *Transition probabilities: E1 permitted ($A_{ki} \sim 10^7-10^9\,{\rm s}^{-1}$), M1 magnetic dipole ($A_{ki} \sim 10^{-2}-10^2\,{\rm s}^{-1}$), and E2 electric quadrupole ($A_{ki} \sim 10^{-4}-10^0\,{\rm s}^{-1}$) forbidden transitions.*
+
+
 
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, p. 70
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Selection rule**. "In physics and chemistry, a selection rule, or transition rule, formally constrains the possible transitions of a system from one quantum state to another. Selection rules have been derived for electromagnetic transitions in molecules, in atoms, in atomic nuclei, and so on. The selection rules may differ according to the technique used to observe the transition." ([Wikipedia](https://en.wikipedia.org/wiki/Selection_rule))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AGN spectroscopy]]
@@ -100,4 +94,5 @@ so the entire framework of nebular diagnostics ($T_e$, $n_e$, abundances) hinges
 - [[Selection rules]]
 - [[jj coupling]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

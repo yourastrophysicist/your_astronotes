@@ -4,7 +4,7 @@ title: "Modified midpoint method"
 ---
 # Modified midpoint method
 
-the workhorse subroutine for [[Bulirsch-Stoer extrapolation]]. integrates an ODE from $t$ to $t + H$ using $n$ substeps of the midpoint rule, with a clever final correction step. the result is an estimate that has only *even* powers of $h = H/n$ in its error expansion, exactly what Richardson extrapolation wants.
+the workhorse subroutine for [[Bulirsch-Stoer extrapolation]]. integrates an ODE from $t$ to $t + H$ using $n$ substeps of the midpoint rule, with a clever final correction step. the result is an estimate that has only *even* powers of $h = H/n$ in its error expansion — exactly what Richardson extrapolation wants.
 
 ## the algorithm
 
@@ -16,7 +16,7 @@ $$\mathbf{y}_{i+1} = \mathbf{y}_{i-1} + 2h \mathbf{f}(\mathbf{y}_i, t + ih)$$
 3. **smoothing step** at the end:
 $$\mathbf{y}(t + H) \approx \tfrac12 [\mathbf{y}_n + \mathbf{y}_{n-1} + h \mathbf{f}(\mathbf{y}_n, t + H)]$$
 
-the smoothing step is the "modified" part. without it, the bare midpoint rule has both even and odd powers of $h$ in its error. with it, only even powers remain. this allows Richardson extrapolation in $h^2$ rather than $h$, doubling the convergence rate of each extrapolation level.
+the smoothing step is the "modified" part. without it, the bare midpoint rule has both even and odd powers of $h$ in its error; with it, only even powers remain. this allows Richardson extrapolation in $h^2$ rather than $h$, doubling the convergence rate of each extrapolation level.
 
 ## why the structure matters
 
@@ -52,17 +52,6 @@ $n + 1$ evaluations of $\mathbf{f}$ per macrostep of size $H$. for $n = 2, 4, 6,
 modified midpoint as a standalone integrator is just a second-order method with twice the cost of midpoint RK2. nobody runs it alone.
 
 its **only** purpose is as the inner-loop subroutine of [[Bulirsch-Stoer extrapolation]], which combines results from $n = 2, 4, 6, 8, \ldots$ via Richardson extrapolation to achieve very high-order accuracy.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Midpoint method|500](https://commons.wikimedia.org/wiki/Special:FilePath/Midpoint_method_illustration.png?width=600)
-*Illustration of Midpoint method* ([Commons file page](https://commons.wikimedia.org/wiki/File:Midpoint_method_illustration.png), Oleg Alexandrov, Public domain, as used on the Wikipedia article [Midpoint method](https://en.wikipedia.org/wiki/Midpoint_method))
-
-- **Midpoint method**. "In numerical analysis, a branch of applied mathematics, the midpoint method is a one-step method for numerically solving the differential equation, y ′ ( t ) = f ( t , y ( t ) ) , y ( t 0 ) = y 0 . $y'(t)=f(t,y(t)),\quad y(t_{0})=y_{0}.$ The explicit midpoint method is given by the formula the implicit midpoint method by for n = 0 , 1 , 2 , … $n=0,1,2,\dots$ Here, h $h$ is the step size — a small positive number, t n = t 0 + n h , $t_{n}=t_{0}+nh,$ and y n $y_{n}$ is the computed approximate value of y ( t n ) . $y(t_{n}).$ The explicit midpoint method is sometimes also known as the modified Euler method, the implicit method is the most simple collocation method, and, applied to Hamiltonian dynamics, a symplectic integrator." ([Wikipedia](https://en.wikipedia.org/wiki/Midpoint_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

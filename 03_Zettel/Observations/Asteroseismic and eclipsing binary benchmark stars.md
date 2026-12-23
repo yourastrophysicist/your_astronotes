@@ -31,6 +31,8 @@ the best benchmarks go beyond these scaling relations and fit *individual* mode 
 * **165 detached EBs**: DEBCat (southworth 2015). anchors mass. 108 F, 38 G, 19 K
 
 
+![2610.01931 fig1 kiel benchmark](../../assets/images/2610.01931_fig1_kiel_benchmark.png)
+*vines & ware (2026), fig. 1. circles: asteroseismic, triangles: DEBCat, background: nearby gaia DR3 field stars.*
 
 14 of the original 90 asteroseismic stars were dropped for gaia RUWE > 1.4 (see [[Unresolved binary flux contamination and Gaia RUWE]]).
 
@@ -51,6 +53,6 @@ the EBs are still kept on purpose: as a dynamical-mass cross-check and as a stre
 - [[Observational_Astrophysics_MOC]]
 - [[Binary star orbits]]
 - [[Unresolved binary flux contamination and Gaia RUWE]]
-- Posterior calibration - coverage, pull and PIT
+- [[Posterior calibration - coverage, pull and PIT]]
 - [[Photometric age degeneracy on the main sequence]]
 - source: 2610.01931-astro.ph

@@ -22,7 +22,7 @@ $$\boxed{\, R \equiv g^{\mu\nu}R_{\mu\nu} \,}$$
 
 $R_{\mu\nu}u^\mu u^\nu$ for a unit timelike $u^\mu$ measures the **convergence rate of nearby geodesics**. specifically, the rate of change of a small volume of test particles co-moving with $u^\mu$:
 $$\frac{1}{V}\frac{d^2 V}{d\tau^2} \approx -R_{\mu\nu}u^\mu u^\nu$$
-(approximate, full Raychaudhuri equation has extra terms).
+(approximate; full Raychaudhuri equation has extra terms).
 
 so positive $R_{\mu\nu}u^\mu u^\nu$ means converging geodesics, attractive gravity. in vacuum ($R_{\mu\nu} = 0$), nearby geodesics neither converge nor diverge **on average**, but Weyl-type tidal forces still operate (the GW polarisations).
 
@@ -30,7 +30,7 @@ so positive $R_{\mu\nu}u^\mu u^\nu$ means converging geodesics, attractive gravi
 
 in 4D, Ricci has 10 components but Riemann has 20. the **Weyl tensor**:
 $$C_{\rho\sigma\mu\nu} = R_{\rho\sigma\mu\nu} - \text{(Ricci traces)}$$
-carries the other 10 components. Weyl is trace-free. it carries pure tidal effects + gravitational waves. Ricci is what couples to matter.
+carries the other 10 components. Weyl is trace-free; it carries pure tidal effects + gravitational waves; Ricci is what couples to matter.
 
 so a vacuum spacetime can have $R_{\mu\nu} = 0$ but non-zero $C$ (gravitational waves, vacuum tidal forces). example: Schwarzschild's exterior has $R_{\mu\nu} = 0$ but $C \ne 0$ (the tidal force is real).
 
@@ -57,15 +57,6 @@ $R_{00} = -3\ddot a/a$, $R_{ij} = (a\ddot a + 2\dot a^2 + 2k)\,\gamma_{ij}$, $R 
 
 ### gravitational wave (linearised TT)
 $R_{\mu\nu} = 0$ to first order in $h$ (vacuum). $R = 0$. but $R_{0x0x} \sim \ddot h_+$ is non-zero (the Weyl part). this is what LIGO measures.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Ricci curvature**. "In differential geometry, the Ricci curvature tensor, named after Gregorio Ricci-Curbastro, measures how a curved space locally differs from flat space by tracking how nearby geodesics spread apart or converge. Formally, it is a symmetric rank-two tensor obtained by taking a trace of the Riemann curvature tensor of a Riemannian or pseudo-Riemannian metric." ([Wikipedia](https://en.wikipedia.org/wiki/Ricci_curvature))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

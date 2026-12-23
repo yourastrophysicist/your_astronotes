@@ -75,23 +75,15 @@ higher $R$ generally requires echelle and bigger grating (or finer ruling).
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide12_cos_m_x_cos_m.png](../../assets/images/spec_slide12_cos_m_x_cos_m.png)
-*Dispersion and resolution, Ciroi's slides* (Ciroi's slides, slide 12)
+![spec slide12 cos m x cos m](../../assets/images/spec_slide12_cos_m_x_cos_m.png)
+*Dispersion and resolution, Ciroi's slides* (slide 12)
 
-![spec_slide13_x_0_03_a_px.png](../../assets/images/spec_slide13_x_0_03_a_px.png)
-*Low against high dispersion, 0.03 and 2.3 Å/px, Ciroi's slides* (Ciroi's slides, slide 13)
+![spec slide13 x 0 03 a px](../../assets/images/spec_slide13_x_0_03_a_px.png)
+*Low against high dispersion, 0.03 and 2.3 Å/px, Ciroi's slides* (slide 13)
 
-![spec_slide14_x_0_03_a_px.png](../../assets/images/spec_slide14_x_0_03_a_px.png)
-*Low against high dispersion, R = 15000 and 850, Ciroi's slides* (Ciroi's slides, slide 14)
+![spec slide14 x 0 03 a px](../../assets/images/spec_slide14_x_0_03_a_px.png)
+*Low against high dispersion, R = 15000 and 850, Ciroi's slides* (slide 14)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Spectral resolution**. "The spectral resolution of a spectrograph, or, more generally, of a frequency spectrum, is a measure of its ability to resolve features in the electromagnetic spectrum." ([Wikipedia](https://en.wikipedia.org/wiki/Spectral_resolution))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -105,6 +97,10 @@ higher $R$ generally requires echelle and bigger grating (or finer ruling).
 - [[CCD detectors and SNR]]
 
 
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slides 12, 13, 14
 
 ## Linked References
 

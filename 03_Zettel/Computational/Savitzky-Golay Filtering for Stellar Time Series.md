@@ -27,14 +27,19 @@ smooth_flux = savgol_filter(out_of_transit_flux, window_length=101, polyorder=2)
 ```
 
 ## Related Notes
-- Malavolta 10 - Light Curve Filtering and Detrending Techniques
+- [[Malavolta 10 - Light Curve Filtering and Detrending Techniques]]
 - [[Running Median and Biweight Light Curve Filters]]
 
 
+
+## Vault Connections
+
+- **Prof source**: Filtering methods.pdf, p. 4 and lecture03_TESS_filtering.pdf
+- **Lecture note**: 2026-11-25 Astrophysics Laboratory 2, Prof. Malavolta (noted as cadence-based and unsuitable for transit light curves with gaps or sharp dips)
 
 ## Linked References
 
 - [[Running Median and Biweight Light Curve Filters]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

@@ -44,15 +44,21 @@ $$p^*(x) = \frac{\lvert f(x)\rvert}{\int \lvert f(x')\rvert \, dx'}$$
 Importance sampling chooses an analytical proposal $q(x)$ that closely matches the shape and tails of $\lvert f(x)\rvert$, concentrating samples where the integrand has support and dramatically reducing the variance of cosmological observables.
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 05 Monte Carlo Metropolis Hastings and MCMC Convergence Diagnostics
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]]
 - [[Metropolis-Hastings algorithm and detailed balance]]
 - [[Parallel computing architectures and Amdahl scaling laws]]
 
 
 
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 92 to 99 and notes_liguori_astrostatistics.pdf, Chapter 4
+
 ## Linked References
 
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[Posterior averages as Monte Carlo sample means]] - posterior means, variances and marginals as sample averages (2026-10-19)
+- [[Rejection sampling efficiency and the curse of dimensionality]] - acceptance rate as a volume ratio, sphere in a cube (2026-10-19)
 
 

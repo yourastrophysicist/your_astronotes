@@ -6,7 +6,7 @@ A **mechanical collimator** is the simplest instrument for high-energy X-ray and
 	it works by **geometrically blocking** photons that arrive from outside a defined angular range
 		no focusing is possible at these energies — the collimator replaces the telescope
 
-![Screenshot 2026-04-07 at 01.26.18.png](../../assets/images/Screenshot%202026-04-07%20at%2001.26.18.png)
+![Screenshot 2026-04-07 at 01.26.18](../../assets/images/Screenshot%202026-04-07%20at%2001.26.18.png)
 <font color="#bfbfbf">Schematic of a mechanical collimator: absorbent walls around a detector restrict the field of view to a cone of half-angle $\Delta\theta$. Photons from outside this cone are stopped before reaching the detector.</font>
 
 ---
@@ -82,15 +82,10 @@ Both instruments share the same fundamental limitation:
 		therefore the background is high and cannot be suppressed as in a focusing telescope
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Collimator**. "A collimator is a device which narrows a beam of particles or waves. “To narrow” can mean either to cause the directions of motion to become more aligned in a specific direction (i.e., make collimated light or parallel rays), or to cause the spatial cross section of the beam to become smaller (beam limiting device)." ([Wikipedia](https://en.wikipedia.org/wiki/Collimator))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Coded Mask]]
 - [[Lab_High-Energy_MOC]]
+
 

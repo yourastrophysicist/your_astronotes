@@ -237,31 +237,22 @@ Key quantitative points for the blackboard
 
 ## Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_ism-19.png](../../assets/images/gal_ism-19.png)
+![gal ism-19](../../assets/images/gal_ism-19.png)
 
-![gal_ism-20.png](../../assets/images/gal_ism-20.png)
+![gal ism-20](../../assets/images/gal_ism-20.png)
 
-![gal_ism-21.png](../../assets/images/gal_ism-21.png)
+![gal ism-21](../../assets/images/gal_ism-21.png)
 
-![gal_ism-22.png](../../assets/images/gal_ism-22.png)
+![gal ism-22](../../assets/images/gal_ism-22.png)
 
-![gal_ism-23.png](../../assets/images/gal_ism-23.png)
+![gal ism-23](../../assets/images/gal_ism-23.png)
+
+
 
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![H I region|500](https://commons.wikimedia.org/wiki/Special:FilePath/Dwingeloo_1_%28WISE%29.png?width=600)
-*Lead figure of the Wikipedia article H I region* ([Commons file page](https://commons.wikimedia.org/wiki/File:Dwingeloo_1_%28WISE%29.png), Ruslik0, NASA, Public domain, as used on the Wikipedia article [H I region](https://en.wikipedia.org/wiki/H_I_region))
-
-- **H I region**. "An HI region or H I region (read H one) is a cloud in the interstellar medium composed of neutral atomic hydrogen (HI), in addition to the local abundance of helium and other elements. (H is the chemical symbol for hydrogen, and "I" is the Roman numeral. It is customary in astronomy to use the Roman numeral I for neutral atoms, II for singly-ionized—HII is H+ in other sciences—and III for doubly-ionized, e.g." ([Wikipedia](https://en.wikipedia.org/wiki/H_I_region))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[H II region spectroscopy]]
@@ -272,4 +263,5 @@ Key quantitative points for the blackboard
 - [[Virgo cluster]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

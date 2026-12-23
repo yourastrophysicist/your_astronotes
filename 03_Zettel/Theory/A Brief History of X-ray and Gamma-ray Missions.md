@@ -325,33 +325,29 @@ Each generation of instruments has revealed phenomena invisible to the previous 
 
 ### High-Energy Laboratory Diagnostics & Instrument Panels
 
-![swift_m87_p3_img2.png](../../assets/images/swift_m87_p3_img2.png)
+![swift m87 p3 img2](../../assets/images/swift_m87_p3_img2.png)
 *Swift XRT instrument layout: Wolter I mirror module, thermal baffle, optical blocking filter, and e2v CCD-22 detector cooled by thermoelectric cooler (TEC).*
 
-![swift_m87_p3_img3.png](../../assets/images/swift_m87_p3_img3.png)
+
+![swift m87 p3 img3](../../assets/images/swift_m87_p3_img3.png)
 *Swift XRT Windowed Timing (WT) mode (1D spatial compression, 1.7 ms time resolution) vs Photon Counting (PC) mode (2D imaging, 2.5 s time resolution).*
 
-![swift_m87_p4_img1.png](../../assets/images/swift_m87_p4_img1.png)
+
+![swift m87 p4 img1](../../assets/images/swift_m87_p4_img1.png)
 *XSPEC spectral fit of M87 core: absorbed powerlaw with photon index $\Gamma \approx 2.15 \pm 0.08$ and column density $N_H \approx 2.5 \times 10^{20}\,{\rm cm}^{-2}$.*
 
-![swift_m87_p4_img2.png](../../assets/images/swift_m87_p4_img2.png)
+
+![swift m87 p4 img2](../../assets/images/swift_m87_p4_img2.png)
 *M87 unfolded $E^2 F(E)$ spectral energy distribution showing synchrotron X-ray continuum emitted by relativistic electrons in the inner jet.*
 
-![swift_m87_p5_img1.png](../../assets/images/swift_m87_p5_img1.png)
+
+![swift m87 p5 img1](../../assets/images/swift_m87_p5_img1.png)
 *Aperture pile-up check: comparing central core flux with annular extraction excluding the central 3 pixels to verify negligible pile-up (< 0.5 counts/s).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![X-ray astronomy|500](https://commons.wikimedia.org/wiki/Special:FilePath/Ill-2_O3.jpg?width=600)
-*Gamma ray absorbation in the atmosphere* ([Commons file page](https://commons.wikimedia.org/wiki/File:Ill-2_O3.jpg), F. Granato (ESA/Hubble), Public domain, as used on the Wikipedia article [X-ray astronomy](https://en.wikipedia.org/wiki/X-ray_astronomy))
-
-- **X-ray astronomy**. "X-ray astronomy is an observational branch of astronomy which deals with the study of X-ray observation and detection from astronomical objects. X-radiation is absorbed by the Earth's atmosphere, so instruments to detect X-rays must be taken to high altitude by balloons, sounding rockets, and satellites." ([Wikipedia](https://en.wikipedia.org/wiki/X-ray_astronomy))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Lab_High-Energy_MOC]]
+
 

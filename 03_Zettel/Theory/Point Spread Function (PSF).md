@@ -99,29 +99,23 @@ where $\Delta\theta$ comes from the PSF angular width
 
 ### High-Energy Laboratory Diagnostics & Instrument Panels
 
-![swift_m87_p1_page.png](../../assets/images/swift_m87_p1_page.png)
+![swift m87 p1 page](../../assets/images/swift_m87_p1_page.png)
 *Swift XRT observation of M87: count image in the 0.3-10 keV band showing active galactic nucleus point source and diffuse Virgo cluster thermal emission.*
 
-![swift_m87_p2_img1.jpeg](../../assets/images/swift_m87_p2_img1.jpeg)
+
+![swift m87 p2 img1](../../assets/images/swift_m87_p2_img1.jpeg)
 *Source extraction region (circular radius $r_{\rm src} = 30$ pixels) and background annulus ($r_{\rm in}=50, r_{\rm out}=80$ pixels) centered on M87 core.*
 
-![swift_m87_p2_img2.jpeg](../../assets/images/swift_m87_p2_img2.jpeg)
+
+![swift m87 p2 img2](../../assets/images/swift_m87_p2_img2.jpeg)
 *Swift XRT radial Point Spread Function (PSF) King profile: $PSF(r) = \left[1 + (r/r_c)^2\right]^{-\beta}$ fitted to calibrate source aperture correction.*
 
-![swift_m87_p3_img1.png](../../assets/images/swift_m87_p3_img1.png)
+
+![swift m87 p3 img1](../../assets/images/swift_m87_p3_img1.png)
 *M87 X-ray light curve extracted with `xrtgrblc`, showing flux stability and flare search over multiple Swift pointing snapshots.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Point spread function|500](https://commons.wikimedia.org/wiki/Special:FilePath/Convolution_Illustrated_eng.png?width=600)
-*Convolution illustrated: longitudinal (XZ) central slice of a 3D image acquired by a fluorescence microscope* ([Commons file page](https://commons.wikimedia.org/wiki/File:Convolution_Illustrated_eng.png), Default007, Public domain, as used on the Wikipedia article [Point spread function](https://en.wikipedia.org/wiki/Point_spread_function))
-
-- **Point spread function**. "The point spread function (PSF) describes the response of a focused optical imaging system to an idealized point source of light. In casual terms, for a given camera, it is the blurry blob image captured from pointing that camera at a single speck of light. More technically, a PSF is a form of impulse response function (IRF) for a focused optical imaging system, in spatial terms (as opposed to temporal terms)." ([Wikipedia](https://en.wikipedia.org/wiki/Point_spread_function))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Adaptive optics overview]]
@@ -133,4 +127,5 @@ where $\Delta\theta$ comes from the PSF angular width
 - [[Resolved vs unresolved stellar populations]]
 - [[Telescope resolving power]]
 - [[Lab_High-Energy_MOC]]
+
 

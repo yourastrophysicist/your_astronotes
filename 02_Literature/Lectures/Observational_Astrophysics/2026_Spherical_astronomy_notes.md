@@ -2,7 +2,7 @@
 layout: "default"
 title: "2026_Spherical_astronomy_notes"
 course: "Observational Astrophysics"
-source: "C:/Users/snupido/Documents/Projects/1st_Semester/OBSERVATIONAL ASTROPHYSICS/2026-27/Spherical astronomy v0.1 9oct26.pdf"
+source: "C:/Users/user/Documents/Projects/1st_Semester/OBSERVATIONAL ASTROPHYSICS/2026-27/Spherical astronomy v0.1 9oct26.pdf"
 ---
 # spherical astronomy - Paolo Cassata, 2026/27 lecture notes (v0.1, 9 Oct 2026)
 

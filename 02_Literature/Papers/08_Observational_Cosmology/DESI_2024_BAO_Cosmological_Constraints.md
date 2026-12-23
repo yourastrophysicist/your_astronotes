@@ -13,7 +13,7 @@ title: "DESI Collaboration (2024) — DESI 2024 VI: Cosmological Constraints fro
 ---
 
 ## Executive Summary
-DESI measures the baryon acoustic oscillation (BAO) scale in galaxies, quasars and the Lyman-$\alpha$ forest from its first year of data: over 6 million extragalactic objects in seven redshift bins over $0.1< z<4.2$. The BAO feature gives the transverse comoving distance $D_M(z)$ and the Hubble rate $H(z)$ (through $D_H = c/H$), or their combination, in units of the sound horizon $r_d$. DESI alone agrees with flat $\Lambda$CDM with $\Omega_m = 0.295\pm0.015$. The headline result is a mild preference, when DESI is combined with the CMB or with supernovae, for a time-varying dark energy with $w_0>-1$ and $w_a<0$, at $2.5\sigma$ to $3.9\sigma$ depending on the supernova sample.
+DESI measures the baryon acoustic oscillation (BAO) scale in galaxies, quasars and the Lyman-$\alpha$ forest from its first year of data: over 6 million extragalactic objects in seven redshift bins over $0.1< z< 4.2$. The BAO feature gives the transverse comoving distance $D_M(z)$ and the Hubble rate $H(z)$ (through $D_H = c/H$), or their combination, in units of the sound horizon $r_d$. DESI alone agrees with flat $\Lambda$CDM with $\Omega_m = 0.295\pm0.015$. The headline result is a mild preference, when DESI is combined with the CMB or with supernovae, for a time-varying dark energy with $w_0>-1$ and $w_a< 0$, at $2.5\sigma$ to $3.9\sigma$ depending on the supernova sample.
 
 ---
 
@@ -31,7 +31,7 @@ $\Lambda$ is $w_0=-1$, $w_a=0$.
 ---
 
 ## Observational Data & Methodology
-- **Target / Sample**: bright galaxy sample, luminous red galaxies, emission line galaxies, quasars, and Lyman-$\alpha$ forest absorption in quasar spectra; over 6 million objects, $0.1< z<4.2$, seven redshift bins.
+- **Target / Sample**: bright galaxy sample, luminous red galaxies, emission line galaxies, quasars, and Lyman-$\alpha$ forest absorption in quasar spectra; over 6 million objects, $0.1< z< 4.2$, seven redshift bins.
 - **Instrument Setup**: 5000-fibre robotic spectrograph on the Kitt Peak Mayall telescope.
 - **Method**: BAO fits to the clustering two-point statistics (companion DESI 2024 III and IV papers), combined here into cosmological fits alone and with Planck CMB, Planck+ACT CMB lensing, and the Pantheon+, Union3 and DES-SN5YR supernova samples.
 
@@ -41,7 +41,7 @@ $\Lambda$ is $w_0=-1$, $w_a=0$.
 1. DESI BAO alone: flat $\Lambda$CDM with $\Omega_m = 0.295\pm0.015$; with a BBN prior and the CMB acoustic angle, $H_0 = 68.52\pm0.62$ km/s/Mpc, on the CMB side of the Hubble tension.
 2. DESI + CMB (anisotropies and lensing): $\Omega_m = 0.307\pm0.005$, $H_0 = 67.97\pm0.38$ km/s/Mpc.
 3. Constant $w$: DESI alone gives $w = -0.99^{+0.15}_{-0.13}$, consistent with $\Lambda$.
-4. $w_0w_a$CDM: DESI+CMB prefers $w_0>-1$, $w_a<0$ at $2.6\sigma$; adding supernovae, the departure from $\Lambda$CDM is $2.5\sigma$ (Pantheon+), $3.5\sigma$ (Union3), $3.9\sigma$ (DES-SN5YR). The significance depends on the SN sample, which is why it is read as a hint, not a detection.
+4. $w_0w_a$CDM: DESI+CMB prefers $w_0>-1$, $w_a< 0$ at $2.6\sigma$; adding supernovae, the departure from $\Lambda$CDM is $2.5\sigma$ (Pantheon+), $3.5\sigma$ (Union3), $3.9\sigma$ (DES-SN5YR). The significance depends on the SN sample, which is why it is read as a hint, not a detection.
 5. Neutrinos: in flat $\Lambda$CDM, DESI+CMB gives $\sum m_\nu < 0.072$ eV (95%) with a $\sum m_\nu>0$ prior, close to the minimum allowed by oscillations; much weaker outside $\Lambda$CDM.
 
 ---

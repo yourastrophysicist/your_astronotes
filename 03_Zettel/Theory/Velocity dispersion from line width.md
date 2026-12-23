@@ -65,19 +65,11 @@ $$\log(M_{BH}/M_\odot) \approx 4.4\log(\sigma/200\,\text{km/s}) + 8.5$$
 
 ## limits
 
-- **resolution**: $R \gtrsim 3000$ to resolve $\sigma_v \gtrsim 100$ km/s. high-$\sigma$ ellipticals OK. dwarfs and clusters need $R \gtrsim 10^4$.
+- **resolution**: $R \gtrsim 3000$ to resolve $\sigma_v \gtrsim 100$ km/s. high-$\sigma$ ellipticals OK; dwarfs and clusters need $R \gtrsim 10^4$.
 - **template mismatch**: if the assumed stellar template doesn't match the actual stellar mix, $\sigma_v$ is biased.
 - **rotation**: a rotating disk has bulk rotation that mimics part of $\sigma_v$. need spatially-resolved spectroscopy to separate rotation from random motions.
 
 modern IFU (MUSE, MaNGA) maps $\sigma_v$ across galaxies, recovering both rotation and dispersion components for full kinematic models.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Velocity dispersion**. "In astronomy, the velocity dispersion (σ) is the statistical dispersion of velocities about the mean velocity for a group of astronomical objects, such as an open cluster, globular cluster, galaxy, galaxy cluster, or supercluster." ([Wikipedia](https://en.wikipedia.org/wiki/Velocity_dispersion))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -93,6 +85,10 @@ modern IFU (MUSE, MaNGA) maps $\sigma_v$ across galaxies, recovering both rotati
 - [[Galactic Center]]
 
 
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
 ## Linked References
 

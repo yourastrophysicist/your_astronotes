@@ -26,16 +26,16 @@ because $E_{\rm BH} = \eta M_{\rm BH} c^2$ exceeds the host bulge binding energy
 1. **quasar (radiative) mode:** high-Eddington winds expel cold gas during mergers at $z \sim 2$, quenching star formation.
 2. **radio (kinetic/maintenance) mode:** low-Eddington relativistic jets inflate X-ray cavities in hot cluster halos, preventing cooling flows and keeping massive ellipticals passive.
 
-![obscos_lec2_p05.png](../../assets/images/obscos_lec2_p05.png)
+![obscos lec2 p05](../../assets/images/obscos_lec2_p05.png)
 *Observational characteristics and typical optical/UV spectra of AGN across subclasses (Perez-Gonzalez slides, Lecture 2, slide 5).*
 
-![obscos_lec2_p18.png](../../assets/images/obscos_lec2_p18.png)
+![obscos lec2 p18](../../assets/images/obscos_lec2_p18.png)
 *Multi-wavelength emission of AGN from radio and mid-IR to X-rays and gamma rays (Perez-Gonzalez slides, Lecture 2, slide 18).*
 
-![obscos_lec2_p32.png](../../assets/images/obscos_lec2_p32.png)
+![obscos lec2 p32](../../assets/images/obscos_lec2_p32.png)
 *AGN taxonomic classification across optical, radio, and X-ray criteria (Perez-Gonzalez slides, Lecture 2, slide 32).*
 
-![obscos_lec2_p50.png](../../assets/images/obscos_lec2_p50.png)
+![obscos lec2 p50](../../assets/images/obscos_lec2_p50.png)
 *Physical structure of an AGN: central black hole, accretion disk, obscuring torus, and magnetic fields launching jets (Perez-Gonzalez slides, Lecture 2, slide 50).*
 
 ## what the professor stresses
@@ -71,15 +71,6 @@ because $E_{\rm BH} = \eta M_{\rm BH} c^2$ exceeds the host bulge binding energy
 - [[AGN and supermassive black holes]]
 - [[Stellar-to-halo mass ratio]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Active galactic nucleus**. "An active galactic nucleus (AGN) is a compact region at the center of a galaxy that emits a significant amount of energy across the electromagnetic spectrum, with characteristics indicating that this luminosity is not produced by the stars. Such excess, non-stellar emissions have been observed in the radio, microwave, infrared, optical, ultra-violet, X-ray, and gamma ray wavebands." ([Wikipedia](https://en.wikipedia.org/wiki/Active_galactic_nucleus))
-- **Revisiting the Unified Model of Active Galactic Nuclei**. "This review describes recent developments related to the unified model of active galactic nuclei (AGN). It focuses on new ideas about the origin and properties of the central obscurer (torus), and the connection with its surrounding. The review does not address radio unification. AGN tori must be clumpy but the uncertainties about their properties are still large." ([arXiv:1505.00811](https://arxiv.org/abs/1505.00811))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BPT emission line diagnostic diagram]]

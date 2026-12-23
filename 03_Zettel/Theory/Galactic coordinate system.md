@@ -4,7 +4,7 @@ title: "Galactic coordinate system"
 ---
 the **Galactic coordinate system** uses the fundamental symmetry plane of our own galaxy, the Milky Way, as its primary reference circle. it is the indispensable coordinate frame for studying Galactic structure, stellar kinematics, the interstellar medium (ISM), and the distribution of dark matter in our Galaxy.
 
-![sphereastro2-05.png](../../assets/images/sphereastro2-05.png)
+![sphereastro2-05](../../assets/images/sphereastro2-05.png)
 
 ---
 
@@ -23,7 +23,7 @@ the inclination of the Galactic plane to the celestial equator is $i \approx 62.
 
 Source 2026: not covered in [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) or 2026 decks 1.1/1.2 (the 2026 Spherical Astronomy chapter covers horizontal, equatorial, geographic, and ecliptic systems; this zettel is kept as valid reference).
 
-![sphereastro2-06.png](../../assets/images/sphereastro2-06.png)
+![sphereastro2-06](../../assets/images/sphereastro2-06.png)
 
 ---
 
@@ -36,7 +36,7 @@ Source 2026: not covered in [[2026_Spherical_astronomy_notes]] (Spherical notes 
   - $l = 270^\circ$: opposite to Galactic rotation (Vela).
 - **Galactic latitude** $b$: the angular distance perpendicular to the Galactic equator, $-90^\circ \le b \le +90^\circ$. positive values point towards the North Galactic Pole (NGP).
 
-![sphereastro2-07.png](../../assets/images/sphereastro2-07.png)
+![sphereastro2-07](../../assets/images/sphereastro2-07.png)
 
 ---
 
@@ -88,27 +88,19 @@ so $b = +19.3^\circ$. Vega is close to the plane of the Milky Way, which is why 
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph2-23.png](../../assets/images/obs_sph2-23.png)
+![obs sph2-23](../../assets/images/obs_sph2-23.png)
 *Galactic coordinate system: Galactic longitude l, latitude b.*
 
-![obs_sph2-24.png](../../assets/images/obs_sph2-24.png)
+![obs sph2-24](../../assets/images/obs_sph2-24.png)
 *IAU 1958 Galactic North Pole and Galactic Center definition.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galactic coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Galactic coordinate system* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Galactic coordinate system](https://en.wikipedia.org/wiki/Galactic_coordinate_system))
-
-- **Galactic coordinate system**. "The galactic coordinate system (GCS) is a celestial coordinate system in spherical coordinates, with the Sun as its center, the primary direction aligned with the approximate center of the Milky Way Galaxy, and the fundamental plane parallel to an approximation of the galactic plane but offset to its north." ([Wikipedia](https://en.wikipedia.org/wiki/Galactic_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Ecliptic system]]
 - [[Milky Way structure]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

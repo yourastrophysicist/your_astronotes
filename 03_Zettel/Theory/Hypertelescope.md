@@ -14,7 +14,8 @@ direct imaging, dropping each photon onto its proper position in the focal plane
 
 ## Labeyrie's idea
 
-![Hypertelescope.jpg](../../assets/images/Hypertelescope.jpg)
+![Hypertelescope](../../assets/images/Hypertelescope.jpg)
+
 
 after the light passes through the sub-apertures, *re-image* it through a "pupil densifier", an optical system that compresses the sub-apertures into a tightly-packed array. the new "densified pupil" has sub-apertures touching each other.
 

@@ -141,7 +141,7 @@ This tension is resolved either through **baryonic feedback** (repeated bursts o
 
 When sketching rotation curve decomposition on the blackboard.
 
-![rotation_curve_decomposition_disk_halo.png](../../assets/images/rotation_curve_decomposition_disk_halo.png)
+![rotation curve decomposition disk halo](../../assets/images/rotation_curve_decomposition_disk_halo.png)
 
 *Rotation curve decomposition computed here: exponential stellar disk (Freeman 1970 formula, 5×10¹⁰ M☉, R_d = 3 kpc), gas disk (10¹⁰ M☉, R_d = 7 kpc) and an NFW halo (M₂₀₀ = 1.2×10¹² M☉, c = 10). The disk alone peaks at 2.2 R_d and then falls; the halo keeps the total flat.*
 
@@ -187,70 +187,60 @@ When sketching rotation curve decomposition on the blackboard.
 
 ## 7. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![gal_dm-06.png](../../assets/images/gal_dm-06.png)
+![gal dm-06](../../assets/images/gal_dm-06.png)
 *Vera Rubin and Kent Ford (1970) optical spectroscopy of M31 HII regions.*
 
-![gal_dm-07.png](../../assets/images/gal_dm-07.png)
+![gal dm-07](../../assets/images/gal_dm-07.png)
 *21 cm HI radio observations (Bosma 1981, van Albada 1985) tracing rotation beyond optical disks.*
 
-![gal_dm-08.png](../../assets/images/gal_dm-08.png)
+![gal dm-08](../../assets/images/gal_dm-08.png)
 *Navarro, Frenk & White (NFW 1996) dark matter halo profile.*
 
-![gal_dm-09.png](../../assets/images/gal_dm-09.png)
+![gal dm-09](../../assets/images/gal_dm-09.png)
 *Cusp-core problem - NFW steep central cusp (rho ~ r^(-1)) vs observed flat cores (rho ~ const) in dwarf galaxies.*
 
 ---
 
 ## 8. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_dm-01.png](../../assets/images/gal_dm-01.png)
+![gal dm-01](../../assets/images/gal_dm-01.png)
 
-![gal_dm-02.png](../../assets/images/gal_dm-02.png)
+![gal dm-02](../../assets/images/gal_dm-02.png)
 
-![gal_dm-03.png](../../assets/images/gal_dm-03.png)
+![gal dm-03](../../assets/images/gal_dm-03.png)
 
-![gal_dm-04.png](../../assets/images/gal_dm-04.png)
+![gal dm-04](../../assets/images/gal_dm-04.png)
 
-![gal_dm-05.png](../../assets/images/gal_dm-05.png)
+![gal dm-05](../../assets/images/gal_dm-05.png)
 
-![gal_dm-10.png](../../assets/images/gal_dm-10.png)
+![gal dm-10](../../assets/images/gal_dm-10.png)
 
-![gal_dm-11.png](../../assets/images/gal_dm-11.png)
+![gal dm-11](../../assets/images/gal_dm-11.png)
 
-![gal_dm-12.png](../../assets/images/gal_dm-12.png)
+![gal dm-12](../../assets/images/gal_dm-12.png)
 
-![gal_dm-13.png](../../assets/images/gal_dm-13.png)
+![gal dm-13](../../assets/images/gal_dm-13.png)
 
-![gal_dm-14.png](../../assets/images/gal_dm-14.png)
+![gal dm-14](../../assets/images/gal_dm-14.png)
 
-![gal_dm-15.png](../../assets/images/gal_dm-15.png)
+![gal dm-15](../../assets/images/gal_dm-15.png)
 
-![gal_dm-16.png](../../assets/images/gal_dm-16.png)
+![gal dm-16](../../assets/images/gal_dm-16.png)
 
-![gal_dm-17.png](../../assets/images/gal_dm-17.png)
+![gal dm-17](../../assets/images/gal_dm-17.png)
 
-![gal_dm-18.png](../../assets/images/gal_dm-18.png)
+![gal dm-18](../../assets/images/gal_dm-18.png)
 
-![gal_dm-19.png](../../assets/images/gal_dm-19.png)
+![gal dm-19](../../assets/images/gal_dm-19.png)
 
-![gal_dm-20.png](../../assets/images/gal_dm-20.png)
+![gal dm-20](../../assets/images/gal_dm-20.png)
 
-![gal_dm-21.png](../../assets/images/gal_dm-21.png)
+![gal dm-21](../../assets/images/gal_dm-21.png)
 
-![gal_dm-22.png](../../assets/images/gal_dm-22.png)
+![gal dm-22](../../assets/images/gal_dm-22.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galaxy rotation curve|500](https://commons.wikimedia.org/wiki/Special:FilePath/Rotation_Curve_UGC11455.svg?width=600)
-*Rotation curve of UGC11455 extended by weak lensing using the matching KiDS mass bin* ([Commons file page](https://commons.wikimedia.org/wiki/File:Rotation_Curve_UGC11455.svg), ScienceDawns, CC BY-SA 4.0, as used on the Wikipedia article [Galaxy rotation curve](https://en.wikipedia.org/wiki/Galaxy_rotation_curve))
-
-- **Galaxy rotation curve**. "The rotation curve of a disc galaxy (also called a velocity curve) is a plot of the orbital speeds of visible stars or gas in that galaxy versus their radial distance from that galaxy's centre. It is typically rendered graphically as a plot, and the data observed from each side of a spiral galaxy are generally asymmetric, so that data from each side are averaged to create the curve." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_rotation_curve))
-- **Rotation Curves of Spiral Galaxies**. "Rotation curves of spiral galaxies are the major tool for determining the distribution of mass in spiral galaxies. They provide fundamental information for understanding the dynamics, evolution and formation of spiral galaxies. We describe various methods to derive rotation curves, and review the results obtained." ([arXiv:astro-ph/0010594](https://arxiv.org/abs/astro-ph/0010594))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
@@ -266,4 +256,5 @@ When sketching rotation curve decomposition on the blackboard.
 - [[Rotation curves]]
 - [[Schmidt-Kennicutt law]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

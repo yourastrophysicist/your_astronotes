@@ -22,7 +22,8 @@ intensities just sum.
 
 ## what makes light coherent
 
-![Coherent_vs_incoherent_imaging.png](../../assets/images/Coherent_vs_incoherent_imaging.png)
+![Coherent vs incoherent imaging](../../assets/images/Coherent_vs_incoherent_imaging.png)
+
 
 mutual coherence requires both:
 

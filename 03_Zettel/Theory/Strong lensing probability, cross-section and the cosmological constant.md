@@ -48,10 +48,10 @@ $$\Omega_\Lambda = 0.69^{+0.31}_{-0.24} \quad (68\%) \qquad [2.50]$$
 
 ## figures
 
-![obscos_notes_s2_p120.png](../../assets/images/obscos_notes_s2_p120.png)
+![obscos notes s2 p120](../../assets/images/obscos_notes_s2_p120.png)
 *Lensing optical depth versus source redshift: lower curves for the observed galaxy population, solid for $\Lambda = 0$ with various $\Omega$, broken for flat $\Lambda$-dominated models with $\Omega = 0.3$ and 0.1; the upper curve is an inhomogeneous universe with all dark matter in point lenses (course notes, Section 2, Fig. 15, p. 2.35, from Peacock).*
 
-![obscos_enia_l2_s36.png](../../assets/images/obscos_enia_l2_s36.png)
+![obscos enia l2 s36](../../assets/images/obscos_enia_l2_s36.png)
 *CLASS summary: lensed to unlensed rate of one per $690 \pm 190$ radio sources, consistent with $\Omega_\Lambda + \Omega_m = 1$ and $\Omega_\Lambda = 0.69^{+0.31}_{-0.24}$, next to the optical depth curves (A. Enia, Lesson 2, slide 36).*
 
 ## what the professor stresses

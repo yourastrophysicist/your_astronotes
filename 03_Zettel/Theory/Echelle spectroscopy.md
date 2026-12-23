@@ -55,20 +55,12 @@ backbone of Galactic Archaeology surveys: GALAH, APOGEE-2, 4MOST-HR. abundance-p
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide17_echelle_spectroscopy.png](../../assets/images/spec_slide17_echelle_spectroscopy.png)
-*Echelle spectroscopy, Ciroi's slides* (Ciroi's slides, slide 17)
+![spec slide17 echelle spectroscopy](../../assets/images/spec_slide17_echelle_spectroscopy.png)
+*Echelle spectroscopy, Ciroi's slides* (slide 17)
+
+![wiki Echelle Principle](../../assets/images/wiki_Echelle_Principle.png)
+*lead figure of the Wikipedia article [Echelle grating](https://en.wikipedia.org/wiki/Echelle_grating). [Echelle Principle.svg](https://commons.wikimedia.org/wiki/File:Echelle_Principle.svg), Boris Považay (Cardiff University), Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Echelle grating|500](https://commons.wikimedia.org/wiki/Special:FilePath/Echelle_Principle.svg?width=600)
-*Lead figure of the Wikipedia article Echelle grating* ([Commons file page](https://commons.wikimedia.org/wiki/File:Echelle_Principle.svg), Boris Považay (Cardiff University), Public domain, as used on the Wikipedia article [Echelle grating](https://en.wikipedia.org/wiki/Echelle_grating))
-
-- **Echelle grating**. "An echelle grating (from French échelle, meaning "ladder") is a type of diffraction grating characterised by a relatively low groove density, but a groove shape optimized for use at high incidence angles and therefore in high diffraction orders. Higher diffraction orders provide increased dispersion (spacing) of spectral features at the detector, enabling increased differentiation of these features." ([Wikipedia](https://en.wikipedia.org/wiki/Echelle_grating))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -81,6 +73,10 @@ backbone of Galactic Archaeology surveys: GALAH, APOGEE-2, 4MOST-HR. abundance-p
 - [[Curve of growth abundance analysis]]
 
 
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slide 17
 
 ## Linked References
 

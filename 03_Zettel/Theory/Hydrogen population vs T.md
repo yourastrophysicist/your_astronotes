@@ -46,7 +46,7 @@ at $\lambda < 3646$ Å, photons can ionise hydrogen from $n = 2$ via the bound-f
 
 ## my plot
 
-![HI_pop_T.png](../../assets/images/HI_pop_T.png)
+![HI pop T](../../assets/images/HI_pop_T.png)
 
 $f_{n=2}(T)$ peaks near $10^4$ K. the fall on the hot side is slower than the rise on the cold side, as in Ciroi's Fig. 2.4, because ionisation removes neutral H gradually while the Boltzmann factor switches on steeply.
 
@@ -57,26 +57,18 @@ H I lines become **strongest at $T \sim 10\,000$ K** (A-type stars) for a hard p
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi's numbers (Ciroi's notes, p. 24, Ciroi's notes, p. 25): $N_{02}/N_0 = 4e^{-118360.6/T}$ and $N_1/N_0 \simeq 1.665\times10^{-3}T^{5/2}e^{-157814.126/T}$ at $P_e = 20$ Pa. Level $n = 2$ starts to fill above about 7000 K, the fraction peaks at $T \simeq 9900$ K, drops fast up to about 15\,000 K and slowly after that. So Balmer lines are present in almost every spectral type but strongest in A0 (Fig. 2.5).
+Ciroi's numbers (notes p. 24, notes p. 25): $N_{02}/N_0 = 4e^{-118360.6/T}$ and $N_1/N_0 \simeq 1.665\times10^{-3}T^{5/2}e^{-157814.126/T}$ at $P_e = 20$ Pa. Level $n = 2$ starts to fill above about 7000 K, the fraction peaks at $T \simeq 9900$ K, drops fast up to about 15\,000 K and slowly after that. So Balmer lines are present in almost every spectral type but strongest in A0 (Fig. 2.5).
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-04_the_number_density_of_hydrogen_atoms.png](../../assets/images/spec_notes_fig2-04_the_number_density_of_hydrogen_atoms.png)
-*Figure 2.4 of Ciroi's notes: The number density of hydrogen atoms populated at level n = 2 over the total as a function of temperature (in K).* (Ciroi's notes, p. 25)
+![spec notes fig2-04 the number density of hydrogen atoms](../../assets/images/spec_notes_fig2-04_the_number_density_of_hydrogen_atoms.png)
+*Figure 2.4 of Ciroi's notes: The number density of hydrogen atoms populated at level n = 2 over the total as a function of temperature (in K).* (notes p. 25)
 
-![spec_notes_fig2-05_h_line_in_different_spectral_types.png](../../assets/images/spec_notes_fig2-05_h_line_in_different_spectral_types.png)
-*Figure 2.5 of Ciroi's notes: Hα line in different spectral types. The Y axis is in arbitrary units to make the comparison easier.* (Ciroi's notes, p. 26)
+![spec notes fig2-05 h line in different spectral types](../../assets/images/spec_notes_fig2-05_h_line_in_different_spectral_types.png)
+*Figure 2.5 of Ciroi's notes: Hα line in different spectral types. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 26)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Saha ionization equation**. "In physics, the Saha ionization equation is an expression that relates the ionization state of a gas in thermal equilibrium to the temperature and pressure. The equation is a result of combining ideas of quantum mechanics and statistical mechanics and is used to explain the spectral classification of stars. The expression was developed by physicist Meghnad Saha in 1920." ([Wikipedia](https://en.wikipedia.org/wiki/Saha_ionization_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -88,6 +80,13 @@ Ciroi's numbers (Ciroi's notes, p. 24, Ciroi's notes, p. 25): $N_{02}/N_0 = 4e^{
 - [[Why the Sequence OBAFGKM]]
 - [[Stellar spectra and spectral classification]]
 - Energy level diagrams Grötrian
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 24, 25, 26
+
 ## Linked References
 
 - [[Boltzmann equation in spectroscopy]]

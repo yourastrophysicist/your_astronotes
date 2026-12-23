@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Maximum_entropy_method.svg](../../assets/images/Maximum_entropy_method.svg)
+![Maximum entropy method](../../assets/images/Maximum_entropy_method.svg)
+
 
 An interferometer does not sample every possible spatial frequency, leaving gaps in the data. When mathematically reconstructing the image, there are infinitely many possible images that could fit the measurements. You need a rule to pick the best one.
 
@@ -41,17 +42,12 @@ MEM has historically been used extensively for single-dish deconvolution and for
 * related zettels: [[CLEAN algorithm]], [[Deconvolution algorithms compared]], [[Dirty beam and dirty image]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Principle of maximum entropy**. "The principle of maximum entropy states that, among all probability distributions consistent with a given set of constraints (such as normalization or specified expectation values), the distribution that maximizes Shannon entropy should be selected. This yields the least committal distribution compatible with the known constraints, introducing no structure beyond what is logically implied by the available information." ([Wikipedia](https://en.wikipedia.org/wiki/Principle_of_maximum_entropy))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CLEAN algorithm]]
 - [[Deconvolution algorithms compared]]
 - [[Dirty beam and dirty image]]
 - [[Astronomical_Interferometry_MOC]]
+
 

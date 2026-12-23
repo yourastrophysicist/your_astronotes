@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![The_phase_problem_in_interferometry.jpg](../../assets/images/The_phase_problem_in_interferometry.jpg)
+![The phase problem in interferometry](../../assets/images/The_phase_problem_in_interferometry.jpg)
+
 
 To mathematically reconstruct an image from interferometer data via Fourier transform, you need two pieces of information for every spatial frequency: the amplitude (how bright the fringes are) and the phase (where the fringe peaks are located relative to the center of your field). 
 

@@ -40,92 +40,87 @@ a research-grade modern application is using gaia-DR3 astrometry to identify "mo
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p20_01.png](../../assets/images/LAntonino_p20_01.png)
+![LAntonino p20 01](../../assets/images/LAntonino_p20_01.png)
 *Figure P20-01: LAntonino_p20_01.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_02.png](../../assets/images/LAntonino_p20_02.png)
+![LAntonino p20 02](../../assets/images/LAntonino_p20_02.png)
 *Figure P20-02: LAntonino_p20_02.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_03.png](../../assets/images/LAntonino_p20_03.png)
+![LAntonino p20 03](../../assets/images/LAntonino_p20_03.png)
 *Figure P20-03: LAntonino_p20_03.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_04.png](../../assets/images/LAntonino_p20_04.png)
+![LAntonino p20 04](../../assets/images/LAntonino_p20_04.png)
 *Figure P20-04: LAntonino_p20_04.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_05.png](../../assets/images/LAntonino_p20_05.png)
+![LAntonino p20 05](../../assets/images/LAntonino_p20_05.png)
 *Figure P20-05: LAntonino_p20_05.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_06.png](../../assets/images/LAntonino_p20_06.png)
+![LAntonino p20 06](../../assets/images/LAntonino_p20_06.png)
 *Figure P20-06: LAntonino_p20_06.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_07.png](../../assets/images/LAntonino_p20_07.png)
+![LAntonino p20 07](../../assets/images/LAntonino_p20_07.png)
 *Figure P20-07: LAntonino_p20_07.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_08.png](../../assets/images/LAntonino_p20_08.png)
+![LAntonino p20 08](../../assets/images/LAntonino_p20_08.png)
 *Figure P20-08: LAntonino_p20_08.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_09.png](../../assets/images/LAntonino_p20_09.png)
+![LAntonino p20 09](../../assets/images/LAntonino_p20_09.png)
 *Figure P20-09: LAntonino_p20_09.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_10.png](../../assets/images/LAntonino_p20_10.png)
+![LAntonino p20 10](../../assets/images/LAntonino_p20_10.png)
 *Figure P20-10: LAntonino_p20_10.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_11.png](../../assets/images/LAntonino_p20_11.png)
+![LAntonino p20 11](../../assets/images/LAntonino_p20_11.png)
 *Figure P20-11: LAntonino_p20_11.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_12.png](../../assets/images/LAntonino_p20_12.png)
+![LAntonino p20 12](../../assets/images/LAntonino_p20_12.png)
 *Figure P20-12: LAntonino_p20_12.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_13.png](../../assets/images/LAntonino_p20_13.png)
+![LAntonino p20 13](../../assets/images/LAntonino_p20_13.png)
 *Figure P20-13: LAntonino_p20_13.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_14.png](../../assets/images/LAntonino_p20_14.png)
+![LAntonino p20 14](../../assets/images/LAntonino_p20_14.png)
 *Figure P20-14: LAntonino_p20_14.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_15.png](../../assets/images/LAntonino_p20_15.png)
+![LAntonino p20 15](../../assets/images/LAntonino_p20_15.png)
 *Figure P20-15: LAntonino_p20_15.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_16.png](../../assets/images/LAntonino_p20_16.png)
+![LAntonino p20 16](../../assets/images/LAntonino_p20_16.png)
 *Figure P20-16: LAntonino_p20_16.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_17.png](../../assets/images/LAntonino_p20_17.png)
+![LAntonino p20 17](../../assets/images/LAntonino_p20_17.png)
 *Figure P20-17: LAntonino_p20_17.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_18.png](../../assets/images/LAntonino_p20_18.png)
+![LAntonino p20 18](../../assets/images/LAntonino_p20_18.png)
 *Figure P20-18: LAntonino_p20_18.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_19.png](../../assets/images/LAntonino_p20_19.png)
+![LAntonino p20 19](../../assets/images/LAntonino_p20_19.png)
 *Figure P20-19: LAntonino_p20_19.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_20.png](../../assets/images/LAntonino_p20_20.png)
+![LAntonino p20 20](../../assets/images/LAntonino_p20_20.png)
 *Figure P20-20: LAntonino_p20_20.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_21.png](../../assets/images/LAntonino_p20_21.png)
+![LAntonino p20 21](../../assets/images/LAntonino_p20_21.png)
 *Figure P20-21: LAntonino_p20_21.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_22.png](../../assets/images/LAntonino_p20_22.png)
+![LAntonino p20 22](../../assets/images/LAntonino_p20_22.png)
 *Figure P20-22: LAntonino_p20_22.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_23.png](../../assets/images/LAntonino_p20_23.png)
+![LAntonino p20 23](../../assets/images/LAntonino_p20_23.png)
 *Figure P20-23: LAntonino_p20_23.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_24.png](../../assets/images/LAntonino_p20_24.png)
+![LAntonino p20 24](../../assets/images/LAntonino_p20_24.png)
 *Figure P20-24: LAntonino_p20_24.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
-![LAntonino_p20_25.png](../../assets/images/LAntonino_p20_25.png)
+![LAntonino p20 25](../../assets/images/LAntonino_p20_25.png)
 *Figure P20-25: LAntonino_p20_25.png — Observational data, CMD morphology, and diagnostics from Lecture 20 — Young Clusters & Pre-Main Sequence Evolution.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Open cluster**. "An open cluster is a type of star cluster made of tens to a few thousand stars that were formed from the same giant molecular cloud and have roughly the same age. More than 1,100 open clusters have been discovered within the Milky Way galaxy, and many more are thought to exist." ([Wikipedia](https://en.wikipedia.org/wiki/Open_cluster))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Population I and II stars]]
 - [[Star cluster types]]
 - [[Stellar_Astrophysics_MOC]]
+
 

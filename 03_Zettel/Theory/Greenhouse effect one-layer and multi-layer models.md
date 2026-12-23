@@ -17,7 +17,7 @@ at Earth's orbit, $F_{\rm inc} = S \approx 1361\ \mathrm{W\,m^{-2}}$ (the solar 
 
 for a tidally locked airless planet emitting only from its dayside ($2\pi R_p^2$ instead of $4\pi R_p^2$), $T_{\rm day} = 2^{1/4} T_{\rm eff}$.
 
-![obs26_atm-22.png](../../assets/images/obs26_atm-22.png)
+![obs26 atm-22](../../assets/images/obs26_atm-22.png)
 *Planetary radiative-equilibrium temperature in terms of the solar constant $S$ (Cassata, Observational Astrophysics 2026, slide 22).*
 
 | body | Bond albedo $A$ | $T_{\rm eff}$ [K] | representative observed $T$ [K] |
@@ -62,7 +62,7 @@ limitations of the $N$-layer formula: it grows without bound as $N \to \infty$, 
 
 ## see also
 
-- Planet equilibrium temperature from the Bond albedo, and the internal heat that lifts giant planets above it
+- [[Planet equilibrium temperature from the Bond albedo, and the internal heat that lifts giant planets above it]]
 - [[Planetary atmospheric escape and evolution]]
 - [[Atmospheric transparency windows]]
 - [[Earth atmosphere for observations]]

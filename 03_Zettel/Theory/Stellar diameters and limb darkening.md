@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Stellar_diameters_and_limb_darkening.svg](../../assets/images/Stellar_diameters_and_limb_darkening.svg)
+![Stellar diameters and limb darkening](../../assets/images/Stellar_diameters_and_limb_darkening.svg)
+
 
 To a single telescope, almost every star is an unresolved point of light. However, as you separate two telescopes in an interferometer, the target star begins to look slightly resolved. When the star is resolved, light from one edge of the star interferes slightly out of step with light from the opposite edge. This causes the interferometric fringes to wash out and drop in contrast.
 

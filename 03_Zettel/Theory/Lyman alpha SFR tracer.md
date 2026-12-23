@@ -18,7 +18,7 @@ and because it shifts into the observed-frame optical for $z \gtrsim 2$, it is t
 
 ## the resonance-scattering problem
 
-Lyα is a resonance transition: every neutral H atom along the sightline can absorb and re-emit it. so a Lyα photon does not travel in a straight line. It random-walks in frequency and space through the neutral HI in its host galaxy and the CGM.
+Lyα is a resonance transition: every neutral H atom along the sightline can absorb and re-emit it. so a Lyα photon does not travel in a straight line; it random-walks in frequency and space through the neutral HI in its host galaxy and the CGM.
 
 consequences:
 
@@ -42,11 +42,7 @@ assuming $f_{\text{esc}} = 1$ (optimistic):
 
 $$\text{SFR}\;[M_\odot/\text{yr}] \simeq 9.1 \times 10^{-43}\, L(\text{Ly}\alpha)\;[\text{erg}/\text{s}]$$
 
-which is just $L(\text{H}\alpha)$ calibration scaled by $1/8.7$. in reality, $f_{\text{esc}} = 0.05$ to $0.3$ is more typical.
-
-## where it goes wrong
-
-- Lyman alpha scatters resonantly, so most of it can be lost or spread far from the galaxy.
+which is just $L(\text{H}\alpha)$ calibration scaled by $1/8.7$. in reality, $f_{\text{esc}} = 0.05$–$0.3$ is more typical.
 
 ## connections
 
@@ -63,17 +59,6 @@ which is just $L(\text{H}\alpha)$ calibration scaled by $1/8.7$. in reality, $f_
 - Mason et al. 2018 (reionization use)
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Lyman-alpha emitter|500](https://commons.wikimedia.org/wiki/Special:FilePath/Lyman_Alpha_Blob.jpg?width=600)
-*Lead figure of the Wikipedia article Lyman-alpha emitter* ([Commons file page](https://commons.wikimedia.org/wiki/File:Lyman_Alpha_Blob.jpg), Left panel: D.Alexander et al. S.Chapman et al. T.Hayashino et al. J.Geach et al. Right Illustration: M.Weiss, Public domain, as used on the Wikipedia article [Lyman-alpha emitter](https://en.wikipedia.org/wiki/Lyman-alpha_emitter))
-
-- **Lyman-alpha emitter**. "A Lyman-alpha emitter (LAE) is a type of distant galaxy that emits Lyman-alpha radiation from neutral hydrogen. Most known LAEs are extremely distant, and because of the finite travel time of light they provide glimpses into the history of the universe. They are thought to be the progenitors of most modern Milky Way type galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Lyman-alpha_emitter))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

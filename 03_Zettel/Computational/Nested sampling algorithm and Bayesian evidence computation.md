@@ -40,24 +40,38 @@ $$\mathcal{Z} = \int_0^1 \mathcal{L}(X) \, dX$$
    at each step, the enclosed prior mass shrinks by an exponential factor:
    $$X_i = t_i X_{i-1}, \quad \langle \ln t_i \rangle = -\frac{1}{N_{\text{live}}} \implies X_i \approx \exp\left(-\frac{i}{N_{\text{live}}}\right)$$
 4. **termination**:
-   terminate when the remaining live points contribute negligibly to $\mathcal{Z}$ ($\Delta \mathcal{Z} < \text{tol}$).
+   terminate when the remaining live points contribute negligibly to $\mathcal{Z}$ ($\Delta \mathcal{Z} < \text{tol}$), then recycle the final $K$ live points with uniform shrinkage.
+5. **posteriors "for free"**:
+   each point's quadrature contribution $\hat{w}_i = \mathcal{L}_i \Delta X_i$ gives its posterior importance weight $\hat{p}_i = \hat{w}_i / \hat{\mathcal{Z}}$ directly proportional to the typical set.
 
 implemented in state-of-the-art astrophysical packages:
 - `MultiNest`: partitions multimodal likelihood surfaces using bounding ellipsoids.
 - `PolyChord`: uses slice sampling inside iso-likelihood contours, scaling efficiently to high dimensions ($D > 50$).
+- `dynesty`: dynamic nested sampling (Higson et al. 2017; Speagle 2020) varying live points $K_i$ via an allocation weight function $I(G, i)$.
 
 ## see also
 
-- Computational Astrophysics
-- 10 Nested Sampling and Evidence Computation
+- [[Computational_Astrophysics_MOC]]
+- [[10_Nested_Sampling_and_Evidence_Computation]]
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
 - [[Affine-Invariant Ensemble MCMC with emcee]]
+- [[Nested sampling as Lebesgue integration, the evidence as a one dimensional integral over prior volume]] (Astro-Statistics class version, 2026-12-02)
+- [[Live and dead points in nested sampling, the constrained prior draw and its falling acceptance]]
+- [[Nested sampling stopping criteria and recycling the final live points, exponential versus uniform shrinkage]]
+- [[Nested sampling uncertainties, KL divergence error scaling and single-run strand bootstrapping]]
+- [[Constrained prior sampling in nested sampling, MultiNest bounding ellipsoids against PolyChord slice sampling]]
+- [[Dynamic nested sampling, adaptive live-point allocation and the dynesty weight function]]
+- 2026-12-14 Comp Astro L13
 
 
+
+## Vault Connections
+
+- **Prof source**: POD_CA26_Lecture7_Nested_Sampling.pdf (174 slides), POD_CA25_Lecture7_Nested_Sampling.pdf (185 slides) and POD_CA25_Lecture6_Bayesian_methods.pdf
 
 ## Linked References
 
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
-- Computational Astrophysics
+- [[Computational_Astrophysics_MOC]]
 
 

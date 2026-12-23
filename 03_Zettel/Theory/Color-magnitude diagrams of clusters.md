@@ -2,7 +2,7 @@
 layout: "default"
 title: "Color-magnitude diagrams of clusters"
 ---
-![Pasted image 20260914195153.png](../../assets/images/Pasted%20image%2020260914195153.png)
+![Pasted image 20260914195153](../../assets/images/Pasted%20image%2020260914195153.png)
 a **color-magnitude diagram** (CMD) is the observational version of the [[HR diagram]]: $M_V$ (or $M_X$) vs a color (e.g. $B-V$, $g-r$, or $V-I$). for stellar **clusters** specifically, all stars share the same age, metallicity, and distance, so a cluster CMD is a direct diagnostic of all four parameters: age, $Z$, distance modulus, and reddening. milone et al. 2025 (A&A 696, 221) provides the modern reference CMD for NGC 6397 ($\sim 13.5$ Gyr), used as the canonical example throughout the course.
 
 ## why clusters
@@ -114,16 +114,16 @@ mixed-age, metal-poor populations. CMDs show extended MS + RGB + multiple turnof
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-065.png](../../assets/images/obs_stars-065.png)
+![obs stars-065](../../assets/images/obs_stars-065.png)
 *Star clusters as natural laboratories: coeval, chemically homogeneous, same distance.*
 
-![obs_stars-066.png](../../assets/images/obs_stars-066.png)
+![obs stars-066](../../assets/images/obs_stars-066.png)
 *Open clusters (galactic clusters): Pop I, young, metal-rich, located in galactic disk.*
 
-![obs_stars-067.png](../../assets/images/obs_stars-067.png)
+![obs stars-067](../../assets/images/obs_stars-067.png)
 *Globular clusters: Pop II, ancient (10-13 Gyr), metal-poor, spherically distributed in halo.*
 
-![obs_stars-068.png](../../assets/images/obs_stars-068.png)
+![obs stars-068](../../assets/images/obs_stars-068.png)
 *Composite CMD of open clusters of varying ages (Pleiades, Hyades, Praesepe, M67, NGC 188).*
 
 ---
@@ -134,98 +134,89 @@ mixed-age, metal-poor populations. CMDs show extended MS + RGB + multiple turnof
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![L01_p14_CMD_evolutionary_phases-14.png](../../assets/images/L01_p14_CMD_evolutionary_phases-14.png)
+![L01 p14 CMD evolutionary phases-14](../../assets/images/L01_p14_CMD_evolutionary_phases-14.png)
 *Figure P01-01: L01_p14_CMD_evolutionary_phases-14.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![L01_p23_stellar_pop_I_II-23.png](../../assets/images/L01_p23_stellar_pop_I_II-23.png)
+![L01 p23 stellar pop I II-23](../../assets/images/L01_p23_stellar_pop_I_II-23.png)
 *Figure P01-02: L01_p23_stellar_pop_I_II-23.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_01.png](../../assets/images/LAntonino_p01_01.png)
+![LAntonino p01 01](../../assets/images/LAntonino_p01_01.png)
 *Figure P01-03: LAntonino_p01_01.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_02.png](../../assets/images/LAntonino_p01_02.png)
+![LAntonino p01 02](../../assets/images/LAntonino_p01_02.png)
 *Figure P01-04: LAntonino_p01_02.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_03.png](../../assets/images/LAntonino_p01_03.png)
+![LAntonino p01 03](../../assets/images/LAntonino_p01_03.png)
 *Figure P01-05: LAntonino_p01_03.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_04.png](../../assets/images/LAntonino_p01_04.png)
+![LAntonino p01 04](../../assets/images/LAntonino_p01_04.png)
 *Figure P01-06: LAntonino_p01_04.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_05.png](../../assets/images/LAntonino_p01_05.png)
+![LAntonino p01 05](../../assets/images/LAntonino_p01_05.png)
 *Figure P01-07: LAntonino_p01_05.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_06.png](../../assets/images/LAntonino_p01_06.png)
+![LAntonino p01 06](../../assets/images/LAntonino_p01_06.png)
 *Figure P01-08: LAntonino_p01_06.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_07.png](../../assets/images/LAntonino_p01_07.png)
+![LAntonino p01 07](../../assets/images/LAntonino_p01_07.png)
 *Figure P01-09: LAntonino_p01_07.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_08.png](../../assets/images/LAntonino_p01_08.png)
+![LAntonino p01 08](../../assets/images/LAntonino_p01_08.png)
 *Figure P01-10: LAntonino_p01_08.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_09.png](../../assets/images/LAntonino_p01_09.png)
+![LAntonino p01 09](../../assets/images/LAntonino_p01_09.png)
 *Figure P01-11: LAntonino_p01_09.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_10.png](../../assets/images/LAntonino_p01_10.png)
+![LAntonino p01 10](../../assets/images/LAntonino_p01_10.png)
 *Figure P01-12: LAntonino_p01_10.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_11.png](../../assets/images/LAntonino_p01_11.png)
+![LAntonino p01 11](../../assets/images/LAntonino_p01_11.png)
 *Figure P01-13: LAntonino_p01_11.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_12.png](../../assets/images/LAntonino_p01_12.png)
+![LAntonino p01 12](../../assets/images/LAntonino_p01_12.png)
 *Figure P01-14: LAntonino_p01_12.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_13.png](../../assets/images/LAntonino_p01_13.png)
+![LAntonino p01 13](../../assets/images/LAntonino_p01_13.png)
 *Figure P01-15: LAntonino_p01_13.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_14.png](../../assets/images/LAntonino_p01_14.png)
+![LAntonino p01 14](../../assets/images/LAntonino_p01_14.png)
 *Figure P01-16: LAntonino_p01_14.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_15.png](../../assets/images/LAntonino_p01_15.png)
+![LAntonino p01 15](../../assets/images/LAntonino_p01_15.png)
 *Figure P01-17: LAntonino_p01_15.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_16.png](../../assets/images/LAntonino_p01_16.png)
+![LAntonino p01 16](../../assets/images/LAntonino_p01_16.png)
 *Figure P01-18: LAntonino_p01_16.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_17.png](../../assets/images/LAntonino_p01_17.png)
+![LAntonino p01 17](../../assets/images/LAntonino_p01_17.png)
 *Figure P01-19: LAntonino_p01_17.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_18.png](../../assets/images/LAntonino_p01_18.png)
+![LAntonino p01 18](../../assets/images/LAntonino_p01_18.png)
 *Figure P01-20: LAntonino_p01_18.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_19.png](../../assets/images/LAntonino_p01_19.png)
+![LAntonino p01 19](../../assets/images/LAntonino_p01_19.png)
 *Figure P01-21: LAntonino_p01_19.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_20.png](../../assets/images/LAntonino_p01_20.png)
+![LAntonino p01 20](../../assets/images/LAntonino_p01_20.png)
 *Figure P01-22: LAntonino_p01_20.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_21.png](../../assets/images/LAntonino_p01_21.png)
+![LAntonino p01 21](../../assets/images/LAntonino_p01_21.png)
 *Figure P01-23: LAntonino_p01_21.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_22.png](../../assets/images/LAntonino_p01_22.png)
+![LAntonino p01 22](../../assets/images/LAntonino_p01_22.png)
 *Figure P01-24: LAntonino_p01_22.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_23.png](../../assets/images/LAntonino_p01_23.png)
+![LAntonino p01 23](../../assets/images/LAntonino_p01_23.png)
 *Figure P01-25: LAntonino_p01_23.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_24.png](../../assets/images/LAntonino_p01_24.png)
+![LAntonino p01 24](../../assets/images/LAntonino_p01_24.png)
 *Figure P01-26: LAntonino_p01_24.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
-![LAntonino_p01_25.png](../../assets/images/LAntonino_p01_25.png)
+![LAntonino p01 25](../../assets/images/LAntonino_p01_25.png)
 *Figure P01-27: LAntonino_p01_25.png - Observational data, CMD morphology, and diagnostics from Lecture 01 - Reading the CMD I: Morphology & Clusters.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Hertzsprung–Russell diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/HRDiagram.png?width=600)
-*Lead figure of the Wikipedia article Hertzsprung–Russell diagram* ([Commons file page](https://commons.wikimedia.org/wiki/File:HRDiagram.png), Richard Powell, CC BY-SA 2.5, as used on the Wikipedia article [Hertzsprung–Russell diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
-
-- **Hertzsprung–Russell diagram**. "A Hertzsprung–Russell diagram (abbreviated as H–R diagram, HR diagram or HRD) is a scatter plot of stars showing the relationship between the stars' absolute magnitudes or luminosities and their stellar classifications or effective temperatures. It is also sometimes called a color magnitude diagram." ([Wikipedia](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age dating from the WD luminosity function]]
@@ -281,4 +272,5 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Yellow stragglers and sub-subgiants]]
 - [[Observational_Astrophysics_MOC]]
 - [[Stellar_Astrophysics_MOC]]
+
 

@@ -86,26 +86,20 @@ for the Sun: $4600 \times (0.435 + 0.821) = 5780$ K.
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-065.png](../../assets/images/obs_rad-065.png)
+![obs rad-065](../../assets/images/obs_rad-065.png)
 *Color index definition: C_12 = m1 - m2 = -2.5 log10(F1 / F2) + const.*
 
-![obs_rad-066.png](../../assets/images/obs_rad-066.png)
+![obs rad-066](../../assets/images/obs_rad-066.png)
 *B - V color index as direct proxy for stellar surface temperature.*
 
-![obs_rad-067.png](../../assets/images/obs_rad-067.png)
+![obs rad-067](../../assets/images/obs_rad-067.png)
 *Color indices of blackbodies: asymptotic limit as T -> infinity.*
 
-![obs_rad-068.png](../../assets/images/obs_rad-068.png)
+![obs rad-068](../../assets/images/obs_rad-068.png)
 *Color-color diagrams (e.g. U-B vs B-V) for stellar classification and reddening determination.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Color index**. "In astronomy, the color index is a simple numerical expression that determines the color of an object, which in the case of a star gives its temperature. The lower the color index, the more blue (or hotter) the object is. Conversely, the higher the color index, the more red (or cooler) the object is." ([Wikipedia](https://en.wikipedia.org/wiki/Color_index))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color-magnitude diagrams of clusters]]
@@ -114,4 +108,5 @@ for the Sun: $4600 \times (0.435 + 0.821) = 5780$ K.
 - [[Photometric system conversion and color terms]]
 - [[Pogson magnitudes and flux relation]]
 - [[Observational_Astrophysics_MOC]]
+
 

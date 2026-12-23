@@ -6,17 +6,17 @@ how do stars form from diffuse gas? star formation begins inside cold, dense **G
 
 Sir James Jeans (1902) formulated the classical theory of **gravitational instability**: under what conditions does an infinitesimal density perturbation in a self-gravitating gas cloud grow exponentially, overcoming thermal gas pressure and causing the cloud to collapse into protostars?
 
-![stellar-35.png](../../assets/images/stellar-35.png)
+![stellar-35](../../assets/images/stellar-35.png)
 
-![stellar-36.png](../../assets/images/stellar-36.png)
+![stellar-36](../../assets/images/stellar-36.png)
 
-![stellar-37.png](../../assets/images/stellar-37.png)
+![stellar-37](../../assets/images/stellar-37.png)
 
-![stellar-38.png](../../assets/images/stellar-38.png)
+![stellar-38](../../assets/images/stellar-38.png)
 
-![stellar-39.png](../../assets/images/stellar-39.png)
+![stellar-39](../../assets/images/stellar-39.png)
 
-![stellar-40.png](../../assets/images/stellar-40.png)
+![stellar-40](../../assets/images/stellar-40.png)
 
 ---
 
@@ -35,13 +35,13 @@ the system is governed by the three fundamental equations of hydrodynamics:
    $$P = P(\rho) \implies dP = c_s^2 \, d\rho, \qquad c_s = \sqrt{\frac{\gamma k_B T}{\mu m_H}}$$
    where $c_s$ is the acoustic sound speed.
 
-![stellar-41.png](../../assets/images/stellar-41.png)
+![stellar-41](../../assets/images/stellar-41.png)
 
-![stellar-42.png](../../assets/images/stellar-42.png)
+![stellar-42](../../assets/images/stellar-42.png)
 
-![stellar-43.png](../../assets/images/stellar-43.png)
+![stellar-43](../../assets/images/stellar-43.png)
 
-![stellar-44.png](../../assets/images/stellar-44.png)
+![stellar-44](../../assets/images/stellar-44.png)
 
 ---
 
@@ -56,13 +56,13 @@ two competing physical timescales govern the cloud:
 - if $t_s < t_{\text{ff}}$: pressure communicates faster than gravity can pull $\implies$ stable acoustic oscillations (sound waves).
 - if $t_{\text{ff}} < t_s$: gravity pulls faster than pressure can respond $\implies$ runaway gravitational collapse!
 
-![stellar-45.png](../../assets/images/stellar-45.png)
+![stellar-45](../../assets/images/stellar-45.png)
 
-![stellar-46.png](../../assets/images/stellar-46.png)
+![stellar-46](../../assets/images/stellar-46.png)
 
-![stellar-47.png](../../assets/images/stellar-47.png)
+![stellar-47](../../assets/images/stellar-47.png)
 
-![stellar-48.png](../../assets/images/stellar-48.png)
+![stellar-48](../../assets/images/stellar-48.png)
 
 ---
 
@@ -83,13 +83,13 @@ $$\frac{\partial^2\rho_1}{\partial t^2} = -\rho_0 \vec{\nabla}\cdot\left(\frac{\
 substituting the Poisson equation $\nabla^2\Phi_1 = 4\pi G \rho_1$ yields the **master wave equation for self-gravitating perturbations**:
 $$\boxed{\, \frac{\partial^2\rho_1}{\partial t^2} - c_s^2 \nabla^2\rho_1 - 4\pi G \rho_0 \rho_1 = 0 \,}$$
 
-![stellar-49.png](../../assets/images/stellar-49.png)
+![stellar-49](../../assets/images/stellar-49.png)
 
-![stellar-50.png](../../assets/images/stellar-50.png)
+![stellar-50](../../assets/images/stellar-50.png)
 
-![stellar-51.png](../../assets/images/stellar-51.png)
+![stellar-51](../../assets/images/stellar-51.png)
 
-![stellar-52.png](../../assets/images/stellar-52.png)
+![stellar-52](../../assets/images/stellar-52.png)
 
 ### the plane-wave solution
 substituting a Fourier plane-wave mode $\rho_1(\vec{r}, t) = A \, e^{i(\vec{k}\cdot\vec{r} - \omega t)}$:
@@ -98,9 +98,9 @@ $$-\omega^2 + c_s^2 k^2 - 4\pi G \rho_0 = 0$$
 yielding the famous **Jeans dispersion relation**:
 $$\boxed{\, \omega^2 = k^2 c_s^2 - 4\pi G \rho_0 \,}$$
 
-![stellar-53.png](../../assets/images/stellar-53.png)
+![stellar-53](../../assets/images/stellar-53.png)
 
-![stellar-54.png](../../assets/images/stellar-54.png)
+![stellar-54](../../assets/images/stellar-54.png)
 
 ---
 
@@ -130,15 +130,15 @@ $$M_J = \frac{4\pi}{3} \rho_0 \left(\frac{\lambda_J}{2}\right)^3 = \frac{\pi}{6}
 
 $$\boxed{\, M_J = \frac{\pi^{5/2}}{6} \left(\frac{k_B T}{G \mu m_H}\right)^{3/2} \rho_0^{-1/2} \propto T^{3/2} \, \rho_0^{-1/2} \,}$$
 
-![stellar-55.png](../../assets/images/stellar-55.png)
+![stellar-55](../../assets/images/stellar-55.png)
 
-![stellar-56.png](../../assets/images/stellar-56.png)
+![stellar-56](../../assets/images/stellar-56.png)
 
-![stellar-57.png](../../assets/images/stellar-57.png)
+![stellar-57](../../assets/images/stellar-57.png)
 
-![stellar-58.png](../../assets/images/stellar-58.png)
+![stellar-58](../../assets/images/stellar-58.png)
 
-![stellar-59.png](../../assets/images/stellar-59.png)
+![stellar-59](../../assets/images/stellar-59.png)
 
 ---
 
@@ -153,7 +153,7 @@ $$2K < \lvert U\rvert \implies 3 \frac{M}{\mu m_H} k_B T < \frac{3}{5} \frac{G M
 
 substituting $R = \left(\frac{3M}{4\pi\rho_0}\right)^{1/3}$ yields $M > M_J \propto T^{3/2} \rho_0^{-1/2}$ (up to a factor of order unity).
 
-![stellar-60.png](../../assets/images/stellar-60.png)
+![stellar-60](../../assets/images/stellar-60.png)
 
 ---
 
@@ -168,11 +168,11 @@ fragmentation terminates when the density becomes high enough that the core beco
 
 modern sub-millimeter interferometers like **ALMA** directly image these collapsing cores and their circumstellar protoplanetary disks both face-on and edge-on.
 
-![stellar-61.png](../../assets/images/stellar-61.png)
+![stellar-61](../../assets/images/stellar-61.png)
 
-![stellar-62.png](../../assets/images/stellar-62.png)
+![stellar-62](../../assets/images/stellar-62.png)
 
-![stellar-63.png](../../assets/images/stellar-63.png)
+![stellar-63](../../assets/images/stellar-63.png)
 
 ---
 
@@ -207,18 +207,12 @@ the free-fall time is $t_{\rm ff} = \sqrt{3\pi/32G\rho} = 1.1 \times 10^{13}$ s,
 - [[Jeans analysis in expanding universe]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Interstellar medium components and gas cycle]]
 - [[Jeans analysis in expanding universe]]
 - [[Pre-main sequence evolution and protostars]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

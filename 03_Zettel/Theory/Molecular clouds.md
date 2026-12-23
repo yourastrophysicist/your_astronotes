@@ -141,7 +141,7 @@ The virial parameter $\alpha_{\text{vir}} \equiv 5 \sigma_v^2 R / (G M) \approx 
 
 ### Graph 1. Larson's Linewidth-Size Scaling Relation
 
-![larson_linewidth_size.png](../../assets/images/larson_linewidth_size.png)
+![larson linewidth size](../../assets/images/larson_linewidth_size.png)
 
 *Linewidth-size relation: Larson (1981), σ = 1.10 L^0.38 km/s, and Solomon et al. (1987), σ = 0.72 S^0.5 km/s, with L and S in pc. Turbulence dominates over the thermal sound speed above about 0.1 pc.*
 
@@ -151,7 +151,7 @@ Presentation notes for the blackboard
 
 ### Graph 2. The Metallicity Dependence of the CO Conversion Factor $\alpha_{\text{CO}}$
 
-![alpha_co_metallicity.png](../../assets/images/alpha_co_metallicity.png)
+![alpha co metallicity](../../assets/images/alpha_co_metallicity.png)
 
 *CO-to-H₂ conversion factor against metallicity. The Milky Way value 4.35 M☉ (K km/s pc²)⁻¹ at solar O/H (Bolatto, Wolfire & Leroy 2013, [arXiv:1301.3498](https://arxiv.org/abs/1301.3498)) scaled by the range of published power laws, Z⁻¹ to Z⁻². Starbursts and ULIRGs sit near 0.8 (Downes & Solomon 1998).*
 
@@ -188,30 +188,20 @@ Key quantitative takeaways for the blackboard
 
 ## Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_ism-13.png](../../assets/images/gal_ism-13.png)
+![gal ism-13](../../assets/images/gal_ism-13.png)
 
-![gal_ism-14.png](../../assets/images/gal_ism-14.png)
+![gal ism-14](../../assets/images/gal_ism-14.png)
 
-![gal_ism-15.png](../../assets/images/gal_ism-15.png)
+![gal ism-15](../../assets/images/gal_ism-15.png)
 
-![gal_ism-16.png](../../assets/images/gal_ism-16.png)
+![gal ism-16](../../assets/images/gal_ism-16.png)
 
-![gal_ism-17.png](../../assets/images/gal_ism-17.png)
+![gal ism-17](../../assets/images/gal_ism-17.png)
 
-![gal_ism-18.png](../../assets/images/gal_ism-18.png)
+![gal ism-18](../../assets/images/gal_ism-18.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Molecular cloud|500](https://commons.wikimedia.org/wiki/Special:FilePath/LH_95.jpg?width=600)
-*LH 95 stellar nursery in the Large Magellanic Cloud* ([Commons file page](https://commons.wikimedia.org/wiki/File:LH_95.jpg), NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration, Public domain, as used on the Wikipedia article [Molecular cloud](https://en.wikipedia.org/wiki/Molecular_cloud))
-
-- **Molecular cloud**. "A molecular cloud—sometimes called a stellar nursery if star formation is occurring within—is a type of interstellar cloud of which the density and size permit absorption nebulae, the formation of molecules (most commonly molecular hydrogen, H2), and the formation of H II regions. This is in contrast to other areas of the interstellar medium that contain predominantly ionized gas." ([Wikipedia](https://en.wikipedia.org/wiki/Molecular_cloud))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[H I regions]]
@@ -219,4 +209,5 @@ Key quantitative takeaways for the blackboard
 - [[Photodissociation regions PDRs]]
 - [[Schmidt-Kennicutt law]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

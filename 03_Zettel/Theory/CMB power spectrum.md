@@ -20,7 +20,7 @@ projected onto the sky today via the transverse comoving distance $d_M(z_\ast)$ 
 $$\theta_* = \frac{r_s(z_*)}{d_M(z_*)} \approx 0.01041\,\text{rad} \approx 0.60^\circ \quad (100\theta_* = 1.0409 \text{ in Planck 2018})$$
 the acoustic spacing is $\ell_A = \pi/\theta_\ast \approx 302$, and phase-shifting by the gravitational potential puts the **first peak** at $\ell_1 \approx 220$ (first maximum compression), the **second peak** at $\ell_2 \approx 540$ (first rarefaction), and the **third peak** at $\ell_3 \approx 800$ (second compression).
 
-![obscos_deck_ch6b_s27.png](../../assets/images/obscos_deck_ch6b_s27.png)
+![obscos deck ch6b s27](../../assets/images/obscos_deck_ch6b_s27.png)
 *Dependence of the first acoustic peak multipole $\ell_1$ on geometry and $d_A(z_\ast)$ across three cosmological models: (a) flat $\Lambda$CDM ($\Omega_m=0.3, \Omega_\Lambda=0.7 \implies \ell \approx 227$), (b) Einstein-de Sitter ($\Omega_m=1, \Omega_\Lambda=0 \implies \ell \approx 100$ in the slide's estimate), and (c) open ($\Omega_m=0.3, \Omega_\Lambda=0 \implies \ell \approx 500$). Note slide label slip: "Einstein-de Sitter" is printed beside row (c) instead of row (b) (Chapter 6-b slides, slide 27).*
 
 ## parameter sensitivities (Chapter 6-b, slides 26-28)
@@ -31,10 +31,10 @@ the acoustic spacing is $\ell_A = \pi/\theta_\ast \approx 302$, and phase-shifti
 - **spectral tilt $n_s$ and amplitude $A_s$:** set the overall slope ($n_s = 0.9649 \pm 0.0042$) and height ($A_s e^{-2\tau}$).
 - **reionisation optical depth $\tau$:** damps all high-$\ell$ peaks by $e^{-2\tau}$, broken from $A_s$ by the low-$\ell$ EE polarisation bump.
 
-![planck_TT_spectrum.png](../../assets/images/planck_TT_spectrum.png)
+![planck TT spectrum](../../assets/images/planck_TT_spectrum.png)
 *Planck 2018 CMB temperature angular power spectrum $\mathcal{D}_\ell^{TT}$ against multipole $\ell \in [2, 2500]$, showing the Sachs-Wolfe plateau, acoustic peaks at $\ell \approx 220, 540, 800$, and Silk damping tail (Planck 2018 VI, arXiv:1807.06209).*
 
-![planck_TE_spectrum.png](../../assets/images/planck_TE_spectrum.png)
+![planck TE spectrum](../../assets/images/planck_TE_spectrum.png)
 *Planck 2018 temperature-E-mode cross-correlation spectrum $\mathcal{D}_\ell^{TE}$, confirming adiabatic acoustic oscillations out of phase with velocity perturbations (Planck 2018 VI, arXiv:1807.06209).*
 
 ## what the professor stresses
@@ -75,18 +75,6 @@ the acoustic spacing is $\ell_A = \pi/\theta_\ast \approx 302$, and phase-shifti
 - [[ΛCDM current parameters]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Cosmic microwave background|500](https://commons.wikimedia.org/wiki/Special:FilePath/Cosmic_Microwave_Background_%28CMB%29.jpeg?width=600)
-*This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature fluctuations that correspond to regions of slightly different densities* ([Commons file page](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_%28CMB%29.jpeg), ESA and the Planck Collaboration, CC BY 4.0, as used on the Wikipedia article [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-
-- **Cosmic microwave background**. "The cosmic microwave background (CMB, CMBR), or relic radiation, is microwave radiation that fills all space in the observable universe. With a standard optical telescope, the background space between stars and galaxies is almost completely dark. However, a sufficiently sensitive radio telescope detects a faint background glow that is almost uniform and is not associated with any star, galaxy, or other object." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Angular diameter distance]]

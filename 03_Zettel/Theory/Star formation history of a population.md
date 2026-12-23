@@ -80,33 +80,26 @@ the cosmic star formation rate density peaked at $z \approx 1.9$ ("cosmic noon",
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_stars-101.png](../../assets/images/obs_stars-101.png)
+![obs stars-101](../../assets/images/obs_stars-101.png)
 *Star Formation History (SFH) psi(t): star formation rate as a function of cosmic time.*
 
-![obs_stars-102.png](../../assets/images/obs_stars-102.png)
+![obs stars-102](../../assets/images/obs_stars-102.png)
 *Parametric SFH models: exponentially declining tau-models psi(t) proportional to exp(-t/tau).*
 
-![obs_stars-103.png](../../assets/images/obs_stars-103.png)
+![obs stars-103](../../assets/images/obs_stars-103.png)
 *Delayed tau-models: psi(t) proportional to t * exp(-t/tau) matching early growth and late quenching.*
 
-![obs_stars-104.png](../../assets/images/obs_stars-104.png)
+![obs stars-104](../../assets/images/obs_stars-104.png)
 *Constant star formation and instantaneous burst (delta-function) models.*
 
-![obs_stars-105.png](../../assets/images/obs_stars-105.png)
+![obs stars-105](../../assets/images/obs_stars-105.png)
 *Specific Star Formation Rate (sSFR = SFR / M_*) and galaxy star-forming main sequence.*
 
-![obs_stars-106.png](../../assets/images/obs_stars-106.png)
+![obs stars-106](../../assets/images/obs_stars-106.png)
 *Summary of stellar population synthesis foundations.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -121,4 +114,5 @@ the cosmic star formation rate density peaked at $z \approx 1.9$ ("cosmic noon",
 - [[Stellar population synthesis]]
 - [[UV SFR tracer]]
 - [[Observational_Astrophysics_MOC]]
+
 

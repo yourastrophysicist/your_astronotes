@@ -189,59 +189,50 @@ a star observed at $z = 60^\circ$ in the V band. the airmass is $X = \sec 60^\ci
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_atm-01.png](../../assets/images/obs_atm-01.png)
+![obs atm-01](../../assets/images/obs_atm-01.png)
 *Title slide, Topic 2 "The Earth atmosphere" (2025 deck, slide 1; same as 2026 slide 1).*
 
-![obs_atm-02.png](../../assets/images/obs_atm-02.png)
+![obs atm-02](../../assets/images/obs_atm-02.png)
 *Motivation: what the atmosphere decides for ground-based astronomy (2025 deck, slide 2; 2026 slide 2).*
 
-![obs_atm-03.png](../../assets/images/obs_atm-03.png)
+![obs atm-03](../../assets/images/obs_atm-03.png)
 *Vertical structure: ideal gas plus hydrostatic equilibrium give the barometric law $P = P_0 e^{-h/H}$, $H = RT/(\mu g)$ (2025 deck, slide 3; 2026 slide 3).*
 
-![obs_atm-04.png](../../assets/images/obs_atm-04.png)
+![obs atm-04](../../assets/images/obs_atm-04.png)
 *Jupiter occultation: measured $H = 23.5$ km with $g = 24.79$ m s$^{-2}$ gives $\mu = 2.35\,m_p$, an H$_2$ + He mix (2025 deck, slide 4; 2026 slide 4).*
 
-![obs_atm-05.png](../../assets/images/obs_atm-05.png)
+![obs atm-05](../../assets/images/obs_atm-05.png)
 *Barometric law for the Earth atmosphere, valid up to about 90 km (2025 deck, slide 5; 2026 slide 5).*
 
-![obs_atm-06.png](../../assets/images/obs_atm-06.png)
+![obs atm-06](../../assets/images/obs_atm-06.png)
 *Barometric law: $H \propto T$, so the atmosphere is thinner at the poles (2025 deck, slide 6; 2026 slide 6).*
 
-![obs_atm-07.png](../../assets/images/obs_atm-07.png)
+![obs atm-07](../../assets/images/obs_atm-07.png)
 *Planetary atmospheres: surface pressures of the terrestrial planets, gas giants, Titan (2025 deck, slide 7; 2026 slide 7).*
 
-![obs_atm-08.png](../../assets/images/obs_atm-08.png)
+![obs atm-08](../../assets/images/obs_atm-08.png)
 *Why are the atmospheres of planets so different? Atmosphere evolution (2025 deck, slide 8; 2026 slide 8).*
 
-![obs_atm-09.png](../../assets/images/obs_atm-09.png)
+![obs atm-09](../../assets/images/obs_atm-09.png)
 *Atmosphere losses: Jeans thermal escape, chemical sequestration (Urey), solar wind and UV (2025 deck, slide 9; 2026 slide 9).*
 
-![obs_atm-10.png](../../assets/images/obs_atm-10.png)
+![obs atm-10](../../assets/images/obs_atm-10.png)
 *Thermal loss: Maxwell-Boltzmann speeds vs escape velocity, $v_{\rm rms}(\mathrm{N_2}) \approx 0.5$ km/s against 11 km/s (2025 deck, slide 10; 2026 slide 10).*
 
-![obs_atm-45.png](../../assets/images/obs_atm-45.png)
+![obs atm-45](../../assets/images/obs_atm-45.png)
 *Asiago climate chart compared with Atacama (2025 deck, slide 45; 2026 slide 51).*
 
-![obs_atm-46.png](../../assets/images/obs_atm-46.png)
+![obs atm-46](../../assets/images/obs_atm-46.png)
 *Cold ocean: the Humboldt current off Chile (2025 deck, slide 46; 2026 slide 52).*
 
-![obs_atm-47.png](../../assets/images/obs_atm-47.png)
+![obs atm-47](../../assets/images/obs_atm-47.png)
 *A desert at 2000 m, above the clouds (2025 deck, slide 47; 2026 slide 53).*
 
-![obs_atm-48.png](../../assets/images/obs_atm-48.png)
+![obs atm-48](../../assets/images/obs_atm-48.png)
 *Sky transparency: Volcan Llullaillaco seen from Cerro Paranal, 188 km away (2025 deck, slide 48; 2026 slide 54).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Atmosphere of Earth|500](https://commons.wikimedia.org/wiki/Special:FilePath/Top_of_Atmosphere.jpg?width=600)
-*Lead figure of the Wikipedia article Atmosphere of Earth* ([Commons file page](https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg), NASA Earth Observatory, Public domain, as used on the Wikipedia article [Atmosphere of Earth](https://en.wikipedia.org/wiki/Atmosphere_of_Earth))
-
-- **Atmosphere of Earth**. "The atmosphere of Earth consists of a multi-layered gas mixture (commonly referred to as air) surrounding the Earth's planetary surface, which is retained by gravity. Like the atmospheres of other planets, Earth's atmosphere also contains variable quantities of suspended aerosols and particulates that create weather features such as clouds and hazes." ([Wikipedia](https://en.wikipedia.org/wiki/Atmosphere_of_Earth))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Adaptive optics overview]]
@@ -258,4 +249,5 @@ a star observed at $z = 60^\circ$ in the V band. the airmass is $X = \sec 60^\ci
 - [[Sky brightness]]
 - [[Atmospheric refraction]]
 - [[Observational_Astrophysics_MOC]]
+
 

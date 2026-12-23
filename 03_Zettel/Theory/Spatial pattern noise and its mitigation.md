@@ -38,10 +38,10 @@ example ([[2026_Detectors_SNR_problems]] Problem 5): $\mu_{\rm sky} = 21.5\text{
 
 ## course figures
 
-![obs26_ccd-25.png](../../assets/images/obs26_ccd-25.png)
+![obs26 ccd-25](../../assets/images/obs26_ccd-25.png)
 *Spatial pattern noise and the master CCD noise variance equation (Cassata, Observational Astrophysics 2026, slide 25).*
 
-![obs26_ccd-30.png](../../assets/images/obs26_ccd-30.png)
+![obs26 ccd-30](../../assets/images/obs26_ccd-30.png)
 *Limiting magnitude at S/N = 5 versus exposure time saturating above 10^4 s due to SPN (Cassata, Observational Astrophysics 2026, slide 30).*
 
 ## see also

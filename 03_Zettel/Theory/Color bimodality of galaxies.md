@@ -87,7 +87,7 @@ Two physical pathways govern galaxy quenching.
 
 When sketching the color bimodality diagram on the blackboard.
 
-![colour_magnitude_bimodality_model.png](../../assets/images/colour_magnitude_bimodality_model.png)
+![colour magnitude bimodality model](../../assets/images/colour_magnitude_bimodality_model.png)
 
 *Illustrative two-population model of the u − r colour-magnitude plane, using the slopes quoted here (red sequence −0.08, blue cloud −0.15) and the Strateva et al. (2001) divider u − r = 2.22. Right, the colour distribution at M_r = −20 is bimodal. Compare the measured SDSS distribution in Baldry et al. (2004), [arXiv:astro-ph/0309710](https://arxiv.org/abs/astro-ph/0309710).*
 
@@ -133,58 +133,49 @@ When sketching the color bimodality diagram on the blackboard.
 
 ## 8. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![baldry2004_LF_color.png](../../assets/images/baldry2004_LF_color.png)
+![baldry2004 LF color](../../assets/images/baldry2004_LF_color.png)
 *Separate luminosity functions for red sequence and blue cloud galaxies (Baldry et al. 2004).*
 
-![strateva2001_bimodality.png](../../assets/images/strateva2001_bimodality.png)
+![strateva2001 bimodality](../../assets/images/strateva2001_bimodality.png)
 *Color bimodality distribution in SDSS u - r from Strateva et al. (2001).*
 
-![gal_lf3-04.png](../../assets/images/gal_lf3-04.png)
+![gal lf3-04](../../assets/images/gal_lf3-04.png)
 *Double Gaussian fitting to color distributions at fixed absolute magnitude.*
 
-![gal_lf3-05.png](../../assets/images/gal_lf3-05.png)
+![gal lf3-05](../../assets/images/gal_lf3-05.png)
 *Transition magnitude - transition from blue-dominated to red-dominated at characteristic mass M* ~ 3 x 10^10 M_Sun.*
 
 ---
 
 ## 9. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_lf3-13.png](../../assets/images/gal_lf3-13.png)
+![gal lf3-13](../../assets/images/gal_lf3-13.png)
 
-![gal_lf3-14.png](../../assets/images/gal_lf3-14.png)
+![gal lf3-14](../../assets/images/gal_lf3-14.png)
 
-![gal_lf3-15.png](../../assets/images/gal_lf3-15.png)
+![gal lf3-15](../../assets/images/gal_lf3-15.png)
 
-![gal_lf3-16.png](../../assets/images/gal_lf3-16.png)
+![gal lf3-16](../../assets/images/gal_lf3-16.png)
 
-![gal_lf3-17.png](../../assets/images/gal_lf3-17.png)
+![gal lf3-17](../../assets/images/gal_lf3-17.png)
 
-![gal_lf3-18.png](../../assets/images/gal_lf3-18.png)
+![gal lf3-18](../../assets/images/gal_lf3-18.png)
 
-![gal_lf3-19.png](../../assets/images/gal_lf3-19.png)
+![gal lf3-19](../../assets/images/gal_lf3-19.png)
 
-![gal_lf3-20.png](../../assets/images/gal_lf3-20.png)
+![gal lf3-20](../../assets/images/gal_lf3-20.png)
 
-![gal_lf3-21.png](../../assets/images/gal_lf3-21.png)
+![gal lf3-21](../../assets/images/gal_lf3-21.png)
 
-![gal_lf3-22.png](../../assets/images/gal_lf3-22.png)
+![gal lf3-22](../../assets/images/gal_lf3-22.png)
+
+
 
 ## where it goes wrong
 
 - the two peaks are clearer in $u - r$ than in $g - r$, because $u$ is more sensitive to young stars.
 - a red galaxy can be dusty and star-forming, not passive. a second colour, like $V - J$, separates the two.
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Galaxy color–magnitude diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/Galaxy_color-magnitude_diagram-en.svg?width=600)
-*Galaxy color-magnitude diagram showing red sequence, green valley, and blue cloud* ([Commons file page](https://commons.wikimedia.org/wiki/File:Galaxy_color-magnitude_diagram-en.svg), Original: Joshua Schroeder Vector: M0tty, CC BY-SA 3.0, as used on the Wikipedia article [Galaxy color–magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram))
-
-- **Galaxy color–magnitude diagram**. "The galaxy color–magnitude diagram shows the relationship between absolute magnitude (a measure of luminosity) and mass of galaxies. A preliminary description of the three areas of this diagram was made in 2003 by Eric F." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -207,4 +198,5 @@ When sketching the color bimodality diagram on the blackboard.
 - [[Surveys to remember]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

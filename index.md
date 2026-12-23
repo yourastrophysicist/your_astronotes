@@ -12,7 +12,7 @@ title: "Master's Curriculum in Astrophysics & Cosmology"
   </p>
 </div>
 
-## The ten courses
+## The courses
 
 <div class="semester-grid">
 
@@ -44,6 +44,23 @@ title: "Master's Curriculum in Astrophysics & Cosmology"
         <li><a href="./04_Atlas/Astronomical_Interferometry_MOC.html"><strong>Astronomical Interferometry</strong></a><br><small>Prof. Mauro D'Onofrio</small></li>
         <li><a href="./04_Atlas/Observational_Cosmology_MOC.html"><strong>Observational Cosmology</strong></a><br><small>Prof. Giulia Rodighiero & Prof. Paolo Cassata</small></li>
         <li><a href="./04_Atlas/Astronomical_Spectroscopy_MOC.html"><strong>Astronomical Spectroscopy</strong></a><br><small>Prof. Stefano Ciroi</small></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- YEAR 2 SEMESTER 1 -->
+  <div class="semester-card">
+    <div class="semester-head">
+      <h3>Year 2, Semester 1 (in progress)</h3>
+    </div>
+    <div class="semester-body">
+      <ul>
+        <li><a href="./04_Atlas/Astro-Statistics_and_Cosmology_MOC.html"><strong>Astro-Statistics and Cosmology</strong></a><br><small>Prof. Michele Liguori</small></li>
+        <li><a href="./04_Atlas/Exoplanetary_Astrophysics_MOC.html"><strong>Exoplanetary Astrophysics</strong></a><br><small>Prof. Giampaolo Piotto</small></li>
+        <li><a href="./04_Atlas/Astrophysics_Laboratory_2_MOC.html"><strong>Astrophysics Laboratory 2</strong></a><br><small>Prof. Luca Malavolta &amp; Prof. Giampaolo Piotto</small></li>
+        <li><a href="./04_Atlas/Computational_Astrophysics_MOC.html"><strong>Computational Astrophysics</strong></a><br><small>Prof. Tiziano Zingales</small></li>
+        <li><a href="./04_Atlas/Fluid_and_Plasma_Dynamics_MOC.html"><strong>Fluid and Plasma Dynamics</strong></a><br><small>Prof. Maurizio Giacomin</small></li>
+        <li><a href="./04_Atlas/Gaia_DR4_MOC.html"><strong>Gaia DR4 study set</strong></a><br><small>Chapter and paper notes</small></li>
       </ul>
     </div>
   </div>

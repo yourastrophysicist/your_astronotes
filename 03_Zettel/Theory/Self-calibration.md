@@ -14,7 +14,8 @@ the procedure converges (usually in 3-5 iterations) to a self-consistent solutio
 
 ## the formal statement
 
-![Self-calibration.png](../../assets/images/Self-calibration.png)
+![Self-calibration](../../assets/images/Self-calibration.png)
+
 
 at antenna $i$, the *measured* visibility on baseline $ij$ is
 

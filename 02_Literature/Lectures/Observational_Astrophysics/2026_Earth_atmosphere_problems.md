@@ -3,8 +3,8 @@ layout: "default"
 title: "2026_Earth_atmosphere_problems"
 course: Observational Astrophysics
 sources:
-  - "C:\\Users\\snupido\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\Earth_Atmosphere_Problems_Student.pdf"
-  - "C:\\Users\\snupido\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\Earth_Atmosphere_Problems_Solutions.pdf"
+  - "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\Earth_Atmosphere_Problems_Student.pdf"
+  - "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\Earth_Atmosphere_Problems_Solutions.pdf"
 ---
 # Earth's Atmosphere - Problems and Worked Solutions (2026/27)
 

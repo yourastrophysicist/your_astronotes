@@ -160,7 +160,7 @@ This requires that $96\%$ of the total mass of the Local Group consists of non-l
 
 ## 5. Blackboard Blueprint and Observational Graph Literacy
 
-![local_group_timing_argument.png](../../assets/images/local_group_timing_argument.png)
+![local group timing argument](../../assets/images/local_group_timing_argument.png)
 
 *Timing argument computed here (Kahn & Woltjer 1959): a radial Kepler orbit r = a(1 − cos η), t = √(a³/GM)(η − sin η) that starts at r = 0 at the Big Bang and passes through today's r = 780 kpc and v = −123 km/s at t₀ = 13.8 Gyr. Solution: M_MW+M31 = 4.9×10¹² M☉, turnaround at 8.4 Gyr and 1.08 Mpc.*
 
@@ -205,30 +205,22 @@ This requires that $96\%$ of the total mass of the Local Group consists of non-l
 
 ## 8. Course Slides and Figures
 
-![gal_lg-01.png](../../assets/images/gal_lg-01.png)
+![gal lg-01](../../assets/images/gal_lg-01.png)
 *Figure 1 - Spatial distribution and 3D map of galaxies in the Local Group.*
 
-![gal_lg-06.png](../../assets/images/gal_lg-06.png)
+![gal lg-06](../../assets/images/gal_lg-06.png)
 *Figure 2 - Kinematics of M31 and the Milky Way approaching each other along the collision vector.*
 
-![gal_lg-12.png](../../assets/images/gal_lg-12.png)
+![gal lg-12](../../assets/images/gal_lg-12.png)
 *Figure 3 - The Kahn-Woltjer timing argument cycloid trajectory.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Local Group|500](https://commons.wikimedia.org/wiki/Special:FilePath/Local_Group_and_nearest_galaxies.jpg?width=600)
-*Local Group and nearest galaxies. The photos of galaxies are not to scale* ([Commons file page](https://commons.wikimedia.org/wiki/File:Local_Group_and_nearest_galaxies.jpg), Antonio Ciccolella, CC BY-SA 4.0, as used on the Wikipedia article [Local Group](https://en.wikipedia.org/wiki/Local_Group))
-
-- **Local Group**. "The Local Group is the galaxy group that includes the Milky Way, where Earth is located. It consists of two collections of galaxies in a "dumbbell" shape; the Milky Way and its satellite galaxies form one lobe, and the Andromeda Galaxy and its satellite galaxies constitute the other." ([Wikipedia](https://en.wikipedia.org/wiki/Local_Group))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Coma cluster]]
 - [[Dark matter in dwarf galaxies]]
 - [[Virgo cluster]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

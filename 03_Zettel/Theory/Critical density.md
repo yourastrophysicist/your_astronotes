@@ -72,17 +72,9 @@ permitted lines have $n_c \sim 10^{13}$ cm$^{-3}$ or higher. in nebular conditio
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-10_more_precise_calculations_made_with_the.png](../../assets/images/spec_notes_fig5-10_more_precise_calculations_made_with_the.png)
-*Figure 5.10 of Ciroi's notes: More precise calculations made with the IRAF task TEMDEN show slightly different limits of the [S II] emission line ratio. This curve is useful for estimating electron density when $10^2 < N_e < 10^4$ cm$^{-3}$.* (Ciroi's notes, p. 77)
+![spec notes fig5-10 more precise calculations made with the](../../assets/images/spec_notes_fig5-10_more_precise_calculations_made_with_the.png)
+*Figure 5.10 of Ciroi's notes: More precise calculations made with the IRAF task TEMDEN show slightly different limits of the [S II] emission line ratio. This curve is useful for estimating electron density when $10^2 < N_e < 10^4$ cm$^{-3}$.* (notes p. 77)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Forbidden mechanism**. "In spectroscopy, a forbidden mechanism (forbidden transition or forbidden line) is a spectral line associated with absorption or emission of photons by atomic nuclei, atoms, or molecules which undergo a transition that is not allowed by a particular selection rule but is allowed if the approximation associated with that rule is not made." ([Wikipedia](https://en.wikipedia.org/wiki/Forbidden_mechanism))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -97,6 +89,10 @@ permitted lines have $n_c \sim 10^{13}$ cm$^{-3}$ or higher. in nebular conditio
 - [[Spectroscopic Te diagnostics]]
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 77
 
 ## Linked References
 

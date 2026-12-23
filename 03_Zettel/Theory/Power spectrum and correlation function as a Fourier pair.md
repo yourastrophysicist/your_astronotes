@@ -54,7 +54,7 @@ checks:
 - large scales: $\xi \propto r^{-4}$ from [1.14] gives $n = 1$ (notes p. 1.28).
 - normalisation: $\sigma(R)$ from galaxies is close to unity at $R = 8\,h^{-1}$ Mpc, hence the choice of $\sigma_8$; the current evaluation in the notes is $\sigma_8 \simeq 0.78$ [1.45b] (slide 66, Fig. 20).
 
-![obscos_deck_ch1_s66.png](../../assets/images/obscos_deck_ch1_s66.png)
+![obscos deck ch1 s66](../../assets/images/obscos_deck_ch1_s66.png)
 *Variance $\sigma_R$ of the galaxy distribution against wavenumber $k$ (bottom axis) and radius $R$ (top axis), rising from about 0.1 at $k \sim 0.01$ to about 2 at $k \sim 1\,h$ Mpc$^{-1}$; the drawn guide lines mark the levels $\sigma_R \simeq 1$ and $\simeq 0.8$ near $k \sim 0.15\,h$ Mpc$^{-1}$. Next to it, "a more precise current evaluation of the parameter: $\sigma_8 \approx 0.78$" (Rodighiero slides, Chapter 1, slide 66; course notes Fig. 20, p. 1.37).*
 
 ## why $P(k)$ and not $\xi(r)$
@@ -88,8 +88,8 @@ likely oral questions:
 - [[Matter power spectrum and BAO]]
 - [[Mass fluctuation spectrum and the Harrison-Zeldovich spectrum]]
 - [[Galaxy power spectrum and Poisson shot noise]]
-- Power spectrum as the diagonal covariance in Fourier space, and the two step inference
-- Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations
+- [[Power spectrum as the diagonal covariance in Fourier space, and the two step inference]]
+- [[Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations]]
 - [[Observational_Cosmology_MOC]]
 
 ## sources

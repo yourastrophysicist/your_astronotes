@@ -106,5 +106,5 @@ these will yield ~10000 dynamical masses by ~2035, providing definitive empirica
 
 ### Observational & Instrumental Diagnostics
 
-![Binary_star_orbits.jpg](../../assets/images/Binary_star_orbits.jpg)
+![Binary star orbits](../../assets/images/Binary_star_orbits.jpg)
 *High-precision astrometric orbit reconstruction of close binary stars using interferometric visibility fringes and closure phase fitting.*

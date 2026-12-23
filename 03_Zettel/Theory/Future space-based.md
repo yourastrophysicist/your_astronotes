@@ -42,7 +42,8 @@ ambitious concept for 5-10 m baseline, $10^{12}$ contrast for direct *imaging* o
 
 ## the technical challenges
 
-![Future_space-based.jpg](../../assets/images/Future_space-based.jpg)
+![Future space-based](../../assets/images/Future_space-based.jpg)
+
 
 three:
 

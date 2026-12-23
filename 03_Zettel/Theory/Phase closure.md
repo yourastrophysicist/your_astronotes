@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Phase_closure.jpg](../../assets/images/Phase_closure.jpg)
+![Phase closure](../../assets/images/Phase_closure.jpg)
+
 
 Because the atmosphere adds random phase delays above each individual telescope, the absolute phase of any single baseline is corrupted. However, we can outsmart the atmosphere by forming closed loops of baselines. 
 

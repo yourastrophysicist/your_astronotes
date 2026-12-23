@@ -28,6 +28,8 @@ single-star photometric fits to 102 DEBCat eclipsing-binary primaries:
 
 the radius outliers are a binarity artefact, not a failure of the isochrones.
 
+![2610.01931 fig3 debcat radius bias](../../assets/images/2610.01931_fig3_debcat_radius_bias.png)
+*vines & ware (2026), fig. 3. the binned median (black) follows the expected rise with f₂, reaching about +40% near f₂ ≈ 0.47, close to the √2 estimate above.*
 
 ## screening with gaia RUWE
 
@@ -47,6 +49,7 @@ limits (my note): RUWE is only sensitive to binaries whose orbital wobble gaia c
 ## see also
 
 - [[Observational_Astrophysics_MOC]]
+- [[Exoplanetary_Astrophysics_MOC]]
 - [[Binary stars in CMD]]
 - [[Astrometric exoplanet detection and Gaia astrometry]]
 - [[Asteroseismic and eclipsing binary benchmark stars]]

@@ -67,7 +67,7 @@ if any rule is violated, identify whether it's M1 (parity preserved + $\Delta L 
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide20_stellar_spectra_n_m_e.png](../../assets/images/spec_slide20_stellar_spectra_n_m_e.png)
+![spec slide20 stellar spectra n m e](../../assets/images/spec_slide20_stellar_spectra_n_m_e.png)
 *Stellar spectra, absorption from level n to m, Na I lines, Ciroi's slides* (slide 20)
 <!-- /spec-figures -->
 
@@ -87,21 +87,15 @@ if any rule is violated, identify whether it's M1 (parity preserved + $\Delta L 
 
 ### Astronomical Spectroscopy Diagnostic Panels
 
-![spec_theory_p45.png](../../assets/images/spec_theory_p45.png)
+![spec theory p45](../../assets/images/spec_theory_p45.png)
 *Electric dipole (E1) selection rules: $\Delta \ell = \pm 1$, $\Delta L = 0, \pm 1$ ($L=0 \not\to 0$), $\Delta J = 0, \pm 1$ ($J=0 \not\to 0$), $\Delta S = 0$, and strict parity change.*
+
+
 
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 9, 10, 12, 13
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Selection rule**. "In physics and chemistry, a selection rule, or transition rule, formally constrains the possible transitions of a system from one quantum state to another. Selection rules have been derived for electromagnetic transitions in molecules, in atoms, in atomic nuclei, and so on. The selection rules may differ according to the technique used to observe the transition." ([Wikipedia](https://en.wikipedia.org/wiki/Selection_rule))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Absorption coefficient and oscillator strength]]
@@ -121,4 +115,5 @@ if any rule is violated, identify whether it's M1 (parity preserved + $\Delta L 
 - [[Two-photon emission]]
 - [[jj coupling]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

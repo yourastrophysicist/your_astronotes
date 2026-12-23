@@ -24,10 +24,14 @@ With $N = 30$ frames, the master bias contributes less than $5\%$ to the overall
 
 ## Related Notes
 - [[CCD Readout Noise and Output Amplifier]]
-- Malavolta 01 - Bias Analysis and Detector Calibration
+- [[Malavolta 01 - Bias Analysis and Detector Calibration]]
 - [[Laboratory Exercise - Bias Frame Calibration and RON Measurement]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture_13_10_2026.pdf, slides 11 to 12 and lecture01_bias_analysis.pdf, pp. 1 to 2
 
 ## Linked References
 
@@ -36,6 +40,6 @@ With $N = 30$ frames, the master bias contributes less than $5\%$ to the overall
 - [[CCD Dark Current and Thermal Generation]]
 - [[CCD Readout Noise and Output Amplifier]]
 - [[Janesick Photon Transfer Method for Gain and Readout Noise]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

@@ -14,7 +14,8 @@ VLTI/GRAVITY and the historical PIONIER instrument are the workhorses. CHARA con
 
 ## what is a YSO disk
 
-![Young_stellar_object_disks.jpg](../../assets/images/Young_stellar_object_disks.jpg)
+![Young stellar object disks](../../assets/images/Young_stellar_object_disks.jpg)
+
 
 a young star (T Tauri, Herbig Ae/Be) of age $< 10$ Myr has a circumstellar disk of gas and dust. the disk:
 - accretes onto the star (~$10^{-8}$ M_⊙/yr typical)

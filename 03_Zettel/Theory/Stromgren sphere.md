@@ -6,7 +6,7 @@ an **HII region** around a single ionising source has a **sharp boundary**: insi
 
 ## the canonical setup
 
-a hot star emits $Q_{\rm H,\,ion}$ ionising photons per second ($h\nu > 13.6$ eV). these stream into a uniform-density H gas (number density $n_H$, $T_e$). the ionising photons are absorbed in the gas, ionising H. the ionised gas recombines back, but as long as $\Gamma > $ recombination rate, gas stays ionised.
+a hot star emits $Q_{\rm H,\,ion}$ ionising photons per second ($h\nu > 13.6$ eV). these stream into a uniform-density H gas (number density $n_H$, $T_e$). the ionising photons are absorbed in the gas, ionising H. the ionised gas recombines back, but as long as $\Gamma >$ recombination rate, gas stays ionised.
 
 the **Strömgren sphere** is the volume in which all ionising photons are consumed by recombinations:
 $$Q_{\rm H,\,ion} = \int n_e n_p \alpha_B\,dV \approx (4\pi R_S^3/3)\,n_H^2 \alpha_B$$
@@ -47,6 +47,12 @@ for typical density. fast compared to stellar lifetime; HII regions are essentia
 
 after reaching $R_S$, the over-pressured ionised gas (factor $\sim 200\times$ pressure of the surrounding cold ISM, since $T$ jumps from $100$ K to $10^4$ K) drives an expansion shock outward, ploughing up neutral gas. eventually the HII region merges with the diffuse ionised gas of the galaxy.
 
+## oral exam notes (2026-12-17)
+
+in the 2026-12-17 - Astronomical Spectroscopy Oral Exam discussion of Fig. 8.1, Prof. Ciroi emphasised that $R_S$ is the **limit of ionisation** set by the ionising photon budget $Q_{\rm H,\,ion}$, **not** the physical outer edge of the gas cloud. outside $R_S$, neutral hydrogen ($\mathrm{H}^0$) can persist invisible in optical recombination light and observable in radio via the 21 cm H I line. this divides nebulae into two regimes (see [[Ionisation stratification]]):
+- **ionisation-bounded**: the gas cloud extends past $R_S$, so ionising photons run out first and an $\mathrm{H}^0$ envelope surrounds the $\mathrm{H}^+$ zone.
+- **matter-bounded**: a smaller or lower-column slab exposed to a strong ionising flux is completely ionised all the way to its physical edge, where matter ends before photons are exhausted.
+
 ## see also
 
 - Strömgren sphere derivation
@@ -58,3 +64,4 @@ after reaching $R_S$, the over-pressured ionised gas (factor $\sim 200\times$ pr
 - [[H II region spectroscopy]]
 - [[Ionisation parameter U]]
 - [[Case A vs Case B recombination]]
+- 2026-12-17 - Astronomical Spectroscopy Oral Exam

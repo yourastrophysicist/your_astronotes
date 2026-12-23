@@ -95,67 +95,60 @@ The Schechter function emerges naturally from the convolution of.
 
 ## astrophysics of galaxies figures and slides (Prof. Alessandro Pizzella)
 
-![blanton2003_LF_rband.png](../../assets/images/blanton2003_LF_rband.png)
+![blanton2003 LF rband](../../assets/images/blanton2003_LF_rband.png)
 *SDSS r-band galaxy luminosity function from Blanton et al. (2003) showing Schechter fit.*
 
-![gal_lf1-06.png](../../assets/images/gal_lf1-06.png)
+![gal lf1-06](../../assets/images/gal_lf1-06.png)
 *Paul Schechter (1976) analytic parameterization of the galaxy luminosity function.*
 
-![gal_lf1-07.png](../../assets/images/gal_lf1-07.png)
+![gal lf1-07](../../assets/images/gal_lf1-07.png)
 *Standard Schechter form - Phi(L) dL = (Phi* / L*) * (L / L*)^alpha * exp(-L / L*) dL.*
 
-![gal_lf1-08.png](../../assets/images/gal_lf1-08.png)
+![gal lf1-08](../../assets/images/gal_lf1-08.png)
 *Physical meaning of parameters - Phi* (normalization), L* (characteristic turnover luminosity), alpha (faint-end slope).*
 
-![gal_lf1-09.png](../../assets/images/gal_lf1-09.png)
+![gal lf1-09](../../assets/images/gal_lf1-09.png)
 *Faint-end power-law behavior for L << L* vs exponential cutoff for L >> L*.*
 
-![gal_lf1-10.png](../../assets/images/gal_lf1-10.png)
+![gal lf1-10](../../assets/images/gal_lf1-10.png)
 *Universal vs environment-dependent Schechter parameters (field vs cluster).*
 
 ---
 
 ## lecture slides and reference figures (Prof. Alessandro Pizzella)
 
-![gal_lf1-16.png](../../assets/images/gal_lf1-16.png)
+![gal lf1-16](../../assets/images/gal_lf1-16.png)
 
-![gal_lf1-17.png](../../assets/images/gal_lf1-17.png)
+![gal lf1-17](../../assets/images/gal_lf1-17.png)
 
-![gal_lf1-18.png](../../assets/images/gal_lf1-18.png)
+![gal lf1-18](../../assets/images/gal_lf1-18.png)
 
-![gal_lf1-19.png](../../assets/images/gal_lf1-19.png)
+![gal lf1-19](../../assets/images/gal_lf1-19.png)
 
-![gal_lf1-20.png](../../assets/images/gal_lf1-20.png)
+![gal lf1-20](../../assets/images/gal_lf1-20.png)
 
-![gal_lf1-21.png](../../assets/images/gal_lf1-21.png)
+![gal lf1-21](../../assets/images/gal_lf1-21.png)
 
-![gal_lf1-22.png](../../assets/images/gal_lf1-22.png)
+![gal lf1-22](../../assets/images/gal_lf1-22.png)
 
-![gal_lf1-23.png](../../assets/images/gal_lf1-23.png)
+![gal lf1-23](../../assets/images/gal_lf1-23.png)
 
-![gal_lf1-24.png](../../assets/images/gal_lf1-24.png)
+![gal lf1-24](../../assets/images/gal_lf1-24.png)
 
-![gal_lf1-25.png](../../assets/images/gal_lf1-25.png)
+![gal lf1-25](../../assets/images/gal_lf1-25.png)
 
-![gal_lf1-26.png](../../assets/images/gal_lf1-26.png)
+![gal lf1-26](../../assets/images/gal_lf1-26.png)
 
-![gal_lf1-27.png](../../assets/images/gal_lf1-27.png)
+![gal lf1-27](../../assets/images/gal_lf1-27.png)
 
-![gal_lf1-28.png](../../assets/images/gal_lf1-28.png)
+![gal lf1-28](../../assets/images/gal_lf1-28.png)
 
-![gal_lf1-29.png](../../assets/images/gal_lf1-29.png)
+![gal lf1-29](../../assets/images/gal_lf1-29.png)
 
-![gal_lf1-30.png](../../assets/images/gal_lf1-30.png)
+![gal lf1-30](../../assets/images/gal_lf1-30.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Luminosity function (astronomy)**. "In astronomy, a luminosity function gives the number of stars or galaxies per luminosity interval. Luminosity functions are used to study the properties of large groups or classes of objects, such as the stars in clusters or the galaxies in the Local Group. Note that the term "function" is slightly misleading, and the luminosity function might better be described as a luminosity distribution." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29))
-- **Shedding Light on the Galaxy Luminosity Function**. "From as early as the 1930s, astronomers have tried to quantify the statistical nature of the evolution and large-scale structure of galaxies by studying their luminosity distribution as a function of redshift - known as the galaxy luminosity function (LF)." ([arXiv:1106.2039](https://arxiv.org/abs/1106.2039))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[1Vmax estimator]]
@@ -173,4 +166,5 @@ The Schechter function emerges naturally from the convolution of.
 - [[UV luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

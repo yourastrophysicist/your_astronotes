@@ -4,7 +4,7 @@ title: "Radiative transport"
 ---
 a spherically symmetric, non-rotating, non-magnetic star in quasi-static equilibrium is governed by **the four differential equations of stellar structure**. these equations connect mass, pressure, temperature, and luminosity as functions of radial distance $r$ from the center.
 
-![stellar-20.png](../../assets/images/stellar-20.png)
+![stellar-20](../../assets/images/stellar-20.png)
 
 ---
 
@@ -21,7 +21,7 @@ $$\boxed{\, \frac{dP}{dr} = -\frac{G M(r) \rho(r)}{r^2} \,}$$
 where total pressure $P = P_{\text{gas}} + P_{\text{rad}} = \frac{\rho k_B T}{\mu m_H} + \frac{1}{3} a T^4$.
 - boundary conditions: $P(R) \approx 0$, and $P(0) = P_c$ (central pressure).
 
-![stellar-21.png](../../assets/images/stellar-21.png)
+![stellar-21](../../assets/images/stellar-21.png)
 
 ### 3. equation of energy conservation:
 the luminosity $L(r)$ flowing outward through a sphere of radius $r$ increases by the energy generated in the shell by nuclear fusion $\epsilon(r)$ (and gravitational contraction/expansion):
@@ -29,7 +29,7 @@ $$\boxed{\, \frac{dL}{dr} = 4\pi r^2 \rho(r) \left[\epsilon(r) - \epsilon_\nu + 
 where $\epsilon$ is the nuclear energy generation rate per unit mass (W/kg), and $\epsilon_\nu$ is energy lost to escaping neutrinos.
 - boundary conditions: $L(0) = 0$, and $L(R) = L_{\text{surface}}$.
 
-![stellar-22.png](../../assets/images/stellar-22.png)
+![stellar-22](../../assets/images/stellar-22.png)
 
 ### 4. equation of energy transport:
 governs the temperature gradient $dT/dr$ required to transport luminosity $L(r)$ outward. energy flows via the mechanism that requires the smallest temperature gradient (conduction, radiation, or convection).
@@ -39,7 +39,7 @@ when energy is carried by photons diffusing through matter with Rosseland mean o
 $$\boxed{\, \left(\frac{dT}{dr}\right)_{\text{rad}} = -\frac{3 \kappa \rho L(r)}{16\pi a c r^2 T^3} = -\frac{3 \kappa \rho}{4 a c T^3} \frac{F(r)}{\pi} \,}$$
 where $a = 4\sigma/c$ is the radiation constant.
 
-![stellar-23.png](../../assets/images/stellar-23.png)
+![stellar-23](../../assets/images/stellar-23.png)
 
 #### B. Convective transport and the Schwarzschild criterion:
 Karl Schwarzschild proved that a fluid element displaced upward adiabatically will become buoyant and unstable to **convection** if the actual temperature gradient is steeper than the adiabatic gradient:
@@ -51,7 +51,7 @@ convection is triggered when:
 
 when convection occurs, it is so efficient that the temperature gradient is clamped very close to the adiabatic gradient: $\frac{dT}{dr} \approx \left(\frac{dT}{dr}\right)_{\text{ad}}$.
 
-![stellar-24.png](../../assets/images/stellar-24.png)
+![stellar-24](../../assets/images/stellar-24.png)
 
 ---
 
@@ -73,16 +73,11 @@ the dominance of radiative vs convective zones depends fundamentally on stellar 
 - [[Stellar evolution timescales]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Radiative transfer**. "Radiative transfer (also called radiation transport) is the physical phenomenon of energy transfer in the form of electromagnetic radiation. The propagation of radiation through a medium is affected by absorption, emission, and scattering processes. The equation of radiative transfer describes these interactions mathematically." ([Wikipedia](https://en.wikipedia.org/wiki/Radiative_transfer))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Equation of radiative transfer]]
 - [[Stellar structure equations]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

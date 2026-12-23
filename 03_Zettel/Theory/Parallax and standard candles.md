@@ -4,15 +4,15 @@ title: "Parallax and standard candles"
 ---
 measuring astronomical distances is one of the most challenging and foundational tasks in astrophysics. because the cosmos cannot be probed with physical measuring rods, astronomers construct the **Cosmic Distance Ladder** (la scala delle distanze cosmiche): an interconnected chain of overlapping geometric, photometric, and cosmological methods where each rung calibrates the next.
 
-![distancescale-01.png](../../assets/images/distancescale-01.png)
+![distancescale-01](../../assets/images/distancescale-01.png)
 
-![distancescale-02.png](../../assets/images/distancescale-02.png)
+![distancescale-02](../../assets/images/distancescale-02.png)
 
 ---
 
 ## the architecture of the Cosmic Distance Ladder
 
-![distancescale-03.png](../../assets/images/distancescale-03.png)
+![distancescale-03](../../assets/images/distancescale-03.png)
 
 no single method can span the vast gulf of cosmic space from nearby planets to distant quasars:
 1. **Solar System baseline (Radar Ranging)**: radio pulses reflected off Venus and Mercury directly measure the astronomical unit ($1$ AU $= 149,597,870,700$ m) to millimeter precision.
@@ -22,9 +22,9 @@ no single method can span the vast gulf of cosmic space from nearby planets to d
 5. **Cosmological Distances (Secondary Standard Candles — Type Ia Supernovae & Tully-Fisher)**: luminous explosions visible out to $z > 1$ ($d > 3000$ Mpc).
 6. **Hubble Flow**: cosmological expansion velocity $v = H_0 d$.
 
-![distancescale-04.png](../../assets/images/distancescale-04.png)
+![distancescale-04](../../assets/images/distancescale-04.png)
 
-![distancescale-05.png](../../assets/images/distancescale-05.png)
+![distancescale-05](../../assets/images/distancescale-05.png)
 
 ---
 
@@ -32,7 +32,7 @@ no single method can span the vast gulf of cosmic space from nearby planets to d
 
 a **standard candle** is any astronomical source whose intrinsic luminosity $L$ (or absolute magnitude $M$) is known through an independent physical law or calibration:
 
-![distancescale-06.png](../../assets/images/distancescale-06.png)
+![distancescale-06](../../assets/images/distancescale-06.png)
 
 measuring the received apparent flux $F$ (or apparent magnitude $m$) allows astronomers to invert the inverse-square law to determine distance $d$:
 
@@ -41,7 +41,7 @@ $$F = \frac{L}{4\pi d^2} \implies \boxed{\, d = \sqrt{\frac{L}{4\pi F}} \,}$$
 or equivalently via the **distance modulus**:
 $$\boxed{\, \mu = m - M = 5 \log_{10} d - 5 \implies d(\text{pc}) = 10^{\frac{m - M + 5}{5}} \,}$$
 
-![distancescale-07.png](../../assets/images/distancescale-07.png)
+![distancescale-07](../../assets/images/distancescale-07.png)
 
 ### requirements for an ideal standard candle:
 1. **high luminosity**: must be bright enough to be detected at immense extragalactic distances.
@@ -61,17 +61,7 @@ $$\boxed{\, \mu = m - M = 5 \log_{10} d - 5 \implies d(\text{pc}) = 10^{\frac{m 
 - [[Magnitudes and photometric systems]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Cosmic distance ladder|500](https://commons.wikimedia.org/wiki/Special:FilePath/Extragalactic_Distance_Ladder_en.svg?width=600)
-*Lead figure of the Wikipedia article Cosmic distance ladder* ([Commons file page](https://commons.wikimedia.org/wiki/File:Extragalactic_Distance_Ladder_en.svg), WilliamKF, TilmannR, CC BY-SA 3.0, as used on the Wikipedia article [Cosmic distance ladder](https://en.wikipedia.org/wiki/Cosmic_distance_ladder))
-
-- **Cosmic distance ladder**. "The cosmic distance ladder (also known as the extragalactic distance scale) is the succession of methods by which astronomers determine the distances to celestial objects. A direct distance measurement of an astronomical object is possible only for those objects that are "close enough" (within about a thousand parsecs or 3×1016 km) to Earth." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_distance_ladder))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Annual stellar parallax]]
@@ -82,4 +72,5 @@ $$\boxed{\, \mu = m - M = 5 \log_{10} d - 5 \implies d(\text{pc}) = 10^{\frac{m 
 - [[Radiation quantities and inverse square law]]
 - [[Type Ia supernovae as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

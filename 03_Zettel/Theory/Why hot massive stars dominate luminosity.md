@@ -4,7 +4,7 @@ title: "Why hot massive stars dominate luminosity"
 ---
 a key qualitative result that comes up repeatedly: even though massive stars are rare in number, they dominate the **integrated luminosity** at almost every wavelength shortward of their peak. answer to obs3.pdf in spoken form.
 
-Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 19-20), 30-31 (non-intersecting Planck curves: more red energy per unit area from a blue star; Wien peak shifting to $2900\text{Å}$ at $T = 10^4\text{ K}$; Stefan-Boltzmann $L = 4\pi R^2 \sigma T^4$).
+Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 19-20), 30-31 (non-intersecting Planck curves: more red energy per unit area from a blue star; Wien peak shifting to $2900\text{ Å}$ at $T = 10^4\text{ K}$; Stefan-Boltzmann $L = 4\pi R^2 \sigma T^4$).
 
 ## the Stefan-Boltzmann scaling
 
@@ -69,29 +69,24 @@ this is the spectral basis for population-synthesis SED fitting (see [[Stellar p
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-033.png](../../assets/images/obs_rad-033.png)
+![obs rad-033](../../assets/images/obs_rad-033.png)
 *Obs3 exam question: Why do hot massive stars dominate bolometric and UV light?*
 
-![obs_rad-034.png](../../assets/images/obs_rad-034.png)
+![obs rad-034](../../assets/images/obs_rad-034.png)
 *Mass-Luminosity relation L proportional to M^3.5 on the Main Sequence.*
 
-![obs_rad-035.png](../../assets/images/obs_rad-035.png)
+![obs rad-035](../../assets/images/obs_rad-035.png)
 *Blackbody peak shifts deep into UV for O/B stars (T_eff > 20000 K).*
 
-![obs_rad-036.png](../../assets/images/obs_rad-036.png)
+![obs rad-036](../../assets/images/obs_rad-036.png)
 *Time evolution: rapid death of massive stars leads to drastic UV drop in stellar populations.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Mass–luminosity relation**. "In astrophysics, the mass–luminosity relation is an empirical and theoretical relationship between a star's mass and its luminosity The relationship is represented by the equation: L L ⊙ = ( M M ⊙ ) a ${\frac {L}{L_{\odot }}}=\left({\frac {M}{M_{\odot }}}\right)^{a}$ where L☉ and M☉ are the luminosity and mass of the Sun and 1 < a < 6. The value a = 3.5 is commonly used for main-sequence stars." ([Wikipedia](https://en.wikipedia.org/wiki/Mass%E2%80%93luminosity_relation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Mass-luminosity relation]]
 - [[Planck law Wien Stefan-Boltzmann]]
 - [[Observational_Astrophysics_MOC]]
+
 

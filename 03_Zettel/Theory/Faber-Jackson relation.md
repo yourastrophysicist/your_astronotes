@@ -130,7 +130,7 @@ This demonstrates that black hole growth and galaxy bulge assembly are coupled t
 
 When sketching the Faber-Jackson relation on the blackboard.
 
-![faber_jackson_slopes.png](../../assets/images/faber_jackson_slopes.png)
+![faber jackson slopes](../../assets/images/faber_jackson_slopes.png)
 
 *Faber-Jackson slopes: L ∝ σ⁴ for giant ellipticals (Faber & Jackson 1976), flattening to about L ∝ σ^2.4 for faint ellipticals (Davies et al. 1983). Normalised to σ = 200 km/s; the observed scatter is about 0.5 dex in L.*
 
@@ -179,52 +179,45 @@ When sketching the Faber-Jackson relation on the blackboard.
 
 ## 8. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![gal_srs-01.png](../../assets/images/gal_srs-01.png)
+![gal srs-01](../../assets/images/gal_srs-01.png)
 *Lecture 9 - Scaling Relations in Early-Type Galaxies (Prof. Alessandro Pizzella).*
 
-![gal_srs-02.png](../../assets/images/gal_srs-02.png)
+![gal srs-02](../../assets/images/gal_srs-02.png)
 *Sandra Faber & Robert Jackson (1976) - L proportional to sigma^4 for elliptical galaxies.*
 
-![gal_srs-03.png](../../assets/images/gal_srs-03.png)
+![gal srs-03](../../assets/images/gal_srs-03.png)
 *Virial theorem foundation - sigma^2 ~ G M / R combined with constant M/L and constant surface brightness I_0.*
 
 ---
 
 ## 9. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_srs-04.png](../../assets/images/gal_srs-04.png)
+![gal srs-04](../../assets/images/gal_srs-04.png)
 
-![gal_srs-05.png](../../assets/images/gal_srs-05.png)
+![gal srs-05](../../assets/images/gal_srs-05.png)
 
-![gal_srs-06.png](../../assets/images/gal_srs-06.png)
+![gal srs-06](../../assets/images/gal_srs-06.png)
 
-![gal_srs-07.png](../../assets/images/gal_srs-07.png)
+![gal srs-07](../../assets/images/gal_srs-07.png)
 
-![gal_srs-08.png](../../assets/images/gal_srs-08.png)
+![gal srs-08](../../assets/images/gal_srs-08.png)
 
-![gal_srs-09.png](../../assets/images/gal_srs-09.png)
+![gal srs-09](../../assets/images/gal_srs-09.png)
 
-![gal_srs-10.png](../../assets/images/gal_srs-10.png)
+![gal srs-10](../../assets/images/gal_srs-10.png)
 
-![gal_srs-11.png](../../assets/images/gal_srs-11.png)
+![gal srs-11](../../assets/images/gal_srs-11.png)
 
-![gal_srs-12.png](../../assets/images/gal_srs-12.png)
+![gal srs-12](../../assets/images/gal_srs-12.png)
 
-![gal_srs-13.png](../../assets/images/gal_srs-13.png)
+![gal srs-13](../../assets/images/gal_srs-13.png)
 
-![gal_srs-14.png](../../assets/images/gal_srs-14.png)
+![gal srs-14](../../assets/images/gal_srs-14.png)
 
-![gal_srs-15.png](../../assets/images/gal_srs-15.png)
+![gal srs-15](../../assets/images/gal_srs-15.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Faber–Jackson relation**. "The Faber–Jackson relation provided the first empirical power-law relation between the luminosity L $L$ and the central stellar velocity dispersion σ $\sigma$ of elliptical galaxy, and was presented by the astronomers Sandra M. Faber and Robert Earl Jackson in 1976. Their relation can be expressed mathematically as: L ∝ σ γ $L\propto \sigma ^{\gamma }$ with the index γ $\gamma$ approximately equal to 4." ([Wikipedia](https://en.wikipedia.org/wiki/Faber%E2%80%93Jackson_relation))
-- **Structure and Kinematics of Early-Type Galaxies from Integral-Field Spectroscopy**. "Observations of galaxy isophotes, longs-slit kinematics and high-resolution photometry suggested a possible dichotomy between two distinct classes of E galaxies. But these methods are expensive for large galaxy samples. Instead, integral-field spectroscopic can efficiently recognize the shape, dynamics and stellar population of complete samples of early-type galaxies (ETGs)." ([arXiv:1602.04267](https://arxiv.org/abs/1602.04267))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -237,4 +230,5 @@ When sketching the Faber-Jackson relation on the blackboard.
 - [[Magorrian relation]]
 - [[Red sequence and blue cloud]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

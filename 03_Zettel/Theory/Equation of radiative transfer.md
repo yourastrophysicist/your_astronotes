@@ -66,29 +66,21 @@ multiplying RTE by $1, \mu, \mu^2$ and integrating over angle gives the moment e
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-- Definitions with units (Ciroi's notes, p. 35, Ciroi's notes, p. 36): $I_\nu = dE_\nu/(dA\cos\theta\,d\nu\,d\Omega\,dt)$ [erg cm$^{-2}$ s$^{-1}$ Hz$^{-1}$ sr$^{-1}$], emission coefficient $\varepsilon_\nu$ [erg cm$^{-3}$ s$^{-1}$ Hz$^{-1}$ sr$^{-1}$], absorption coefficient $k_\nu$ [cm$^{-1}$], the fraction of $I_\nu$ removed per unit length. Ciroi writes $\varepsilon_\nu$ and $k_\nu$ where this note uses $j_\nu$ and $\kappa_\nu$.
-- Constant source function (Ciroi's notes, p. 38): $I_\nu(0) = S_\nu(1 - e^{-\tau^\ast_\nu}) + I_{\nu0}e^{-\tau^\ast_\nu}$. Optically thick, $I_\nu(0) = S_\nu$, the cloud is seen only through its source function. Optically thin, $I_\nu(0) = \tau^\ast_\nu(S_\nu - I_{\nu0}) + I_{\nu0}$, and away from the source ($I_{\nu0} = 0$) $I_\nu(0) = \tau^\ast_\nu S_\nu = \varepsilon_\nu r^\ast$, everything emitted escapes.
+- Definitions with units (notes p. 35, notes p. 36): $I_\nu = dE_\nu/(dA\cos\theta\,d\nu\,d\Omega\,dt)$ [erg cm$^{-2}$ s$^{-1}$ Hz$^{-1}$ sr$^{-1}$], emission coefficient $\varepsilon_\nu$ [erg cm$^{-3}$ s$^{-1}$ Hz$^{-1}$ sr$^{-1}$], absorption coefficient $k_\nu$ [cm$^{-1}$], the fraction of $I_\nu$ removed per unit length. Ciroi writes $\varepsilon_\nu$ and $k_\nu$ where this note uses $j_\nu$ and $\kappa_\nu$.
+- Constant source function (notes p. 38): $I_\nu(0) = S_\nu(1 - e^{-\tau^\ast_\nu}) + I_{\nu0}e^{-\tau^\ast_\nu}$. Optically thick, $I_\nu(0) = S_\nu$, the cloud is seen only through its source function. Optically thin, $I_\nu(0) = \tau^\ast_\nu(S_\nu - I_{\nu0}) + I_{\nu0}$, and away from the source ($I_{\nu0} = 0$) $I_\nu(0) = \tau^\ast_\nu S_\nu = \varepsilon_\nu r^\ast$, everything emitted escapes.
 - In TE, $k_\nu I_\nu = \varepsilon_\nu$ and $S_\nu = I_\nu = B_\nu(T) = \dfrac{2h\nu^3}{c^2}\dfrac{1}{e^{h\nu/k_BT}-1}$.
-- Plane-parallel atmosphere (Ciroi's notes, p. 39): with $ds = -dr/\cos\vartheta$, $\cos\vartheta\,dI_\nu/d\tau_\nu = I_\nu - S_\nu$, whose solution is the limb-darkening equation $I_\nu(0,\vartheta) = \int_0^\infty S_\nu(\tau_\nu)e^{-\tau_\nu\sec\vartheta}d(\tau_\nu\sec\vartheta)$, see [[Limb darkening]] and [[Eddington-Barbier approximation]].
+- Plane-parallel atmosphere (notes p. 39): with $ds = -dr/\cos\vartheta$, $\cos\vartheta\,dI_\nu/d\tau_\nu = I_\nu - S_\nu$, whose solution is the limb-darkening equation $I_\nu(0,\vartheta) = \int_0^\infty S_\nu(\tau_\nu)e^{-\tau_\nu\sec\vartheta}d(\tau_\nu\sec\vartheta)$, see [[Limb darkening]] and [[Eddington-Barbier approximation]].
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig3-01_a_ux_of_radiation_goes_through.png](../../assets/images/spec_notes_fig3-01_a_ux_of_radiation_goes_through.png)
-*Figure 3.1 of Ciroi's notes: A flux of radiation goes through a small portion of a surface. $\vec n$ is the normal to the surface, $\vec k$ is the direction of the flowing radiation.* (Ciroi's notes, p. 35)
+![spec notes fig3-01 a ux of radiation goes through](../../assets/images/spec_notes_fig3-01_a_ux_of_radiation_goes_through.png)
+*Figure 3.1 of Ciroi's notes: A flux of radiation goes through a small portion of a surface. $\vec n$ is the normal to the surface, $\vec k$ is the direction of the flowing radiation.* (notes p. 35)
 
-![spec_notes_fig3-02_a_beam_of_energy_ows_within.png](../../assets/images/spec_notes_fig3-02_a_beam_of_energy_ows_within.png)
-*Figure 3.2 of Ciroi's notes: A beam of energy flows within a cylindrical volume, where emission and absorption processes take place.* (Ciroi's notes, p. 36)
+![spec notes fig3-02 a beam of energy ows within](../../assets/images/spec_notes_fig3-02_a_beam_of_energy_ows_within.png)
+*Figure 3.2 of Ciroi's notes: A beam of energy flows within a cylindrical volume, where emission and absorption processes take place.* (notes p. 36)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Radiative transfer**. "Radiative transfer (also called radiation transport) is the physical phenomenon of energy transfer in the form of electromagnetic radiation. The propagation of radiation through a medium is affected by absorption, emission, and scattering processes. The equation of radiative transfer describes these interactions mathematically." ([Wikipedia](https://en.wikipedia.org/wiki/Radiative_transfer))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -102,6 +94,13 @@ multiplying RTE by $1, \mu, \mu^2$ and integrating over angle gives the moment e
 - [[Limb darkening]]
 - [[Radiative transport]] - additional notes
 - [[Boltzmann equation in cosmology]] - analogous in cosmological / photon-fluid regime
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 35, 36, 38, 39
+
 ## Linked References
 
 - [[Absorption coefficient and oscillator strength]]

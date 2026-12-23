@@ -78,7 +78,7 @@ the beam power pattern is the angular response of the antenna. it weights the sk
 
 ## scientific figure
 
-![antenna_effective_area_gain.svg](../../assets/images/antenna_effective_area_gain.svg)
+![antenna effective area gain](../../assets/images/antenna_effective_area_gain.svg)
 
 reading cue: the antenna beam is the directional weighting of the sky. the same dish that collects power also defines the field of view and sidelobe response.
 

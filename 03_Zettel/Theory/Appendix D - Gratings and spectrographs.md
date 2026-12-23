@@ -93,23 +93,12 @@ In X-ray astronomy, gratings are used in **transmission** or **reflection** geom
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide10_density_of_grating_lines_inclination.png](../../assets/images/spec_slide10_density_of_grating_lines_inclination.png)
-*Grating equation, groove density and incidence angle, Ciroi's slides* (Ciroi's slides, slide 10)
+![spec slide10 density of grating lines inclination](../../assets/images/spec_slide10_density_of_grating_lines_inclination.png)
+*Grating equation, groove density and incidence angle, Ciroi's slides* (slide 10)
 
-![spec_slide15_grating_blazed.png](../../assets/images/spec_slide15_grating_blazed.png)
-*Blazed grating, Ciroi's slides* (Ciroi's slides, slide 15)
+![spec slide15 grating blazed](../../assets/images/spec_slide15_grating_blazed.png)
+*Blazed grating, Ciroi's slides* (slide 15)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Diffraction grating|500](https://commons.wikimedia.org/wiki/Special:FilePath/Diffraction_grating.jpg?width=600)
-*World's largest multilayer dielectric diffraction grating in 2005* ([Commons file page](https://commons.wikimedia.org/wiki/File:Diffraction_grating.jpg), The original uploader was Deglr6328 at English Wikipedia., Public domain, as used on the Wikipedia article [Diffraction grating](https://en.wikipedia.org/wiki/Diffraction_grating))
-
-- **Diffraction grating**. "In optics, a diffraction grating is a grating with a periodic structure of appropriate scale so as to diffract light, or another type of electromagnetic radiation, into several beams traveling in different directions (i.e., different diffraction angles) known as diffracted orders. The emerging coloration is a form of structural coloration." ([Wikipedia](https://en.wikipedia.org/wiki/Diffraction_grating))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

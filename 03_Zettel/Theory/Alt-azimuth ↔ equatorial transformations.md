@@ -6,7 +6,7 @@ the spherical triangle linking the zenith $Z$, the celestial pole $P$, and the b
 
 so the alt-azimuth ↔ equatorial transformation is just the master spherical-trig equations applied with specific substitutions.
 
-![sphereastro-26.png](../../assets/images/sphereastro-26.png)
+![sphereastro-26](../../assets/images/sphereastro-26.png)
 
 ---
 
@@ -42,7 +42,7 @@ $$\boxed{\,\sin a = \cos h\cos\delta\cos\phi + \sin\delta\sin\phi\,}$$
 
 given $(h, \delta, \phi)$ I get $(A, a)$.
 
-![sphereastro-27.png](../../assets/images/sphereastro-27.png)
+![sphereastro-27](../../assets/images/sphereastro-27.png)
 
 ---
 
@@ -106,41 +106,32 @@ and $\cos A\cos a = \cos h\cos\delta\sin\phi - \sin\delta\cos\phi = +0.334 > 0$,
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph1-41.png](../../assets/images/obs_sph1-41.png)
+![obs sph1-41](../../assets/images/obs_sph1-41.png)
 *The navigational spherical triangle: Zenith - North Pole - Star.*
 
-![obs_sph1-42.png](../../assets/images/obs_sph1-42.png)
+![obs sph1-42](../../assets/images/obs_sph1-42.png)
 *Applying cosine law to find zenith distance z: cos z = sin phi sin delta + cos phi cos delta cos h.*
 
-![obs_sph1-43.png](../../assets/images/obs_sph1-43.png)
+![obs sph1-43](../../assets/images/obs_sph1-43.png)
 *Applying sine law to find azimuth A: sin A cos a = sin h cos delta.*
 
-![obs_sph1-44.png](../../assets/images/obs_sph1-44.png)
+![obs sph1-44](../../assets/images/obs_sph1-44.png)
 *Transformation equation for cos A cos a.*
 
-![obs_sph1-45.png](../../assets/images/obs_sph1-45.png)
+![obs sph1-45](../../assets/images/obs_sph1-45.png)
 *Inverse transformation: converting (A, a) to (h, delta).*
 
-![obs_sph1-46.png](../../assets/images/obs_sph1-46.png)
+![obs sph1-46](../../assets/images/obs_sph1-46.png)
 *Parallactic angle q definition and derivation.*
 
-![obs_sph1-47.png](../../assets/images/obs_sph1-47.png)
+![obs sph1-47](../../assets/images/obs_sph1-47.png)
 *Field rotation angle for alt-azimuth telescopes: d q / d t.*
 
-![obs_sph1-48.png](../../assets/images/obs_sph1-48.png)
+![obs sph1-48](../../assets/images/obs_sph1-48.png)
 *Summary of alt-azimuth to equatorial transformation formulas.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Astronomical coordinate systems|500](https://commons.wikimedia.org/wiki/Special:FilePath/Ecliptic_equator_galactic_anim.gif?width=600)
-*Animated depiction of equatorial, ecliptic, and galactic coordinates on the celestial sphere. Each set of coordinates is displayed for a few seconds* ([Commons file page](https://commons.wikimedia.org/wiki/File:Ecliptic_equator_galactic_anim.gif), Tfr000 (talk) 16:32, 25 June 2012 (UTC), CC BY-SA 3.0, as used on the Wikipedia article [Astronomical coordinate systems](https://en.wikipedia.org/wiki/Astronomical_coordinate_systems))
-
-- **Astronomical coordinate systems**. "In astronomy, coordinate systems are used for specifying positions of celestial objects (satellites, planets, stars, galaxies, etc.) relative to a given reference frame, based on physical reference points available to a situated observer (e.g. the true horizon and north to an observer on Earth's surface)." ([Wikipedia](https://en.wikipedia.org/wiki/Astronomical_coordinate_systems))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Culmination and rise-set]]
@@ -149,4 +140,5 @@ and $\cos A\cos a = \cos h\cos\delta\sin\phi - \sin\delta\cos\phi = +0.334 > 0$,
 - [[Spherical trigonometry]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

@@ -62,21 +62,20 @@ Balmer line strength peaks at A0, exactly the spectral type Cecilia Payne identi
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-- Ciroi's tables give $\Delta E$ next to each wavelength (Ciroi's notes, p. 14, Ciroi's notes, p. 15): Ly$\alpha$ 10.2 eV, Ly$\beta$ 12.09, Ly$\gamma$ 12.75, Ly$\delta$ 13.05, head 13.6 eV. H$\alpha$ 1.89 eV, H$\beta$ 2.55, H$\gamma$ 2.86, H$\delta$ 3.02, head 3.4 eV. Pa$\alpha$ 0.66 eV (18751 Å), Pa$\beta$ 0.97 (12818), Pa$\gamma$ 1.13 (10938), Pa$\delta$ 1.23 (10049), head 1.51 (8203). Br$\alpha$ 0.31 eV (40522 Å), Br$\beta$ 0.47 (26258), Br$\gamma$ 0.57 (21661), Br$\delta$ 0.64 (19445), head 0.85 (14580).
+- Ciroi's tables give $\Delta E$ next to each wavelength (notes p. 14, notes p. 15): Ly$\alpha$ 10.2 eV, Ly$\beta$ 12.09, Ly$\gamma$ 12.75, Ly$\delta$ 13.05, head 13.6 eV. H$\alpha$ 1.89 eV, H$\beta$ 2.55, H$\gamma$ 2.86, H$\delta$ 3.02, head 3.4 eV. Pa$\alpha$ 0.66 eV (18751 Å), Pa$\beta$ 0.97 (12818), Pa$\gamma$ 1.13 (10938), Pa$\delta$ 1.23 (10049), head 1.51 (8203). Br$\alpha$ 0.31 eV (40522 Å), Br$\beta$ 0.47 (26258), Br$\gamma$ 0.57 (21661), Br$\delta$ 0.64 (19445), head 0.85 (14580).
 - Lyman wavelengths are in vacuum, Balmer and longer in air ($n \simeq 1.000277$).
 - Which sublevels make H$\alpha$: $2\,^2S_{1/2} \leftrightarrow 3\,^2P_{1/2,3/2}$, $2\,^2P_{1/2} \leftrightarrow 3\,^2S_{1/2}, 3\,^2D_{3/2}$, and $2\,^2P_{3/2} \leftrightarrow 3\,^2S_{1/2}, 3\,^2D_{3/2,5/2}$. Only $s\leftrightarrow p$ and $p \leftrightarrow d$ jumps are allowed.
 <!-- /ciroi-sync -->
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
+<!-- spec-figures -->
+## Figures
 
-![Hydrogen spectral series|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hydrogen_spectrum.svg?width=600)
-*Spectral lines of Hydrogen, divided into series. Shown on a logarithmic scale* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hydrogen_spectrum.svg), OrangeDog, CC BY-SA 3.0, as used on the Wikipedia article [Hydrogen spectral series](https://en.wikipedia.org/wiki/Hydrogen_spectral_series))
+![wiki Hydrogen spectrum](../../assets/images/wiki_Hydrogen_spectrum.png)
+*lead figure of the Wikipedia article [Hydrogen spectral series](https://en.wikipedia.org/wiki/Hydrogen_spectral_series). [Hydrogen spectrum.svg](https://commons.wikimedia.org/wiki/File:Hydrogen_spectrum.svg), OrangeDog, CC BY-SA 3.0, via Wikimedia Commons.*
 
-- **Hydrogen spectral series**. "The emission spectrum of atomic hydrogen has been divided into a number of spectral series, with wavelengths given by the Rydberg formula. These observed spectral lines are due to the electron making transitions between two energy levels in an atom. The classification of the series by the Rydberg formula was important in the development of quantum mechanics." ([Wikipedia](https://en.wikipedia.org/wiki/Hydrogen_spectral_series))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+![wiki Visible spectrum of hydrogen](../../assets/images/wiki_Visible_spectrum_of_hydrogen.png)
+*[Visible spectrum of hydrogen.jpg](https://commons.wikimedia.org/wiki/File:Visible_spectrum_of_hydrogen.jpg), Jan Homann, CC BY-SA 3.0, via Wikimedia Commons.*
+<!-- /spec-figures -->
 
 ## see also
 
@@ -89,6 +88,13 @@ Balmer line strength peaks at A0, exactly the spectral type Cecilia Payne identi
 - [[Balmer decrement]]
 - [[H-alpha SFR tracer]]
 - [[Photon decoupling and CMB]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 14, 15
+
 ## Linked References
 
 - [[AGN spectroscopy]]

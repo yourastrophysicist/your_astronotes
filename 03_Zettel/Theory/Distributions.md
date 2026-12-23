@@ -3,7 +3,7 @@ layout: "default"
 title: "Distributions"
 ---
 ## Gaussian distribution
-![Screenshot 2026-04-07 at 02.09.33.png](../../assets/images/Screenshot%202026-04-07%20at%2002.09.33.png)
+![Screenshot 2026-04-07 at 02.09.33](../../assets/images/Screenshot%202026-04-07%20at%2002.09.33.png)
 The most popular distribution is the **Gaussian** (or **Normal**) distribution, defined in the real numbers domain $\mathbb{R}$, by moments 1 and 2, while moments 3 and 4 are equal to zero:
 $$f(x) = \frac{1}{2\pi\sqrt{\sigma}}~e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$
 
@@ -23,7 +23,7 @@ Confidence intervals:
 ---
 
 ## Poisson distribution
-![Screenshot 2026-04-07 at 02.10.12.png](../../assets/images/Screenshot%202026-04-07%20at%2002.10.12.png)
+![Screenshot 2026-04-07 at 02.10.12](../../assets/images/Screenshot%202026-04-07%20at%2002.10.12.png)
 The **Poisson** distribution is used for **discrete measurements**, it describes the probability of observing $k$ counts, knowing the expected value $\lambda$:
 $$f(k) = \frac{\lambda^k}{k!}e^{-\lambda}$$
 
@@ -81,18 +81,10 @@ the statistical noise is a **smaller fraction** of the signal for bright sources
 At large $\lambda$, the Poisson distribution **approaches the Gaussian**, so $\sigma_i^2 \approx \lambda \approx D_i$ (the measured counts)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Probability distribution|500](https://commons.wikimedia.org/wiki/Special:FilePath/Standard_deviation_diagram_micro.svg?width=600)
-*Standard deviation* ([Commons file page](https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg), Ainali, CC BY-SA 3.0, as used on the Wikipedia article [Probability distribution](https://en.wikipedia.org/wiki/Probability_distribution))
-
-- **Probability distribution**. "In probability theory and statistics, a probability distribution describes how probabilities are assigned to the possible results of a random phenomenon—more precisely, to events, which are sets of possible outcomes of a probabilistic experiment. Informally, a probability distribution tells us how likely different results are." ([Wikipedia](https://en.wikipedia.org/wiki/Probability_distribution))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Astrostatistics]]
 - [[Lab_High-Energy_MOC]]
+
 

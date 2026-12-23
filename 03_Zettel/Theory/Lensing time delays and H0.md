@@ -46,10 +46,10 @@ the $\sigma_v^2$ dependence is the lens-model (mass normalisation) uncertainty. 
 
 ## figures
 
-![obscos_notes_s2_p124.png](../../assets/images/obscos_notes_s2_p124.png)
+![obscos notes s2 p124](../../assets/images/obscos_notes_s2_p124.png)
 *Light curves of the two images of QSO 0957+561: the same features (red arrows) appear in one image about 425 days after the other; variations are about 0.1 mag (course notes, Section 2, Fig. 18, p. 2.39).*
 
-![obscos_enia_l2_s42.png](../../assets/images/obscos_enia_l2_s42.png)
+![obscos enia l2 s42](../../assets/images/obscos_enia_l2_s42.png)
 *H0LiCOW: $H_0$ posteriors of the four lenses B1608, RXJ1131, HE0435 and J1206 and their combination, $72.5^{+2.1}_{-2.3}$ km/s/Mpc in flat $\Lambda$CDM, compared with Planck 2018 ($67.4 \pm 0.5$), DES+BAO+BBN ($67.2^{+1.2}_{-1.0}$) and the local SH0ES-type values (73.2-73.5) (A. Enia, Lesson 2, slide 42).*
 
 ## what the professor stresses

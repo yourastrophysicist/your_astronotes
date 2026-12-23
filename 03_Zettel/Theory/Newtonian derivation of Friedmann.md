@@ -10,7 +10,7 @@ Wikipedia ([Friedmann equations](https://en.wikipedia.org/wiki/Friedmann_equatio
 
 the professor (notes Section 0, pp. 0.10-0.11; Rodighiero slides, Chapter 0, slide 15) calls it "a heuristic approach of using a simple Newtonian treatment", the answer to "how to constrain the evolution of $a(t)$?"
 
-![obscos_deck_ch0_s15.png](../../assets/images/obscos_deck_ch0_s15.png)
+![obscos deck ch0 s15](../../assets/images/obscos_deck_ch0_s15.png)
 *The Newtonian scheme: a shell of particles at proper distance x from an arbitrary observer O feels only the mass inside x; force law, mass conservation, and the dynamical equation (Rodighiero slides, Chapter 0, slide 15; notes pp. 0.10-0.11).*
 
 ## the derivation as in the notes (force route)
@@ -101,13 +101,7 @@ the notes also stress that the GR equations (0.2) "without the relativistic term
 - added the notes' force-route derivation (Gauss, mass conservation, first integral), the professor's reasons for GR, figure, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]

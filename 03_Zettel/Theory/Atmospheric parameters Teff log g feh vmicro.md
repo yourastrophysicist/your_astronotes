@@ -61,95 +61,95 @@ uncertainties are larger for hot stars (where line forests are sparser), giants,
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p09_01.png](../../assets/images/LAntonino_p09_01.png)
+![LAntonino p09 01](../../assets/images/LAntonino_p09_01.png)
 *Figure P09-01: LAntonino_p09_01.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_02.png](../../assets/images/LAntonino_p09_02.png)
+![LAntonino p09 02](../../assets/images/LAntonino_p09_02.png)
 *Figure P09-02: LAntonino_p09_02.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_03.png](../../assets/images/LAntonino_p09_03.png)
+![LAntonino p09 03](../../assets/images/LAntonino_p09_03.png)
 *Figure P09-03: LAntonino_p09_03.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_04.png](../../assets/images/LAntonino_p09_04.png)
+![LAntonino p09 04](../../assets/images/LAntonino_p09_04.png)
 *Figure P09-04: LAntonino_p09_04.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_05.png](../../assets/images/LAntonino_p09_05.png)
+![LAntonino p09 05](../../assets/images/LAntonino_p09_05.png)
 *Figure P09-05: LAntonino_p09_05.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_06.png](../../assets/images/LAntonino_p09_06.png)
+![LAntonino p09 06](../../assets/images/LAntonino_p09_06.png)
 *Figure P09-06: LAntonino_p09_06.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_07.png](../../assets/images/LAntonino_p09_07.png)
+![LAntonino p09 07](../../assets/images/LAntonino_p09_07.png)
 *Figure P09-07: LAntonino_p09_07.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_08.png](../../assets/images/LAntonino_p09_08.png)
+![LAntonino p09 08](../../assets/images/LAntonino_p09_08.png)
 *Figure P09-08: LAntonino_p09_08.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_09.png](../../assets/images/LAntonino_p09_09.png)
+![LAntonino p09 09](../../assets/images/LAntonino_p09_09.png)
 *Figure P09-09: LAntonino_p09_09.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_10.png](../../assets/images/LAntonino_p09_10.png)
+![LAntonino p09 10](../../assets/images/LAntonino_p09_10.png)
 *Figure P09-10: LAntonino_p09_10.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_11.png](../../assets/images/LAntonino_p09_11.png)
+![LAntonino p09 11](../../assets/images/LAntonino_p09_11.png)
 *Figure P09-11: LAntonino_p09_11.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_12.png](../../assets/images/LAntonino_p09_12.png)
+![LAntonino p09 12](../../assets/images/LAntonino_p09_12.png)
 *Figure P09-12: LAntonino_p09_12.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_13.png](../../assets/images/LAntonino_p09_13.png)
+![LAntonino p09 13](../../assets/images/LAntonino_p09_13.png)
 *Figure P09-13: LAntonino_p09_13.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_14.png](../../assets/images/LAntonino_p09_14.png)
+![LAntonino p09 14](../../assets/images/LAntonino_p09_14.png)
 *Figure P09-14: LAntonino_p09_14.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_15.png](../../assets/images/LAntonino_p09_15.png)
+![LAntonino p09 15](../../assets/images/LAntonino_p09_15.png)
 *Figure P09-15: LAntonino_p09_15.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_16.png](../../assets/images/LAntonino_p09_16.png)
+![LAntonino p09 16](../../assets/images/LAntonino_p09_16.png)
 *Figure P09-16: LAntonino_p09_16.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_17.png](../../assets/images/LAntonino_p09_17.png)
+![LAntonino p09 17](../../assets/images/LAntonino_p09_17.png)
 *Figure P09-17: LAntonino_p09_17.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_18.png](../../assets/images/LAntonino_p09_18.png)
+![LAntonino p09 18](../../assets/images/LAntonino_p09_18.png)
 *Figure P09-18: LAntonino_p09_18.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_19.png](../../assets/images/LAntonino_p09_19.png)
+![LAntonino p09 19](../../assets/images/LAntonino_p09_19.png)
 *Figure P09-19: LAntonino_p09_19.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_20.png](../../assets/images/LAntonino_p09_20.png)
+![LAntonino p09 20](../../assets/images/LAntonino_p09_20.png)
 *Figure P09-20: LAntonino_p09_20.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_21.png](../../assets/images/LAntonino_p09_21.png)
+![LAntonino p09 21](../../assets/images/LAntonino_p09_21.png)
 *Figure P09-21: LAntonino_p09_21.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_22.png](../../assets/images/LAntonino_p09_22.png)
+![LAntonino p09 22](../../assets/images/LAntonino_p09_22.png)
 *Figure P09-22: LAntonino_p09_22.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_23.png](../../assets/images/LAntonino_p09_23.png)
+![LAntonino p09 23](../../assets/images/LAntonino_p09_23.png)
 *Figure P09-23: LAntonino_p09_23.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_24.png](../../assets/images/LAntonino_p09_24.png)
+![LAntonino p09 24](../../assets/images/LAntonino_p09_24.png)
 *Figure P09-24: LAntonino_p09_24.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![LAntonino_p09_25.png](../../assets/images/LAntonino_p09_25.png)
+![LAntonino p09 25](../../assets/images/LAntonino_p09_25.png)
 *Figure P09-25: LAntonino_p09_25.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![Lecture09a_p15-15.png](../../assets/images/Lecture09a_p15-15.png)
+![Lecture09a p15-15](../../assets/images/Lecture09a_p15-15.png)
 *Figure P09-26: Lecture09a_p15-15.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![Lecture09a_p5-05.png](../../assets/images/Lecture09a_p5-05.png)
+![Lecture09a p5-05](../../assets/images/Lecture09a_p5-05.png)
 *Figure P09-27: Lecture09a_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![Lecture09b_p15-15.png](../../assets/images/Lecture09b_p15-15.png)
+![Lecture09b p15-15](../../assets/images/Lecture09b_p15-15.png)
 *Figure P09-28: Lecture09b_p15-15.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![Lecture09b_p25-25.png](../../assets/images/Lecture09b_p25-25.png)
+![Lecture09b p25-25](../../assets/images/Lecture09b_p25-25.png)
 *Figure P09-29: Lecture09b_p25-25.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![Lecture09b_p35-35.png](../../assets/images/Lecture09b_p35-35.png)
+![Lecture09b p35-35](../../assets/images/Lecture09b_p35-35.png)
 *Figure P09-30: Lecture09b_p35-35.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*
 
-![Lecture09b_p5-05.png](../../assets/images/Lecture09b_p5-05.png)
+![Lecture09b p5-05](../../assets/images/Lecture09b_p5-05.png)
 *Figure P09-31: Lecture09b_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 09 - Atmospheric Parameters & Chemical Abundances.*

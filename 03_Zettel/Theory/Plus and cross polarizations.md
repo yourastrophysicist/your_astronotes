@@ -45,22 +45,13 @@ for typical sources:
 - binary BH merger: $h \sim 10^{-21}$.
 - LIGO arm length $L = 4$ km. so $\Delta L \sim 4 \times 10^{-18}$ m. measured by laser interferometry.
 
-## comparison - EM photon polarisations
+## comparison: EM photon polarisations
 
 similar pattern in electromagnetism:
 - photon: spin-1, two helicities $\pm 1$, equivalent to $E_x, E_y$ linear polarisations (transverse to propagation).
 - graviton: spin-2, two helicities $\pm 2$, equivalent to $h_+, h_\times$.
 
 the spin-2 character: under rotation of $\theta$ around $\hat z$, the polarisation tensors rotate by $2\theta$. so $h_+$ rotated by $45°$ is $h_\times$, rotated by $90°$ is $-h_+$. tensor with helicity 2.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Gravitational wave**. "Gravitational waves are waves of spacetime curvature produced by the relative motion of gravitating masses and which propagate away at the speed of light. They were first predicted by Albert Einstein as a consequence of his general theory of relativity, appearing as "ripples in spacetime curvature"." ([Wikipedia](https://en.wikipedia.org/wiki/Gravitational_wave))
-- **The basics of gravitational wave theory**. "Einstein's special theory of relativity revolutionized physics by teaching us that space and time are not separate entities, but join as ``spacetime''." ([arXiv:gr-qc/0501041](https://arxiv.org/abs/gr-qc/0501041))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

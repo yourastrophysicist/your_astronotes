@@ -4,7 +4,7 @@ title: "WDCS turn to blue and CIA"
 ---
 # wdcs turn to blue and cia
 
-deep CMDs of nearby globular clusters and old open clusters reveal something unexpected at the very faint end of the [[White dwarf cooling theory]]: instead of continuing to redden as luminosity drops, the white dwarf cooling sequence (WDCS) bends back **toward the blue**, forming a hook (the so-called blue turn) at $M_{F606W} \sim 15\text{-}16$. ![L06_p07_WD_blueturn.png](../../assets/images/L06_p07_WD_blueturn.png) this feature is real, predicted by atmosphere models, and a sensitive age diagnostic.
+deep CMDs of nearby globular clusters and old open clusters reveal something unexpected at the very faint end of the [[White dwarf cooling theory]]: instead of continuing to redden as luminosity drops, the white dwarf cooling sequence (WDCS) bends back **toward the blue**, forming a hook (the so-called blue turn) at $M_{F606W} \sim 15\text{-}16$. ![L06 p07 WD blueturn](../../assets/images/L06_p07_WD_blueturn.png) this feature is real, predicted by atmosphere models, and a sensitive age diagnostic.
 
 ## physical origin
 
@@ -33,17 +33,7 @@ it is one of the few places in stellar astrophysics where molecular physics in a
 - [[Stellar_Astrophysics_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![White dwarf|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sirius_A_and_B_Hubble_photo.editted.PNG?width=600)
-*Placed pointer to Sirius B* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.editted.PNG), NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester); modified by Bokus, Public domain, as used on the Wikipedia article [White dwarf](https://en.wikipedia.org/wiki/White_dwarf))
-
-- **White dwarf**. "A white dwarf is a very dense type of star: in an Earth-sized volume, it packs a mass that is comparable to the Sun. A white dwarf radiates light from residual heat and eventual crystallization, not from nuclear fusion. Stars like the Sun, whose mass is not high enough to collapse into a neutron star or black hole, are expected to become white dwarf stars later in their evolution." ([Wikipedia](https://en.wikipedia.org/wiki/White_dwarf))
-- **Evolutionary and pulsational properties of white dwarf stars**. "Abridged. White dwarf stars are the final evolutionary stage of the vast majority of stars, including our Sun. The study of white dwarfs has potential applications to different fields of astrophysics." ([arXiv:1007.2659](https://arxiv.org/abs/1007.2659))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age dating from the WD luminosity function]]
@@ -52,4 +42,5 @@ it is one of the few places in stellar astrophysics where molecular physics in a
 - [[White dwarf cooling theory]]
 - [[White dwarf overview]]
 - [[Stellar_Astrophysics_MOC]]
+
 

@@ -61,7 +61,7 @@ isoelectronic ions have the same spectroscopic structure with rescaled energies 
 <!-- spec-figures -->
 ## Figures
 
-![wiki_Electron_orbitals.png](../../assets/images/wiki_Electron_orbitals.png)
+![wiki Electron orbitals](../../assets/images/wiki_Electron_orbitals.png)
 *[Electron orbitals.svg](https://commons.wikimedia.org/wiki/File:Electron_orbitals.svg), Patricia.fidi, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -76,18 +76,12 @@ isoelectronic ions have the same spectroscopic structure with rescaled energies 
 - [[Calcium and CaII H+K]]
 - [[Magnesium and alkali earths]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 8, 9
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Pauli exclusion principle**. "In quantum mechanics, the Pauli exclusion principle states that two or more identical particles with half-integer spins (i.e., fermions) cannot simultaneously occupy the same quantum state. This principle was formulated by Austrian physicist Wolfgang Pauli in 1925 for electrons, and later extended to all fermions with his spin–statistics theorem of 1940." ([Wikipedia](https://en.wikipedia.org/wiki/Pauli_exclusion_principle))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Calcium and CaII H+K]]
@@ -97,4 +91,5 @@ isoelectronic ions have the same spectroscopic structure with rescaled energies 
 - [[Quantum numbers and atomic states]]
 - [[Sodium and alkalis]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

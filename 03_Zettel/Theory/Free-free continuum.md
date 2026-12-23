@@ -64,19 +64,23 @@ inverse process: free-free can also absorb photons. relevant at low frequencies 
 | 2-photon | broad UV bump | no | UV |
 | synchrotron | power law $\nu^{-\alpha}$ | no | radio, X-ray |
 
+## oral exam notes (2026-12-17)
+
+in the 2026-12-17 - Astronomical Spectroscopy Oral Exam discussion of Fig. 6.4, Prof. Ciroi emphasised the physical meaning of the optically thick low-frequency branch ($\tau_\nu \gg 1$): because the nebula is opaque (like a stellar photosphere or a flame whose interior cannot be seen), the emergent intensity equals the **Planck blackbody function** $I_\nu = B_\nu(T_e) \propto T_e \nu^2$ in the Rayleigh-Jeans limit, independent of $n_e$, before turning over at $\tau_\nu = 1$ into the optically thin $\nu^{-0.1}$ branch that scales with emission measure.
+
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig6-02_the_ratio_between_the_exponential_term.png](../../assets/images/spec_notes_fig6-02_the_ratio_between_the_exponential_term.png)
+![spec notes fig6-02 the ratio between the exponential term](../../assets/images/spec_notes_fig6-02_the_ratio_between_the_exponential_term.png)
 *Figure 6.2 of Ciroi's notes: The ratio between the exponential term and the square root of temperature for $\nu = 10^{15}$ Hz (visible/UV domain).* (notes p. 84)
 
-![spec_notes_fig6-03_the_comparison_between_the_gaunt_formula.png](../../assets/images/spec_notes_fig6-03_the_comparison_between_the_gaunt_formula.png)
+![spec notes fig6-03 the comparison between the gaunt formula](../../assets/images/spec_notes_fig6-03_the_comparison_between_the_gaunt_formula.png)
 *Figure 6.3 of Ciroi's notes: The comparison between the Gaunt formula for radio wavelengths and its approximation in case of $T_e \approx 10^4$ K.* (notes p. 86)
 
-![spec_notes_fig6-04_the_radio_thermal_continuum_for_a.png](../../assets/images/spec_notes_fig6-04_the_radio_thermal_continuum_for_a.png)
+![spec notes fig6-04 the radio thermal continuum for a](../../assets/images/spec_notes_fig6-04_the_radio_thermal_continuum_for_a.png)
 *Figure 6.4 of Ciroi's notes: The radio-thermal continuum for a nebula with thickness ℓ= 1 pc. Increasing values of density correspond to increasing values of the radio flux.* (notes p. 87)
 
-![wiki_Bremsstrahlung.png](../../assets/images/wiki_Bremsstrahlung.png)
+![wiki Bremsstrahlung](../../assets/images/wiki_Bremsstrahlung.png)
 *lead figure of the Wikipedia article [Bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung). [Bremsstrahlung.svg](https://commons.wikimedia.org/wiki/File:Bremsstrahlung.svg), Journey234, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -92,21 +96,12 @@ inverse process: free-free can also absorb photons. relevant at low frequencies 
 - [[Radio SFR tracer]]
 - [[X-ray SFR tracer]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 84, 86, 87
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Bremsstrahlung|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bremsstrahlung.svg?width=600)
-*Lead figure of the Wikipedia article Bremsstrahlung* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bremsstrahlung.svg), No machine-readable author provided. Journey234 assumed (based on copyright claims)., Public domain, as used on the Wikipedia article [Bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung))
-
-- **Bremsstrahlung**. "In particle physics, bremsstrahlung (; German: [ˈbʁɛms.ʃtʁaːlʊŋ] ; from German bremsen 'to brake' and Strahlung 'radiation') is electromagnetic radiation produced by the deceleration of a charged particle when deflected by another charged particle, typically an electron by an atomic nucleus." ([Wikipedia](https://en.wikipedia.org/wiki/Bremsstrahlung))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Balmer continuum]]
@@ -115,4 +110,6 @@ inverse process: free-free can also absorb photons. relevant at low frequencies 
 - [[Synchrotron continuum]]
 - [[Two-photon emission]]
 - [[Astronomical_Spectroscopy_MOC]]
+- 2026-12-17 - Astronomical Spectroscopy Oral Exam
+
 

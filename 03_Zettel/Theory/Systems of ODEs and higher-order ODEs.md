@@ -6,7 +6,7 @@ title: "Systems of ODEs and higher-order ODEs"
 
 every higher-order ODE is equivalent to a first-order *system*. and every system is what numerical integrators expect. converting between them is the first step of any nontrivial integration problem.
 
-## the conversion - higher-order → first-order system
+## the conversion: higher-order → first-order system
 
 given a single second-order ODE
 $$\ddot y = f(y, \dot y, t)$$
@@ -74,7 +74,7 @@ def rhs_nbody(t, y, masses):
 
 ## the generic recipe
 
-every problem with second-order time evolution (Newton's law, Schrödinger equation, wave equation) becomes a first-order system after one variable substitution. the substitution is mechanical. once made, every numerical method applies.
+every problem with second-order time evolution (Newton's law, Schrödinger equation, wave equation) becomes a first-order system after one variable substitution. the substitution is mechanical; once made, every numerical method applies.
 
 ## stiff systems
 
@@ -82,7 +82,7 @@ a system is **stiff** if the equations have widely separated timescales: some va
 
 example: chemical reaction networks where forward and backward rates differ by $10^{10}$. or stellar atmosphere temperature profiles with both radiative and conductive transport.
 
-stiff systems require **implicit** integrators (BDF, Radau in scipy), explicit methods waste enormous effort on the fast modes that don't matter.
+stiff systems require **implicit** integrators (BDF, Radau in scipy) — explicit methods waste enormous effort on the fast modes that don't matter.
 
 ## Hamiltonian structure
 
@@ -94,7 +94,7 @@ these have **symplectic** structure that should be preserved by the integrator. 
 
 ## boundary conditions
 
-a system of $k$ first-order ODEs needs $k$ initial conditions to specify a unique solution (initial value problem), typically values of all components at $t_0$.
+a system of $k$ first-order ODEs needs $k$ initial conditions to specify a unique solution (initial value problem) — typically values of all components at $t_0$.
 
 if instead the conditions are split: some at $t_0$, some at $t_f$ → boundary value problem (BVP). use [[Shooting method\|shooting]] or `scipy.integrate.solve_bvp`.
 
@@ -108,17 +108,6 @@ sol = solve_ivp(rhs_flat, (t0, tf), y_flat, ...)
 r_history = sol.y[:3*N].reshape(N, 3, len(sol.t))
 v_history = sol.y[3*N:].reshape(N, 3, len(sol.t))
 ```
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Ordinary differential equation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Parabolic_trajectory.svg?width=600)
-*Illustration of a parabolic trajectory* ([Commons file page](https://commons.wikimedia.org/wiki/File:Parabolic_trajectory.svg), Oleg Alexandrov, Public domain, as used on the Wikipedia article [Ordinary differential equation](https://en.wikipedia.org/wiki/Ordinary_differential_equation))
-
-- **Ordinary differential equation**. "In mathematics, an ordinary differential equation (ODE) is a differential equation (DE) dependent on only a single independent variable. As with any other DE, its unknown(s) consists of one (or more) function(s) and involves the derivatives of those functions." ([Wikipedia](https://en.wikipedia.org/wiki/Ordinary_differential_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

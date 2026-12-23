@@ -11,7 +11,7 @@ before any astrophysics: just *how do we point at the sky*.
 
 this is the geometry every later observation in every later course assumes.
 
-![sphereastro-06.png](../../assets/images/sphereastro-06.png)
+![sphereastro-06](../../assets/images/sphereastro-06.png)
 
 ---
 
@@ -19,7 +19,7 @@ this is the geometry every later observation in every later course assumes.
 
 old globes, old astrolabes, old cosmographies — all of them rest on the same idea: a sphere of directions, parametrized by two angles.
 
-![sphereastro-07.png](../../assets/images/sphereastro-07.png)
+![sphereastro-07](../../assets/images/sphereastro-07.png)
 
 ---
 
@@ -27,7 +27,7 @@ old globes, old astrolabes, old cosmographies — all of them rest on the same i
 
 a **great circle** (massimo cerchio) is the intersection of the sphere with a plane through its center. a **small circle** (cerchio minore) is the intersection with a plane *not* through the center. the two points at which the perpendicular axis through the center pierces the sphere are the **poles** of that great circle.
 
-![sphereastro-08.png](../../assets/images/sphereastro-08.png)
+![sphereastro-08](../../assets/images/sphereastro-08.png)
 
 a **spherical triangle** is bounded by three arcs of great circles.
 
@@ -36,7 +36,7 @@ $$\lvert AB\rvert = r c, \qquad [c] = \text{rad}$$
 
 so on a unit-radius sphere the angles *are* the side lengths. this is convenient: on the celestial sphere we never need the radius — it cancels out of every angular relation.
 
-![sphereastro-09.png](../../assets/images/sphereastro-09.png)
+![sphereastro-09](../../assets/images/sphereastro-09.png)
 
 ### spherical excess
 
@@ -51,7 +51,7 @@ $$\text{Area}(ABC) = E r^2 \qquad [E] = \text{rad}$$
 
 so an octant of a unit sphere ($A = B = C = 90°$) has $E = 90° = \pi/2$ and area $\pi/2$, which checks out ($1/8$ of $4\pi$).
 
-![sphereastro-10.png](../../assets/images/sphereastro-10.png)
+![sphereastro-10](../../assets/images/sphereastro-10.png)
 
 ---
 
@@ -66,7 +66,7 @@ $$x = \cos\psi\cos\theta, \quad y = \sin\psi\cos\theta, \quad z = \sin\theta$$
 
 now consider a second system $(x', y', z')$ obtained by rotating around the $x$-axis by an angle $\chi$:
 
-![sphereastro-11.png](../../assets/images/sphereastro-11.png)
+![sphereastro-11](../../assets/images/sphereastro-11.png)
 
 the cartesian rotation is just
 $$x' = x, \qquad y' = y\cos\chi + z\sin\chi, \qquad z' = z\cos\chi - y\sin\chi$$
@@ -79,7 +79,7 @@ $$\sin\theta' = \sin\theta\cos\chi - \sin\chi\sin\psi\cos\theta$$
 
 these are the *only* trig identities I need for the rest of spherical astronomy. every coordinate transformation, every rise-set calculation, every altitude formula is a special case of these.
 
-![sphereastro-12.png](../../assets/images/sphereastro-12.png)
+![sphereastro-12](../../assets/images/sphereastro-12.png)
 
 ### applied to a spherical triangle
 
@@ -89,7 +89,7 @@ reading the diagram:
 $$\psi = A - 90°, \qquad \theta = 90° - b, \qquad \chi = c$$
 $$\psi' = 90° - B, \qquad \theta' = 90° - a$$
 
-![sphereastro-13.png](../../assets/images/sphereastro-13.png)
+![sphereastro-13](../../assets/images/sphereastro-13.png)
 
 substituting in the master equations and using $\cos(90° - x) = \sin x$, $\sin(90° - x) = \cos x$:
 
@@ -97,7 +97,7 @@ $$\cos(90° - B)\cos(90° - a) = \cos(A - 90°)\cos(90° - b)$$
 $$\sin(90° - B)\cos(90° - a) = \sin(A - 90°)\cos(90° - b)\cos c + \sin(90° - b)\sin c$$
 $$\sin(90° - a) = -\sin(A - 90°)\cos(90° - b)\sin c + \sin(90° - b)\cos c$$
 
-![sphereastro-14.png](../../assets/images/sphereastro-14.png)
+![sphereastro-14](../../assets/images/sphereastro-14.png)
 
 cleaning up:
 $$\sin B \sin a = \sin A \sin b$$
@@ -112,7 +112,7 @@ $$\boxed{\,\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
 
 useful for distances between points on the sphere.
 
-![sphereastro-15.png](../../assets/images/sphereastro-15.png)
+![sphereastro-15](../../assets/images/sphereastro-15.png)
 
 ---
 
@@ -123,7 +123,7 @@ the Earth's rotation axis defines its **two poles**. perpendicular to the axis, 
 - a **parallel of latitude** is a small circle parallel to the equator
 - a **meridian** is a half-great-circle joining the two poles
 
-![sphereastro-16.png](../../assets/images/sphereastro-16.png)
+![sphereastro-16](../../assets/images/sphereastro-16.png)
 
 the two coordinates on the Earth's surface:
 - **geographical latitude** $\phi$: the angle between the local vertical and the equatorial plane (positive northward, negative southward)
@@ -131,7 +131,7 @@ the two coordinates on the Earth's surface:
 
 note: $\phi$ also equals **the altitude of the celestial pole on the local horizon**. this is the trick most navigation tables use.
 
-![sphereastro-17.png](../../assets/images/sphereastro-17.png)
+![sphereastro-17](../../assets/images/sphereastro-17.png)
 
 ### worked example: Helsinki to La Palma
 
@@ -142,7 +142,7 @@ apply $\cos a = \cos A \sin b \sin c + \cos b \cos c$ with $A = \lambda_1 - \lam
 substituting numbers (page from the slides): $\cos a = 0.732 \cdot 0.5 \cdot 0.877 + 0.866 \cdot 0.48 = 0.32 + 0.416 = 0.72$, so $a = 42.5° = 0.74$ rad. with Earth radius $R = 6400$ km:
 $$d = a \cdot R = 4748~\text{km}$$
 
-![sphereastro-18.png](../../assets/images/sphereastro-18.png)
+![sphereastro-18](../../assets/images/sphereastro-18.png)
 
 ---
 
@@ -161,13 +161,13 @@ a celestial body's coordinates:
 - **height** (altitude) $a$: angle above the horizon along the body's vertical, $a \in [-90°, 90°]$
 - **zenith distance** $z = 90° - a$
 
-![sphereastro-19.png](../../assets/images/sphereastro-19.png)
+![sphereastro-19](../../assets/images/sphereastro-19.png)
 
 ### the catch with alt-azimuth
 
 these coordinates are **time-dependent and observer-dependent**. three stars A, B, C rising in the east, culminating in the meridian, and setting in the west have different coordinates depending on the observer's latitude:
 
-![sphereastro-20.png](../../assets/images/sphereastro-20.png)
+![sphereastro-20](../../assets/images/sphereastro-20.png)
 
 at $\phi = 45°$ N (Padova) the picture is one thing; at $\phi = 10°$ N it's another. and within a single night the same star moves continuously through different $(A, a)$ values. so alt-azimuth is **not a catalog system** — you cannot tabulate stars in this frame.
 
@@ -184,13 +184,13 @@ instead, use the Earth's rotation axis as the reference axis. it is (almost) con
 
 these are **independent of the Earth's rotation and of the observer's position**. a catalogable coordinate system.
 
-![sphereastro-21.png](../../assets/images/sphereastro-21.png)
+![sphereastro-21](../../assets/images/sphereastro-21.png)
 
 ### what stars do over a night
 
 during the night the stars *appear* to rotate around the celestial pole. the height of the pole on the horizon is the **observer's latitude**.
 
-![sphereastro-22.png](../../assets/images/sphereastro-22.png)
+![sphereastro-22](../../assets/images/sphereastro-22.png)
 
 three categories of star:
 - **circumpolar**: $\delta + \phi > 90°$, always above the horizon, visible 24 h
@@ -207,7 +207,7 @@ extreme cases give a clean intuition:
 - **at $30°$ S**: a generic latitude — some circumpolar stars (around the south celestial pole), some rise/set
 - **at the equator**: you see the whole celestial sphere over a year. there are no circumpolar stars. all stars are visible for 12 h each day.
 
-![sphereastro-23.png](../../assets/images/sphereastro-23.png)
+![sphereastro-23](../../assets/images/sphereastro-23.png)
 
 ### hour angle and sidereal time
 
@@ -218,7 +218,7 @@ $$\boxed{\,\Theta = h + \alpha\,}$$
 
 practical use: I point at a star with known $(\alpha, \delta)$ and read $h$ off the hour wheel of the telescope. that gives me the local sidereal time.
 
-![sphereastro-24.png](../../assets/images/sphereastro-24.png)
+![sphereastro-24](../../assets/images/sphereastro-24.png)
 
 ### sidereal day vs solar day
 
@@ -232,7 +232,7 @@ $$\text{solar day} - \text{sidereal day} \approx 3\,\text{m}\,56\,\text{s}$$
 
 so sidereal time runs $\sim 4$ minutes faster per day than solar time. one full year offset = $24$ h.
 
-![sphereastro-25.png](../../assets/images/sphereastro-25.png)
+![sphereastro-25](../../assets/images/sphereastro-25.png)
 
 ---
 
@@ -244,7 +244,7 @@ $$\psi' = 90° - h, \qquad \theta' = \delta$$
 
 (reading off the spherical triangle with zenith Z, celestial pole P, and the star.)
 
-![sphereastro-26.png](../../assets/images/sphereastro-26.png)
+![sphereastro-26](../../assets/images/sphereastro-26.png)
 
 substituting in the master equations gives the alt-az → equatorial transformation:
 $$\sin h \cos\delta = \sin A \cos a$$
@@ -257,7 +257,7 @@ $$\sin A \cos a = \sin h \cos\delta$$
 $$\cos A \cos a = \cos h \cos\delta\sin\phi - \sin\delta\cos\phi$$
 $$\sin a = \cos h \cos\delta\cos\phi + \sin\delta\sin\phi$$
 
-![sphereastro-27.png](../../assets/images/sphereastro-27.png)
+![sphereastro-27](../../assets/images/sphereastro-27.png)
 
 ### upper culmination ($h = 0$)
 
@@ -270,7 +270,7 @@ $$a_{\max} = \begin{cases} 90° - \phi + \delta & \text{star culminates south of
 
 $a_{\max} > 0$ iff $\delta > \phi - 90°$. otherwise the star is **never visible** from this latitude.
 
-![sphereastro-28.png](../../assets/images/sphereastro-28.png)
+![sphereastro-28](../../assets/images/sphereastro-28.png)
 
 ### lower culmination ($h = 12$ h)
 
@@ -282,7 +282,7 @@ $$a_{\min} = \begin{cases} \phi + \delta - 90° & \text{anti-culminates north of
 
 $a_{\min} > 0$ iff $\delta + \phi > 90°$. these stars are **circumpolar**.
 
-![sphereastro-29.png](../../assets/images/sphereastro-29.png)
+![sphereastro-29](../../assets/images/sphereastro-29.png)
 
 ### determining $\alpha$ and $\delta$ from observations
 
@@ -295,7 +295,7 @@ $$\delta = \tfrac12(a_{\min} + a_{\max})$$
 
 at the same time, the position of the celestial pole is fixed, so I can get $\delta$ for any other body just from its angular distance to the pole. the position of the celestial equator follows. and as the **zero point of right ascension** I take the point where the Sun crosses the equator from south to north — that defines $\gamma$.
 
-![sphereastro-30.png](../../assets/images/sphereastro-30.png)
+![sphereastro-30](../../assets/images/sphereastro-30.png)
 
 ---
 
@@ -309,7 +309,7 @@ then $\Theta_{s,t} = h_{s,t} + \alpha$ gives the sidereal time of rise and set.
 
 note: this calculation does **not** account for atmospheric refraction (which lifts apparent positions of objects near the horizon by about 34').
 
-![sphereastro-31.png](../../assets/images/sphereastro-31.png)
+![sphereastro-31](../../assets/images/sphereastro-31.png)
 
 ### worked examples (Padova, $\phi = 40°$ N)
 
@@ -319,7 +319,7 @@ note: this calculation does **not** account for atmospheric refraction (which li
 - $\delta = -50°$: $\cos h = +1$, $h = 0$ h. star is **never visible**.
 - $\delta = 0°$: $\cos h = 0$, $h = \pm 90° = \pm 6$ h. star above horizon for exactly 12 h, rises exactly E, sets exactly W.
 
-![sphereastro-32.png](../../assets/images/sphereastro-32.png)
+![sphereastro-32](../../assets/images/sphereastro-32.png)
 
 ---
 
@@ -346,16 +346,7 @@ with the master equations of spherical trigonometry I can transform between any 
 - [[Horizontal alt-azimuth system]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Spherical astronomy|500](https://commons.wikimedia.org/wiki/Special:FilePath/Positional_astronomy.svg?width=600)
-*Metapost-generated vector version of Positional astronomy.png* ([Commons file page](https://commons.wikimedia.org/wiki/File:Positional_astronomy.svg), Wmheric, CC BY-SA 3.0, as used on the Wikipedia article [Spherical astronomy](https://en.wikipedia.org/wiki/Spherical_astronomy))
-
-- **Spherical astronomy**. "Spherical astronomy, or positional astronomy, is a branch of observational astronomy used to locate astronomical objects on the celestial sphere, as seen at a particular date, time, and location on Earth. It relies on the mathematical methods of spherical trigonometry and the measurements of astrometry. This is the oldest branch of astronomy and dates back to antiquity." ([Wikipedia](https://en.wikipedia.org/wiki/Spherical_astronomy))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alt-azimuth equatorial transformations]]
@@ -368,4 +359,5 @@ with the master equations of spherical trigonometry I can transform between any 
 - [[Horizontal alt-azimuth system]]
 - [[Sidereal vs solar time]]
 - [[Spherical trigonometry]]
+
 

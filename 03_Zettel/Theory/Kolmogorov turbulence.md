@@ -22,7 +22,8 @@ the **Kolmogorov 2/3 power law**.
 
 ## structure function
 
-![Kolmogorov_turbulence.png](../../assets/images/Kolmogorov_turbulence.png)
+![Kolmogorov turbulence](../../assets/images/Kolmogorov_turbulence.png)
+
 
 formally, the second-order structure function:
 $$D_v(r) = \langle   \vert\mathbf v(\mathbf x + \mathbf r) - \mathbf v(\mathbf x)\vert ^2 \rangle = C_v^2 r^{2/3}$$

@@ -104,7 +104,7 @@ every step is automated in CASA / AIPS / CARMA pipelines.
 
 ## scientific figure
 
-![uv_coverage_dirty_beam_demo.png](../../assets/images/uv_coverage_dirty_beam_demo.png)
+![uv coverage dirty beam demo](../../assets/images/uv_coverage_dirty_beam_demo.png)
 
 reading cue: Earth rotation turns one physical baseline into a track through the $(u,v)$ plane. more hour-angle coverage means more Fourier samples and a cleaner synthesized beam.
 

@@ -82,21 +82,12 @@ so $U$ is essentially the dimensionless control parameter. $c$ and atomic consta
 - [[H II region spectroscopy]]
 - [[AGN spectroscopy]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf, slides 20 to 37
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Photoionization|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_green_filaments_20150402.jpg?width=600)
-*Lead figure of the Wikipedia article Photoionization* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hubble_green_filaments_20150402.jpg), NASA, ESA, Galaxy Zoo Team and William Keel (University of Alabama, USA), Public domain, as used on the Wikipedia article [Photoionization](https://en.wikipedia.org/wiki/Photoionization))
-
-- **Photoionization**. "Photoionization is the physical process in which an ion is formed from the interaction of a photon with an atom or molecule." ([Wikipedia](https://en.wikipedia.org/wiki/Photoionization))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AGN spectroscopy]]
@@ -112,4 +103,5 @@ so $U$ is essentially the dimensionless control parameter. $c$ and atomic consta
 - [[Stromgren sphere derivation]]
 - [[Stromgren sphere]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

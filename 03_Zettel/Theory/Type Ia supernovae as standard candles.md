@@ -4,7 +4,7 @@ title: "Type Ia supernovae as standard candles"
 ---
 while Cepheid variable stars provide extraordinary accuracy, they cannot be resolved beyond $\sim 30-40$ Mpc. to map cosmological distances across billions of light-years and measure the expansion rate of the universe, astronomy relies on the premier secondary standard candle: **Type Ia Supernovae (SNe Ia)**.
 
-![distancescale-15.png](../../assets/images/distancescale-15.png)
+![distancescale-15](../../assets/images/distancescale-15.png)
 
 ---
 
@@ -18,7 +18,7 @@ a **Type Ia Supernova** is the catastrophic thermonuclear detonation of a **carb
 4. because the matter is completely electron-degenerate, temperature increases do not increase pressure: there is no thermal expansion to stabilize fusion. a runaway **thermonuclear flame front** sweeps through the entire star in seconds, incinerating the carbon and oxygen into radioactive nickel (${}^{56}\text{Ni}$).
 5. the star is completely obliterated; no central remnant is left behind.
 
-![distancescale-16.png](../../assets/images/distancescale-16.png)
+![distancescale-16](../../assets/images/distancescale-16.png)
 
 ---
 
@@ -26,7 +26,7 @@ a **Type Ia Supernova** is the catastrophic thermonuclear detonation of a **carb
 
 1. **uniform trigger mass**: because all progenitors detonate at essentially the identical critical mass ($M \approx 1.4 M_\odot$) and identical carbon-oxygen composition, the total energy release and radioactive ${}^{56}\text{Ni}$ mass synthesized are remarkably uniform:
    $$M({}^{56}\text{Ni}) \approx 0.6 M_\odot$$
-   in Cassata slides 38-39, the single-degenerate binary evolution is traced via Roche-lobe overflow (Raghavan+10: 44% of solar-type stars are in multiple systems, 33% in pairs): star A ($<8\,M_\odot$) evolves onto the RGB, fills its Roche lobe, loses its envelope to become a C/O white dwarf, and later accretes mass when star B fills its Roche lobe until reaching $1.4\,M_\odot$.
+   in Cassata slides 38-39, the single-degenerate binary evolution is traced via Roche-lobe overflow (Raghavan+10: 44% of solar-type stars are in multiple systems, 33% in pairs): star A ($< 8\,M_\odot$) evolves onto the RGB, fills its Roche lobe, loses its envelope to become a C/O white dwarf, and later accretes mass when star B fills its Roche lobe until reaching $1.4\,M_\odot$.
 2. **colossal luminosity**: at peak brightness, Cassata slides 36-37 quote:
    $$\boxed{\, M_{B,\max} = -19.3 \pm 0.3 \text{ mag}, \qquad M_{V,\max} = -19.6 \pm 0.3 \text{ mag} \,}$$
    radiating a peak luminosity of $L_{\rm peak} = 10^{43.25}\text{ erg/s} \approx 2 \times 10^{43}\text{ erg/s} \approx 5 \times 10^9\,L_\odot$ (as bright as an entire galaxy of billions of stars).
@@ -47,7 +47,7 @@ $$\boxed{\, M_{\text{max}}(B) = -21.726 + 2.698 \, \Delta m_{15}(B) \,}$$
 
 applying the Phillips relation standardizes Type Ia supernovae to an extraordinary precision of **$\sigma_M \approx 0.12-0.15$ mag**, corresponding to distance uncertainties of only **$\sim 5-7\%$**!
 
-![distancescale-17.png](../../assets/images/distancescale-17.png)
+![distancescale-17](../../assets/images/distancescale-17.png)
 
 ---
 
@@ -60,7 +60,7 @@ consequence: the expansion of the universe is not slowing down under gravity, bu
 
 this monumental discovery earned Perlmutter, Schmidt, and Riess the **2011 Nobel Prize in Physics**.
 
-![distancescale-18.png](../../assets/images/distancescale-18.png)
+![distancescale-18](../../assets/images/distancescale-18.png)
 
 ---
 
@@ -77,51 +77,44 @@ this monumental discovery earned Perlmutter, Schmidt, and Riess the **2011 Nobel
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_dist-45.png](../../assets/images/obs_dist-45.png)
+![obs dist-45](../../assets/images/obs_dist-45.png)
 *Type Ia Supernovae: thermonuclear explosion of carbon-oxygen white dwarf accreting towards Chandrasekhar mass.*
 
-![obs_dist-46.png](../../assets/images/obs_dist-46.png)
+![obs dist-46](../../assets/images/obs_dist-46.png)
 *Peak luminosity M_B ~ -19.3 mag (bolometric luminosity L ~ 10^43 erg/s, competing with host galaxy).*
 
-![obs_dist-47.png](../../assets/images/obs_dist-47.png)
+![obs dist-47](../../assets/images/obs_dist-47.png)
 *Light curve decline rate: Delta m_15(B) parameter.*
 
-![obs_dist-48.png](../../assets/images/obs_dist-48.png)
+![obs dist-48](../../assets/images/obs_dist-48.png)
 *Mark Phillips 1993 relation: broader/slower light curves are intrinsically brighter.*
 
-![obs_dist-49.png](../../assets/images/obs_dist-49.png)
+![obs dist-49](../../assets/images/obs_dist-49.png)
 *Light curve stretch factor s and modern standardization light curve fitters (SALT2, MLCS2k2).*
 
-![obs_dist-50.png](../../assets/images/obs_dist-50.png)
+![obs dist-50](../../assets/images/obs_dist-50.png)
 *Standardized candle precision: residual scatter sigma_mag ~ 0.12-0.15 mag (~6-7% distance error).*
 
-![obs_dist-51.png](../../assets/images/obs_dist-51.png)
+![obs dist-51](../../assets/images/obs_dist-51.png)
 *High-Z Supernova Search Team and Supernova Cosmology Project (1998).*
 
-![obs_dist-52.png](../../assets/images/obs_dist-52.png)
+![obs dist-52](../../assets/images/obs_dist-52.png)
 *Discovery of cosmic acceleration and dark energy (Nobel Prize 2011).*
 
-![obs_dist-53.png](../../assets/images/obs_dist-53.png)
+![obs dist-53](../../assets/images/obs_dist-53.png)
 *Hubble diagram of Type Ia SNe out to z > 1.*
 
-![obs_dist-54.png](../../assets/images/obs_dist-54.png)
+![obs dist-54](../../assets/images/obs_dist-54.png)
 *Systematic uncertainties: dust extinction, host galaxy mass step, progenitor metallicity.*
 
-![obs_dist-55.png](../../assets/images/obs_dist-55.png)
+![obs dist-55](../../assets/images/obs_dist-55.png)
 *Single-degenerate vs double-degenerate progenitor channels.*
 
-![obs_dist-56.png](../../assets/images/obs_dist-56.png)
+![obs dist-56](../../assets/images/obs_dist-56.png)
 *Type Ia SNe as anchor for cosmological parameter estimation (Omega_m, Omega_Lambda, w).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Type Ia supernova**. "A Type Ia supernova (read: "type one-A") is a supernova that occurs in binary systems (two stars orbiting one another) in which one of the stars is a white dwarf. The other star can be anything from a giant star to an even smaller white dwarf. Physically, carbon–oxygen white dwarfs with a low rate of rotation are limited to below 1.44 solar masses (M☉)." ([Wikipedia](https://en.wikipedia.org/wiki/Type_Ia_supernova))
-- **Observational clues to the progenitors of Type-Ia supernovae**. "Type-Ia supernovae (SNe Ia) are important distance indicators, element factories, cosmic-ray accelerators, kinetic-energy sources in galaxy evolution, and endpoints of stellar binary evolution. It has long been clear that a SN Ia must be the runaway thermonuclear explosion of a degenerate carbon-oxygen stellar core, most likely a white dwarf (WD)." ([arXiv:1312.0628](https://arxiv.org/abs/1312.0628))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cepheid period-luminosity relation]]
@@ -145,4 +138,5 @@ this monumental discovery earned Perlmutter, Schmidt, and Riess the **2011 Nobel
 - [[Variable stars as standard candles]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

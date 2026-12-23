@@ -67,17 +67,12 @@ for the universe, the **spatial 3-curvature** is parameterised by $k = -1, 0, +1
 - [[Ch 4 - Spacetime Curvature]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Sectional curvature**. "In Riemannian geometry, the sectional curvature is one of the ways to describe the curvature of Riemannian manifolds. The sectional curvature K ( σ p ) $K(\sigma _{p})$ depends on a two-dimensional linear subspace σ p $\sigma _{p}$ of the tangent space at a point p $p$ of the manifold." ([Wikipedia](https://en.wikipedia.org/wiki/Sectional_curvature))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Counting Riemann components]]
 - [[Ricci tensor and scalar]]
 - [[Spatial curvature parameter k]]
 - [[General_Relativity_MOC]]
+
 

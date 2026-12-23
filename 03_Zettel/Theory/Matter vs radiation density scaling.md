@@ -27,7 +27,7 @@ check: the same equation follows from the relativistic field equations (the cont
 
 the notes' physical reading: number densities of particles and photons both go as $a^{-3}$; particles keep their rest energy while each photon loses energy as $a = (1+z)^{-1}$, hence the extra factor $a^{-1}$ (p. 5.3).
 
-![obscos_deck_ch5_s20.png](../../assets/images/obscos_deck_ch5_s20.png)
+![obscos deck ch5 s20](../../assets/images/obscos_deck_ch5_s20.png)
 *Figure 3(A) of the course: $\log\rho$ against $\log a$; matter $\rho_m \propto a^{-3}$ and radiation $\rho_\gamma \propto a^{-4}$ cross at equivalence, $z \sim 3300$ (Rodighiero slides, Chapter 5, slide 20; course notes, Section 5, p. 5.14).*
 
 ## the scalings
@@ -123,19 +123,15 @@ likely oral questions:
 - [[Linear evolution of perturbations in expanding universe]]
 - [[Observational_Cosmology_MOC]]
 
+
+
 ## changes 2026-11-29
 
 - added the professor's thermodynamic derivation; flagged the 0.78 neutrino factor in notes [5.22] as 0.68.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Scale factor (cosmology)**. "The expansion of the universe is parametrized by a dimensionless scale factor a $a$ . Also known as the cosmic scale factor or sometimes the Robertson–Walker scale factor, this is a key parameter of the Friedmann equations. In the early stages of the Big Bang, most of the energy was in the form of radiation, and that radiation was the dominant influence on the expansion of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Scale_factor_%28cosmology%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]
+
 

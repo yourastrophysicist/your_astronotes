@@ -92,17 +92,6 @@ it also explained why nobody had seen parallax yet. the true parallaxes are more
 - largest stellar parallax: $0.77''$ (Proxima Centauri).
 - second-order relativistic term: $\sim \kappa^2/4 \approx 1$ mas.
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Aberration (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/Simple_stellar_aberration_diagram.svg?width=600)
-*simple diagram of (stellar) aberration* ([Commons file page](https://commons.wikimedia.org/wiki/File:Simple_stellar_aberration_diagram.svg), BlankAxolotl, CC BY-SA 3.0, as used on the Wikipedia article [Aberration (astronomy)](https://en.wikipedia.org/wiki/Aberration_%28astronomy%29))
-
-- **Aberration (astronomy)**. "In astronomy, aberration (also referred to as astronomical aberration, stellar aberration, or velocity aberration) is a phenomenon where celestial objects exhibit an apparent motion about their true positions based on the velocity of the observer: It causes objects to appear to be displaced towards the observer's direction of motion." ([Wikipedia](https://en.wikipedia.org/wiki/Aberration_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
-
 ## see also
 
 - [[Annual stellar parallax]]

@@ -147,7 +147,7 @@ In early-type lens galaxies from the SLACS survey (Bolton et al. 2008, Treu et a
 
 When sketching dark matter in elliptical galaxies on the blackboard.
 
-![elliptical_jeans_mass_and_dispersion.png](../../assets/images/elliptical_jeans_mass_and_dispersion.png)
+![elliptical jeans mass and dispersion](../../assets/images/elliptical_jeans_mass_and_dispersion.png)
 
 *Spherical Jeans models computed here. Left, enclosed mass of a Hernquist stellar body (2×10¹¹ M☉, R_e = 5 kpc) alone and with an NFW halo (M₂₀₀ = 2×10¹³ M☉, c = 7). Right, projected dispersion: the halo keeps σ_los nearly flat, while a falling profile appears without dark matter, and falls further if the orbits are radial (β = 0.5). This is the mass-anisotropy degeneracy.*
 
@@ -189,50 +189,41 @@ When sketching dark matter in elliptical galaxies on the blackboard.
 
 ## 8. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![gal_dm-23.png](../../assets/images/gal_dm-23.png)
+![gal dm-23](../../assets/images/gal_dm-23.png)
 *Lecture 7 - Dark Matter in Elliptical Galaxies (Prof. Alessandro Pizzella).*
 
-![gal_dm-24.png](../../assets/images/gal_dm-24.png)
+![gal dm-24](../../assets/images/gal_dm-24.png)
 *Hydrostatic equilibrium of hot X-ray emitting interstellar gas.*
 
-![gal_dm-25.png](../../assets/images/gal_dm-25.png)
+![gal dm-25](../../assets/images/gal_dm-25.png)
 *Planetary Nebulae and Globular Clusters as kinematic tracers at large radii.*
 
-![gal_dm-26.png](../../assets/images/gal_dm-26.png)
+![gal dm-26](../../assets/images/gal_dm-26.png)
 *The mass-anisotropy degeneracy in spherical Jeans modeling.*
 
 ---
 
 ## 9. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_dm-27.png](../../assets/images/gal_dm-27.png)
+![gal dm-27](../../assets/images/gal_dm-27.png)
 
-![gal_dm-28.png](../../assets/images/gal_dm-28.png)
+![gal dm-28](../../assets/images/gal_dm-28.png)
 
-![gal_dm-29.png](../../assets/images/gal_dm-29.png)
+![gal dm-29](../../assets/images/gal_dm-29.png)
 
-![gal_dm-30.png](../../assets/images/gal_dm-30.png)
+![gal dm-30](../../assets/images/gal_dm-30.png)
 
-![gal_dm-31.png](../../assets/images/gal_dm-31.png)
+![gal dm-31](../../assets/images/gal_dm-31.png)
 
-![gal_dm-32.png](../../assets/images/gal_dm-32.png)
+![gal dm-32](../../assets/images/gal_dm-32.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Elliptical galaxy|500](https://commons.wikimedia.org/wiki/Special:FilePath/IC_1101_in_Abell_2029_%28hst_06228_03_wfpc2_f702w_pc%29.jpg?width=600)
-*Image of the giant galaxy IC 1101, taken by the Hubble Space Telescope's Wide Field and Planetary Camera 2 at 702 nm* ([Commons file page](https://commons.wikimedia.org/wiki/File:IC_1101_in_Abell_2029_%28hst_06228_03_wfpc2_f702w_pc%29.jpg), NASA/ESA/Hubble Space Telescope, Public domain, as used on the Wikipedia article [Elliptical galaxy](https://en.wikipedia.org/wiki/Elliptical_galaxy))
-
-- **Elliptical galaxy**. "An elliptical galaxy is a type of galaxy with an approximately ellipsoidal shape and a smooth, nearly featureless image. They are one of the three main classes of galaxy described by Edwin Hubble in his Hubble sequence and 1936 work The Realm of the Nebulae, along with spiral and lenticular galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Elliptical_galaxy))
-- **Structure and Kinematics of Early-Type Galaxies from Integral-Field Spectroscopy**. "Observations of galaxy isophotes, longs-slit kinematics and high-resolution photometry suggested a possible dichotomy between two distinct classes of E galaxies. But these methods are expensive for large galaxy samples. Instead, integral-field spectroscopic can efficiently recognize the shape, dynamics and stellar population of complete samples of early-type galaxies (ETGs)." ([arXiv:1602.04267](https://arxiv.org/abs/1602.04267))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Coma cluster]]
 - [[Dark matter in dwarf galaxies]]
 - [[Dark matter rotation curves]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

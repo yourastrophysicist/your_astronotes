@@ -62,10 +62,10 @@ high-energy synchrotron-emitting electrons can also up-scatter low-energy photon
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig6-05_the_modified_bessel_function_of_the.png](../../assets/images/spec_notes_fig6-05_the_modified_bessel_function_of_the.png)
+![spec notes fig6-05 the modified bessel function of the](../../assets/images/spec_notes_fig6-05_the_modified_bessel_function_of_the.png)
 *Figure 6.5 of Ciroi's notes: The modified Bessel function of the second kind calculated and fitted by Fouka & Ouichaoui (2013, their Fig. 1).* (notes p. 89)
 
-![spec_notes_fig6-06_the_synchrotron_function_calculated_and_fitted.png](../../assets/images/spec_notes_fig6-06_the_synchrotron_function_calculated_and_fitted.png)
+![spec notes fig6-06 the synchrotron function calculated and fitted](../../assets/images/spec_notes_fig6-06_the_synchrotron_function_calculated_and_fitted.png)
 *Figure 6.6 of Ciroi's notes: The synchrotron function calculated and fitted by Fouka & Ouichaoui (2013, their Fig. 5) and plotted in logarithmic scale ($x = \nu/\nu_c$).* (notes p. 89)
 <!-- /spec-figures -->
 
@@ -79,21 +79,16 @@ high-energy synchrotron-emitting electrons can also up-scatter low-energy photon
 - [[AGN spectroscopy]]
 - [[Supernova remnant spectroscopy]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 88, 89, 90, 91
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Synchrotron radiation**. "Synchrotron radiation (also known as magnetobremsstrahlung) is the electromagnetic radiation emitted when relativistic charged particles are subject to an acceleration perpendicular to their velocity (a ⊥ v). It is produced artificially in some types of particle accelerators or naturally by fast electrons moving through magnetic fields." ([Wikipedia](https://en.wikipedia.org/wiki/Synchrotron_radiation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AGN spectroscopy]]
 - [[Supernova remnant spectroscopy]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

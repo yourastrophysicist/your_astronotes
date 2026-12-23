@@ -36,13 +36,13 @@ physical: a **spatial path**, not a world line. not realisable as a physical tra
 
 natural parameter: **proper length** $s$, $ds^2 = +g_{\mu\nu}dx^\mu dx^\nu$. tangent normalised: $g uu = +1$.
 
-usage: spatial geodesics like great circles on a sphere. trajectories of "tachyons" if those existed. mostly relevant for measuring distances on a spatial slice of spacetime.
+usage: spatial geodesics like great circles on a sphere; trajectories of "tachyons" if those existed. mostly relevant for measuring distances on a spatial slice of spacetime.
 
 ## the light cone
 
 at any point, the set of all null directions forms the **light cone**: a 3-dimensional cone in the 4D tangent space. inside the cone (timelike): future or past directions of physical particles. outside (spacelike): forbidden for physical signals.
 
-light cones are an invariant feature of Lorentzian spacetime. they're the trace of the metric's $(-)$ eigenvalue. flat metrics have a fixed cone. curved metrics have cones that "tilt" as you move (Schwarzschild near the horizon: the future light cone tilts inward, signaling the one-way membrane).
+light cones are an invariant feature of Lorentzian spacetime; they're the trace of the metric's $(-)$ eigenvalue. flat metrics have a fixed cone; curved metrics have cones that "tilt" as you move (Schwarzschild near the horizon: the future light cone tilts inward, signaling the one-way membrane).
 
 ## conservation across the type
 
@@ -57,15 +57,6 @@ in spacetime, "now" is **not** a uniquely defined slice. different observers see
 events with timelike separation: causally connected (one can affect the other).
 events with spacelike separation: causally disconnected (no signal can pass).
 events with null separation: connected by light only.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Spacetime**. "In physics, spacetime, or the space-time continuum, is a mathematical model that fuses the three dimensions of space and the one dimension of time into a single four-dimensional continuum. Spacetime diagrams are useful in visualizing and understanding relativistic effects, such as how different observers perceive where and when events occur." ([Wikipedia](https://en.wikipedia.org/wiki/Spacetime))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

@@ -12,13 +12,14 @@ I need to measure the wavefront across a $D \sim 8$ m aperture sampled at $\sim 
 
 ## three main types
 
-![Wavefront_sensors.svg](../../assets/images/Wavefront_sensors.svg)
+![Wavefront sensors](../../assets/images/Wavefront_sensors.svg)
+
 
 ### Shack-Hartmann WFS
 
 the most common. an array of small lenslets divides the pupil into sub-apertures. each lenslet focuses its sub-aperture's light onto a small CCD region. the *position* of each spot on its CCD region tells you the local wavefront *gradient*.
 
-![commons_Shack_Hartmann_WFS_lensletarray.png](../../assets/images/commons_Shack_Hartmann_WFS_lensletarray.png)
+![commons Shack Hartmann WFS lensletarray](../../assets/images/commons_Shack_Hartmann_WFS_lensletarray.png)
 *Shack-Hartmann wavefront sensor. Each lenslet images its subaperture, and the spot displacement gives the local wavefront slope. Image: 2pem, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shack_Hartmann_WFS_lensletarray.svg).*
 
 advantages:

@@ -126,7 +126,7 @@ four assumptions, all reasonable for astronomy:
 
 ## scientific figure
 
-![van_cittert_zernike_geometry.svg](../../assets/images/van_cittert_zernike_geometry.svg)
+![van cittert zernike geometry](../../assets/images/van_cittert_zernike_geometry.svg)
 
 reading cue: two separated antennas measure a correlation of the incoming field. Van Cittert-Zernike says that correlation is one Fourier component of the sky brightness.
 

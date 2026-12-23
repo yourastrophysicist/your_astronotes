@@ -62,29 +62,18 @@ Boltzmann gives populations within an ionisation stage. Saha ([[Saha ionisation 
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-- Ciroi writes it per ionisation stage $i$, $N_{in}/N_{i1} = (g_{in}/g_{i1})\,e^{-\chi_{in}/k_BT}$, and in the handy log form (Ciroi's notes, p. 20)
+- Ciroi writes it per ionisation stage $i$, $N_{in}/N_{i1} = (g_{in}/g_{i1})\,e^{-\chi_{in}/k_BT}$, and in the handy log form (notes p. 20)
 $$\log\frac{N_{in}}{N_{i1}} = \log\frac{g_{in}}{g_{i1}} - \frac{5039.544\,\chi_{in}}{T}, \qquad \chi \text{ in eV}.$$
 - Summing over levels gives $N_{in}/N_i = (g_{in}/u_i)\,e^{-\chi_{in}/k_BT}$ with the partition function $u_i$.
-- Hydrogen in numbers (Ciroi's notes, p. 21): $N_{02}/N_0 = 2.9\times10^{-5}$ at $10^4$ K, about 0.01 at $2\times10^4$ K, and $N_{02} = N_{01}$ only at $T \simeq 86\,000$ K. Boltzmann alone would then put 50% of neutral H in $n = 2$, which is wrong because it ignores ionisation, the reason Saha is needed.
+- Hydrogen in numbers (notes p. 21): $N_{02}/N_0 = 2.9\times10^{-5}$ at $10^4$ K, about 0.01 at $2\times10^4$ K, and $N_{02} = N_{01}$ only at $T \simeq 86\,000$ K. Boltzmann alone would then put 50% of neutral H in $n = 2$, which is wrong because it ignores ionisation, the reason Saha is needed.
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-01_boltzmann_equation_for_hydrogen_the_curve.png](../../assets/images/spec_notes_fig2-01_boltzmann_equation_for_hydrogen_the_curve.png)
-*Figure 2.1 of Ciroi's notes: Boltzmann equation for hydrogen. The curve shows the fraction of H atoms populated at level n = 2 with the respect to the level n = 1.* (Ciroi's notes, p. 21)
+![spec notes fig2-01 boltzmann equation for hydrogen the curve](../../assets/images/spec_notes_fig2-01_boltzmann_equation_for_hydrogen_the_curve.png)
+*Figure 2.1 of Ciroi's notes: Boltzmann equation for hydrogen. The curve shows the fraction of H atoms populated at level n = 2 with the respect to the level n = 1.* (notes p. 21)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Boltzmann distribution|500](https://commons.wikimedia.org/wiki/Special:FilePath/Boltzmann_distribution_graph.svg?width=600)
-*occupation probability following a Boltzmann distribution depeding on the energy difference and temperature* ([Commons file page](https://commons.wikimedia.org/wiki/File:Boltzmann_distribution_graph.svg), sonium, CC BY-SA 4.0, as used on the Wikipedia article [Boltzmann distribution](https://en.wikipedia.org/wiki/Boltzmann_distribution))
-
-- **Boltzmann distribution**. "In statistical mechanics and mathematics, a Boltzmann distribution (also called Gibbs distribution) is a probability distribution or probability measure that gives the probability that a system will be in a certain state as a function of that state's energy and the temperature of the system." ([Wikipedia](https://en.wikipedia.org/wiki/Boltzmann_distribution))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -97,6 +86,13 @@ $$\log\frac{N_{in}}{N_{i1}} = \log\frac{g_{in}}{g_{i1}} - \frac{5039.544\,\chi_{
 - [[Hydrogen population vs T]]
 - [[Helium population vs T]]
 - [[Local thermodynamic equilibrium LTE]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 20, 21
+
 ## Linked References
 
 - [[Calcium population vs T]]

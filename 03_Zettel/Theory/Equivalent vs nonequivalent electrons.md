@@ -58,31 +58,20 @@ textbooks (Cowan, *Theory of Atomic Structure*, Condon-Shortley) tabulate the al
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi counts the microstates with $N = \binom{t}{n_e}$, $t = 2(2\ell+1)$ (Ciroi's notes, p. 9): 15 for $np^2$, 20 for $np^3$, 15 again for $np^4$. Grouping the $(M_L, M_S)$ pairs gives $^1D_2$, $^3P_{2,1,0}$, $^1S_0$ for $np^2$ and $np^4$, and $^2D_{3/2,5/2}$, $^2P_{1/2,3/2}$, $^4S_{3/2}$ for $np^3$.
+Ciroi counts the microstates with $N = \binom{t}{n_e}$, $t = 2(2\ell+1)$ (notes p. 9): 15 for $np^2$, 20 for $np^3$, 15 again for $np^4$. Grouping the $(M_L, M_S)$ pairs gives $^1D_2$, $^3P_{2,1,0}$, $^1S_0$ for $np^2$ and $np^4$, and $^2D_{3/2,5/2}$, $^2P_{1/2,3/2}$, $^4S_{3/2}$ for $np^3$.
 
 For two **nonequivalent** $p$ electrons ($np\,mp$) every combination is allowed, $L = 2, 1, 0$ and $S = 1, 0$, giving $^3D_{3,2,1}$, $^1D_2$, $^3P_{2,1,0}$, $^1P_1$, $^3S_1$, $^1S_0$.
 
 > [!note] Typo in the notes
-> On Ciroi's notes, p. 10 the $np^3$ terms are printed as "$^3P_{1/2}$, $^3P_{3/2}$". Three electrons give half-integer $S$, so the multiplicity must be even: the correct term is $^2P_{1/2,3/2}$.
+> On notes p. 10 the $np^3$ terms are printed as "$^3P_{1/2}$, $^3P_{3/2}$". Three electrons give half-integer $S$, so the multiplicity must be even: the correct term is $^2P_{1/2,3/2}$.
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig1-01_ground_and_low_excited_levels_of.png](../../assets/images/spec_notes_fig1-01_ground_and_low_excited_levels_of.png)
-*Figure 1.1 of Ciroi's notes: Ground and low excited levels of C I. Energy values are in cm$^{-1}$* (Ciroi's notes, p. 11)
+![spec notes fig1-01 ground and low excited levels of](../../assets/images/spec_notes_fig1-01_ground_and_low_excited_levels_of.png)
+*Figure 1.1 of Ciroi's notes: Ground and low excited levels of C I. Energy values are in cm$^{-1}$* (notes p. 11)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Electron configuration|500](https://commons.wikimedia.org/wiki/Special:FilePath/Electron_orbitals.svg?width=600)
-*Electron orbitals* ([Commons file page](https://commons.wikimedia.org/wiki/File:Electron_orbitals.svg), Patricia.fidi, Public domain, as used on the Wikipedia article [Electron configuration](https://en.wikipedia.org/wiki/Electron_configuration))
-
-- **Electron configuration**. "In atomic physics and quantum chemistry, the electron configuration is the distribution of electrons of an atom or molecule (or other physical structure) in atomic or molecular orbitals. For example, the electron configuration of the neon atom is 1s2 2s2 2p6, meaning that the 1s, 2s, and 2p subshells are occupied by two, two, and six electrons, respectively." ([Wikipedia](https://en.wikipedia.org/wiki/Electron_configuration))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -92,6 +81,13 @@ For two **nonequivalent** $p$ electrons ($np\,mp$) every combination is allowed,
 - [[Russell-Saunders LS coupling]]
 - [[Pauli principle and electron configurations]]
 - [[Statistical weight g]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 9, 10, 11
+
 ## Linked References
 
 - [[Hund's rules]]

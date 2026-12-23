@@ -41,10 +41,10 @@ quick-and-dirty: for most species below $T = 10^4$ K, $Z_i \approx g_i^{\rm grou
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-02_partition_function_of_h_i_solid.png](../../assets/images/spec_notes_fig2-02_partition_function_of_h_i_solid.png)
+![spec notes fig2-02 partition function of h i solid](../../assets/images/spec_notes_fig2-02_partition_function_of_h_i_solid.png)
 *Figure 2.2 of Ciroi's notes: Partition function of H I (solid red) and Na I (dashed green) according to Irwin (1981).* (notes p. 22)
 
-![spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png](../../assets/images/spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png)
+![spec notes fig2-08 the sodium partition functions calculated by](../../assets/images/spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png)
 *Figure 2.8 of Ciroi's notes: The sodium partition functions calculated by Irwin (1981).* (notes p. 28)
 <!-- /spec-figures -->
 
@@ -56,21 +56,12 @@ quick-and-dirty: for most species below $T = 10^4$ K, $Z_i \approx g_i^{\rm grou
 - [[Population of excited levels]]
 - [[Number density and energy density at thermal equilibrium]] — analogous in cosmological / photon-gas context
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 28, 30, 32, 33
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Partition function (statistical mechanics)|500](https://commons.wikimedia.org/wiki/Special:FilePath/Gasfas.png?width=600)
-*Lead figure of the Wikipedia article Partition function (statistical mechanics)* ([Commons file page](https://commons.wikimedia.org/wiki/File:Gasfas.png), User Rogper on sv.wikipedia, Public domain, as used on the Wikipedia article [Partition function (statistical mechanics)](https://en.wikipedia.org/wiki/Partition_function_%28statistical_mechanics%29))
-
-- **Partition function (statistical mechanics)**. "In physics, a partition function describes the statistical properties of a system in thermodynamic equilibrium. Partition functions are functions of the thermodynamic state variables, such as the temperature and volume. Most of the aggregate thermodynamic variables of the system, such as the total energy, free energy, entropy, and pressure, can be expressed in terms of the partition function or its derivatives." ([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_%28statistical_mechanics%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Boltzmann equation in spectroscopy]]
@@ -78,4 +69,5 @@ quick-and-dirty: for most species below $T = 10^4$ K, $Z_i \approx g_i^{\rm grou
 - [[Saha ionisation equation]]
 - [[Statistical weight g]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

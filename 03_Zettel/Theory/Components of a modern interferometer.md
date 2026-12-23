@@ -22,7 +22,8 @@ each step has real engineering challenges. lose the alignment at any point and t
 
 ## telescopes
 
-![Components_of_a_modern_interferometer.jpg](../../assets/images/Components_of_a_modern_interferometer.jpg)
+![Components of a modern interferometer](../../assets/images/Components_of_a_modern_interferometer.jpg)
+
 
 primary collecting elements. for VLTI: 4 × 8m (UTs) + 4 × 1.8m (ATs). for CHARA: 6 × 1m. for ALMA: 50+ × 12m.
 

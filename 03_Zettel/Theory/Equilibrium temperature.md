@@ -56,20 +56,9 @@ modern photoionisation + radiation-hydrodynamics codes (Cloudy + Yt, MAPPINGS V)
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig9-01_thermal_balance_between_the_main_heating.png](../../assets/images/spec_notes_fig9-01_thermal_balance_between_the_main_heating.png)
-*Figure 9.1 of Ciroi's notes: Thermal balance between the main heating and cooling mechanisms working in a H II region. The equilibrium temperatures correspond to the values where the efficiencies of heating and cooling processes become equal.* (Ciroi's notes, p. 115)
+![spec notes fig9-01 thermal balance between the main heating](../../assets/images/spec_notes_fig9-01_thermal_balance_between_the_main_heating.png)
+*Figure 9.1 of Ciroi's notes: Thermal balance between the main heating and cooling mechanisms working in a H II region. The equilibrium temperatures correspond to the values where the efficiencies of heating and cooling processes become equal.* (notes p. 115)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Planetary equilibrium temperature|500](https://commons.wikimedia.org/wiki/Special:FilePath/Planetary_equilibrium_temperature_sketch.png?width=600)
-*Sketch of the situation for the planetary equilibrium temperature. The incoming solar radiation is absorbed and emitted as black-body radiation* ([Commons file page](https://commons.wikimedia.org/wiki/File:Planetary_equilibrium_temperature_sketch.png), Jcuhfehl, CC BY-SA 4.0, as used on the Wikipedia article [Planetary equilibrium temperature](https://en.wikipedia.org/wiki/Planetary_equilibrium_temperature))
-
-- **Planetary equilibrium temperature**. "The planetary equilibrium temperature is a theoretical temperature that a planet would be if it were in radiative equilibrium, typically under the assumption that it radiates as a black body being heated only by its parent star." ([Wikipedia](https://en.wikipedia.org/wiki/Planetary_equilibrium_temperature))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -85,6 +74,10 @@ modern photoionisation + radiation-hydrodynamics codes (Cloudy + Yt, MAPPINGS V)
 - Strömgren sphere
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 115
 
 ## Linked References
 

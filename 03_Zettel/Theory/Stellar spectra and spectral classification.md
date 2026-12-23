@@ -6,7 +6,7 @@ stellar spectra provide the master key to stellar astrophysics. while the contin
 
 Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 10-15) (atomic transitions, hydrogen series, Boltzmann excitation, Saha ionization, and Balmer line peak) and slides 129, 132-133 (O5 V to M5 V $T_{\rm eff}$ and $B-V$ reference table).
 
-![radiative-25.png](../../assets/images/radiative-25.png)
+![radiative-25](../../assets/images/radiative-25.png)
 
 ---
 
@@ -14,7 +14,7 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 10-15) (ato
 
 in 1814, Joseph von Fraunhofer mapped hundreds of dark absorption lines in the solar spectrum, designating the strongest with capital letters (e.g. **D** for Sodium at $589$ nm, **H & K** for ionized Calcium at $396.8$ and $393.4$ nm, **C** for $H\alpha$ at $656.3$ nm).
 
-![radiative-26.png](../../assets/images/radiative-26.png)
+![radiative-26](../../assets/images/radiative-26.png)
 
 Kirchhoff formulated the three empirical laws of spectroscopy in 1859:
 1. **continuous spectrum**: a hot, dense gas, liquid, or solid emits a continuous spectrum (blackbody-like).
@@ -23,9 +23,9 @@ Kirchhoff formulated the three empirical laws of spectroscopy in 1859:
 
 in a star, the hot, dense **photosphere** produces the continuous spectrum, while the cooler, lower-density outer atmospheric layers produce the absorption lines.
 
-![radiative-27.png](../../assets/images/radiative-27.png)
+![radiative-27](../../assets/images/radiative-27.png)
 
-![radiative-28.png](../../assets/images/radiative-28.png)
+![radiative-28](../../assets/images/radiative-28.png)
 
 ---
 
@@ -38,7 +38,7 @@ $$\boxed{\, \textbf{O} \quad \textbf{B} \quad \textbf{A} \quad \textbf{F} \quad 
 
 each class is subdivided into 10 decimal subclasses ($0$ to $9$, e.g. G0 to G9). the Sun is a **G2V** star.
 
-![radiative-29.png](../../assets/images/radiative-29.png)
+![radiative-29](../../assets/images/radiative-29.png)
 
 | spectral type | effective temp $T_{\text{eff}}$ [K] | conventional color | prominent spectral features | representative star |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ each class is subdivided into 10 decimal subclasses ($0$ to $9$, e.g. G0 to G9).
 | **K** | $3,700 - 5,200$ | orange | dominant neutral metal lines, molecular CH band (G-band) | Arcturus, Aldebaran |
 | **M** | $2,400 - 3,700$ | red | dominant molecular bands (**TiO** - Titanium Oxide), neutral atoms | Betelgeuse, Proxima Cen |
 
-![radiative-30.png](../../assets/images/radiative-30.png)
+![radiative-30](../../assets/images/radiative-30.png)
 
 ---
 
@@ -65,14 +65,14 @@ for atoms in a given ionization stage, the ratio of populations between excited 
 $$\frac{N_b}{N_a} = \frac{g_b}{g_a} e^{-\frac{E_b - E_a}{k_B T}}$$
 where $g_a, g_b$ are statistical weights (degeneracy $g = 2j+1$). at higher temperature $T$, more electrons occupy higher energy levels.
 
-![radiative-31.png](../../assets/images/radiative-31.png)
+![radiative-31](../../assets/images/radiative-31.png)
 
 ### 2. the Saha ionization equation:
 the ratio between the population of ionized state $N_{j+1}$ and neutral/lower state $N_j$ is:
 $$\frac{N_{j+1} N_e}{N_j} = \frac{2 g_{j+1}}{g_j} \left(\frac{2\pi m_e k_B T}{h^2}\right)^{3/2} e^{-\frac{\chi_j}{k_B T}}$$
 where $N_e$ is the free electron density, and $\chi_j$ is the ionization potential. higher temperature strongly favors ionization, while higher electron density (pressure) favors recombination.
 
-![radiative-32.png](../../assets/images/radiative-32.png)
+![radiative-32](../../assets/images/radiative-32.png)
 
 ### explaining the Balmer maximum at A0 ($T \approx 10,000$ K):
 Balmer absorption lines arise from transitions starting from the excited $n=2$ state of neutral hydrogen ($E_2 - E_1 = 10.2$ eV).
@@ -80,7 +80,7 @@ Balmer absorption lines arise from transitions starting from the excited $n=2$ s
 - at high temperatures ($T > 20,000$ K): Boltzmann populates $n=2$, but the Saha equation dictates that almost all hydrogen is completely ionized ($H^+$, bare protons without bound electrons) $\implies$ weak Balmer lines.
 - at $T \approx 10,000$ K: the product of the neutral fraction (Saha) and the $n=2$ excitation fraction (Boltzmann) reaches an absolute maximum. this produces the colossal Balmer lines characteristic of **A0 stars** (like Vega).
 
-![radiative-33.png](../../assets/images/radiative-33.png)
+![radiative-33](../../assets/images/radiative-33.png)
 
 ---
 
@@ -88,15 +88,15 @@ Balmer absorption lines arise from transitions starting from the excited $n=2$ s
 
 - **Helium lines (O and B stars)**: Helium has a massive ionization energy ($24.6$ eV for He I, $54.4$ eV for He II). He II lines only appear in blistering O stars ($T > 30,000$ K), while neutral He I peaks around B2 ($T \sim 20,000$ K).
 
-![radiative-34.png](../../assets/images/radiative-34.png)
+![radiative-34](../../assets/images/radiative-34.png)
 
 - **Metal lines (F and G stars)**: ionized calcium (Ca II, ionization potential $6.1$ eV) and neutral iron (Fe I, $7.9$ eV) have low ionization thresholds, dominating solar-type stellar atmospheres.
 
-![radiative-35.png](../../assets/images/radiative-35.png)
+![radiative-35](../../assets/images/radiative-35.png)
 
 - **Molecular bands (K and M stars)**: molecules like TiO, VO, and MgH have low dissociation energies (a few eV). they only survive in cool atmospheres ($T < 4000$ K), creating dense forest-like absorption bands.
 
-![radiative-36.png](../../assets/images/radiative-36.png)
+![radiative-36](../../assets/images/radiative-36.png)
 
 ---
 
@@ -112,14 +112,14 @@ two stars with the exact same effective temperature (same spectral type, e.g. G2
 - **Class VI**: Subdwarfs (metal-poor halo stars)
 - **Class VII**: White dwarfs
 
-![radiative-37.png](../../assets/images/radiative-37.png)
+![radiative-37](../../assets/images/radiative-37.png)
 
 ### physical mechanism: pressure broadening
 supergiants have enormously extended, rarefied atmospheres with very low gas pressure $P_g$ and low surface gravity $g = GM/R^2$. dwarfs have dense, high-pressure atmospheres.
 1. in high-pressure atmospheres (dwarfs, Class V), frequent collisions between atoms perturb energy levels, causing strong **collisional / Stark pressure broadening** $\implies$ lines are **wide and shallow**.
 2. in low-pressure atmospheres (supergiants, Class I), collisions are rare $\implies$ lines are **exceptionally sharp, narrow, and deep**.
 
-![radiative-38.png](../../assets/images/radiative-38.png)
+![radiative-38](../../assets/images/radiative-38.png)
 
 ---
 
@@ -135,45 +135,36 @@ supergiants have enormously extended, rarefied atmospheres with very low gas pre
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-037.png](../../assets/images/obs_rad-037.png)
+![obs rad-037](../../assets/images/obs_rad-037.png)
 *Stellar spectroscopy: continuous spectrum with Fraunhofer absorption lines.*
 
-![obs_rad-038.png](../../assets/images/obs_rad-038.png)
+![obs rad-038](../../assets/images/obs_rad-038.png)
 *Harvard spectral classification sequence: O B A F G K M (L T Y).*
 
-![obs_rad-039.png](../../assets/images/obs_rad-039.png)
+![obs rad-039](../../assets/images/obs_rad-039.png)
 *Boltzmann excitation equation: population of atomic energy levels.*
 
-![obs_rad-040.png](../../assets/images/obs_rad-040.png)
+![obs rad-040](../../assets/images/obs_rad-040.png)
 *Saha ionization equation: ionization balance as a function of T and electron pressure P_e.*
 
-![obs_rad-041.png](../../assets/images/obs_rad-041.png)
+![obs rad-041](../../assets/images/obs_rad-041.png)
 *Explanation of Balmer line peak at A0 stars (T ~ 10000 K): competition between excitation and ionization.*
 
-![obs_rad-042.png](../../assets/images/obs_rad-042.png)
+![obs rad-042](../../assets/images/obs_rad-042.png)
 *Yerkes / Morgan-Keenan (MK) luminosity classes: I (supergiants) to V (main sequence).*
 
-![obs_rad-043.png](../../assets/images/obs_rad-043.png)
+![obs rad-043](../../assets/images/obs_rad-043.png)
 *Pressure broadening of spectral lines as indicator of stellar surface gravity g.*
 
-![obs_rad-044.png](../../assets/images/obs_rad-044.png)
+![obs rad-044](../../assets/images/obs_rad-044.png)
 *Spectral atlas of MK standards across spectral types and luminosity classes.*
+
+
 
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/HR-diag-no-text-2.svg?width=600)
-*Lead figure of the Wikipedia article Stellar classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:HR-diag-no-text-2.svg), User:Spacepotato, CC BY-SA 3.0, as used on the Wikipedia article [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification))
-
-- **Stellar classification**. "In astronomy, stellar classification is the classification of stars based on their spectral characteristics. Electromagnetic radiation from the star is analyzed by splitting it with a prism or diffraction grating into a spectrum exhibiting the rainbow of colors interspersed with spectral lines." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Blackbody radiation and Stefan-Boltzmann]]
@@ -200,4 +191,5 @@ supergiants have enormously extended, rarefied atmospheres with very low gas pre
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

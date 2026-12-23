@@ -138,23 +138,14 @@ where $W_{20}$ is the full line width measured at $20\%$ of peak intensity, $i$ 
 
 Source 2026: [[2026_Distance_ladder]] (not covered in Cassata's 2026 distance ladder deck).
 
-![obs_dist-41.png](../../assets/images/obs_dist-41.png)
+![obs dist-41](../../assets/images/obs_dist-41.png)
 *Tully-Fisher relation (1977) - empirical luminosity vs maximum rotation velocity for spirals.*
 
-![obs_dist-42.png](../../assets/images/obs_dist-42.png)
+![obs dist-42](../../assets/images/obs_dist-42.png)
 *Formula - L proportional to V_max^alpha (alpha ~ 3 to 4 depending on passband, steepest in NIR/FIR).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Tully–Fisher relation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Intrinsic_luminosity_vs_velocity_dispersion.svg?width=600)
-*Intrinsic Luminosity versus Velocity Dispersion calibrated to the Virgo Cluster from the Local Group(s). Data compiled from the 1977 Tully Fisher Paper* ([Commons file page](https://commons.wikimedia.org/wiki/File:Intrinsic_luminosity_vs_velocity_dispersion.svg), Nancy sackman, CC BY-SA 4.0, as used on the Wikipedia article [Tully–Fisher relation](https://en.wikipedia.org/wiki/Tully%E2%80%93Fisher_relation))
-
-- **Tully–Fisher relation**. "In astronomy, the Tully–Fisher relation (TFR) is an empirical relationship between the mass or intrinsic luminosity of a spiral galaxy and its asymptotic rotation velocity or emission line width. The line width of the 21cm hydrogen line is used to calculate the velocity dispersion of the galaxy's spiral arms. In general, the more luminous a spiral galaxy is, the faster the rotation of its disk." ([Wikipedia](https://en.wikipedia.org/wiki/Tully%E2%80%93Fisher_relation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Dark matter in dwarf galaxies]]
@@ -175,4 +166,5 @@ Source 2026: [[2026_Distance_ladder]] (not covered in Cassata's 2026 distance la
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

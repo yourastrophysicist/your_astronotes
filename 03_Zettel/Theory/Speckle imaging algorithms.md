@@ -40,7 +40,8 @@ triple correlation is the *time-domain* equivalent of the bispectrum, computing 
 
 ## comparison
 
-![Speckle_imaging_algorithms.gif](../../assets/images/Speckle_imaging_algorithms.gif)
+![Speckle imaging algorithms](../../assets/images/Speckle_imaging_algorithms.gif)
+
 
 | feature | Knox-Thompson | bispectrum |
 |---|---|---|

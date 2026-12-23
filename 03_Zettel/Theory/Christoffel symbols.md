@@ -70,18 +70,11 @@ $\Gamma^0{}_{ij} = a\dot a\,\gamma_{ij}$, $\Gamma^i{}_{0j} = (\dot a/a)\delta^i{
 
 ### General Relativity Mathematical & Oral Defense Panel
 
-![gr_q04_solution.png](../../assets/images/gr_q04_solution.png)
+![gr q04 solution](../../assets/images/gr_q04_solution.png)
 *Question 4 Oral Exam Model Solution: 2D curved metric $ds^2 = (1+x^2)dx^2 + (1+y^2)dy^2$, explicit computation of Christoffel connections and non-zero components of the Riemann curvature tensor.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Christoffel symbols**. "In mathematics and physics, the Christoffel symbols are an array of numbers describing a metric connection. The metric connection is a specialization of the affine connection to surfaces or other manifolds endowed with a metric, allowing distances to be measured on that surface." ([Wikipedia](https://en.wikipedia.org/wiki/Christoffel_symbols))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Coordinate transformations and tensors]]
@@ -95,4 +88,5 @@ $\Gamma^0{}_{ij} = a\dot a\,\gamma_{ij}$, $\Gamma^i{}_{0j} = (\dot a/a)\delta^i{
 - [[Riemann tensor]]
 - [[Schwarzschild Christoffels]]
 - [[General_Relativity_MOC]]
+
 

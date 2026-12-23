@@ -14,7 +14,8 @@ bright maser lines: $\sim 10$-$100$ Jy. at $T_b > 10^{14}$ K (10⁵× brighter t
 
 ## the scientific value
 
-![Cosmological_masers.jpg](../../assets/images/Cosmological_masers.jpg)
+![Cosmological masers](../../assets/images/Cosmological_masers.jpg)
+
 
 water masers in nearby galaxies trace the kinematics of *molecular gas* in the central regions:
 - accretion-disk-driven masers in AGN central regions

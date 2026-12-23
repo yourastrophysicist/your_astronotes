@@ -43,7 +43,7 @@ $$24\,\text{h} \leftrightarrow 360°, \qquad 1\,\text{h} \leftrightarrow 15°, \
 
 so $\alpha = 12$ h means $\alpha = 180°$, and the master relation $\Theta = h + \alpha$ adds time-format quantities directly.
 
-![sphereastro-25.png](../../assets/images/sphereastro-25.png)
+![sphereastro-25](../../assets/images/sphereastro-25.png)
 
 ---
 
@@ -94,54 +94,46 @@ Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 6; 1.1
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph1-49.png](../../assets/images/obs_sph1-49.png)
+![obs sph1-49](../../assets/images/obs_sph1-49.png)
 *Sidereal day vs solar day: Earth orbital progression around the Sun.*
 
-![obs_sph1-50.png](../../assets/images/obs_sph1-50.png)
+![obs sph1-50](../../assets/images/obs_sph1-50.png)
 *Sidereal day duration: 23h 56m 04.09s (3m 56s shorter than solar day).*
 
-![obs_sph1-51.png](../../assets/images/obs_sph1-51.png)
+![obs sph1-51](../../assets/images/obs_sph1-51.png)
 *Apparent solar time vs mean solar time.*
 
-![obs_sph1-52.png](../../assets/images/obs_sph1-52.png)
+![obs sph1-52](../../assets/images/obs_sph1-52.png)
 *The Equation of Time (EoT) due to orbital eccentricity and obliquity.*
 
-![obs_sph1-53.png](../../assets/images/obs_sph1-53.png)
+![obs sph1-53](../../assets/images/obs_sph1-53.png)
 *Local time vs Universal Time (UT).*
 
-![obs_sph1-54.png](../../assets/images/obs_sph1-54.png)
+![obs sph1-54](../../assets/images/obs_sph1-54.png)
 *Greenwich Mean Time (GMT) and definition of time zones.*
 
-![obs_sph1-55.png](../../assets/images/obs_sph1-55.png)
+![obs sph1-55](../../assets/images/obs_sph1-55.png)
 *Local Sidereal Time (LST) calculation from UTC and longitude.*
 
-![obs_sph1-56.png](../../assets/images/obs_sph1-56.png)
+![obs sph1-56](../../assets/images/obs_sph1-56.png)
 *Solar vs sidereal clock rate difference: 1.0027379.*
 
-![obs_sph1-57.png](../../assets/images/obs_sph1-57.png)
+![obs sph1-57](../../assets/images/obs_sph1-57.png)
 *Practical observation planning using LST and hour angle.*
 
-![obs_sph1-58.png](../../assets/images/obs_sph1-58.png)
+![obs sph1-58](../../assets/images/obs_sph1-58.png)
 *Airmass vs hour angle curves throughout an observing night.*
 
-![obs_sph1-59.png](../../assets/images/obs_sph1-59.png)
+![obs sph1-59](../../assets/images/obs_sph1-59.png)
 *Summary of time systems in observational astronomy.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Sidereal time|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sidereal_Day_poster_%28simple%29.png?width=600)
-*This (somewhat low-res) poster is adapted from James O'Donoghue's amazing animation at File:Sidereal Day versus Solar Day.webm. Any efforts to vectorize this picture is highly appreciated* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sidereal_Day_poster_%28simple%29.png), Dr. James O'Donoghue under YouTube alias "Interplanetary", CC BY 3.0, as used on the Wikipedia article [Sidereal time](https://en.wikipedia.org/wiki/Sidereal_time))
-
-- **Sidereal time**. "Sidereal time ("sidereal" pronounced sy-DEER-ee-əl, sə-) is a system of timekeeping used especially by astronomers. Using sidereal time and the celestial coordinate system, it is easy to locate the positions of celestial objects in the night sky. Sidereal time is a "time scale that is based on Earth's rate of rotation measured relative to the fixed stars"." ([Wikipedia](https://en.wikipedia.org/wiki/Sidereal_time))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Equatorial system]]
 - [[Time keeping in astronomy]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

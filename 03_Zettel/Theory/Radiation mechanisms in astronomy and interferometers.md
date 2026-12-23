@@ -103,7 +103,7 @@ radiation mechanisms explain what emitted the light; interferometry explains whe
 
 ## scientific figure
 
-![radiation_mechanisms_spectra.png](../../assets/images/radiation_mechanisms_spectra.png)
+![radiation mechanisms spectra](../../assets/images/radiation_mechanisms_spectra.png)
 
 reading cue: before asking what structure the interferometer resolves, ask what physical emission made the photons. thermal dust, free-free, synchrotron, lines, and masers have different spectral fingerprints.
 

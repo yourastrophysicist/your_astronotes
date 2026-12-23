@@ -42,13 +42,13 @@ JWST has confirmed overmassive SMBHs at $z > 7 - 10$ (e.g., UHZ1 at $z = 10.1$ w
 
 ## JWST Spectroscopic and Photometric Diagnostics
 
-![JWST High-z Galaxy UV Luminosity Function](../../assets/images/slide06_Google_Shape_104_p18.png)
+![slide06 Google Shape 104 p18](../../assets/images/slide06_Google_Shape_104_p18.png)
 *Figure JWST-05: UV luminosity function measurements at $z \sim 10-14$, demonstrating an overabundance of luminous galaxies compared to standard halo mass function predictions.*
 
-![JWST Emission Line Ratios and Metallicity](../../assets/images/slide08_Google_Shape_118_p20.png)
+![slide08 Google Shape 118 p20](../../assets/images/slide08_Google_Shape_118_p20.png)
 *Figure JWST-06: BPT emission line diagnostic ratios ($[\mathrm{O\ III}]/\mathrm{H}\beta$ vs $[\mathrm{N\ II}]/\mathrm{H}\alpha$) at $z > 6$ indicating low gas-phase metallicity and high ionization parameters.*
 
-![JWST Galaxy Mass-Metallicity Relation](../../assets/images/slide09_Google_Shape_126_p21.png)
+![slide09 Google Shape 126 p21](../../assets/images/slide09_Google_Shape_126_p21.png)
 *Figure JWST-07: Mass-metallicity relation at cosmic dawn showing rapid metal enrichment and efficient star formation in the first gigayear of cosmic time.*
 
 

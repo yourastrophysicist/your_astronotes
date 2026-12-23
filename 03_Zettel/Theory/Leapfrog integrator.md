@@ -112,20 +112,15 @@ this is leapfrog with the velocity eliminated (it is recoverable from difference
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mnm_solution_p2_leapfrog.png](../../assets/images/mnm_solution_p2_leapfrog.png)
+![mnm solution p2 leapfrog](../../assets/images/mnm_solution_p2_leapfrog.png)
 *Exam Model Solution: Kick-Drift-Kick (KDK) and Drift-Kick-Drift (DKD) Leapfrog formulations, time-reversibility, and symplectic phase space volume preservation (Liouville theorem).*
 
-![mnm_exam_2021_08_30_p1.png](../../assets/images/mnm_exam_2021_08_30_p1.png)
+
+![mnm exam 2021 08 30 p1](../../assets/images/mnm_exam_2021_08_30_p1.png)
 *Official Exam Paper (30 Aug 2021): Symplectic integrator properties and derivation of bounded energy oscillations without secular secular drift.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Leapfrog integration**. "In numerical analysis, leapfrog integration is a method for numerically integrating differential equations of the form x ¨ = d 2 x d t 2 = A ( x ) , ${\ddot {x}}={\frac {d^{2}x}{dt^{2}}}=A(x),$ or equivalently of the form v ˙ = d v d t = A ( x ) , x ˙ = d x d t = v , ${\dot {v}}={\frac {dv}{dt}}=A(x),\qquad {\dot {x}}={\frac {dx}{dt}}=v,$ particularly in the case of a dynamical system of classical mechanics." ([Wikipedia](https://en.wikipedia.org/wiki/Leapfrog_integration))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Astrophysical N-body problem formulation]]
@@ -140,4 +135,5 @@ this is leapfrog with the velocity eliminated (it is recoverable from difference
 - [[Runge-Kutta 4 method]]
 - [[Systems of ODEs and higher-order ODEs]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

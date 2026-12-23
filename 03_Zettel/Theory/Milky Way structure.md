@@ -4,9 +4,9 @@ title: "Milky Way structure"
 ---
 our home galaxy, the **Milky Way**, is a barred spiral galaxy of Hubble morphological type **SBbc**. because our solar system is embedded directly within its dusty disk, mapping its three-dimensional structure requires panoramic multi-wavelength observations—from radio 21 cm lines that penetrate dust to infrared space surveys (2MASS, Spitzer, Gaia).
 
-![milkyway-01.png](../../assets/images/milkyway-01.png)
+![milkyway-01](../../assets/images/milkyway-01.png)
 
-![milkyway-02.png](../../assets/images/milkyway-02.png)
+![milkyway-02](../../assets/images/milkyway-02.png)
 
 ---
 
@@ -16,7 +16,7 @@ because we cannot view the Milky Way from outside, astronomers use nearby edge-o
 - **NGC 4565 (Needle Galaxy)**: excellent analog for the Milky Way viewed **edge-on**—showing the thin disk, dense dust lanes, central spheroidal bulge, and surrounding faint halo.
 - **NGC 1232**: excellent analog for the Milky Way viewed **face-on**—revealing grand-design spiral arms emerging from a central bar and winding outward into a multi-arm disk.
 
-![milkyway-03.png](../../assets/images/milkyway-03.png)
+![milkyway-03](../../assets/images/milkyway-03.png)
 
 ---
 
@@ -24,7 +24,7 @@ because we cannot view the Milky Way from outside, astronomers use nearby edge-o
 
 the Milky Way comprises five distinct morphological components:
 
-![milkyway-04.png](../../assets/images/milkyway-04.png)
+![milkyway-04](../../assets/images/milkyway-04.png)
 
 ### 1. the Galactic Disk:
 - **diameter**: $\approx 30$ kpc ($\sim 100,000$ light-years).
@@ -54,7 +54,7 @@ the Milky Way comprises five distinct morphological components:
 - total virial mass: $M_{\text{vir}} \approx (1.0 - 1.5) \times 10^{12} M_\odot$.
 - dominates the gravitational potential of the Milky Way beyond $R \sim 8$ kpc.
 
-![milkyway-05.png](../../assets/images/milkyway-05.png)
+![milkyway-05](../../assets/images/milkyway-05.png)
 
 ---
 
@@ -66,9 +66,9 @@ the Sun is situated in the Orion-Cygnus spur (between the major Sagittarius and 
 - **circular orbital velocity**: $V_0 = 220 \pm 5$ km/s.
 - **Galactic year (orbital period)**: $P_{\text{orb}} = \frac{2\pi R_0}{V_0} \approx 230$ million years (the Sun has completed $\sim 20$ orbits since its birth).
 
-![milkyway-06.png](../../assets/images/milkyway-06.png)
+![milkyway-06](../../assets/images/milkyway-06.png)
 
-![milkyway-07.png](../../assets/images/milkyway-07.png)
+![milkyway-07](../../assets/images/milkyway-07.png)
 
 ---
 
@@ -83,22 +83,12 @@ the Sun is situated in the Orion-Cygnus spur (between the major Sagittarius and 
 - [[Galactic Center]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Milky Way|500](https://commons.wikimedia.org/wiki/Special:FilePath/ESO-VLT-Laser-phot-33a-07.jpg?width=600)
-*Lead figure of the Wikipedia article Milky Way* ([Commons file page](https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg), ESO/Y. Beletsky, CC BY 4.0, as used on the Wikipedia article [Milky Way](https://en.wikipedia.org/wiki/Milky_Way))
-
-- **Milky Way**. "The Milky Way or Milky Way Galaxy, or simply the Galaxy, is the galaxy that includes the Solar System, with the name describing the galaxy's appearance from Earth: a hazy band of light seen in the night sky formed by stars in other arms of the galaxy, which are so far away that they cannot be individually distinguished by the naked eye." ([Wikipedia](https://en.wikipedia.org/wiki/Milky_Way))
-- **The Galaxy in Context: Structural, Kinematic and Integrated Properties**. "Our Galaxy, the Milky Way, is a benchmark for understanding disk galaxies. It is the only galaxy whose formation history can be studied using the full distribution of stars from white dwarfs to supergiants. The oldest components provide us with unique insight into how galaxies form and evolve over billions of years." ([arXiv:1602.07702](https://arxiv.org/abs/1602.07702))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Dark matter on galactic scales]]
 - [[Galactic Center]]
-- Galactic HI kinematics and Milky Way spiral structure
+- [[Galactic HI kinematics and Milky Way spiral structure]]
 - [[Galactic coordinate system]]
 - [[Galaxies in the local universe]]
 - [[Interstellar absorption]]
@@ -107,4 +97,5 @@ the Sun is situated in the Orion-Cygnus spur (between the major Sagittarius and 
 - [[Spiral arm kinematics]]
 - [[Stellar populations I II III]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

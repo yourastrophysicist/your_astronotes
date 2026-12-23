@@ -2,8 +2,11 @@
 layout: "default"
 title: "2026_Detectors_SNR_problems"
 course: "Observational Astrophysics"
+source: "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTROPHYSICS\\2026-27\\Detectors_SNR_Problems_Students.pdf"
 ---
 # Detectors and Signal-to-Noise: Classroom Problems (2026/27)
+
+Direct PDF: Detectors_SNR_Problems_Students.pdf | Deck 4 slides 20 to 30
 
 *Note: my solutions, no official key. All numerical values computed in Python.*
 

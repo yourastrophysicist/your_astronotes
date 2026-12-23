@@ -4,7 +4,7 @@ title: "Extended main sequence turn-off eMSTO"
 ---
 the **extended main sequence turn-off (eMSTO) phenomenon** is the discovery that intermediate-age ($\sim 1$-$2$ Gyr) star clusters in the LMC + SMC + MW show a broadened MS turn-off region, much wider than expected for a [[Single stellar population SSP\|simple stellar population]] of the same age. the TO width $\Delta V \sim 0.1$-$0.3$ mag is well-resolved with HST + JWST.
 
-![L18_p05_eMSTO_phenomenon-05.png](../../assets/images/L18_p05_eMSTO_phenomenon-05.png)
+![L18 p05 eMSTO phenomenon-05](../../assets/images/L18_p05_eMSTO_phenomenon-05.png)
 
 ## the discovery
 
@@ -107,104 +107,95 @@ eMSTO is one of the **central open problems** of the course:
 
 The following slides from Prof. Antonino Milone's lecture series provide the direct observational, photometric, and theoretical foundations for this topic:
 
-![LAntonino_p18_01.png](../../assets/images/LAntonino_p18_01.png)
+![LAntonino p18 01](../../assets/images/LAntonino_p18_01.png)
 *Figure P18-01: LAntonino_p18_01.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_02.png](../../assets/images/LAntonino_p18_02.png)
+![LAntonino p18 02](../../assets/images/LAntonino_p18_02.png)
 *Figure P18-02: LAntonino_p18_02.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_03.png](../../assets/images/LAntonino_p18_03.png)
+![LAntonino p18 03](../../assets/images/LAntonino_p18_03.png)
 *Figure P18-03: LAntonino_p18_03.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_04.png](../../assets/images/LAntonino_p18_04.png)
+![LAntonino p18 04](../../assets/images/LAntonino_p18_04.png)
 *Figure P18-04: LAntonino_p18_04.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_05.png](../../assets/images/LAntonino_p18_05.png)
+![LAntonino p18 05](../../assets/images/LAntonino_p18_05.png)
 *Figure P18-05: LAntonino_p18_05.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_06.png](../../assets/images/LAntonino_p18_06.png)
+![LAntonino p18 06](../../assets/images/LAntonino_p18_06.png)
 *Figure P18-06: LAntonino_p18_06.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_07.png](../../assets/images/LAntonino_p18_07.png)
+![LAntonino p18 07](../../assets/images/LAntonino_p18_07.png)
 *Figure P18-07: LAntonino_p18_07.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_08.png](../../assets/images/LAntonino_p18_08.png)
+![LAntonino p18 08](../../assets/images/LAntonino_p18_08.png)
 *Figure P18-08: LAntonino_p18_08.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_09.png](../../assets/images/LAntonino_p18_09.png)
+![LAntonino p18 09](../../assets/images/LAntonino_p18_09.png)
 *Figure P18-09: LAntonino_p18_09.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_10.png](../../assets/images/LAntonino_p18_10.png)
+![LAntonino p18 10](../../assets/images/LAntonino_p18_10.png)
 *Figure P18-10: LAntonino_p18_10.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_11.png](../../assets/images/LAntonino_p18_11.png)
+![LAntonino p18 11](../../assets/images/LAntonino_p18_11.png)
 *Figure P18-11: LAntonino_p18_11.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_12.png](../../assets/images/LAntonino_p18_12.png)
+![LAntonino p18 12](../../assets/images/LAntonino_p18_12.png)
 *Figure P18-12: LAntonino_p18_12.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_13.png](../../assets/images/LAntonino_p18_13.png)
+![LAntonino p18 13](../../assets/images/LAntonino_p18_13.png)
 *Figure P18-13: LAntonino_p18_13.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_14.png](../../assets/images/LAntonino_p18_14.png)
+![LAntonino p18 14](../../assets/images/LAntonino_p18_14.png)
 *Figure P18-14: LAntonino_p18_14.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_15.png](../../assets/images/LAntonino_p18_15.png)
+![LAntonino p18 15](../../assets/images/LAntonino_p18_15.png)
 *Figure P18-15: LAntonino_p18_15.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_16.png](../../assets/images/LAntonino_p18_16.png)
+![LAntonino p18 16](../../assets/images/LAntonino_p18_16.png)
 *Figure P18-16: LAntonino_p18_16.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_17.png](../../assets/images/LAntonino_p18_17.png)
+![LAntonino p18 17](../../assets/images/LAntonino_p18_17.png)
 *Figure P18-17: LAntonino_p18_17.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_18.png](../../assets/images/LAntonino_p18_18.png)
+![LAntonino p18 18](../../assets/images/LAntonino_p18_18.png)
 *Figure P18-18: LAntonino_p18_18.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_19.png](../../assets/images/LAntonino_p18_19.png)
+![LAntonino p18 19](../../assets/images/LAntonino_p18_19.png)
 *Figure P18-19: LAntonino_p18_19.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_20.png](../../assets/images/LAntonino_p18_20.png)
+![LAntonino p18 20](../../assets/images/LAntonino_p18_20.png)
 *Figure P18-20: LAntonino_p18_20.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_21.png](../../assets/images/LAntonino_p18_21.png)
+![LAntonino p18 21](../../assets/images/LAntonino_p18_21.png)
 *Figure P18-21: LAntonino_p18_21.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_22.png](../../assets/images/LAntonino_p18_22.png)
+![LAntonino p18 22](../../assets/images/LAntonino_p18_22.png)
 *Figure P18-22: LAntonino_p18_22.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_23.png](../../assets/images/LAntonino_p18_23.png)
+![LAntonino p18 23](../../assets/images/LAntonino_p18_23.png)
 *Figure P18-23: LAntonino_p18_23.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_24.png](../../assets/images/LAntonino_p18_24.png)
+![LAntonino p18 24](../../assets/images/LAntonino_p18_24.png)
 *Figure P18-24: LAntonino_p18_24.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![LAntonino_p18_25.png](../../assets/images/LAntonino_p18_25.png)
+![LAntonino p18 25](../../assets/images/LAntonino_p18_25.png)
 *Figure P18-25: LAntonino_p18_25.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![Lecture18_p15-15.png](../../assets/images/Lecture18_p15-15.png)
+![Lecture18 p15-15](../../assets/images/Lecture18_p15-15.png)
 *Figure P18-26: Lecture18_p15-15.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![Lecture18_p25-25.png](../../assets/images/Lecture18_p25-25.png)
+![Lecture18 p25-25](../../assets/images/Lecture18_p25-25.png)
 *Figure P18-27: Lecture18_p25-25.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![Lecture18_p35-35.png](../../assets/images/Lecture18_p35-35.png)
+![Lecture18 p35-35](../../assets/images/Lecture18_p35-35.png)
 *Figure P18-28: Lecture18_p35-35.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
-![Lecture18_p5-05.png](../../assets/images/Lecture18_p5-05.png)
+![Lecture18 p5-05](../../assets/images/Lecture18_p5-05.png)
 *Figure P18-29: Lecture18_p5-05.png - Observational data, CMD morphology, and diagnostics from Lecture 18 - The Extended Main Sequence Turnoff Phenomenon.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Star cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/M44_47x300s-10%C2%B0C_O30_G0_PM_RGB_03032022.jpg?width=600)
-*Amateuraufnahme mit Lacerta Newton Teleskop, f4, 800 mm Brennweite* ([Commons file page](https://commons.wikimedia.org/wiki/File:M44_47x300s-10%C2%B0C_O30_G0_PM_RGB_03032022.jpg), Fried Lauterbach, CC BY-SA 4.0, as used on the Wikipedia article [Star cluster](https://en.wikipedia.org/wiki/Star_cluster))
-
-- **Star cluster**. "A star cluster is a group of stars, that share an origin, formed at roughly the same time and held together by self-gravitation. Two main types of star clusters can be distinguished: globular clusters, tight groups of ten thousand to millions of old stars which are gravitationally bound; and open clusters, less tight groups of stars, generally containing fewer than a few hundred members." ([Wikipedia](https://en.wikipedia.org/wiki/Star_cluster))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Effects of differential reddening on CMD analysis]]
@@ -215,4 +206,5 @@ The following slides from Prof. Antonino Milone's lecture series provide the dir
 - [[Stellar rotation effects on CMD]]
 - [[eMSTO and multiple populations connection]]
 - [[Stellar_Astrophysics_MOC]]
+
 

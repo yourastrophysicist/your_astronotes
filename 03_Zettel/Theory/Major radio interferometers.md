@@ -58,7 +58,8 @@ a survey of the world's major radio interferometers, organized by frequency band
 
 ## mm-wave (30-1000 GHz)
 
-![Major_radio_interferometers.jpg](../../assets/images/Major_radio_interferometers.jpg)
+![Major radio interferometers](../../assets/images/Major_radio_interferometers.jpg)
+
 
 ### ALMA (Atacama Large Millimeter Array)
 

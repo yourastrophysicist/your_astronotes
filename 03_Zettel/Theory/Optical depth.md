@@ -72,7 +72,7 @@ so the spectrum is the integrated effect of all these contributions, each with i
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig3-03_two_reference_systems_applied_to_describe.png](../../assets/images/spec_notes_fig3-03_two_reference_systems_applied_to_describe.png)
+![spec notes fig3-03 two reference systems applied to describe](../../assets/images/spec_notes_fig3-03_two_reference_systems_applied_to_describe.png)
 *Figure 3.3 of Ciroi's notes: Two reference systems applied to describe the emission/absorption processes within the gaseous cloud.* (notes p. 37)
 <!-- /spec-figures -->
 
@@ -88,21 +88,12 @@ so the spectrum is the integrated effect of all these contributions, each with i
 - [[Photoelectric absorption]]
 - [[Atmospheric extinction]] — extinction along atmospheric path
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 36, 38, 39, 40
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Optical depth|500](https://commons.wikimedia.org/wiki/Special:FilePath/Aerosol_Optical_Depth_%28haze%29_at_Geronimo_Creek_Observatory%2C_Texas_%281990-2016%29.jpg?width=600)
-*Lead figure of the Wikipedia article Optical depth* ([Commons file page](https://commons.wikimedia.org/wiki/File:Aerosol_Optical_Depth_%28haze%29_at_Geronimo_Creek_Observatory,_Texas_%281990-2016%29.jpg), Forrest M. Mims III, CC BY-SA 4.0, as used on the Wikipedia article [Optical depth](https://en.wikipedia.org/wiki/Optical_depth))
-
-- **Optical depth**. "In physics, optical depth or optical thickness is the natural logarithm of the ratio of incident to transmitted radiant power through a material. Thus, the larger the optical depth, the smaller the fraction of transmitted radiant power through the medium. Spectral optical depth or spectral optical thickness is the natural logarithm of the ratio of incident to transmitted spectral radiant power through a material." ([Wikipedia](https://en.wikipedia.org/wiki/Optical_depth))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Absorption coefficient and oscillator strength]]
@@ -117,4 +108,5 @@ so the spectrum is the integrated effect of all these contributions, each with i
 - [[Source function]]
 - [[Stellar atmosphere structure]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

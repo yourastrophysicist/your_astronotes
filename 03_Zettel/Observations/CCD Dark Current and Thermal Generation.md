@@ -28,13 +28,17 @@ $$\sigma_{\text{dark}} = \sqrt{D \cdot t_{\text{exp}}}$$
 ## Related Notes
 - [[CCD Readout Noise and Output Amplifier]]
 - [[Bias Frame and Electronic Offset]]
-- Piotto 03 - Semiconductor Physics and CCD Detector Fundamentals
+- [[Piotto 03 - Semiconductor Physics and CCD Detector Fundamentals]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture_13_10_2026.pdf, slide 9 and lecture01_bias_analysis.pdf, p. 1
 
 ## Linked References
 
 - [[CCD Readout Noise and Output Amplifier]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

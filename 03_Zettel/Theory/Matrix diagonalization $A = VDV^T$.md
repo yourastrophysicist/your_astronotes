@@ -82,7 +82,7 @@ a general (non-symmetric) matrix has complex eigenvalues and may not have a full
 
 $$A = V D V^{-1}$$
 
-with $V$ the (possibly complex) eigenvector matrix, no longer orthogonal, no transposed shortcut. for **defective** matrices (geometric multiplicity less than algebraic), $V$ is *not invertible*, diagonalization fails entirely. one needs the **Jordan form** instead, which is numerically ill-conditioned and rarely useful in practice.
+with $V$ the (possibly complex) eigenvector matrix, no longer orthogonal, no transposed shortcut. for **defective** matrices (geometric multiplicity less than algebraic), $V$ is *not invertible* — diagonalization fails entirely. one needs the **Jordan form** instead, which is numerically ill-conditioned and rarely useful in practice.
 
 for symmetric matrices, none of these troubles occur. **always check symmetry before diagonalizing.**
 
@@ -90,7 +90,7 @@ for symmetric matrices, none of these troubles occur. **always check symmetry be
 
 - `np.linalg.eigh(A)` for symmetric $A$ is faster, more accurate, and returns *real* eigenvalues. always use it when applicable
 - `np.linalg.eig(A)` for general $A$ returns complex eigenvalues. slower
-- for sparse $A$, `scipy.sparse.linalg.eigsh(A, k)` returns the top $k$ eigenvalues without the full diagonalization, vastly faster for huge matrices
+- for sparse $A$, `scipy.sparse.linalg.eigsh(A, k)` returns the top $k$ eigenvalues without the full diagonalization — vastly faster for huge matrices
 
 ## physics applications
 
@@ -100,14 +100,6 @@ for symmetric matrices, none of these troubles occur. **always check symmetry be
 - **moment of inertia tensor**: eigenvalues are principal moments, eigenvectors are principal axes
 - **stress tensor**: eigenvalues are principal stresses, eigenvectors give stress directions
 - **CMB power spectrum to map**: realizations sampled by drawing $\mathbf{a}_{\ell m} \sim \mathcal{N}(0, \Sigma)$ where $\Sigma$ is diagonal in $\ell$ but represented in pixel space requires diagonalization
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Diagonalizable matrix**. "In linear algebra, a square matrix A $A$ is called diagonalizable or non-defective if it is similar to a diagonal matrix. That is, if there exists an invertible matrix P $P$ and a diagonal matrix D $D$ such that P − 1 A P = D $P^{-1}AP=D$ . This is equivalent to A = P D P − 1 $A=PDP^{-1}$ ." ([Wikipedia](https://en.wikipedia.org/wiki/Diagonalizable_matrix))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

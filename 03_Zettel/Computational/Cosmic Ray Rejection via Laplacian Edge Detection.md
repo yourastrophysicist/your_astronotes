@@ -23,14 +23,18 @@ $$\mathcal{S}(x, y) = \frac{\nabla^2 I(x, y)}{\sigma_{\text{noise}}(x, y)}$$
 5. Flagged pixels are replaced by the median of surrounding clean neighbors.
 
 ## Related Notes
-- Malavolta 03 - Science Frame Correction and Error Propagation
+- [[Malavolta 03 - Science Frame Correction and Error Propagation]]
 - [[Science Frame Calibration and Variance Propagation]]
 
 
 
+## Vault Connections
+
+- **Prof source**: lecture03_science_analysis.pdf and lecture_13_10_2026.pdf
+
 ## Linked References
 
 - [[Laboratory Exercise - Science Frame Reduction and Error Tracking]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

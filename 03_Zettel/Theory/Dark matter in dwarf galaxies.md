@@ -138,7 +138,7 @@ Proposed resolutions include a lower total Milky Way halo mass ($M_{\text{MW}} \
 
 ### Graph 1. The Wolf Radius $r_{1/2}$ and the Mass-Anisotropy Convergence
 
-![paper_wolf2010_fig1.png](../../assets/images/paper_wolf2010_fig1.png)
+![paper wolf2010 fig1](../../assets/images/paper_wolf2010_fig1.png)
 
 *Why the half-light radius is special. Left, mass profiles of the Carina dSph from Jeans models with different constant anisotropy β: they all cross near r₁/₂ (arrow). Right, the marginalised mass profile, tightest at r₁/₂. Wolf et al. (2010), Fig. 1, [arXiv:0908.2995](https://arxiv.org/abs/0908.2995).*
 
@@ -148,7 +148,7 @@ Blackboard presentation notes
 
 ### Graph 2. The Cusp-Core Discrepancy in Dwarf Density Profiles
 
-![cusp_core_nfw_burkert.png](../../assets/images/cusp_core_nfw_burkert.png)
+![cusp core nfw burkert](../../assets/images/cusp_core_nfw_burkert.png)
 
 *Cusp against core. NFW, ρ ∝ r⁻¹ inside r_s (r_s = 2 kpc), against a Burkert core (r₀ = 1 kpc), normalised to the same density at 3 kpc. Observed dwarf rotation curves prefer the cored shape.*
 
@@ -186,34 +186,24 @@ Key points for the oral exam
 
 ## Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_dm-33.png](../../assets/images/gal_dm-33.png)
+![gal dm-33](../../assets/images/gal_dm-33.png)
 
-![gal_dm-34.png](../../assets/images/gal_dm-34.png)
+![gal dm-34](../../assets/images/gal_dm-34.png)
 
-![gal_dm-35.png](../../assets/images/gal_dm-35.png)
+![gal dm-35](../../assets/images/gal_dm-35.png)
 
-![gal_dm-36.png](../../assets/images/gal_dm-36.png)
+![gal dm-36](../../assets/images/gal_dm-36.png)
 
-![gal_dm-37.png](../../assets/images/gal_dm-37.png)
+![gal dm-37](../../assets/images/gal_dm-37.png)
 
-![gal_dm-38.png](../../assets/images/gal_dm-38.png)
+![gal dm-38](../../assets/images/gal_dm-38.png)
 
-![gal_dm-39.png](../../assets/images/gal_dm-39.png)
+![gal dm-39](../../assets/images/gal_dm-39.png)
 
-![gal_dm-40.png](../../assets/images/gal_dm-40.png)
+![gal dm-40](../../assets/images/gal_dm-40.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Dwarf galaxy|500](https://commons.wikimedia.org/wiki/Special:FilePath/Large.mc.arp.750pix.jpg?width=600)
-*Image of the Large Magellanic Cloud and Supernova 1987A taken by the Kuiper Airborne Observatory (NASA 714) during its New Zealand deployment in 1987* ([Commons file page](https://commons.wikimedia.org/wiki/File:Large.mc.arp.750pix.jpg), NASA/Ames Research Center, Public domain, as used on the Wikipedia article [Dwarf galaxy](https://en.wikipedia.org/wiki/Dwarf_galaxy))
-
-- **Dwarf galaxy**. "A dwarf galaxy is a small galaxy composed of about 1,000 up to several billion stars, as compared to the Milky Way's 100–400 billion stars. The Large Magellanic Cloud, which closely orbits the Milky Way and contains over 30 billion stars, is sometimes classified as a dwarf galaxy; others consider it a full-fledged galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Dwarf_galaxy))
-- **The Faintest Dwarf Galaxies**. "The lowest luminosity (L < 10^5 L_sun) Milky Way satellite galaxies represent the extreme lower limit of the galaxy luminosity function. These ultra-faint dwarfs are the oldest, most dark matter-dominated, most metal-poor, and least chemically evolved stellar systems known." ([arXiv:1901.05465](https://arxiv.org/abs/1901.05465))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
@@ -223,4 +213,5 @@ Key points for the oral exam
 - [[Low surface brightness galaxies]]
 - [[MOND]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

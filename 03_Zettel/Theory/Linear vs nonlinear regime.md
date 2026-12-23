@@ -14,7 +14,7 @@ the **nonlinear scale** $k_{\rm nl}(z)$ is defined where $\Delta^2(k_{\rm nl}, z
 
 ## comparison of regimes
 
-| property | linear regime ($\lvert \delta \rvert \ll 1$) | nonlinear regime ($\delta \gtrsim 1$) |
+| property | linear regime ($\lvert\delta\rvert \ll 1$) | nonlinear regime ($\delta \gtrsim 1$) |
 |---|---|---|
 | Fourier modes | evolve independently ($\Delta_k \propto D(z)$) | strong mode-mode coupling; $P(k)$ boosted above linear |
 | symmetry | overdensities and underdensities symmetric | asymmetric: halos reach $\delta \sim 10^2-10^6$, voids bounded by $\delta \ge -1$ |
@@ -53,15 +53,6 @@ the **nonlinear scale** $k_{\rm nl}(z)$ is defined where $\Delta^2(k_{\rm nl}, z
 - [[N-body simulations]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Structure formation**. "In physical cosmology, structure formation describes the creation of galaxies, galaxy clusters, and larger structures via gravitational and hydrodynamic processes operating on cosmological inhomogeneities. The universe, as is now known from observations of the cosmic microwave background radiation, began in a hot, dense, nearly uniform state approximately 13.8 billion years ago." ([Wikipedia](https://en.wikipedia.org/wiki/Structure_formation))
-- **Cosmological perturbations**. "We review the study of inhomogeneous perturbations about a homogeneous and isotropic background cosmology. We adopt a coordinate based approach, but give geometrical interpretations of metric perturbations in terms of the expansion, shear and curvature of constant-time hypersurfaces and the orthogonal timelike vector field." ([arXiv:0809.4944](https://arxiv.org/abs/0809.4944))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmological evolution of perturbations in the cosmic fluid]]

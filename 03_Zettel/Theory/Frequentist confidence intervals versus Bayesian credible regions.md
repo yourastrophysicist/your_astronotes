@@ -11,7 +11,7 @@ The distinction between a frequentist confidence interval and a Bayesian credibl
 A frequentist treats the physical parameter $\theta_{\rm true}$ as a fixed, non-random constant. Randomness resides entirely in the data $D$ generated across hypothetical repetitions of the experiment.
 
 A $1-\alpha$ confidence interval $[L(D), U(D)]$ is a random interval constructed such that across infinite identical repetitions of the experiment, it traps the fixed parameter $\theta_{\rm true}$ with probability $1-\alpha$:
-$$P\left( L(D) \le \theta_{\rm true} \le U(D) \,\middle\mid\, \theta_{\rm true} \right) = 1 - \alpha$$
+$$P\left( L(D) \le \theta_{\rm true} \le U(D) \,\middle\vert\, \theta_{\rm true} \right) = 1 - \alpha$$
 
 ### Critical Nuance
 Once a specific dataset $D_0$ has been measured and the numerical interval $[L(D_0), U(D_0)]$ is computed, the probability that $\theta_{\rm true}$ lies within that fixed interval is either 0 or 1, not $1-\alpha$. Stating "there is a 95% probability that the parameter is in this interval" is a formal error in frequentist theory.
@@ -21,7 +21,7 @@ Once a specific dataset $D_0$ has been measured and the numerical interval $[L(D
 A Bayesian conditions directly on the actual observed dataset $D_0$ and treats degree of belief regarding parameter $\theta$ as a probability distribution $p(\theta \mid D_0, I)$.
 
 A $1-\alpha$ credible interval $[a, b]$ satisfies:
-$$P\left( a \le \theta \le b \,\middle \mid \, D_0, I \right) = \int_a^b p(\theta \mid D_0, I) \, d\theta = 1 - \alpha$$
+$$P\left( a \le \theta \le b \,\middle\vert \, D_0, I \right) = \int_a^b p(\theta \mid D_0, I) \, d\theta = 1 - \alpha$$
 
 The Bayesian statement is direct: "Given the data observed and prior knowledge $I$, the probability that the true parameter lies between $a$ and $b$ is 95%."
 
@@ -47,17 +47,21 @@ $$L(\theta) \propto \theta^3 (1-\theta)^9$$
 - **Frequentist result**: The p-values and confidence intervals differ because the tail areas sum over different unobserved experimental outcomes, yielding different conclusions from identical observed data.
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 04 Frequentist vs Bayesian Inference and Confidence Intervals
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[04_Frequentist_vs_Bayesian_Inference_and_Confidence_Intervals]]
 - [[Cox theorem and probability as extended logic]]
 - [[Lindley paradox in statistical hypothesis testing]]
 
 
 
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 55 to 89
+
 ## Linked References
 
 - [[Bernstein-von Mises theorem and Bayesian asymptotics]]
 - [[Cox theorem and probability as extended logic]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

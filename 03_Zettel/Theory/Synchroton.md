@@ -61,7 +61,7 @@ The shape of $F(x)$ with $x = \frac{\nu}{\nu_c}$:
 	peaks near $\nu_c$
 	drops exponentially above $\nu_c$
 
-![Screenshot 2026-04-07 at 02.19.33.png](../../assets/images/Screenshot%202026-04-07%20at%2002.19.33.png)
+![Screenshot 2026-04-07 at 02.19.33](../../assets/images/Screenshot%202026-04-07%20at%2002.19.33.png)
 ---
 
 ## Power-law spectrum (ensemble of particles)
@@ -80,18 +80,12 @@ The spectrum is defined within $[\nu_{min}, \nu_{max}]$:
 	when $\nu < \nu_{min}$: $f_\nu \propto \nu^{1/3}$
 	when $\nu > \nu_{max}$: $f_\nu \propto e^{-\nu/\nu_{max}}$ (drops quickly)
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, Chapters 6 to 9 (pp. 79 to 116)
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Synchrotron radiation**. "Synchrotron radiation (also known as magnetobremsstrahlung) is the electromagnetic radiation emitted when relativistic charged particles are subject to an acceleration perpendicular to their velocity (a ⊥ v). It is produced artificially in some types of particle accelerators or naturally by fast electrons moving through magnetic fields." ([Wikipedia](https://en.wikipedia.org/wiki/Synchrotron_radiation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Free-free continuum]]
@@ -100,4 +94,5 @@ The spectrum is defined within $[\nu_{min}, \nu_{max}]$:
 - [[Synchrotron continuum]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Lab_High-Energy_MOC]]
+
 

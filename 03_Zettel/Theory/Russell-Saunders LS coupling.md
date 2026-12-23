@@ -58,7 +58,7 @@ intermediate-coupling cases are common in mid-$Z$ elements (Fe-peak elements in 
 <!-- spec-figures -->
 ## Figures
 
-![wiki_LS_coupling.png](../../assets/images/wiki_LS_coupling.png)
+![wiki LS coupling](../../assets/images/wiki_LS_coupling.png)
 *[LS coupling.svg](https://commons.wikimedia.org/wiki/File:LS_coupling.svg), Maschen, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -73,18 +73,12 @@ intermediate-coupling cases are common in mid-$Z$ elements (Fe-peak elements in 
 - [[Hydrogen spectral series]]
 - [[Helium energy levels]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 6, 13
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Angular momentum coupling**. "In quantum mechanics, angular momentum coupling is the procedure of constructing eigenstates of total angular momentum out of eigenstates of separate angular momenta. For instance, the orbit and spin of a single particle can interact through spin–orbit interaction, in which case the complete physical picture must include spin–orbit coupling." ([Wikipedia](https://en.wikipedia.org/wiki/Angular_momentum_coupling))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atomic term symbols]]
@@ -97,4 +91,5 @@ intermediate-coupling cases are common in mid-$Z$ elements (Fe-peak elements in 
 - [[Statistical weight g]]
 - [[jj coupling]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

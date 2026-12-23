@@ -80,17 +80,11 @@ species exchanges (e.g. $e^+$ annihilation transferring energy from $e^\pm$ to p
 
 ### General Relativity Mathematical & Oral Defense Panel
 
-![lez07_energy_momentum_tensor.png](../../assets/images/lez07_energy_momentum_tensor.png)
+![lez07 energy momentum tensor](../../assets/images/lez07_energy_momentum_tensor.png)
 *Lecture 07 Blackboard Derivation: Energy-momentum tensor $T^{\mu\nu}$ for perfect fluid $T^{\mu\nu} = (\rho + p)u^\mu u^\nu + p g^{\mu\nu}$, and local conservation $\nabla_\mu T^{\mu\nu} = 0$ yielding continuity and relativistic Euler equations.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Continuity equation**. "A continuity equation or transport equation is an equation that describes the transport of some quantity. It is particularly simple and powerful when applied to a conserved quantity, but it can be generalized to apply to any extensive quantity." ([Wikipedia](https://en.wikipedia.org/wiki/Continuity_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic eras]]
@@ -102,4 +96,5 @@ species exchanges (e.g. $e^+$ annihilation transferring energy from $e^\pm$ to p
 - [[Matter vs radiation density scaling]]
 - [[Stress-energy tensor]]
 - [[General_Relativity_MOC]]
+
 

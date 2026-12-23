@@ -88,17 +88,11 @@ modern dark-energy models try to constrain $w(z)$ observationally (e.g. via BAO,
 
 ### General Relativity Mathematical & Oral Defense Panel
 
-![gr_q19_solution.png](../../assets/images/gr_q19_solution.png)
+![gr q19 solution](../../assets/images/gr_q19_solution.png)
 *Question 19 Oral Exam Model Solution: Spatially flat universe ($k=0$) with single fluid $p = w\rho$, scale factor expansion law $a(t) \propto t^{\frac{2}{3(1+w)}}$, matter-dominated ($a \propto t^{2/3}$), radiation-dominated ($a \propto t^{1/2}$), and de Sitter ($a \propto e^{Ht}$) regimes.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Equation of state (cosmology)**. "In cosmology, the equation of state of a perfect fluid is characterized by a dimensionless number w $w$ , equal to the ratio of its pressure p $p$ to its energy density ε $\varepsilon$ : w ≡ p ε . $w\equiv {\frac {p}{\varepsilon }}.$ It is closely related to the thermodynamic equation of state and ideal gas law." ([Wikipedia](https://en.wikipedia.org/wiki/Equation_of_state_%28cosmology%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Continuity equation]]
@@ -111,4 +105,5 @@ modern dark-energy models try to constrain $w(z)$ observationally (e.g. via BAO,
 - [[Matter vs radiation density scaling]]
 - [[Stress-energy tensor]]
 - [[General_Relativity_MOC]]
+
 

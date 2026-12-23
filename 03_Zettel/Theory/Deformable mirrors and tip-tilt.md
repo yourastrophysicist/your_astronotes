@@ -39,7 +39,8 @@ actuator spacing is set to match $r_0$ at the science wavelength: $d \sim r_0$. 
 
 ## the speed requirement
 
-![Deformable_mirrors_and_tip-tilt.jpg](../../assets/images/Deformable_mirrors_and_tip-tilt.jpg)
+![Deformable mirrors and tip-tilt](../../assets/images/Deformable_mirrors_and_tip-tilt.jpg)
+
 
 DM actuators must respond within $\tau_0 \sim$ ms. typical DM bandwidths:
 

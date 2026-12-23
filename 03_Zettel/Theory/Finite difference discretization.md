@@ -96,13 +96,7 @@ these come at the cost of more complex stencil definitions (the simple "$u_{i+1}
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Finite difference method**. "In numerical analysis, finite-difference methods (FDM) are a class of numerical techniques for solving differential equations by approximating derivatives with finite differences." ([Wikipedia](https://en.wikipedia.org/wiki/Finite_difference_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Boundary value PDEs and iteration]]
@@ -111,4 +105,5 @@ these come at the cost of more complex stencil definitions (the simple "$u_{i+1}
 - [[Stability and the Courant condition]]
 - [[When to use implicit schemes]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

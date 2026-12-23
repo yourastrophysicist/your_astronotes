@@ -13,7 +13,7 @@ i.e. $c$ times the look-back time.
 the professor (notes Section 0, p. 0.21; Rodighiero slides, Chapter 0, slide 33): "The cosmic look-back time is instead the complementary quantity" of the cosmic time $t(z)$ since the Big Bang:
 $$t_{\rm look-back}(z) = \int_0^z \frac{dz}{(1+z)^2\,\dot a(t)}$$
 
-![obscos_notes_s0_p022a.png](../../assets/images/obscos_notes_s0_p022a.png)
+![obscos notes s0 p022a](../../assets/images/obscos_notes_s0_p022a.png)
 *Look-back time against redshift for standard parameters; it saturates, and extrapolating to $z = \infty$ gives the present age, $t_0 = 13.7$ Gyr in the notes (course notes, Section 0, p. 0.22; Rodighiero slides, Chapter 0, slide 34).*
 
 ## the formula
@@ -97,13 +97,7 @@ from the table: $z = 5$ to $z = 10$ adds only $0.7$ Gyr. in the matter era $t \p
 - benchmark table recomputed with one stated cosmology (old table mixed values); dropped the unsourced epoch list for $z = 10$, $20$ and BBN; added notes definition, figure, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Cosmic time**. "Cosmic time, or cosmological time, is the time coordinate used in the Big Bang models of physical cosmology. This concept of time avoids some issues related to relativity by being defined within a solution to the equations of general relativity widely used in cosmology." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_time))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]

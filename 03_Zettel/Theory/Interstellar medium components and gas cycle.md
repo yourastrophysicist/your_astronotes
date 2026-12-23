@@ -4,7 +4,7 @@ title: "Interstellar medium components and gas cycle"
 ---
 the space between the stars in the Galactic disk is filled with gas and dust known collectively as the **Interstellar Medium (ISM)**. while comprising only $\sim 10-15\%$ of the baryonic mass of the Galactic disk, the ISM is the reservoir where stars are born and where dying stars deposit newly synthesized chemical elements.
 
-![milkyway-14.png](../../assets/images/milkyway-14.png)
+![milkyway-14](../../assets/images/milkyway-14.png)
 
 ---
 
@@ -17,7 +17,7 @@ $$\text{Enriched ISM} \;\xleftarrow{\text{SN, planetary nebulae, winds}}\; \text
 
 in each cycle, $\sim 70-80\%$ of the gas is locked up in long-lived low-mass stars or compact corpses (white dwarfs, neutron stars, black holes), while $\sim 20-30\%$ is returned to the ISM enriched in metals (C, N, O, Fe).
 
-![milkyway-15.png](../../assets/images/milkyway-15.png)
+![milkyway-15](../../assets/images/milkyway-15.png)
 
 ---
 
@@ -32,14 +32,14 @@ the ISM is in rough thermal and mechanical pressure equilibrium ($P/k_B \sim 10^
 - **observational tracer**: $H_2$ lacks a permanent electric dipole moment, so it cannot emit at cold temperatures. molecular gas is mapped via the **carbon monoxide rotational transition** $^{12}\text{CO}(J=1\to 0)$ at $\lambda = 2.6$ mm ($115$ GHz) using millimetric radio telescopes (IRAM, ALMA).
 - **astrophysical role**: the exclusive sites of active star formation.
 
-![milkyway-16.png](../../assets/images/milkyway-16.png)
+![milkyway-16](../../assets/images/milkyway-16.png)
 
 ### 2. Cold Neutral Medium (CNM) and the 21 cm HI line
 - **temperature**: $T \sim 50 - 100$ K.
 - **density**: $n_H \sim 20 - 50 \text{ cm}^{-3}$.
 - **composition**: neutral atomic hydrogen (HI).
 
-![milkyway-17.png](../../assets/images/milkyway-17.png)
+![milkyway-17](../../assets/images/milkyway-17.png)
 
 #### the 21 cm hyperfine spin-flip transition
 in the ground state of neutral atomic hydrogen ($1s$), the electron and proton spins can be either parallel ($F=1$, triplet) or antiparallel ($F=0$, singlet). the energy difference between these states corresponds to a photon of:
@@ -49,7 +49,7 @@ the transition probability is extremely small: Einstein $A_{10} \approx 2.85 \ti
 
 **why it is revolutionary**: despite the tiny transition probability, the cosmic abundance of neutral hydrogen is colossal. 21 cm radio photons pass completely unattenuated through interstellar dust, allowing radio astronomers (using Arecibo, Effelsberg, VLA, FAST) to map the neutral gas spiral structure and kinematics across the entire Milky Way disk!
 
-![milkyway-18.png](../../assets/images/milkyway-18.png)
+![milkyway-18](../../assets/images/milkyway-18.png)
 
 ### 3. Warm Neutral and Ionized Medium (WNM / WIM) & HII regions
 - **temperature**: $T \sim 6000 - 10,000$ K.
@@ -57,9 +57,9 @@ the transition probability is extremely small: Einstein $A_{10} \approx 2.85 \ti
 - **HII regions (Stromgren spheres)**: photoionized plasma surrounding hot O and B stars ($T_{\text{eff}} > 30,000$ K) emitting Lyman continuum photons ($h\nu > 13.6$ eV). 
 - **observational tracers**: luminous hydrogen recombination lines (**$H\alpha$ at $656.3$ nm**) and collisionally excited forbidden lines (**[O III] at $500.7$ nm**, [N II], [S II]).
 
-![milkyway-19.png](../../assets/images/milkyway-19.png)
+![milkyway-19](../../assets/images/milkyway-19.png)
 
-![milkyway-20.png](../../assets/images/milkyway-20.png)
+![milkyway-20](../../assets/images/milkyway-20.png)
 
 ### 4. Hot Ionized Coronal Medium (HIM)
 - **temperature**: $T \sim 10^6$ K.
@@ -67,7 +67,7 @@ the transition probability is extremely small: Einstein $A_{10} \approx 2.85 \ti
 - **origin**: shock waves driven by core-collapse supernova explosions and high-velocity stellar winds from OB associations.
 - **observational tracers**: diffuse soft X-ray emission and UV absorption lines from highly stripped ions (O VI, C IV, N V).
 
-![milkyway-21.png](../../assets/images/milkyway-21.png)
+![milkyway-21](../../assets/images/milkyway-21.png)
 
 ---
 
@@ -79,11 +79,11 @@ when multiple supernovae detonate within a young OB association, their individua
 3. hot, metal-enriched gas vents upward into the Galactic halo at hundreds of km/s.
 4. in the halo, the gas cools radiatively over $\sim 10^7-10^8$ years, condenses into neutral clouds, and rains back gravitationally onto the disk: the **Galactic Fountain**. this process homogenizes chemical enrichment across the Galactic disk.
 
-![milkyway-22.png](../../assets/images/milkyway-22.png)
+![milkyway-22](../../assets/images/milkyway-22.png)
 
-![milkyway-23.png](../../assets/images/milkyway-23.png)
+![milkyway-23](../../assets/images/milkyway-23.png)
 
-![milkyway-24.png](../../assets/images/milkyway-24.png)
+![milkyway-24](../../assets/images/milkyway-24.png)
 
 ---
 
@@ -116,16 +116,7 @@ molecular clouds are the exception, held by their own gravity at $nT \sim 10^5$.
 - [[Interstellar absorption]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Interstellar medium|500](https://commons.wikimedia.org/wiki/Special:FilePath/WHAM_survey.png?width=600)
-*Lead figure of the Wikipedia article Interstellar medium* ([Commons file page](https://commons.wikimedia.org/wiki/File:WHAM_survey.png), Haffner, L. M.; Reynolds, R. J.; Tufte, S. L.; Madsen, G. J.; Jaehnig, K. P.; Percival, J. W. (December 2003). "The Wisc, Attribution, as used on the Wikipedia article [Interstellar medium](https://en.wikipedia.org/wiki/Interstellar_medium))
-
-- **Interstellar medium**. "The interstellar medium (ISM) is the matter and radiation that exists in the space between the star systems in a galaxy. This matter includes gas in ionic, atomic, and molecular form, as well as dust and cosmic rays. It fills interstellar space and blends smoothly into the surrounding intergalactic medium." ([Wikipedia](https://en.wikipedia.org/wiki/Interstellar_medium))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Galactic coordinate system]]
@@ -133,9 +124,9 @@ molecular clouds are the exception, held by their own gravity at $nT \sim 10^5$.
 - [[Interstellar absorption]]
 - [[Milky Way structure]]
 - [[Molecular clouds]]
-- Multi-phase structure of the interstellar medium
+- [[Multi-phase structure of the interstellar medium]]
 - [[Spiral arm kinematics]]
 - [[Stellar populations I II III]]
-- Astrophysics of the Interstellar Medium
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

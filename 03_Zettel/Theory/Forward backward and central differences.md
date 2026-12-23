@@ -103,17 +103,11 @@ $O(h^4)$. but four function evaluations and the optimal $h$ shifts to $\sim \eps
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mapelli_fig21_p67.png](../../assets/images/mapelli_fig21_p67.png)
+![mapelli fig21 p67](../../assets/images/mapelli_fig21_p67.png)
 *Finite difference stencil: forward, backward, and central difference error terms.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Finite difference**. "A finite difference is a mathematical expression of the form f(x + b) − f(x + a). Finite differences (or the associated difference quotients) are often used as approximations of derivatives, such as in numerical differentiation." ([Wikipedia](https://en.wikipedia.org/wiki/Finite_difference))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Derivatives of noisy data]]
@@ -125,4 +119,5 @@ $O(h^4)$. but four function evaluations and the optimal $h$ shifts to $\sim \eps
 - [[Second derivatives]]
 - [[Truncation error and order of accuracy]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

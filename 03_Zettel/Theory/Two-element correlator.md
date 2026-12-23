@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Two-element_correlator.jpg](../../assets/images/Two-element_correlator.jpg)
+![Two-element correlator](../../assets/images/Two-element_correlator.jpg)
+
 
 A radio interferometer does not focus light with a physical lens. Instead it uses a correlator to digitally or electronically combine the signals collected by pairs of antennas. The correlator multiplies the time-varying voltage from one antenna with the voltage from another and averages the result over time.
 

@@ -62,7 +62,7 @@ so direct $T_e$ measurement gives metallicity. modern abundance work uses this e
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-07_the_temperature_can_be_estimated_from.png](../../assets/images/spec_notes_fig5-07_the_temperature_can_be_estimated_from.png)
+![spec notes fig5-07 the temperature can be estimated from](../../assets/images/spec_notes_fig5-07_the_temperature_can_be_estimated_from.png)
 *Figure 5.7 of Ciroi's notes: The temperature can be estimated from the [O III] lines ratio. This curve was calculated with the IRAF task TEMDEN by assuming $N_e = 10^3$ cm$^{-3}$.* (notes p. 73)
 <!-- /spec-figures -->
 
@@ -78,18 +78,12 @@ so direct $T_e$ measurement gives metallicity. modern abundance work uses this e
 - [[Equilibrium temperature]]
 - [[Metallicity and chemical evolution]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Plasma diagnostics**. "Plasma diagnostics are a pool of methods, instruments, and experimental techniques used to measure properties of a plasma, such as plasma components' density, distribution function over energy (temperature), their spatial profiles and dynamics, which enable to derive plasma parameters." ([Wikipedia](https://en.wikipedia.org/wiki/Plasma_diagnostics))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional excitation rate]]
@@ -102,4 +96,5 @@ so direct $T_e$ measurement gives metallicity. modern abundance work uses this e
 - [[Spectroscopic ne diagnostics]]
 - [[Two-level atom]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

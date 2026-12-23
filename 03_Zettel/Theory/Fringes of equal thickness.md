@@ -10,7 +10,8 @@ also called **Fizeau fringes** in older literature.
 
 ## the geometry
 
-![Fringes_of_equal_thickness.jpg](../../assets/images/Fringes_of_equal_thickness.jpg)
+![Fringes of equal thickness](../../assets/images/Fringes_of_equal_thickness.jpg)
+
 
 a thin film with non-parallel surfaces (a wedge, a curved gap, a soap bubble's varying thickness) of refractive index $n_f$. the *thickness* $d(x, y)$ varies across the film.
 

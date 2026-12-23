@@ -53,27 +53,22 @@ Source 2026: [[2026_Distance_ladder]] (not covered in Cassata's 2026 distance la
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_dist-31.png](../../assets/images/obs_dist-31.png)
+![obs dist-31](../../assets/images/obs_dist-31.png)
 *Moving cluster method: geometric distance to nearby star clusters (Hyades).*
 
-![obs_dist-32.png](../../assets/images/obs_dist-32.png)
+![obs dist-32](../../assets/images/obs_dist-32.png)
 *Convergent point geometry: proper motion vectors intersecting at convergent point theta.*
 
-![obs_dist-33.png](../../assets/images/obs_dist-33.png)
+![obs dist-33](../../assets/images/obs_dist-33.png)
 *Kinematic relations: v_t = v * sin theta, v_r = v * cos theta.*
 
-![obs_dist-34.png](../../assets/images/obs_dist-34.png)
+![obs dist-34](../../assets/images/obs_dist-34.png)
 *Distance formula: d = v_r * tan theta / (4.74 * mu).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Moving-cluster method**. "In astrometry, the moving-cluster method and the closely related convergent point method are means, primarily of historical interest, for determining the distance to star clusters. They were used on several nearby clusters in the first half of the 1900s to determine distance. The moving-cluster method is now largely superseded by other, usually more accurate distance measures." ([Wikipedia](https://en.wikipedia.org/wiki/Moving-cluster_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Astrophysics_MOC]]
+
 

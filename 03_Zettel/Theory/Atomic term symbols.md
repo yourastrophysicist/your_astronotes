@@ -49,25 +49,17 @@ the famous $[OIII]\,\lambda 4959, 5007$ Å lines arise from the transition $^1D_
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-- A term $n\,LS$ splits into $r = 2S+1$ sublevels if $L \ge S$ and $r = 2L+1$ if $L < S$, giving the multiplet $n\,LSJ$ (Ciroi's notes, p. 7).
+- A term $n\,LS$ splits into $r = 2S+1$ sublevels if $L \ge S$ and $r = 2L+1$ if $L < S$, giving the multiplet $n\,LSJ$ (notes p. 7).
 - In a magnetic field each sublevel splits further into $g = 2J+1$ components. Without a field the same $g$ is kept as the statistical weight of the level.
-- Parity rule of thumb from the notes: an odd number of electrons in odd orbitals ($\ell = 1, 3, 5$) gives an odd term, an even number gives an even term. This is why all terms of O I $2p^4$ are even and why O I λ5577, λ6300, λ6364 are forbidden (Ciroi's notes, p. 16).
+- Parity rule of thumb from the notes: an odd number of electrons in odd orbitals ($\ell = 1, 3, 5$) gives an odd term, an even number gives an even term. This is why all terms of O I $2p^4$ are even and why O I λ5577, λ6300, λ6364 are forbidden (notes p. 16).
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig1-01_ground_and_low_excited_levels_of.png](../../assets/images/spec_notes_fig1-01_ground_and_low_excited_levels_of.png)
-*Figure 1.1 of Ciroi's notes: Ground and low excited levels of C I. Energy values are in cm$^{-1}$* (Ciroi's notes, p. 11)
+![spec notes fig1-01 ground and low excited levels of](../../assets/images/spec_notes_fig1-01_ground_and_low_excited_levels_of.png)
+*Figure 1.1 of Ciroi's notes: Ground and low excited levels of C I. Energy values are in cm$^{-1}$* (notes p. 11)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Term symbol**. "In atomic physics, a term symbol is an abbreviated description of the spin, orbital and total angular momentum quantum numbers of the electrons in a multi-electron atom. So while the word symbol suggests otherwise, it represents an actual value of a physical quantity." ([Wikipedia](https://en.wikipedia.org/wiki/Term_symbol))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -79,6 +71,13 @@ the famous $[OIII]\,\lambda 4959, 5007$ Å lines arise from the transition $^1D_
 - [[Forbidden vs permitted vs semiforbidden transitions]]
 - [[Forbidden lines]]
 - Energy level diagrams Grötrian
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 7, 11, 16
+
 ## Linked References
 
 - [[Calcium and CaII H+K]]

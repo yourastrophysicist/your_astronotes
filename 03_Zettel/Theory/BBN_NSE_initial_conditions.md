@@ -6,9 +6,9 @@ at the beginning of nucleosynthesis ($T \gg 1$ MeV), the various nuclear species
 
 we are interested in particular in the n/p ratio, which is fixed at the beginning by its equilibrium value. the conditions for NSE will hold until the rates that maintain it become smaller than the expansion rate $H$ (see [[Decoupling and freeze-out]]).
 
-![bbn-06.png](../../assets/images/bbn-06.png)
+![bbn-06](../../assets/images/bbn-06.png)
 
-![bbn-07.png](../../assets/images/bbn-07.png)
+![bbn-07](../../assets/images/bbn-07.png)
 
 ---
 
@@ -41,9 +41,9 @@ $$e^{\mu_p/T} = (n_p/g_p)(2\pi/m_p T)^{3/2}\, e^{m_p/T} \qquad (4)$$
 similarly for neutrons. substituting both into (3):
 $$e^{\mu_A/T} = (n_p/g_p)^Z (n_n/g_n)^{A-Z}\, (2\pi/m_p T)^{3Z/2}\, (2\pi/m_n T)^{3(A-Z)/2}\, e^{(Zm_p + (A-Z)m_n)/T} \qquad (5)$$
 
-![bbn-08.png](../../assets/images/bbn-08.png)
+![bbn-08](../../assets/images/bbn-08.png)
 
-![bbn-09.png](../../assets/images/bbn-09.png)
+![bbn-09](../../assets/images/bbn-09.png)
 
 ---
 
@@ -62,7 +62,7 @@ $$\boxed{\,n_A = g_A\, A^{3/2}\, 2^{-A}\, (n_p)^Z (n_n)^{A-Z}\, (2\pi/m_N T)^{(3
 
 the exponential factor $e^{B_A/T}$ is the binding-energy enhancement we expect. the prefactors carry the kinematic (volume of phase space) information.
 
-![bbn-10.png](../../assets/images/bbn-10.png)
+![bbn-10](../../assets/images/bbn-10.png)
 
 ---
 
@@ -76,7 +76,7 @@ $$X_A = \frac{A\, n_A}{n_N}$$
 
 with $\sum_i X_i = 1$. this is the cleanest way to compare predictions to observations.
 
-![bbn-11.png](../../assets/images/bbn-11.png)
+![bbn-11](../../assets/images/bbn-11.png)
 
 ---
 
@@ -88,7 +88,7 @@ $$X_A = g_A\,[\zeta(3)^{A-1}\, 2^{(3A-5)/2}\, \pi^{(1-A)/2}]\, A^{5/2}\, (T/m_N)
 
 so $X_A \propto \eta^{A-1}$, a strong dependence on the baryon-to-photon ratio for heavier species.
 
-![bbn-15.png](../../assets/images/bbn-15.png)
+![bbn-15](../../assets/images/bbn-15.png)
 
 ---
 
@@ -114,14 +114,7 @@ so this section sets the *initial conditions* for the dynamical departure from e
 - [[Decoupling and freeze-out]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_baryon_to_photon_ratio]]
@@ -129,4 +122,5 @@ so this section sets the *initial conditions* for the dynamical departure from e
 - [[BBN_three_steps]]
 - [[Big Bang nucleosynthesis]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

@@ -24,9 +24,9 @@ $$f''(x) = \frac{f(x + h) - 2f(x) + f(x - h)}{h^2} - \tfrac{h^2}{12} f^{(4)}(x) 
 
 so the error is $-\tfrac{h^2}{12} f^{(4)}(\xi)$, $O(h^2)$ accuracy.
 
-## the U-shape - even worse than for first derivatives
+## the U-shape: even worse than for first derivatives
 
-second derivatives have a **fiercer** roundoff problem. the numerator is $f(x+h) - 2f(x) + f(x-h)$, three near-equal terms, two cancellations. roundoff in the numerator is $\sim \epsilon \lvert f\rvert$. dividing by $h^2$ amplifies it as $\epsilon\lvert f\rvert/h^2$.
+second derivatives have a **fiercer** roundoff problem. the numerator is $f(x+h) - 2f(x) + f(x-h)$ — three near-equal terms, two cancellations. roundoff in the numerator is $\sim \epsilon \lvert f\rvert$. dividing by $h^2$ amplifies it as $\epsilon\lvert f\rvert/h^2$.
 
 balancing truncation $h^2\lvert f^{(4)}\rvert/12$ against roundoff $\epsilon\lvert f\rvert/h^2$:
 
@@ -82,17 +82,6 @@ the famous **5-point stencil**. this discretizes the Poisson equation $\nabla^2 
 - **diffusion equation**: $\partial_t u = D \nabla^2 u$, the Laplacian is the spatial part
 - **wave equation**: $\partial_t^2 u = c^2 \nabla^2 u$
 - **stability analysis** in oscillator-like systems: locating extrema of an effective potential, $f''(x^\ast) > 0$ for stability
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Numerical differentiation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Derivative.svg?width=600)
-*A visual representation of the concept of derivative, using a tangent on a two-dimensional graph* ([Commons file page](https://commons.wikimedia.org/wiki/File:Derivative.svg), Olivier Cleynen, CC0, as used on the Wikipedia article [Numerical differentiation](https://en.wikipedia.org/wiki/Numerical_differentiation))
-
-- **Numerical differentiation**. "In numerical analysis, numerical differentiation algorithms estimate the derivative of a mathematical function or subroutine using values of the function. Unlike analytical differentiation, which provides exact expressions for derivatives, numerical differentiation relies on the function's values at a set of discrete points to estimate the derivative's value at those points or at intermediate points." ([Wikipedia](https://en.wikipedia.org/wiki/Numerical_differentiation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

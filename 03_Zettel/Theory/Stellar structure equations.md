@@ -4,7 +4,7 @@ title: "Stellar structure equations"
 ---
 a spherically symmetric, non-rotating, non-magnetic star in quasi-static equilibrium is governed by **the four differential equations of stellar structure**. these equations connect mass, pressure, temperature, and luminosity as functions of radial distance $r$ from the center.
 
-![stellar-20.png](../../assets/images/stellar-20.png)
+![stellar-20](../../assets/images/stellar-20.png)
 
 ---
 
@@ -21,7 +21,7 @@ $$\boxed{\, \frac{dP}{dr} = -\frac{G M(r) \rho(r)}{r^2} \,}$$
 where total pressure $P = P_{\text{gas}} + P_{\text{rad}} = \frac{\rho k_B T}{\mu m_H} + \frac{1}{3} a T^4$.
 - boundary conditions: $P(R) \approx 0$, and $P(0) = P_c$ (central pressure).
 
-![stellar-21.png](../../assets/images/stellar-21.png)
+![stellar-21](../../assets/images/stellar-21.png)
 
 ### 3. equation of energy conservation:
 the luminosity $L(r)$ flowing outward through a sphere of radius $r$ increases by the energy generated in the shell by nuclear fusion $\epsilon(r)$ (and gravitational contraction/expansion):
@@ -29,7 +29,7 @@ $$\boxed{\, \frac{dL}{dr} = 4\pi r^2 \rho(r) \left[\epsilon(r) - \epsilon_\nu + 
 where $\epsilon$ is the nuclear energy generation rate per unit mass (W/kg), and $\epsilon_\nu$ is energy lost to escaping neutrinos.
 - boundary conditions: $L(0) = 0$, and $L(R) = L_{\text{surface}}$.
 
-![stellar-22.png](../../assets/images/stellar-22.png)
+![stellar-22](../../assets/images/stellar-22.png)
 
 ### 4. equation of energy transport:
 governs the temperature gradient $dT/dr$ required to transport luminosity $L(r)$ outward. energy flows via the mechanism that requires the smallest temperature gradient (conduction, radiation, or convection).
@@ -39,7 +39,7 @@ when energy is carried by photons diffusing through matter with Rosseland mean o
 $$\boxed{\, \left(\frac{dT}{dr}\right)_{\text{rad}} = -\frac{3 \kappa \rho L(r)}{16\pi a c r^2 T^3} = -\frac{3 \kappa \rho}{4 a c T^3} \frac{F(r)}{\pi} \,}$$
 where $a = 4\sigma/c$ is the radiation constant.
 
-![stellar-23.png](../../assets/images/stellar-23.png)
+![stellar-23](../../assets/images/stellar-23.png)
 
 #### B. Convective transport and the Schwarzschild criterion:
 Karl Schwarzschild proved that a fluid element displaced upward adiabatically will become buoyant and unstable to **convection** if the actual temperature gradient is steeper than the adiabatic gradient:
@@ -51,7 +51,7 @@ convection is triggered when:
 
 when convection occurs, it is so efficient that the temperature gradient is clamped very close to the adiabatic gradient: $\frac{dT}{dr} \approx \left(\frac{dT}{dr}\right)_{\text{ad}}$.
 
-![stellar-24.png](../../assets/images/stellar-24.png)
+![stellar-24](../../assets/images/stellar-24.png)
 
 ---
 
@@ -96,7 +96,7 @@ where:
 
 **Analytic solutions** exist for three special indices:
 $$n=0:\ \ \theta = 1-\frac{\xi^2}{6}, \qquad n=1:\ \ \theta = \frac{\sin\xi}{\xi}, \qquad n=5:\ \ \theta = \left(1+\frac{\xi^2}{3}\right)^{-1/2}$$
-The $n=0$ (incompressible) and $n=1$ solutions have finite radius $\xi_1$; the $n=5$ solution has $\theta\to0$ only as $\xi\to\infty$, describing a centrally concentrated sphere of formally infinite radius but finite mass — the analytic boundary case beyond which no finite-radius polytrope exists ($n<5$ required for a physical stellar model with a well-defined surface).
+The $n=0$ (incompressible) and $n=1$ solutions have finite radius $\xi_1$; the $n=5$ solution has $\theta\to0$ only as $\xi\to\infty$, describing a centrally concentrated sphere of formally infinite radius but finite mass — the analytic boundary case beyond which no finite-radius polytrope exists ($n< 5$ required for a physical stellar model with a well-defined surface).
 
 For general $n$, the enclosed mass in terms of the dimensionless mass function $\omega_n \equiv -\xi_1^2\theta'(\xi_1)$ is
 $$M = 4\pi\alpha^3\rho_c\,\omega_n = 4\pi\left(\frac{(n+1)K}{4\pi G}\right)^{3/2}\rho_c^{(3-n)/2n}\,\omega_n$$
@@ -113,6 +113,11 @@ the dominance of radiative vs convective zones depends fundamentally on stellar 
 
 ---
 
+## Observational Astrophysics 2026/27 Figures
+
+![obs26 stars-48](../../assets/images/obs26_stars-48.png)
+*Convective and radiative interior zones across the $0.5\,M_\odot$ and $1.5\,M_\odot$ boundaries (Observational Astrophysics 2026, Topic 6 slide 48).*
+
 ## Primary Literature
 
 - **Kippenhahn, Weigert & Weiss**, *Stellar Structure and Evolution* (2nd ed., Springer) — the standard graduate reference for the four-equation formalism, MLT, and polytropic structure derived above.
@@ -128,16 +133,7 @@ the dominance of radiative vs convective zones depends fundamentally on stellar 
 - [[Chandrasekhar mass limit]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar structure|500](https://commons.wikimedia.org/wiki/Special:FilePath/Sun_poster.svg?width=600)
-*Diagram of the Sun* ([Commons file page](https://commons.wikimedia.org/wiki/File:Sun_poster.svg), Kelvinsong, CC BY-SA 3.0, as used on the Wikipedia article [Stellar structure](https://en.wikipedia.org/wiki/Stellar_structure))
-
-- **Stellar structure**. "Stellar structure models describe the internal structure of a star in detail and make predictions about the luminosity, the color and the future evolution of the star. Different classes and ages of stars have different internal structures, reflecting their elemental makeup and energy transport mechanisms." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_structure))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Jeans theory and protostellar formation]]
@@ -147,4 +143,5 @@ the dominance of radiative vs convective zones depends fundamentally on stellar 
 - [[Stellar nucleosynthesis]]
 - [[Stellar scaling relations]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

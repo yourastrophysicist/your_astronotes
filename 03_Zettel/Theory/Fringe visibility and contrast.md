@@ -8,7 +8,8 @@ the central observable of every interferometer. visibility quantifies *how stron
 
 ## the definition
 
-![Fringe_visibility_and_contrast.png](../../assets/images/Fringe_visibility_and_contrast.png)
+![Fringe visibility and contrast](../../assets/images/Fringe_visibility_and_contrast.png)
+
 
 for a fringe pattern with maximum intensity $I_{\max}$ and minimum $I_{\min}$:
 

@@ -130,7 +130,7 @@ This result stands as a key test for galaxy formation models. In naive hierarchi
 
 ### Graph 1. The Chemical Evolution Knee in the $[\alpha/\text{Fe}]$ versus $[\text{Fe}/\text{H}]$ Plane
 
-![alpha_fe_knee_and_sigma.png](../../assets/images/alpha_fe_knee_and_sigma.png)
+![alpha fe knee and sigma](../../assets/images/alpha_fe_knee_and_sigma.png)
 
 *Left, schematic [α/Fe] against [Fe/H]: a core-collapse plateau near +0.4 until SN Ia iron arrives, about 1 Gyr after star formation starts. The knee sits at higher [Fe/H] when star formation is faster. Right, the [α/Fe]–σ relation quoted in this note.*
 
@@ -180,69 +180,61 @@ Key quantitative points for the blackboard
 
 ## Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_sre-04.png](../../assets/images/gal_sre-04.png)
+![gal sre-04](../../assets/images/gal_sre-04.png)
 *[alpha/Fe] ratio as a clock for star formation duration.*
 
-![gal_sre-05.png](../../assets/images/gal_sre-05.png)
+![gal sre-05](../../assets/images/gal_sre-05.png)
 *Type II supernovae enrich ISM with alpha elements (O, Mg, Si) on ~10 Myr timescales.*
 
-![gal_sre-06.png](../../assets/images/gal_sre-06.png)
+![gal sre-06](../../assets/images/gal_sre-06.png)
 *Type Ia supernovae enrich ISM with iron on ~1 Gyr delay timescales.*
 
-![gal_sre-07.png](../../assets/images/gal_sre-07.png)
+![gal sre-07](../../assets/images/gal_sre-07.png)
 *High [alpha/Fe] ~ +0.2 to +0.3 in massive ellipticals proves star formation completed in < 1 Gyr!*
 
 ---
 
 ## Additional Lecture Slides (Prof. Alessandro Pizzella)
 
-![gal_sre-21.png](../../assets/images/gal_sre-21.png)
+![gal sre-21](../../assets/images/gal_sre-21.png)
 
-![gal_sre-22.png](../../assets/images/gal_sre-22.png)
+![gal sre-22](../../assets/images/gal_sre-22.png)
 
-![gal_sre-23.png](../../assets/images/gal_sre-23.png)
+![gal sre-23](../../assets/images/gal_sre-23.png)
 
-![gal_sre-24.png](../../assets/images/gal_sre-24.png)
+![gal sre-24](../../assets/images/gal_sre-24.png)
 
-![gal_sre-25.png](../../assets/images/gal_sre-25.png)
+![gal sre-25](../../assets/images/gal_sre-25.png)
 
-![gal_sre-26.png](../../assets/images/gal_sre-26.png)
+![gal sre-26](../../assets/images/gal_sre-26.png)
 
-![gal_sre-27.png](../../assets/images/gal_sre-27.png)
+![gal sre-27](../../assets/images/gal_sre-27.png)
 
-![gal_sre-28.png](../../assets/images/gal_sre-28.png)
+![gal sre-28](../../assets/images/gal_sre-28.png)
 
-![gal_sre-29.png](../../assets/images/gal_sre-29.png)
+![gal sre-29](../../assets/images/gal_sre-29.png)
 
-![gal_sre-30.png](../../assets/images/gal_sre-30.png)
+![gal sre-30](../../assets/images/gal_sre-30.png)
 
-![gal_sre-31.png](../../assets/images/gal_sre-31.png)
+![gal sre-31](../../assets/images/gal_sre-31.png)
 
-![gal_sre-32.png](../../assets/images/gal_sre-32.png)
+![gal sre-32](../../assets/images/gal_sre-32.png)
 
-![gal_sre-33.png](../../assets/images/gal_sre-33.png)
+![gal sre-33](../../assets/images/gal_sre-33.png)
 
-![gal_sre-34.png](../../assets/images/gal_sre-34.png)
+![gal sre-34](../../assets/images/gal_sre-34.png)
 
-![gal_sre-35.png](../../assets/images/gal_sre-35.png)
+![gal sre-35](../../assets/images/gal_sre-35.png)
 
-![gal_sre-36.png](../../assets/images/gal_sre-36.png)
+![gal sre-36](../../assets/images/gal_sre-36.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Alpha process|500](https://commons.wikimedia.org/wiki/Special:FilePath/Kernfusionen1_en.png?width=600)
-*Creation of elements beyond carbon through alpha process* ([Commons file page](https://commons.wikimedia.org/wiki/File:Kernfusionen1_en.png), Qniemiec, CC BY-SA 4.0, as used on the Wikipedia article [Alpha process](https://en.wikipedia.org/wiki/Alpha_process))
-
-- **Alpha process**. "The alpha process, also known as alpha capture or the alpha ladder, is one of two classes of nuclear fusion reactions by which stars convert helium into heavier elements. The other class is a cycle of reactions called the triple-alpha process, which consumes only helium, and produces carbon. The alpha process most commonly occurs in massive stars and during supernovae." ([Wikipedia](https://en.wikipedia.org/wiki/Alpha_process))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color gradients in ellipticals]]
 - [[Early-type galaxy stellar populations]]
 - [[Green valley and quenching tracks]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

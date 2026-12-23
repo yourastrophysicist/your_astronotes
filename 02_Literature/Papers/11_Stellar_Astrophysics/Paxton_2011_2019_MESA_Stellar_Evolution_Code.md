@@ -52,4 +52,4 @@ ensuring that composition changes (nuclear burning, mixing) per timestep remain 
 ## Vault Cross-References
 - Core Theory: [[Stellar structure equations]], [[Chandrasekhar mass limit]]
 - Related: [[Hekker_Christensen-Dalsgaard_2017_Giant_Star_Asteroseismology]]
-- Map of Content: [[Stellar_Astrophysics_MOC]]
+- Map of Content: [[Stellar_Astrophysics_MOC]], [[Computational_Astrophysics_MOC]]

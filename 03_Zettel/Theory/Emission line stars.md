@@ -72,20 +72,12 @@ each connects to the broader narrative of massive-star evolution.
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide29_emission_line_stars_example_of.png](../../assets/images/spec_slide29_emission_line_stars_example_of.png)
-*Emission line stars, a Be star, Ciroi's slides* (Ciroi's slides, slide 29)
+![spec slide29 emission line stars example of](../../assets/images/spec_slide29_emission_line_stars_example_of.png)
+*Emission line stars, a Be star, Ciroi's slides* (slide 29)
+
+![wiki Achernar](../../assets/images/wiki_Achernar.png)
+*lead figure of the Wikipedia article [Be star](https://en.wikipedia.org/wiki/Be_star). [Achernar.svg](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iThe source code of this SVG is valid. This vector image was created with , CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Be star|500](https://commons.wikimedia.org/wiki/Special:FilePath/Achernar.svg?width=600)
-*Shape of w:en:Achernar. there is a disk of gas near equator* ([Commons file page](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iThe source code of this SVG is valid. This vector image was created with Adobe Illustrator by v., CC BY-SA 4.0, as used on the Wikipedia article [Be star](https://en.wikipedia.org/wiki/Be_star))
-
-- **Be star**. "Be stars are a heterogeneous set of stars with B spectral types and emission lines. A narrower definition, sometimes referred to as classical Be stars, is a non-supergiant B star whose spectrum has, or had at some time, one or more Balmer emission lines." ([Wikipedia](https://en.wikipedia.org/wiki/Be_star))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -100,6 +92,10 @@ each connects to the broader narrative of massive-star evolution.
 - [[H II region spectroscopy]]
 
 
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slide 29
 
 ## Linked References
 

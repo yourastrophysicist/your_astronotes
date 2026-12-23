@@ -41,10 +41,10 @@ $$P_s(k,\mu) = (1 + \beta\mu^2)^2\,P_r(k), \qquad \beta = \frac{f}{b} \simeq \fr
 
 the velocity field comes from the continuity equation, which is why RSD "eventually" tell us about the dark-matter distribution (notes p. 1.19 and 1.48).
 
-![obscos_deck_ch1_s30.png](../../assets/images/obscos_deck_ch1_s30.png)
+![obscos deck ch1 s30](../../assets/images/obscos_deck_ch1_s30.png)
 *The 2dFGRS two-dimensional correlation function $\xi(r_p,\pi)$ (Fig. 8 of the notes, from Peacock et al.), hotter colours for higher $\xi$: elongation along $\pi$ at small $r_p$ (fingers of God) and flattening of the outer contours (Kaiser) (Rodighiero slides, Chapter 1, slide 30).*
 
-![obscos_deck_ch1_s31.png](../../assets/images/obscos_deck_ch1_s31.png)
+![obscos deck ch1 s31](../../assets/images/obscos_deck_ch1_s31.png)
 *Real space against redshift space for a spherical shell: linear regime (flattened ellipse), turnaround (a line), collapsing (elongated). Fig. 9 of the course notes (Rodighiero slides, Chapter 1, slide 31).*
 
 ## worked numbers

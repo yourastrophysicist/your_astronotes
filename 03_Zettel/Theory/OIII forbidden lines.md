@@ -58,13 +58,19 @@ $$\frac{F(5007)}{F(H\beta)} \sim \frac{n(O^{2+})}{n_e}\cdot\frac{q_{O,1D \to ^3P
 
 at low metallicity, $n(O^{2+})/n_e$ small (less O total), and $T_e$ is high (less metal cooling), so the ratio depends on metallicity in a non-monotonic way. the famous "double-valued" R23 diagnostic ($R_{23} = ([OII] + [OIII])/H\beta$) reflects this.
 
+## oral exam notes (2026-12-17)
+
+in the 2026-12-17 - Astronomical Spectroscopy Oral Exam, Prof. Ciroi tested two practical readings of the `[O III]` diagnostic ratio $R = I(\lambda 4959 + \lambda 5007)/I(\lambda 4363)$:
+1. **reading a spectrum by eye** - because $\lambda 4363$ sits in the denominator, a very faint $\lambda 4363$ line means a **large** $R$, which implies a **lower** electron temperature $T_e$.
+2. **explicit low-density validity check** - in $R \approx \frac{7.73\exp(32\,900/T_e)}{1 + 4.5\times 10^{-4}\,n_e/\sqrt{T_e}}$, taking $T_e = 10^4$ K ($\sqrt{T_e} = 10^2$) reduces the correction term to $4.5\times 10^{-6}\,n_e$. neglecting it requires $n_e \ll 10^6$ cm$^{-3}$ (practically $n_e \lesssim 10^4\text{--}10^5$ cm$^{-3}$). at high density (e.g. $n_e \sim 10^{10}$ cm$^{-3}$) the ratio depends strongly on $n_e$ and cannot isolate $T_e$ alone (the same caveat applies to `[N II]`).
+
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png](../../assets/images/spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png)
+![spec notes fig5-06 the grotrian diagram of o iii](../../assets/images/spec_notes_fig5-06_the_grotrian_diagram_of_o_iii.png)
 *Figure 5.6 of Ciroi's notes: The Grotrian diagram of [O III]λ2321, λ4363, λ4959, λ5007.* (notes p. 70)
 
-![spec_notes_fig5-07_the_temperature_can_be_estimated_from.png](../../assets/images/spec_notes_fig5-07_the_temperature_can_be_estimated_from.png)
+![spec notes fig5-07 the temperature can be estimated from](../../assets/images/spec_notes_fig5-07_the_temperature_can_be_estimated_from.png)
 *Figure 5.7 of Ciroi's notes: The temperature can be estimated from the [O III] lines ratio. This curve was calculated with the IRAF task TEMDEN by assuming $N_e = 10^3$ cm$^{-3}$.* (notes p. 73)
 <!-- /spec-figures -->
 
@@ -82,18 +88,12 @@ at low metallicity, $n(O^{2+})/n_e$ small (less O total), and $T_e$ is high (les
 - [[H II region spectroscopy]]
 - [[Planetary nebula spectroscopy]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 73, 74, 75, 77
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Forbidden mechanism**. "In spectroscopy, a forbidden mechanism (forbidden transition or forbidden line) is a spectral line associated with absorption or emission of photons by atomic nuclei, atoms, or molecules which undergo a transition that is not allowed by a particular selection rule but is allowed if the approximation associated with that rule is not made." ([Wikipedia](https://en.wikipedia.org/wiki/Forbidden_mechanism))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BPT diagram]]
@@ -112,4 +112,6 @@ at low metallicity, $n(O^{2+})/n_e$ small (less O total), and $T_e$ is high (les
 - [[Symbiotic star spectroscopy]]
 - [[Two-level atom]]
 - [[Astronomical_Spectroscopy_MOC]]
+- 2026-12-17 - Astronomical Spectroscopy Oral Exam
+
 

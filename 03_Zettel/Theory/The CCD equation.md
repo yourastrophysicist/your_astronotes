@@ -9,7 +9,7 @@ the master equation that tells me whether my observation is going to detect anyt
 $$\boxed{\, \mathrm{SNR} = \frac{N_*}{\sqrt{\,N_* + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)\,}} \,}$$
 
 with:
-- $N_\ast = R_\ast\, t$: source counts (e$^-$) integrated over the aperture.
+- $N_\ast = R_\ast \, t$: source counts (e$^-$) integrated over the aperture.
 - $n_{\rm pix}$: number of pixels in the aperture.
 - $N_{\rm sky} = R_{\rm sky}\, t$: sky counts per pixel.
 - $N_d = D\, t$: dark current per pixel.
@@ -54,7 +54,7 @@ $$\bigl[\mathrm{SPN}\cdot(N_{\rm pix}\,S_{\rm sky} + s)\,t\bigr]^2 \gg N_{\rm pi
 $$\mathrm{SNR} \to \frac{s}{\mathrm{SPN}\cdot(s + N_{\rm pix}\,S_{\rm sky})} = \text{const}$$
 at large $t$, SPN grows linearly with $t$ just like the signal, so $t$ cancels and SNR saturates at a hard ceiling (for bright sources $s \gg N_{\rm pix} S_{\rm sky}$, $\mathrm{SNR} \to 1/\mathrm{SPN}$; for faint sky-dominated sources, it sets a time-independent limiting magnitude floor). see [[Spatial pattern noise and its mitigation]] and [[2026_Detectors_SNR_problems]] (Problems 3 and 5).
 
-![obs26_ccd-27.png](../../assets/images/obs26_ccd-27.png)
+![obs26 ccd-27](../../assets/images/obs26_ccd-27.png)
 *S/N vs exposure time showing the RON-limited ($t$), shot-noise-limited ($t^{0.5}$), and SPN-limited (constant) regimes (Cassata, Observational Astrophysics 2026, slide 27).*
 
 ## a worked numerical example
@@ -100,32 +100,26 @@ planning rule: aim for $N_{\rm sky} \gtrsim 10\sigma_{\rm RN}^2$ per pixel per e
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_ccd-25.png](../../assets/images/obs_ccd-25.png)
+![obs ccd-25](../../assets/images/obs_ccd-25.png)
 *2025 deck slide 25: limiting magnitude at S/N = 5 vs exposure time, flat above 10^4 s (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-26.png](../../assets/images/obs_ccd-26.png)
+![obs ccd-26](../../assets/images/obs_ccd-26.png)
 *2025 deck slide 26: reducing SPN: flat fields, hard to do better than 1:100 on large scales (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-27.png](../../assets/images/obs_ccd-27.png)
+![obs ccd-27](../../assets/images/obs_ccd-27.png)
 *2025 deck slide 27: reducing SPN: dark, cosmic rays and pattern noise in a deep V image (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-28.png](../../assets/images/obs_ccd-28.png)
+![obs ccd-28](../../assets/images/obs_ccd-28.png)
 *2025 deck slide 28: CCD pattern noise and flat-field residuals (Leach et al. 1980), floor near 0.1% (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-29.png](../../assets/images/obs_ccd-29.png)
+![obs ccd-29](../../assets/images/obs_ccd-29.png)
 *2025 deck slide 29: drift scanning (Hall and Mackay 1984) (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-30.png](../../assets/images/obs_ccd-30.png)
+![obs ccd-30](../../assets/images/obs_ccd-30.png)
 *2025 deck slide 30: dithering (Cassata, Observational Astrophysics 2025).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Signal-to-noise ratio (imaging)**. "Signal-to-noise ratio (SNR) is used in imaging to characterize image quality. The sensitivity of a (digital or film) imaging system is typically described in the terms of the signal level that yields a threshold level of SNR." ([Wikipedia](https://en.wikipedia.org/wiki/Signal-to-noise_ratio_%28imaging%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aperture photometry]]
@@ -138,4 +132,5 @@ planning rule: aim for $N_{\rm sky} \gtrsim 10\sigma_{\rm RN}^2$ per pixel per e
 - [[PSF photometry]]
 - [[Sky brightness]]
 - [[Observational_Astrophysics_MOC]]
+
 

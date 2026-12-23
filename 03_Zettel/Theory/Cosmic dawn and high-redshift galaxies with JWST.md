@@ -19,13 +19,13 @@ the professor (Pablo Perez-Gonzalez, Lecture 3 `lecture3_highz.pdf`, slides 40-1
   3. **top-heavy IMF:** higher $L_{\rm UV}/M_\ast$ per unit stellar mass formed.
 - **Little Red Dots (LRDs):** compact, V-shaped SED sources at $z \sim 4-9$ (blue rest-UV, steep red rest-optical) often showing broad Balmer lines (FWHM $> 2000$ km/s), debated between dust-reddened early AGN with overmassive black holes ($M_{\rm BH}/M_\ast \sim 1\%-10\%$) and ultra-compact dusty starbursts.
 
-![obscos_lec3_p40.png](../../assets/images/obscos_lec3_p40.png)
+![obscos lec3 p40](../../assets/images/obscos_lec3_p40.png)
 *Pre-JWST HST + Spitzer detection of a $z = 6.7$ galaxy illustrating the necessity of infrared sensitivity for rest-frame optical measurements at high $z$ (Perez-Gonzalez slides, Lecture 3, slide 40).*
 
-![obscos_lec3_p65.png](../../assets/images/obscos_lec3_p65.png)
+![obscos lec3 p65](../../assets/images/obscos_lec3_p65.png)
 *Multi-wavelength high-redshift photometry including Spitzer/IRAC $3.6\,\mu$m, the precursor to JWST NIRCam/MIRI SED fitting (Perez-Gonzalez slides, Lecture 3, slide 65).*
 
-![obscos_lec3_p85.png](../../assets/images/obscos_lec3_p85.png)
+![obscos lec3 p85](../../assets/images/obscos_lec3_p85.png)
 *Morphological evolution of high-redshift galaxies (van Dokkum 1999, Conselice 2003 and collaborators) (Perez-Gonzalez slides, Lecture 3, slide 85).*
 
 ## what the professor stresses
@@ -63,18 +63,6 @@ the professor (Pablo Perez-Gonzalez, Lecture 3 `lecture3_highz.pdf`, slides 40-1
 - [[Cosmic star formation history]]
 - [[Reionization]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![James Webb Space Telescope|500](https://commons.wikimedia.org/wiki/Special:FilePath/JWST_spacecraft_model_3.png?width=600)
-*Lead figure of the Wikipedia article James Webb Space Telescope* ([Commons file page](https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png), NASA, Public domain, as used on the Wikipedia article [James Webb Space Telescope](https://en.wikipedia.org/wiki/James_Webb_Space_Telescope))
-
-- **James Webb Space Telescope**. "The James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope." ([Wikipedia](https://en.wikipedia.org/wiki/James_Webb_Space_Telescope))
-- **Observing the first galaxies**. "I endeavour to provide a thorough overview of our current knowledge of high-redshift galaxies and their evolution during the first billion years of cosmic time, corresponding to redshifts z > 5." ([arXiv:1205.1543](https://arxiv.org/abs/1205.1543))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[High-redshift galaxy selection and Lyman break technique]]

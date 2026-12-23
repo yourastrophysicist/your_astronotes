@@ -29,14 +29,18 @@ Because the proposal scale is automatically determined by the distance between e
 ## Related Notes
 - [[Metropolis-Hastings Algorithm]]
 - [[Affine-Invariant Ensemble MCMC with emcee]]
-- Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling
+- [[Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling]]
 
 
+
+## Vault Connections
+
+- **Prof source**: Lesson 10 - MCMC.pdf
 
 ## Linked References
 
 - [[Affine-Invariant Ensemble MCMC with emcee]]
 - [[Metropolis-Hastings Algorithm]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

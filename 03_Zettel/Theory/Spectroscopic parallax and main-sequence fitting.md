@@ -66,32 +66,26 @@ a generalisation: fit a theoretical **stellar isochrone** (e.g. PARSEC, BaSTI, Y
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_dist-25.png](../../assets/images/obs_dist-25.png)
+![obs dist-25](../../assets/images/obs_dist-25.png)
 *Spectroscopic parallax concept: determine spectral type and luminosity class, read M_V from HR diagram.*
 
-![obs_dist-26.png](../../assets/images/obs_dist-26.png)
+![obs dist-26](../../assets/images/obs_dist-26.png)
 *Uncertainties in spectroscopic parallax (~0.3-0.5 mag in M_V, ~15-25% in distance).*
 
-![obs_dist-27.png](../../assets/images/obs_dist-27.png)
+![obs dist-27](../../assets/images/obs_dist-27.png)
 *Main Sequence (MS) fitting for open star clusters: comparing observed CMD with calibrated ZAMS.*
 
-![obs_dist-28.png](../../assets/images/obs_dist-28.png)
+![obs dist-28](../../assets/images/obs_dist-28.png)
 *Hyades and Pleiades clusters as zero-age main sequence calibrators.*
 
-![obs_dist-29.png](../../assets/images/obs_dist-29.png)
+![obs dist-29](../../assets/images/obs_dist-29.png)
 *Metallicity dependence of main sequence position: metal-poor stars are bluer and fainter.*
 
-![obs_dist-30.png](../../assets/images/obs_dist-30.png)
+![obs dist-30](../../assets/images/obs_dist-30.png)
 *Extinction and reddening vector alignment during MS fitting.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Spectroscopic parallax**. "Spectroscopic parallax is an astronomical method for measuring the distances to stars. Despite its name, it does not rely on the geometric parallax effect. The spectroscopic parallax technique can be applied to any star for which a spectrum can be recorded." ([Wikipedia](https://en.wikipedia.org/wiki/Spectroscopic_parallax))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -99,4 +93,5 @@ a generalisation: fit a theoretical **stellar isochrone** (e.g. PARSEC, BaSTI, Y
 - [[MK luminosity classes]]
 - [[Moving cluster method]]
 - [[Observational_Astrophysics_MOC]]
+
 

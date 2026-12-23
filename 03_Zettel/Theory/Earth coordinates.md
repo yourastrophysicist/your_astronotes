@@ -9,7 +9,7 @@ the Earth's rotation axis defines two **poles**: north (P) and south (P'). perpe
 - a **parallel** of latitude is a small circle parallel to the equator
 - a **meridian** is a half-great-circle joining the two poles
 
-![sphereastro-16.png](../../assets/images/sphereastro-16.png)
+![sphereastro-16](../../assets/images/sphereastro-16.png)
 
 ---
 
@@ -24,7 +24,7 @@ the Earth's rotation axis defines two **poles**: north (P) and south (P'). perpe
 - positive eastward, negative westward
 - $\theta \in [-180°, +180°]$ or equivalently $[0°, 360°]$
 
-![sphereastro-17.png](../../assets/images/sphereastro-17.png)
+![sphereastro-17](../../assets/images/sphereastro-17.png)
 
 ---
 
@@ -59,7 +59,7 @@ using the mean Earth radius $R = 6371$ km gives $d \approx 4727$ km (on a spheri
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 1; 1.1 slides 12-14.
 
-![sphereastro-18.png](../../assets/images/sphereastro-18.png)
+![sphereastro-18](../../assets/images/sphereastro-18.png)
 
 ---
 
@@ -89,29 +89,20 @@ so by measuring how high Polaris sits above the northern horizon, I directly rea
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph1-13.png](../../assets/images/obs_sph1-13.png)
+![obs sph1-13](../../assets/images/obs_sph1-13.png)
 *Geographic coordinates: latitude phi, longitude lambda on Earth.*
 
-![obs_sph1-14.png](../../assets/images/obs_sph1-14.png)
+![obs sph1-14](../../assets/images/obs_sph1-14.png)
 *Parallels of latitude and meridians of longitude.*
 
-![obs_sph1-15.png](../../assets/images/obs_sph1-15.png)
+![obs sph1-15](../../assets/images/obs_sph1-15.png)
 *Spherical distance between two points on Earth surface.*
 
-![obs_sph1-16.png](../../assets/images/obs_sph1-16.png)
+![obs sph1-16](../../assets/images/obs_sph1-16.png)
 *Application of spherical cosine law to terrestrial navigation.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Geographic coordinate system|500](https://commons.wikimedia.org/wiki/Special:FilePath/FedStats_Lat_long.svg?width=600)
-*A simple figure explaining latitude and longitude* ([Commons file page](https://commons.wikimedia.org/wiki/File:FedStats_Lat_long.svg), Unknown authorUnknown author, Public domain, as used on the Wikipedia article [Geographic coordinate system](https://en.wikipedia.org/wiki/Geographic_coordinate_system))
-
-- **Geographic coordinate system**. "A geographic coordinate system (GCS) is a spherical or geodetic coordinate system for measuring and communicating positions directly on Earth as latitude and longitude. It is the simplest, oldest, and most widely used type of the various spatial reference systems that are in use, and forms the basis for most others." ([Wikipedia](https://en.wikipedia.org/wiki/Geographic_coordinate_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AU calibration parallax and parsec]]
@@ -123,4 +114,5 @@ so by measuring how high Polaris sits above the northern horizon, I directly rea
 - [[Time keeping in astronomy]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

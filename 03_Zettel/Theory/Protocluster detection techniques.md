@@ -10,7 +10,7 @@ Wikipedia ([Galaxy cluster](https://en.wikipedia.org/wiki/Galaxy_cluster)): a pr
 
 the professor (Protocluster Lecture 1, `O.C. Protocluster - lecture 1.pdf`, slides 1-42; Lecture 2, `O.C. Protocluster -lecture 2.pdf`, slides 1-92; Overzier 2016; Chiang et al. 2013, 2017): in AY 2024/2025 protoclusters replace original Section 7 (primordial universe). Traditional cluster finders (X-ray, SZ, red sequence) fail above $z \sim 2$ for both technical ($(1+z)^{-4}$ surface-brightness dimming) and astrophysical reasons (no hot virialised ICM yet, and the universe at $z = 2.5$ is only $\sim 2.6$ Gyr old, leaving little time to build a red sequence).
 
-![obscos_deck_ch7a_s12.png](../../assets/images/obscos_deck_ch7a_s12.png)
+![obscos deck ch7a s12](../../assets/images/obscos_deck_ch7a_s12.png)
 *Summary of why classical cluster searches (X-ray, SZ, red sequence, photo-$z$) struggle at $z \gtrsim 2$, alongside Wang et al. (2016/2018) at $z=2.5$ and Muldrew et al. (2015) showing a $10^{14.8}\,h^{-1}\,M_\odot$ cluster collapsing from $\sim 30\,h^{-1}$ Mpc at $z=2$ to a compact core at $z=0$ (Protocluster Lecture 1, slide 12).*
 
 ## relating galaxy overdensity to descendant mass
@@ -19,7 +19,7 @@ from a measured galaxy overdensity $\delta_g = (\rho_g - \bar\rho_g)/\bar\rho_g$
 $$M_{z=0} = \bar\rho_{m,0}\,V\left(1 + \frac{\delta_g}{b}\right)$$
 with $\bar\rho_{m,0} \approx 4.0\times 10^{10}\,M_\odot\,\text{Mpc}^{-3}$ (Planck18, my check), a $(15\,\text{Mpc})^3$ volume with $\delta_m = \delta_g/b \approx 1$ collapses to $M_{z=0} \approx 2.7\times 10^{14}\,M_\odot$ (my check). Simulations (Chiang et al. 2013; Muldrew et al. 2015; Lovell et al. 2018) calibrate $M_{z=0}$ against $\delta_g$ across $z = 2-5$, showing a trade-off: higher $\delta_g$ thresholds give lower contamination (higher purity) at the cost of higher incompleteness.
 
-![obscos_deck_ch7b_s06.png](../../assets/images/obscos_deck_ch7b_s06.png)
+![obscos deck ch7b s06](../../assets/images/obscos_deck_ch7b_s06.png)
 *Simulated relation between present-day descendant cluster mass $\log(M_{z=0}/M_\odot)$ and galaxy overdensity $\delta_{\rm gal}$ at $z = 2.1, 3.1, 4.0, 5.0$ (Lovell+18, Chiang+13, Muldrew+15, Wang+21; Protocluster Lecture 2, slide 6).*
 
 ## the six observational detection techniques
@@ -68,18 +68,6 @@ with $\bar\rho_{m,0} \approx 4.0\times 10^{10}\,M_\odot\,\text{Mpc}^{-3}$ (Planc
 - [[Cosmic dawn and high-redshift galaxies with JWST]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Galaxy cluster|500](https://commons.wikimedia.org/wiki/Special:FilePath/BoRG-58.jpg?width=600)
-*Lead figure of the Wikipedia article Galaxy cluster* ([Commons file page](https://commons.wikimedia.org/wiki/File:BoRG-58.jpg), NASA, ESA, M. Trenti (University of Cambridge, UK and University of Colorado, Boulder, USA), L. Bradley (STScI), and the, CC BY 3.0, as used on the Wikipedia article [Galaxy cluster](https://en.wikipedia.org/wiki/Galaxy_cluster))
-
-- **Galaxy cluster**. "A galaxy cluster, or a cluster of galaxies, is a structure that consists of anywhere from hundreds to thousands of galaxies that are bound together by gravity, with typical masses ranging from 1014 to 1015 solar masses (M☉). Clusters consist of galaxies, heated gas, and dark matter. They are the biggest known gravitationally bound structures in the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_cluster))
-- **The realm of the galaxy protoclusters**. "The study of galaxy protoclusters is beginning to fill in unknown details of the important phase of the assembly of clusters and cluster galaxies. This review describes the current status of this field and highlights promising recent findings related to galaxy formation in the densest regions of the early universe." ([arXiv:1610.05201](https://arxiv.org/abs/1610.05201))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]

@@ -10,7 +10,8 @@ distinct from the **Michelson stellar interferometer** (1920) which uses extende
 
 ## the optical setup
 
-![Michelson_laboratory_interferometer.svg](../../assets/images/Michelson_laboratory_interferometer.svg)
+![Michelson laboratory interferometer](../../assets/images/Michelson_laboratory_interferometer.svg)
+
 
 a coherent source illuminates a 50/50 beam splitter. the splitter sends:
 - 50% of the light to *mirror M₁* along arm 1

@@ -4,9 +4,9 @@ title: "Electromagnetic radiation basics"
 ---
 almost all astrophysical information gathered from the cosmos arrives carried by **electromagnetic radiation** (photons). in recent years, this has been augmented by **multi-messenger astrophysics** (gravitational waves detected by LIGO/Virgo/KAGRA, cosmic rays, and high-energy neutrinos detected by IceCube), but electromagnetic photons remain the primary diagnostic tool of astronomy.
 
-![radiative-01.png](../../assets/images/radiative-01.png)
+![radiative-01](../../assets/images/radiative-01.png)
 
-![radiative-02.png](../../assets/images/radiative-02.png)
+![radiative-02](../../assets/images/radiative-02.png)
 
 ---
 
@@ -23,7 +23,7 @@ electromagnetic radiation exhibits fundamental wave-particle duality:
 useful rule of thumb for photon energy:
 $$E(\text{eV}) \approx \frac{1239.8}{\lambda(\text{nm})} \approx \frac{1.24}{\lambda(\mu\text{m})}$$
 
-![radiative-03.png](../../assets/images/radiative-03.png)
+![radiative-03](../../assets/images/radiative-03.png)
 
 ---
 
@@ -42,7 +42,7 @@ astrophysical processes produce photons spanning over 20 orders of magnitude in 
 | **sub-millimeter / mm** | $350\,\mu\text{m} - 1$ mm | $1.2 - 3.5$ meV | cold molecular cloud cores (CO lines), ALMA dust continuum, CMB peak |
 | **radio** | $> 1$ mm (up to meters/km) | $< 1.2$ meV | synchrotron radiation (relativistic electrons in magnetic fields), 21 cm HI line, pulsars |
 
-![radiative-04.png](../../assets/images/radiative-04.png)
+![radiative-04](../../assets/images/radiative-04.png)
 
 ---
 
@@ -50,7 +50,7 @@ astrophysical processes produce photons spanning over 20 orders of magnitude in 
 
 Earth's atmosphere is completely opaque to the Vast majority of the electromagnetic spectrum due to molecular and electronic absorption by atmospheric gases ($O_2, O_3, H_2O, CO_2, N_2$) and ionospheric reflection:
 
-![radiative-05.png](../../assets/images/radiative-05.png)
+![radiative-05](../../assets/images/radiative-05.png)
 
 1. **the optical window ($300 - 1000$ nm)**: extends from the atmospheric UV cutoff (caused by stratospheric ozone $O_3$ absorbing all photons with $\lambda < 300$ nm) to the near-infrared.
 2. **the infrared windows**: terrestrial water vapor ($H_2O$) and carbon dioxide ($CO_2$) absorb broad bands in the infrared. observation is restricted to narrow transmission windows ($J, H, K, L, M, N, Q$ bands) from high-altitude, dry desert mountaintops (e.g. Atacama desert / ALMA, Mauna Kea).
@@ -58,7 +58,7 @@ Earth's atmosphere is completely opaque to the Vast majority of the electromagne
 
 consequence: high-energy astrophysics (gamma-ray, X-ray, extreme UV) and mid/far-infrared astronomy can only be conducted from space telescopes (Hubble, Chandra, XMM-Newton, Spitzer, Herschel, JWST, Fermi).
 
-![radiative-06.png](../../assets/images/radiative-06.png)
+![radiative-06](../../assets/images/radiative-06.png)
 
 ---
 
@@ -87,16 +87,7 @@ the shortcut $E\,[\text{eV}] = 1240/\lambda\,[\text{nm}]$:
 - [[Earth atmosphere for observations]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Electromagnetic radiation|500](https://commons.wikimedia.org/wiki/Special:FilePath/VFPt_Solenoid_correct2.svg?width=600)
-*Diagram of a solenoid and its magnetic field lines. The shape of all lines was computed according to the laws of electrodynamics* ([Commons file page](https://commons.wikimedia.org/wiki/File:VFPt_Solenoid_correct2.svg), Geek3, CC BY-SA 3.0, as used on the Wikipedia article [Electromagnetic radiation](https://en.wikipedia.org/wiki/Electromagnetic_radiation))
-
-- **Electromagnetic radiation**. "In physics, electromagnetic radiation (EMR) or an electromagnetic wave (EMW) is a self-propagating wave of the electromagnetic field that carries momentum and radiant energy through space. It encompasses a broad spectrum, classified by frequency (inversely proportional to wavelength), ranging from radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, to gamma rays." ([Wikipedia](https://en.wikipedia.org/wiki/Electromagnetic_radiation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Blackbody radiation and Stefan-Boltzmann]]
@@ -106,4 +97,5 @@ the shortcut $E\,[\text{eV}] = 1240/\lambda\,[\text{nm}]$:
 - [[Radiation quantities and inverse square law]]
 - [[Specific intensity flux luminosity]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

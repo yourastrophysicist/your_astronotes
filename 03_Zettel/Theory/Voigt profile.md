@@ -59,7 +59,7 @@ DLA systems in QSO sight lines have $N \sim 10^{20}$ to $10^{22}$ cm$^{-2}$ of H
 <!-- spec-figures -->
 ## Figures
 
-![wiki_VoigtPDF.png](../../assets/images/wiki_VoigtPDF.png)
+![wiki VoigtPDF](../../assets/images/wiki_VoigtPDF.png)
 *lead figure of the Wikipedia article [Voigt profile](https://en.wikipedia.org/wiki/Voigt_profile). [VoigtPDF.svg](https://commons.wikimedia.org/wiki/File:VoigtPDF.svg), Shiyu Ji, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -76,21 +76,12 @@ DLA systems in QSO sight lines have $N \sim 10^{20}$ to $10^{22}$ cm$^{-2}$ of H
 - [[Curve of growth]]
 - [[Equivalent width]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 47, 48, 49, 51
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Voigt profile|500](https://commons.wikimedia.org/wiki/Special:FilePath/VoigtPDF.svg?width=600)
-*SVG version of * ([Commons file page](https://commons.wikimedia.org/wiki/File:VoigtPDF.svg), Shiyu Ji, CC BY-SA 4.0, as used on the Wikipedia article [Voigt profile](https://en.wikipedia.org/wiki/Voigt_profile))
-
-- **Voigt profile**. "The Voigt profile (named after Woldemar Voigt) is a probability distribution given by a convolution of a Cauchy–Lorentz distribution and a Gaussian distribution. It is often used in analyzing data from spectroscopy or diffraction." ([Wikipedia](https://en.wikipedia.org/wiki/Voigt_profile))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Collisional pressure broadening]]
@@ -109,4 +100,5 @@ DLA systems in QSO sight lines have $N \sim 10^{20}$ to $10^{22}$ cm$^{-2}$ of H
 - [[Stellar v sin i from line shape]]
 - [[Thermal Doppler broadening]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

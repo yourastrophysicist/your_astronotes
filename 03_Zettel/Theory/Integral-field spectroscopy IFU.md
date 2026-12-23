@@ -158,13 +158,15 @@ Because IFS covers both stellar absorption lines (e.g., $\mathrm{Ca}\,\mathrm{H\
 - [[Velocity dispersion from line width]]
 - [[Astrophysics_of_Galaxies_MOC]]
 
+
+
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide19_integral_field_spectroscopy.png](../../assets/images/spec_slide19_integral_field_spectroscopy.png)
+![spec slide19 integral field spectroscopy](../../assets/images/spec_slide19_integral_field_spectroscopy.png)
 *Integral-field spectroscopy, Ciroi's slides* (slide 19)
 
-![wiki_Principle_of_Integral_Field_Spectroscopy.png](../../assets/images/wiki_Principle_of_Integral_Field_Spectroscopy.png)
+![wiki Principle of Integral Field Spectroscopy](../../assets/images/wiki_Principle_of_Integral_Field_Spectroscopy.png)
 *lead figure of the Wikipedia article [Integral field spectrograph](https://en.wikipedia.org/wiki/Integral_field_spectrograph). [Principle of Integral Field Spectroscopy.jpg](https://commons.wikimedia.org/wiki/File:Principle_of_Integral_Field_Spectroscopy.jpg), eso.org, CC BY 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -172,18 +174,6 @@ Because IFS covers both stellar absorption lines (e.g., $\mathrm{Ca}\,\mathrm{H\
 
 - **Prof source**: intro_spec.pdf, slide 19
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Integral field spectrograph|500](https://commons.wikimedia.org/wiki/Special:FilePath/Principle_of_Integral_Field_Spectroscopy.jpg?width=600)
-*The principle of Integral Field Spectroscopy (IFS)* ([Commons file page](https://commons.wikimedia.org/wiki/File:Principle_of_Integral_Field_Spectroscopy.jpg), eso.org, CC BY 4.0, as used on the Wikipedia article [Integral field spectrograph](https://en.wikipedia.org/wiki/Integral_field_spectrograph))
-
-- **Integral field spectrograph**. "Integral field spectrographs (IFS) combine spectrographic and imaging capabilities in the optical or infrared wavelength domains (0.32 μm – 24 μm) to get from a single exposure spatially resolved spectra in a bi-dimensional region. The name originates from the fact that the measurements result from integrating the light on multiple sub-regions of the field." ([Wikipedia](https://en.wikipedia.org/wiki/Integral_field_spectrograph))
-- **Structure and Kinematics of Early-Type Galaxies from Integral-Field Spectroscopy**. "Observations of galaxy isophotes, longs-slit kinematics and high-resolution photometry suggested a possible dichotomy between two distinct classes of E galaxies. But these methods are expensive for large galaxy samples. Instead, integral-field spectroscopic can efficiently recognize the shape, dynamics and stellar population of complete samples of early-type galaxies (ETGs)." ([arXiv:1602.04267](https://arxiv.org/abs/1602.04267))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[LOSVD]]
@@ -194,4 +184,5 @@ Because IFS covers both stellar absorption lines (e.g., $\mathrm{Ca}\,\mathrm{H\
 - [[Velocity dispersion from line width]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

@@ -5,7 +5,7 @@ title: "Effective Area"
 In optical telescopes, mirrors are perpendicular to the optical axis, and fully oriented toward the source, the effective area equals the geometric aperture area
 In X-ray telescopes, mirrors are **cylinders** inclined at grazing angles, the consequence of grazing incidence is a strong reduction in collecting efficiency
 
-![Screenshot 2026-04-07 at 01.09.09.png](../../assets/images/Screenshot%202026-04-07%20at%2001.09.09.png)
+![Screenshot 2026-04-07 at 01.09.09](../../assets/images/Screenshot%202026-04-07%20at%2001.09.09.png)
 <font color="#bfbfbf">Comparison between an optical telescope (left) and an X-ray telescope (right). The optical mirror uses its full circular area. the X-ray mirror only uses a thin annular ring.</font>
 
 ---
@@ -58,7 +58,7 @@ $$A_{eff,total}(E) = \sum_{n=1}^{N} A_{eff,n}(E)$$
 
 Additional advantage: different shells have different grazing angles, so they have different energy cutoffs → **broader energy response**
 
-![Screenshot 2026-04-07 at 01.10.31.png](../../assets/images/Screenshot%202026-04-07%20at%2001.10.31.png)
+![Screenshot 2026-04-07 at 01.10.31](../../assets/images/Screenshot%202026-04-07%20at%2001.10.31.png)
 <font color="#bfbfbf">Nested mirror assembly of the Chandra X-ray telescope. Four pairs of paraboloid/hyperboloid shells are nested concentrically to maximize effective area.</font>
 
 ---
@@ -99,21 +99,17 @@ where $\mathcal{F}(E) = F_E/E$ is the photon spectral flux, to recover $F$ from 
 
 ### High-Energy Laboratory Diagnostics & Instrument Panels
 
-![xray_detector_p4_img2.png](../../assets/images/xray_detector_p4_img2.png)
+![xray detector p4 img2](../../assets/images/xray_detector_p4_img2.png)
 *Effective area $A_{\rm eff}(E) = A_{\rm geo} \times R_1(E) R_2(E) \times T_{\rm filter}(E) \times {\rm QE}(E)$ energy curve showing Au/Ir M-edges.*
 
-![xray_detector_p4_img3.png](../../assets/images/xray_detector_p4_img3.png)
+
+![xray detector p4 img3](../../assets/images/xray_detector_p4_img3.png)
 *Comparison of effective area curves across major X-ray missions: Chandra HRMA, XMM-Newton EPIC, Swift XRT, and NuSTAR.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Aperture (antenna)**. "In electromagnetics and antenna theory, the aperture of an antenna is defined as "A surface, near or on an antenna, on which it is convenient to make assumptions regarding the field values for the purpose of computing fields at external points." ([Wikipedia](https://en.wikipedia.org/wiki/Aperture_%28antenna%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Lab_High-Energy_MOC]]
+
 

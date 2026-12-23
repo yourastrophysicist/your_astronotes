@@ -10,11 +10,12 @@ invented by Mach (1891) and Zehnder (1892) independently. now standard in optics
 
 ## the optical setup
 
-![Mach-Zehnder_interferometer.jpg](../../assets/images/Mach-Zehnder_interferometer.jpg)
+![Mach-Zehnder interferometer](../../assets/images/Mach-Zehnder_interferometer.jpg)
+
 
 four optical elements arranged in a rectangle:
 
-![commons_Mach-zender-interferometer.png](../../assets/images/commons_Mach-zender-interferometer.png)
+![commons Mach-zender-interferometer](../../assets/images/commons_Mach-zender-interferometer.png)
 *Working scheme of a Mach-Zehnder interferometer, two beam splitters and two mirrors. Image: Daniel Mader, CC BY-SA 3.0 / GFDL, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mach-zender-interferometer.png).*
 
 light from the source hits BS1 (first beam splitter), which sends 50% along arm 1 (to M1) and 50% along arm 2 (to M2). each mirror reflects to BS2 (second beam splitter), where the two beams recombine and exit through *two* output ports.

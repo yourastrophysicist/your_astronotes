@@ -43,7 +43,7 @@ $$\mathbf{y} = A \boldsymbol\theta + \boldsymbol\epsilon$$
 
 with $\boldsymbol\epsilon$ the noise.
 
-minimize $\chi^2 = \lvert \mathbf{y} - A\boldsymbol\theta\rvert^2$. setting the gradient to zero:
+minimize $\chi^2 = \\lvert \mathbf{y} - A\boldsymbol\theta\\rvert^2$. setting the gradient to zero:
 
 $$A^T A \boldsymbol\theta = A^T \mathbf{y}$$
 
@@ -132,13 +132,7 @@ for polynomial fitting on $[0, L]$, the design matrix with $\phi_k(x) = x^k$ is 
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Linear least squares**. "Linear least squares (LLS) is the least squares approximation of linear functions to data. It is a set of formulations for solving statistical problems involved in linear regression, including variants for ordinary (unweighted), weighted, and generalized (correlated) residuals. Numerical methods for linear least squares include inverting the matrix of the normal equations and orthogonal decomposition methods." ([Wikipedia](https://en.wikipedia.org/wiki/Linear_least_squares))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Fitting practical recipe]]
@@ -147,4 +141,5 @@ for polynomial fitting on $[0, L]$, the design matrix with $\phi_k(x) = x^k$ is 
 - [[Polynomial fitting]]
 - [[Weighted least squares]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

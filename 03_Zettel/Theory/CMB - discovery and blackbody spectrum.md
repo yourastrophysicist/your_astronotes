@@ -12,7 +12,7 @@ the professor (course notes, Section 6, pp. 6.1-6.12; Rodighiero/Cassata slides,
 $$I_\nu = \frac{2h\nu^3}{c^2}\left[\exp\!\left(\frac{h\nu}{k_B T_r}\right) - 1\right]^{-1}$$
 are less than $0.03\%$ of peak intensity (50 ppm rms), with brightness temperature $T_B = c^2 I(\nu)/(2 k_B \nu^2)$ in the Rayleigh-Jeans limit.
 
-![obscos_deck_ch6a_s03.png](../../assets/images/obscos_deck_ch6a_s03.png)
+![obscos deck ch6a s03](../../assets/images/obscos_deck_ch6a_s03.png)
 *COBE satellite (FIRAS spectrometer at $0.5-2$ mm and DMR antennas at $3-9$ mm) together with the Planck blackbody formula eq. (1.0) and Rayleigh-Jeans brightness temperature eq. (1.1) (Chapter 6-a slides, slide 3).*
 
 ## the discovery and key missions
@@ -68,18 +68,6 @@ small departures from a blackbody (**spectral distortions**) are tightly bounded
 - [[Brief thermal history]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Cosmic microwave background|500](https://commons.wikimedia.org/wiki/Special:FilePath/Cosmic_Microwave_Background_%28CMB%29.jpeg?width=600)
-*This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature fluctuations that correspond to regions of slightly different densities* ([Commons file page](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_%28CMB%29.jpeg), ESA and the Planck Collaboration, CC BY 4.0, as used on the Wikipedia article [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-
-- **Cosmic microwave background**. "The cosmic microwave background (CMB, CMBR), or relic radiation, is microwave radiation that fills all space in the observable universe. With a standard optical telescope, the background space between stars and galaxies is almost completely dark. However, a sufficiently sensitive radio telescope detects a faint background glow that is almost uniform and is not associated with any star, galaxy, or other object." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]

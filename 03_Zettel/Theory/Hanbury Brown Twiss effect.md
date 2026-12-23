@@ -16,7 +16,8 @@ the **first measurement** of a stellar diameter via *photon counting statistics*
 
 ## the math
 
-![Hanbury_Brown_Twiss_effect.gif](../../assets/images/Hanbury_Brown_Twiss_effect.gif)
+![Hanbury Brown Twiss effect](../../assets/images/Hanbury_Brown_Twiss_effect.gif)
+
 
 the second-order coherence function:
 $$g^{(2)}(\tau, \mathbf B) = \frac{\langle I(t, \mathbf r_1) I(t + \tau, \mathbf r_2) \rangle}{\langle I(t, \mathbf r_1) \rangle \langle I(t, \mathbf r_2) \rangle}$$

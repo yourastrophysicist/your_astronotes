@@ -27,6 +27,7 @@ checks (my check): $65\,000$ yr $= 2.05\times10^{12}$ s, and $2.05\times10^{12}\
 
 the notes' readings of [5.32]: $T \sim 10^{13}$ K at $t \sim 10^{-6}$ s (end of the hadronic era), $T \sim 10^{10}$ K at 1 s ($z \sim 4\times10^9$), $T \sim 10^9$ K at about 3 min (deuterium bottleneck).
 
+
 ---
 
 ## the Friedmann equation in radiation domination
@@ -130,20 +131,15 @@ likely oral questions:
 - [[Friedmann models]]
 - [[BBN_predictions]]
 
+
+
 ## changes 2026-11-29
 
 - numerical coefficient 1.5 corrected to 1.56 ($= 2.42^{1/2}$); the $z = 10^6$ and $z = 10^{10}$ labels corrected (my check).
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Chronology of the universe**. "The chronology of the universe describes the history and future of the universe according to the current understanding of physical cosmology. In this model, the earliest stage that is supported by observational evidence is known as inflation, which occurred 13.8 billion years ago. During this epoch, space underwent a period of extremely rapid expansion in a tiny fraction of a second." ([Wikipedia](https://en.wikipedia.org/wiki/Chronology_of_the_universe))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Number density and energy density at thermal equilibrium]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

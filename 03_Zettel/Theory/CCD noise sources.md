@@ -52,10 +52,10 @@ Poisson statistics apply strictly to **photoelectrons**, not ADU ([[2026_CCD_and
 $$\mu_{\rm ADU} = \frac{\mu_e}{g}, \qquad \sigma_{\rm ADU} = \frac{\sqrt{\mu_e}}{g} = \sqrt{\frac{\mu_{\rm ADU}}{g}}, \qquad \sigma_{\rm ADU}^2 = \frac{\mu_{\rm ADU}}{g} \neq \mu_{\rm ADU}$$
 the ratio $\mathrm{S/N} = \mu_{\rm ADU}/\sigma_{\rm ADU} = \sqrt{\mu_e}$ is independent of gain, but taking $\sqrt{\mu_{\rm ADU}}$ directly is wrong whenever $g \neq 1$ (e.g. for $1000\text{ e}^-$ and $g = 2\text{ e}^-/\text{ADU}$, $\mu_{\rm ADU} = 500$, $\sigma_{\rm ADU} = 15.81$, whereas $\sqrt{500} = 22.36$ is wrong).
 
-![obs26_ccd-17.png](../../assets/images/obs26_ccd-17.png)
+![obs26 ccd-17](../../assets/images/obs26_ccd-17.png)
 *Poisson histograms across four orders of magnitude in exposure time at fixed photoelectron rate (Cassata, Observational Astrophysics 2026, slide 17).*
 
-![obs26_ccd-18.png](../../assets/images/obs26_ccd-18.png)
+![obs26 ccd-18](../../assets/images/obs26_ccd-18.png)
 *Gain conversion from electrons to ADU and proof that ADU counts do not follow Poisson statistics (Cassata, Observational Astrophysics 2026, slide 18).*
 
 ## spatial pattern noise (SPN) and smaller secondary contributions
@@ -106,42 +106,37 @@ the photons of the star alone would give $\mathrm{SNR} = 100$.
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_ccd-17.png](../../assets/images/obs_ccd-17.png)
+![obs ccd-17](../../assets/images/obs_ccd-17.png)
 *2025 deck slide 17: shot noise: sky brightness by environment, S/N = (s/sqrt(SKY)) sqrt(t) when SKY >> s (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-18.png](../../assets/images/obs_ccd-18.png)
+![obs ccd-18](../../assets/images/obs_ccd-18.png)
 *2025 deck slide 18: shot noise example: s = 5, SKY = 100, t = 1000 s, S/N about 16 (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-19.png](../../assets/images/obs_ccd-19.png)
+![obs ccd-19](../../assets/images/obs_ccd-19.png)
 *2025 deck slide 19: can the S/N increase indefinitely with time? (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-20.png](../../assets/images/obs_ccd-20.png)
+![obs ccd-20](../../assets/images/obs_ccd-20.png)
 *2025 deck slide 20: spatial pattern noise: total noise equation with the SPN term (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-21.png](../../assets/images/obs_ccd-21.png)
+![obs ccd-21](../../assets/images/obs_ccd-21.png)
 *2025 deck slide 21: general case: sky per pixel from mu_SKY, ZP and pixel scale, space vs ground (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-22.png](../../assets/images/obs_ccd-22.png)
+![obs ccd-22](../../assets/images/obs_ccd-22.png)
 *2025 deck slide 22: SPN example 1, HST: S/N saturates near 1/SPN (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-23.png](../../assets/images/obs_ccd-23.png)
+![obs ccd-23](../../assets/images/obs_ccd-23.png)
 *2025 deck slide 23: SPN example 2, ground, m = 23: S/N saturates near 120 (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-24.png](../../assets/images/obs_ccd-24.png)
+![obs ccd-24](../../assets/images/obs_ccd-24.png)
 *2025 deck slide 24: SPN example 3, ground, m = 26: S/N saturates near 13 (Cassata, Observational Astrophysics 2025).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Dark current (physics)**. "In physics and in electronic engineering, dark current is the relatively small electric current that flows through photosensitive devices such as a photomultiplier tube, photodiode, or charge-coupled device even when no photons enter the device; it consists of the charges generated in the detector when no outside radiation is entering the detector." ([Wikipedia](https://en.wikipedia.org/wiki/Dark_current_%28physics%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD basics]]
 - [[CCD readout chain]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
+
 

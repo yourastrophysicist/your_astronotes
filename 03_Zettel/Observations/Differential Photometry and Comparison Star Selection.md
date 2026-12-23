@@ -22,21 +22,29 @@ $$F_{\text{diff}}(t) = \frac{F_{\text{target}}(t)}{F_{\text{ens}}(t)}$$
 ## Comparison Star Selection Rules
 1. **Non-variability**: verified across the observation baseline.
 2. **Color match**: similar spectral type and temperature to minimize differential chromatic refraction and second-order airmass color extinction.
-3. **Brightness match**: within $0.5?2.0 \times$ target brightness (sufficiently bright to minimize noise, not bright enough to saturate).
+3. **Brightness match**: within $0.5$ to $2.0 \times$ target brightness (sufficiently bright to minimize noise, not bright enough to saturate).
 4. **Spatial proximity**: close enough to share identical atmospheric seeing and extinction profiles, but outside the target star aperture.
+
+## In our WASP-12 b report
+
+We form the unnormalised sum $D = F_{\mathrm{T}}/\sum_{k=1}^3 F_{\mathrm{R}k}$ over three comparison stars (R1 is brighter than WASP-12 at $185\ \mathrm{arcsec}$ separation), yielding $c_0 = 0.209231 \pm 0.000023$ and an out-of-transit scatter of $2928\ \mathrm{ppm}$ in the 7 px aperture (`R1+R2+R3` outperforms every single reference and pair). See [[Choosing the aperture and the reference stars from the scatter outside the transit]] and WASP-12 b Report Companion, every section and every choice explained.
 
 ## Related Notes
 - [[Airmass and Atmospheric Extinction Correction]]
-- Malavolta 07 - Differential Photometry and Atmospheric Detrending
+- [[Malavolta 07 - Differential Photometry and Atmospheric Detrending]]
 - [[Laboratory Exercise - Ground-Based Differential Photometry with TASTE]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture07_differential_photometry.pdf (pp. 1 to 26)
 
 ## Linked References
 
 - [[Laboratory Exercise - Ground-Based Differential Photometry with TASTE]]
 - [[Airmass and Atmospheric Extinction Correction]]
 - [[Aperture Photometry and Optimal Aperture Selection]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

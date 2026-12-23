@@ -211,7 +211,7 @@ In modern analysis, 1D decomposition is replaced by 2D image fitting (GALFIT, Pe
 
 When sketching de Vaucouleurs and exponential profiles on the blackboard.
 
-![devaucouleurs_vs_exponential_profiles.png](../../assets/images/devaucouleurs_vs_exponential_profiles.png)
+![devaucouleurs vs exponential profiles](../../assets/images/devaucouleurs_vs_exponential_profiles.png)
 
 *Sérsic profiles with the same R_e and μ_e: μ(R) = μ_e + (2.5 b_n/ln 10)[(R/R_e)^(1/n) − 1], b_n from Ciotti & Bertin (1999). The exponential (n = 1) is straight against R; the de Vaucouleurs law (n = 4) is straight against R^(1/4).*
 
@@ -253,42 +253,36 @@ When sketching de Vaucouleurs and exponential profiles on the blackboard.
 
 ## 9. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![gal_ell-01.png](../../assets/images/gal_ell-01.png)
+![gal ell-01](../../assets/images/gal_ell-01.png)
 *Lecture 2 - Surface Photometry of Elliptical Galaxies (Prof. Alessandro Pizzella).*
 
-![gal_ell-02.png](../../assets/images/gal_ell-02.png)
+![gal ell-02](../../assets/images/gal_ell-02.png)
 *De Vaucouleurs R^(1/4) profile definition and characteristic effective parameters.*
 
-![gal_disk-01.png](../../assets/images/gal_disk-01.png)
+![gal disk-01](../../assets/images/gal_disk-01.png)
 *Lecture 3 - Surface Photometry of Disk Galaxies (Prof. Alessandro Pizzella).*
 
-![gal_disk-02.png](../../assets/images/gal_disk-02.png)
+![gal disk-02](../../assets/images/gal_disk-02.png)
 *Exponential disk radial profile and scale length definition.*
 
 ---
 
 ## 10. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_ell-21.png](../../assets/images/gal_ell-21.png)
+![gal ell-21](../../assets/images/gal_ell-21.png)
 
-![gal_ell-22.png](../../assets/images/gal_ell-22.png)
+![gal ell-22](../../assets/images/gal_ell-22.png)
 
-![gal_ell-23.png](../../assets/images/gal_ell-23.png)
+![gal ell-23](../../assets/images/gal_ell-23.png)
 
-![gal_disk-11.png](../../assets/images/gal_disk-11.png)
+![gal disk-11](../../assets/images/gal_disk-11.png)
 
-![gal_disk-12.png](../../assets/images/gal_disk-12.png)
+![gal disk-12](../../assets/images/gal_disk-12.png)
 
-![gal_disk-13.png](../../assets/images/gal_disk-13.png)
+![gal disk-13](../../assets/images/gal_disk-13.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **De Vaucouleurs's law**. "de Vaucouleurs's law (also known as the de Vaucouleurs profile or the de Vaucouleurs model) is a mathematical function that describes how the surface brightness of an elliptical galaxy varies as a function of apparent distance from the center of the galaxy. The model is named after Gérard de Vaucouleurs who first formulated it in 1948." ([Wikipedia](https://en.wikipedia.org/wiki/De_Vaucouleurs%27s_law))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CAS galaxy classification]]
@@ -299,4 +293,5 @@ When sketching de Vaucouleurs and exponential profiles on the blackboard.
 - [[Petrosian radius]]
 - [[Sersic profile]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

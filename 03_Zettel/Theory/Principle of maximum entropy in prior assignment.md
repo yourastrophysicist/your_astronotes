@@ -47,16 +47,20 @@ $$p^*(x) = \frac{1}{\sqrt{2\pi\sigma^2}} \exp\left[ -\frac{(x-\mu)^2}{2\sigma^2}
 The Gaussian distribution is the unique maximum entropy distribution for any process with specified mean and finite variance, explaining why observational noise in astronomy is so universally Gaussian.
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 10 Prior Assignment Transformation Invariance and Maximum Entropy
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[10_Prior_Assignment_Transformation_Invariance_and_Maximum_Entropy]]
 - [[Transformation group invariance and Jeffreys prior]]
 - [[Multivariate Gaussian conditioning and marginalization]]
 
 
 
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 214 to 219
+
 ## Linked References
 
 - [[Transformation group invariance and Jeffreys prior]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

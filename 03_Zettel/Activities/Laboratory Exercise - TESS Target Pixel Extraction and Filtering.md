@@ -65,15 +65,34 @@ flat_flux = flux_clean / trend
 flat_err = err_clean / trend
 ```
 
+### 4. Course version (2026 notebook)
+The code above is a generic sketch on the 2025 example (HAT-P-44). The 2026 notebook uses GJ 3470 b, sector 44 ($T_c = 2459500.53574$, $P = 3.3367$ d, $T_{14} = 1.858$ h) and `wotan`:
+
+```python
+from wotan import transit_mask, flatten
+mask = transit_mask(time=time, period=Period, duration=Transit_duration*1.10, T0=Transit_time)
+flat, trend = flatten(time, sap_flux, method='biweight', window_length=0.5,
+                      break_tolerance=0.5, return_trend=True, mask=mask)
+std_selection = (np.abs(phase_folded_time) < Transit_duration) & (~mask)
+# compare np.std(flat[std_selection]) with np.median(sap_flux_error[std_selection]/trend[std_selection])
+```
+
+Our target is WASP-12 b, TESS sector 20 (see `05_Projects/Astrolab/TESS/`). Check: [[Checking a light curve filter, transit mask margin, scatter next to the transit and the median error as the overfitting test]].
+
 ## Related Notes
+- [[Checking a light curve filter, transit mask margin, scatter next to the transit and the median error as the overfitting test]]
 - [[TESS Target Pixel Files and Custom Aperture Masks]]
 - [[TESS SAP vs PDCSAP Flux and Cotrending Basis Vectors]]
 - [[Running Median and Biweight Light Curve Filters]]
 
 
 
+## Vault Connections
+
+- **Prof source**: lecture01_TESS_target_pixel_files.pdf, lecture02_TESS_lightcurve_file.pdf, and lecture03_TESS_filtering.pdf (2025); 2026 versions lecture01_TESS_target_pixel_files.pdf and lecture03_TESS_lightcurve_filtering.pdf
+
 ## Linked References
 
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

@@ -64,21 +64,15 @@ between $r = 3GM$ (photon sphere) and $r = 6GM$ (ISCO), circular **unstable** or
 
 ### General Relativity Mathematical & Oral Defense Panel
 
-![gr_q11_solution.png](../../assets/images/gr_q11_solution.png)
+![gr q11 solution](../../assets/images/gr_q11_solution.png)
 *Question 11 Oral Exam Model Solution: Geodesic equations in Schwarzschild spacetime, effective potential $V_{\rm eff}(r) = \left(1 - \frac{2GM}{r}\right)\left(1 + \frac{L^2}{r^2}\right)$, stable and unstable circular orbits, and innermost stable circular orbit (ISCO) at $r = 6GM$.*
 
-![baumann_fig06_p110.jpeg](../../assets/images/baumann_fig06_p110.jpeg)
+
+![baumann fig06 p110](../../assets/images/baumann_fig06_p110.jpeg)
 *Cambridge Lecture Diagram: Effective potential for massive particle orbits in Schwarzschild spacetime showing ISCO and horizon plunge.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Schwarzschild geodesics**. "In general relativity, Schwarzschild geodesics describe the motion of test particles in the gravitational field of a central fixed mass M , {\textstyle M,} that is, motion in the Schwarzschild metric. Schwarzschild geodesics have been pivotal in the validation of Einstein's theory of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Schwarzschild_geodesics))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Effective potential approach]]
@@ -86,4 +80,5 @@ between $r = 3GM$ (photon sphere) and $r = 6GM$ (ISCO), circular **unstable** or
 - [[Schwarzschild effective potential]]
 - [[Schwarzschild metric]]
 - [[General_Relativity_MOC]]
+
 

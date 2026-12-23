@@ -68,19 +68,19 @@ each modern observatory has multiple instruments to cover different regimes. a t
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide16_longslit_spectroscopy.png](../../assets/images/spec_slide16_longslit_spectroscopy.png)
+![spec slide16 longslit spectroscopy](../../assets/images/spec_slide16_longslit_spectroscopy.png)
 *Longslit spectroscopy, Ciroi's slides* (slide 16)
 
-![spec_slide17_echelle_spectroscopy.png](../../assets/images/spec_slide17_echelle_spectroscopy.png)
+![spec slide17 echelle spectroscopy](../../assets/images/spec_slide17_echelle_spectroscopy.png)
 *Echelle spectroscopy, Ciroi's slides* (slide 17)
 
-![spec_slide18_multiobject_spectroscopy.png](../../assets/images/spec_slide18_multiobject_spectroscopy.png)
+![spec slide18 multiobject spectroscopy](../../assets/images/spec_slide18_multiobject_spectroscopy.png)
 *Multiobject spectroscopy, Ciroi's slides* (slide 18)
 
-![spec_slide19_integral_field_spectroscopy.png](../../assets/images/spec_slide19_integral_field_spectroscopy.png)
+![spec slide19 integral field spectroscopy](../../assets/images/spec_slide19_integral_field_spectroscopy.png)
 *Integral-field spectroscopy, Ciroi's slides* (slide 19)
 
-![wiki_Spectrometer.png](../../assets/images/wiki_Spectrometer.png)
+![wiki Spectrometer](../../assets/images/wiki_Spectrometer.png)
 *lead figure of the Wikipedia article [Optical spectrometer](https://en.wikipedia.org/wiki/Optical_spectrometer). [Spectrometer.svg](https://commons.wikimedia.org/wiki/File:Spectrometer.svg), Jooja, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -94,21 +94,12 @@ each modern observatory has multiple instruments to cover different regimes. a t
 - [[Dispersion and spectral resolution]]
 - [[Survey resources for Obs Astro]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf, slide 11
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Optical spectrometer|500](https://commons.wikimedia.org/wiki/Special:FilePath/Spectrometer.svg?width=600)
-*Created with Inkscape* ([Commons file page](https://commons.wikimedia.org/wiki/File:Spectrometer.svg), Jooja, CC BY-SA 4.0, as used on the Wikipedia article [Optical spectrometer](https://en.wikipedia.org/wiki/Optical_spectrometer))
-
-- **Optical spectrometer**. "An optical spectrometer (spectrophotometer, spectrograph or spectroscope) is an instrument used to measure properties of light over a specific portion of the electromagnetic spectrum, typically used in spectroscopic analysis to identify materials. The variable measured is most often the irradiance of the light but could also, for instance, be the polarization state." ([Wikipedia](https://en.wikipedia.org/wiki/Optical_spectrometer))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Dispersion and spectral resolution]]
@@ -119,4 +110,5 @@ each modern observatory has multiple instruments to cover different regimes. a t
 - [[Spectrograph design]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

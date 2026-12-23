@@ -160,71 +160,64 @@ This method was used to detect peculiar velocity flows across the local universe
 
 Source 2026: [[2026_Distance_ladder]] (not covered in Cassata's 2026 distance ladder deck).
 
-![obs_dist-43.png](../../assets/images/obs_dist-43.png)
+![obs dist-43](../../assets/images/obs_dist-43.png)
 *Faber-Jackson relation - L proportional to sigma^4 for elliptical galaxies.*
 
-![obs_dist-44.png](../../assets/images/obs_dist-44.png)
+![obs dist-44](../../assets/images/obs_dist-44.png)
 *Fundamental Plane - log R_e = alpha log sigma + beta log <I>_e + gamma.*
 
 ---
 
 ## astrophysics of galaxies figures and slides (Prof. Alessandro Pizzella)
 
-![gal_srs-04.png](../../assets/images/gal_srs-04.png)
+![gal srs-04](../../assets/images/gal_srs-04.png)
 *The Fundamental Plane (Djorgovski & Davis 1987, Dressler et al. 1987).*
 
-![gal_srs-05.png](../../assets/images/gal_srs-05.png)
+![gal srs-05](../../assets/images/gal_srs-05.png)
 *Three-dimensional parameter space - log R_e = a * log sigma_0 + b * log <I>_e + c.*
 
-![gal_srs-06.png](../../assets/images/gal_srs-06.png)
+![gal srs-06](../../assets/images/gal_srs-06.png)
 *Observed coefficients - a ~ 1.2-1.4, b ~ -0.8 to -0.9 (tilt of the Fundamental Plane).*
 
-![gal_srs-07.png](../../assets/images/gal_srs-07.png)
+![gal srs-07](../../assets/images/gal_srs-07.png)
 *Tilt explanation - systematic variation of stellar M/L with galaxy mass (M/L proportional to M^0.2) and non-homology.*
 
 ---
 
 ## lecture slides and reference figures (Prof. Alessandro Pizzella)
 
-![gal_srs-16.png](../../assets/images/gal_srs-16.png)
+![gal srs-16](../../assets/images/gal_srs-16.png)
 
-![gal_srs-17.png](../../assets/images/gal_srs-17.png)
+![gal srs-17](../../assets/images/gal_srs-17.png)
 
-![gal_srs-18.png](../../assets/images/gal_srs-18.png)
+![gal srs-18](../../assets/images/gal_srs-18.png)
 
-![gal_srs-19.png](../../assets/images/gal_srs-19.png)
+![gal srs-19](../../assets/images/gal_srs-19.png)
 
-![gal_srs-20.png](../../assets/images/gal_srs-20.png)
+![gal srs-20](../../assets/images/gal_srs-20.png)
 
-![gal_srs-21.png](../../assets/images/gal_srs-21.png)
+![gal srs-21](../../assets/images/gal_srs-21.png)
 
-![gal_srs-22.png](../../assets/images/gal_srs-22.png)
+![gal srs-22](../../assets/images/gal_srs-22.png)
 
-![gal_srs-23.png](../../assets/images/gal_srs-23.png)
+![gal srs-23](../../assets/images/gal_srs-23.png)
 
-![gal_srs-24.png](../../assets/images/gal_srs-24.png)
+![gal srs-24](../../assets/images/gal_srs-24.png)
 
-![gal_srs-25.png](../../assets/images/gal_srs-25.png)
+![gal srs-25](../../assets/images/gal_srs-25.png)
 
-![gal_srs-26.png](../../assets/images/gal_srs-26.png)
+![gal srs-26](../../assets/images/gal_srs-26.png)
 
-![gal_srs-27.png](../../assets/images/gal_srs-27.png)
+![gal srs-27](../../assets/images/gal_srs-27.png)
 
-![gal_srs-28.png](../../assets/images/gal_srs-28.png)
+![gal srs-28](../../assets/images/gal_srs-28.png)
 
-![gal_srs-29.png](../../assets/images/gal_srs-29.png)
+![gal srs-29](../../assets/images/gal_srs-29.png)
 
-![gal_srs-30.png](../../assets/images/gal_srs-30.png)
+![gal srs-30](../../assets/images/gal_srs-30.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Fundamental plane (elliptical galaxies)**. "The fundamental plane is a set of bivariate correlations connecting some of the properties of normal elliptical galaxies. Some correlations have been empirically shown. The fundamental plane is usually expressed as a relationship between the effective radius, average surface brightness and central velocity dispersion of normal elliptical galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Fundamental_plane_%28elliptical_galaxies%29))
-- **Structure and Kinematics of Early-Type Galaxies from Integral-Field Spectroscopy**. "Observations of galaxy isophotes, longs-slit kinematics and high-resolution photometry suggested a possible dichotomy between two distinct classes of E galaxies. But these methods are expensive for large galaxy samples. Instead, integral-field spectroscopic can efficiently recognize the shape, dynamics and stellar population of complete samples of early-type galaxies (ETGs)." ([arXiv:1602.04267](https://arxiv.org/abs/1602.04267))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -245,4 +238,5 @@ Source 2026: [[2026_Distance_ladder]] (not covered in Cassata's 2026 distance la
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

@@ -71,23 +71,14 @@ with a well-constrained PSF, the SNR per source improves over aperture photometr
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_ccd-33.png](../../assets/images/obs_ccd-33.png)
+![obs ccd-33](../../assets/images/obs_ccd-33.png)
 *2025 deck slide 33: stacking: Dragonfly (Abraham et al. 2014) (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-34.png](../../assets/images/obs_ccd-34.png)
+![obs ccd-34](../../assets/images/obs_ccd-34.png)
 *2025 deck slide 34: practical S/N of a detection: random empty apertures give bkg and rms (Cassata, Observational Astrophysics 2025).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Photometry (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/Kepler_Mission_Space_Photometer_smaller.jpg?width=600)
-*Illustration of Kepler Spacecraft with labels* ([Commons file page](https://commons.wikimedia.org/wiki/File:Kepler_Mission_Space_Photometer_smaller.jpg), NASA, Public domain, as used on the Wikipedia article [Photometry (astronomy)](https://en.wikipedia.org/wiki/Photometry_%28astronomy%29))
-
-- **Photometry (astronomy)**. "In astronomy, photometry, from Greek photo- ("light") and -metry ("measure"), is a technique used in astronomy that is concerned with measuring the flux or intensity of light radiated by astronomical objects." ([Wikipedia](https://en.wikipedia.org/wiki/Photometry_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Aperture photometry]]
@@ -98,4 +89,5 @@ with a well-constrained PSF, the SNR per source improves over aperture photometr
 - [[Spectrum reduction pipeline]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
+
 

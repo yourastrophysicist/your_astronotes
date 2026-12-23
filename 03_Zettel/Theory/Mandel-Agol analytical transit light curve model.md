@@ -36,15 +36,25 @@ the normalized flux $F(z, k)$ is evaluated across distinct geometric phases:
 
 implemented in fast modern codes (`batman`, `juliet`, `pytransit`), computing thousands of models per second for MCMC posterior sampling.
 
+## public transit modelling codes (`lecture_EP_02_12_2025.pdf p. 27`)
+
+In the 2026-12-14 lecture (`12:45 to 13:30`), Prof. Piotto reviewed the public transit fitting ecosystem after detrending and BLS/TLS search: `ktransit`, `TAP` (Gazak et al. 2011, 2012), `TAC-maker` (Kjurkchieva et al. 2013), `batman` (Kreidberg 2015), `PyTransit` (Parviainen 2015, Giménez 2006 / Mandel & Agol), `SPIDERMAN` (Louden & Kreidberg 2018), `starry` (Luger et al. 2019), and `PyORBIT` (Malavolta et al. 2016, 2018) for joint light curves, RVs, stellar activity indices, and TTVs.
+
 ## see also
 
-- Exoplanetary Astrophysics
-- 16 Transit Light Curve Modeling and Limb Darkening
+- [[Exoplanetary_Astrophysics_MOC]]
+- [[16_Transit_Light_Curve_Modeling_and_Limb_Darkening]]
 - [[Transit Modeling with batman]]
 - [[Mean stellar density determination from transit observables]]
 - [[Stellar Limb Darkening Laws]]
+- [[Box-fitting Least Squares versus Transit Least Squares, BLS against TLS periodograms]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture_EP_02_12_2025.pdf, slides 19 to 27 (2025/2026 deck)
+- **Source lecture note**: 2026-12-14 Exoplanetary Astrophysics, Lecture 21
 
 ## Linked References
 
@@ -53,6 +63,6 @@ implemented in fast modern codes (`batman`, `juliet`, `pytransit`), computing th
 - [[Rossiter-McLaughlin effect and spin-orbit obliquity]]
 - [[Transit false positive vetting and blending validation]]
 - [[Transit timing variations and resonant multi-planet dynamics]]
-- Exoplanetary Astrophysics
+- [[Exoplanetary_Astrophysics_MOC]]
 
 

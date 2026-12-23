@@ -6,7 +6,7 @@ the stars look like they sit on a sphere whose center happens to be wherever I a
 
 historically every culture built one. globes, astrolabes, the libri cosmografi.
 
-![sphereastro-06.png](../../assets/images/sphereastro-06.png)
+![sphereastro-06](../../assets/images/sphereastro-06.png)
 
 ---
 
@@ -18,7 +18,7 @@ a **small circle** (cerchio minore) is the intersection of the sphere with a pla
 
 the line perpendicular to a great circle through the center pierces the sphere at the two **poles** of that great circle.
 
-![sphereastro-08.png](../../assets/images/sphereastro-08.png)
+![sphereastro-08](../../assets/images/sphereastro-08.png)
 
 ---
 
@@ -29,7 +29,7 @@ $$\lvert AB\rvert = r c, \qquad [c] = \text{rad}$$
 
 so on a unit sphere ($r = 1$), the angle *is* the arc length. this is why the radius of the celestial sphere never appears in any practical formula. I always work with angles.
 
-![sphereastro-09.png](../../assets/images/sphereastro-09.png)
+![sphereastro-09](../../assets/images/sphereastro-09.png)
 
 ---
 
@@ -51,7 +51,7 @@ note: the shortest distance between two non-antipodal points on a sphere is alwa
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 1; 1.1 slides 1-6.
 
-![sphereastro-10.png](../../assets/images/sphereastro-10.png)
+![sphereastro-10](../../assets/images/sphereastro-10.png)
 
 ---
 
@@ -87,35 +87,26 @@ so $d = 18.6^\circ$, the height of Orion on the sky.
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sph1-01.png](../../assets/images/obs_sph1-01.png)
+![obs sph1-01](../../assets/images/obs_sph1-01.png)
 *Lecture 1.1: Spherical astronomy foundations (Prof. Paolo Cassata).*
 
-![obs_sph1-02.png](../../assets/images/obs_sph1-02.png)
+![obs sph1-02](../../assets/images/obs_sph1-02.png)
 *Celestial sphere as a directional sphere of arbitrary radius.*
 
-![obs_sph1-03.png](../../assets/images/obs_sph1-03.png)
+![obs sph1-03](../../assets/images/obs_sph1-03.png)
 *Great circles vs small circles, definition of spherical angles.*
 
-![obs_sph1-04.png](../../assets/images/obs_sph1-04.png)
+![obs sph1-04](../../assets/images/obs_sph1-04.png)
 *Intersection of great circles, poles of a great circle.*
 
-![obs_sph1-11.png](../../assets/images/obs_sph1-11.png)
+![obs sph1-11](../../assets/images/obs_sph1-11.png)
 *Spherical excess E = A + B + C - 180 deg and Girard theorem.*
 
-![obs_sph1-12.png](../../assets/images/obs_sph1-12.png)
+![obs sph1-12](../../assets/images/obs_sph1-12.png)
 *Area of spherical triangle = E * R^2.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Celestial sphere|500](https://commons.wikimedia.org/wiki/Special:FilePath/Celestial_Sphere_-_Eq_w_Label_figures.png?width=600)
-*A 3D depiction of the celestial sphere with the sky "wrapped" around Earth at the center. The celestial equator, with label are shown, along with stick figures of the constellations* ([Commons file page](https://commons.wikimedia.org/wiki/File:Celestial_Sphere_-_Eq_w_Label_figures.png), ChristianReady, CC BY-SA 4.0, as used on the Wikipedia article [Celestial sphere](https://en.wikipedia.org/wiki/Celestial_sphere))
-
-- **Celestial sphere**. "In astronomy and navigation, the celestial sphere is an abstract sphere that has an arbitrarily large radius and is concentric to Earth. All objects in the sky can be conceived as being projected upon the inner surface of the celestial sphere, which may be centered on Earth or the observer. If centered on the observer, half of the sphere would resemble a hemispherical screen over the observing location." ([Wikipedia](https://en.wikipedia.org/wiki/Celestial_sphere))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Earth coordinates]]
@@ -123,4 +114,5 @@ so $d = 18.6^\circ$, the height of Orion on the sky.
 - [[Spherical trigonometry]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Astrophysics_MOC]]
+
 

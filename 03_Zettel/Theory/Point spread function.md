@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Point_spread_function.svg](../../assets/images/Point_spread_function.svg)
+![Point spread function](../../assets/images/Point_spread_function.svg)
+
 
 Because light behaves as a wave, it cannot be focused to an infinitely small, perfect geometric point. Whenever a plane wave passes through a finite aperture (like a telescope mirror or a camera lens), the wavefront is truncated. Diffraction causes the wave to spread out. 
 

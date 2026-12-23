@@ -17,6 +17,8 @@ the framework Baumann lays out in §3.2 (equilibrium thermodynamics) and §3.1 (
 1. an equilibrium photon gas with both energy *and* number freely adjustable is a Planck spectrum at some $T$ (a one-parameter family).
 2. once the universe cools enough that not all relevant interactions can keep up with the expansion ($\Gamma < H$, see [[Decoupling and freeze-out]]), the photon distribution can no longer relax to Planck. any energy injected after that moment leaves a permanent fingerprint on the spectrum.
 
+the *kind* of fingerprint depends on *which* interactions had already failed, which means it depends on *when* the energy was injected. that is the entire idea: spectral distortions are a redshift-resolved energy ledger of the universe.
+
 ---
 
 ## the starting point, why the CMB is a blackbody at all
@@ -197,11 +199,3 @@ this is exactly the kind of "the universe as a precision instrument" physics tha
 - [[Baumann_reference]] - chapter 3 sections cited above
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Cosmology_MOC]]
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Cosmic microwave background spectral distortions**. "CMB spectral distortions are tiny departures of the average cosmic microwave background (CMB) frequency spectrum from the predictions given by a perfect black body. They can be produced by a number of standard and non-standard processes occurring at the early stages of cosmic history, and therefore allow us to probe the standard picture of cosmology." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_microwave_background_spectral_distortions))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->

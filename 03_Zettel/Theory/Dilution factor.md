@@ -54,20 +54,12 @@ near the inner edge of a disk around a black hole or compact object, the radiati
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-01_an_observer_in_p_receives_the.png](../../assets/images/spec_notes_fig5-01_an_observer_in_p_receives_the.png)
-*Figure 5.1 of Ciroi's notes: An observer in P receives the radiation from the star.* (Ciroi's notes, p. 60)
+![spec notes fig5-01 an observer in p receives the](../../assets/images/spec_notes_fig5-01_an_observer_in_p_receives_the.png)
+*Figure 5.1 of Ciroi's notes: An observer in P receives the radiation from the star.* (notes p. 60)
+
+![wiki Inverse square law](../../assets/images/wiki_Inverse_square_law.png)
+*lead figure of the Wikipedia article [Inverse-square law](https://en.wikipedia.org/wiki/Inverse-square_law). [Inverse square law.svg](https://commons.wikimedia.org/wiki/File:Inverse_square_law.svg), Borb (talk · contribs), CC BY-SA 3.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Inverse-square law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Inverse_square_law.svg?width=600)
-*My second attempt at illustrating the Inverse Square Law. S represents an ideal source of electromagnetic radiation and A represents an arbitrary segment of the surface of a sphere of radius r* ([Commons file page](https://commons.wikimedia.org/wiki/File:Inverse_square_law.svg), Borb (talk · contribs), CC BY-SA 3.0, as used on the Wikipedia article [Inverse-square law](https://en.wikipedia.org/wiki/Inverse-square_law))
-
-- **Inverse-square law**. "In physical science, an inverse-square law is any scientific law stating that the observed "intensity" of a specified physical quantity (being nothing more than the value of the physical quantity) is inversely proportional to the square of the distance from the source of that physical quantity." ([Wikipedia](https://en.wikipedia.org/wiki/Inverse-square_law))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -81,6 +73,10 @@ near the inner edge of a disk around a black hole or compact object, the radiati
 - [[Specific intensity flux luminosity]]
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 60
 
 ## Linked References
 

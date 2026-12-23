@@ -23,7 +23,8 @@ so NGS-only AO has limited sky coverage. the answer: laser guide stars.
 
 ## the sodium laser guide star
 
-![Guide_stars_and_laser_guide_stars.jpg](../../assets/images/Guide_stars_and_laser_guide_stars.jpg)
+![Guide stars and laser guide stars](../../assets/images/Guide_stars_and_laser_guide_stars.jpg)
+
 
 shine a $\lambda = 589$ nm laser at the mesospheric sodium layer (90 km altitude). sodium atoms absorb and re-emit, creating a $\sim 1''$-bright artificial star at the reach of the WFS.
 

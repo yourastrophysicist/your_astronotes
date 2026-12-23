@@ -27,7 +27,7 @@ a typical galaxy SED in $\nu L_\nu$ peaks in the near-IR and falls into the UV, 
 - V band at $z = 5$ samples rest 92 nm, at the Lyman limit (91.2 nm) and blueward of Ly$\alpha$; the IGM absorbs nearly everything there (my check). galaxies drop out of optical bands, the basis of the Lyman-break technique.
 - the near-IR K band is the exception among the classic bands: it samples the rising side of the stellar peak and has $K_{\rm mag} < 0$ out to $z \approx 2$ (slide 51, Mannucci et al. curves).
 
-![obscos_deck_ch0_s51.png](../../assets/images/obscos_deck_ch0_s51.png)
+![obscos deck ch0 s51](../../assets/images/obscos_deck_ch0_s51.png)
 *K-corrections in the J, H and K bands for E to Sc templates up to $z = 2$ (Mannucci et al.): positive and growing in J, near zero in H, negative (about $-0.7$ mag) in K; with the table of photometric bands (Rodighiero slides, Chapter 0, slide 51).*
 
 ## sub-mm: negative
@@ -38,10 +38,10 @@ which grows fast enough to cancel the $1/d_L^2$ dimming over a wide range. once 
 
 pure Rayleigh-Jeans blackbody, $\gamma = 2$: $K_{\rm mag} = -7.5\log_{10}(1+z) = -5.8$ mag at $z = 5$ (my check); with $\beta > 0$ even more negative.
 
-![obscos_deck_ch0_s52.png](../../assets/images/obscos_deck_ch0_s52.png)
+![obscos deck ch0 s52](../../assets/images/obscos_deck_ch0_s52.png)
 *Flux against redshift for a $10^{12}\,L_\odot$ star-forming galaxy from 25 $\mu$m to 1 mm: the 850 $\mu$m and 1 mm curves stay flat out to $z \approx 10$; right, the observed-frame SED at $z = 0, 1, 5, 10$ against the 850 $\mu$m band (Rodighiero slides, Chapter 0, slide 52).*
 
-![obs_dist-74.png](../../assets/images/obs_dist-74.png)
+![obs dist-74](../../assets/images/obs_dist-74.png)
 *Right panel: observed flux density against redshift for a $5\times10^{12}\,L_\odot$, 38 K dusty galaxy ($\Omega_0 = 0.3$, $\Omega_\Lambda = 0.7$, $h = 0.65$) at wavelengths from 24 $\mu$m to 2.1 mm; the long-wavelength curves stay flat or rise for $1 \lesssim z \lesssim 8$ while optical and 1.4 GHz fall steeply (distance lecture slides, slide 74, credited to C. Casey; the left panel is a frame of an animation).*
 
 ## the consequence
@@ -92,13 +92,7 @@ pure Rayleigh-Jeans blackbody, $\gamma = 2$: $K_{\rm mag} = -7.5\log_{10}(1+z) =
 - removed the self-computed figure `negative_k_correction_submm.png` (owner rule: figures only from course slides, Commons or papers) and replaced it with slides 51-52 and distance slide 74; fixed "V band at $z = 5$ samples Ly$\alpha$" (it samples 92 nm, near the Lyman limit); fixed $K = -5.7$ to $-5.8$ mag; replaced the misleading "flux rises as $(1+z)$" argument with the power-law K-factor; removed unsourced survey counts and the "$\sim 50\%$ obscured" figure.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **K correction**. "K correction is a process for converting measurements of astronomical objects into their respective rest frames. The correction acts on that object's observed magnitude (or equivalently, its flux). Because astronomical observations often measure through a single filter or bandpass, observers only measure a fraction of the total spectrum, redshifted into the frame of the observer." ([Wikipedia](https://en.wikipedia.org/wiki/K_correction))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Distance ladder derivations]]

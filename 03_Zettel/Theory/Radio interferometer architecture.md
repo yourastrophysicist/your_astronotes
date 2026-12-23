@@ -124,11 +124,11 @@ see also [[Downconversion of signals in radio interferometers]], [[Digitization 
 
 ## scientific figures
 
-![alma_signal_path_official.gif](../../assets/images/alma_signal_path_official.gif)
+![alma signal path official](../../assets/images/alma_signal_path_official.gif)
 
 reading cue: ALMA's official signal path shows the whole radio chain: antenna collection, cold front end, back-end digitization, fiber transmission, and central correlation.
 
-![radio_interferometer_signal_chain.svg](../../assets/images/radio_interferometer_signal_chain.svg)
+![radio interferometer signal chain](../../assets/images/radio_interferometer_signal_chain.svg)
 
 source: first figure from ALMA Observatory, "How ALMA Works"; second figure is a local study diagram of the same conceptual chain.
 

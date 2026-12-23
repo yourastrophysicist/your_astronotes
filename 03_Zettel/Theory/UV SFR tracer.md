@@ -90,24 +90,17 @@ $$A_{1600} = 4.43 + 1.99\,\beta$$
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sps-52.png](../../assets/images/obs_sps-52.png)
+![obs sps-52](../../assets/images/obs_sps-52.png)
 *UV SFR tracer: non-ionizing UV continuum (1500-2800 A), tracing ~100 Myr star formation.*
 
-![obs_sps-53.png](../../assets/images/obs_sps-53.png)
+![obs sps-53](../../assets/images/obs_sps-53.png)
 *Kennicutt UV calibration: SFR(M_Sun/yr) = 1.4 x 10^(-28) * L_nu(UV) (erg/s/Hz).*
 
-![obs_sps-54.png](../../assets/images/obs_sps-54.png)
+![obs sps-54](../../assets/images/obs_sps-54.png)
 *Dust correction via UV continuum slope beta and Meurer IRX-beta relation.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Dust attenuation and extinction curves]]
@@ -128,4 +121,5 @@ $$A_{1600} = 4.43 + 1.99\,\beta$$
 - [[Why hot massive stars dominate luminosity]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

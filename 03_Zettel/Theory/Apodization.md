@@ -14,7 +14,8 @@ solution: *don't use a uniform aperture*. **apodize** it, taper the transmission
 
 ## the FT picture
 
-![Apodization.png](../../assets/images/Apodization.png)
+![Apodization](../../assets/images/Apodization.png)
+
 
 aperture function $A(\mathbf x)$ → PSF = $\lvert \hat A\rvert^2$. so PSF sidelobes come from sharp edges of $A$ (which produce oscillations in $\hat A$).
 

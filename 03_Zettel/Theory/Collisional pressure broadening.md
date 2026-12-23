@@ -68,16 +68,8 @@ defined as $a = \Gamma/(4\pi\Delta\nu_D)$, the ratio of total Lorentzian (natura
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi's summary (Ciroi's notes, p. 48): collisional broadening depends on the gas density (pressure), on the cross section of the collision and on the thermal velocity of the atoms, and it is Lorentzian. Natural and collisional broadening (resonance plus van der Waals) are Lorentzian, thermal Doppler and microturbulence Gaussian. Together they give the Voigt profile, which for hydrogen must also be convolved with the Stark profile, see [[Stark broadening]] and [[Voigt profile]].
+Ciroi's summary (notes p. 48): collisional broadening depends on the gas density (pressure), on the cross section of the collision and on the thermal velocity of the atoms, and it is Lorentzian. Natural and collisional broadening (resonance plus van der Waals) are Lorentzian, thermal Doppler and microturbulence Gaussian. Together they give the Voigt profile, which for hydrogen must also be convolved with the Stark profile, see [[Stark broadening]] and [[Voigt profile]].
 <!-- /ciroi-sync -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Spectral line**. "A spectral line is a weaker or stronger region in an otherwise uniform and continuous spectrum. It may result from emission or absorption of light in a narrow frequency range, compared with the nearby frequencies. Spectral lines are often used to identify atoms and molecules." ([Wikipedia](https://en.wikipedia.org/wiki/Spectral_line))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -90,6 +82,13 @@ Ciroi's summary (Ciroi's notes, p. 48): collisional broadening depends on the ga
 - [[Curve of growth]]
 - [[MK luminosity classes]]
 - [[Stellar atmosphere structure]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 48
+
 ## Linked References
 
 - [[Damping wings]]

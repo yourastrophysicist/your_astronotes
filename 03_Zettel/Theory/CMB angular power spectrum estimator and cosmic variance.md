@@ -27,6 +27,12 @@ Taking the expectation value:
 $$\mathbb{E}[\hat{C}_\ell] = \frac{1}{2\ell + 1} \sum_{m=-\ell}^\ell \mathbb{E}[\lvert a_{\ell m}\rvert^2] = \frac{1}{2\ell + 1} (2\ell + 1) C_\ell = C_\ell$$
 confirming that $\hat{C}_\ell$ is an unbiased estimator.
 
+### As taught in class (2026-11-09)
+- Liguori calls $\hat C_\ell$ the **pseudo-$C_\ell$** (slide 152). The idea is ergodic. $C_\ell$ is the variance of $a_{\ell m}$ over many universes, it does not depend on $m$, so on the one sky we have, average $\lvert a_{\ell m}\rvert^2$ over the $2\ell+1$ orientations instead.
+- Unbiased means the ensemble average of the estimator is the true value, like the arithmetic mean for the population mean. The ensemble is checked with simulated maps.
+- It is the cheap first step of the [[Two step CMB inference, power spectrum estimation then cosmological parameters\|two step inference]]. Its distribution is a gamma, Gaussian only above $\ell\approx30$, see [[Exact CMB Wishart likelihood and Gaussian high-multipole limit]]. On the cut sky it must be corrected for the mask, see [[Sky mask breaks isotropy, the coupling kernel that mixes multipoles on the cut sky]].
+- Cosmic variance (below) was announced for the next class (slide 154).
+
 ## Derivation of Cosmic Variance
 
 To calculate the variance $\text{Var}(\hat{C}_\ell) = \mathbb{E}[\hat{C}_\ell^2] - (\mathbb{E}[\hat{C}_\ell])^2$:
@@ -47,6 +53,14 @@ $$\frac{\Delta C_\ell}{C_\ell} = \sqrt{\frac{2}{2\ell + 1}}$$
 
 At the quadrupole ($\ell = 2$), $2\ell + 1 = 5$, giving $\Delta C_2 / C_2 = \sqrt{2/5} \approx 63.2\%$. No future telescope or detector can ever reduce this error, because our universe contains only five independent $m$-modes on the sky.
 
+### As taught in class (2026-11-11, slide 154)
+- Liguori writes the relative variance, $\left\langle\left(\frac{\hat C_\ell - C_\ell}{C_\ell}\right)^2\right\rangle = -1 + \frac{\langle\hat C_\ell^2\rangle}{C_\ell^2}$, so only the four point function $\sum_{mm'}\langle a_{\ell m}a^\ast_{\ell m}a_{\ell m'}a^\ast_{\ell m'}\rangle$ has to be computed.
+- Wick's (Isserlis') theorem reduces it to pairs because the field is Gaussian. A non Gaussian field would add a connected four point term.
+- The factor 2 needs the pairs without a complex conjugate. $\Delta T/T$ is real, so $a_{\ell m} = (-1)^ma^\ast_{\ell,-m}$ and $\langle a_{\ell m}a_{\ell m'}\rangle = (-1)^{m'}C_\ell\delta_{m,-m'}$. The three pairings give $(2\ell+1)^2 + (2\ell+1) + (2\ell+1)$ times $C_\ell^2$. Without the third one, treating the $a_{\ell m}$ as independent complex numbers, the answer would be $1/(2\ell+1)$, half the right value.
+- The slide's line $3C_\ell^2(2\ell+1) + 2\ell C_\ell^2(2\ell+1) = (2\ell+1)(2\ell+3)C_\ell^2$ is the same total, split as if the $a_{\ell m}$ were real.
+- Second view, $\hat C_\ell$ is one draw from a rescaled $\chi^2_{2\ell+1}$ (a gamma distribution), wide for few degrees of freedom.
+- Error budget, cosmic variance dominated at low $\ell$, signal dominated in the middle, noise dominated at high $\ell$, see [[Cosmic variance, instrumental noise and the three regimes of a CMB experiment]]. Checking unbiasedness and this scatter on simulated skies, see [[Simulating CMB skies, Gaussian a_lm draws and testing an estimator on many universes]].
+
 ## Sky Masking and the Knox Formula
 
 Galactic dust and point source contamination require masking the Milky Way plane, observing only a fractional sky coverage $f_{\rm sky} < 1$. Knox (1995) showed that including instrumental noise $N_\ell$:
@@ -54,16 +68,19 @@ $$\Delta C_\ell = \sqrt{\frac{2}{(2\ell + 1) f_{\rm sky}}} \left( C_\ell + N_\el
 where $N_\ell = w^{-1} e^{\ell(\ell+1)\theta_{\rm beam}^2 / (8\ln 2)}$ accounts for beam smearing and detector noise weight $w$.
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 07 CMB Power Spectrum Likelihood Analysis and Cosmic Variance
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[07_CMB_Power_Spectrum_Likelihood_Analysis_and_Cosmic_Variance]]
 - [[Exact CMB Wishart likelihood and Gaussian high-multipole limit]]
-- Cosmology of the Early Universe
 
 
+
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, pp. 152, 154
 
 ## Linked References
 
 - [[Exact CMB Wishart likelihood and Gaussian high-multipole limit]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

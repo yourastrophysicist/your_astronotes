@@ -10,7 +10,7 @@ Wikipedia ([Friedmann equations](https://en.wikipedia.org/wiki/Friedmann_equatio
 
 the professor (notes Section 0, pp. 0.11-0.13, 0.31-0.32; Rodighiero slides, Chapter 0, slides 16-18, 56-57): the simple models of section 0.4 (Milne, EdS, open, closed) and the "Various models of the Universe" figure on a log scale.
 
-![obscos_notes_s0_p032.png](../../assets/images/obscos_notes_s0_p032.png)
+![obscos notes s0 p032](../../assets/images/obscos_notes_s0_p032.png)
 *Scale factor against time (log-log) for the standard model ($\Omega_M = 0.3$, $\Omega_\Lambda = 0.7$), a flat model with tiny $\Lambda$ ($0.9999$, $0.0001$), an open model ($0.1$, $0$) and Einstein-de Sitter ($1$, $0$). all follow $a \propto t^{2/3}$ early; they part after $a \sim 1$ (A. Franceschini, 18/03/2016; course notes, Section 0, p. 0.32; Rodighiero slides, Chapter 0, slide 57).*
 
 what the figure says:
@@ -102,16 +102,7 @@ at small $z$ all models agree (Hubble law). at $z \gtrsim 0.3$ $\Lambda$CDM has 
 - Lemaître entry corrected (1927 expanding solution, 1931 primeval atom; not "a slowly-decelerating universe with $\Lambda$"); added the notes' four-model figure and its reading, $q_0$ labels, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Physical cosmology|500](https://commons.wikimedia.org/wiki/Special:FilePath/CMB_Timeline300_no_WMAP.jpg?width=600)
-*Lead figure of the Wikipedia article Physical cosmology* ([Commons file page](https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg), NASA/WMAP Science Team, Public domain, as used on the Wikipedia article [Physical cosmology](https://en.wikipedia.org/wiki/Physical_cosmology))
-
-- **Physical cosmology**. "Physical cosmology is a branch of physics concerned with modeling the universe based on the laws of physics. A cosmological model provides a mathematical description of the largest-scale structures and dynamics of the universe and allows study of fundamental questions about its origin, structure, evolution, and ultimate fate." ([Wikipedia](https://en.wikipedia.org/wiki/Physical_cosmology))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Observational_Cosmology_MOC]]

@@ -15,13 +15,13 @@ at GHz frequencies, star-forming galaxies emit:
 
 the sum gives a radio continuum that is roughly a power law with $\alpha \simeq -0.7$ across the GHz band.
 
-## the FIR-radio correlation
+## the FIR–radio correlation
 
 one of the most important empirical relations in galaxy physics:
 
 $$q \equiv \log_{10}\!\left(\frac{L_{\text{FIR}}}{3.75 \times 10^{12}\,\text{W}}\right) - \log_{10}\!\left(\frac{L_{1.4\,\text{GHz}}}{\text{W/Hz}}\right) \approx 2.3$$
 
-scatter $\sim 0.2$ dex, holds over five decades in luminosity and out to $z \sim 4$ (Delhaize 2017, Magnelli 2015). physically: both tracers come from the same short-lived massive stars, just via different physics (IR = reprocessed UV, radio = SN-accelerated CR electrons radiating in $B$-field).
+scatter $\sim 0.2$ dex, holds over five decades in luminosity and out to $z \sim 4$ (Delhaize 2017, Magnelli 2015). physically: both tracers come from the same short-lived massive stars, just via different physics (IR = reprocessed UV; radio = SN-accelerated CR electrons radiating in $B$-field).
 
 ## calibration
 
@@ -44,10 +44,6 @@ for Kroupa IMF. very similar coefficient at 33 GHz, where thermal dominates.
 - **magnetic-field dependence**: synchrotron brightness $\propto B^2$. galaxies with weaker B may underproduce radio at fixed SFR, breaking the FIR-radio correlation
 - at $z > 3$, the correlation starts to steepen (Delhaize 2017): $q \propto (1+z)^{-0.1}$. not fully understood. CR-escape at high sSFR is the leading hypothesis
 
-## where it goes wrong
-
-- the radio luminosity of low-mass galaxies is below the far-IR radio correlation, because cosmic rays escape.
-
 ## connections
 
 - the partner: [[IR SFR tracer]]
@@ -63,15 +59,6 @@ for Kroupa IMF. very similar coefficient at 33 GHz, where thermal dominates.
 - Delhaize et al. 2017 (evolution)
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Star formation**. "Star formation is the process by which dense regions within molecular clouds in interstellar space—sometimes referred to as "stellar nurseries" or "star-forming regions"—collapse and form stars." ([Wikipedia](https://en.wikipedia.org/wiki/Star_formation))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

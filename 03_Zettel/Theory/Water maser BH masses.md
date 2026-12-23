@@ -116,14 +116,14 @@ Both timescales are orders of magnitude smaller than the age of the galaxy ($\si
 
 When sketching water maser kinematics on the blackboard.
 
-![ngc4258_maser_position_velocity.png](../../assets/images/ngc4258_maser_position_velocity.png)
+![ngc4258 maser position velocity](../../assets/images/ngc4258_maser_position_velocity.png)
 
 *Position-velocity diagram of the NGC 4258 maser disk, computed for M• = 4.0×10⁷ M☉ at D = 7.6 Mpc and v_sys = 474 km/s (Humphreys et al. 2013, [arXiv:1307.6031](https://arxiv.org/abs/1307.6031)). The high-velocity masers trace a Keplerian v ∝ r^(−1/2) on both sides. The systemic masers on the near side of the disk show a linear gradient, and they drift at about 9.5 km/s per year.*
 
 ### Key Blackboard Features
 - **Horizontal Axis** - Projected angular separation $x$ from the center in milliarcseconds ($-10\,\mathrm{mas}$ to $+10\,\mathrm{mas}$)
 - **Vertical Axis** - Line-of-sight velocity $v_{\rm LOS}$ in $\mathrm{km\,s^{-1}}$ ($0$ to $1500\,\mathrm{km\,s^{-1}}$), with horizontal line at $v_{\rm sys} = 470\,\mathrm{km\,s^{-1}}$
-- **High-Velocity Branches** - Plot symmetrical curved branches showing $v \propto \mid x\vert^{-1/2}$ on both positive and negative sides
+- **High-Velocity Branches** - Plot symmetrical curved branches showing $v \propto \lvert x\rvert^{-1/2}$ on both positive and negative sides
 - **Systemic Feature** - Draw vertical cluster of spots at $x \approx 0$ crossing through $v_{\rm sys}$ with steep positive slope $dv/dx$
 - **Accretion Disk Sketch** - Draw small inset showing thin edge-on ellipse, marking tangent lines on the edges and systemic points crossing in front
 
@@ -161,56 +161,50 @@ When sketching water maser kinematics on the blackboard.
 
 ## 9. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![miyoshi1995_fig1_masers.png](../../assets/images/miyoshi1995_fig1_masers.png)
+![miyoshi1995 fig1 masers](../../assets/images/miyoshi1995_fig1_masers.png)
 *VLBA map of 22 GHz H2O water masers in the active galaxy NGC 4258 (Miyoshi et al. 1995).*
 
-![miyoshi1995_fig2_masers.png](../../assets/images/miyoshi1995_fig2_masers.png)
+![miyoshi1995 fig2 masers](../../assets/images/miyoshi1995_fig2_masers.png)
 *Keplerian velocity curve v(r) proportional to r^(-1/2) of water masers proving central SMBH of 3.9 x 10^7 M_Sun.*
 
-![gal_bh-07.png](../../assets/images/gal_bh-07.png)
+![gal bh-07](../../assets/images/gal_bh-07.png)
 *Thin Keplerian disk of water masers at radii 0.13 pc < r < 0.26 pc.*
 
-![gal_bh-08.png](../../assets/images/gal_bh-08.png)
+![gal bh-08](../../assets/images/gal_bh-08.png)
 *Centripetal acceleration a = v^2 / r measured directly from maser frequency drift.*
 
 ---
 
 ## 10. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_bh-16.png](../../assets/images/gal_bh-16.png)
+![gal bh-16](../../assets/images/gal_bh-16.png)
 
-![gal_bh-17.png](../../assets/images/gal_bh-17.png)
+![gal bh-17](../../assets/images/gal_bh-17.png)
 
-![gal_bh-18.png](../../assets/images/gal_bh-18.png)
+![gal bh-18](../../assets/images/gal_bh-18.png)
 
-![gal_bh-19.png](../../assets/images/gal_bh-19.png)
+![gal bh-19](../../assets/images/gal_bh-19.png)
 
-![gal_bh-20.png](../../assets/images/gal_bh-20.png)
+![gal bh-20](../../assets/images/gal_bh-20.png)
 
-![gal_bh-21.png](../../assets/images/gal_bh-21.png)
+![gal bh-21](../../assets/images/gal_bh-21.png)
 
-![gal_bh-22.png](../../assets/images/gal_bh-22.png)
+![gal bh-22](../../assets/images/gal_bh-22.png)
 
-![gal_bh-23.png](../../assets/images/gal_bh-23.png)
+![gal bh-23](../../assets/images/gal_bh-23.png)
 
-![gal_bh-24.png](../../assets/images/gal_bh-24.png)
+![gal bh-24](../../assets/images/gal_bh-24.png)
 
-![gal_bh-25.png](../../assets/images/gal_bh-25.png)
+![gal bh-25](../../assets/images/gal_bh-25.png)
 
-![gal_bh-26.png](../../assets/images/gal_bh-26.png)
+![gal bh-26](../../assets/images/gal_bh-26.png)
 
-![gal_bh-27.png](../../assets/images/gal_bh-27.png)
+![gal bh-27](../../assets/images/gal_bh-27.png)
 
-![gal_bh-28.png](../../assets/images/gal_bh-28.png)
+![gal bh-28](../../assets/images/gal_bh-28.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Astrophysical maser**. "An astrophysical maser is a naturally occurring source of stimulated spectral line emission, typically in the microwave portion of the electromagnetic spectrum. This emission may arise in molecular clouds, comets, planetary atmospheres, stellar atmospheres, or various other conditions in interstellar space." ([Wikipedia](https://en.wikipedia.org/wiki/Astrophysical_maser))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Galactic Center Sgr A and S-stars]]
@@ -220,4 +214,5 @@ When sketching water maser kinematics on the blackboard.
 - [[Reverberation mapping]]
 - [[Stellar dynamics SMBH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

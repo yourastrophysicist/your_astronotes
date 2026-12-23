@@ -2,7 +2,7 @@
 layout: "default"
 title: "Riemann tensor"
 ---
-the **Riemann tensor** $R^\rho{}_{\sigma\mu\nu}$ is the **true curvature of a manifold**. it answers: if I parallel-transport a vector around a tiny closed loop, does it come back unchanged? in flat space yes. in curved space no. Riemann measures the difference.
+the **Riemann tensor** $R^\rho{}_{\sigma\mu\nu}$ is the **true curvature of a manifold**. it answers: if I parallel-transport a vector around a tiny closed loop, does it come back unchanged? in flat space yes; in curved space no. Riemann measures the difference.
 
 ## the formula
 
@@ -36,9 +36,9 @@ so Riemann is the **invariant** test of curvature. a metric like $ds^2 = dr^2 + 
 
 $R_{\rho\sigma\mu\nu} = g_{\rho\alpha}R^\alpha{}_{\sigma\mu\nu}$. has more symmetries (see [[Riemann tensor symmetries]]).
 
-## the operational interpretation - tidal forces
+## the operational interpretation: tidal forces
 
-Riemann gives the **relative acceleration** of two nearby free-falling test particles. two geodesics initially parallel (equal velocities) but at slightly different positions don't stay parallel. They accelerate relative to each other due to **geodesic deviation**:
+Riemann gives the **relative acceleration** of two nearby free-falling test particles. two geodesics initially parallel (equal velocities) but at slightly different positions don't stay parallel; they accelerate relative to each other due to **geodesic deviation**:
 $$\frac{D^2 \xi^\mu}{D\tau^2} = -R^\mu{}_{\nu\rho\sigma}u^\nu u^\rho \xi^\sigma$$
 
 with $\xi^\mu$ the separation vector and $u^\mu$ the four-velocity. this is the GR version of **tidal force**: the moon's tide on Earth is geodesic deviation due to spatial curvature.
@@ -59,15 +59,6 @@ $R^\rho{}_{\sigma\mu\nu}$ has many non-zero components. one important invariant:
 
 ### FLRW
 non-zero Riemann from both $\dot a$ and $\ddot a$. encodes both the expansion and the acceleration.
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Riemann curvature tensor**. "In the mathematical field of differential geometry, the Riemann curvature tensor or Riemann–Christoffel tensor (after Bernhard Riemann and Elwin Bruno Christoffel) is the most common way used to express the curvature of Riemannian manifolds. It assigns a tensor to each point of a Riemannian manifold (i.e., it is a tensor field)." ([Wikipedia](https://en.wikipedia.org/wiki/Riemann_curvature_tensor))
-- **Lecture Notes on General Relativity**. "These notes represent approximately one semester's worth of lectures on introductory general relativity for beginning graduate students in physics. Topics include manifolds, Riemannian geometry, Einstein's equations, and three applications: gravitational radiation, black holes, and cosmology." ([arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![Structure_function_and_correlation_function.png](../../assets/images/Structure_function_and_correlation_function.png)
+![Structure function and correlation function](../../assets/images/Structure_function_and_correlation_function.png)
+
 
 When starlight passes through the turbulent atmosphere, different parts of the wavefront are delayed by different amounts. Instead of trying to track the exact phase at every single point, we use statistical tools to describe the average behavior of these fluctuations. 
 

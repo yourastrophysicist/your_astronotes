@@ -21,15 +21,19 @@ $$N_{\text{well}} \approx \frac{C_{\text{ox}} A_{\text{pix}} (V_{\text{high}} - 
 Peak stellar pixel counts must never exceed the non-linear limit (typically $\sim 40,000?45,000\text{ ADU}$ for 16-bit ADCs with full scale 65,535 ADU).
 
 ## Related Notes
-- Piotto 03 - Semiconductor Physics and CCD Detector Fundamentals
-- Piotto 04 - CCD Photometry and Noise Characterization
+- [[Piotto 03 - Semiconductor Physics and CCD Detector Fundamentals]]
+- [[Piotto 04 - CCD Photometry and Noise Characterization]]
 - [[Flat Field Frame and Pixel Response Non-Uniformity]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture_13_10_2026.pdf, slides 7 to 8
 
 ## Linked References
 
 - [[Flat Field Frame and Pixel Response Non-Uniformity]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

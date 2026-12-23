@@ -22,14 +22,18 @@ Subtracting $\Delta m_{\text{ap}}$ brings small-aperture magnitudes onto the abs
 
 ## Related Notes
 - [[Aperture Photometry and Optimal Aperture Selection]]
-- Malavolta 05 - Local Background Subtraction and Aperture Photometry
+- [[Malavolta 05 - Local Background Subtraction and Aperture Photometry]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture05_aperture_photometry.pdf, pp. 6 to 9
 
 ## Linked References
 
 - [[Laboratory Exercise - Star Centroiding and Aperture Photometry Pipeline]]
 - [[Aperture Photometry and Optimal Aperture Selection]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

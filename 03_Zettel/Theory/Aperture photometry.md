@@ -99,23 +99,14 @@ the rate is $182$ e$^-$/s, so $m_{\rm inst} = -2.5\log_{10}182 = -5.65$, and wit
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_ccd-31.png](../../assets/images/obs_ccd-31.png)
+![obs ccd-31](../../assets/images/obs_ccd-31.png)
 *2025 deck slide 31: de-focusing to average out SPN, used for transit photometry (Cassata, Observational Astrophysics 2025).*
 
-![obs_ccd-32.png](../../assets/images/obs_ccd-32.png)
+![obs ccd-32](../../assets/images/obs_ccd-32.png)
 *2025 deck slide 32: need for 1 to 5% photometry: old clusters, turn-off and reddening (Cassata, Observational Astrophysics 2025).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Photometry (astronomy)|500](https://commons.wikimedia.org/wiki/Special:FilePath/Kepler_Mission_Space_Photometer_smaller.jpg?width=600)
-*Illustration of Kepler Spacecraft with labels* ([Commons file page](https://commons.wikimedia.org/wiki/File:Kepler_Mission_Space_Photometer_smaller.jpg), NASA, Public domain, as used on the Wikipedia article [Photometry (astronomy)](https://en.wikipedia.org/wiki/Photometry_%28astronomy%29))
-
-- **Photometry (astronomy)**. "In astronomy, photometry, from Greek photo- ("light") and -metry ("measure"), is a technique used in astronomy that is concerned with measuring the flux or intensity of light radiated by astronomical objects." ([Wikipedia](https://en.wikipedia.org/wiki/Photometry_%28astronomy%29))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CCD calibration steps]]
@@ -129,4 +120,5 @@ the rate is $182$ e$^-$/s, so $m_{\rm inst} = -2.5\log_{10}182 = -5.65$, and wit
 - [[Spectrum reduction pipeline]]
 - [[The CCD equation]]
 - [[Observational_Astrophysics_MOC]]
+
 

@@ -31,18 +31,26 @@ m = batman.TransitModel(params, time_array)
 light_curve = m.light_curve(params)
 ```
 
+## In our WASP-12 b report
+
+Both Asiago $R$-band and TESS Sector 20 light curves are evaluated with `batman` assuming $e = 0$ (justified by Leonardi et al. $e < 0.02$). Supersampling over the 2 min TESS cadence changes the model by at most $42\ \mathrm{ppm}$, so mid-exposure evaluation is used. See WASP-12 b Report Companion, every section and every choice explained.
+
 ## Related Notes
-- Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling
+- [[Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling]]
 - [[Stellar Limb Darkening Laws]]
 - [[Exposure Time Smearing in Transit Photometry]]
 
 
 
+## Vault Connections
+
+- **Prof source**: Light curve modelling.pdf, pp. 6 to 7
+
 ## Linked References
 
 - [[Exposure Time Smearing in Transit Photometry]]
 - [[Mandel-Agol analytical transit light curve model]]
-- Astrophysics Laboratory 2
-- Computational Astrophysics
+- [[Astrophysics_Laboratory_2_MOC]]
+- [[Computational_Astrophysics_MOC]]
 
 

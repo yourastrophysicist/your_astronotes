@@ -33,7 +33,7 @@ with radiation added as in (0.20)-(0.22).
 
 ## age at redshift $z$ and look-back time
 
-![obscos_notes_s0_p021.png](../../assets/images/obscos_notes_s0_p021.png)
+![obscos notes s0 p021](../../assets/images/obscos_notes_s0_p021.png)
 *Eq. (0.22b) for the cosmic time at redshift $z$ (time since the Big Bang) and the look-back time as its complement (course notes, Section 0, p. 0.21).*
 
 $$t(z) = \int_z^\infty \frac{dz'}{(1+z')^2\,\dot a} = \int_z^\infty \frac{dz'}{H_0(1+z')}\left[(1+z')^3\Omega_m + (1+z')^4\Omega_\gamma + (1+z')^2\Omega_K + \Omega_\Lambda\right]^{-1/2} \quad (0.22b)$$
@@ -83,16 +83,7 @@ today: $13.8$ Gyr for $\Omega_m = 0.315$, $H_0 = 67.4$; $13.5$ Gyr for the cours
 - rebuilt along the notes' eqs. (0.11)-(0.15) and (0.22b) with the bracket identity checked; added $t(z)$ for flat $\Lambda$CDM, figure, sources, oral questions.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Redshift|500](https://commons.wikimedia.org/wiki/Special:FilePath/Redshift.svg?width=600)
-*Absorption lines in the optical spectrum of a supercluster of distant galaxies (BAS11) (right), as compared to those in the optical spectrum of the Sun (left). Arrows indicating Redshift* ([Commons file page](https://commons.wikimedia.org/wiki/File:Redshift.svg), Georg Wiora (Dr. Schorsch) created this image from the original JPG. Derivative work:Kes47 (talk), CC BY-SA 3.0, as used on the Wikipedia article [Redshift](https://en.wikipedia.org/wiki/Redshift))
-
-- **Redshift**. "In physics, a redshift is an increase in the wavelength, or equivalently, a decrease in the frequency, of electromagnetic radiation (such as light). The opposite change, a decrease in wavelength and increase in frequency and energy, is known as a blueshift." ([Wikipedia](https://en.wikipedia.org/wiki/Redshift))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic look-back time]]

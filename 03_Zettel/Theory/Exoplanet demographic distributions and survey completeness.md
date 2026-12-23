@@ -26,12 +26,16 @@ where $\eta(P, R_p) = \frac{1}{N_\star} \sum_{j=1}^{N_\star} p_{\text{det}}(P, R
 
 ## see also
 
-- Exoplanetary Astrophysics
-- 03 Demographics and Survey Completeness
+- [[Exoplanetary_Astrophysics_MOC]]
+- [[03_Demographics_and_Survey_Completeness]]
 - [[Small exoplanets and the Fulton radius valley]]
 - [[Protoplanetary disk evolution and core accretion paradigm]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture_EP_13_10_2025.pdf, slides 10 to 15 and lecture_19_10_2026.pdf
 
 ## Linked References
 
@@ -39,6 +43,6 @@ where $\eta(P, R_p) = \frac{1}{N_\star} \sum_{j=1}^{N_\star} p_{\text{det}}(P, R
 - [[Pebble accretion and planetary orbital migration]]
 - [[Protoplanetary disk evolution and core accretion paradigm]]
 - [[Small exoplanets and the Fulton radius valley]]
-- Exoplanetary Astrophysics
+- [[Exoplanetary_Astrophysics_MOC]]
 
 

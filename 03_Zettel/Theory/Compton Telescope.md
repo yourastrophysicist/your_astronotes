@@ -10,7 +10,7 @@ The **Compton telescope** turns this liability into a detection mechanism, inste
 
 ## Design
 
-![Screenshot 2026-04-07 at 01.28.14.png](../../assets/images/Screenshot%202026-04-07%20at%2001.28.14.png)
+![Screenshot 2026-04-07 at 01.28.14](../../assets/images/Screenshot%202026-04-07%20at%2001.28.14.png)
 <font color="#bfbfbf">Schematic of a Compton telescope. A gamma-ray Compton scatters in the upper (scatterer) plane and is absorbed in the lower (absorber) plane. The energy deposits and time-of-flight constrain the source direction to a cone.</font>
 
 A Compton telescope has **two planes of detectors** separated by a large distance $d$:
@@ -93,18 +93,10 @@ The Compton telescope fills the **MeV gap** between:
 The physics is directly the [[Compton scattering and pair production\|Compton scattering formula]], the [[Coded Mask]] can be combined with Compton telescopes to reduce background further
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Compton telescope|500](https://commons.wikimedia.org/wiki/Special:FilePath/Compton_camera_Principle.svg?width=600)
-*Lead figure of the Wikipedia article Compton telescope* ([Commons file page](https://commons.wikimedia.org/wiki/File:Compton_camera_Principle.svg), Napy1kenobi, CC BY-SA 4.0, as used on the Wikipedia article [Compton telescope](https://en.wikipedia.org/wiki/Compton_telescope))
-
-- **Compton telescope**. "A Compton telescope (also known as a Compton camera or Compton imager) is a gamma-ray detector which utilizes Compton scattering to determine the origin of the observed gamma rays. Compton cameras are usually applied to detect gamma rays in the energy range where Compton scattering is the dominating interaction process, from a few hundred keV to several MeV." ([Wikipedia](https://en.wikipedia.org/wiki/Compton_telescope))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[A Brief History of X-ray and Gamma-ray Missions]]
 - [[Lab_High-Energy_MOC]]
+
 

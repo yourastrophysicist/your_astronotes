@@ -96,7 +96,7 @@ Major mergers exhibit large structural disturbances across both diffuse envelope
 
 When sketching the CAS classification diagrams on the blackboard.
 
-![cas_parameter_regions.png](../../assets/images/cas_parameter_regions.png)
+![cas parameter regions](../../assets/images/cas_parameter_regions.png)
 
 *Approximate regions in the CAS planes after Conselice (2003, [arXiv:astro-ph/0303065](https://arxiv.org/abs/astro-ph/0303065)). Left, concentration against asymmetry: ellipticals concentrated and symmetric, later types less concentrated, major mergers at A > 0.35. Right, mergers need A > 0.35 and A > S.*
 
@@ -137,49 +137,39 @@ When sketching the CAS classification diagrams on the blackboard.
 
 ## 7. Astrophysics of Galaxies Figures and Slides (Prof. Alessandro Pizzella)
 
-![conselice2003_CAS_diagram.png](../../assets/images/conselice2003_CAS_diagram.png)
+![conselice2003 CAS diagram](../../assets/images/conselice2003_CAS_diagram.png)
 *The CAS parameter space from Conselice (2003) - Asymmetry vs Concentration for galaxy types.*
 
-![conselice2003_A_vs_S.png](../../assets/images/conselice2003_A_vs_S.png)
+![conselice2003 A vs S](../../assets/images/conselice2003_A_vs_S.png)
 *Asymmetry vs Smoothness/Clumpiness diagram separating normal galaxies from starbursts and mergers.*
 
-![conselice2003_C_vs_type.png](../../assets/images/conselice2003_C_vs_type.png)
+![conselice2003 C vs type](../../assets/images/conselice2003_C_vs_type.png)
 *Concentration index C as a function of visually classified Hubble type.*
 
 ---
 
 ## 8. Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_morph-31.png](../../assets/images/gal_morph-31.png)
+![gal morph-31](../../assets/images/gal_morph-31.png)
 
-![gal_morph-32.png](../../assets/images/gal_morph-32.png)
+![gal morph-32](../../assets/images/gal_morph-32.png)
 
-![gal_morph-33.png](../../assets/images/gal_morph-33.png)
+![gal morph-33](../../assets/images/gal_morph-33.png)
 
-![gal_morph-34.png](../../assets/images/gal_morph-34.png)
+![gal morph-34](../../assets/images/gal_morph-34.png)
 
-![gal_morph-35.png](../../assets/images/gal_morph-35.png)
+![gal morph-35](../../assets/images/gal_morph-35.png)
 
-![gal_morph-36.png](../../assets/images/gal_morph-36.png)
+![gal morph-36](../../assets/images/gal_morph-36.png)
 
-![gal_morph-37.png](../../assets/images/gal_morph-37.png)
+![gal morph-37](../../assets/images/gal_morph-37.png)
 
-![gal_morph-38.png](../../assets/images/gal_morph-38.png)
+![gal morph-38](../../assets/images/gal_morph-38.png)
 
-![gal_morph-39.png](../../assets/images/gal_morph-39.png)
+![gal morph-39](../../assets/images/gal_morph-39.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galaxy morphological classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_Tuning_Fork_diagram.svg?width=600)
-*Lead figure of the Wikipedia article Galaxy morphological classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:Hubble_Tuning_Fork_diagram.svg), Cosmogoblin, CC0, as used on the Wikipedia article [Galaxy morphological classification](https://en.wikipedia.org/wiki/Galaxy_morphological_classification))
-
-- **Galaxy morphological classification**. "Galaxy morphological classification is a system used by astronomers to divide galaxies into groups based on their visual appearance, shape, structure, and distribution of light. There are several schemes in use by which galaxies can be classified according to their morphologies, the most famous being the Hubble sequence, devised by Edwin Hubble and later expanded by Gérard de Vaucouleurs and Allan Sandage." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_morphological_classification))
-- **The Evolution of Galaxy Structure over Cosmic Time**. "I present a comprehensive review of the evolution of galaxy structure in the universe from the first galaxies we can currently observe at z~6 down to galaxies we see in the local universe. I further address how these changes reveal galaxy formation processes that galaxy structural analyses can provide." ([arXiv:1403.2783](https://arxiv.org/abs/1403.2783))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Deep-field surveys]]
@@ -191,4 +181,5 @@ When sketching the CAS classification diagrams on the blackboard.
 - [[SDSS overview]]
 - [[Sersic profile]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

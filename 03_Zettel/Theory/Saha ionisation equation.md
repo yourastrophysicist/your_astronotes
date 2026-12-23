@@ -57,7 +57,7 @@ at recombination of the early universe ($z \sim 1100$, $T \sim 3000$ K), the sam
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-03_on_the_left_the_ratio_between.png](../../assets/images/spec_notes_fig2-03_on_the_left_the_ratio_between.png)
+![spec notes fig2-03 on the left the ratio between](../../assets/images/spec_notes_fig2-03_on_the_left_the_ratio_between.png)
 *Figure 2.3 of Ciroi's notes: On the left the ratio between the number density of ionized H atoms and neutral H atoms. On the right the ratio between the number density of ionized H atoms and the total H atoms (ionized plus neutral).* (notes p. 24)
 <!-- /spec-figures -->
 
@@ -74,18 +74,12 @@ at recombination of the early universe ($z \sim 1100$, $T \sim 3000$ K), the sam
 - [[MK luminosity classes]]
 - [[Photoionisation balance]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 22, 23, 24, 26
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Saha ionization equation**. "In physics, the Saha ionization equation is an expression that relates the ionization state of a gas in thermal equilibrium to the temperature and pressure. The equation is a result of combining ideas of quantum mechanics and statistical mechanics and is used to explain the spectral classification of stars. The expression was developed by physicist Meghnad Saha in 1920." ([Wikipedia](https://en.wikipedia.org/wiki/Saha_ionization_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric parameters Teff log g feh vmicro]]
@@ -112,4 +106,5 @@ at recombination of the early universe ($z \sim 1100$, $T \sim 3000$ K), the sam
 - [[Why the Sequence OBAFGKM]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Stellar_Astrophysics_MOC]]
+
 

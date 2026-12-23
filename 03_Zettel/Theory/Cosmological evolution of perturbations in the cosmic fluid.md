@@ -39,7 +39,7 @@ modes that enter the horizon before matter-radiation equality ($k > k_{\rm eq} =
 $$P(k, z) = P_{\rm prim}(k)\,T^2(k)\,D^2(z)$$
 with $T(k) \approx 1$ for $k \ll k_{\rm eq}$ and $T(k) \propto k^{-2}\ln(k/k_{\rm eq})$ for $k \gg k_{\rm eq}$, producing the turnover peak in $P(k)$ at $k_{\rm eq}$ (see [[Matter power spectrum and BAO]]).
 
-![obscos_notes_s3_p151.png](../../assets/images/obscos_notes_s3_p151.png)
+![obscos notes s3 p151](../../assets/images/obscos_notes_s3_p151.png)
 *Evolution of the linear density contrast $\log \Delta(a)$ against $\log a$ for open matter-only models ($\Omega_\Lambda = 0$, $\Omega_0 = 1, 0.3, 0.1, 0.01$), normalised to $\Delta = 10^{-3}$ at $z = 1000$; growth freezes once $1+z \lesssim \Omega_m^{-1}$ (course notes, Section 3, Fig. 3.1, p. 3.18).*
 
 ## what the professor stresses
@@ -82,15 +82,6 @@ with $T(k) \approx 1$ for $k \ll k_{\rm eq}$ and $T(k) \propto k^{-2}\ln(k/k_{\r
 - [[Press-Schechter formalism]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Structure formation**. "In physical cosmology, structure formation describes the creation of galaxies, galaxy clusters, and larger structures via gravitational and hydrodynamic processes operating on cosmological inhomogeneities. The universe, as is now known from observations of the cosmic microwave background radiation, began in a hot, dense, nearly uniform state approximately 13.8 billion years ago." ([Wikipedia](https://en.wikipedia.org/wiki/Structure_formation))
-- **Cosmological perturbations**. "We review the study of inhomogeneous perturbations about a homogeneous and isotropic background cosmology. We adopt a coordinate based approach, but give geometrical interpretations of metric perturbations in terms of the expansion, shear and curvature of constant-time hypersurfaces and the orthogonal timelike vector field." ([arXiv:0809.4944](https://arxiv.org/abs/0809.4944))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Linear vs nonlinear regime]]

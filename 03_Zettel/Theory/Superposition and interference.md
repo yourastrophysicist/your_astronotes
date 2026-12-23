@@ -11,7 +11,7 @@ tags: ""
 
 Waves do not bounce off each other like solid objects do; they pass right through one another. The principle of superposition states that the net disturbance at any point in space and time is simply the algebraic sum of the individual wave disturbances. 
 
-![Pasted image 20260806210503.png](../../assets/images/Pasted%20image%2020260806210503.png) 
+![Pasted image 20260806210503](../../assets/images/Pasted%20image%2020260806210503.png) 
 
 When dealing with light, our detectors (like CCDs or the human eye) only measure intensity, which is proportional to the square of the amplitude. If two waves are coherent (they maintain a fixed phase relationship over time), their superposition creates an interference pattern. Instead of a uniform blur of light, you get localized regions where the wave crests align perfectly (constructive interference, bright fringes) and regions where a crest meets a trough (destructive interference, dark fringes). This mapping of phase delays into measurable intensity variations is the entire basis of interferometry.
      x 
@@ -41,7 +41,7 @@ $$ \Delta\theta = \frac{\lambda}{d} $$
 
 Young's double slit experiment is literally the prototype for a stellar interferometer. In astronomical interferometry, the "slits" are individual telescope apertures separated by a baseline $d$. By measuring the properties of the resulting interference fringes (specifically their contrast or visibility), we can deduce the angular size and structure of the celestial source, achieving resolutions far beyond what a single telescope could provide.
 
-![Pasted image 20260806211247.png](../../assets/images/Pasted%20image%2020260806211247.png)
+![Pasted image 20260806211247](../../assets/images/Pasted%20image%2020260806211247.png)
 
 ---
 

@@ -12,13 +12,13 @@ closed-form solution via linear algebra. the workhorse fitting algorithm.
 
 ## the math
 
-let $A$ be the **design matrix** with $A_{ik} = \phi_k(x_i)$ ($N \times M$ where $M$ is the number of parameters). let $\mathbf{y}$ be the data vector. then $\chi^2 = \lvert \mathbf{y} - A\boldsymbol\theta\rvert^2$. setting $\partial \chi^2/\partial\theta_k = 0$ gives the **normal equations**:
+let $A$ be the **design matrix** with $A_{ik} = \phi_k(x_i)$ ($N \times M$ where $M$ is the number of parameters). let $\mathbf{y}$ be the data vector. then $\chi^2 = \\lvert \mathbf{y} - A\boldsymbol\theta\\rvert^2$. setting $\partial \chi^2/\partial\theta_k = 0$ gives the **normal equations**:
 
 $$A^T A \boldsymbol\theta = A^T \mathbf{y}$$
 
 solve for $\boldsymbol\theta$. this is a square $M \times M$ linear system, solvable in $O(M^3)$ via Gauss elimination.
 
-## the textbook example - linear fit $y = mx + b$
+## the textbook example: linear fit $y = mx + b$
 
 design matrix has two columns:
 $$A = \begin{pmatrix} 1 & x_1 \\ 1 & x_2 \\ \vdots & \vdots \\ 1 & x_N \end{pmatrix}, \quad \boldsymbol\theta = \begin{pmatrix} b \\ m \end{pmatrix}$$
@@ -32,7 +32,7 @@ Cramer's rule gives the closed-form $m$, $b$ that every undergraduate stats cour
 
 the model $y = \theta_1 e^x + \theta_2 \sin x$ is *linear* in $\theta_1, \theta_2$ even though the functions of $x$ are wildly non-linear. linear least squares applies.
 
-the model $y = A e^{-kx}$ is *non-linear* in $k$, so requires non-linear least squares (Levenberg-Marquardt, `scipy.optimize.curve_fit`). but if I take logs, $\log y = \log A - kx$ is linear in $\log A$ and $k$. this is a common reformulation trick.
+the model $y = A e^{-kx}$ is *non-linear* in $k$, so requires non-linear least squares (Levenberg-Marquardt, `scipy.optimize.curve_fit`). but if I take logs, $\log y = \log A - kx$ is linear in $\log A$ and $k$ — this is a common reformulation trick.
 
 ## python implementation (educational)
 
@@ -46,7 +46,7 @@ theta = linear_lstsq(A, y)
 b, m = theta
 ```
 
-## production - never form $A^T A$
+## production: never form $A^T A$
 
 forming $A^T A$ explicitly **squares the condition number** of the problem. small numerical errors in $A$ become large errors in the solution. instead, use QR decomposition:
 
@@ -97,13 +97,13 @@ $$A_{ik} \to A_{ik}/\sigma_i, \quad y_i \to y_i/\sigma_i$$
 
 then solve as usual. see [[Weighted least squares]].
 
-## diagnostic - plot residuals
+## diagnostic: plot residuals
 
 after the fit, plot $y_i - f(x_i)$ vs $x_i$. expectations:
 - **scattered around zero**: model is good
 - **systematic trend** (residuals curve, oscillate, or have a bias): model is missing something
 - **funnel shape** (residuals scale with $\lvert y\rvert$): heteroscedastic noise, need weighted fit
-- **outliers**: a few points at >3σ, investigate, decide whether to clip
+- **outliers**: a few points at >3σ — investigate, decide whether to clip
 
 never trust a fit without looking at the residuals.
 
@@ -114,14 +114,6 @@ never trust a fit without looking at the residuals.
 - **harmonic decomposition**: fit $y = a_0 + \sum_k (a_k \cos k\omega t + b_k \sin k\omega t)$ for periodic phenomena (variable stars, exoplanet transits, pulsars)
 - **continuum subtraction in spectra**: fit a smooth polynomial to line-free regions, subtract to isolate emission lines
 - **CMB power spectrum fitting**: principle is the same although the parameter space is large
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Linear least squares**. "Linear least squares (LLS) is the least squares approximation of linear functions to data. It is a set of formulations for solving statistical problems involved in linear regression, including variants for ordinary (unweighted), weighted, and generalized (correlated) residuals. Numerical methods for linear least squares include inverting the matrix of the normal equations and orthogonal decomposition methods." ([Wikipedia](https://en.wikipedia.org/wiki/Linear_least_squares))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

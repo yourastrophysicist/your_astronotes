@@ -35,15 +35,16 @@ $$v_\perp = \int a_\perp dt = \frac{GM}{cb}\int_{-\infty}^{+\infty}\frac{dx}{(1+
 2. **weak-field Schwarzschild metric** ([2.1]): $ds^2 = \left(1 - \frac{2GM}{bc^2}\right)c^2dt^2 - \left(1 + \frac{2GM}{bc^2}\right)(dx^2+dy^2+dz^2)$ (the notes write $\lvert\Phi\rvert = GM/b$). setting $ds^2 = 0$ and expanding gives a coordinate speed $c' \simeq c\,(1 - 2GM/(bc^2))$, i.e. a refractive index $n = 1 + 2\lvert\Phi\rvert/c^2$ (footnote 2). time and space parts contribute equally, hence the factor 2: $\hat\alpha = 4GM/(bc^2)$ ([2.2]).
 3. **general weak-field formula** ([2.3]-[2.5]): Fermat's principle with that index gives
 $$\hat\alpha = \frac{2}{c^2}\int\nabla_\perp\Phi\,dl$$
-the deflection is perpendicular to the path and towards the mass (Enia, Lesson 1, slide 31). for a point mass $\Phi = -GM/\sqrt{b^2+z^2}$, $\nabla_\perp\Phi = GMb/(b^2+z^2)^{3/2}$, and the integral returns $4GM/(c^2b)$ ([2.5]). in the thin-screen (Born) approximation this is summed over mass elements, $\hat\alpha(\xi) = \frac{4G}{c^2}\int d^2\xi'\,\Sigma(\xi')\frac{\xi-\xi'}{ \mid \xi-\xi'\vert^2}$ ([2.6]), and for a symmetric lens only $M(<\xi)$ counts.
+the deflection is perpendicular to the path and towards the mass (Enia, Lesson 1, slide 31). for a point mass $\Phi = -GM/\sqrt{b^2+z^2}$, $\nabla_\perp\Phi = GMb/(b^2+z^2)^{3/2}$, and the integral returns $4GM/(c^2b)$ ([2.5]). in the thin-screen (Born) approximation this is summed over mass elements, $\hat\alpha(\xi) = \frac{4G}{c^2}\int d^2\xi'\,\Sigma(\xi')\frac{\xi-\xi'}{\lvert\xi-\xi'\rvert^2}$ ([2.6]), and for a symmetric lens only $M(< \xi)$ counts.
 
 checks: nothing depends on photon energy, so lensing is achromatic (p. 2.6, Enia slide 32); the weak-field condition $\lvert\Phi\rvert/c^2 \ll 1$ holds almost everywhere ($\sim 10^{-4}$ in clusters, Enia slide 30), except near black holes.
 
-![obscos_enia_l1_s33.png](../../assets/images/obscos_enia_l1_s33.png)
+![obscos enia l1 s33](../../assets/images/obscos_enia_l1_s33.png)
 *General relativistic deflection in the course: the line integral $\hat\alpha = \frac{2}{c^2}\int\nabla\Phi\,d\lambda$, the thin-screen (Born) approximation, the point-mass result $4GM/(c^2\xi)$, twice the Newtonian value, and $1.75''$ at the solar limb (A. Enia, Lesson 1, slide 33).*
 
 what the professor stresses:
 - the factor 2 comes from the spatial part of the metric, which a Newtonian particle argument cannot see (p. 2.4).
+- the failed eclipse expeditions of 1912 (Argentine expedition to Brazil, rain) and 1914 (Freundlich in Crimea, World War I); had they succeeded they would have "confirmed" Einstein's 1911 half value (footnote 1, p. 2.2).
 - the 1919 uncertainty (about 0.3 arcsec) was large but enough to reject the Newtonian value (p. 2.2).
 - Einstein (1936) thought lensing by stars unobservable; Zwicky (1937) argued galaxies would split images enough to be seen (p. 2.4).
 
@@ -102,17 +103,7 @@ each is a direct application of $\Delta\phi = 4GM/(c^2 b)$, integrated over a re
 - [[Ch 6 - Black Holes]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Gravitational lens|500](https://commons.wikimedia.org/wiki/Special:FilePath/A_Horseshoe_Einstein_Ring_from_Hubble.JPG?width=600)
-*Lead figure of the Wikipedia article Gravitational lens* ([Commons file page](https://commons.wikimedia.org/wiki/File:A_Horseshoe_Einstein_Ring_from_Hubble.JPG), Lensshoe_hubble.jpg: ESA/Hubble & NASA derivative work: Bulwersator (talk), Public domain, as used on the Wikipedia article [Gravitational lens](https://en.wikipedia.org/wiki/Gravitational_lens))
-
-- **Gravitational lens**. "A gravitational lens is matter, such as a cluster of galaxies or a point particle, in sufficient quantity and density to bend light noticeably from a distant source as it travels toward an observer. The amount of gravitational lensing is described by Albert Einstein's general theory of relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Gravitational_lens))
-- **Strong Lensing by Galaxies**. "Strong lensing is a powerful tool to address three major astrophysical issues: understanding the spatial distribution of mass at kpc and sub-kpc scale, where baryons and dark matter interact to shape galaxies as we see them; determining the overall geometry, content, and kinematics of the universe; studying distant galaxies, black holes, and active nuclei that are too small or too faint to be resolved or detected with current instrumentation." ([arXiv:1003.5567](https://arxiv.org/abs/1003.5567))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Gravitational lensing - intro]]
@@ -122,4 +113,5 @@ each is a direct application of $\Delta\phi = 4GM/(c^2 b)$, integrated over a re
 - [[Schwarzschild metric]]
 - [[Strong vs weak lensing]]
 - [[General_Relativity_MOC]]
+
 

@@ -70,28 +70,23 @@ cross-matching catalogs from different surveys without a color-term correction b
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-069.png](../../assets/images/obs_rad-069.png)
+![obs rad-069](../../assets/images/obs_rad-069.png)
 *Obs6 exam question: Why photometric systems cannot be converted by a constant offset.*
 
-![obs_rad-070.png](../../assets/images/obs_rad-070.png)
+![obs rad-070](../../assets/images/obs_rad-070.png)
 *Color term definition: m_A - m_B = a + b * (c1 - c2).*
 
-![obs_rad-071.png](../../assets/images/obs_rad-071.png)
+![obs rad-071](../../assets/images/obs_rad-071.png)
 *Example: SDSS-i vs Cousins-I transformation depending on star temperature / SED shape.*
 
-![obs_rad-072.png](../../assets/images/obs_rad-072.png)
+![obs rad-072](../../assets/images/obs_rad-072.png)
 *Mathematical proof that system differences depend on the integral of SED slope over passbands.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Photometric system**. "In astronomy, a photometric system is a set of well-defined passbands (or optical filters), with a known sensitivity to incident radiation. The sensitivity usually depends on the optical system, detectors and filters used. For each photometric system a set of primary standard stars is provided." ([Wikipedia](https://en.wikipedia.org/wiki/Photometric_system))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Filter systems and bandpasses]]
 - [[Observational_Astrophysics_MOC]]
+
 

@@ -34,14 +34,18 @@ $$\sigma_{\text{RON}} [e^-] = g \cdot \sigma_{\text{RON, ADU}}$$
 ## Related Notes
 - [[CCD Readout Noise and Output Amplifier]]
 - [[Bias Frame and Electronic Offset]]
-- Malavolta 01 - Bias Analysis and Detector Calibration
+- [[Malavolta 01 - Bias Analysis and Detector Calibration]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture_13_10_2026.pdf, slides 8 to 12
 
 ## Linked References
 
 - [[Laboratory Exercise - Bias Frame Calibration and RON Measurement]]
 - [[CCD Readout Noise and Output Amplifier]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

@@ -62,7 +62,7 @@ This empirical boundary corresponds to a fundamental cosmological dark matter ha
 ## 5. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - The Galaxy Color-Magnitude Diagram (CMD)
-![colour_magnitude_bimodality_model.png](../../assets/images/colour_magnitude_bimodality_model.png)
+![colour magnitude bimodality model](../../assets/images/colour_magnitude_bimodality_model.png)
 
 *Illustrative two-population model of the u − r colour-magnitude plane, using the slopes quoted here (red sequence −0.08, blue cloud −0.15) and the Strateva et al. (2001) divider u − r = 2.22 [arXiv:astro-ph/0107201](https://arxiv.org/abs/astro-ph/0107201). The green valley between them is crossed in about 1 to 1.5 Gyr.*
 
@@ -114,16 +114,7 @@ When asked by Prof. Pizzella - *"Describe the color bimodality of galaxies, the 
 - [[Faber-Jackson relation]] - Dynamical scaling relation for red sequence early-type galaxies.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Galaxy color–magnitude diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/Galaxy_color-magnitude_diagram-en.svg?width=600)
-*Galaxy color-magnitude diagram showing red sequence, green valley, and blue cloud* ([Commons file page](https://commons.wikimedia.org/wiki/File:Galaxy_color-magnitude_diagram-en.svg), Original: Joshua Schroeder Vector: M0tty, CC BY-SA 3.0, as used on the Wikipedia article [Galaxy color–magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram))
-
-- **Galaxy color–magnitude diagram**. "The galaxy color–magnitude diagram shows the relationship between absolute magnitude (a measure of luminosity) and mass of galaxies. A preliminary description of the three areas of this diagram was made in 2003 by Eric F." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color bimodality of galaxies]]
@@ -137,4 +128,5 @@ When asked by Prof. Pizzella - *"Describe the color bimodality of galaxies, the 
 - [[Quenching and passive galaxies at high z]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

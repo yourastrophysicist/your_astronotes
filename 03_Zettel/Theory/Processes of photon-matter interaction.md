@@ -63,7 +63,7 @@ $$\lambda = \frac{1}{\mu}$$
 
 The dominant process at a given photon energy $E$ and absorber atomic number $Z$ is determined by comparing the three cross sections:
 
-![Screenshot 2026-04-07 at 01.22.49.png](../../assets/images/Screenshot%202026-04-07%20at%2001.22.49.png)
+![Screenshot 2026-04-07 at 01.22.49](../../assets/images/Screenshot%202026-04-07%20at%2001.22.49.png)
 <font color="#bfbfbf">Dominant photon-matter interaction regimes as a function of photon energy $E$ and absorber atomic number $Z$. The solid lines show where $\sigma_{ph} = \sigma_C$ (left boundary) and $\sigma_C = \sigma_{pp}$ (right boundary). Below the left line: photoelectric dominates. Between the lines: Compton dominates. Above the right line: pair production dominates.</font>
 
 Key boundaries (for the boundary $\sigma_{ph} = \sigma_C$):
@@ -100,17 +100,9 @@ Key boundaries (for the boundary $\sigma_{ph} = \sigma_C$):
 | Pair production | $E > 1.022$ MeV (important $> 4$ MeV) | Grows as $Z^2 \ln E$ | Pair telescope (Fermi LAT) |
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Gamma ray|500](https://commons.wikimedia.org/wiki/Special:FilePath/Gamma_radiation_%28alternative%29.svg?width=600)
-*A diagram showing a nucleus decaying by emission of a gamma ray. Protons are red and neutrons are blue* ([Commons file page](https://commons.wikimedia.org/wiki/File:Gamma_radiation_%28alternative%29.svg), Inductiveload, changes by Habitator terrae, CC BY-SA 4.0, as used on the Wikipedia article [Gamma ray](https://en.wikipedia.org/wiki/Gamma_ray))
-
-- **Gamma ray**. "A gamma ray, also known as gamma radiation (symbol γ), is a penetrating form of electromagnetic radiation arising from high-energy interactions like the radioactive decay of atomic nuclei or astronomical events like solar flares. Lower energy gamma radiation overlaps the upper end of X-ray radiation; they are distinguished by their different origins." ([Wikipedia](https://en.wikipedia.org/wiki/Gamma_ray))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Lab_High-Energy_MOC]]
+
 

@@ -12,7 +12,7 @@ a starburst is a galaxy where the current SFR is much higher than its long-term 
 
 from [[Galaxy time scales]]: starburst $t_{SF} \equiv M_{\text{gas}}/\psi$ is $\sim 100$ Myr, comparable to or shorter than a dynamical time. so starbursts are self-quenching.
 
-## the prototype - M82
+## the prototype: M82
 
 the canonical nearby starburst. at $d = 3.5$ Mpc:
 
@@ -32,12 +32,12 @@ the canonical nearby starburst. at $d = 3.5$ Mpc:
 
 - strong nebular emission: Hα, Hβ, [OII], [OIII], [NeIII], HeI, [SII]
 - UV-blue continuum from O/B stars
-- mid-IR: PAH bands (Spitzer IRS of M82 shows the 3-40 μm SED dominated by PAH and silicate features)
-- far-IR: cold-dust peak near 60-100 μm
+- mid-IR: PAH bands (Spitzer IRS of M82 shows the 3–40 μm SED dominated by PAH and silicate features)
+- far-IR: cold-dust peak near 60–100 μm
 - superwind features: hot X-ray plasma, biconical Hα, blueshifted absorption lines (Na D, Mg II)
 - frequent signs of interaction / tidal disturbance
 
-## feedback - superwinds, SSCs, shocks
+## feedback: superwinds, SSCs, shocks
 
 intense SF drives:
 - **superstar clusters (SSCs)**: compact $M_\ast \gtrsim 10^5\,M_\odot$ clusters at ages $< 10$ Myr. ionized bubbles around them. NGC 5461 example in Pablo's slide
@@ -50,10 +50,6 @@ intense SF drives:
 - drive metal enrichment of the CGM and IGM
 - are laboratories for extreme SF physics, testing the IMF, SF laws, feedback models
 - are the visible-universe analogue of the first galaxies
-
-## where it goes wrong
-
-- "starburst" has no single definition. sSFR, depletion time and offset from the main sequence give different samples.
 
 ## connections
 
@@ -71,18 +67,6 @@ intense SF drives:
 - Lequeux et al. 1979 (BCD introduction)
 
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Starburst galaxy|500](https://commons.wikimedia.org/wiki/Special:FilePath/Antennae_galaxies_xl.jpg?width=600)
-*Lead figure of the Wikipedia article Starburst galaxy* ([Commons file page](https://commons.wikimedia.org/wiki/File:Antennae_galaxies_xl.jpg), NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration, Public domain, as used on the Wikipedia article [Starburst galaxy](https://en.wikipedia.org/wiki/Starburst_galaxy))
-
-- **Starburst galaxy**. "A starburst galaxy is one undergoing an exceptionally high rate of star formation, as compared to the long-term average rate of star formation in the galaxy, or the star formation rate observed in most other galaxies. For example, the star formation rate of the Milky Way galaxy is approximately 3 M☉/yr, while starburst galaxies can experience star formation rates of 100 M☉/yr or more." ([Wikipedia](https://en.wikipedia.org/wiki/Starburst_galaxy))
-- **Star Formation in the Milky Way and Nearby Galaxies**. "We review progress over the past decade in observations of large-scale star formation, with a focus on the interface between extragalactic and Galactic studies. Methods of measuring gas contents and star formation rates are discussed, and updated prescriptions for calculating star formation rates are provided." ([arXiv:1204.3552](https://arxiv.org/abs/1204.3552))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## Linked References
 

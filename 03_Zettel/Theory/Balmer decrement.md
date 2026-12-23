@@ -70,30 +70,24 @@ $$E(B-V)_{\text{star}} \simeq 0.44\, E(B-V)_{\text{gas}}$$
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-093.png](../../assets/images/obs_rad-093.png)
+![obs rad-093](../../assets/images/obs_rad-093.png)
 *Balmer decrement definition: ratio of H-alpha (6563 A) to H-beta (4861 A) flux.*
 
-![obs_rad-094.png](../../assets/images/obs_rad-094.png)
+![obs rad-094](../../assets/images/obs_rad-094.png)
 *Case B recombination theory: intrinsic ratio (H-alpha / H-beta)_0 = 2.86 (for T = 10000 K).*
 
-![obs_rad-095.png](../../assets/images/obs_rad-095.png)
+![obs rad-095](../../assets/images/obs_rad-095.png)
 *Obs2 / Obs5 exam question: Calculating color excess E(B - V) from Balmer decrement.*
 
-![obs_rad-096.png](../../assets/images/obs_rad-096.png)
+![obs rad-096](../../assets/images/obs_rad-096.png)
 *Formula: E(B - V) = [2.5 / (k(H-beta) - k(H-alpha))] * log10 [ (F_Ha / F_Hb)_obs / 2.86 ].*
+
+
 
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Balmer series**. "The Balmer series, or Balmer lines in atomic physics, is one of a set of six named series describing the spectral line emissions of the hydrogen atom. The Balmer series is calculated using the Balmer formula, an empirical equation discovered by Johann Balmer in 1885." ([Wikipedia](https://en.wikipedia.org/wiki/Balmer_series))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BPT diagram]]
@@ -109,4 +103,5 @@ $$E(B-V)_{\text{star}} \simeq 0.44\, E(B-V)_{\text{gas}}$$
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

@@ -56,7 +56,7 @@ and at last scattering $d_M \approx 2c/(H_0\Omega_m^{1/2}) \approx 15.65$ Gpc (p
 
 ## Figure 0.1
 
-![obscos_notes_s0_p030.png](../../assets/images/obscos_notes_s0_p030.png)
+![obscos notes s0 p030](../../assets/images/obscos_notes_s0_p030.png)
 *Comoving distance (vertical) and angular diameter distance (horizontal width) against redshift for $\Omega_0 = 1$, an open $\Omega_0 = 0.2$ model, and a flat $\Omega_M = 0.2$, $\Omega_\Lambda = 0.8$ model; ticks mark redshifts up to the horizon (course notes, Section 0, p. 0.30, Figure 0.1, from Coles and Lucchin; Rodighiero slides, Chapter 0, slide 55).*
 
 the notes' reading (p. 0.30): $\Lambda$ "stretches" the radial distance at fixed $z$ compared with flat matter-only; an open universe does too; the flat $\Lambda$ model has intermediate radial stretching but very large transverse stretching, "such that a given angular size subtends a very large proper-size source."
@@ -112,13 +112,7 @@ so $d_L\, d_A = d_M^2$.
 - benchmark table recomputed with stated cosmologies (old one mixed $H_0 = 67.4$ and 70 values); particle horizon corrected from 14.4 to 14.2 Gpc (with radiation); added the notes' derivation (0.16)-(0.19), the (0.26) approximation and its error, Figure 0.1, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Comoving and proper distances**. "In standard cosmology, comoving distance and proper distance (or physical distance) are two closely related distance measures used by cosmologists to define distances between objects. Comoving distance factors out the expansion of the universe, giving a distance that does not change in time except due to local factors, such as the motion of a galaxy within a cluster." ([Wikipedia](https://en.wikipedia.org/wiki/Comoving_and_proper_distances))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Angular diameter distance]]

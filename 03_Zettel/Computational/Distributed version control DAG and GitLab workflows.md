@@ -31,17 +31,21 @@ collaborative research packages (`daneel`) use GitLab automated pipelines (`.git
 
 ## see also
 
-- Computational Astrophysics
-- 02 Version Control with Git and GitLab
+- [[Computational_Astrophysics_MOC]]
+- [[02_Version_Control_with_Git_and_GitLab]]
 - [[Modular Python packaging and scientific software architecture]]
 - [[Linux containers and Docker architecture in astrophysics]]
 
 
+
+## Vault Connections
+
+- **Prof source**: POD_CA25_Laboratory_Git.pdf, slides 4 to 18 and 71 to 78
 
 ## Linked References
 
 - [[Linux containers and Docker architecture in astrophysics]]
 - [[Modular Python packaging and scientific software architecture]]
-- Computational Astrophysics
+- [[Computational_Astrophysics_MOC]]
 
 

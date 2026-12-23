@@ -104,13 +104,7 @@ FTCS is the conceptual key to the rest of computational PDE work:
 - [[Mathematical_Numerical_Methods_MOC]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **FTCS scheme**. "In numerical analysis, the FTCS (forward time-centered space) method is a finite difference method used for numerically solving the heat equation and similar parabolic partial differential equations. It is a first-order method in time, explicit in time, and is conditionally stable when applied to the heat equation." ([Wikipedia](https://en.wikipedia.org/wiki/FTCS_scheme))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Boundary value PDEs and iteration]]
@@ -118,4 +112,5 @@ FTCS is the conceptual key to the rest of computational PDE work:
 - [[Stability and the Courant condition]]
 - [[When to use implicit schemes]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

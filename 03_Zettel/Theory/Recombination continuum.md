@@ -58,7 +58,7 @@ both contribute simultaneously; their sum is the smooth nebular continuum.
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig6-01_the_recombination_continumm_for_the_three.png](../../assets/images/spec_notes_fig6-01_the_recombination_continumm_for_the_three.png)
+![spec notes fig6-01 the recombination continumm for the three](../../assets/images/spec_notes_fig6-01_the_recombination_continumm_for_the_three.png)
 *Figure 6.1 of Ciroi's notes: The recombination continuum for the three sequences of the hydrogen atom. A temperature $T_e = 10^4$ K is assumed.* (notes p. 82)
 <!-- /spec-figures -->
 
@@ -74,18 +74,12 @@ both contribute simultaneously; their sum is the smooth nebular continuum.
 - [[Continuum opacity sources]]
 - [[H II region spectroscopy]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 81, 82, 84, 104
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Carrier generation and recombination**. "In solid-state physics of semiconductors, carrier generation and carrier recombination are processes by which mobile charge carriers (electrons and electron holes) are created and eliminated. Carrier generation and recombination processes are fundamental to the operation of many optoelectronic semiconductor devices, such as photodiodes, light-emitting diodes and laser diodes." ([Wikipedia](https://en.wikipedia.org/wiki/Carrier_generation_and_recombination))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Balmer continuum]]
@@ -98,4 +92,5 @@ both contribute simultaneously; their sum is the smooth nebular continuum.
 - [[Recombination rate]]
 - [[Two-photon emission]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

@@ -22,6 +22,8 @@ broad-band photometry tells you a star's luminosity and effective temperature. o
 | median radius error | 1.2% | 1.4% |
 
 
+![2610.01931 fig6 evolutionary state boxplot](../../assets/images/2610.01931_fig6_evolutionary_state_boxplot.png)
+*vines & ware (2026), fig. 6. log axis; the box medians (36/21) differ slightly from the 37%/19% in the text.*
 
 the age error roughly halves past the turnoff while mass and radius do not care. the headline "30% age scatter" is therefore an average over two very different regimes.
 

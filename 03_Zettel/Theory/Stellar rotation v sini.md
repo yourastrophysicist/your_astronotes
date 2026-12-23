@@ -4,7 +4,7 @@ title: "Stellar rotation v sini"
 ---
 # stellar rotation v sin i
 
-if a star rotates with equatorial velocity $v$, different parts of the visible hemisphere have different line-of-sight velocity components, with the approaching limb contributing blueshifted absorption and the receding limb contributing redshifted absorption. the integrated profile is the convolution of the local profile with a **rotation kernel** spanning $\pm v\sin i$, where $i$ is the inclination of the rotation axis to the line of sight. spectroscopy gives only the projected combination $v\sin i$. the actual equatorial $v$ requires an independent inclination measurement.
+if a star rotates with equatorial velocity $v$, different parts of the visible hemisphere have different line-of-sight velocity components, with the approaching limb contributing blueshifted absorption and the receding limb contributing redshifted absorption. the integrated profile is the convolution of the local profile with a **rotation kernel** spanning $\pm v\sin i$, where $i$ is the inclination of the rotation axis to the line of sight. spectroscopy gives only the projected combination $v\sin i$; the actual equatorial $v$ requires an independent inclination measurement.
 
 ## the rotation broadening kernel
 
@@ -47,18 +47,7 @@ at moderate $v\sin i$ (5-20 km/s) the rotation kernel can be confused with **mac
 - $v\sin i$ traces stellar evolution: angular momentum loss on the main sequence, conservation on the giant branch.
 - it sets a floor on RV precision and abundance precision.
 - combined with rotational period from photometry (spots), $v\sin i$ gives stellar inclination.
-- in clusters, rotation distributions trace age and binary history. in stellar populations, fast rotators may produce extended turn-offs in the [[Color-magnitude diagrams of clusters]].
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Stellar rotation|500](https://commons.wikimedia.org/wiki/Special:FilePath/Achernar.svg?width=600)
-*Shape of w:en:Achernar. there is a disk of gas near equator* ([Commons file page](https://commons.wikimedia.org/wiki/File:Achernar.svg), Fred the Oyster iThe source code of this SVG is valid. This vector image was created with Adobe Illustrator by v., CC BY-SA 4.0, as used on the Wikipedia article [Stellar rotation](https://en.wikipedia.org/wiki/Stellar_rotation))
-
-- **Stellar rotation**. "Stellar rotation is the angular motion of a star about its axis. The rate of rotation can be measured from the spectrum of the star, or by timing the movements of active features on the surface. The rotation of a star produces an equatorial bulge due to centrifugal force." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_rotation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
+- in clusters, rotation distributions trace age and binary history; in stellar populations, fast rotators may produce extended turn-offs in the [[Color-magnitude diagrams of clusters]].
 
 ## see also
 - [[Atmospheric parameters Teff log g feh vmicro]]

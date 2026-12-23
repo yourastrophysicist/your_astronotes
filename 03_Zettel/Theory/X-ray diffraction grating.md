@@ -5,7 +5,7 @@ title: "X-ray diffraction grating"
 Contrary to visible light, in X-ray astronomy it is possible to obtain a spectrum with a detector
 	because we can **distinguish photons by energy**
 		but to have a spectrum with **high resolution**, gratings are needed
-![Screenshot 2026-04-07 at 01.59.06.png](../../assets/images/Screenshot%202026-04-07%20at%2001.59.06.png)
+![Screenshot 2026-04-07 at 01.59.06](../../assets/images/Screenshot%202026-04-07%20at%2001.59.06.png)
 
 X-ray Diffraction Gratings (XrDG) are placed at the **exit aperture** of a focusing optic,
 	that is in the focused beam
@@ -71,7 +71,7 @@ This formula shows that it is possible to improve the resolving power
 ---
 
 ## Rowland circle
-![Screenshot 2026-04-07 at 01.59.39.png](../../assets/images/Screenshot%202026-04-07%20at%2001.59.39.png)
+![Screenshot 2026-04-07 at 01.59.39](../../assets/images/Screenshot%202026-04-07%20at%2001.59.39.png)
 Gratings are placed in a **converging beam** instead of a parallel beam
 	the consequence is that both the incidence and dispersion angle
 		vary across the grating
@@ -82,7 +82,7 @@ The best solution is the **Rowland circle**:
 	a circle of radius $R$ that lies tangent to a concave curved diffraction grating of radius $2R$
 		the groove density is constant when projected on the plane tangent to the grating
 
-![Screenshot 2026-04-07 at 01.59.39.png](../../assets/images/Screenshot%202026-04-07%20at%2001.59.39.png)
+![Screenshot 2026-04-07 at 01.59.39](../../assets/images/Screenshot%202026-04-07%20at%2001.59.39.png)
 ---
 
 ## Instruments
@@ -91,25 +91,16 @@ The best solution is the **Rowland circle**:
 	made by 192 grating facets (MEG)
 		covers $0.4$–$5~\text{keV}$ (about $31$–$2.5~\mathring{A}$)
 			with a resolution of $0.023~\mathring{A}$
-![Screenshot 2026-04-07 at 02.00.36.png](../../assets/images/Screenshot%202026-04-07%20at%2002.00.36.png)
+![Screenshot 2026-04-07 at 02.00.36](../../assets/images/Screenshot%202026-04-07%20at%2002.00.36.png)
 
 **XMM-Newton RGS** (reflection):
 	made by 182 identical gratings blazed at $15~\mathring{A}$
 		covers $5$–$35~\mathring{A}$
 			with a resolution of about $0.06~\mathring{A}$
-![Screenshot 2026-04-07 at 02.00.58.png](../../assets/images/Screenshot%202026-04-07%20at%2002.00.58.png)
+![Screenshot 2026-04-07 at 02.00.58](../../assets/images/Screenshot%202026-04-07%20at%2002.00.58.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Diffraction grating|500](https://commons.wikimedia.org/wiki/Special:FilePath/Diffraction_grating.jpg?width=600)
-*World's largest multilayer dielectric diffraction grating in 2005* ([Commons file page](https://commons.wikimedia.org/wiki/File:Diffraction_grating.jpg), The original uploader was Deglr6328 at English Wikipedia., Public domain, as used on the Wikipedia article [Diffraction grating](https://en.wikipedia.org/wiki/Diffraction_grating))
-
-- **Diffraction grating**. "In optics, a diffraction grating is a grating with a periodic structure of appropriate scale so as to diffract light, or another type of electromagnetic radiation, into several beams traveling in different directions (i.e., different diffraction angles) known as diffracted orders. The emerging coloration is a form of structural coloration." ([Wikipedia](https://en.wikipedia.org/wiki/Diffraction_grating))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[A Brief History of X-ray and Gamma-ray Missions]]
@@ -117,4 +108,5 @@ The best solution is the **Rowland circle**:
 - [[Point Spread Function (PSF)]]
 - [[Telescope resolving power]]
 - [[Lab_High-Energy_MOC]]
+
 

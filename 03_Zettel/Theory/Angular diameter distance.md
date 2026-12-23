@@ -53,10 +53,10 @@ my check, astropy `Planck18` (flat, $H_0 = 67.66$, $\Omega_m = 0.3097$):
 
 the numerical maximum is at $z = 1.59$ (my check). with the course values (70, 0.3, 0.7) all $d_A$ are about 3% smaller and the peak is at $z = 1.6$, $1748$ Mpc (my check).
 
-![obscos_notes_s0_p025a.png](../../assets/images/obscos_notes_s0_p025a.png)
+![obscos notes s0 p025a](../../assets/images/obscos_notes_s0_p025a.png)
 *Mean angular size (milliarcsec) of a class of cosmic sources against redshift with curves for $\Omega_0 = 0, 1, 2$ and the steady-state model (SS); Euclidean expectation dashed. the angular size stops decreasing and even grows again for high matter density (course notes, Section 0, p. 0.25; Rodighiero slides, Chapter 0, slide 40).*
 
-![obs_dist-68.png](../../assets/images/obs_dist-68.png)
+![obs dist-68](../../assets/images/obs_dist-68.png)
 *$D_A/D_H$ against $z$ for $(\Omega_M, \Omega_\Lambda) = (1,0), (0.05,0), (0.2,0.8), (0.3,0.7)$, after Hogg 1999; turnover near $z \sim 1$-$1.5$ and the rule of thumb of about 8 kpc per arcsec at $z \gtrsim 1.5$ (distance lecture slides, slide 68).*
 
 physical reason: at high $z$ the universe was smaller, so the object was close to us (in proper distance) when it emitted the light we see now.
@@ -136,13 +136,7 @@ between $z = 1$ and $z = 3$ one arcsecond is always about 8 kpc. the resolution 
 - table recomputed with one stated cosmology (old values mixed $H_0 = 70$ and 67.4, and the $z = 1100$ row mixed Gpc and Mpc); CMB section fixed: the acoustic angle is about $0.6°$ and uses $d_M$ with the comoving ruler (old text gave $1°$ from $150$ Mpc$/d_A$), first peak $\ell \approx 220$; added professor definition and derivation, figures, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Angular diameter distance**. "In astronomy, angular diameter distance is a distance (in units of length) defined in terms of an object's physical size (also in units of length)," ([Wikipedia](https://en.wikipedia.org/wiki/Angular_diameter_distance))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Comoving vs proper coordinates]]

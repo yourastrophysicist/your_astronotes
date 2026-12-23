@@ -57,9 +57,12 @@ where $b_g$ is the linear galaxy bias factor.
 - see also [[Large-scale structure of the present-day universe]] and [[Observational_Cosmology_MOC]].
 
 ## See Also
-- 08 Galaxy Clustering Point Processes and Shot Noise
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[08_Galaxy_Clustering_Point_Processes_and_Shot_Noise]]
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
 - [[Feldman-Kaiser-Peacock optimal weighting for galaxy surveys]]
+
+
 
 ## Vault Connections
 
@@ -73,3 +76,4 @@ where $b_g$ is the linear galaxy bias factor.
 
 - [[Feldman-Kaiser-Peacock optimal weighting for galaxy surveys]]
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
+- [[Astro-Statistics_and_Cosmology_MOC]]

@@ -52,10 +52,10 @@ symbiotics offer an unusual window into:
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide31_example_of_symbiotic_star_ci.png](../../assets/images/spec_slide31_example_of_symbiotic_star_ci.png)
+![spec slide31 example of symbiotic star ci](../../assets/images/spec_slide31_example_of_symbiotic_star_ci.png)
 *Symbiotic star CI Cyg, Ciroi's slides* (slide 31)
 
-![wiki_Artists_Impression_of_R_Aquarii_A_Symbiotic_Star.png](../../assets/images/wiki_Artists_Impression_of_R_Aquarii_A_Symbiotic_Star.png)
+![wiki Artists Impression of R Aquarii A Symbiotic Star](../../assets/images/wiki_Artists_Impression_of_R_Aquarii_A_Symbiotic_Star.png)
 *lead figure of the Wikipedia article [Symbiotic binary](https://en.wikipedia.org/wiki/Symbiotic_binary). [Artists Impression of R Aquarii, A Symbiotic Star.jpg](https://commons.wikimedia.org/wiki/File:Artists_Impression_of_R_Aquarii%2C_A_Symbiotic_Star.jpg), NASA, ESA, and D. Berry (STScI), Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -68,24 +68,16 @@ symbiotics offer an unusual window into:
 - [[Type Ia supernovae as standard candles]]
 - [[Stellar spectra and spectral classification]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Symbiotic binary|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artists_Impression_of_R_Aquarii%2C_A_Symbiotic_Star.jpg?width=600)
-*A 3D Rendering of the star R Aquarii, a symbiotic star, during an outburst* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artists_Impression_of_R_Aquarii,_A_Symbiotic_Star.jpg), NASA, ESA, and D. Berry (STScI), Public domain, as used on the Wikipedia article [Symbiotic binary](https://en.wikipedia.org/wiki/Symbiotic_binary))
-
-- **Symbiotic binary**. "A symbiotic binary is a type of binary star system, often simply called a symbiotic star. They usually contain a white dwarf with a companion red giant. The cool giant star loses material via Roche lobe overflow or through its stellar wind, which flows onto the hot compact star, usually via an accretion disk." ([Wikipedia](https://en.wikipedia.org/wiki/Symbiotic_binary))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Emission line stars]]
 - [[Galactic novae spectroscopy]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

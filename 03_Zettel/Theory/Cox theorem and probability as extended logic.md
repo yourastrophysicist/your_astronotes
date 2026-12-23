@@ -14,18 +14,18 @@ Richard T. Cox (1946) established that probability theory is the unique mathemat
 
 ## Derivation of Product and Sum Rules
 
-Let $AB$ denote the logical conjunction ($A \text{ and } B$). The plausibility of $AB$ given background information $I$, written $(AB\midI)$, must depend on $(B\midI)$ and the plausibility of $A$ given that $B$ is true, $(A\midBI)$:
-$$(AB\lvert I) = F[(A\rvertBI), (B\midI)]$$
+Let $AB$ denote the logical conjunction ($A \text{ and } B$). The plausibility of $AB$ given background information $I$, written $(AB \mid I)$, must depend on $(B \mid I)$ and the plausibility of $A$ given that $B$ is true, $(A \mid BI)$:
+$$(AB \mid I) = F[(A \mid BI), (B \mid I)]$$
 
 By associativity of conjunction, $A(BC) = (AB)C$, the functional equation for $F$ satisfies:
 $$F[F(x, y), z] = F[x, F(y, z)]$$
 
 Cox proved that the only continuous, strictly monotonic solution to this functional associativity equation is isomorphic to multiplication:
-$$w(AB\lvert I) = w(A\rvertBI) w(B\midI)$$
+$$w(AB \mid I) = w(A \mid BI) w(B \mid I)$$
 where $w$ is a positive, continuous, strictly monotonic rescaling of plausibility.
 
-Applying consistency to negation $\neg A$, where the plausibility of $\neg A$ is a function $S(w(A\midI))$, leads to the complementary sum rule:
-$$w^m(A\lvert I) + w^m(\neg A\rvertI) = 1$$
+Applying consistency to negation $\neg A$, where the plausibility of $\neg A$ is a function $S(w(A \mid I))$, leads to the complementary sum rule:
+$$w^m(A \mid I) + w^m(\neg A \mid I) = 1$$
 
 Setting the arbitrary exponent $m = 1$ establishes standard Kolmogorov normalization without invoking set-theoretic measure theory:
 $$P(AB \mid I) = P(A \mid BI) P(B \mid I)$$
@@ -43,16 +43,20 @@ In observational astrophysics, identifying $A$ with a physical hypothesis or par
 $$P(\theta \mid D, I) = \frac{P(D \mid \theta, I) P(\theta \mid I)}{P(D \mid I)}$$
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 01 Plausible Reasoning Cox Theorem and Bayesian Foundations
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations]]
 - [[Maximum likelihood versus maximum a posteriori estimation]]
 - [[Frequentist confidence intervals versus Bayesian credible regions]]
 
 
 
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 10 to 18 and notes_liguori_astrostatistics.pdf, pp. 1 to 9
+
 ## Linked References
 
 - [[Frequentist confidence intervals versus Bayesian credible regions]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

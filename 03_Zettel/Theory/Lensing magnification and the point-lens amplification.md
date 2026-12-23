@@ -49,7 +49,7 @@ signatures that separate lensing from stellar variability (p. 2.41; Enia Lesson 
 
 ## figures
 
-![obscos_notes_s2_p127.png](../../assets/images/obscos_notes_s2_p127.png)
+![obscos notes s2 p127](../../assets/images/obscos_notes_s2_p127.png)
 *Point-lens microlensing geometry: a source crossing the Einstein ring along straight tracks with impact parameters $p$ from 0.1 to 1.1 (in units of $\theta_E$), and the corresponding symmetric light curves in magnitudes versus $t/t_E$ (course notes, Section 2, Fig. 19, p. 2.42).*
 
 ## the flux conservation theorem
@@ -80,7 +80,7 @@ likely oral questions:
 - [[Gravitational lensing - intro]]
 - [[Lens equation and Einstein radius]]
 - [[Critical curves and caustics]]
-- Microlensing parallax, the Einstein crossing time and how the lens mass is obtained
+- [[Microlensing parallax, the Einstein crossing time and how the lens mass is obtained]]
 - [[Microlensing history from Einstein and Eddington to Paczynski 1986 and the dark matter surveys]]
 - [[Surface brightness dimming]]
 - [[Observational_Cosmology_MOC]]

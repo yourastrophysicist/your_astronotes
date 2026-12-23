@@ -4,7 +4,7 @@ title: "Stellar nucleosynthesis"
 ---
 stars are the nuclear crucibles of the cosmos. through thermonuclear fusion in their searing cores, stars synthesize heavy elements from primordial hydrogen and helium, releasing the binding energy that powers stellar luminosity and halts gravitational collapse.
 
-![stellar-25.png](../../assets/images/stellar-25.png)
+![stellar-25](../../assets/images/stellar-25.png)
 
 ---
 
@@ -18,7 +18,7 @@ $$P_{\text{tunnel}} \propto e^{-\sqrt{E_G / E}}, \qquad E_G = 2 m_r c^2 (\pi \al
 
 the convolution of the Maxwell-Boltzmann energy distribution with the quantum tunneling probability produces a narrow energy window where reactions occur: the **Gamow peak**.
 
-![stellar-26.png](../../assets/images/stellar-26.png)
+![stellar-26](../../assets/images/stellar-26.png)
 
 ---
 
@@ -34,7 +34,7 @@ $$p + p \to {}^2\text{H} + e^+ + \nu_e \quad (Q = 1.442 \text{ MeV})$$
 followed immediately by rapid proton capture:
 $${}^2\text{H} + p \to {}^3\text{He} + \gamma \quad (Q = 5.49 \text{ MeV})$$
 
-![stellar-27.png](../../assets/images/stellar-27.png)
+![stellar-27](../../assets/images/stellar-27.png)
 
 from ${}^3\text{He}$, the reaction branches into three pathways:
 - **pp-I branch ($\sim 85\%$ in Sun)**:
@@ -52,7 +52,7 @@ from ${}^3\text{He}$, the reaction branches into three pathways:
 $$\boxed{\, 4p \to {}^4\text{He} + 2e^+ + 2\nu_e + 2\gamma \,}$$
 total energy released: $Q = 26.73$ MeV (about $0.7\%$ of the rest mass converted into energy via $E = \Delta m c^2$).
 
-![stellar-28.png](../../assets/images/stellar-28.png)
+![stellar-28](../../assets/images/stellar-28.png)
 
 ---
 
@@ -73,7 +73,7 @@ $${}^{15}\text{N} + p \to {}^{12}\text{C} + {}^4\text{He}$$
 $$\boxed{\, \epsilon_{\text{CNO}} \propto \rho X_H X_{\text{CNO}} \, T^{16 - 18} \,}$$
 a slight increase in core temperature causes an enormous surge in energy output, driving intense core convection.
 
-![stellar-29.png](../../assets/images/stellar-29.png)
+![stellar-29](../../assets/images/stellar-29.png)
 
 ---
 
@@ -91,7 +91,7 @@ further alpha capture produces oxygen:
 $${}^{12}\text{C} + \alpha \to {}^{16}\text{O} + \gamma \quad (Q = 7.16 \text{ MeV})$$
 **temperature sensitivity**: $\epsilon_{3\alpha} \propto \rho^2 Y^3 T^{40}$!
 
-![stellar-30.png](../../assets/images/stellar-30.png)
+![stellar-30](../../assets/images/stellar-30.png)
 
 ---
 
@@ -106,7 +106,7 @@ in stars with $M \ge 8 M_\odot$, the carbon-oxygen core contracts to trigger suc
 ### the iron endpoint:
 ${}^{56}\text{Fe}$ has the maximum binding energy per nucleon ($\approx 8.8$ MeV/nucleon). nuclear fusion beyond iron is **endothermic** (absorbs energy rather than releasing it). when an iron core forms, the star runs out of nuclear fuel, precipitating catastrophic gravitational collapse.
 
-![stellar-31.png](../../assets/images/stellar-31.png)
+![stellar-31](../../assets/images/stellar-31.png)
 
 ---
 
@@ -120,16 +120,7 @@ ${}^{56}\text{Fe}$ has the maximum binding energy per nucleon ($\approx 8.8$ MeV
 - [[BBN_overview]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar nucleosynthesis|500](https://commons.wikimedia.org/wiki/Special:FilePath/Nuclear_energy_generation.svg?width=600)
-*Lead figure of the Wikipedia article Stellar nucleosynthesis* ([Commons file page](https://commons.wikimedia.org/wiki/File:Nuclear_energy_generation.svg), RJHall translator: Manlleus (ca/es), CC BY-SA 3.0, as used on the Wikipedia article [Stellar nucleosynthesis](https://en.wikipedia.org/wiki/Stellar_nucleosynthesis))
-
-- **Stellar nucleosynthesis**. "In astrophysics, stellar nucleosynthesis is the creation of chemical elements by nuclear reactions within stars. Stellar nucleosynthesis has occurred since the original creation of hydrogen, helium and lithium during the Big Bang. As a predictive theory, it yields accurate estimates of the observed abundances of the elements." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_nucleosynthesis))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Alpha-Fe enhancement]]
@@ -140,4 +131,5 @@ ${}^{56}\text{Fe}$ has the maximum binding energy per nucleon ($\approx 8.8$ MeV
 - [[Stellar structure equations]]
 - [[Supernovae and compact remnants]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

@@ -10,7 +10,8 @@ historically important: it was *the* experiment that put the wave theory of ligh
 
 ## the geometry
 
-![Fresnel_double_mirror.svg](../../assets/images/Fresnel_double_mirror.svg)
+![Fresnel double mirror](../../assets/images/Fresnel_double_mirror.svg)
+
 
 a point source $S$ is placed near two mirrors meeting at angle $\alpha$ (typically a few minutes of arc). light from $S$ reflects off each mirror.
 

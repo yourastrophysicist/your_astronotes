@@ -16,7 +16,8 @@ result: the central star is *suppressed*, while the surrounding area is preserve
 
 ## the math
 
-![Coronagraphy.jpg](../../assets/images/Coronagraphy.jpg)
+![Coronagraphy](../../assets/images/Coronagraphy.jpg)
+
 
 unlike nulling, coronagraphy is *non-interferometric*. it suppresses light by absorption, not interference. but the effect is similar: high contrast in a small region.
 

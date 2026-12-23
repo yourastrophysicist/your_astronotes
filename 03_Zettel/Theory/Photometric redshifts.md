@@ -88,30 +88,23 @@ photo-$z$ quality is quantified by two standard metrics evaluated against spectr
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sps-45.png](../../assets/images/obs_sps-45.png)
+![obs sps-45](../../assets/images/obs_sps-45.png)
 *Photometric redshift (photo-z) principles: tracking 4000 A break and Lyman break through filters.*
 
-![obs_sps-46.png](../../assets/images/obs_sps-46.png)
+![obs sps-46](../../assets/images/obs_sps-46.png)
 *Template fitting method (EAZY, BPZ, LePhare) using optimized galaxy SED libraries.*
 
-![obs_sps-47.png](../../assets/images/obs_sps-47.png)
+![obs sps-47](../../assets/images/obs_sps-47.png)
 *Luminosity and redshift priors (Benitez 2000 Bayesian photo-z).*
 
-![obs_sps-48.png](../../assets/images/obs_sps-48.png)
+![obs sps-48](../../assets/images/obs_sps-48.png)
 *Catastrophic photo-z outliers: confusion between 4000 A break and Lyman break (z ~ 0.3 vs z ~ 3).*
 
-![ilbert2005_photoz.png](../../assets/images/ilbert2005_photoz.png)
+![ilbert2005 photoz](../../assets/images/ilbert2005_photoz.png)
 *Photometric redshift precision sigma_z / (1 + z) and outlier rates using LePhare template fitting (Ilbert et al. 2005).*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Photometric redshift**. "A photometric redshift is an estimate for the recession velocity of an astronomical object such as a galaxy or quasar, made without measuring its spectrum." ([Wikipedia](https://en.wikipedia.org/wiki/Photometric_redshift))
-- **The many flavours of photometric redshifts**. "For more that seventy years, the measurements of fluxes of galaxies at different wavelengths and derived colours have been used to estimate their corresponding cosmological distances. From the fields of galaxy and AGN evolution to precision cosmology, the number of scientific projects relying on such distance measurements, called photometric redshifts, have exploded." ([arXiv:1805.12574](https://arxiv.org/abs/1805.12574))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color indices]]
@@ -128,4 +121,5 @@ photo-$z$ quality is quantified by two standard metrics evaluated against spectr
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Astrophysics_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

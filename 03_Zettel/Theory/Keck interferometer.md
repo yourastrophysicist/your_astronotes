@@ -16,7 +16,8 @@ a (now decommissioned) interferometer that combined the two 10m Keck telescopes 
 
 ## the unique features
 
-![Keck_interferometer.png](../../assets/images/Keck_interferometer.png)
+![Keck interferometer](../../assets/images/Keck_interferometer.png)
+
 
 three:
 

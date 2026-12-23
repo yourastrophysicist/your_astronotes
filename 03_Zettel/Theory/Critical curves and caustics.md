@@ -40,10 +40,10 @@ checks:
 
 ## figures
 
-![obscos_notes_s2_p107.png](../../assets/images/obscos_notes_s2_p107.png)
+![obscos notes s2 p107](../../assets/images/obscos_notes_s2_p107.png)
 *Lens plane (critical curves, coloured images) and source plane (diamond caustic plus outer caustic, coloured sources) for an elliptical lens: fold catastrophes (top) and cusp catastrophes (bottom); depending on source position one, three or five images appear (course notes, Section 2, Fig. 8bis, p. 2.22).*
 
-![obscos_enia_l1_s56.png](../../assets/images/obscos_enia_l1_s56.png)
+![obscos enia l1 s56](../../assets/images/obscos_enia_l1_s56.png)
 *Maps of the two eigenvalues of the Jacobian, $\lambda_t = 1-\kappa-\gamma$ and $\lambda_r = 1-\kappa+\gamma$, and of $\det A$ for a simulated lens; below, the zero lines: "critics" in the image plane (tangential and radial) and the corresponding "caustics" in the source plane (A. Enia, Lesson 1, slide 56).*
 
 ## what the professor stresses

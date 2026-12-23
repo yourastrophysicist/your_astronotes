@@ -10,7 +10,7 @@ Wikipedia ([Friedmann equations](https://en.wikipedia.org/wiki/Friedmann_equatio
 
 the professor (notes Section 0, pp. 0.11-0.13; Rodighiero slides, Chapter 0, slides 16-18) lists four: Milne, Einstein-de Sitter, open, closed, each labelled by $k$ and by the [[Deceleration parameter]] $q_0$ (with $q_0 = 0.5$ the flat matter case).
 
-![obscos_notes_s0_p012.png](../../assets/images/obscos_notes_s0_p012.png)
+![obscos notes s0 p012](../../assets/images/obscos_notes_s0_p012.png)
 *Einstein-de Sitter ($k = 0$, $q_0 = 0.5$, $a \propto t^{2/3}$, decelerating forever) and the open model ($k = -1$, $q_0 < 0.5$, tending to the Milne straight line at late times), with sketches of the flat and saddle-shaped geometry (course notes, Section 0, p. 0.12).*
 
 ## the master equation
@@ -118,13 +118,7 @@ the real history passes through them in sequence (notes p. 0.31): radiation $t^{
 - added missing $1/c$ in the parametric time of open and closed models; added $H_\Lambda = c\sqrt{\Lambda/3}$; flagged the notes' $\exp(\Lambda t/3)$ as dimensionally wrong; added the four models of notes section 0.4 with $q_0$ labels, figure, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Friedmann equations**. "The Friedmann equations, also known as the Friedmann–Lemaître (FL) equations, are a set of equations in physical cosmology that govern cosmic expansion in homogeneous and isotropic models of the universe within the context of general relativity." ([Wikipedia](https://en.wikipedia.org/wiki/Friedmann_equations))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[GR Friedmann with Lambda]]

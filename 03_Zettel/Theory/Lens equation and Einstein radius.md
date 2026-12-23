@@ -30,7 +30,7 @@ assumptions (notes p. 2.7): RW geometry everywhere except in a thin lens plane; 
 
 1. **geometry on the source plane** (Fig. 5). the image direction $\theta$ projects to a length $\theta D_S$; the true source to $\beta D_S$; the bent ray is displaced by $\hat\alpha D_{DS}$. so $\theta D_S = \beta D_S + \hat\alpha D_{DS}$ ([2.8]).
 2. **define the reduced deflection**: divide by $D_S$, $\alpha \equiv \hat\alpha\, D_{DS}/D_S$ ([2.9]), giving $\beta = \theta - \alpha$.
-3. **insert the deflection of a symmetric lens**: $\hat\alpha = 4GM(<\xi)/(c^2\xi)$ with $\xi = D_D\theta$ (only the mass inside the impact parameter counts, [2.6]). then $\alpha = \frac{D_{DS}}{D_S}\frac{4GM}{c^2 D_D\theta} = \theta_E^2/\theta$.
+3. **insert the deflection of a symmetric lens**: $\hat\alpha = 4GM(< \xi)/(c^2\xi)$ with $\xi = D_D\theta$ (only the mass inside the impact parameter counts, [2.6]). then $\alpha = \frac{D_{DS}}{D_S}\frac{4GM}{c^2 D_D\theta} = \theta_E^2/\theta$.
 4. **aligned source**, $\beta = 0$: $\theta^2 = \theta_E^2$ for every azimuth, a ring of radius $\theta_E$.
 5. **misaligned source**: multiply by $\theta$, $\theta^2 - \beta\theta - \theta_E^2 = 0$, roots $\theta_\pm$.
 
@@ -56,10 +56,10 @@ $D' = 2$ Gpc corresponds to $D_D \approx D_{DS} \approx 1$ Gpc, $D_S \approx 2$ 
 
 ## figures
 
-![obscos_notes_s2_p093.png](../../assets/images/obscos_notes_s2_p093.png)
+![obscos notes s2 p093](../../assets/images/obscos_notes_s2_p093.png)
 *Thin-lens geometry: source S, lens with impact parameter $\xi$, observer O, total deflection $\hat\alpha$, reduced deflection $\alpha$, with $\theta = \alpha + \beta$ and $\alpha D_S = \hat\alpha D_{DS}$ (course notes, Section 2, Fig. 5, p. 2.8).*
 
-![obscos_notes_s2_p097.png](../../assets/images/obscos_notes_s2_p097.png)
+![obscos notes s2 p097](../../assets/images/obscos_notes_s2_p097.png)
 *Images of an extended source by a point lens as the source approaches the lens, from (a) to (d); the dashed circle is the Einstein ring, the two images lie on opposite sides, one inside and one outside it (course notes, Section 2, Fig. 6, p. 2.12).*
 
 ## what the professor stresses
@@ -92,7 +92,7 @@ likely oral questions:
 - [[Singular isothermal sphere lens]]
 - [[Lensing potential, convergence and shear]]
 - [[Angular diameter distance]]
-- Microlensing parallax, the Einstein crossing time and how the lens mass is obtained
+- [[Microlensing parallax, the Einstein crossing time and how the lens mass is obtained]]
 - [[Observational_Cosmology_MOC]]
 
 ## sources

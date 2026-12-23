@@ -51,7 +51,7 @@ with $\omega$ the scattering fraction (albedo).
 <!-- spec-figures -->
 ## Figures
 
-![wiki_Black_body.png](../../assets/images/wiki_Black_body.png)
+![wiki Black body](../../assets/images/wiki_Black_body.png)
 *[Black body.svg](https://commons.wikimedia.org/wiki/File:Black_body.svg), Darth Kule, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -68,18 +68,12 @@ with $\omega$ the scattering fraction (albedo).
 - [[Statistical equilibrium equations]]
 - [[Two-level atom]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 37, 38, 39, 40
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Source function**. "The source function is a characteristic of a stellar atmosphere, and in the case of no scattering of photons, describes the ratio of the emission coefficient to the absorption coefficient. It is a measure of how photons in a light beam are removed and replaced by new photons by the material it passes through. Its units in the cgs-system are erg s−1 cm−2 sr−1 Hz−1 and in SI are W m−2 sr−1 Hz−1 ." ([Wikipedia](https://en.wikipedia.org/wiki/Source_function))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Continuum opacity sources]]
@@ -93,4 +87,5 @@ with $\omega$ the scattering fraction (albedo).
 - [[Stellar atmosphere structure]]
 - [[Thermal continuum from stellar photosphere]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

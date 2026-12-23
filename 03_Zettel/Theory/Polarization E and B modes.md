@@ -12,7 +12,7 @@ the professor (course notes, Section 6; Chapter 6-b slides, slide 25): polarisat
 
 ## physical origin: Thomson scattering of a quadrupole
 
-Thomson scattering has differential cross-section $d\sigma/d\Omega \propto \mid \hat\epsilon_{\rm in}\cdot\hat\epsilon_{\rm out}\vert^2$. If an electron sees an isotropic or purely dipole radiation field, orthogonal polarisations cancel and the scattered light is unpolarised. Only a **quadrupole** ($\ell = 2$) anisotropy produces net linear polarisation. Before decoupling, frequent scattering isotropises the photon field and erases the quadrupole; during the brief window of decoupling (and again during reionisation), the photon mean free path grows, velocity gradients generate a quadrupole, and Thomson scattering imprints linear polarisation.
+Thomson scattering has differential cross-section $d\sigma/d\Omega \propto \lvert\hat\epsilon_{\rm in}\cdot\hat\epsilon_{\rm out}\rvert^2$. If an electron sees an isotropic or purely dipole radiation field, orthogonal polarisations cancel and the scattered light is unpolarised. Only a **quadrupole** ($\ell = 2$) anisotropy produces net linear polarisation. Before decoupling, frequent scattering isotropises the photon field and erases the quadrupole; during the brief window of decoupling (and again during reionisation), the photon mean free path grows, velocity gradients generate a quadrupole, and Thomson scattering imprints linear polarisation.
 
 ## E-modes vs B-modes
 
@@ -57,18 +57,6 @@ Thomson scattering has differential cross-section $d\sigma/d\Omega \propto \mid 
 - [[Cosmological inflation]]
 - [[Observational_Cosmology_MOC]]
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Cosmic microwave background|500](https://commons.wikimedia.org/wiki/Special:FilePath/Cosmic_Microwave_Background_%28CMB%29.jpeg?width=600)
-*This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature fluctuations that correspond to regions of slightly different densities* ([Commons file page](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_%28CMB%29.jpeg), ESA and the Planck Collaboration, CC BY 4.0, as used on the Wikipedia article [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-
-- **Cosmic microwave background**. "The cosmic microwave background (CMB, CMBR), or relic radiation, is microwave radiation that fills all space in the observable universe. With a standard optical telescope, the background space between stars and galaxies is almost completely dark. However, a sufficiently sensitive radio telescope detects a faint background glow that is almost uniform and is not associated with any star, galaxy, or other object." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmic_microwave_background))
-- **Cosmic Microwave Background Anisotropies**. "Cosmic microwave background (CMB) temperature anisotropies have and will continue to revolutionize our understanding of cosmology." ([arXiv:astro-ph/0110414](https://arxiv.org/abs/astro-ph/0110414))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[CMB - discovery and blackbody spectrum]]

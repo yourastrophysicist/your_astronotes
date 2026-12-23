@@ -22,7 +22,8 @@ where $B$ is the longest baseline. a few useful values:
 
 ## Young's fringes
 
-![Interferometry_equation_sheet.svg](../../assets/images/Interferometry_equation_sheet.svg)
+![Interferometry equation sheet](../../assets/images/Interferometry_equation_sheet.svg)
+
 
 fringe spacing on a screen at distance $L$ from a slit pair separated by $d$:
 $$\Delta y = \frac{\lambda L}{d}$$
@@ -239,4 +240,3 @@ $$\chi(\lambda)=\chi_0+\mathrm{RM}\lambda^2$$
 
 - [[Astronomical_Interferometry_MOC]]
 - [[Interferometry course intro]]
-- [[Interferometry exam rules]]

@@ -16,7 +16,7 @@ consequence: spectroscopic exposures are far more often read-noise-limited than 
 
 ## emission-line S/N scaling with exposure time
 
-for an emission line of accumulated signal $S_{\rm line}$ sitting on a continuum $S_{\rm cont}$ plus sky background $S_{\rm sky}$, all accumulated counts scale linearly with exposure time $t$ (note: physical flux in $\text{erg cm}^{-2}\text{ s}^{-1}\text{Å}^{-1}$ does not grow with $t$; accumulated photoelectrons do).
+for an emission line of accumulated signal $S_{\rm line}$ sitting on a continuum $S_{\rm cont}$ plus sky background $S_{\rm sky}$, all accumulated counts scale linearly with exposure time $t$ (note: physical flux in $\text{erg cm}^{-2}\text{ s}^{-1}\text{ Å}^{-1}$ does not grow with $t$; accumulated photoelectrons do).
 
 in the shot-noise-limited regime, the continuum noise is:
 $$\sigma_{\rm cont} = \sqrt{S_{\rm cont} + S_{\rm sky}} \propto \sqrt{t}$$
@@ -27,7 +27,7 @@ example (slide 41): at exposure time $t$, $S_{\rm line} = 200$, $S_{\rm cont} = 
 
 ## course figure
 
-![obs26_ccd-41.png](../../assets/images/obs26_ccd-41.png)
+![obs26 ccd-41](../../assets/images/obs26_ccd-41.png)
 *Emission-line S/N scaling in accumulated signal when doubling exposure time (Cassata, Observational Astrophysics 2026, slide 41).*
 
 ## see also

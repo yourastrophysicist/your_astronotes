@@ -18,7 +18,7 @@ $$v = H_0\, d \quad\Rightarrow\quad d[\text{Mpc}] \approx \frac{cz}{H_0}$$
 in terms of distance modulus (Cassata slide 55, fixed in 2026 for $d$ in Mpc):
 $$DM = 5\log_{10}(d[\text{pc}]) - 5 = 5\log_{10}\!\left(\frac{cz}{H_0}\right) + 25$$
 
-![obs26_dist-55.png](../../assets/images/obs26_dist-55.png)
+![obs26 dist-55](../../assets/images/obs26_dist-55.png)
 *Hubble law distance modulus $DM = 5\log(cz/H_0) + 25$ for $d$ in Mpc and high-z deviation from low-z extrapolation (Cassata, Observational Astrophysics 2026, slide 55).*
 
 with current values $H_0 \approx 67.5$ to $73$ km/s/Mpc (Cassata slide 56; a 10% error on $H_0$ produces a 10% error on $d$ and a 20% error on $L$ via $\Delta L/L = 2\Delta d/d$). Hubble's 1929 estimate was $H_0 = 500$ km/s/Mpc due to underestimated distances (slide 51).
@@ -106,54 +106,44 @@ Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 45-62)
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_dist-57.png](../../assets/images/obs_dist-57.png)
+![obs dist-57](../../assets/images/obs_dist-57.png)
 *Edwin Hubble 1929: linear velocity-distance relation v = H_0 * d.*
 
-![obs_dist-58.png](../../assets/images/obs_dist-58.png)
+![obs dist-58](../../assets/images/obs_dist-58.png)
 *Hubble constant H_0: expansion rate of the local universe in km/s/Mpc.*
 
-![obs_dist-59.png](../../assets/images/obs_dist-59.png)
+![obs dist-59](../../assets/images/obs_dist-59.png)
 *Cosmological redshift z = (lambda_obs - lambda_rest) / lambda_rest.*
 
-![obs_dist-60.png](../../assets/images/obs_dist-60.png)
+![obs dist-60](../../assets/images/obs_dist-60.png)
 *Linear Hubble law regime: d = c * z / H_0 for z << 1.*
 
-![obs_dist-61.png](../../assets/images/obs_dist-61.png)
+![obs dist-61](../../assets/images/obs_dist-61.png)
 *Peculiar velocity v_pec contamination at low redshifts (z < 0.02).*
 
-![obs_dist-62.png](../../assets/images/obs_dist-62.png)
+![obs dist-62](../../assets/images/obs_dist-62.png)
 *Virgo-centric infall and Great Attractor bulk flow corrections.*
 
-![obs_dist-63.png](../../assets/images/obs_dist-63.png)
+![obs dist-63](../../assets/images/obs_dist-63.png)
 *Cosmological luminosity distance d_L(z) in FLRW metric.*
 
-![obs_dist-64.png](../../assets/images/obs_dist-64.png)
+![obs dist-64](../../assets/images/obs_dist-64.png)
 *Modern Hubble tension: SH0ES distance ladder (H_0 = 73.04 km/s/Mpc) vs Planck CMB (H_0 = 67.4 km/s/Mpc).*
 
-![obs_dist-65.png](../../assets/images/obs_dist-65.png)
+![obs dist-65](../../assets/images/obs_dist-65.png)
 *Obs2 exam question: Detailed model answer on Hubble flow and cosmological distance determination.*
 
-![obs_dist-66.png](../../assets/images/obs_dist-66.png)
+![obs dist-66](../../assets/images/obs_dist-66.png)
 *Lookback time and cosmic expansion history.*
 
-![obs_dist-67.png](../../assets/images/obs_dist-67.png)
+![obs dist-67](../../assets/images/obs_dist-67.png)
 *Angular diameter distance d_A(z) = d_L(z) / (1 + z)^2.*
 
-![obs_dist-68.png](../../assets/images/obs_dist-68.png)
+![obs dist-68](../../assets/images/obs_dist-68.png)
 *Distance measures summary across cosmological epochs.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Hubble's law|500](https://commons.wikimedia.org/wiki/Special:FilePath/Raisinbread.gif?width=600)
-*raisin bread model of the universe* ([Commons file page](https://commons.wikimedia.org/wiki/File:Raisinbread.gif), w:en:User:ScienceApologist, Public domain, as used on the Wikipedia article [Hubble's law](https://en.wikipedia.org/wiki/Hubble%27s_law))
-
-- **Hubble's law**. "Hubble's law, officially the Hubble–Lemaître law, is the observation in physical cosmology that galaxies are moving away from Earth at speeds proportional to their distance. Thus, the farther a galaxy is from the Earth, the faster it moves away. A galaxy's recessional velocity is typically determined by measuring its redshift, a shift in the frequency of light emitted by the galaxy." ([Wikipedia](https://en.wikipedia.org/wiki/Hubble%27s_law))
-- **The Hubble Constant**. "Considerable progress has been made in determining the Hubble constant over the past two decades." ([arXiv:1004.1856](https://arxiv.org/abs/1004.1856))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cepheid period-luminosity relation]]
@@ -163,4 +153,5 @@ Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 45-62)
 - [[Surface brightness dimming]]
 - [[TRGB tip of the red giant branch]]
 - [[Observational_Astrophysics_MOC]]
+
 

@@ -119,5 +119,5 @@ the parameter is now everywhere in optical astronomy and adaptive-optics literat
 
 ### Observational & Instrumental Diagnostics
 
-![Fried_parameter__r_0_.jpg](../../assets/images/Fried_parameter__r_0_.jpg)
+![Fried parameter  r 0 ](../../assets/images/Fried_parameter__r_0_.jpg)
 *Atmospheric turbulence coherence length $r_0$ (Fried parameter) as a function of wavelength $\lambda^{6/5}$ and spatial phase structure function.*

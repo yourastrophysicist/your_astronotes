@@ -50,17 +50,35 @@ $$p_\Phi(\phi) = p_\Theta(\theta) \lvert \det J\rvert = \sqrt{\det F(\theta)} \l
 
 Jeffreys' prior is uniquely invariant under smooth, non-singular reparametrizations of the parameter space.
 
+## Class version in one parameter (2026-11-18)
+
+Liguori states the criterion as a rule. Set the prior on $\theta$ with some rule, change variable $\theta \to \phi$ and transform the density, and require the result to equal what the same rule gives when applied directly to $\phi$. "Invariant" refers to the probability content of corresponding intervals, not to the formula, since $1/\theta$ becomes $1$ in $\ln\theta$.
+
+With $J(\theta) = \sqrt{F(\theta)}$ and $F(\theta) = \langle -d^2\ln\mathcal L/d\theta^2\rangle$ (slide 217),
+$$F(\phi) = -\left\langle\frac{d^2\ln\mathcal L}{d\theta^2}\right\rangle\left(\frac{d\theta}{d\phi}\right)^2 - \left\langle\frac{d\ln\mathcal L}{d\theta}\right\rangle\frac{d^2\theta}{d\phi^2} = F(\theta)\left(\frac{d\theta}{d\phi}\right)^2.$$
+The derivatives of $\theta(\phi)$ leave the average because they do not depend on the data, and the second term vanishes because the mean score is zero (normalisation of $\mathcal L$, as in the Cramér-Rao proof). So $J(\phi)\,d\phi = J(\theta)\,d\theta$.
+
+**Cosmological example from class.** The optical depth to reionization can be sampled as $\tau$ or through the exponential factor it enters (most likely $e^{-\tau}$ or $e^{-2\tau}$, the recording is unclear). Uniform in one is uniform in the logarithm of the other, so the two "uninformative" choices are not equivalent.
+
+Worked Gaussian cases in [[Jeffreys prior for the mean and the standard deviation of a Gaussian]], and the multiparameter caveat in [[Jeffreys prior in several parameters, marginalisation and the prior sensitivity check]].
+
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 10 Prior Assignment Transformation Invariance and Maximum Entropy
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[10_Prior_Assignment_Transformation_Invariance_and_Maximum_Entropy]]
 - [[Fisher information matrix and Cramer-Rao bound]]
 - [[Principle of maximum entropy in prior assignment]]
 
 
 
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 216 to 219
+
 ## Linked References
 
 - [[Principle of maximum entropy in prior assignment]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- 2026-11-18 lecture - the chapter taught in class, slides 214 to 219
+- [[Gaussian mean with unknown noise, marginalising sigma and the Bessel corrected error]] - first appearance in class (2026-10-19), $\mu$ as location and $\sigma$ as scale parameter, "is my ruler wrong by millimetres or kilometres?"
 
 

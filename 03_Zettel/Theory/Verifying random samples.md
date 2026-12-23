@@ -6,7 +6,7 @@ title: "Verifying random samples"
 
 after generating $N$ samples from a putative distribution $P(x)$, **always verify** that they actually follow $P$. the verification has saved me countless wrong-answer bugs (off-by-one in the CDF, wrong normalization, missing log scale).
 
-## the canonical plot - histogram + analytic curve
+## the canonical plot: histogram + analytic curve
 
 ```python
 samples = my_sampler(N=10000)
@@ -17,7 +17,7 @@ plt.plot(xx, P(xx), 'r-', linewidth=2, label='P(x)')
 plt.legend()
 ```
 
-`density=True` normalizes the histogram to a pdf, so it is directly comparable with $P$. the two curves should overlap. if they do not, either the sampler or $P$ is wrong.
+`density=True` normalizes the histogram to a pdf, so it is directly comparable with $P$. the two curves should overlap; if they do not, either the sampler or $P$ is wrong.
 
 for distributions on $[0, \infty)$ with heavy tails, use a **log-spaced histogram and log axes**:
 
@@ -120,17 +120,6 @@ if the two curves visually agree, full credit. if they disagree, even partial wo
 | missing tails | sampling cuts off at wrong $u$ values |
 | histogram clearly *different shape* | wrong CDF inversion or wrong analytic |
 | two curves agree everywhere | I am done |
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Kolmogorov–Smirnov test|500](https://commons.wikimedia.org/wiki/Special:FilePath/KS_Example.png?width=600)
-*Graph depicting an example of the Kolmogorov-Smirnov test. Matlab code shown below* ([Commons file page](https://commons.wikimedia.org/wiki/File:KS_Example.png), Bscan, CC0, as used on the Wikipedia article [Kolmogorov–Smirnov test](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test))
-
-- **Kolmogorov–Smirnov test**. "In statistics, the Kolmogorov–Smirnov test (also K–S test or KS test) is a nonparametric test of the equality of continuous (or discontinuous, see Section 2.2), one-dimensional probability distributions. It can be used to test whether a sample came from a given reference probability distribution (one-sample K–S test), or to test whether or not two samples came from the same distribution (two-sample K–S test)." ([Wikipedia](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

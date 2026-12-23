@@ -46,10 +46,10 @@ Ca ($Z = 20$): $[Ar] 4s^2$. ground $1\,^1S_0^e$. similar structure to Mg but the
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-13_magnesium_triplet_5175_in_different_spectral.png](../../assets/images/spec_notes_fig2-13_magnesium_triplet_5175_in_different_spectral.png)
+![spec notes fig2-13 magnesium triplet 5175 in different spectral](../../assets/images/spec_notes_fig2-13_magnesium_triplet_5175_in_different_spectral.png)
 *Figure 2.13 of Ciroi's notes: Magnesium triplet $\lambda 5175$ in different spectral types. The dashed vertical lines indicate the positions of the three lines: $5167.32$, $5172.68$, $5183.60$ Å. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 31)
 
-![wiki_Fraunhofer_lines.png](../../assets/images/wiki_Fraunhofer_lines.png)
+![wiki Fraunhofer lines](../../assets/images/wiki_Fraunhofer_lines.png)
 *[Fraunhofer lines.svg](https://commons.wikimedia.org/wiki/File:Fraunhofer_lines.svg), Fraunhofer_lines.jpg: nl:Gebruiker:MaureenV Spectrum-sRGB.svg: Phrood~commonswik, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -64,18 +64,12 @@ Ca ($Z = 20$): $[Ar] 4s^2$. ground $1\,^1S_0^e$. similar structure to Mg but the
 - [[Why the Sequence OBAFGKM]]
 - [[Sodium and alkalis]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, p. 5
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Alkaline earth metal**. "The alkaline earth metals are six chemical elements in group 2 of the periodic table. They are beryllium (Be), magnesium (Mg), calcium (Ca), strontium (Sr), barium (Ba), and radium (Ra). The elements have very similar properties: they are all shiny, silvery-white, somewhat reactive metals, and they are less reactive than the alkali metals at standard temperature and pressure." ([Wikipedia](https://en.wikipedia.org/wiki/Alkaline_earth_metal))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[AGN spectroscopy]]
@@ -83,4 +77,5 @@ Ca ($Z = 20$): $[Ar] 4s^2$. ground $1\,^1S_0^e$. similar structure to Mg but the
 - [[Magnesium population vs T]]
 - [[Pauli principle and electron configurations]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

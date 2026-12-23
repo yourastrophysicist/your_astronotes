@@ -39,8 +39,8 @@ $$\boxed{\nu = \frac{c \Delta t}{\Delta x} \leq 1}$$
 **the original Courant-Friedrichs-Lewy (CFL) condition**, 1928. physical meaning: the numerical "domain of influence" (the stencil over one timestep) must contain the analytic domain of influence (the characteristic line $x - ct$).
 
 implications:
-- halving $\Delta x$ requires halving $\Delta t$, work scales as $\Delta x^{-2}$ in 1D
-- the equation tells the numerics what the maximum timestep is, the *physics* sets the limit, not the algorithm
+- halving $\Delta x$ requires halving $\Delta t$ — work scales as $\Delta x^{-2}$ in 1D
+- the equation tells the numerics what the maximum timestep is — the *physics* sets the limit, not the algorithm
 
 ## why FTCS for advection is unconditionally unstable
 
@@ -51,7 +51,7 @@ amplification: $\xi = 1 - i\nu \sin(k\Delta x)$. $\lvert \xi\rvert^2 = 1 + \nu^2
 
 ## what blowup looks like
 
-if I violate the CFL condition by a small margin, say $\nu = 1.01$, the simulation may run for many timesteps looking fine, then suddenly explode, values reach $10^{300}$ overnight, the array becomes NaN, the plot is white. the warning sign: **growing oscillations** at the grid scale. when these appear, $\Delta t$ is too large.
+if I violate the CFL condition by a small margin, say $\nu = 1.01$, the simulation may run for many timesteps looking fine, then suddenly explode — values reach $10^{300}$ overnight, the array becomes NaN, the plot is white. the warning sign: **growing oscillations** at the grid scale. when these appear, $\Delta t$ is too large.
 
 ## fixes
 
@@ -77,14 +77,6 @@ before running any explicit PDE simulation:
 2. set $\Delta t = 0.5 \times \Delta t_{\rm CFL}$ (safety factor)
 3. monitor the energy / norm growth as a sanity check
 4. if oscillations appear, halve $\Delta t$ and rerun
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Courant–Friedrichs–Lewy condition**. "In mathematics, the convergence condition by Courant–Friedrichs–Lewy (CFL) is a necessary condition for convergence while solving certain partial differential equations (usually hyperbolic PDEs) numerically. It arises in the numerical analysis of explicit time integration schemes, when these are used for the numerical solution." ([Wikipedia](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 

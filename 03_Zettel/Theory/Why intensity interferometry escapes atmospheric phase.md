@@ -21,7 +21,8 @@ the atmospheric phase difference $\Delta\phi_{\rm atm}$ corrupts the visibility.
 
 ## the intensity case
 
-![Why_intensity_interferometry_escapes_atmospheric_phase.png](../../assets/images/Why_intensity_interferometry_escapes_atmospheric_phase.png)
+![Why intensity interferometry escapes atmospheric phase](../../assets/images/Why_intensity_interferometry_escapes_atmospheric_phase.png)
+
 
 now compute the *intensities*:
 $$I_i = \lvert E_{i, \rm meas}\rvert^2 = \lvert E_{i, \rm source}\rvert^2 \cdot \lvert e^{i \phi_{i, \rm atm}}\rvert^2 = \lvert E_{i, \rm source}\rvert^2$$

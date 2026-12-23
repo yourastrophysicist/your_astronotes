@@ -19,7 +19,8 @@ the wind carries material away from the star. as it cools, dust forms, often in 
 
 ## what interferometry sees
 
-![Dust_shells_and_Wolf-Rayet_stars.jpg](../../assets/images/Dust_shells_and_Wolf-Rayet_stars.jpg)
+![Dust shells and Wolf-Rayet stars](../../assets/images/Dust_shells_and_Wolf-Rayet_stars.jpg)
+
 
 interferometric imaging of WR stars at K-band and N-band reveals:
 

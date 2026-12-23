@@ -47,18 +47,30 @@ The factor $\Omega_{\rm Occam} = \frac{\delta \theta_{\rm posterior}}{\Delta \th
 - Testing the number of relativistic neutrino species $N_{\rm eff} = 3.046$ against sterile neutrino hypotheses.
 - Determining whether exoplanetary transit data requires circular versus eccentric Keplerian orbits.
 
+## Course version (Liguori, 2026-11-30)
+- The evidence is the denominator that parameter estimation always dropped (and MCMC never needed). Model selection is exactly that number, so it cannot be skipped.
+- Non-committal prior over models, $P(M_1) = P(M_2)$, turns the posterior odds into $B_{12}$. One recipe for every question (Gaussianity test, polynomial degree, GR against modified gravity), against the frequentist catalogue of tests.
+- Uniform priors split $B_{12}$ into an average likelihood ratio and a prior volume ratio, the Ockham factor for nested models ([[Bayes factor with uniform priors, average likelihood ratio times the ratio of prior volumes]]).
+- Why it is hard: tails and proper priors ([[Why the Bayesian evidence is harder than parameter estimation, the tails and the prior normalisation]]).
+- Analytic routes. Laplace for Gaussian likelihoods, $B_{12} \simeq (2\pi)^{-p/2}(\mathcal L_0^{(1)}/\mathcal L_0^{(2)})[\det H_2/\det H_1]^{1/2}\prod\Delta\theta_{\rm extra}$ ([[Laplace approximation of the Bayes factor for nested models]]), then Savage-Dickey, exact for one extra parameter.
+
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 11 Model Selection Bayesian Evidence and Savage Dickey Ratio
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- 2026-11-30 lecture
+- [[11_Model_Selection_Bayesian_Evidence_and_Savage_Dickey_Ratio]]
 - [[Savage-Dickey density ratio for nested model comparison]]
 - [[Lindley paradox in statistical hypothesis testing]]
 
 
+
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 220 to 227, model_selection_notes.pdf, pp. 1 to 5, and astrostat_handwritten_notes_2023.pdf, pp. 158 to 162
 
 ## Linked References
 
 - [[Lindley paradox in statistical hypothesis testing]]
 - [[Savage-Dickey density ratio for nested model comparison]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

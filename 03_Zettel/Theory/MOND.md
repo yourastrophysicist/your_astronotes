@@ -134,7 +134,7 @@ This empirical relation demonstrates that the local acceleration in galaxies is 
 
 ### Graph 1. The Radial Acceleration Relation (RAR)
 
-![mcgaugh_2016_radial_acceleration_relation.png](../../assets/images/mcgaugh_2016_radial_acceleration_relation.png)
+![mcgaugh 2016 radial acceleration relation](../../assets/images/mcgaugh_2016_radial_acceleration_relation.png)
 
 *Radial acceleration relation, McGaugh, Lelli & Schombert (2016): g_obs = g_bar / [1 − exp(−√(g_bar/g†))] with g† = 1.20×10⁻¹⁰ m s⁻². It follows Newton (1:1) at high acceleration and √(g† g_bar) at low acceleration. [arXiv:1609.05917](https://arxiv.org/abs/1609.05917).*
 
@@ -144,7 +144,7 @@ Blackboard presentation notes
 
 ### Graph 2. The Baryonic Tully-Fisher Relation (BTFR)
 
-![mcgaugh_2012_baryonic_tully_fisher.png](../../assets/images/mcgaugh_2012_baryonic_tully_fisher.png)
+![mcgaugh 2012 baryonic tully fisher](../../assets/images/mcgaugh_2012_baryonic_tully_fisher.png)
 
 *Baryonic Tully-Fisher relation, M_b = 47 V_f⁴ M☉ with V_f in km/s (McGaugh 2012, [arXiv:1107.2934](https://arxiv.org/abs/1107.2934)), against the MOND prediction V_f⁴/(G a₀) for a₀ = 1.2×10⁻¹⁰ m s⁻².*
 
@@ -180,62 +180,56 @@ Key takeaways for the blackboard
 
 ## Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_dm-13.png](../../assets/images/gal_dm-13.png)
+![gal dm-13](../../assets/images/gal_dm-13.png)
 *Modified Newtonian Dynamics (Mordehai Milgrom 1983).*
 
-![gal_dm-14.png](../../assets/images/gal_dm-14.png)
+![gal dm-14](../../assets/images/gal_dm-14.png)
 *Acceleration threshold a_0 ~ 1.2 x 10^(-10) m/s^2.*
 
-![gal_dm-15.png](../../assets/images/gal_dm-15.png)
+![gal dm-15](../../assets/images/gal_dm-15.png)
 *Deep-MOND regime (a << a_0) - effective acceleration a = sqrt(a_N * a_0) = sqrt(G M a_0) / r.*
 
-![gal_dm-16.png](../../assets/images/gal_dm-16.png)
+![gal dm-16](../../assets/images/gal_dm-16.png)
 *Flat rotation curve derivation - v^2 / r = sqrt(G M a_0) / r implies v_flat = (G M a_0)^(1/4).*
 
-![gal_dm-17.png](../../assets/images/gal_dm-17.png)
+![gal dm-17](../../assets/images/gal_dm-17.png)
 *Natural explanation of the Baryonic Tully-Fisher Relation (M_baryon proportional to v_flat^4).*
 
 ---
 
 ## Additional Lecture Slides (Prof. Alessandro Pizzella)
 
-![gal_dm-59.png](../../assets/images/gal_dm-59.png)
+![gal dm-59](../../assets/images/gal_dm-59.png)
 
-![gal_dm-60.png](../../assets/images/gal_dm-60.png)
+![gal dm-60](../../assets/images/gal_dm-60.png)
 
-![gal_dm-61.png](../../assets/images/gal_dm-61.png)
+![gal dm-61](../../assets/images/gal_dm-61.png)
 
-![gal_dm-62.png](../../assets/images/gal_dm-62.png)
+![gal dm-62](../../assets/images/gal_dm-62.png)
 
-![gal_dm-63.png](../../assets/images/gal_dm-63.png)
+![gal dm-63](../../assets/images/gal_dm-63.png)
 
-![gal_dm-64.png](../../assets/images/gal_dm-64.png)
+![gal dm-64](../../assets/images/gal_dm-64.png)
 
-![gal_dm-65.png](../../assets/images/gal_dm-65.png)
+![gal dm-65](../../assets/images/gal_dm-65.png)
 
-![gal_dm-66.png](../../assets/images/gal_dm-66.png)
+![gal dm-66](../../assets/images/gal_dm-66.png)
 
-![gal_dm-67.png](../../assets/images/gal_dm-67.png)
+![gal dm-67](../../assets/images/gal_dm-67.png)
 
-![gal_dm-68.png](../../assets/images/gal_dm-68.png)
+![gal dm-68](../../assets/images/gal_dm-68.png)
 
-![gal_dm-69.png](../../assets/images/gal_dm-69.png)
+![gal dm-69](../../assets/images/gal_dm-69.png)
 
-![gal_dm-70.png](../../assets/images/gal_dm-70.png)
+![gal dm-70](../../assets/images/gal_dm-70.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Modified Newtonian dynamics**. "Modified Newtonian dynamics (MOND) is a theory that proposes a modification of Newton's laws to account for observed properties of galaxies. Modifying Newton's law of gravity results in modified gravity, while modifying Newton's second law results in modified inertia. The latter has received little attention compared to the modified gravity version." ([Wikipedia](https://en.wikipedia.org/wiki/Modified_Newtonian_dynamics))
-- **Modified Newtonian Dynamics (MOND): Observational Phenomenology and Relativistic Extensions**. "A wealth of astronomical data indicate the presence of mass discrepancies in the Universe. The motions observed in a variety of classes of extragalactic systems exceed what can be explained by the mass visible in stars and gas." ([arXiv:1112.3960](https://arxiv.org/abs/1112.3960))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Bullet Cluster and dark matter mapping]]
 - [[Dark matter in dwarf galaxies]]
 - [[Dark matter rotation curves]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

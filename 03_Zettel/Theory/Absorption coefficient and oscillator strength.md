@@ -58,23 +58,18 @@ historically: an oscillator with strength $f$ has the same time-integrated emiss
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi builds it from the classical oscillator (Ciroi's notes, p. 43 to Ciroi's notes, p. 46): the classical damping constant is $\gamma = \frac{1}{4\pi\varepsilon_0}\frac{8\pi^2e^2\nu_0^2}{3m_ec^3} \simeq 2.47\times10^{-22}\nu_0^2$ s$^{-1}$, and near resonance the cross section is $a_\nu = \frac{1}{4\pi\varepsilon_0}\frac{\pi e^2}{m_ec}\,\phi(\nu) \simeq 2.65\times10^{-6}\,\phi(\nu)$ m$^2$ (that is 0.0265 cm$^2$ Hz times the profile). In quantum mechanics $\gamma$ becomes $\Gamma$, set by the decay probabilities of the levels, and the classical cross section is multiplied by the oscillator strength $f$.
+Ciroi builds it from the classical oscillator (notes p. 43 to notes p. 46): the classical damping constant is $\gamma = \frac{1}{4\pi\varepsilon_0}\frac{8\pi^2e^2\nu_0^2}{3m_ec^3} \simeq 2.47\times10^{-22}\nu_0^2$ s$^{-1}$, and near resonance the cross section is $a_\nu = \frac{1}{4\pi\varepsilon_0}\frac{\pi e^2}{m_ec}\,\phi(\nu) \simeq 2.65\times10^{-6}\,\phi(\nu)$ m$^2$ (that is 0.0265 cm$^2$ Hz times the profile). In quantum mechanics $\gamma$ becomes $\Gamma$, set by the decay probabilities of the levels, and the classical cross section is multiplied by the oscillator strength $f$.
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig4-01_absorption_line_he_ii_5412_ic.png](../../assets/images/spec_notes_fig4-01_absorption_line_he_ii_5412_ic.png)
-*Figure 4.1 of Ciroi's notes: Absorption line He II λ5412.* (Ciroi's notes, p. 41)
+![spec notes fig4-01 absorption line he ii 5412 ic](../../assets/images/spec_notes_fig4-01_absorption_line_he_ii_5412_ic.png)
+*Figure 4.1 of Ciroi's notes: Absorption line He II λ5412.* (notes p. 41)
+
+![wiki Fraunhofer lines](../../assets/images/wiki_Fraunhofer_lines.png)
+*[Fraunhofer lines.svg](https://commons.wikimedia.org/wiki/File:Fraunhofer_lines.svg), Fraunhofer_lines.jpg: nl:Gebruiker:MaureenV Spectrum-sRGB.svg: Phrood~commonswiki Fraunhof, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Oscillator strength**. "In spectroscopy, oscillator strength is a dimensionless quantity that expresses the probability of absorption or emission of electromagnetic radiation in transitions between energy levels of an atom or molecule. For example, if an emissive state has a small oscillator strength, nonradiative decay will outpace radiative decay. Conversely, "bright" transitions will have large oscillator strengths." ([Wikipedia](https://en.wikipedia.org/wiki/Oscillator_strength))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -87,6 +82,13 @@ Ciroi builds it from the classical oscillator (Ciroi's notes, p. 43 to Ciroi's n
 - [[Statistical weight g]]
 - [[Equation of radiative transfer]]
 - [[Curve of growth abundance analysis]]
+
+
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, pp. 41, 43, 46
+
 ## Linked References
 
 - [[Curve of growth abundance analysis]]

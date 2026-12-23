@@ -9,7 +9,8 @@ tags: ""
 
 ## core physical intuition
 
-![The_Square_Kilometre_Array_SKA.png](../../assets/images/The_Square_Kilometre_Array_SKA.png)
+![The Square Kilometre Array SKA](../../assets/images/The_Square_Kilometre_Array_SKA.png)
+
 
 Radio signals from the early universe and distant galaxies are incredibly faint. To detect them, you need an enormous amount of metal pointing at the sky to collect the photons. The Square Kilometre Array aims to build a total collecting area approaching one square kilometer, vastly surpassing any existing instrument.
 

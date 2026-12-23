@@ -62,21 +62,12 @@ heating rate per atom $\propto U$. so high-$U$ regions are "hotter" in the sense
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig9-01_thermal_balance_between_the_main_heating.png](../../assets/images/spec_notes_fig9-01_thermal_balance_between_the_main_heating.png)
-*Figure 9.1 of Ciroi's notes: Thermal balance between the main heating and cooling mechanisms working in a H II region. The equilibrium temperatures correspond to the values where the efficiencies of heating and cooling processes become equal.* (Ciroi's notes, p. 115)
+![spec notes fig9-01 thermal balance between the main heating](../../assets/images/spec_notes_fig9-01_thermal_balance_between_the_main_heating.png)
+*Figure 9.1 of Ciroi's notes: Thermal balance between the main heating and cooling mechanisms working in a H II region. The equilibrium temperatures correspond to the values where the efficiencies of heating and cooling processes become equal.* (notes p. 115)
+
+![wiki Nursery of New Stars GPN 2000 000972](../../assets/images/wiki_Nursery_of_New_Stars_GPN_2000_000972.png)
+*lead figure of the Wikipedia article [H II region](https://en.wikipedia.org/wiki/H_II_region). [Nursery of New Stars - GPN-2000-000972.jpg](https://commons.wikimedia.org/wiki/File:Nursery_of_New_Stars_-_GPN-2000-000972.jpg), Hui Yang (University of Illinois) and NASA/ESA, Public domain, via Wikimedia Commons.*
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![H II region|500](https://commons.wikimedia.org/wiki/Special:FilePath/Nursery_of_New_Stars_-_GPN-2000-000972.jpg?width=600)
-*Lead figure of the Wikipedia article H II region* ([Commons file page](https://commons.wikimedia.org/wiki/File:Nursery_of_New_Stars_-_GPN-2000-000972.jpg), Hui Yang (University of Illinois) and NASA/ESA, Public domain, as used on the Wikipedia article [H II region](https://en.wikipedia.org/wiki/H_II_region))
-
-- **H II region**. "An H II region is a region of interstellar atomic hydrogen that is ionized. It is typically in a molecular cloud of partially ionized gas in which star formation has recently taken place, with a size ranging from one to hundreds of light years, and density from a few to about a million particles per cubic centimetre." ([Wikipedia](https://en.wikipedia.org/wiki/H_II_region))
-- **Understanding Galaxy Evolution through Emission Lines**. "We review the use of emission-lines for understanding galaxy evolution, focusing on excitation source, metallicity, ionization parameter, ISM pressure and electron density. We show that the UV, optical and infrared contain complementary diagnostics that can probe the conditions within different nebular ionization zones." ([arXiv:1910.09730](https://arxiv.org/abs/1910.09730))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -90,6 +81,10 @@ heating rate per atom $\propto U$. so high-$U$ regions are "hotter" in the sense
 - [[Forbidden line diagnostics]]
 
 
+
+## Vault Connections
+
+- **Prof source**: notes_28Jul2021.pdf, p. 115
 
 ## Linked References
 

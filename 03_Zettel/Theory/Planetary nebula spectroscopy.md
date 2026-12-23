@@ -62,10 +62,10 @@ so PN spectra carry the chemical legacy of intermediate-mass star evolution and 
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide33_example_of_planetary_nebula_m57.png](../../assets/images/spec_slide33_example_of_planetary_nebula_m57.png)
+![spec slide33 example of planetary nebula m57](../../assets/images/spec_slide33_example_of_planetary_nebula_m57.png)
 *Planetary nebula M57 and H II regions, Ciroi's slides* (slide 33)
 
-![wiki_Planetary_nebulae_with_annotated_information.png](../../assets/images/wiki_Planetary_nebulae_with_annotated_information.png)
+![wiki Planetary nebulae with annotated information](../../assets/images/wiki_Planetary_nebulae_with_annotated_information.png)
 *lead figure of the Wikipedia article [Planetary nebula](https://en.wikipedia.org/wiki/Planetary_nebula). [Planetary nebulae with annotated information.jpg](https://commons.wikimedia.org/wiki/File:Planetary_nebulae_with_annotated_information.jpg), Pablo Carlos Budassi, CC BY-SA 4.0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -81,21 +81,12 @@ so PN spectra carry the chemical legacy of intermediate-mass star evolution and 
 - [[Recombination continuum]]
 - [[Photoionisation balance]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: intro_spec.pdf and notes_28Jul2021.pdf
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Planetary nebula|500](https://commons.wikimedia.org/wiki/Special:FilePath/Planetary_nebulae_with_annotated_information.jpg?width=600)
-*Lead figure of the Wikipedia article Planetary nebula* ([Commons file page](https://commons.wikimedia.org/wiki/File:Planetary_nebulae_with_annotated_information.jpg), Pablo Carlos Budassi, CC BY-SA 4.0, as used on the Wikipedia article [Planetary nebula](https://en.wikipedia.org/wiki/Planetary_nebula))
-
-- **Planetary nebula**. "A planetary nebula is a type of emission nebula consisting of an expanding, glowing shell of ionized gas ejected from red giant stars late in their lives. The term "planetary nebula" is a misnomer because they are unrelated to planets. The term originates from the planet-like round shape of these nebulae observed by astronomers through early telescopes." ([Wikipedia](https://en.wikipedia.org/wiki/Planetary_nebula))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Galaxy spectroscopy by type]]
@@ -103,4 +94,5 @@ so PN spectra carry the chemical legacy of intermediate-mass star evolution and 
 - [[OIII forbidden lines]]
 - [[Spectroscopic ne diagnostics]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

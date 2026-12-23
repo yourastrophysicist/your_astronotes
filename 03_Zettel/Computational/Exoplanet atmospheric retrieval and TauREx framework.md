@@ -37,15 +37,35 @@ TauREx couples the forward radiative transfer solver to Bayesian inference sampl
 
 $$\ln \mathcal{L}(\boldsymbol{\theta}) = -\frac{1}{2} \sum_{k=1}^{N_{\text{bins}}} \left( \frac{y_k - F_k(\boldsymbol{\theta})}{\sigma_k} \right)^2$$
 
+## what the 2026 deck lists (slide 18 of POD_CA26 Lecture 5)
+
+- fully Bayesian retrieval with MCMC, nested sampling or maximum likelihood.
+- cross sections from HITRAN, HITEMP and the ExoMol project.
+- prior composition chosen by pattern recognition, see [[RobERt, a deep belief network that flags likely molecules in exoplanet emission spectra]].
+- full parallelisation on CPU, GPU or hybrid clusters, open source (Al-Refaie et al. 2021; Waldmann et al. 2015a,b; Rocchetto et al. 2016). code at `github.com/ucl-exoplanets/TauREx3_public`, docs at taurex3.readthedocs.io (slide 50).
+
+the forward model equations it solves are in [[Forward model and inverse retrieval, the transmission and emission equations a retrieval code solves]].
+
+## sampling with AI (slides 44 to 46)
+
+sampling the parameter space is slow, so forward models have to be fast and end up too simple. the proposed way out is to replace traditional sampling with faster, smarter systems, or to learn the physics with a network that predicts the optimal region to sample (Zingales et al. in prep). with retrievals of tens to hundreds of planets, population studies and a taxonomy become possible, see [[Atmospheric Detectability Index and the first population study of hot Jupiter transmission spectra]].
+
+![comp 2026-11-24 p44 ai sampling](../../assets/images/comp_2026-11-24_p44_ai_sampling.png)
+*sampling the parameter space with AI* (slide 44 of POD_CA26 Lecture 5)
+
 ## see also
 
-- Computational Astrophysics
-- 08 Exoplanet Atmospheric Retrieval Frameworks and TauREx
+- [[Computational_Astrophysics_MOC]]
+- [[08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx]]
 - [[Atmospheric radiative transfer equation and Voigt profile]]
 - [[Nested sampling algorithm and Bayesian evidence computation]]
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]]
 
 
+
+## Vault Connections
+
+- **Prof source**: POD_CA26_Lecture5_Retrieval_frameworks.pdf (50 slides, 2026 lecture 24 Nov), POD_CA25_Lecture5_Retrieval_frameworks.pdf (51 slides) and POD_CA25_Laboratory_TauREx.pdf (24 slides)
 
 ## Linked References
 
@@ -53,6 +73,6 @@ $$\ln \mathcal{L}(\boldsymbol{\theta}) = -\frac{1}{2} \sum_{k=1}^{N_{\text{bins}
 - [[Deep neural networks and backpropagation for astronomical spectra]]
 - [[Nested sampling algorithm and Bayesian evidence computation]]
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]]
-- Computational Astrophysics
+- [[Computational_Astrophysics_MOC]]
 
 

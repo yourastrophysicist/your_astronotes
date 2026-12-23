@@ -86,23 +86,12 @@ see [[BPT diagram]] for the full discussion.
 <!-- spec-figures -->
 ## Figures
 
-![spec_slide35_galaxies_example_of_elliptical_galaxy.png](../../assets/images/spec_slide35_galaxies_example_of_elliptical_galaxy.png)
-*Elliptical and Sa galaxies, Ciroi's slides* (Ciroi's slides, slide 35)
+![spec slide35 galaxies example of elliptical galaxy](../../assets/images/spec_slide35_galaxies_example_of_elliptical_galaxy.png)
+*Elliptical and Sa galaxies, Ciroi's slides* (slide 35)
 
-![spec_slide36_example_of_starburst_galaxy.png](../../assets/images/spec_slide36_example_of_starburst_galaxy.png)
-*Starburst galaxy, Ciroi's slides* (Ciroi's slides, slide 36)
+![spec slide36 example of starburst galaxy](../../assets/images/spec_slide36_example_of_starburst_galaxy.png)
+*Starburst galaxy, Ciroi's slides* (slide 36)
 <!-- /spec-figures -->
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Galaxy|500](https://commons.wikimedia.org/wiki/Special:FilePath/NGC_4414_%28NASA-med%29.jpg?width=600)
-*Lead figure of the Wikipedia article Galaxy* ([Commons file page](https://commons.wikimedia.org/wiki/File:NGC_4414_%28NASA-med%29.jpg), The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarters - Greatest Images of NASA (NASA-HQ-GRIN), Public domain, as used on the Wikipedia article [Galaxy](https://en.wikipedia.org/wiki/Galaxy))
-
-- **Galaxy**. "A galaxy is a physical system of stars, planetary systems, stellar remnants, substellar objects, interstellar gas, dust, and dark matter bound together by gravity. The word is derived from the Greek galaxias (γαλαξίας), meaning 'milky', a reference to the Milky Way galaxy that contains the Solar System." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 
 ## see also
 
@@ -118,6 +107,10 @@ see [[BPT diagram]] for the full discussion.
 - [[Galaxy color, density and morphology]]
 
 
+
+## Vault Connections
+
+- **Prof source**: intro_spec.pdf, slides 35, 36
 
 ## Linked References
 

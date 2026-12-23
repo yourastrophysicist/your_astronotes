@@ -12,7 +12,11 @@ discovered by Humphrey Lloyd around 1834.
 
 ## the geometry
 
-![Lloyd_mirror.jpg](../../assets/images/Lloyd_mirror.jpg)
+![Lloyd mirror diagram](../../assets/images/Lloyd_mirror_diagram.png)
+
+
+![Lloyd mirror radio astronomy](../../assets/images/Lloyd_mirror_radio_astronomy.png)
+
 
 a point source $S$ sits a small distance $h$ above a flat mirror. light goes:
 - directly from $S$ to a point $P$ on the screen → path 1

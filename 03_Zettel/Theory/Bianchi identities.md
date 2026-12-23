@@ -70,17 +70,11 @@ physically: they encode the **diffeomorphism invariance** of the theory. coordin
 
 ### General Relativity Mathematical & Oral Defense Panel
 
-![gr_q08_solution.png](../../assets/images/gr_q08_solution.png)
+![gr q08 solution](../../assets/images/gr_q08_solution.png)
 *Question 8 Oral Exam Model Solution: Commutator of covariant derivatives $[\nabla_\mu, \nabla_\nu] W^{\mu\nu}$, Ricci identity for higher-rank tensors, and contraction leading to the divergence-free Einstein tensor $\nabla_\mu G^{\mu\nu} = 0$.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Curvature form**. "In differential geometry, the curvature form describes curvature of a connection on a principal bundle. The Riemann curvature tensor in Riemannian geometry can be considered as a special case." ([Wikipedia](https://en.wikipedia.org/wiki/Curvature_form))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Einstein equations]]
@@ -89,4 +83,5 @@ physically: they encode the **diffeomorphism invariance** of the theory. coordin
 - [[Riemann tensor symmetries]]
 - [[Riemann tensor]]
 - [[General_Relativity_MOC]]
+
 

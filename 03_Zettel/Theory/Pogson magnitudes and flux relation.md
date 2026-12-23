@@ -81,41 +81,32 @@ historical accident; people used logs and chose a coefficient that made Hipparch
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_rad-045.png](../../assets/images/obs_rad-045.png)
+![obs rad-045](../../assets/images/obs_rad-045.png)
 *Norman Pogson 1856: physiological response of human eye and logarithmic magnitude scale.*
 
-![obs_rad-046.png](../../assets/images/obs_rad-046.png)
+![obs rad-046](../../assets/images/obs_rad-046.png)
 *Pogson formula: m1 - m2 = -2.5 log10(F1 / F2).*
 
-![obs_rad-047.png](../../assets/images/obs_rad-047.png)
+![obs rad-047](../../assets/images/obs_rad-047.png)
 *Step of Delta m = 1 corresponds to flux ratio 10^(0.4) = 2.511886...*
 
-![obs_rad-048.png](../../assets/images/obs_rad-048.png)
+![obs rad-048](../../assets/images/obs_rad-048.png)
 *Step of Delta m = 5 corresponds to exact flux ratio of 100:1.*
 
-![obs_rad-049.png](../../assets/images/obs_rad-049.png)
+![obs rad-049](../../assets/images/obs_rad-049.png)
 *Obs4 exam question: Small-variation approximation derivation.*
 
-![obs_rad-050.png](../../assets/images/obs_rad-050.png)
+![obs rad-050](../../assets/images/obs_rad-050.png)
 *Taylor expansion: dm = -2.5 * (1 / ln 10) * (dF / F) = -1.0857 * (dF / F).*
 
-![obs_rad-051.png](../../assets/images/obs_rad-051.png)
+![obs rad-051](../../assets/images/obs_rad-051.png)
 *Application: 1% flux change corresponds to approximately 0.0109 mag change.*
 
-![obs_rad-052.png](../../assets/images/obs_rad-052.png)
+![obs rad-052](../../assets/images/obs_rad-052.png)
 *Photometric error propagation using Pogson small-variation formula.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Apparent magnitude|500](https://commons.wikimedia.org/wiki/Special:FilePath/65Cyb-LB3-apmag.jpg?width=600)
-*Lead figure of the Wikipedia article Apparent magnitude* ([Commons file page](https://commons.wikimedia.org/wiki/File:65Cyb-LB3-apmag.jpg), Kevin Heider @ LightBuckets, CC BY-SA 3.0, as used on the Wikipedia article [Apparent magnitude](https://en.wikipedia.org/wiki/Apparent_magnitude))
-
-- **Apparent magnitude**. "Apparent magnitude (m) is a measure of the brightness of a star, astronomical object or other celestial objects like artificial satellites. Its value depends on its intrinsic luminosity, its distance, and any extinction of the object's light caused by interstellar dust or atmosphere along the line of sight to the observer." ([Wikipedia](https://en.wikipedia.org/wiki/Apparent_magnitude))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color indices]]
@@ -123,4 +114,5 @@ historical accident; people used logs and chose a coefficient that made Hipparch
 - [[Filter systems and bandpasses]]
 - [[Photometric system conversion and color terms]]
 - [[Observational_Astrophysics_MOC]]
+
 

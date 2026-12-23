@@ -8,7 +8,8 @@ the foundational opening of any interferometry course. light is a transverse ele
 
 ## the wave nature
 
-![Light_waves_and_the_EM_spectrum.svg](../../assets/images/Light_waves_and_the_EM_spectrum.svg)
+![Light waves and the EM spectrum](../../assets/images/Light_waves_and_the_EM_spectrum.svg)
+
 
 for centuries light was thought of as a stream of particles (Newton's corpuscular theory). but observations of refraction, diffraction, and interference forced the wave theory in the 19th century (Young, Fresnel, Maxwell). interferometry is *the* phenomenon that cannot be explained without the wave picture.
 

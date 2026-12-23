@@ -46,7 +46,7 @@ using the equatorial-to-horizontal transformation ([[Alt-azimuth ↔ equatorial 
 - **disadvantages**: both axes must be driven simultaneously at continuously varying speeds; near the zenith, the required azimuth speed becomes very large and at the zenith itself $A$ is undefined (zenith blind spot / coordinate singularity); the sky field rotates on the detector.
 - **examples**: Telescopio Nazionale Galileo (TNG, Roque de los Muchachos), Very Large Telescope (VLT, Paranal).
 
-![obs26_sph1-30.png](../../assets/images/obs26_sph1-30.png)
+![obs26 sph1-30](../../assets/images/obs26_sph1-30.png)
 *Guiding an alt-azimuth telescope: the control system continuously computes $(\alpha, \delta) \to (A, a)$ for nominal tracking while a guide star corrects residual tracking and pointing errors (Cassata, Observational Astrophysics 2026, Deck 1.1 slide 30).*
 
 ---

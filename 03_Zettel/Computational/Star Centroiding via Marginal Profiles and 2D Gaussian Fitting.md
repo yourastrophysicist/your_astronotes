@@ -26,14 +26,18 @@ Yields:
 - Amplitude $A$ and local background $B$.
 
 ## Related Notes
-- Malavolta 04 - Stellar Centroiding and Coordinate Tracking
+- [[Malavolta 04 - Stellar Centroiding and Coordinate Tracking]]
 - [[Aperture Photometry and Optimal Aperture Selection]]
 
 
 
+## Vault Connections
+
+- **Prof source**: lecture04_centroid_measurement.pdf, pp. 6 to 18
+
 ## Linked References
 
 - [[Laboratory Exercise - Star Centroiding and Aperture Photometry Pipeline]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

@@ -17,7 +17,8 @@ only specialized high-contrast techniques can image planets directly.
 
 ## the observation modes
 
-![Exoplanet_imaging.jpg](../../assets/images/Exoplanet_imaging.jpg)
+![Exoplanet imaging](../../assets/images/Exoplanet_imaging.jpg)
+
 
 three approaches:
 

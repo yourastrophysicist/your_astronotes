@@ -17,16 +17,16 @@ the professor's wording (notes Section 0, p. 0.7; Rodighiero slides, Chapter 0, 
 
 in the course it is the **first ingredient** of the formal description. the second is the [[Hubble law]]. together they give the Robertson-Walker metric (eq. 0.1 in the notes), see [[FLRW metric]].
 
-![obscos_notes_s0_p007.png](../../assets/images/obscos_notes_s0_p007.png)
+![obscos notes s0 p007](../../assets/images/obscos_notes_s0_p007.png)
 *The inflating balloon: the global size of the Universe is proportional to a scale factor R(t) that depends only on time, the same everywhere (course notes, Section 0, p. 0.7; same picture on Rodighiero slides, Chapter 0, slide 8).*
 
 ---
 
 ## what "large scales" means
 
-![intro-02.png](../../assets/images/intro-02.png)
+![intro-02](../../assets/images/intro-02.png)
 
-![intro-03.png](../../assets/images/intro-03.png)
+![intro-03](../../assets/images/intro-03.png)
 
 the typical scales:
 - separation of stars in our galaxy: parsecs (1 pc $\approx 3.086 \times 10^{13}$ km)
@@ -45,11 +45,11 @@ three reasons, in increasing order of weight:
 
 1. **cosmographic surveys**: redshift surveys (2dFGRS, SDSS) show the galaxy distribution is statistically isotropic on large scales. small-scale clumpiness averages out at $> 100$ Mpc.
 
-![intro-04.png](../../assets/images/intro-04.png)
+![intro-04](../../assets/images/intro-04.png)
 
 2. **CMB anisotropies are tiny**: $\Delta T/\bar T \sim 10^{-5}$. the universe at $z = 1100$ was extraordinarily smooth. modern temperature and polarization maps (Planck 2018) show this directly:
 
-![intro-12.png](../../assets/images/intro-12.png)
+![intro-12](../../assets/images/intro-12.png)
 
 3. **theoretical simplicity**: the Copernican principle generalized. there is no privileged observer or direction in the universe.
 
@@ -119,13 +119,7 @@ so the cosmological principle reduces cosmology to *one ODE for one function of 
 - removed Planck from the list of redshift surveys (it is a CMB mission); added professor framing, notes figure, sources; fixed two plain-text links into wikilinks.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Cosmological principle**. "In modern physical cosmology, the cosmological principle is the notion that the spatial distribution of matter in the universe is uniformly isotropic and homogeneous when viewed on a large enough scale, since the forces are expected to act equally throughout the universe on a large scale, and should, therefore, produce no observable inequalities in the large-scale structuring over the course of evolution of the matter field that was initially laid down by the Big Bang." ([Wikipedia](https://en.wikipedia.org/wiki/Cosmological_principle))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[FLRW metric]]

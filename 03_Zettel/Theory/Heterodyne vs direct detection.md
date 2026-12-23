@@ -6,7 +6,7 @@ title: "Heterodyne vs direct detection"
 
 two fundamentally different ways to combine signals from separated telescopes in an interferometer. **heterodyne** mixes the incoming radio signal with a local oscillator (LO) to bring it down to a manageable intermediate frequency (IF) where complex voltage amplitudes and phases are recorded and correlated electronically. **direct detection** physically combines the optical light waves at a beam splitter to measure photon fringe contrast. radio uses heterodyne. optical/IR uses direct detection.
 
-![Components_of_a_modern_interferometer.jpg](../../assets/images/Components_of_a_modern_interferometer.jpg)
+![Components of a modern interferometer](../../assets/images/Components_of_a_modern_interferometer.jpg)
 
 ## heterodyne detection (the radio approach)
 
@@ -61,7 +61,6 @@ optical interferometers must therefore combine the *actual light waves* before d
 ## see also
 
 - [[Radio telescope components]]
-- [[DOnofrio Exam Retake - Radio vs Optical Physics and Michelson Synthesis]]
 - [[Electromagnetic waves and photons]]
 - [[Michelson stellar interferometer]]
 - [[Two-element correlator]]

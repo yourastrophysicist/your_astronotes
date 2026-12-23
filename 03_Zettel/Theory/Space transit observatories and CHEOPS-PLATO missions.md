@@ -27,18 +27,26 @@ PLATO (PLAnetary Transits and Oscillations of stars) aims to detect and characte
 - **focal plane**: $> 2.1$ Gigapixels across 104 CCDs.
 - **asteroseismology synergy**: measuring stellar oscillations simultaneously with transits to derive stellar masses, radii, and ages to within $10\%$, providing absolute ages for terrestrial worlds.
 
+## update, 21 dec 2026
+
+PLATO did not launch in 2026. The launch window is now 20 April to 7 May 2027 on Ariane 6, and the orbit is Sun-Earth L2. CHEOPS has a 33 cm aperture on the 2025 slides and is extended to 2029. Details in [[TESS observing strategy, 27-day sectors, ecliptic-pole continuous viewing zones and the bright-star design]], [[CHEOPS as a follow-up mission, ephemeris upkeep, TTV discoveries and targets for JWST and Ariel]], [[CHEOPS low Earth orbit, South Atlantic Anomaly gaps and interrupted transit light curves]] and [[PLATO mission strategy, input catalogue and ground-based follow-up]]. Source 2026-12-21 Exoplanetary Astrophysics.
+
 ## see also
 
-- Exoplanetary Astrophysics
-- 19 CHEOPS and PLATO Missions
-- 18 Space Transit Surveys TTVs and Resonances
+- [[Exoplanetary_Astrophysics_MOC]]
+- [[19_CHEOPS_and_PLATO_Missions]]
+- [[18_Space_Transit_Surveys_TTVs_and_Resonances]]
 - [[Transit false positive vetting and blending validation]]
 
 
+
+## Vault Connections
+
+- **Prof source**: lecture_22_12_2025.pdf, slides 9 to 46 and lecture_16_12_2025.pdf, slides 54 to 55 (2025/2026 decks)
 
 ## Linked References
 
 - [[Transit false positive vetting and blending validation]]
-- Exoplanetary Astrophysics
+- [[Exoplanetary_Astrophysics_MOC]]
 
 

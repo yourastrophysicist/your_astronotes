@@ -16,7 +16,7 @@ the professor (notes Section 0, p. 0.31, "The current standard dynamical model o
 $$H_0 \simeq 70~\text{km/s/Mpc}, \quad \Omega_m \simeq 0.3, \quad \Omega_\Lambda \simeq 0.7, \quad \Omega_\gamma \simeq 0.001$$
 these round values are the ones to use in exam estimates. the $\Omega_\gamma$ value is too large: the CMB gives $\Omega_\gamma \approx 5\times10^{-5}$ and all radiation $\Omega_r \approx 9\times10^{-5}$ (my check, see [[Density parameters]]).
 
-![obscos_notes_s0_p031.png](../../assets/images/obscos_notes_s0_p031.png)
+![obscos notes s0 p031](../../assets/images/obscos_notes_s0_p031.png)
 *Scale factor against time in the standard model: radiation era $a \sim t^{0.5}$, equivalence at $z \sim 3000$, matter era $a \sim t^{2/3}$, transition to the $\Lambda$-dominated phase at $z \sim 0.7$ (course notes, Section 0, p. 0.31; Rodighiero slides, Chapter 0, slide 56). the label "$a(t) \sim \exp(\Lambda t/3)$" should read $\exp(\sqrt{\Lambda/3}\,t)$.*
 
 the three phases in the figure:
@@ -100,13 +100,7 @@ disagrees with Planck at about $5\sigma$. proposed fixes include early dark ener
 - age corrected to $13.797 \pm 0.023$ Gyr for the stated data combination (old $13.787 \pm 0.020$ is the +BAO value) and $\Omega_K$ attributed to +BAO; $\theta_\ast$ described as $r_\ast/D_M$ (comoving), not $r_s/d_A$; added the professor's standard model, figure, DESI and Pantheon+ values, sources.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Lambda-CDM model**. "The Lambda-CDM, Lambda cold dark matter, or ΛCDM model is the standard form of the Big Bang theory of cosmology governing the chronology of the universe. As implied by its name, the model postulates a cosmological constant, denoted by lambda (Λ), associated with dark energy, cold dark matter, denoted by CDM as well as ordinary matter." ([Wikipedia](https://en.wikipedia.org/wiki/Lambda-CDM_model))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Big Bang nucleosynthesis]]

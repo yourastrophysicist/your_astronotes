@@ -41,17 +41,21 @@ $$w_{\rm FKP}(r) \approx 1$$
 At high redshifts where galaxies are sparse, shot noise dominates over cosmic variance. Every detected galaxy carries independent information and receives equal weight.
 
 ## See Also
-- Astro-Statistics_and_Cosmology_MOC
-- 08 Galaxy Clustering Point Processes and Shot Noise
+- [[Astro-Statistics_and_Cosmology_MOC]]
+- [[08_Galaxy_Clustering_Point_Processes_and_Shot_Noise]]
 - [[Galaxy power spectrum and Poisson shot noise]]
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
 
 
+
+## Vault Connections
+
+- **Prof source**: slides_astrostatistics_updated_Oct2023.pdf, slides 211 to 213
 
 ## Linked References
 
 - [[Galaxy power spectrum and Poisson shot noise]]
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
-- Astro-Statistics_and_Cosmology_MOC
+- [[Astro-Statistics_and_Cosmology_MOC]]
 
 

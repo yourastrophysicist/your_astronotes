@@ -25,7 +25,7 @@ $$\Delta^2(k) = \frac{P(k)k^3}{2\pi^2} \propto \frac{(k/k_1)^{1.8}}{1 + (k/k_2)^
 
 the turnover between the two regimes is the maximum of $P(k)$ "on a scale of $300\,h^{-1}$ Mpc" (notes Fig. 19, p. 1.33). physically it is the horizon at matter-radiation equality ([[Matter power spectrum and BAO]], [[Matter radiation equality]]).
 
-![obscos_deck_ch1_s57.png](../../assets/images/obscos_deck_ch1_s57.png)
+![obscos deck ch1 s57](../../assets/images/obscos_deck_ch1_s57.png)
 *Present-day $P(k)$ from CMB, SDSS galaxies, cluster abundance, weak lensing and the Lyman-$\alpha$ forest on one $\Lambda$CDM curve. the professor marks the slopes $n = 1$ on large scales (left of the peak) and $n = -1.2$ on small scales. Fig. 19 of the notes: "a very characteristic maximum on a scale of $300\,h^{-1}$ Mpc" (Rodighiero slides, Chapter 1, slide 57).*
 
 ## the derivation: mass fluctuation spectrum [1.43]
@@ -64,7 +64,7 @@ the shape fixes nothing about the amplitude, which "has to be fixed by observati
 ## where it goes wrong
 
 - calling the present small-scale slope $n = -1.2$ primordial. it is shaped by the transfer function (growth suppressed in the radiation era) and by non-linear evolution. only the large-scale $n \simeq 1$ is primordial.
-- confusing $n$ (density spectrum, $P \propto k^n$) with the dimensionless curvature spectrum $\mathcal{P}_\mathcal{R} \propto k^{n_s - 1}$. scale invariance means $n_s = 1$ for both, but $\Delta^2$ of the density is $\propto k^4$ on large scales, not flat. see Scalar primordial power spectrum and spectral index.
+- confusing $n$ (density spectrum, $P \propto k^n$) with the dimensionless curvature spectrum $\mathcal{P}_\mathcal{R} \propto k^{n_s - 1}$. scale invariance means $n_s = 1$ for both, but $\Delta^2$ of the density is $\propto k^4$ on large scales, not flat. see [[Scalar primordial power spectrum and spectral index]].
 - the white-noise argument rules out Poisson seeds, not randomness: the primordial field is still a random (Gaussian) field.
 - forgetting that Planck finds $n_s$ slightly below 1 (Wikipedia quotes $0.968 \pm 0.006$): nearly, not exactly, Harrison-Zeldovich.
 
@@ -85,7 +85,7 @@ likely oral questions:
 - [[Large-scale structure of the present-day universe]]
 - [[Power spectrum and correlation function as a Fourier pair]]
 - [[Matter power spectrum and BAO]]
-- Scalar primordial power spectrum and spectral index
+- [[Scalar primordial power spectrum and spectral index]]
 - [[Linear evolution of perturbations in expanding universe]]
 - [[Observational_Cosmology_MOC]]
 

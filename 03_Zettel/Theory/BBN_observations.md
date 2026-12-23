@@ -26,15 +26,15 @@ going to high z is important because there has been less stellar processing, so 
 
 these measurements actually give a **direct precise determination** of $(D/H)_{\rm prim}$, not just a bound:
 
-![bbn-39.png](../../assets/images/bbn-39.png)
+![bbn-39](../../assets/images/bbn-39.png)
 
 $$\boxed{\,D/H = (2.527 \pm 0.030)\times 10^{-5} \quad (68\%~\text{CL, Cooke et al. 2018})\,}$$
 
 since the BBN prediction for D depends steeply on $\eta$, even relatively large errors on D translate into small errors on $\Omega_b h^2$. this is **one of the most precise measurements of the baryon density we have**.
 
-![bbn-38.png](../../assets/images/bbn-38.png)
+![bbn-38](../../assets/images/bbn-38.png)
 
-![bbn-40.png](../../assets/images/bbn-40.png)
+![bbn-40](../../assets/images/bbn-40.png)
 
 ---
 
@@ -53,7 +53,7 @@ now $^3$He is **much more difficult to destroy** than D. at most an "astration f
 
 historically, consistency between predicted BBN abundances of D and $^3$He implied $4 \le \eta \times 10^{10} \le 10$. now with precise D measurements alone we get a precise $\eta$.
 
-![bbn-41.png](../../assets/images/bbn-41.png)
+![bbn-41](../../assets/images/bbn-41.png)
 
 ---
 
@@ -74,7 +74,7 @@ this measurement can be achieved around the **trough** of the $^7$Li($\eta$) cur
 
 historically, using D, $^3$He, $^7$Li together one set: $4 \le \eta \times 10^{10} \le 7$.
 
-![bbn-42.png](../../assets/images/bbn-42.png)
+![bbn-42](../../assets/images/bbn-42.png)
 
 ### the "lithium problem"
 
@@ -92,14 +92,14 @@ stars produce $^4$He, so high-metallicity environments will overestimate the pri
 
 extrapolating the $Y$ vs O/H correlation to zero metallicity gives the primordial $^4$He abundance:
 
-![bbn-44.png](../../assets/images/bbn-44.png)
+![bbn-44](../../assets/images/bbn-44.png)
 
 most up-to-date (Aver et al. 2015):
 $$\boxed{\,Y_p = \frac{4 n_{^4\text{He}}}{n_N} = 0.2449 \pm 0.0040 \quad (68\%~\text{CL})\,}$$
 
 consistent with the prediction of $\sim 25\%$.
 
-![bbn-43.png](../../assets/images/bbn-43.png)
+![bbn-43](../../assets/images/bbn-43.png)
 
 ---
 
@@ -131,14 +131,7 @@ D/H gives the **cleanest** measurement of $\eta$. $^4$He confirms the n/p physic
 - [[Cosmic_inventory_baryons]]
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Big Bang nucleosynthesis**. "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe." ([Wikipedia](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis))
-- **Big Bang Nucleosynthesis: 2015**. "Big-bang nucleosynthesis (BBN) describes the production of the lightest nuclides via a dynamic interplay among the four fundamental forces during the first seconds of cosmic time." ([arXiv:1505.01076](https://arxiv.org/abs/1505.01076))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_concordance_with_CMB]]
@@ -146,4 +139,5 @@ D/H gives the **cleanest** measurement of $\eta$. $^4$He confirms the n/p physic
 - [[BBN_three_steps]]
 - [[Big Bang nucleosynthesis]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
+
 

@@ -64,7 +64,7 @@ Cosmological hydrodynamic simulations (Dekel and Birnboim 2006) demonstrate that
 ## 5. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - Quenching Evolutionary Tracks in the Color-Magnitude Plane
-![green_valley_quenching_tracks.png](../../assets/images/green_valley_quenching_tracks.png)
+![green valley quenching tracks](../../assets/images/green_valley_quenching_tracks.png)
 
 *Quenching tracks across the green valley on the illustrative colour-magnitude model. Fast mode (mergers, AGN feedback): reddening at almost fixed M_r. Slow mode (starvation, stripping): the galaxy keeps growing while it reddens slowly (Schawinski et al. 2014, [arXiv:1402.4814](https://arxiv.org/abs/1402.4814)).*
 
@@ -110,6 +110,8 @@ When asked by Prof. Pizzella - *"What is the green valley, what does its existen
 - [[Schmidt-Kennicutt law]] - Star formation rate surface density relations governing gas exhaustion.
 - [[Alpha-Fe enhancement]] - Chemical clock proving the short starburst and quenching timescales of massive spheroids.
 
+
+
 ## worked example
 
 the green valley is crossed in about 1 Gyr for slow quenching and a few hundred Myr for fast. if 10% of galaxies are in the valley and the crossing lasts 1 Gyr, the rate of quenching is about one tenth of the population per Gyr.
@@ -118,17 +120,6 @@ the green valley is crossed in about 1 Gyr for slow quenching and a few hundred 
 
 - not every green galaxy is quenching. some are rejuvenating.
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Galaxy color–magnitude diagram|500](https://commons.wikimedia.org/wiki/Special:FilePath/Galaxy_color-magnitude_diagram-en.svg?width=600)
-*Galaxy color-magnitude diagram showing red sequence, green valley, and blue cloud* ([Commons file page](https://commons.wikimedia.org/wiki/File:Galaxy_color-magnitude_diagram-en.svg), Original: Joshua Schroeder Vector: M0tty, CC BY-SA 3.0, as used on the Wikipedia article [Galaxy color–magnitude diagram](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram))
-
-- **Galaxy color–magnitude diagram**. "The galaxy color–magnitude diagram shows the relationship between absolute magnitude (a measure of luminosity) and mass of galaxies. A preliminary description of the three areas of this diagram was made in 2003 by Eric F." ([Wikipedia](https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Color bimodality of galaxies]]
@@ -141,4 +132,5 @@ the green valley is crossed in about 1 Gyr for slow quenching and a few hundred 
 - [[Stellar mass function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

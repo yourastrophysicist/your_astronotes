@@ -22,10 +22,10 @@ the course builds the picture with three samples of increasing depth (notes p. 1
 
 the conversion used in the notes is the Hubble law with $c/H_0 \approx 4200$ Mpc: $15\,000$ km/s gives $z = 0.05$ and $d \approx 4200 \times 0.05 = 210$ Mpc.
 
-![obscos_deck_ch1_s02.png](../../assets/images/obscos_deck_ch1_s02.png)
+![obscos deck ch1 s02](../../assets/images/obscos_deck_ch1_s02.png)
 *CfA redshift survey slice out to $v < 15\,000$ km/s ($d < 210$ Mpc): "from a highly dishomogeneous and structured Universe on small scales" (Rodighiero slides, Chapter 1, slide 2).*
 
-![obscos_deck_ch1_s03.png](../../assets/images/obscos_deck_ch1_s03.png)
+![obscos deck ch1 s03](../../assets/images/obscos_deck_ch1_s03.png)
 *Left: Las Campanas redshift survey wedges (11 263 galaxies north, 12 434 south) out to $v < 60\,000$ km/s ($d < 800$ Mpc). Right: the 31 000 brightest radio galaxies at 6 cm in the northern sky, $z \sim 1$ (Gregory & Condon 1991), "toward homogeneity to larger scales" (Rodighiero slides, Chapter 1, slide 3; course notes Fig. 3, p. 1.5).*
 
 slides 4 to 7 show the Millennium Simulation and the cosmic web: galaxies sit on nodes and filaments of a dark-matter network with voids in between. the later 2dFGRS and SDSS samples are the ones used for the modern $\xi(r)$, $\xi(r_p,\pi)$ and $P(k)$ measurements (see [[Redshift-space distortions]], [[Power spectrum and correlation function as a Fourier pair]]).

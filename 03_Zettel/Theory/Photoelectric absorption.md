@@ -20,7 +20,7 @@ where $E_{bind}$ is the binding energy of the electron in its shell (K, L, M...)
 
 This can only happen when:
 $$E_{ph} \geq E_{bind}$$
-![Screenshot 2026-04-07 at 01.20.24.png](../../assets/images/Screenshot%202026-04-07%20at%2001.20.24.png)
+![Screenshot 2026-04-07 at 01.20.24](../../assets/images/Screenshot%202026-04-07%20at%2001.20.24.png)
 ---
 
 ## Cross-Section
@@ -47,7 +47,7 @@ The cross-section is **not smooth** — it shows sharp discontinuities called **
 - **K-edge** (innermost shell) is the most prominent
 
 After each edge, $\sigma_{ph}$ drops as $E^{-3}$ until the next edge.
-![Screenshot 2026-04-07 at 01.21.02.png](../../assets/images/Screenshot%202026-04-07%20at%2001.21.02.png)
+![Screenshot 2026-04-07 at 01.21.02](../../assets/images/Screenshot%202026-04-07%20at%2001.21.02.png)
 ---
 
 ## Relation to the Refractive Index
@@ -83,16 +83,7 @@ Because photoelectric absorption is dominant at low X-ray energies:
 > **Exam tip:** photoelectric absorption is the *dominant* photon-matter interaction at X-ray energies below ~100 keV, above which Compton scattering takes over. See [[Compton scattering and pair production]].
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Photoelectric effect|500](https://commons.wikimedia.org/wiki/Special:FilePath/Photoelectric_effect_in_a_solid_-_diagram.svg?width=600)
-*Photoelectric effect in a solid: ultraviolet light ejects electrons from a crystal* ([Commons file page](https://commons.wikimedia.org/wiki/File:Photoelectric_effect_in_a_solid_-_diagram.svg), Ponor, CC BY-SA 4.0, as used on the Wikipedia article [Photoelectric effect](https://en.wikipedia.org/wiki/Photoelectric_effect))
-
-- **Photoelectric effect**. "The photoelectric effect is the emission of electrons from a material caused by electromagnetic radiation such as ultraviolet light. Electrons emitted in this manner are called photoelectrons. The phenomenon is studied in condensed matter physics, solid state, and quantum chemistry to draw inferences about the properties of atoms, molecules and solids." ([Wikipedia](https://en.wikipedia.org/wiki/Photoelectric_effect))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric transmission]]
@@ -105,4 +96,5 @@ Because photoelectric absorption is dominant at low X-ray energies:
 - [[Photoionization rate]]
 - [[Processes of photon-matter interaction]]
 - [[Lab_High-Energy_MOC]]
+
 

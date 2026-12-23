@@ -90,20 +90,11 @@ root = brentq(f, a, b)
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mapelli_fig14_p58.png](../../assets/images/mapelli_fig14_p58.png)
+![mapelli fig14 p58](../../assets/images/mapelli_fig14_p58.png)
 *Bisection method bracket shrinking vs Newton-Raphson tangent line convergence.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Bisection method|500](https://commons.wikimedia.org/wiki/Special:FilePath/Bisection_method.svg?width=600)
-*The Bisection Method* ([Commons file page](https://commons.wikimedia.org/wiki/File:Bisection_method.svg), Bisection_method.svg: Tokuchan derivative work: Tokuchan (talk), CC BY-SA 3.0, as used on the Wikipedia article [Bisection method](https://en.wikipedia.org/wiki/Bisection_method))
-
-- **Bisection method**. "In mathematics, the bisection method is a root-finding method that applies to any continuous function for which one knows two values with opposite signs. The method consists of repeatedly bisecting the interval defined by these values, then selecting the subinterval in which the function changes sign, which therefore must contain a root. It is a very simple and robust method, but it is also relatively slow." ([Wikipedia](https://en.wikipedia.org/wiki/Bisection_method))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Choosing a root finder]]
@@ -112,4 +103,5 @@ root = brentq(f, a, b)
 - [[Relaxation method]]
 - [[Shooting method]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

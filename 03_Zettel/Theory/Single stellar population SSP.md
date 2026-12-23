@@ -99,36 +99,26 @@ $$L_\lambda^{\rm CSP}(t) = \int_0^t \psi(t - \tau)\,L_\lambda^{\rm SSP}(\tau, Z(
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sps-13.png](../../assets/images/obs_sps-13.png)
+![obs sps-13](../../assets/images/obs_sps-13.png)
 *Simple Stellar Population (SSP): single coeval generation of stars with uniform metallicity.*
 
-![obs_sps-14.png](../../assets/images/obs_sps-14.png)
+![obs sps-14](../../assets/images/obs_sps-14.png)
 *Mathematical SSP definition: L_lambda,SSP(t, Z) = int_M_min^M_max(t) L_lambda(M, t, Z) * xi(M) dM.*
 
-![obs_sps-15.png](../../assets/images/obs_sps-15.png)
+![obs sps-15](../../assets/images/obs_sps-15.png)
 *Three fundamental pillars of an SSP model: Isochrone grid, Stellar spectral library, IMF.*
 
-![obs_sps-16.png](../../assets/images/obs_sps-16.png)
+![obs sps-16](../../assets/images/obs_sps-16.png)
 *Theoretical stellar atmospheres (Kurucz ATLAS9, MARCS) vs empirical libraries (MILES, ELODIE).*
 
-![obs_sps-17.png](../../assets/images/obs_sps-17.png)
+![obs sps-17](../../assets/images/obs_sps-17.png)
 *Empirical library advantages (real stellar physics, accurate line profiles) and limitations (solar neighborhood bias).*
 
-![obs_sps-18.png](../../assets/images/obs_sps-18.png)
+![obs sps-18](../../assets/images/obs_sps-18.png)
 *Evolution of SSP spectrum from 1 Myr to 14 Gyr.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
-
-- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
-- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age estimation in unresolved populations]]
@@ -168,4 +158,5 @@ $$L_\lambda^{\rm CSP}(t) = \int_0^t \psi(t - \tau)\,L_\lambda^{\rm SSP}(\tau, Z(
 - [[Thermal continuum from stellar photosphere]]
 - [[Observational_Astrophysics_MOC]]
 - [[Stellar_Astrophysics_MOC]]
+
 

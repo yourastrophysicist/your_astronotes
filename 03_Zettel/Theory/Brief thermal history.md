@@ -14,7 +14,7 @@ $$\frac{d}{dt}(\rho_m a^3) + \frac{1}{a}\frac{d}{dt}(\rho_\gamma a^4) = 0,$$
 
 the redshift cone picture of the same history:
 
-![intro-38.png](../../assets/images/intro-38.png)
+![intro-38](../../assets/images/intro-38.png)
 
 ---
 
@@ -64,7 +64,7 @@ the notes build the history in this order, each step using the previous one:
 7. **equilibrium before recombination**: $\tau_{\rm coll}/\tau_H \propto t^{0.5} \propto a$, so if collisions beat expansion at $z_{\rm rec}$ they did so at all earlier times (notes p. 5.18-5.19). see [[Decoupling]].
 8. **primordial nucleosynthesis**: $n/p$ freeze-out [5.35]-[5.36], deuterium bottleneck, $Y \simeq 0.24$ [5.38], $\Omega_b$ from D [5.40]. see [[Big Bang nucleosynthesis]] and [[BBN_neutron_proton_ratio]].
 
-![obscos_deck_ch5_s28.png](../../assets/images/obscos_deck_ch5_s28.png)
+![obscos deck ch5 s28](../../assets/images/obscos_deck_ch5_s28.png)
 *Figure 3(C) of the course: the scale factor $a(t)$ through the three phases, radiation dominated with $a \propto t^{0.5}$, matter dominated with $a \propto t^{2/3}$ after equivalence at $z \sim 3000$, and $\Lambda$ dominated, $a \propto \exp(\sqrt{\Lambda/3}\,t)$ (written $\exp(\Lambda t/3)$ on the slide), after $z \sim 0.7$ (Rodighiero slides, Chapter 5, slide 28; course notes, Section 5, p. 5.15).*
 
 ### the professor's worked numbers (notes p. 5.17-5.18)
@@ -133,6 +133,7 @@ likely oral questions:
 - Wikipedia, [Chronology of the universe](https://en.wikipedia.org/wiki/Chronology_of_the_universe).
 - Planck Collaboration 2020, A&A 641, A6, arXiv:1807.06209, see [[Planck_Collaboration_2020_Cosmological_Parameters]].
 
+
 ## see also
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
@@ -153,30 +154,28 @@ likely oral questions:
 
 ### Observational Cosmology Data Panels & Visual Evidence
 
-![obscos_lec0_p01.png](../../assets/images/obscos_lec0_p01.png)
+![obscos lec0 p01](../../assets/images/obscos_lec0_p01.png)
 *Cosmic timeline: Planck era, inflation, electroweak transition, QCD phase transition, BBN, recombination, and dark energy acceleration.*
 
-![obscos_lec0_p05.png](../../assets/images/obscos_lec0_p05.png)
+
+![obscos lec0 p05](../../assets/images/obscos_lec0_p05.png)
 *Particle decoupling: interaction rate $\Gamma = n\sigma v$ vs expansion rate $H(t)$, Freeze-out criterion $\Gamma \sim H$.*
 
-![obscos_lec0_p10.png](../../assets/images/obscos_lec0_p10.png)
+
+![obscos lec0 p10](../../assets/images/obscos_lec0_p10.png)
 *Relic abundance of weakly interacting massive particles (WIMPs) as cold dark matter candidates.*
 
-![obscos_lec0_p15.png](../../assets/images/obscos_lec0_p15.png)
+
+![obscos lec0 p15](../../assets/images/obscos_lec0_p15.png)
 *Big Bang Nucleosynthesis (BBN): neutron-proton ratio freeze-out $(n/p) \approx e^{-\Delta m/T_f} \approx 1/6$, yielding primordial $^4{\rm He}$ mass fraction $Y_p \approx 0.245$.*
+
+
 
 ## changes 2026-11-29
 
 - table fixes from the notes and my Planck 2018 check: matter domination begins at $\sim 50\,000$ yr, not 5000 yr (notes give 65 000 yr [5.28]); acceleration at $z \sim 0.7$ is $\sim 6.5$ Gyr ago, not 11 Gyr; $z \sim 10$ is $\sim 500$ Myr after the Big Bang (notes p. 5.10), not 700 Myr.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Chronology of the universe**. "The chronology of the universe describes the history and future of the universe according to the current understanding of physical cosmology. In this model, the earliest stage that is supported by observational evidence is known as inflation, which occurred 13.8 billion years ago. During this epoch, space underwent a period of extremely rapid expansion in a tiny fraction of a second." ([Wikipedia](https://en.wikipedia.org/wiki/Chronology_of_the_universe))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[BBN_overview]]
@@ -210,4 +209,5 @@ likely oral questions:
 - [[ΛCDM current parameters]]
 - [[Fundamentals_Astrophysics_Cosmology_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

@@ -105,17 +105,17 @@ If a single stellar template of incorrect spectral type or metallicity is used, 
 ## 5. Observational Graph Literacy and ASCII Blueprints
 
 ### Diagram 1 - pPXF Pixel-Fitting Spectrum and Residuals
-![paper_cappellari2017_fig1.png](../../assets/images/paper_cappellari2017_fig1.png)
+![paper cappellari2017 fig1](../../assets/images/paper_cappellari2017_fig1.png)
 
 *A real pPXF fit: solar spectrum (Kurucz 2005) with added gas emission lines, best-fit stellar plus gas model and residuals. Cappellari (2017), Fig. 1, [arXiv:1607.08538](https://arxiv.org/abs/1607.08538).*
 
 ### Diagram 2 - LOSVD Gauss-Hermite Perturbations
-![losvd_gauss_hermite.png](../../assets/images/losvd_gauss_hermite.png)
+![losvd gauss hermite](../../assets/images/losvd_gauss_hermite.png)
 
 *Gauss-Hermite LOSVDs computed from van der Marel & Franx (1993): L(y) = G(y)[1 + h₃H₃(y) + h₄H₄(y)]. h₃ skews the profile; h₄ > 0 gives a peaked profile with broad wings, h₄ < 0 a flat top.*
 
 ### Diagram 3 - Fast-Rotator Kinematic Radial Profiles
-![fast_rotator_kinematic_profiles.png](../../assets/images/fast_rotator_kinematic_profiles.png)
+![fast rotator kinematic profiles](../../assets/images/fast_rotator_kinematic_profiles.png)
 
 *Typical major-axis profiles of a fast rotator (illustrative): V rises to a plateau, σ peaks at the centre, h₃ is anti-correlated with V, h₄ is small and positive.*
 
@@ -177,17 +177,7 @@ When asked by Prof. Pizzella - *"How do we extract stellar kinematics from galax
 - [[M sigma relation]] - The tight co-evolution relation between central SMBH mass and stellar velocity dispersion.
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar kinematics|500](https://commons.wikimedia.org/wiki/Special:FilePath/Barnard2005.gif?width=600)
-*Lead figure of the Wikipedia article Stellar kinematics* ([Commons file page](https://commons.wikimedia.org/wiki/File:Barnard2005.gif), Steve Quirk, Public domain, as used on the Wikipedia article [Stellar kinematics](https://en.wikipedia.org/wiki/Stellar_kinematics))
-
-- **Stellar kinematics**. "In astronomy, stellar kinematics is the observational study or measurement of the kinematics or motions of stars through space. Stellar kinematics encompasses the measurement of stellar velocities in the Milky Way and its satellites as well as the internal kinematics of more distant galaxies." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_kinematics))
-- **Structure and Kinematics of Early-Type Galaxies from Integral-Field Spectroscopy**. "Observations of galaxy isophotes, longs-slit kinematics and high-resolution photometry suggested a possible dichotomy between two distinct classes of E galaxies. But these methods are expensive for large galaxy samples. Instead, integral-field spectroscopic can efficiently recognize the shape, dynamics and stellar population of complete samples of early-type galaxies (ETGs)." ([arXiv:1602.04267](https://arxiv.org/abs/1602.04267))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Datacube redshift measurement]]
@@ -200,4 +190,5 @@ When asked by Prof. Pizzella - *"How do we extract stellar kinematics from galax
 - [[Rotation curves]]
 - [[Stellar dynamics SMBH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 

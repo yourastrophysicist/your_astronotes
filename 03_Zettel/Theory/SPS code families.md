@@ -92,36 +92,26 @@ when identical photometric catalogs are fit with different SPS codes:
 
 ## observational astrophysics course slides (Prof. Paolo Cassata)
 
-![obs_sps-19.png](../../assets/images/obs_sps-19.png)
+![obs sps-19](../../assets/images/obs_sps-19.png)
 *Comparison of modern SPS codes: Bruzual & Charlot (2003, BC03), Maraston (2005, M05), FSPS (Conroy).*
 
-![obs_sps-20.png](../../assets/images/obs_sps-20.png)
+![obs sps-20](../../assets/images/obs_sps-20.png)
 *Treatment of Thermally Pulsing Asymptotic Giant Branch (TP-AGB) stars in SPS models.*
 
-![obs_sps-21.png](../../assets/images/obs_sps-21.png)
+![obs sps-21](../../assets/images/obs_sps-21.png)
 *Fuel consumption theorem (Renzini & Buzzoni 1986) in Maraston models.*
 
-![obs_sps-22.png](../../assets/images/obs_sps-22.png)
+![obs sps-22](../../assets/images/obs_sps-22.png)
 *Impact of TP-AGB stars on NIR luminosity and derived stellar masses at z ~ 1-2.*
 
-![obs_sps-23.png](../../assets/images/obs_sps-23.png)
+![obs sps-23](../../assets/images/obs_sps-23.png)
 *Binary stellar evolution channels: BPASS code (Eldridge et al.) and Wolf-Rayet star production.*
 
-![obs_sps-24.png](../../assets/images/obs_sps-24.png)
+![obs sps-24](../../assets/images/obs_sps-24.png)
 *Stellar rotation in models (Geneva tracks) and extended main sequence lifetimes.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar population|500](https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg?width=600)
-*Lead figure of the Wikipedia article Stellar population* ([Commons file page](https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_Milky_Way_%28updated_-_annotated%29.jpg), NASA/JPL-Caltech/ESO/R. Hurt, Public domain, as used on the Wikipedia article [Stellar population](https://en.wikipedia.org/wiki/Stellar_population))
-
-- **Stellar population**. "In 1944, Walter Baade categorized groups of stars within the Milky Way into stellar populations. In the abstract of the article by Baade, he recognizes that Jan Oort originally conceived this type of classification in 1926. Baade observed that bluer stars were strongly associated with the spiral arms, and yellow stars dominated near the central galactic bulge and within globular star clusters." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_population))
-- **Modeling the Panchromatic Spectral Energy Distributions of Galaxies**. "The spectral energy distributions (SEDs) of galaxies are shaped by nearly every physical property of the system, including the star formation history, metal content, abundance pattern, dust mass, grain size distribution, star-dust geometry, and interstellar radiation field. The principal goal of stellar population synthesis (SPS) is to extract these variables from observed SEDs." ([arXiv:1301.7095](https://arxiv.org/abs/1301.7095))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Age-metallicity degeneracy]]
@@ -135,4 +125,5 @@ when identical photometric catalogs are fit with different SPS codes:
 - [[Stellar population synthesis]]
 - [[Thermal continuum from stellar photosphere]]
 - [[Observational_Astrophysics_MOC]]
+
 

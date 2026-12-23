@@ -43,7 +43,7 @@ distinction: extinction removes photons; seeing redistributes the detected photo
 
 plotting $X(h)$ as a function of hour angle $h$ for curves of constant $\delta$ gives an **airmass nomogram** for a site of latitude $\phi$. at mid-latitudes (e.g. Asiago, $\phi \approx 45^\circ$), airmass rises steeply away from the meridian for non-circumpolar stars; at sub-tropical sites (e.g. Paranal, $\phi \approx -25^\circ$), airmass can stay nearly constant for roughly 2 hours around transit.
 
-![obs26_sph1-42.png](../../assets/images/obs26_sph1-42.png)
+![obs26 sph1-42](../../assets/images/obs26_sph1-42.png)
 *Airmass nomogram for Asiago ($\phi = 45^\circ$) showing curves of constant declination and the high-airmass no-go zone (Cassata, Observational Astrophysics 2026, Deck 1.1 slide 42).*
 
 most large telescopes cannot point below $a_0 \approx 30^\circ$ for mechanical and image-quality reasons. requiring $a_{\max} = 90^\circ - \lvert\phi - \delta\rvert \ge a_0$ gives the **accessible declination range**:
@@ -107,7 +107,7 @@ to first order, the transit time relative to local solar midnight is $t_{\rm tra
 - autumnal equinox (opposition): $t_{\rm dark} \approx 8.5$ h, $t_{\rm obs} \approx 8.5$ h (best season).
 - winter solstice: $t_{\rm dark} \approx 11.7$ h, $t_{\rm obs} \approx 6.7$ h (second best, longer night).
 
-![obs26_sph2-05.png](../../assets/images/obs26_sph2-05.png)
+![obs26 sph2-05](../../assets/images/obs26_sph2-05.png)
 *Night-time observability from Asiago ($\phi = 45^\circ$, star $\alpha = 0^{\rm h}, \delta = +75^\circ$) at vernal equinox and summer solstice with astronomical night $a_\odot < -18^\circ$ (Cassata, Observational Astrophysics 2026, Deck 1.2 slide 5).*
 
 ---

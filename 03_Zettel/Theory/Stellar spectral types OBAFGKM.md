@@ -62,56 +62,59 @@ luminosity class is essentially set by [[Spectroscopic determination of log g]]:
 
 ### Astronomical Spectroscopy Diagnostic Panels
 
-![HI_pop_T.png](../../assets/images/HI_pop_T.png)
+![HI pop T](../../assets/images/HI_pop_T.png)
 *Boltzmann-Saha calculation for neutral hydrogen: fractional population of the $n=2$ excited level peaking at $T \approx 9,520$ K, explaining why Balmer lines achieve maximum equivalent width in A0-type stars.*
 
-![Halfa_stelle.png](../../assets/images/Halfa_stelle.png)
+
+![Halfa stelle](../../assets/images/Halfa_stelle.png)
 *Observed H$\alpha$ $\lambda 6563$ Å spectral absorption profiles across spectral sequence O to M, showing broad wings in A-type dwarfs and weakening in cool stars.*
 
-![HeI_pop_T.png](../../assets/images/HeI_pop_T.png)
+
+![HeI pop T](../../assets/images/HeI_pop_T.png)
 *He I level population vs effective temperature: peak absorption in early B stars ($T \approx 15,000-22,000$ K).*
 
-![HeI_HeII_pop_T.png](../../assets/images/HeI_HeII_pop_T.png)
+
+![HeI HeII pop T](../../assets/images/HeI_HeII_pop_T.png)
 *He I and He II ionization fraction curves: He II $\lambda 4686$ Å and $\lambda 4541$ Å emerge strictly in hot O-type stars ($T > 30,000$ K).*
 
-![HeI_HeII_stelle.png](../../assets/images/HeI_HeII_stelle.png)
+
+![HeI HeII stelle](../../assets/images/HeI_HeII_stelle.png)
 *Observed O and B star spectra around He I $\lambda 4471$ Å and He II $\lambda 4541$ Å, establishing the O-star spectral subtype classification ratio.*
 
-![spec_notes_fig2-15_the_population_of_the_fundamental_and.png](../../assets/images/spec_notes_fig2-15_the_population_of_the_fundamental_and.png)
+
+![spec notes fig2-15 the population of the fundamental and](../../assets/images/spec_notes_fig2-15_the_population_of_the_fundamental_and.png)
 *Ca II ionization fraction and population of the fundamental ($4\,^2S_{1/2}$, H&K) and first excited ($3\,^2D$, Near-Infrared Triplet) levels vs temperature.* (notes p. 33)
 
-![spec_notes_fig2-16_ca_ii_k_and_h_lines.png](../../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png)
+
+![spec notes fig2-16 ca ii k and h lines](../../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png)
 *Observed spectra of Ca II K and H lines across spectral types: dominant resonance Fraunhofer absorption lines in late-type photospheres.* (notes p. 34)
 
-![spec_notes_fig2-17_a_comparison_between_a_g_star.png](../../assets/images/spec_notes_fig2-17_a_comparison_between_a_g_star.png)
+
+![spec notes fig2-17 a comparison between a g star](../../assets/images/spec_notes_fig2-17_a_comparison_between_a_g_star.png)
 *Near-infrared spectra around the Ca II triplet and Paschen lines in a G star vs an A star.* (notes p. 34)
 
-![MgI_pop_T.png](../../assets/images/MgI_pop_T.png)
+
+![MgI pop T](../../assets/images/MgI_pop_T.png)
 *Mg I b triplet ($\,\lambda 5167, 5173, 5184$ Å) level population curve peaking in G and K dwarf stars.*
 
-![MgI_stelle.png](../../assets/images/MgI_stelle.png)
+
+![MgI stelle](../../assets/images/MgI_stelle.png)
 *Observed stellar spectra across the Mg I b triplet, highlighting sensitivity to photospheric surface gravity $\log g$.*
 
-![NaI_pop_T.png](../../assets/images/NaI_pop_T.png)
+
+![NaI pop T](../../assets/images/NaI_pop_T.png)
 *Na I D doublet ($\,\lambda 5890, 5896$ Å) neutral resonance level population vs temperature.*
 
-![HeI_NaI_stelle.png](../../assets/images/HeI_NaI_stelle.png)
+
+![HeI NaI stelle](../../assets/images/HeI_NaI_stelle.png)
 *Spectral comparison across the Na I D region in hot vs cool stars.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Stellar classification|500](https://commons.wikimedia.org/wiki/Special:FilePath/HR-diag-no-text-2.svg?width=600)
-*Lead figure of the Wikipedia article Stellar classification* ([Commons file page](https://commons.wikimedia.org/wiki/File:HR-diag-no-text-2.svg), User:Spacepotato, CC BY-SA 3.0, as used on the Wikipedia article [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification))
-
-- **Stellar classification**. "In astronomy, stellar classification is the classification of stars based on their spectral characteristics. Electromagnetic radiation from the star is analyzed by splitting it with a prism or diffraction grating into a spectrum exhibiting the rainbow of colors interspersed with spectral lines." ([Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Atmospheric parameters Teff log g feh vmicro]]
 - [[Astronomical_Spectroscopy_MOC]]
 - [[Stellar_Astrophysics_MOC]]
+
 

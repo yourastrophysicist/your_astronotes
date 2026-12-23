@@ -58,10 +58,10 @@ see [[Balmer decrement]].
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig5-02_figure_3_from_prozesky_smits_2018.png](../../assets/images/spec_notes_fig5-02_figure_3_from_prozesky_smits_2018.png)
+![spec notes fig5-02 figure 3 from prozesky smits 2018](../../assets/images/spec_notes_fig5-02_figure_3_from_prozesky_smits_2018.png)
 *Figure 5.2 of Ciroi's notes: Figure 3 from Prozesky & Smits (2018). The departure coefficient $b_n$ is calculated for different temperatures and assuming $N_e = 10^4$ cm$^{-3}$. Solid lines are the results by Prozesky & Smits (2018), while dashed lines from Storey & Hummer (1995).* (notes p. 65)
 
-![wiki_Emission_spectrum_H.png](../../assets/images/wiki_Emission_spectrum_H.png)
+![wiki Emission spectrum H](../../assets/images/wiki_Emission_spectrum_H.png)
 *[Emission spectrum-H.svg](https://commons.wikimedia.org/wiki/File:Emission_spectrum-H.svg), Merikanto, Adrignola, CC0, via Wikimedia Commons.*
 <!-- /spec-figures -->
 
@@ -76,21 +76,12 @@ see [[Balmer decrement]].
 - [[Two-level atom]]
 - [[Statistical equilibrium equations]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 63, 65
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-![Emission spectrum|500](https://commons.wikimedia.org/wiki/Special:FilePath/MHL.png?width=600)
-*Emission spectrum of a metal halide lamp* ([Commons file page](https://commons.wikimedia.org/wiki/File:MHL.png), Philips Lighting, CC BY-SA 2.5 nl, as used on the Wikipedia article [Emission spectrum](https://en.wikipedia.org/wiki/Emission_spectrum))
-
-- **Emission spectrum**. "The emission spectrum of a chemical element or chemical compound is the spectrum of frequencies of electromagnetic radiation emitted due to electrons making a transition from a high energy state to a lower energy state. The photon energy of the emitted photons is equal to the energy difference between the two states." ([Wikipedia](https://en.wikipedia.org/wiki/Emission_spectrum))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Balmer continuum]]
@@ -104,4 +95,5 @@ see [[Balmer decrement]].
 - [[Rydberg-Ritz formula]]
 - [[Two-photon emission]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

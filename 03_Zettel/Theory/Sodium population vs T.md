@@ -24,7 +24,7 @@ at typical photospheric $n_e \sim 10^{14}$ cm$^{-3}$:
 
 ## the user's plot
 
-at `course materials`. shows the monotonic Saha decline. the user can see that Na I D loses strength sharply between G and F stars.
+at `~/Documents/2/spectroscopy/Plots-20260501/NaI_pop_T.png`. shows the monotonic Saha decline. the user can see that Na I D loses strength sharply between G and F stars.
 
 ## consequence in stellar spectroscopy
 
@@ -52,13 +52,13 @@ separate from stellar spectroscopy:
 <!-- spec-figures -->
 ## Figures
 
-![spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png](../../assets/images/spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png)
+![spec notes fig2-08 the sodium partition functions calculated by](../../assets/images/spec_notes_fig2-08_the_sodium_partition_functions_calculated_by.png)
 *Figure 2.8 of Ciroi's notes: The sodium partition functions calculated by Irwin (1981).* (notes p. 28)
 
-![spec_notes_fig2-09_the_population_of_the_fundamental_level.png](../../assets/images/spec_notes_fig2-09_the_population_of_the_fundamental_level.png)
+![spec notes fig2-09 the population of the fundamental level](../../assets/images/spec_notes_fig2-09_the_population_of_the_fundamental_level.png)
 *Figure 2.9 of Ciroi's notes: The population of the fundamental level in Na I.* (notes p. 29)
 
-![spec_notes_fig2-10_sodium_doublet_5890_5896_in_different.png](../../assets/images/spec_notes_fig2-10_sodium_doublet_5890_5896_in_different.png)
+![spec notes fig2-10 sodium doublet 5890 5896 in different](../../assets/images/spec_notes_fig2-10_sodium_doublet_5890_5896_in_different.png)
 *Figure 2.10 of Ciroi's notes: Sodium doublet $\lambda\lambda 5890, 5896$ in different spectral types. The dashed vertical lines indicate the positions of He I $\lambda 5876$ and Na I $\lambda 5890$. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 29)
 <!-- /spec-figures -->
 
@@ -73,18 +73,12 @@ separate from stellar spectroscopy:
 - [[Why the Sequence OBAFGKM]]
 - [[Interstellar absorption]]
 
+
+
 ## Vault Connections
 
 - **Prof source**: notes_28Jul2021.pdf, pp. 28, 29, 33, 34
 
-
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
-
-- **Saha ionization equation**. "In physics, the Saha ionization equation is an expression that relates the ionization state of a gas in thermal equilibrium to the temperature and pressure. The equation is a result of combining ideas of quantum mechanics and statistical mechanics and is used to explain the spectral classification of stars. The expression was developed by physicist Meghnad Saha in 1920." ([Wikipedia](https://en.wikipedia.org/wiki/Saha_ionization_equation))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[MK luminosity classes]]
@@ -92,4 +86,5 @@ separate from stellar spectroscopy:
 - [[Sodium and alkalis]]
 - [[Why the Sequence OBAFGKM]]
 - [[Astronomical_Spectroscopy_MOC]]
+
 

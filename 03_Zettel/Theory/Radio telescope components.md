@@ -6,7 +6,7 @@ title: "Radio telescope components"
 
 a radio telescope is an astronomical instrument designed to detect and measure electromagnetic radiation at radio frequencies ($\sim 10\text{ MHz}$ to $1\text{ THz}$, wavelengths $\lambda \sim 1\text{0 m}$ to $0.3\text{ mm}$). unlike optical telescopes which focus and collect discrete photons on light-sensitive CCD detectors, a radio telescope operates in the **classical electromagnetic wave regime**: it collects incoming electric fields $\mathbf{E}(\mathbf{r}, t)$, converts them via oscillating electron charge densities into electrical AC voltages $V(t)$, and processes these signals electronically.
 
-![The Karl G. Jansky Very Large Array antenna dish and receiver optics](../../assets/images/ngVLA_Next_Generation_VLA.jpg)
+![ngVLA Next Generation VLA](../../assets/images/ngVLA_Next_Generation_VLA.jpg)
 
 ## physical workflow: from sky wave to electrical current
 
@@ -98,14 +98,12 @@ in an interferometer, the IF signals $V_i(t)$ and $V_j(t)$ from antenna dishes $
 - [[Heterodyne vs direct detection]]
 - [[Two-element correlator]]
 - [[Components of a modern interferometer]]
-- [[DOnofrio Exam Retake - Radio vs Optical Physics and Michelson Synthesis]]
 - [[Astronomical_Interferometry_MOC]]
 
 
 
 ## Linked References
 
-- [[DOnofrio Exam Retake - Radio vs Optical Physics and Michelson Synthesis]]
 - [[Electromagnetic waves and photons]]
 - [[Heterodyne vs direct detection]]
 - [[Michelson stellar interferometer]]

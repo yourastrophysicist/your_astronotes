@@ -57,16 +57,20 @@ req.Wait()
 
 ## see also
 
-- Computational Astrophysics
-- 12 MPI Distributed Memory Programming with Python
+- [[Computational_Astrophysics_MOC]]
+- [[12_MPI_Distributed_Memory_Programming_with_Python]]
 - [[Parallel computing architectures and Amdahl scaling laws]]
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
 
 
 
+## Vault Connections
+
+- **Prof source**: POD_CA25_Lecture8_Parallelization_and_MPI.pdf, slides 31 to 47 and POD_CA25_Lecture9_MPI.pdf (57 slides)
+
 ## Linked References
 
 - [[Parallel computing architectures and Amdahl scaling laws]]
-- Computational Astrophysics
+- [[Computational_Astrophysics_MOC]]
 
 

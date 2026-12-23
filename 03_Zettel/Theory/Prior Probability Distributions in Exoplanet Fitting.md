@@ -30,15 +30,19 @@ Applied to:
 ## Related Notes
 - [[Bayesian Inference and Bayes Theorem in Astronomy]]
 - [[Likelihood Function for Photometric Time Series]]
-- Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling
+- [[Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling]]
 
 
+
+## Vault Connections
+
+- **Prof source**: Lesson 10 - MCMC.pdf, p. 5
 
 ## Linked References
 
 - [[Limb Darkening Computation with ldtk]]
 - [[Bayesian Inference and Bayes Theorem in Astronomy]]
 - [[Likelihood Function for Photometric Time Series]]
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

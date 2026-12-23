@@ -107,29 +107,23 @@ mean should be $\approx 0$, std $\approx 1$.
 
 ### Numerical Methods & Algorithmic Diagnostics
 
-![mnm_random_walk_linear.png](../../assets/images/mnm_random_walk_linear.png)
+![mnm random walk linear](../../assets/images/mnm_random_walk_linear.png)
 *Linear scale displacement $\langle R(N) \rangle$ of $10^4$ 2D random walk Monte Carlo realizations, demonstrating ballistic initial phase transitioning to diffusive spread.*
 
-![mnm_random_walk_loglog.png](../../assets/images/mnm_random_walk_loglog.png)
+
+![mnm random walk loglog](../../assets/images/mnm_random_walk_loglog.png)
 *Log-log plot of root-mean-square displacement $\sqrt{\langle R^2 \rangle}$ vs step number $N$, confirming the exact diffusion law $\sigma \propto N^{1/2}$ with slope $0.500 \pm 0.002$.*
 
-![mapelli_fig19_p64.png](../../assets/images/mapelli_fig19_p64.png)
+
+![mapelli fig19 p64](../../assets/images/mapelli_fig19_p64.png)
 *Monte Carlo multidimensional integration: variance reduction and rejection sampling geometry.*
 
-![mapelli_fig20_p66.png](../../assets/images/mapelli_fig20_p66.png)
+
+![mapelli fig20 p66](../../assets/images/mapelli_fig20_p66.png)
 *Metropolis-Hastings Markov Chain Monte Carlo (MCMC) acceptance probability ratio $\alpha = \min(1, \frac{P(x')q(x \mid x')}{P(x)q(x' \mid x)})$.*
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Box–Muller transform|500](https://commons.wikimedia.org/wiki/Special:FilePath/Box-Muller_transform_visualisation.svg?width=600)
-*Lead figure of the Wikipedia article Box–Muller transform* ([Commons file page](https://commons.wikimedia.org/wiki/File:Box-Muller_transform_visualisation.svg), Cmglee, CC BY-SA 3.0, as used on the Wikipedia article [Box–Muller transform](https://en.wikipedia.org/wiki/Box%E2%80%93Muller_transform))
-
-- **Box–Muller transform**. "In mathematics, the Box–Muller transform, introduced by George Edward Pelham Box and Mervin Edgar Muller, is a random number sampling method for generating pairs of independent, standard, normally distributed (zero expectation, unit variance) random numbers, given a source of uniformly distributed random numbers. The method was first mentioned explicitly by Raymond E. A. C." ([Wikipedia](https://en.wikipedia.org/wiki/Box%E2%80%93Muller_transform))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0). Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Inverse transform sampling]]
@@ -137,4 +131,5 @@ mean should be $\approx 0$, std $\approx 1$.
 - [[Rejection sampling]]
 - [[Verifying random samples]]
 - [[Mathematical_Numerical_Methods_MOC]]
+
 

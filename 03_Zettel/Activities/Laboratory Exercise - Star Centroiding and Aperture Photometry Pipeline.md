@@ -61,8 +61,12 @@ for f_path in calibrated_science_files:
 
 
 
+## Vault Connections
+
+- **Prof source**: lecture04_centroid_measurement.pdf and lecture05_aperture_photometry.pdf
+
 ## Linked References
 
-- Astrophysics Laboratory 2
+- [[Astrophysics_Laboratory_2_MOC]]
 
 

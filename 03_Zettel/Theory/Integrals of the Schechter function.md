@@ -145,54 +145,47 @@ Thus, approximately one-third of the entire starlight in the universe is produce
 
 ## astrophysics of galaxies figures and slides (Prof. Alessandro Pizzella)
 
-![gal_lf1-11.png](../../assets/images/gal_lf1-11.png)
+![gal lf1-11](../../assets/images/gal_lf1-11.png)
 *Total galaxy number density integral - n_tot = int_0^infinity Phi(L) dL = Phi* * Gamma(alpha + 1).*
 
-![gal_lf1-12.png](../../assets/images/gal_lf1-12.png)
+![gal lf1-12](../../assets/images/gal_lf1-12.png)
 *Convergence condition for total number - alpha > -1 (diverges for alpha <= -1 at faint end).*
 
-![gal_lf1-13.png](../../assets/images/gal_lf1-13.png)
+![gal lf1-13](../../assets/images/gal_lf1-13.png)
 *Total luminosity density integral - j_tot = int_0^infinity L * Phi(L) dL = Phi* * L* * Gamma(alpha + 2).*
 
-![gal_lf1-14.png](../../assets/images/gal_lf1-14.png)
+![gal lf1-14](../../assets/images/gal_lf1-14.png)
 *Convergence condition for total luminosity - alpha > -2 (well-behaved since observed alpha ~ -1.1 to -1.3).*
 
-![gal_lf1-15.png](../../assets/images/gal_lf1-15.png)
+![gal lf1-15](../../assets/images/gal_lf1-15.png)
 *Fraction of total luminosity emitted by galaxies brighter than L* - Gamma(alpha + 2, 1) / Gamma(alpha + 2).*
 
 ---
 
 ## lecture slides and reference figures (Prof. Alessandro Pizzella)
 
-![gal_lf1-31.png](../../assets/images/gal_lf1-31.png)
+![gal lf1-31](../../assets/images/gal_lf1-31.png)
 
-![gal_lf1-32.png](../../assets/images/gal_lf1-32.png)
+![gal lf1-32](../../assets/images/gal_lf1-32.png)
 
-![gal_lf1-33.png](../../assets/images/gal_lf1-33.png)
+![gal lf1-33](../../assets/images/gal_lf1-33.png)
 
-![gal_lf1-34.png](../../assets/images/gal_lf1-34.png)
+![gal lf1-34](../../assets/images/gal_lf1-34.png)
 
-![gal_lf1-35.png](../../assets/images/gal_lf1-35.png)
+![gal lf1-35](../../assets/images/gal_lf1-35.png)
 
-![gal_lf1-36.png](../../assets/images/gal_lf1-36.png)
+![gal lf1-36](../../assets/images/gal_lf1-36.png)
 
-![gal_lf1-37.png](../../assets/images/gal_lf1-37.png)
+![gal lf1-37](../../assets/images/gal_lf1-37.png)
 
-![gal_lf1-38.png](../../assets/images/gal_lf1-38.png)
+![gal lf1-38](../../assets/images/gal_lf1-38.png)
 
-![gal_lf1-39.png](../../assets/images/gal_lf1-39.png)
+![gal lf1-39](../../assets/images/gal_lf1-39.png)
 
-![gal_lf1-40.png](../../assets/images/gal_lf1-40.png)
+![gal lf1-40](../../assets/images/gal_lf1-40.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-- **Luminosity function (astronomy)**. "In astronomy, a luminosity function gives the number of stars or galaxies per luminosity interval. Luminosity functions are used to study the properties of large groups or classes of objects, such as the stars in clusters or the galaxies in the Local Group. Note that the term "function" is slightly misleading, and the luminosity function might better be described as a luminosity distribution." ([Wikipedia](https://en.wikipedia.org/wiki/Luminosity_function_%28astronomy%29))
-- **Shedding Light on the Galaxy Luminosity Function**. "From as early as the 1930s, astronomers have tried to quantify the statistical nature of the evolution and large-scale structure of galaxies by studying their luminosity distribution as a function of redshift - known as the galaxy luminosity function (LF)." ([arXiv:1106.2039](https://arxiv.org/abs/1106.2039))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Cosmic star formation history]]
@@ -204,4 +197,5 @@ Thus, approximately one-third of the entire starlight in the universe is produce
 - [[UV luminosity function]]
 - [[Astrophysics_of_Galaxies_MOC]]
 - [[Observational_Cosmology_MOC]]
+
 

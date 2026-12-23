@@ -166,7 +166,7 @@ JAM provides rapid, robust modeling of two-dimensional integral-field unit (IFU)
 
 ### Graph 1. Central Velocity Dispersion Profile and the Anisotropy Dilemma
 
-![smbh_stellar_dispersion_profiles.png](../../assets/images/smbh_stellar_dispersion_profiles.png)
+![smbh stellar dispersion profiles](../../assets/images/smbh_stellar_dispersion_profiles.png)
 
 *Spherical Jeans models computed here for a Hernquist galaxy (5×10¹¹ M☉, R_e = 8 kpc) at 16.8 Mpc, without PSF. A 5×10⁹ M☉ black hole raises σ inside the sphere of influence r_infl = GM•/σ². Without a black hole, radial anisotropy can also raise the central σ: the mass-anisotropy degeneracy.*
 
@@ -177,7 +177,7 @@ Blackboard presentation notes
 
 ### Graph 2. The $\chi^2$ Parameter Space Ellipse Breaking the Degeneracy
 
-![smbh_ml_degeneracy_contours.png](../../assets/images/smbh_ml_degeneracy_contours.png)
+![smbh ml degeneracy contours](../../assets/images/smbh_ml_degeneracy_contours.png)
 
 *Illustrative Δχ² = 2.3 and 6.2 contours. Long-slit data leave a valley along M• − (M/L)* that reaches M• = 0; two-dimensional IFU kinematics (Schwarzschild or JAM modelling) close the contours.*
 
@@ -217,34 +217,24 @@ Key quantitative takeaways for the blackboard
 
 ## Lecture Slides and Reference Figures (Prof. Alessandro Pizzella)
 
-![gal_bh-46.png](../../assets/images/gal_bh-46.png)
+![gal bh-46](../../assets/images/gal_bh-46.png)
 
-![gal_bh-47.png](../../assets/images/gal_bh-47.png)
+![gal bh-47](../../assets/images/gal_bh-47.png)
 
-![gal_bh-48.png](../../assets/images/gal_bh-48.png)
+![gal bh-48](../../assets/images/gal_bh-48.png)
 
-![gal_bh-49.png](../../assets/images/gal_bh-49.png)
+![gal bh-49](../../assets/images/gal_bh-49.png)
 
-![gal_bh-50.png](../../assets/images/gal_bh-50.png)
+![gal bh-50](../../assets/images/gal_bh-50.png)
 
-![gal_bh-51.png](../../assets/images/gal_bh-51.png)
+![gal bh-51](../../assets/images/gal_bh-51.png)
 
-![gal_bh-52.png](../../assets/images/gal_bh-52.png)
+![gal bh-52](../../assets/images/gal_bh-52.png)
 
-![gal_bh-53.png](../../assets/images/gal_bh-53.png)
+![gal bh-53](../../assets/images/gal_bh-53.png)
 
 
-<!-- sources:wiki-arxiv -->
-## Wikipedia and arXiv sources
 
-![Supermassive black hole|500](https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87.jpg?width=600)
-*Lead figure of the Wikipedia article Supermassive black hole* ([Commons file page](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg), Event Horizon Telescope, CC BY 4.0, as used on the Wikipedia article [Supermassive black hole](https://en.wikipedia.org/wiki/Supermassive_black_hole))
-
-- **Supermassive black hole**. "A supermassive black hole (SMBH or sometimes SBH) is the largest type of black hole, with its mass being on the order of hundreds of thousands, or millions to billions, of times the mass of the Sun (M☉). Black holes are a class of astronomical objects that have undergone gravitational collapse, leaving behind spheroidal regions of space that nothing, not even light, can escape." ([Wikipedia](https://en.wikipedia.org/wiki/Supermassive_black_hole))
-- **Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies**. "We review the observed demographics and inferred evolution of supermassive black holes (BHs) found by dynamical modeling of spatially resolved kinematics. Most influential was the discovery of a tight correlation between BH mass and the velocity dispersion of the host-galaxy bulge." ([arXiv:1304.7762](https://arxiv.org/abs/1304.7762))
-
-> Definitions quoted from Wikipedia (CC BY-SA 4.0) and the arXiv abstract. Figures credited in their captions.
-<!-- /sources:wiki-arxiv -->
 ## Linked References
 
 - [[Galactic Center Sgr A and S-stars]]
@@ -256,4 +246,5 @@ Key quantitative takeaways for the blackboard
 - [[Stellar kinematics measurements]]
 - [[Water maser BH masses]]
 - [[Astrophysics_of_Galaxies_MOC]]
+
 
