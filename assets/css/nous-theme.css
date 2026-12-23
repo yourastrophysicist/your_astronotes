@@ -401,3 +401,38 @@ main#main-content { position: relative; overflow-x: hidden; }
 /* primary button is "Browse the courses" */
 .hero-btn-grey, :root[data-theme="dark"] .hero-btn-grey { color: var(--nb-accent) !important; box-shadow: inset 0 0 0 2px var(--nb-accent); }
 .hero-btn:not(.hero-btn-grey) { color: var(--nb-body) !important; box-shadow: inset 0 0 0 1px var(--nb-head-line); }
+
+/* ===== Light theme exactly like nousresearch.com: #f2f2f2 stage, deep blue #000091 text, #0000f2 accent, white replaced by a 2% tint ===== */
+:root:not([data-theme="dark"]) {
+  --nb-stage: #f2f2f2;
+  --nb-stage-2: #ececec;
+  --nb-body: #000091;
+  --nb-ink: #000091;
+  --nb-muted: rgba(0,0,145,.66);
+  --nb-accent: #0000f2;
+  --nb-head-ink: #000091;
+  --nb-head-line: rgba(0,0,145,.20);
+  --bg-color: #f2f2f2; --content-bg: #f2f2f2; --sidebar-bg: #f2f2f2; --toc-bg: #ececec;
+  --text-color: #000091; --text-muted: rgba(0,0,145,.66); --heading-color: #000091;
+  --primary-color: #0000f2; --link-visited: #0000f2; --v-accent: #0000f2; --toc-active: #0000f2;
+  --border-color: rgba(0,0,145,.20); --border-subtle: rgba(0,0,145,.10); --toc-border: rgba(0,0,145,.20);
+  --code-bg: rgba(0,0,145,.06); --code-text: #000091; --badge-bg: rgba(0,0,145,.07);
+}
+:root:not([data-theme="dark"]) body { background: #f2f2f2; color: #000091; }
+:root:not([data-theme="dark"]) .search-box,
+:root:not([data-theme="dark"]) .semester-card,
+:root:not([data-theme="dark"]) .toc-card,
+:root:not([data-theme="dark"]) .cal-card,
+:root:not([data-theme="dark"]) .graph-card,
+:root:not([data-theme="dark"]) .nb-banner { background: rgba(0,0,0,.02) !important; color: #000091; }
+:root:not([data-theme="dark"]) .semester-head { background: transparent !important; }
+:root:not([data-theme="dark"]) .markdown-body, :root:not([data-theme="dark"]) .markdown-body p, :root:not([data-theme="dark"]) .markdown-body li, :root:not([data-theme="dark"]) .markdown-body td { color: #000091; }
+:root:not([data-theme="dark"]) .markdown-body a { color: #0000f2; text-decoration-color: rgba(0,0,242,.35); }
+:root:not([data-theme="dark"]) .markdown-body strong { color: #000091; }
+:root:not([data-theme="dark"]) main pre, :root:not([data-theme="dark"]) main code { background: rgba(0,0,145,.06); color: #000091; }
+:root:not([data-theme="dark"]) main blockquote { background: rgba(0,0,0,.02); }
+:root:not([data-theme="dark"]) main table th { background: rgba(0,0,145,.06); color: #000091; }
+:root:not([data-theme="dark"]) .header-tab { color: #000091 !important; }
+:root:not([data-theme="dark"]) .header-tab.active { color: #0000f2 !important; box-shadow: inset 0 -2px 0 #0000f2; }
+/* slide crops and figures keep a white paper card on the grey stage */
+:root:not([data-theme="dark"]) main img { background: #fff; }
