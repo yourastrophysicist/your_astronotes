@@ -25,22 +25,30 @@ High-redshift observations with HST and JWST, coupled with high-resolution cosmo
 ### The Classical Worthey Degeneracy
 A central challenge in the optical spectroscopy of unresolved stellar populations is that changes in mean stellar age and mean metallicity produce nearly identical color shifts in broad-band photometry.
 Worthey (1994) quantified this optical degeneracy through the empirical scaling
+
 $$\Delta\log_{10}(\text{Age}) \approx -1.5 \Delta\log_{10}(Z)$$
+
 A stellar population that is $30\%$ younger appears identical in broad-band optical colors (such as $B-V$ or $u-r$) to an older population with $20\%$ higher metallicity. This degeneracy arises because both increasing age and increasing metal abundance lower the effective temperature of the main-sequence turnoff and shift the red giant branch to cooler, redder temperatures.
 
 ### The Lick/IDS Absorption Index Formulation
 To break this degeneracy, Burstein, Faber, and Worthey developed the Lick/IDS index system. Absorption line strengths in medium-resolution spectra ($FWHM \approx 8 - 9$ Å) are measured as equivalent widths in Angstroms (for atomic lines) or magnitudes (for molecular bands) relative to an interpolated local pseudocontinuum
+
 $$W_\lambda = \int_{\lambda_1}^{\lambda_2} \left(1 - \frac{F_\lambda}{F_C(\lambda)}\right) d\lambda$$
+
 where $F_C(\lambda)$ is defined by fitting a straight line between the mean fluxes in two flanking continuum passbands on either side of the feature.
 
 #### Disentangling Parameters
 1. The Balmer Age Indicator ($H\beta\ \lambda 4861$)
    Balmer absorption lines originate primarily in the atmospheres of warm stars near the main-sequence turnoff. In populations older than $\sim 2$ Gyr, the turnoff temperature depends almost entirely on age, while the red giant branch contributes negligibly to Balmer absorption. The equivalent width $W(H\beta)$ scales as
+
    $$W(H\beta) \propto \text{Age}^{-0.30}$$
+
    Crucially, $W(H\beta)$ is virtually independent of metallicity and chemical abundance ratios, making it an exceptional cosmic clock.
 2. The Magnesium-Iron Composite Metallicity Indicator ($[MgFe]'$)
    Individual metallic lines depend strongly on both total metallicity and individual element abundance ratios (e.g. $[Mg/Fe]$). Thomas, Maraston & Bender (2003) constructed the composite index $[MgFe]'$ to be entirely insensitive to $\alpha$-element abundance variations
+
    $$[MgFe]' \equiv \sqrt{Mgb \times (0.72 \times Fe5270 + 0.28 \times Fe5335)}$$
+
    where $Mgb$ measures the magnesium triplet ($\lambda\lambda 5167, 5173, 5184$), while $Fe5270$ and $Fe5335$ measure neutral iron absorption.
    Plotting $H\beta$ against $[MgFe]'$ yields a clean, non-orthogonal diagnostic grid where age and total metallicity $[Z/H]$ separate cleanly into independent coordinates.
 
@@ -64,7 +72,9 @@ The abundance ratio $[\alpha/\text{Fe}]$ directly measures the star formation du
 - For low-mass spheroids - $[\alpha/\text{Fe}] \approx 0.0$ (solar ratio), indicating prolonged star formation lasting $\Delta t_{\rm SF} > 2 - 4$ Gyr.
 
 The star formation timescale scales inversely with velocity dispersion
+
 $$\Delta t_{\rm SF} \propto \sigma^{-1}$$
+
 Quenching in massive galaxies was driven by violent quasar-mode radio/kinetic AGN feedback that permanently heated and expelled halo gas reservoirs.
 
 ---
@@ -75,13 +85,17 @@ Spatially resolved longslit and IFU spectroscopy (SAURON, ATLAS3D, MaNGA) reveal
 
 ### Metallicity Gradients
 Early-type galaxies systematically exhibit negative radial metallicity gradients
+
 $$\frac{\Delta[Z/H]}{\Delta\log_{10} r} \approx -0.20 \text{ to } -0.40 \text{ dex decade}^{-1}$$
+
 - Central cores ($r < 0.1 R_e$) are highly enriched, reaching super-solar values $[Z/H] \approx +0.3$ ($Z \approx 2 Z_\odot$).
 - Outer halos ($r > 2 R_e$) fall to sub-solar metallicities $[Z/H] \approx -0.2 \text{ to } -0.5$.
 
 ### Age and $[\alpha/\text{Fe}]$ Gradients
 In sharp contrast to metallicity, the radial gradients in age and $[\alpha/\text{Fe}]$ are virtually flat
+
 $$\frac{\Delta\log_{10}(\text{Age})}{\Delta\log_{10} r} \approx 0.00 \pm 0.05 \text{ dex decade}^{-1}$$
+
 $$\frac{\Delta[\alpha/\text{Fe}]}{\Delta\log_{10} r} \approx 0.00 \pm 0.04 \text{ dex decade}^{-1}$$
 
 ### Astrophysical Interpretation

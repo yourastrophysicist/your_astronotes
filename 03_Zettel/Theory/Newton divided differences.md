@@ -19,6 +19,7 @@ $$a_k = f[x_0, x_1, \ldots, x_k]$$
 with the recursive definition:
 
 $$f[x_i] = y_i$$
+
 $$f[x_i, x_{i+1}, \ldots, x_{i+k}] = \frac{f[x_{i+1}, \ldots, x_{i+k}] - f[x_i, \ldots, x_{i+k-1}]}{x_{i+k} - x_i}$$
 
 ## the divided-differences table
@@ -61,9 +62,10 @@ evaluation is via Horner's-rule-like nesting: multiply, add, multiply, add. each
 ## the equivalence with Lagrange
 
 the polynomial values are the same:
+
 $$N(x) = L(x) = \text{the unique interpolant of degree} \leq N$$
 
-only the coefficients are arranged differently. Newton's basis is $\{1, (x-x_0), (x-x_0)(x-x_1), \ldots\}$ instead of Lagrange's $\{\ell_0, \ell_1, \ldots, \ell_N\}$.
+only the coefficients are arranged differently. Newton's basis is $\\{1, (x-x_0), (x-x_0)(x-x_1), \ldots\\}$ instead of Lagrange's $\\{\ell_0, \ell_1, \ldots, \ell_N\\}$.
 
 ## adding a new point
 

@@ -12,7 +12,7 @@ closed-form solution via linear algebra. the workhorse fitting algorithm.
 
 ## the math
 
-let $A$ be the **design matrix** with $A_{ik} = \phi_k(x_i)$ ($N \times M$ where $M$ is the number of parameters). let $\mathbf{y}$ be the data vector. then $\chi^2 = \\lvert \mathbf{y} - A\boldsymbol\theta\\rvert^2$. setting $\partial \chi^2/\partial\theta_k = 0$ gives the **normal equations**:
+let $A$ be the **design matrix** with $A_{ik} = \phi_k(x_i)$ ($N \times M$ where $M$ is the number of parameters). let $\mathbf{y}$ be the data vector. then $\chi^2 = \\\\lvert \mathbf{y} - A\boldsymbol\theta\\\\rvert^2$. setting $\partial \chi^2/\partial\theta_k = 0$ gives the **normal equations**:
 
 $$A^T A \boldsymbol\theta = A^T \mathbf{y}$$
 
@@ -21,9 +21,11 @@ solve for $\boldsymbol\theta$. this is a square $M \times M$ linear system, solv
 ## the textbook example: linear fit $y = mx + b$
 
 design matrix has two columns:
+
 $$A = \begin{pmatrix} 1 & x_1 \\ 1 & x_2 \\ \vdots & \vdots \\ 1 & x_N \end{pmatrix}, \quad \boldsymbol\theta = \begin{pmatrix} b \\ m \end{pmatrix}$$
 
 $A^T A$ is $2 \times 2$:
+
 $$A^T A = \begin{pmatrix} N & \sum x_i \\ \sum x_i & \sum x_i^2 \end{pmatrix}, \quad A^T \mathbf{y} = \begin{pmatrix} \sum y_i \\ \sum x_i y_i \end{pmatrix}$$
 
 Cramer's rule gives the closed-form $m$, $b$ that every undergraduate stats course derives.

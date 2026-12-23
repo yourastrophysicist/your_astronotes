@@ -17,21 +17,29 @@ Least squares is the last step of a ladder. Each step needs one more assumption,
 ## Step 1 to step 2
 
 With a flat prior the posterior has the algebraic form of the likelihood,
+
 $$P(\boldsymbol\theta \mid \boldsymbol{d}) \propto \exp\left[-\tfrac{1}{2}\left(\boldsymbol{d} - \boldsymbol\mu(\boldsymbol\theta)\right)^T C^{-1}\left(\boldsymbol{d} - \boldsymbol\mu(\boldsymbol\theta)\right)\right].$$
+
 If $C$ does not depend on $\boldsymbol\theta$, the normalisation $\det C$ is a constant, and maximising the posterior is minimising
+
 $$\chi^2(\boldsymbol\theta) = \left(\boldsymbol{d} - \boldsymbol\mu(\boldsymbol\theta)\right)^T C^{-1}\left(\boldsymbol{d} - \boldsymbol\mu(\boldsymbol\theta)\right), \qquad -2\ln P = \chi^2 + \text{const}.$$
+
 This does not need the mean to be linear. The contours of $\chi^2$ are the error ellipsoids.
 
 ## Independent data, the beginner chi-square
 
 If the measurements are statistically independent, $C$ is diagonal and the likelihood factorises ([[Factorised likelihood for independent measurements]]),
+
 $$\mathcal{L}_i(d_i \mid \boldsymbol\theta) = \frac{1}{\sigma_i\sqrt{2\pi}}\exp\left[-\frac{(d_i - \mu_i(\boldsymbol\theta))^2}{2\sigma_i^2}\right], \qquad \chi^2 = \sum_{i=1}^{n}\frac{(d_i - \mu_i(\boldsymbol\theta))^2}{\sigma_i^2}.$$
+
 Prof. Liguori called it "a very, very common formula which people typically start using before knowing what it means". The $\sigma_i$ must not depend on the parameters. For a constant model $\mu_i = \mu$ it gives the inverse variance weighted mean ([[Inverse variance weighted mean for measurements with different errors]]).
 
 ## Step 2 to step 3
 
 If $\boldsymbol\mu = A\boldsymbol\theta + \boldsymbol{b}$, the chi-square is quadratic in $\boldsymbol\theta$ and its gradient is linear,
+
 $$\nabla_\theta \chi^2 = -2A^T C^{-1}(\boldsymbol{d} - \boldsymbol{b} - A\boldsymbol\theta) = \boldsymbol{0} \;\Rightarrow\; \hat{\boldsymbol\theta} = (A^T C^{-1} A)^{-1} A^T C^{-1}(\boldsymbol{d} - \boldsymbol{b}).$$
+
 This is linear least squares, "the one you use to fit the line to the points", and also polynomial fits, since they are linear in the coefficients. The posterior is exactly Gaussian with $\Sigma_\theta = (A^T C^{-1} A)^{-1}$ ([[Linear gradient of the log posterior, the maximum as a linear system]]). The gradient and the solution are my own steps, not written in class.
 
 ## Why squares

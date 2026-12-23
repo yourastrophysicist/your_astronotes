@@ -12,7 +12,9 @@ the **total infrared luminosity** ($L_{\rm TIR}$, integrated over $\lambda = 8\t
    massive O and B stars ($M \gtrsim 5\,M_\odot$) radiate intensely in the ultraviolet. Because young star-forming complexes remain embedded in dense, dusty molecular birth clouds, refractory grains (silicates, carbonaceous grains, and polycyclic aromatic hydrocarbons [PAHs]) absorb short-wavelength photons with high optical depth ($\tau_{\rm UV} \gg 1$).
 2. **thermal equilibrium re-emission**:
    absorbed UV/optical photon energy heats the dust grains to equilibrium temperatures $T_{\rm dust} \sim 20\text{--}60$ K. The grains cool by emitting thermal blackbody radiation modified by dust grain emissivity ($\kappa_\nu \propto \nu^\beta_{\rm dust}$, with $\beta_{\rm dust} \approx 1.5\text{--}2.0$):
+
    $$L_\nu^{\rm dust} \propto \kappa_\nu B_\nu(T_{\rm dust}) \propto \nu^{\beta_{\rm dust}} \frac{2h\nu^3/c^2}{e^{h\nu / k_B T_{\rm dust}} - 1}$$
+
    this modified blackbody peaks in the far-infrared between $\lambda \sim 60\,\mu\mathrm{m}$ and $160\,\mu\mathrm{m}$.
 
 ---
@@ -20,17 +22,21 @@ the **total infrared luminosity** ($L_{\rm TIR}$, integrated over $\lambda = 8\t
 ### standard calibrations
 
 the total infrared luminosity is formally defined as:
+
 $$L_{\rm TIR} \equiv \int_{8\,\mu\mathrm{m}}^{1000\,\mu\mathrm{m}} L_\nu\,d\nu \quad [\mathrm{erg\,s^{-1}}]$$
 
 under the assumption of a dust-enshrouded, continuous starburst of age $10\text{--}100$ Myr, population synthesis models calibrate $L_{\rm TIR}$ directly to star formation rate:
 
 #### Salpeter (1955) IMF ($0.1\text{--}100\,M_\odot$)
+
 $$\mathrm{SFR}_{\rm IR} [M_\odot/\mathrm{yr}] = 4.5 \times 10^{-44}\,L_{\rm TIR}\,[\mathrm{erg\,s^{-1}}] = 1.73 \times 10^{-10}\,L_{\rm TIR}\,[L_\odot] \quad (\text{Kennicutt 1998})$$
 
 #### Chabrier (2003) IMF
+
 $$\mathrm{SFR}_{\rm IR} [M_\odot/\mathrm{yr}] = 2.8 \times 10^{-44}\,L_{\rm TIR}\,[\mathrm{erg\,s^{-1}}] = 1.09 \times 10^{-10}\,L_{\rm TIR}\,[L_\odot] \quad (\text{Murphy et al. 2011; Kennicutt \& Evans 2012})$$
 
 the conversion between IMFs is:
+
 $$\mathrm{SFR}_{\rm Chabrier} = \frac{\mathrm{SFR}_{\rm Salpeter}}{1.58} = \mathrm{SFR}_{\rm Salpeter} \times 10^{-0.24}$$
 
 ---

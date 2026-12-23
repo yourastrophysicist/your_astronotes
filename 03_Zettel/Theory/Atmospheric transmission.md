@@ -38,6 +38,7 @@ It is important not to confuse seeing and transparency:
 Turbulence in the atmosphere scrambles the wavefront of starlight, causing **image blurring** (seeing) and **brightness fluctuations** (scintillation / twinkling), see [[Seeing Effect]] for the full treatment including the Fried parameter and Kolmogorov turbulence
 
 The seeing **degrades angular resolution**, for a large aperture telescope the seeing limit is:
+
 $$\theta_{seeing} \approx \frac{\lambda}{r_0} \sim 0.5'' - 2''$$
 
 completely dominating the diffraction limit $\theta = 1.22\lambda/D$ for all ground-based telescopes
@@ -57,6 +58,7 @@ At X-ray energies:
 - photons are absorbed by **photoelectric absorption** by atmospheric atoms (N, O, Ar), the cross section $\sigma_{ph} \propto Z^{4-5}/E^3$ (see [[Photoelectric absorption]], even at $E = 10~\text{keV}$: the optical depth $\tau_{atm} \gg 1$) **complete opacity**
 
 The atmospheric column density:
+
 $$N_H^{atm} \approx 1.7 \times 10^{25}~\text{cm}^{-2}$$
 
 For comparison, a column density of $10^{22}~\text{cm}^{-2}$ already completely absorbs photons below $\sim 1~\text{keV}$, so the atmosphere blocks all X-rays below $\sim 100~\text{keV}$ completely, and even hard X-rays and soft gamma-rays require balloon or rocket altitudes

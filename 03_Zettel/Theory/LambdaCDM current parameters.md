@@ -32,7 +32,9 @@ The standard cosmological model ($\Lambda$CDM) is specified by six primary param
 ## the hubble tension
 
 Direct local measurements of the distance ladder using Cepheids and Type Ia supernovae (SH0ES collaboration, Riess et al. 2022) find:
+
 $$H_0 = 73.04 \pm 1.04 \text{ km s}^{-1} \text{ Mpc}^{-1}$$
+
 This discrepancy with Planck CMB results exceeds $5\sigma$ significance, representing a potential breakdown of base $\Lambda$CDM (e.g., early dark energy, decaying dark matter, or modified neutrino physics).
 
 ## worked example

@@ -15,6 +15,7 @@ the timescale over which a star responds mechanically to a sudden disruption of 
 $$t_{\text{dyn}} \approx \sqrt{\frac{R^3}{G M}} \approx \frac{1}{\sqrt{G \bar{\rho}}}$$
 
 for the Sun:
+
 $$t_{\text{dyn},\odot} \approx \sqrt{\frac{(6.96 \times 10^8\text{ m})^3}{(6.674 \times 10^{-11}) (1.989 \times 10^{30}\text{ kg})}} \approx 1600 \text{ s} \approx 27 \text{ minutes} \sim \text{tens of minutes}$$
 
 - for a white dwarf ($\bar\rho \sim 10^6$ g/cm$^3$): $t_{\text{dyn}} \sim 1$ second.
@@ -32,6 +33,7 @@ the time required for a star to radiate away its entire internal gravitational p
 $$t_{\text{KH}} \approx \frac{\lvert E_{\text{grav}}\rvert}{L} \approx \frac{G M^2}{R L}$$
 
 for the Sun:
+
 $$t_{\text{KH},\odot} \approx \frac{(6.674 \times 10^{-11}) (1.989 \times 10^{30})^2}{(6.96 \times 10^8) (3.828 \times 10^{26})} \approx 9.9 \times 10^{14} \text{ s} \approx 3 \times 10^7 \text{ years}$$
 
 - governs pre-main-sequence contraction (Hayashi and Henyey tracks).
@@ -46,9 +48,11 @@ $$t_{\text{KH},\odot} \approx \frac{(6.674 \times 10^{-11}) (1.989 \times 10^{30
 the total time a star can shine at its current luminosity powered by nuclear fusion. for hydrogen burning, fusing $4p \to {}^4\text{He}$ converts $\eta = 0.007$ ($0.7\%$) of mass into energy. assuming $\sim 10\%$ of the star's hydrogen is in the core available for fusion:
 
 $$E_{\text{nuc}} \approx 0.1 \times 0.007 \, M c^2 = 7 \times 10^{-4} M c^2$$
+
 $$\boxed{\, t_{\text{nuc}} = \frac{E_{\text{nuc}}}{L} \approx 10^{10} \left(\frac{M}{M_\odot}\right) \left(\frac{L}{L_\odot}\right)^{-1} \approx 10^{10} \left(\frac{M}{M_\odot}\right)^{-2.5} \text{ yr} \,}$$
 
 for the Sun:
+
 $$t_{\text{nuc},\odot} \approx 10^{10} \text{ years} = 10 \text{ Gyr}$$
 
 ![stellar-34](../../assets/images/stellar-34.png)

@@ -5,7 +5,9 @@ title: "Photoelectric absorption"
 # X-ray Photoelectric Absorption
 
 In the complex [[Grazing incidence\|refractive index]] of a material:
+
 $$n = 1 - \delta + i\beta$$
+
 the imaginary part $\beta$ is directly related to **photoelectric absorption**.  
 It describes how X-ray photons are attenuated as they travel through matter.
 
@@ -15,18 +17,24 @@ It describes how X-ray photons are attenuated as they travel through matter.
 
 A photon is **completely absorbed** by a bound electron in an atom.  
 The electron is ejected as a **photoelectron** with kinetic energy:
+
 $$E_{kin} = E_{ph} - E_{bind}$$
+
 where $E_{bind}$ is the binding energy of the electron in its shell (K, L, M...).
 
 This can only happen when:
+
 $$E_{ph} \geq E_{bind}$$
+
 ![Screenshot 2026-04-07 at 01.20.24](../../assets/images/Screenshot%202026-04-07%20at%2001.20.24.png)
 ---
 
 ## Cross-Section
 
 The photoelectric absorption cross-section depends strongly on photon energy and atomic number:
+
 $$\sigma_{ph} \propto \frac{Z^n}{E^3}$$
+
 with $n \approx 4$–$5$.
 
 Key implications:
@@ -54,10 +62,13 @@ After each edge, $\sigma_{ph}$ drops as $E^{-3}$ until the next edge.
 
 The real and imaginary parts of $n$ are linked via the **Kramers-Kronig relations**.  
 In practice:
+
 $$\beta = \frac{\lambda}{4\pi} \mu$$
+
 where $\mu$ is the **linear absorption coefficient** of the material.
 
 This connects the macroscopic optical constant $\beta$ to the microscopic cross-section $\sigma_{ph}$:
+
 $$\mu = n_{atoms} \cdot \sigma_{ph}$$
 
 ---

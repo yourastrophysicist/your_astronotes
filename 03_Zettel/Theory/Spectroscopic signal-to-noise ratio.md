@@ -19,8 +19,11 @@ consequence: spectroscopic exposures are far more often read-noise-limited than 
 for an emission line of accumulated signal $S_{\rm line}$ sitting on a continuum $S_{\rm cont}$ plus sky background $S_{\rm sky}$, all accumulated counts scale linearly with exposure time $t$ (note: physical flux in $\text{erg cm}^{-2}\text{ s}^{-1}\text{ Å}^{-1}$ does not grow with $t$; accumulated photoelectrons do).
 
 in the shot-noise-limited regime, the continuum noise is:
+
 $$\sigma_{\rm cont} = \sqrt{S_{\rm cont} + S_{\rm sky}} \propto \sqrt{t}$$
+
 so the line signal-to-noise ratio scales as:
+
 $$\frac{S}{N} = \frac{S_{\rm line}}{\sigma_{\rm cont}} \propto \frac{t}{\sqrt{t}} = \sqrt{t}$$
 
 example (slide 41): at exposure time $t$, $S_{\rm line} = 200$, $S_{\rm cont} = 80$, $S_{\rm sky} = 20 \implies \sigma_{\rm cont} = \sqrt{80 + 20} = 10$, so $\mathrm{S/N} = 200/10 = 20$. doubling the exposure time ($2t$) gives $S_{\rm line} = 400$, $S_{\rm cont} = 160$, $S_{\rm sky} = 40 \implies \sigma_{\rm cont} = \sqrt{200} \approx 14.1$, so $\mathrm{S/N} = 400/14.1 \approx 28.3 = 20\sqrt{2}$.

@@ -28,10 +28,14 @@ where $\mu = \cos\theta = \sqrt{1 - r^2}$ ($r$ is normalized distance from cente
 
 the normalized flux $F(z, k)$ is evaluated across distinct geometric phases:
 1. **out of transit** ($z \ge 1 + k$):
+
    $$F(z, k) = 1$$
+
 2. **ingress / egress** ($1 - k < z < 1 + k$): planet partially covers the stellar limb; computed via incomplete elliptic integrals of the first, second, and third kind ($F(\phi, k), E(\phi, k), \Pi(n, \phi, k)$).
 3. **full transit (in-transit)** ($z \le 1 - k$): planet fully inside stellar disk:
+
    $$F(z, k) = 1 - \frac{1}{4\Omega} \left[ (1 - u_1 - 2u_2) k^2 + (u_1 + 2u_2) \mathcal{Q}(z, k) + \dots \right]$$
+
    where $\Omega = 1 - u_1/3 - u_2/6$ is the disk normalization factor.
 
 implemented in fast modern codes (`batman`, `juliet`, `pytransit`), computing thousands of models per second for MCMC posterior sampling.

@@ -9,16 +9,23 @@ When the measurements in a dataset are statistically independent, the probabilit
 ## Derivation from the product rule
 
 For two data the product rule gives
+
 $$p(x_i, x_j \mid I) = p(x_i \mid x_j, I)\, p(x_j \mid I).$$
+
 Independence means that knowing $x_j$ tells nothing more about $x_i$, so $p(x_i \mid x_j, I) = p(x_i \mid I)$ and
+
 $$p(x_i, x_j \mid I) = p(x_i \mid I)\, p(x_j \mid I).$$
+
 Repeating the step for all the data,
+
 $$\mathcal{L}(\{x_1, \dots, x_N\} \mid \boldsymbol{\theta}) = \prod_{i=1}^{N} \mathcal{L}(x_i \mid \boldsymbol{\theta}), \qquad \ln \mathcal{L} = \sum_{i=1}^{N} \ln \mathcal{L}(x_i \mid \boldsymbol{\theta}).$$
 
 ## Gaussian noise
 
 For $x_i = \mu + n_i$ with $n_i \sim \mathcal{N}(0, \sigma^2)$ and the same variance for every datum (homogeneous noise),
+
 $$\mathcal{L}(\{x_i\} \mid \mu, \sigma) = \prod_{i=1}^{N} \frac{1}{\sigma\sqrt{2\pi}} \exp\left[-\frac{(x_i - \mu)^2}{2\sigma^2}\right].$$
+
 This is the starting point of [[Posterior of a Gaussian mean with known noise and the sample mean]].
 
 ## Poisson counts

@@ -14,7 +14,9 @@ In intrinsic silicon, thermal lattice vibrations (phonons) spontaneously excite 
 
 ## Temperature Dependence (Arrhenius Law)
 The dark generation rate $D(T)$ (electrons per pixel per second) obeys:
+
 $$D(T) = C \, T^{3/2} \exp\left( -\frac{E_g}{2 k_B T} \right)$$
+
 - Near room temperature ($300\text{ K}$), dark current is catastrophic: $\sim 10^4 - 10^5\, e^-/\text{pixel}/\text{s}$, saturating full wells in seconds.
 - A temperature drop of $\sim 7?8\text{ K}$ halves the dark current rate.
 
@@ -23,6 +25,7 @@ $$D(T) = C \, T^{3/2} \exp\left( -\frac{E_g}{2 k_B T} \right)$$
 - **Thermoelectric Cooling**: multi-stage Peltier coolers maintain temperatures between $-40^\circ\text{C}$ and $-80^\circ\text{C}$, sufficient for short-to-medium exposures ($D < 0.01\, e^-/\text{pixel}/\text{s}$).
 
 Dark current follows Poisson counting statistics:
+
 $$\sigma_{\text{dark}} = \sqrt{D \cdot t_{\text{exp}}}$$
 
 ## Related Notes

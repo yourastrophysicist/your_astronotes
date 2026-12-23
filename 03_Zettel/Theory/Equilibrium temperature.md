@@ -7,6 +7,7 @@ a photoionised nebula reaches a steady-state **equilibrium electron temperature*
 ## the balance
 
 steady state:
+
 $$G(T_e) = L(T_e)$$
 
 $G$ rises slowly with $T_e$ (proportional to mean photoelectron energy, weakly $T$-dependent). $L$ rises rapidly via $e^{-E/k_BT_e}$ Boltzmann factors of forbidden-line collisional excitation.
@@ -16,6 +17,7 @@ graphically: heating curve crosses the cooling curve at the equilibrium $T_e$. t
 ## numerical values
 
 for typical HII regions at solar metallicity:
+
 $$T_e \approx 7000\,\text{to}\,10\,000\,\text{K}$$
 
 with subtle variations:

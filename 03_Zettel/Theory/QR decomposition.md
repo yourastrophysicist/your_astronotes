@@ -28,7 +28,7 @@ so
 
 $$A = (\mathbf{a}_0\, \mathbf{a}_1\, \cdots\, \mathbf{a}_{N-1}) = (\mathbf{q}_0\, \mathbf{q}_1\, \cdots\, \mathbf{q}_{N-1}) \begin{pmatrix} \\lvert \mathbf{u}_0\\rvert & \mathbf{q}_0\cdot\mathbf{a}_1 & \mathbf{q}_0\cdot\mathbf{a}_2 & \cdots \\ 0 & \\lvert \mathbf{u}_1\\rvert & \mathbf{q}_1\cdot\mathbf{a}_2 & \cdots \\ 0 & 0 & \\lvert \mathbf{u}_2\\rvert & \cdots \\ \vdots & & & \ddots \end{pmatrix} = QR$$
 
-with $R$ explicitly upper triangular. the diagonal of $R$ is the lengths $\\lvert \mathbf{u}_i\\rvert$ before normalization; the off-diagonal entries are projections.
+with $R$ explicitly upper triangular. the diagonal of $R$ is the lengths $\\\\lvert \mathbf{u}_i\\\\rvert$ before normalization; the off-diagonal entries are projections.
 
 ## python (production)
 
@@ -76,7 +76,7 @@ QR is the matrix-level statement of Gram-Schmidt. seeing both side by side:
 
 | Gram-Schmidt | QR |
 |---|---|
-| takes $\{\mathbf{a}_i\}$, returns $\{\mathbf{q}_i\}$ orthonormal | takes $A$, returns $Q$ with orthonormal columns |
+| takes $\\{\mathbf{a}_i\\}$, returns $\\{\mathbf{q}_i\\}$ orthonormal | takes $A$, returns $Q$ with orthonormal columns |
 | keeps track of projections $\mathbf{q}_k \cdot \mathbf{a}_i$ | stores them in $R$ |
 | stops at $i = N - 1$ | $R$ is $N \times N$ upper triangular |
 

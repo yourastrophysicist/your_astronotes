@@ -22,11 +22,15 @@ This design paper presents the complete science case, optical design, and antici
 **Fundamental postulate**: survey étendue (grasp) — the product of collecting area and field-of-view solid angle, $A\Omega$ — is the figure of merit that determines the volume of sky a telescope/camera system can survey to a given depth per unit time; LSST's 8.4 m primary and $9.6\,\mathrm{deg}^2$ field of view give it an étendue roughly an order of magnitude larger than prior wide-field imagers.
 
 **Single-visit photometric depth**, following the general astronomical signal-to-noise relation (see [[Signal-Noise Ratio]]):
+
 $$\mathrm{SNR} = \frac{N_\star t}{\sqrt{N_\star t + n_{\mathrm{pix}}\left(B + D\right)t + n_{\mathrm{pix}}\sigma_{\mathrm{RON}}^2}}$$
+
 where $N_\star$ is the source count rate, $B$ the sky-background count rate per pixel, $D$ the dark current, $n_{\mathrm{pix}}$ the number of pixels in the photometric aperture, and $\sigma_{\mathrm{RON}}$ the read noise — LSST's $2\times15$ s paired-visit exposure strategy is optimized against this relation to balance depth, cosmic-ray rejection, and total survey area covered per night.
 
 **Error budget for weak-lensing shape measurement**, one of the dark-energy science drivers, requiring the point-spread-function (PSF) to be characterized to a fractional systematic-error tolerance
+
 $$\frac{\delta(\mathrm{PSF\ ellipticity})}{\mathrm{PSF\ ellipticity}} \lesssim \text{few}\times10^{-3}$$
+
 across the full field of view and over the survey's 10-year time baseline, driving stringent requirements on optical design stability, active optics, and photometric/astrometric calibration.
 
 **Photometric self-calibration**: with $\sim800$ visits to each field over 10 years (rolling cadence across bands), overlapping-visit photometric ("ubercal"-style) self-calibration solves simultaneously for stellar magnitudes and per-visit zero points, achieving the $\lesssim1\%$ relative photometric repeatability required for the transient and cosmological science cases.

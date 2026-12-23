@@ -20,7 +20,9 @@ activity signals can be distinguished from planetary signals because they alter 
 ## mitigation algorithms
 
 1. **Gaussian Process (GP) regression**: modeling activity using quasi-periodic covariance kernels:
+
    $$k(t_i, t_j) = A^2 \exp\left( -\frac{(t_i - t_j)^2}{2 \lambda_e^2} - \frac{2 \sin^2[\pi (t_i - t_j) / P_{\text{rot}}]}{\lambda_p^2} \right)$$
+
    where $P_{\text{rot}}$ is stellar rotation period, $\lambda_e$ is active region lifetime, and $\lambda_p$ is harmonic complexity.
 2. **multi-dimensional GPs**: jointly fitting RVs alongside activity time series (FWHM, $\log R'_{HK}$) sharing common latent Gaussian processes.
 

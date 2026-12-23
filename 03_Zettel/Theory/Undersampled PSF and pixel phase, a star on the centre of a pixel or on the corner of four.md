@@ -24,12 +24,16 @@ tags:
 - **Well sampled.** The PSF covers many pixels. Its shape can be measured from the image, a typical PSF is built and then fitted to each star.
 - **Undersampled.** The pixel is comparable to the width of the PSF, so almost all the light is in one or a few pixels and the profile cannot be read from one star.
 - Sampling criterion of slide 37, the FWHM of a Gaussian PSF should cover at least about 2.4 pixels,
-$$\frac{\mathrm{FWHM}}{p} \gtrsim 2 \text{ to } 2.4 ,$$
-with $p$ the pixel scale in arcsec.
+
+  $$\frac{\mathrm{FWHM}}{p} \gtrsim 2 \text{ to } 2.4 ,$$
+
+  with $p$ the pixel scale in arcsec.
 
 ## Why HST is undersampled
 The pixels are kept large so that the camera covers a large enough field of the sky. The diffraction image is small,
+
 $$\mathrm{FWHM} \simeq 1.03\,\frac{\lambda}{D} = 1.03\times\frac{550\times10^{-9}}{2.4}\times206\,265'' \approx 0.05'' ,$$
+
 and with pixels of $0.04''$ this is about 1.2 pixels.
 
 ## Pixel phase

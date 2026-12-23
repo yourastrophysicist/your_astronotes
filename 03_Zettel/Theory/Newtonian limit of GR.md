@@ -14,23 +14,29 @@ three approximations:
 ## the Newtonian potential
 
 the dominant component of $h$ is:
+
 $$h_{00} = -2\Phi/c^2$$
 
 with $\Phi$ the Newtonian gravitational potential ($\Phi = -GM/r$ for a point source). so the metric becomes:
+
 $$g_{00} = -1 - 2\Phi/c^2, \qquad g_{ii} = 1 + 2\Phi/c^2 + \dots$$
 
 ## the geodesic equation reduces to Newton
 
 for a slow-moving particle, $\dot x^0 \approx c$ and $\dot x^i \ll c$. the geodesic equation:
+
 $$\ddot x^\mu + \Gamma^\mu{}_{\alpha\beta}\dot x^\alpha\dot x^\beta = 0$$
 
 with $\dot x^\alpha\dot x^\beta$ dominated by $(\dot x^0)^2 = c^2$. so:
+
 $$\ddot x^i \approx -c^2 \Gamma^i{}_{00}$$
 
 compute $\Gamma^i{}_{00}$ from the metric:
+
 $$\Gamma^i{}_{00} = -\tfrac{1}{2}\eta^{ij}\partial_j h_{00} = -\tfrac{1}{2}\partial_i h_{00} = \partial_i \Phi/c^2$$
 
 so:
+
 $$\ddot x^i = -\partial_i \Phi$$
 
 **Newton's second law** with gravitational force $-\nabla\Phi$. the slow-motion, weak-field limit recovers Newtonian gravity.
@@ -40,10 +46,13 @@ see Q9 - weak-field Christoffel Gamma_i_00 for the detailed computation.
 ## Einstein's equation reduces to Poisson
 
 in the same limit, Einstein's equation $G_{\mu\nu} = 8\pi G T_{\mu\nu}$ has its $00$ component:
+
 $$G_{00} = R_{00} - \tfrac{1}{2}\eta_{00}R \approx R_{00}$$
 
 linearised: $R_{00} = -\tfrac{1}{2}\nabla^2 h_{00}$. so:
+
 $$-\tfrac{1}{2}\nabla^2 h_{00} = 8\pi G \rho$$
+
 $$\nabla^2 \Phi = 4\pi G \rho$$
 
 **Poisson's equation** for the Newtonian potential. the source is the energy density (in the limit, $\rho c^2 =$ rest-mass density times $c^2$).

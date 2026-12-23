@@ -26,7 +26,9 @@ tags:
 ## The signal
 - The planet and the pulsar orbit their barycentre. When the pulsar is on the far side of its small orbit the pulses travel further and arrive late, half an orbit later they arrive early.
 - Amplitude of the delay, the light-travel time across the projected pulsar orbit,
-$$\tau = \frac{a_{\rm psr}\sin i}{c} = \frac{a_p \sin i}{c}\,\frac{M_p}{M_{\rm psr}}$$
+
+  $$\tau = \frac{a_{\rm psr}\sin i}{c} = \frac{a_p \sin i}{c}\,\frac{M_p}{M_{\rm psr}}$$
+
 - The period of the delay is the orbital period of the planet. With the pulsar mass (about 1.4 $M_\odot$) Kepler's third law gives $a_p$, then $M_p \sin i$, as for radial velocities ([[Millisecond pulsar timing and planetary companions]]).
 - **Scale (my computation).** PSR B1257+12 c, $M_p \sin i \approx 4.3\,M_\oplus$, $P = 66.5$ d, $M_{\rm psr} = 1.4\,M_\odot$. Then $a_p = (1.4 \times 0.1821^2)^{1/3}$ AU $= 0.359$ AU, $a_{\rm psr} = 0.359\ {\rm AU} \times 9.2 \times 10^{-6} = 5.0 \times 10^{5}$ m, so $\tau \approx 1.7\,\sin i$ ms. Timing to 1 μs would see, on the same orbit, a body about 1,700 times less massive, about $0.003\,M_\oplus$ or a fifth of the Moon's mass.
 

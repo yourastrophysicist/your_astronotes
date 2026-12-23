@@ -25,7 +25,9 @@ $$T_s(t) = \frac{3}{16}\frac{\mu m_H}{k} v_s^2 \propto t^{-6/5}$$
 scaling for $E_0 = 10^{51}\text{ erg}$ and $n_0 = 1\text{ cm}^{-3}$:
 
 $$R_s(t) \approx 0.31 \, t_{\text{yr}}^{2/5}\text{ pc}$$
+
 $$v_s(t) \approx 1.2 \times 10^5 \, t_{\text{yr}}^{-3/5}\text{ km s}^{-1}$$
+
 $$T_s(t) \approx 2.0 \times 10^8 \, t_{\text{yr}}^{-6/5}\text{ K}$$
 
 ## transition to the snowplow phase

@@ -4,6 +4,7 @@ title: "10_Prior_Assignment_Transformation_Invariance_and_Maximum_Entropy"
 ---
 # Prior Assignment, Transformation Invariance, and Maximum Entropy
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -12,6 +13,7 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 ---
 
 ## The Problem of Prior Assignment
+
 
 A central pillar of the Bayesian framework is the prior probability distribution $\pi(\boldsymbol{\theta}) \equiv p(\boldsymbol{\theta} \mid M)$. The prior quantifies the state of knowledge regarding the parameter vector $\boldsymbol{\theta}$ before confronting the observational dataset $\boldsymbol{d}$.
 
@@ -24,6 +26,7 @@ The assignment of uninformative priors presents subtle conceptual challenges. A 
 ---
 
 ## The Failure of the Principle of Insufficient Reason
+
 
 The earliest historical attempt to define uninformative priors was formulated by Pierre-Simon Laplace as the Principle of Insufficient Reason (also known as the Principle of Indifference). The principle posits that if there is no known empirical or theoretical reason to prefer any one possible outcome or parameter value over another, all possibilities must be assigned equal probability. For a continuous parameter $\theta \in [a, b]$, this implies a uniform probability density
 
@@ -47,9 +50,11 @@ Because nature does not care which coordinate chart an astronomer uses to write 
 
 ## Transformation Groups and Invariance Principles
 
+
 E.T. Jaynes (1968) demonstrated that objective priors can be constructed rigorously by identifying the underlying geometric and physical symmetries of the problem. If a physical state of ignorance is invariant under a continuous group of transformations, the corresponding prior distribution must satisfy the same invariance group.
 
 ### Location Parameters and Translation Invariance
+
 
 A parameter $\mu$ is a location parameter if shifting both the data and the parameter by a constant $c$ leaves the sampling distribution invariant
 
@@ -74,6 +79,7 @@ $$\pi(\mu) \propto \text{const}$$
 For an unbounded parameter space $\mu \in (-\infty, \infty)$, this produces an improper prior (a prior whose integral over the real line is infinite). An improper prior is mathematically valid in Bayesian inference provided the resulting posterior distribution integrates to a finite value.
 
 ### Scale Parameters and Scale Invariance
+
 
 A parameter $\sigma > 0$ is a scale parameter if stretching or shrinking the scale of the measurement by a positive factor $a > 0$ leaves the sampling distribution invariant
 
@@ -109,6 +115,7 @@ A Jeffreys scale prior is mathematically equivalent to assigning a uniform prior
 
 ## Jeffreys' General Rule via the Fisher Information Matrix
 
+
 Harold Jeffreys (1946) proposed a universal mathematical procedure for constructing objective prior distributions directly from the likelihood function.
 
 Jeffreys defined the prior distribution as the square root of the determinant of the Fisher Information Matrix
@@ -120,6 +127,7 @@ where $\boldsymbol{F}(\boldsymbol{\theta})$ is the Fisher information matrix eva
 $$F_{ij}(\boldsymbol{\theta}) = -\left\langle \frac{\partial^2 \ln \mathcal{L}(\boldsymbol{\theta})}{\partial \theta_i \, \partial \theta_j} \right\rangle$$
 
 ### Proof of Coordinate Transformation Invariance
+
 
 We prove that Jeffreys' prior is universally invariant under arbitrary smooth, invertible non-linear coordinate reparameterizations $\boldsymbol{\phi} = \boldsymbol{g}(\boldsymbol{\theta})$.
 
@@ -153,6 +161,7 @@ Comparing the two expressions demonstrates that $\sqrt{\det \boldsymbol{F}}$ tra
 
 ### Examples of Jeffreys Priors
 
+
 Example 1 (Gaussian Mean). Let $d \sim \mathcal{N}(\mu, \sigma^2)$ with known variance $\sigma^2$. The log-likelihood is $\ln \mathcal{L} = -\frac{1}{2\sigma^2}(d - \mu)^2 + \text{const}$.
 
 The second derivative is $\frac{\partial^2 \ln \mathcal{L}}{\partial \mu^2} = -\frac{1}{\sigma^2}$. The Fisher information is $F = 1/\sigma^2$, which is constant with respect to $\mu$. Therefore
@@ -181,6 +190,7 @@ recovering the scale-invariant Jeffreys prior.
 
 ## The Principle of Maximum Entropy (MaxEnt)
 
+
 When prior information consists of specific physical constraints (such as known conservation laws, average energy, or non-negative physical domains), transformation group symmetries may be insufficient.
 
 E.T. Jaynes (1957) unified statistical mechanics and Bayesian inference through the Principle of Maximum Entropy (MaxEnt).
@@ -195,6 +205,7 @@ Entropy measures the amount of uncertainty or missing information contained in a
 
 ### Mathematical Derivation via Lagrange Multipliers
 
+
 Suppose our knowledge consists of $M$ known expectation values of physical functions $f_k(x)$
 
 $$\langle f_k(x) \rangle = \int_{\Omega} f_k(x) \, p(x) \, dx = C_k \quad (k = 1, 2, \dots, M)$$
@@ -203,7 +214,7 @@ along with the standard probability normalization condition
 
 $$\int_{\Omega} p(x) \, dx = 1$$
 
-To maximize $S[p]$ subject to these constraints, construct the Lagrangian functional with Lagrange multipliers $\lambda_0$ and $\{\lambda_k\}_{k=1}^M$
+To maximize $S[p]$ subject to these constraints, construct the Lagrangian functional with Lagrange multipliers $\lambda_0$ and $\\{\lambda_k\\}_{k=1}^M$
 
 $$\mathcal{J}[p] = -\int p(x) \ln p(x) \, dx - (\lambda_0 - 1) \left[ \int p(x) \, dx - 1 \right] - \sum_{k=1}^M \lambda_k \left[ \int f_k(x) \, p(x) \, dx - C_k \right]$$
 
@@ -221,6 +232,7 @@ $$Z = \int_{\Omega} \exp\left( -\sum_{k=1}^M \lambda_k f_k(x) \right) \, dx$$
 
 ### Fundamental MaxEnt Distributions in Physics
 
+
 1. Bounded Domain without Constraints - if the parameter is bounded $x \in [a, b]$ with no moment constraints, MaxEnt yields the Uniform distribution $p(x) = \frac{1}{b - a}$.
 2. Non-negative Domain with Known Mean - if $x \in [0, \infty)$ and only the average value $\langle x \rangle = \mu$ is known, MaxEnt yields the Exponential distribution
 
@@ -236,6 +248,7 @@ This provides the deepest information-theoretic justification for the Gaussian d
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations]] - Cox theorem and probability foundations
 - [[02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals]] - Impact of informative vs uninformative priors on MAP estimators
@@ -246,12 +259,9 @@ This provides the deepest information-theoretic justification for the Gaussian d
 - [[Homework 10 - LASSO and ridge regression as MAP estimates]] - Laplace ($L_1$) vs Gaussian ($L_2$) priors as MAP regularisers
 - [[Homework 12 - Bayesian spectrum analysis and the periodogram]] - Flat amplitude priors and Jeffreys $1/\sigma$ extension for unknown noise scale
 
-
-
 ## Linked References
+
 
 - [[Principle of maximum entropy in prior assignment]]
 - [[Transformation group invariance and Jeffreys prior]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

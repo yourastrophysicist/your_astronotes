@@ -3,10 +3,13 @@ layout: "default"
 title: "Inflaton scalar field dynamics"
 ---
 a scalar field $\phi$ with potential $V(\phi)$ minimally coupled to gravity has stress-energy tensor of a perfect fluid, with energy density and pressure
+
 $$\rho_\phi = \frac{1}{2}\dot\phi^2 + V(\phi)$$
+
 $$p_\phi = \frac{1}{2}\dot\phi^2 - V(\phi)$$
 
 equation-of-state parameter:
+
 $$w_\phi = \frac{p_\phi}{\rho_\phi} = \frac{\frac{1}{2}\dot\phi^2 - V(\phi)}{\frac{1}{2}\dot\phi^2 + V(\phi)}$$
 
 ---
@@ -16,9 +19,11 @@ $$w_\phi = \frac{p_\phi}{\rho_\phi} = \frac{\frac{1}{2}\dot\phi^2 - V(\phi)}{\fr
 inflation requires $w < -1/3$, i.e. $\dot\phi^2 < V(\phi)$: the **potential energy dominates** over the kinetic energy.
 
 in the limit $\dot\phi^2 \ll V$:
+
 $$\rho_\phi \approx V(\phi), \quad p_\phi \approx -V(\phi) \quad \Rightarrow \quad w \approx -1$$
 
 so the universe behaves as if filled with a slowly-varying cosmological constant. **near-de Sitter expansion**:
+
 $$H^2 \approx \frac{8\pi G}{3} V(\phi) \approx \text{const}, \qquad a(t) \propto e^{Ht}$$
 
 ---
@@ -26,11 +31,13 @@ $$H^2 \approx \frac{8\pi G}{3} V(\phi) \approx \text{const}, \qquad a(t) \propto
 ## the equations of motion
 
 the Klein-Gordon equation for $\phi$ in the FRW background:
+
 $$\ddot\phi + 3H\dot\phi + V'(\phi) = 0$$
 
 (the $3H\dot\phi$ term is "Hubble friction", the analog of Stokes drag in a fluid moving through molasses, only here the molasses is the expanding spacetime.)
 
 combined with the Friedmann equation:
+
 $$H^2 = \frac{8\pi G}{3}\left[\frac{1}{2}\dot\phi^2 + V(\phi)\right]$$
 
 these are the **slow-roll equations** of inflation in their full form.
@@ -52,6 +59,7 @@ these are the **slow-roll equations**. they describe inflation as the inflaton f
 introduce two dimensionless small parameters that quantify how well slow-roll holds:
 
 $$\epsilon \equiv \frac{M_{\rm Pl}^2}{2}\left(\frac{V'}{V}\right)^2$$
+
 $$\eta \equiv M_{\rm Pl}^2 \frac{V''}{V}$$
 
 (with $M_{\rm Pl} = (8\pi G)^{-1/2}$ the reduced Planck mass.)
@@ -68,11 +76,13 @@ inflation **ends** when $\epsilon = 1$, i.e. when the slope of the potential is 
 ## number of e-folds
 
 the **number of e-folds** of inflation is
+
 $$N \equiv \int H\, dt = \int\frac{d a}{a}$$
 
 so $N$ counts how many times the scale factor doubles by $e$ during inflation. solving the flatness and horizon problems requires $N \gtrsim 60$. typical inflation models naturally produce $N \sim 60$ to $100$.
 
 in the slow-roll regime, the number of e-folds from $\phi_\ast$ to $\phi_{\rm end}$ is:
+
 $$N(\phi_*) = \int_{\phi_{\rm end}}^{\phi_*}\frac{d\phi}{M_{\rm Pl}\sqrt{2\epsilon(\phi)}}$$
 
 ---
@@ -90,9 +100,11 @@ reheating is poorly constrained but crucial: it sets the initial temperature of 
 ## quantum fluctuations during inflation
 
 the inflaton field $\phi$ has **quantum vacuum fluctuations** $\delta\phi$. during inflation these get stretched to super-horizon scales and "frozen in":
+
 $$\delta\phi \sim \frac{H}{2\pi}$$
 
 these fluctuations imprint as primordial **density perturbations** $\delta\rho/\rho$ that seed all later structure:
+
 $$\frac{\delta\rho}{\rho} \sim \frac{H^2}{\dot\phi}$$
 
 **generic prediction**: nearly scale-invariant power spectrum, slight tilt toward red (more power on large scales), small but nonzero gravitational waves. Planck 2018 measures:

@@ -8,11 +8,15 @@ The Savitzky-Golay filter smooths time-series data by fitting a local low-degree
 
 ## Mathematical Formulation
 For window size $2m + 1$ centered on index $i$, a polynomial of degree $d$ is fitted:
+
 $$p_i(t) = \sum_{k=0}^d a_k (t - t_i)^k$$
+
 The smoothed value is simply the polynomial evaluated at the center:
+
 $$y_{\text{SG}}(t_i) = p_i(t_i) = a_0$$
 
 Because the least-squares normal equations are linear, the fitted value $a_0$ is expressed as a discrete linear convolution with fixed filter coefficients $C_j$:
+
 $$y_{\text{SG}}(t_i) = \sum_{j=-m}^m C_j \, y_{i+j}$$
 
 ## Performance Characteristics

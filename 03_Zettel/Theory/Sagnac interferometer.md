@@ -28,6 +28,7 @@ where $A$ is the area enclosed by the loop and $c$ is the speed of light. this i
 ## the order of magnitude
 
 for a 1-m² loop at Earth's rotation rate ($\Omega = 7.3 \times 10^{-5}$ rad/s):
+
 $$\Lambda \sim 4 \times 1 \times 7.3 \times 10^{-5} / (3 \times 10^8) \sim 10^{-12} \text{ m}$$
 
 this is *tiny* — a fraction of an atomic diameter. but it's measurable! for visible light ($\lambda \sim 500$ nm), it's $\sim 10^{-6}$ wavelengths. by *fringe interpolation* and high-finesse cavities, modern Sagnac devices can reach $10^{-12}$ wavelength precision, or angular sensitivity $\sim 10^{-9}$ rad/s.

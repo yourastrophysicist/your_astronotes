@@ -3,6 +3,7 @@ layout: "default"
 title: "BBN_baryon_to_photon_ratio"
 ---
 a critical cosmological number for nucleosynthesis: the **baryon-to-photon ratio**
+
 $$\eta \equiv \frac{n_N}{n_\gamma}$$
 
 (where $n_N$ is the total nucleon number density and $n_\gamma$ the photon number density.)
@@ -18,8 +19,10 @@ the professor uses the inverse, the photon/baryon ratio, and calls $\eta$ "also 
 1. **photons.** the CMB dominates every extragalactic background in energy density (figure below). dividing its energy density $\varepsilon_\gamma \simeq 5.3\times10^{-13}$ erg cm$^{-3}$ [5.16] by a mean photon energy $h\nu$ with $\nu \simeq 2\times10^{11}$ Hz gives $n_\gamma \sim 411$ cm$^{-3}$. (my check: $5.3\times10^{-13}/(6.63\times10^{-27}\times2\times10^{11}) \approx 400$; the exact blackbody value is 410.7 cm$^{-3}$ at 2.7255 K.)
 2. **baryons.** stars and galaxies give $\rho_{\rm stars} \simeq 5\times10^{-32}$ g cm$^{-3}$; the total baryon density is about 10 times more, $\rho_B \simeq 5\times10^{-31}$ g cm$^{-3}$; dividing by $m_H = 1.6\times10^{-24}$ g gives $n_B \simeq 3\times10^{-7}$ cm$^{-3}$.
 3. **ratio.**
-$$\eta = \frac{n_B}{n_\gamma} \approx 10^{-9} \qquad [5.18]$$
-(my check: $3.1\times10^{-7}/411 = 7.6\times10^{-10}$; with Planck's $\Omega_bh^2 = 0.0224$, $6.1\times10^{-10}$.)
+
+   $$\eta = \frac{n_B}{n_\gamma} \approx 10^{-9} \qquad [5.18]$$
+
+   (my check: $3.1\times10^{-7}/411 = 7.6\times10^{-10}$; with Planck's $\Omega_bh^2 = 0.0224$, $6.1\times10^{-10}$.)
 4. **invariance.** $n_\gamma$ and $n_B$ both scale as $a^{-3}$, so $\eta$ is a cosmic invariant as long as photons are not created or destroyed.
 
 ![obscos deck ch5 s22](../../assets/images/obscos_deck_ch5_s22.png)
@@ -40,6 +43,7 @@ likely oral questions:
 a simple estimate gives $n_N = 1.38 \times 10^{-5}\,(\Omega_{0b} h^2)$ cm$^{-3}$ today, where $\Omega_{0b}$ is the baryon density parameter today.
 
 with the photon number density $n_\gamma = (2\zeta(3)/\pi^2) T^3 \simeq 422$ cm$^{-3}$ at $T_0 = 2.725$ K (see [[Cosmic_inventory_photons]]):
+
 $$\boxed{\,\eta = \frac{n_N}{n_\gamma} = 2.68 \times 10^{-8}\, (\Omega_{0b} h^2) \quad \text{today}\,}$$
 
 > [!warning] 2.68 or 2.73? (check added 2026-10-20, redo it yourself)
@@ -50,6 +54,7 @@ $$\boxed{\,\eta = \frac{n_N}{n_\gamma} = 2.68 \times 10^{-8}\, (\Omega_{0b} h^2)
 > - Used in The Telescope Also Has a Selection Function.
 
 with Planck's $\Omega_b h^2 \approx 0.0224$, this gives
+
 $$\eta \approx 6 \times 10^{-10}$$
 
 so the universe contains **about one nucleon per billion photons**. it is overwhelmingly photon-dominated by number.
@@ -61,12 +66,15 @@ so the universe contains **about one nucleon per billion photons**. it is overwh
 ## why $\eta$ is approximately constant in time
 
 the entropy density of the universe is
+
 $$s = \frac{2\pi^2}{45}\, g_{*s}(T)\, T^3$$
 
 so it scales like the number density of relativistic particles:
+
 $$s = 1.8\, g_{*s}(T)\, n_\gamma$$
 
 the quantity $n_N/s$ is just the *baryon number per comoving volume*, conserved unless something violates baryon number. so:
+
 $$\eta = \frac{n_N}{n_\gamma} = 1.8\, g_{*s}(T) \cdot \frac{n_N}{s}$$
 
 is **not strictly constant** in time, because $g_{\ast s}$ changes when species become non-relativistic and dump entropy into the rest of the plasma.
@@ -84,6 +92,7 @@ since BBN happens at $T \sim 0.3$ to $0.1$ MeV (well after $e^\pm$ annihilation)
 ## why the small $\eta$ delays nucleosynthesis
 
 the NSE mass fractions (see [[BBN_NSE_initial_conditions]]) scale as
+
 $$X_A \propto \eta^{A-1}$$
 
 so for $\eta \sim 10^{-10}$:
@@ -96,6 +105,7 @@ so for $\eta \sim 10^{-10}$:
 despite the binding energies being 1-8 MeV, the NSE abundances of nuclear species reach order unity only well below those binding energies, around 0.3 MeV. this is **due to the very high entropy of the universe** (small $\eta$), not the small binding energy of deuterium directly.
 
 a quick estimate: nucleosynthesis is order unity for species $A$ at the temperature
+
 $$T_{\rm NUCL} \approx \frac{B_A/(A - 1)}{\ln(\eta^{-1}) + 1.5\ln(m_N/T)}$$
 
 so for D one finds $T_{\rm NUCL} \approx 0.07$ MeV, for $^3$He, 0.11 MeV, for $^4$He, 0.28 MeV. all far below the corresponding binding energies.

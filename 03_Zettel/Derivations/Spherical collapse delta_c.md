@@ -8,9 +8,12 @@ for a uniform spherical overdensity in an Einstein-de Sitter background,
 
 1. the exact nonlinear evolution in parametric form (a cycloid),
 2. the linear-theory density contrast extrapolated to the moment of collapse,
-$$\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686$$
+
+   $$\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686$$
+
 3. the density of the virialised object relative to the background at that moment,
-$$\Delta_{\rm vir} = 18\pi^2 \approx 178$$
+
+   $$\Delta_{\rm vir} = 18\pi^2 \approx 178$$
 
 ## conventions and symbols
 
@@ -153,7 +156,7 @@ $$\Delta_{\rm vir} \equiv \frac{\rho_{\rm vir}}{\bar\rho(t_c)} = \frac{\rho_{\rm
 - from step 4, $\rho_{\rm ta}/\bar\rho(t_{\rm ta}) = 9\pi^2/16$.
 - the background dilutes as $\bar\rho \propto t^{-2}$ while $t$ doubles, $\bar\rho(t_{\rm ta})/\bar\rho(t_c) = 2^2 = 4$.
 
-$$\boxed{\, \Delta_{\rm vir} = 8\cdot\frac{9\pi^2}{16}\cdot 4 = 18\pi^2 \approx 178 \,}$$
+  $$\boxed{\, \Delta_{\rm vir} = 8\cdot\frac{9\pi^2}{16}\cdot 4 = 18\pi^2 \approx 178 \,}$$
 
 this is the origin of the convention of defining halo masses within the radius enclosing $200$ times the mean (or critical) density.
 

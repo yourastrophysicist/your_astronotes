@@ -11,6 +11,7 @@ the simplifying approximation that lets us think about temporal atmospheric fluc
 introduced by G. I. Taylor (1938): if the timescale on which a turbulent eddy *internally evolves* is much longer than the time it takes to *advect past a fixed point*, then we can treat the turbulence as a frozen spatial pattern moving with velocity $\mathbf v_{\rm wind}$.
 
 so at a fixed observation point:
+
 $$\phi(\mathbf x, t) = \phi_0(\mathbf x - \mathbf v_{\rm wind} t)$$
 
 the temporal fluctuations $\phi(\mathbf x, t)$ are equivalent to spatial fluctuations $\phi_0(\mathbf x)$ swept across by the wind.

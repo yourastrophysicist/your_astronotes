@@ -27,8 +27,11 @@ Pixelise the sky into $N$ directions $\hat\gamma_i$ and collect the measured map
 
 ## Derivation
 The sum of independent Gaussian vectors is Gaussian ([[Sum of independent multivariate Gaussian vectors, convolution and addition of covariances]]). Its mean is $\boldsymbol 0 + \boldsymbol 0$. Its covariance is
+
 $$\langle\Delta_i\Delta_j\rangle = \langle s_is_j\rangle + \langle s_in_j\rangle + \langle n_is_j\rangle + \langle n_in_j\rangle = C_S^{ij} + C_N^{ij},$$
+
 since the two cross terms vanish by assumption 3. So, with $C = C_S + C_N$,
+
 $$\boxed{\mathcal L(\Delta\mid C) = \frac{1}{(2\pi)^{N/2}\sqrt{\det C}}\exp\left[-\tfrac12\Delta^TC^{-1}\Delta\right]}$$
 
 ## Where the parameters are

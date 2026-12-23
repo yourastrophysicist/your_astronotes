@@ -41,7 +41,9 @@ Piotto gave the reason. The PSF was meant to be a round Airy-like disk, but the 
 ## What it means for photometry
 - The PSF must be **known**. Once the distribution of the light of a point source on the focal plane is measured, it can be fitted to every star, whatever its shape.
 - The cost of a wide PSF is noise. The light covers more pixels, and each pixel adds readout noise, dark current and sky,
-$$\sigma^{2} = N_\star + n_{\rm pix}\left(N_{\rm sky} + N_{\rm dark} + \sigma_{\rm RON}^{2}\right).$$
+
+  $$\sigma^{2} = N_\star + n_{\rm pix}\left(N_{\rm sky} + N_{\rm dark} + \sigma_{\rm RON}^{2}\right).$$
+
 - For a bright star the first term dominates and a wide PSF costs little. For a faint star the second term grows with $n_{\rm pix}$.
 
 ---

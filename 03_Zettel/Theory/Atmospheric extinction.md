@@ -9,17 +9,23 @@ Source 2026: [[2026_Earth_atmosphere]] (Deck 2 slides 29-34) / notes sec. 5. Rel
 ## the geometry - airmass
 
 the "amount of atmosphere" along a line of sight at zenith distance $z$ is parameterised by the **airmass** $X$:
+
 $$X(z) \approx \sec z = 1/\cos z$$
+
 for $z \lesssim 60°$. at zenith, $X = 1$ (one airmass by definition). at $z = 60°$, $X = 2$. at $z = 75°$, $X \approx 3.9$.
 
 at $z > 60°$ a curved-Earth + density-profile correction matters. one common form is the Hardie formula
+
 $$X(z) = \sec z - 0.0018167(\sec z - 1) - 0.002875(\sec z - 1)^2 - 0.0008083(\sec z - 1)^3$$
+
 or Young 1994. for percent-level photometry above $z = 60°$, use one of these.
 
 ## Beer-Lambert and the extinction coefficient
 
 from the vertical optical depth $\tau_i(\lambda, z_0) = \int_{z_0}^\infty r_i(z)\rho_0(z)\kappa_i(\lambda)\,dz$ summed over species $i$, the flux at airmass $X$ is $F_\nu(X) = F_{\nu,0}\,e^{-\tau_{\nu,0} X}$. converting to instrumental magnitude $m_{\rm inst} = \mathrm{ZP} - 2.5\log_{10} F_\nu(X)$ gives
+
 $$\boxed{\, m_{\rm obs}(\lambda) = m_0(\lambda) + k(\lambda)\, X, \qquad k(\lambda) = \frac{2.5}{\ln 10}\,\tau_0(\lambda) \approx 1.086\,\tau_0(\lambda) \,}$$
+
 where $m_0$ is the magnitude above the atmosphere (or $m_{\rm inst,0}$ in the instrumental system) and $k(\lambda)$ is the **extinction coefficient** for that band on that night, in mag per airmass.
 
 typical values at a good site (and Cassata 2026 slide 32 representative optical values in parentheses):

@@ -14,7 +14,9 @@ A sky map with a region cut out can be filled with a statistically reasonable gu
 ## The procedure
 
 Split the pixels into $\boldsymbol{x}_a$, measured outside the mask, and $\boldsymbol{x}_b$, inside the mask. The CMB signal is a Gaussian field, so $(\boldsymbol{x}_a, \boldsymbol{x}_b)$ is a multivariate Gaussian with zero mean and a covariance fixed by the power spectrum, with every pixel correlated with the others. Conditioning ([[Conditional of a multivariate Gaussian derived from the blocks of the precision matrix]]) gives
+
 $$\boldsymbol{x}_b \mid \boldsymbol{x}_a \sim \mathcal{N}\left(C_{ba}C_{aa}^{-1}\boldsymbol{x}_a,\ C_{bb} - C_{ba}C_{aa}^{-1}C_{ab}\right).$$
+
 The simplest inpainting puts in each masked pixel its maximum posterior value, the conditional mean $C_{ba}C_{aa}^{-1}\boldsymbol{x}_a$. Continuity conditions can be added on top.
 
 ## Points to keep

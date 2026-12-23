@@ -14,35 +14,47 @@ The coin toss is the simplest example containing every ingredient of Bayesian pa
 ## Likelihood
 
 The number of heads is binomially distributed, and for the purpose of finding a maximum the normalisation can be dropped,
+
 $$p(D \mid h, I) \propto h^{r}(1 - h)^{n - r}.$$
 
 ## Prior
 
 An uninformative prior, uniform over the allowed domain,
+
 $$p(h \mid I) = \begin{cases} 1 & 0 \le h \le 1 \\ 0 & \text{otherwise} \end{cases}$$
+
 which is already normalised. See [[Uninformative priors and the principle of indifference]] for why uniform needs justification (Jeffreys gives $h^{-1/2}(1-h)^{-1/2}$ for this problem).
 
 ## Posterior
 
 $$p(h \mid D, I) \propto h^{r}(1 - h)^{n - r}$$
+
 which is a Beta distribution $\mathrm{Beta}(r + 1,\, n - r + 1)$ once normalised.
 
 ## MAP estimate
 
 Maximise the logarithm, which has the same maximiser,
+
 $$\ln p(h \mid D) = r \ln h + (n - r)\ln(1 - h) + \text{const}$$
+
 $$\frac{d \ln p}{dh} = \frac{r}{h} - \frac{n - r}{1 - h} = 0 \implies \boxed{h_0 = \frac{r}{n}}$$
 
 The second derivative is negative,
+
 $$\frac{d^2 \ln p}{dh^2} = -\frac{r}{h^2} - \frac{n - r}{(1-h)^2} < 0,$$
+
 so this is a maximum. The estimate equals the observed frequency of heads. Because the prior is flat, the MAP coincides with the maximum likelihood estimate (see [[Maximum likelihood versus maximum a posteriori estimation]]), and $h_0 \to h_{\rm true}$ as $n \to \infty$.
 
 ## Error bar
 
 Evaluating the curvature at $h_0 = r/n$,
+
 $$\left.\frac{d^2 \ln p}{dh^2}\right|_{h_0} = -\frac{n}{h_0(1 - h_0)}$$
+
 so the Gaussian approximation ([[Laplace quadratic approximation of the posterior]]) gives
+
 $$\boxed{\sigma_h = \sqrt{\frac{h_0(1 - h_0)}{n}}}$$
+
 which scales as $1/\sqrt{n}$ and reproduces the standard error of a binomial proportion. The 68% credible interval is $h_0 \pm \sigma_h$ and the 95% interval is about $h_0 \pm 2\sigma_h$.
 
 ## Deciding whether the coin is fair

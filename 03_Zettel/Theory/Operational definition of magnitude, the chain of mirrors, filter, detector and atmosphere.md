@@ -31,8 +31,11 @@ tags:
 
 ## The definition
 The electrons collected by a telescope of area $A$ in a time $t$ are
+
 $$N_e = A\,t\int_{\lambda_1}^{\lambda_2} \frac{\lambda}{hc}\,F(\lambda)\,E(\lambda)\,R^{n}(\lambda)\,T(\lambda)\,\mathrm{QE}(\lambda)\,d\lambda ,$$
+
 and the instrumental magnitude is
+
 $$m_{\rm inst} = -2.5\log_{10}\frac{N_e}{t} + \mathrm{const}.$$
 
 ## The mirrors multiply

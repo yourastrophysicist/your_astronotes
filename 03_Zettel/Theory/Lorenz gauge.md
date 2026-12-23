@@ -11,14 +11,17 @@ $$\boxed{\, \partial^\mu \bar h_{\mu\nu} = 0 \,}$$
 four equations (one for each $\nu$). reduces gauge freedom by 4 of the 4 components of $\xi^\mu$.
 
 equivalently in terms of $h$:
+
 $$\partial^\mu h_{\mu\nu} = \tfrac{1}{2}\partial_\nu h$$
 
 ## why it's useful
 
 in Lorenz gauge, the linearized Einstein tensor simplifies dramatically:
+
 $$G_{\mu\nu} = -\tfrac{1}{2}\Box \bar h_{\mu\nu}$$
 
 so Einstein's equation $G_{\mu\nu} = 8\pi G T_{\mu\nu}$ becomes:
+
 $$\boxed{\, \Box \bar h_{\mu\nu} = -16\pi G T_{\mu\nu} \,}$$
 
 a relativistic Poisson equation, with d'Alembertian $\Box = \partial^\mu\partial_\mu$. the gravitational analog of EM's $\Box A^\mu = -\mu_0 j^\mu$ in the Lorenz EM gauge.
@@ -26,9 +29,11 @@ a relativistic Poisson equation, with d'Alembertian $\Box = \partial^\mu\partial
 ## reaching the gauge
 
 start with arbitrary $h_{\mu\nu}$. perform a gauge transformation $h \to h + 2\partial_{(\mu}\xi_{\nu)}$. the trace-reversed quantity transforms as:
+
 $$\bar h_{\mu\nu} \to \bar h_{\mu\nu} + \partial_\mu\xi_\nu + \partial_\nu\xi_\mu - \eta_{\mu\nu}\partial^\rho \xi_\rho$$
 
 taking the divergence:
+
 $$\partial^\mu \bar h_{\mu\nu} \to \partial^\mu \bar h_{\mu\nu} + \Box \xi_\nu$$
 
 so to satisfy $\partial^\mu \bar h_{\mu\nu} = 0$, choose $\xi_\nu$ such that $\Box \xi_\nu = -\partial^\mu \bar h_{\mu\nu}^{\rm initial}$. always possible (well-defined wave equation with source). so the **Lorenz gauge is always reachable**.

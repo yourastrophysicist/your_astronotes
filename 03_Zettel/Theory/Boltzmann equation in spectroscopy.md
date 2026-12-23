@@ -19,9 +19,13 @@ interpretation: at high $T$, the exponential is mild and excited states are popu
 ## generalisation - full equilibrium distribution
 
 extending to all levels of the ion:
+
 $$\frac{n_i}{n_{\rm tot}} = \frac{g_i\,e^{-E_i/k_BT}}{Z(T)}$$
+
 where the **partition function** is
+
 $$Z(T) = \sum_k g_k\,e^{-E_k/k_BT}$$
+
 the sum over all bound levels (truncated by ionisation in practice).
 
 so the fraction in any specific level is determined by $T$ + the level structure.
@@ -39,6 +43,7 @@ so for stellar atmosphere work, only levels within a few eV of the ground state 
 ## hydrogen Balmer at solar $T$
 
 H ground at $0$ eV, $n = 2$ at $10.2$ eV. ratio:
+
 $$\frac{n_2}{n_1} = \frac{8}{2}\,e^{-10.2/0.5} = 4 \cdot e^{-20.4} \sim 5 \times 10^{-9}$$
 
 so very few H atoms are in $n = 2$ in the Sun. yet Balmer absorption is observable! the trick is that **the column density** of $n = 2$ atoms still adds up across the entire photosphere, and the oscillator strength is large.
@@ -63,7 +68,9 @@ Boltzmann gives populations within an ionisation stage. Saha ([[Saha ionisation 
 ## In Ciroi's notes
 
 - Ciroi writes it per ionisation stage $i$, $N_{in}/N_{i1} = (g_{in}/g_{i1})\,e^{-\chi_{in}/k_BT}$, and in the handy log form (notes p. 20)
-$$\log\frac{N_{in}}{N_{i1}} = \log\frac{g_{in}}{g_{i1}} - \frac{5039.544\,\chi_{in}}{T}, \qquad \chi \text{ in eV}.$$
+
+  $$\log\frac{N_{in}}{N_{i1}} = \log\frac{g_{in}}{g_{i1}} - \frac{5039.544\,\chi_{in}}{T}, \qquad \chi \text{ in eV}.$$
+
 - Summing over levels gives $N_{in}/N_i = (g_{in}/u_i)\,e^{-\chi_{in}/k_BT}$ with the partition function $u_i$.
 - Hydrogen in numbers (notes p. 21): $N_{02}/N_0 = 2.9\times10^{-5}$ at $10^4$ K, about 0.01 at $2\times10^4$ K, and $N_{02} = N_{01}$ only at $T \simeq 86\,000$ K. Boltzmann alone would then put 50% of neutral H in $n = 2$, which is wrong because it ignores ionisation, the reason Saha is needed.
 <!-- /ciroi-sync -->

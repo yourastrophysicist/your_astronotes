@@ -24,7 +24,9 @@ The MESA instrument papers document an open-source suite of modular numerical li
 **Equation-of-state coverage**: MESA's `eos` module blends multiple specialized equations of state (OPAL/SCVH for partially ionized H/He, HELM/PC for high-density degenerate matter, PTEH for the low-temperature/high-density regime) across their respective regions of validity in $(\rho,T)$-space, with smooth blending functions ensuring thermodynamic consistency (no spurious entropy generation) across module boundaries — directly relevant to correctly modeling the transition between non-degenerate and degenerate stellar interiors, e.g. across the white-dwarf mass-radius relation (see [[Chandrasekhar mass limit]]).
 
 **Adaptive mesh and timestep control**: spatial mesh points and timesteps are adaptively refined based on local structural gradients and evolutionary timescales,
+
 $$\Delta t \le \min_i\left(\epsilon_{\rm frac}\,\frac{X_i}{|\dot X_i|}\right)$$
+
 ensuring that composition changes (nuclear burning, mixing) per timestep remain below a specified fractional tolerance $\epsilon_{\rm frac}$ at every mesh point $i$ — essential for accurately resolving rapid evolutionary transitions without manual timestep tuning.
 
 **Convective mixing and boundary treatment**: MESA implements mixing-length theory (see [[Stellar structure equations]]) with optional overshoot and semiconvection prescriptions, and — from the 2019 paper onward — improved convective-boundary treatments that better satisfy the requirement of continuous entropy and composition gradients at the convective-radiative interface, reducing spurious numerical breathing pulses previously seen in some AGB/core-helium-burning models.

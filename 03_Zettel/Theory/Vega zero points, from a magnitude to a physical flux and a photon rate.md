@@ -22,9 +22,13 @@ tags:
 
 ## The constant in the colour index
 For one star observed at two wavelengths $\lambda_1 < \lambda_2$,
+
 $$m_{\lambda_1} - m_{\lambda_2} = -2.5\log_{10}\frac{F_{\lambda_1}}{F_{\lambda_2}} + c_{\lambda_1\lambda_2}.$$
+
 - The constant is a **definition**. It is chosen so that stars of spectral type A0 V, like Vega, have
-$$U-B = B-V = V-R = R-I = \dots = 0 .$$
+
+  $$U-B = B-V = V-R = R-I = \dots = 0 .$$
+
 - A colour does not depend on the radius of the star, and it does not depend on the distance if there is no interstellar absorption.
 - Zero colour does not mean equal fluxes. Vega emits more in B than in V, the constants absorb the difference.
 
@@ -38,7 +42,9 @@ Values of slide 25 (unchanged from last year), flux density above the atmosphere
 | V | 5556 | $3.44\times10^{-9}$ | 1080 |
 
 For any magnitude,
+
 $$F_\lambda(m) = F_\lambda(0)\,10^{-0.4\,m}, \qquad N_{\rm ph}(m) = N_{\rm ph}(0)\,10^{-0.4\,m}, \qquad N_{\rm ph} = \frac{F_\lambda\,\lambda}{hc},$$
+
 with $hc = 1.986\times10^{-8}$ erg Å.
 
 ## Why Piotto calls these relations extremely important
@@ -46,8 +52,11 @@ The CCD gives ADU. The gain turns them into electrons and the quantum efficiency
 
 ## Worked example
 A star with $V = 12$ on a telescope of 1.82 m, filter width about 890 Å.
+
 $$N_{\rm ph} \simeq 1000 \times 10^{-4.8} = 1.6\times10^{-2}\ \mathrm{cm^{-2}\,s^{-1}\,\text{Å}^{-1}}, \qquad A = \pi\,(91\ \mathrm{cm})^{2} = 2.6\times10^{4}\ \mathrm{cm^{2}},$$
+
 $$\dot N \simeq 1.6\times10^{-2}\times 2.6\times10^{4}\times 890 \approx 3.7\times10^{5}\ \mathrm{photons\ s^{-1}}$$
+
 above the atmosphere and before the losses of mirrors, filter and detector.
 
 ## Check of the numbers

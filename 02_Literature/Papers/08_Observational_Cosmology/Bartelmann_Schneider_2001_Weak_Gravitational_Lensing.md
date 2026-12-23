@@ -20,7 +20,9 @@ A long review of the theory and applications of weak gravitational lensing. In t
 
 ## Key Equations & Theoretical Framework
 **Lens mapping and its Jacobian**: with the deflection potential $\psi$, $\beta = \theta - \nabla\psi$ and
+
 $$A = \begin{pmatrix}1-\kappa-\gamma_1 & -\gamma_2\\ -\gamma_2 & 1-\kappa+\gamma_1\end{pmatrix}, \qquad \kappa = \tfrac12\nabla^2\psi = \frac{\Sigma}{\Sigma_{\rm cr}}, \qquad \Sigma_{\rm cr} = \frac{c^2}{4\pi G}\frac{D_s}{D_d D_{ds}}$$
+
 $\gamma_1 = \frac12(\psi_{11}-\psi_{22})$, $\gamma_2 = \psi_{12}$; magnification $\mu = 1/\det A = 1/[(1-\kappa)^2 - \lvert\gamma\rvert^2]$.
 
 **Shear measurement**: image ellipticities are unbiased estimators of the reduced shear $g = \gamma/(1-\kappa)$ for randomly oriented sources; noise per galaxy set by the intrinsic ellipticity dispersion.
@@ -28,7 +30,9 @@ $\gamma_1 = \frac12(\psi_{11}-\psi_{22})$, $\gamma_2 = \psi_{12}$; magnification
 **Cluster mass reconstruction**: $\kappa$ from $\gamma$ by the Kaiser-Squires inversion, defined up to the mass-sheet degeneracy $\kappa \to \lambda\kappa + (1-\lambda)$.
 
 **Cosmic shear (Limber approximation)**:
+
 $$P_\kappa(\ell) = \frac{9H_0^4\Omega_m^2}{4c^4}\int_0^{w_H}dw\,\frac{\bar W^2(w)}{a^2(w)}\,P_\delta\!\left(\frac{\ell}{f_K(w)}, w\right)$$
+
 sensitive to $\Omega_m$, $\sigma_8$, the growth of structure and geometry; the shear correlation functions and aperture statistics are integrals of $P_\kappa$.
 
 ---

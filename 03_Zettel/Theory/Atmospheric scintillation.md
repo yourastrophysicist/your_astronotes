@@ -11,12 +11,15 @@ Source 2026: [[2026_Earth_atmosphere]] (Deck 2 slides 43-45) / notes sec. 6 (tur
 turbulent cells in the atmosphere have small refractive-index variations $\delta n / n \sim 10^{-6}$. on the way down, the wavefront from a star is split into many parallel paths through these cells. they recombine at the telescope with relative phase shifts that vary on the turbulent crossing time, $\sim 1$ to $100$ ms.
 
 constructive and destructive interference at the telescope aperture produces intensity fluctuations of typical fractional amplitude
+
 $$\frac{\sigma_I}{I} \sim 10^{-2} \text{ to } 10^{-3}$$
+
 with most of the power at $\sim 10$ to $100$ Hz.
 
 ## the scaling law
 
 for a small-aperture telescope, observed at zenith distance $z$ with airmass $X$, exposure $t$, and aperture diameter $D$:
+
 $$\boxed{\, \frac{\sigma_I}{I} \propto X^{1.75}\, D^{-2/3}\, t^{-1/2} \,}$$
 
 interpretation:

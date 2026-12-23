@@ -7,11 +7,13 @@ a star's **radial velocity** $v_r$ (line-of-sight velocity) shifts every spectra
 ## the formula
 
 at non-relativistic speeds:
+
 $$\frac{\Delta\lambda}{\lambda_{\rm rest}} = \frac{v_r}{c}$$
 
 so a star moving away (positive $v_r$) shifts lines redward; toward (negative $v_r$) blueward.
 
 at $v_r/c \gtrsim 0.01$, full relativistic Doppler:
+
 $$\frac{\lambda_{\rm obs}}{\lambda_{\rm rest}} = \sqrt{\frac{1 + v_r/c}{1 - v_r/c}}$$
 
 stars rarely have $\lvert v_r\rvert > 1000$ km/s (relative to Sun), so non-relativistic version is fine.
@@ -45,6 +47,7 @@ this combines all the spectral information, not just a few lines, and is robust 
 ## the barycentric correction
 
 Earth's orbital motion ($\sim 30$ km/s) shifts observed wavelengths. the **barycentric correction** transforms to the solar system barycentre:
+
 $$v_{\rm bary} = v_r^{\rm obs} - v_{\rm Earth}\cdot\hat r_{\rm target}$$
 
 dependent on Earth's velocity at observation time + target's sky direction. computed to $\sim 1$ cm/s by modern software (barycorrpy, astropy). essential for precision RV.
@@ -53,6 +56,7 @@ dependent on Earth's velocity at observation time + target's sky direction. comp
 
 ### exoplanet detection
 the **radial-velocity wobble** caused by an orbiting planet:
+
 $$K = (M_p \sin i / M_\star)\,(2\pi/P)^{1/3}\,(GM_\star)^{1/3}/(1-e^2)^{1/2}$$
 
 for Jupiter-mass planet at $5$ AU around Sun-like star: $K \sim 12$ m/s. for Earth-mass at $1$ AU: $K \sim 9$ cm/s.

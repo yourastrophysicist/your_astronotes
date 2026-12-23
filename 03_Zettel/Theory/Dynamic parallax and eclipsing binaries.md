@@ -9,14 +9,21 @@ binary stars provide two direct geometric distance methods that bridge trigonome
 two stars of masses $m_1, m_2$ orbit their common barycenter at instantaneous separations $r_1, r_2$ obeying $r_1 m_1 = r_2 m_2$, and semi-major axes obeying $m_1 a_1 = m_2 a_2$.
 
 the **relative orbit** (one star as seen from the other) has semi-major axis $a = a_1 + a_2$, and shares the same eccentricity $e = \sqrt{1 - b^2/a^2}$, orientation, inclination $i$, and orbital period $P$ as both barycentric orbits. Kepler's third law gives:
+
 $$\frac{a^3}{P^2} = \frac{G(m_1 + m_2)}{4\pi^2}$$
 
 spectroscopy measures only line-of-sight radial velocities (no spatial resolution needed). for circular orbits ($v_i = 2\pi a_i / P$), the observed radial velocity semi-amplitude is:
+
 $$K_i = v_i \sin i = \frac{2\pi a_i \sin i}{P} = \frac{v_{r,i,\max} - v_{r,i,\min}}{2}$$
+
 for non-circular orbits ($e \neq 0$):
+
 $$a_i \sin i = \frac{K_i P}{2\pi}\sqrt{1 - e^2}$$
+
 the ratio of semi-amplitudes directly gives the mass ratio:
+
 $$q = \frac{K_1}{K_2} = \frac{v_1 \sin i}{v_2 \sin i} = \frac{a_1}{a_2} = \frac{m_2}{m_1}$$
+
 worked example (slide 27): if a star's radial velocity varies between $v_{r,\max} = +56$ km/s and $v_{r,\min} = -22$ km/s, then $K_A = \frac{56 - (-22)}{2} = 39$ km/s.
 
 ![obs26 dist-26](../../assets/images/obs26_dist-26.png)
@@ -30,9 +37,12 @@ worked example (slide 27): if a star's radial velocity varies between $v_{r,\max
 for a visual or interferometric double star with measured period $P$ [yr] and angular semi-major axis $a['']$ of the relative orbit ($a = a_1 + a_2$):
 1. estimate component masses $M_1, M_2$ [$M_\odot$] from colors, spectral types, or stellar models.
 2. apply Kepler's third law in solar units:
-$$\frac{a[\text{AU}]^3}{P[\text{yr}]^2} = M_1 + M_2 \implies a[\text{AU}] = \left[(M_1 + M_2)\,P^2\right]^{1/3}$$
+
+   $$\frac{a[\text{AU}]^3}{P[\text{yr}]^2} = M_1 + M_2 \implies a[\text{AU}] = \left[(M_1 + M_2)\,P^2\right]^{1/3}$$
+
 3. obtain distance from small-angle geometry:
-$$\boxed{\, d[\text{pc}] = \frac{a[\text{AU}]}{a['']} \,}$$
+
+   $$\boxed{\, d[\text{pc}] = \frac{a[\text{AU}]}{a['']} \,}$$
 
 ### worked examples
 
@@ -48,7 +58,8 @@ for a spatially unresolved, double-lined spectroscopic eclipsing binary:
 4. spectral classification and photometry give effective temperatures $T_{1,\rm eff}, T_{2,\rm eff}$.
 5. Stefan-Boltzmann law gives individual luminosities $L_i = 4\pi R_i^2 \sigma T_{i,\rm eff}^4$.
 6. comparing total luminosity to total observed flux $F$ yields distance:
-$$\boxed{\, d = \sqrt{\frac{L_1 + L_2}{4\pi F}} \,}$$
+
+   $$\boxed{\, d = \sqrt{\frac{L_1 + L_2}{4\pi F}} \,}$$
 
 ### Pleiades benchmark: HD 23642 (Munari et al. 2004)
 

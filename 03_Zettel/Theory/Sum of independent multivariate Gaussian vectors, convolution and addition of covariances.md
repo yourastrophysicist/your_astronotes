@@ -9,27 +9,37 @@ The sum of two independent multivariate Gaussian random vectors is again multiva
 ## Statement
 
 $$\mathrm{prob}(\boldsymbol{x}) = \mathcal{N}(\boldsymbol{x} \mid \boldsymbol\mu_x, C_x), \qquad \mathrm{prob}(\boldsymbol{y}) = \mathcal{N}(\boldsymbol{y} \mid \boldsymbol\mu_y, C_y), \qquad \boldsymbol{x},\ \boldsymbol{y} \ \text{independent}.$$
+
 Then $\boldsymbol{z} = \boldsymbol{x} + \boldsymbol{y}$ has
+
 $$\mathrm{prob}(\boldsymbol{z}) = \mathcal{N}(\boldsymbol{z} \mid \boldsymbol\mu_x + \boldsymbol\mu_y,\ C_x + C_y).$$
 
 ## Why the sum is Gaussian
 
 The pdf of the sum of two independent random vectors is the convolution of the two pdfs. With $\mathrm{prob}(\boldsymbol{x}, \boldsymbol{y}) = \mathrm{prob}_x(\boldsymbol{x})\,\mathrm{prob}_y(\boldsymbol{y})$,
+
 $$\mathrm{prob}(\boldsymbol{z} = \boldsymbol{x} + \boldsymbol{y}) = \int d\boldsymbol{x}\ \mathrm{prob}_x(\boldsymbol{x})\, \mathrm{prob}_y(\boldsymbol{z} - \boldsymbol{x}).$$
+
 The convolution of two Gaussians is a Gaussian. It is one more Gaussian integral, done with a square completion in $\boldsymbol{x}$ ([[Square completion formula for a quadratic form with a linear term]]). So the sum is multivariate Gaussian and only its mean and covariance remain to be found.
 
 ## Mean
 
 By linearity of the expectation value,
+
 $$\langle \boldsymbol{x} + \boldsymbol{y} \rangle = \langle \boldsymbol{x} \rangle + \langle \boldsymbol{y} \rangle = \boldsymbol\mu_x + \boldsymbol\mu_y.$$
 
 ## Covariance
 
 From the definition,
+
 $$C^{ij}_{z} = \langle (x_i + y_i)(x_j + y_j) \rangle - \langle x_i + y_i \rangle \langle x_j + y_j \rangle.$$
+
 Expanding,
+
 $$C^{ij}_{z} = \langle x_i x_j \rangle + \langle x_i y_j \rangle + \langle y_i x_j \rangle + \langle y_i y_j \rangle - \langle x_i \rangle\langle x_j \rangle - \langle x_i \rangle\langle y_j \rangle - \langle y_i \rangle\langle x_j \rangle - \langle y_i \rangle\langle y_j \rangle.$$
+
 Independent random variables are always uncorrelated, so $\langle x_i y_j \rangle = \langle x_i \rangle \langle y_j \rangle$ and the four mixed terms cancel in pairs. What is left is
+
 $$C^{ij}_{z} = \left[\langle x_i x_j \rangle - \langle x_i \rangle\langle x_j \rangle\right] + \left[\langle y_i y_j \rangle - \langle y_i \rangle\langle y_j \rangle\right] = C^{ij}_x + C^{ij}_y.$$
 
 ## Remarks

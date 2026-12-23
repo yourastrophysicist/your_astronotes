@@ -27,10 +27,14 @@ Fisher forecasts usually answer "how well will we measure the parameters of one 
 3. **Fisher matrix.** Predicted power spectra from a Boltzmann code (CAMB, CLASS) plus the survey's noise model, derivatives by finite differences ([[Multivariate Gaussian Fisher matrix, trace representation and data matrix D]]).
 4. **Evidence.** Laplace approximation, peak likelihood times $\sqrt{\det(2\pi F^{-1})}$ over the prior volume, for each model ([[Laplace approximation of the Bayes factor for nested models]]).
 5. **Shifted fiducial.** The simpler model is the big one with the extra parameter $\psi$ fixed (e.g. $\gamma = 0.55$). Fitting the same data with $\psi$ fixed moves the best fit of the other parameters $\theta$. For a Gaussian this is the conditional mean,
+
    $$\delta\theta_\alpha = -\big(F'^{-1}\big)_{\alpha\beta}\,G_{\beta\zeta}\,\delta\psi_\zeta ,$$
+
    with $F'$ the Fisher block of the kept parameters, $G$ the off-diagonal block and $\delta\psi$ the true offset of the extra parameter from its nested value ([[Conditioning shifts the mean, marginalising does not]]).
 6. **Result.** An expected $\ln B$ as a function of how far the truth is from the nested value. In the paper (Eq. 14), with $B = \mathcal Z_{\rm simple}/\mathcal Z_{\rm complex}$ and $p$ extra parameters,
+
    $$\langle B\rangle = (2\pi)^{-p/2}\frac{\sqrt{\det F}}{\sqrt{\det F'}}\exp\!\Big(-\tfrac12\,\delta\theta_\alpha F_{\alpha\beta}\,\delta\theta_\beta\Big)\prod_{q=1}^{p}\Delta\theta_{n'+q},$$
+
    where $\delta\theta$ is the shift above for the kept parameters and $\delta\psi$ for the fixed ones. Determinant ratio times prior widths is the Occam factor, the exponential is the penalty for the wrong model. A case of the Savage-Dickey ratio.
 
 ## Conditioning against marginalising

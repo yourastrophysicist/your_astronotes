@@ -12,6 +12,7 @@ Best-fit parameters and error bars are often insufficient to test a hypothesis
 
 The p-value is the **area under the distribution** integrated
 	from a particular observed value to the end of the domain:
+
 $$p(\mathbb{S}) = \int_{\mathbb{S} > \mathbb{S}_c} f(\mathbb{S})~d\mathbb{S}$$
 
 where $\mathbb{S}_c$ is a **critical value**

@@ -13,7 +13,9 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 16-31) (Pla
 ## Kirchhoff's law of thermal radiation
 
 Gustav Kirchhoff proved in 1859 that for any body in thermodynamic equilibrium, the ratio between the emission coefficient $j_\nu$ and absorption coefficient $\alpha_\nu$ is a universal function of frequency and temperature:
+
 $$\boxed{\, \frac{j_\nu}{\alpha_\nu} = B_\nu(T) \,}$$
+
 where $B_\nu(T)$ is the Planck function. a good absorber is necessarily an equally good emitter.
 
 ![radiative-16](../../assets/images/radiative-16.png)
@@ -25,9 +27,11 @@ where $B_\nu(T)$ is the Planck function. a good absorber is necessarily an equal
 Max Planck solved the ultraviolet catastrophe in 1900 by hypothesizing that energy states of atomic oscillators are quantized in units of $E = h\nu$. 
 
 the specific intensity of blackbody radiation as a function of frequency $\nu$ is:
+
 $$\boxed{\, B_\nu(T) = \frac{2h\nu^3}{c^2} \frac{1}{e^{\frac{h\nu}{k_B T}} - 1} \qquad [\text{W m}^{-2}\text{ Hz}^{-1}\text{ sr}^{-1}] \,}$$
 
 in terms of wavelength $\lambda$ (using $\lvert B_\lambda d\lambda\rvert = \lvert B_\nu d\nu\rvert$ with $\nu = c/\lambda$):
+
 $$\boxed{\, B_\lambda(T) = \frac{2hc^2}{\lambda^5} \frac{1}{e^{\frac{hc}{\lambda k_B T}} - 1} \qquad [\text{W m}^{-2}\text{ m}^{-1}\text{ sr}^{-1}] \,}$$
 
 ![radiative-17](../../assets/images/radiative-17.png)
@@ -46,6 +50,7 @@ $$\boxed{\, B_\lambda(T) = \frac{2hc^2}{\lambda^5} \frac{1}{e^{\frac{hc}{\lambda
 the peak wavelength $\lambda_{\text{max}}$ of the Planck function $B_\lambda(T)$ is obtained by setting $\frac{dB_\lambda}{d\lambda} = 0$. defining $x \equiv \frac{hc}{\lambda k_B T}$, the extremum satisfies $5(1 - e^{-x}) = x$, whose numerical root is $x \approx 4.9651$.
 
 this yields **Wien's displacement law**:
+
 $$\boxed{\, \lambda_{\text{max}} \, T = b \approx 2.89777 \times 10^{-3} \text{ m K} \approx 2898 \, \mu\text{m K} \,}$$
 
 ### astrophysical benchmarks
@@ -61,12 +66,15 @@ $$\boxed{\, \lambda_{\text{max}} \, T = b \approx 2.89777 \times 10^{-3} \text{ 
 ## Stefan-Boltzmann law and stellar luminosity
 
 integrating the Planck intensity over all angles and frequencies gives the total flux emitted by a blackbody surface:
+
 $$F = \pi \int_0^\infty B_\nu(T) \, d\nu = \sigma T^4$$
 
 where the **Stefan-Boltzmann constant** $\sigma$ is:
+
 $$\sigma = \frac{2\pi^5 k_B^4}{15 c^2 h^3} \approx 5.6704 \times 10^{-8} \text{ W m}^{-2}\text{ K}^{-4}$$
 
 for a spherical star of radius $R$:
+
 $$\boxed{\, L = 4\pi R^2 \sigma T_{\text{eff}}^4 \,}$$
 
 this defines the star's **effective temperature** $T_{\text{eff}}$: the temperature of an ideal blackbody that would radiate the same total luminosity per unit surface area as the real star.
@@ -81,7 +89,9 @@ this defines the star's **effective temperature** $T_{\text{eff}}$: the temperat
 
 ### 1. Rayleigh-Jeans law (low frequencies / long wavelengths - $h\nu \ll k_B T$)
 expanding the exponential $e^x \approx 1 + x$:
+
 $$B_\nu(T) \approx \frac{2\nu^2 k_B T}{c^2} = \frac{2 k_B T}{\lambda^2}$$
+
 - linear in temperature $T$ and quadratic in frequency $\nu^2$.
 - fundamental in **radio astronomy**, allowing radio astronomers to define the **brightness temperature** $T_b \equiv \frac{c^2 I_\nu}{2 k_B \nu^2}$.
 
@@ -89,7 +99,9 @@ $$B_\nu(T) \approx \frac{2\nu^2 k_B T}{c^2} = \frac{2 k_B T}{\lambda^2}$$
 
 ### 2. Wien's approximation (high frequencies / short wavelengths - $h\nu \gg k_B T$)
 neglecting the $-1$ in the denominator:
+
 $$B_\nu(T) \approx \frac{2h\nu^3}{c^2} e^{-\frac{h\nu}{k_B T}}$$
+
 - exponential cutoff describing the high-energy photon tail.
 
 ### 3. photon form and greybody (Cassata 2026 slides 26-27)

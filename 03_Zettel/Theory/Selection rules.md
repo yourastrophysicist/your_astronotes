@@ -32,7 +32,7 @@ $\sim 10^5$ times weaker than E1.
 - parity preserved (both states same parity).
 - $\Delta L = 0$, $\Delta S = 0$, $\Delta J = 0, \pm 1$.
 
-example: $[OIII]\,\lambda 4959, 5007$ ($^3P_{1,2} \to {^1\!}D_2$): both $^3P$ and $^1D$ are even-parity terms of the $2p^2$ configuration. parity-conserving M1 transition. since $A \sim 0.01\,\text{s}^{-1}$ vs $A \sim 10^8\,\text{s}^{-1}$ for permitted lines, these are **forbidden lines**, observable only at very low densities (no collisional de-excitation).
+example: $[OIII]\,\lambda 4959, 5007$ ($^3P_{1,2} \to {^1\\!}D_2$): both $^3P$ and $^1D$ are even-parity terms of the $2p^2$ configuration. parity-conserving M1 transition. since $A \sim 0.01\,\text{s}^{-1}$ vs $A \sim 10^8\,\text{s}^{-1}$ for permitted lines, these are **forbidden lines**, observable only at very low densities (no collisional de-excitation).
 
 ### electric quadrupole (E2)
 $\sim 10^8$ times weaker than E1.

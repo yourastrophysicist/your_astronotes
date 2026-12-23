@@ -22,15 +22,21 @@ Gaia Data Release 3 summarizes the third major release of the Gaia mission's ast
 **Fundamental postulate**: precision astrometry (parallax $\varpi$, proper motion $\vec\mu$) combined with photometry and, for a large subsample, radial velocity $v_r$, provides a complete 6D phase-space (position + velocity) reconstruction for individual stars, enabling both geometric distance determination and dynamical (orbit, membership, kinematic) analysis without relying on any photometric distance indicator.
 
 **Parallax distance**: for a star with measured parallax $\varpi$ (in arcsec),
+
 $$d = \frac{1}{\varpi}\,\mathrm{pc}$$
+
 valid directly only in the high-signal-to-noise regime ($\varpi/\sigma_\varpi\gtrsim5$–$10$); at lower SNR, the naive inversion is biased (Lutz-Kelker-type bias) and proper Bayesian distance inference with an appropriate prior on the stellar spatial distribution is required.
 
 **Tangential velocity from proper motion**:
+
 $$v_{\rm tan} = 4.74\,\mu\,d$$
+
 (with $\mu$ in arcsec/yr and $d$ in pc, giving $v_{\rm tan}$ in km/s) — combined with the measured radial velocity $v_r$ (where available), this gives the full 3D space velocity of a star relative to the Sun, the basis for cluster membership determination via kinematic clustering in velocity space (proper-motion-cleaned CMDs) referenced throughout the Stellar Astrophysics coursework.
 
 **Astrometric cluster membership**: stars belonging to a common gravitationally bound system (open or globular cluster) share, to first approximation, a common systemic proper motion and parallax, up to internal velocity dispersion $\sigma_v$ and depth-of-cluster parallax spread $\sigma_\varpi^{\rm intrinsic}$:
+
 $$\left(\mu_\alpha^{\rm star} - \mu_\alpha^{\rm cluster}\right)^2 + \left(\mu_\delta^{\rm star} - \mu_\delta^{\rm cluster}\right)^2 \lesssim n_\sigma^2\left(\sigma_{\mu,{\rm cluster}}^2 + \sigma_{\mu,{\rm star}}^2\right)$$
+
 allowing statistical or probabilistic membership assignment that removes field-star contamination from cluster CMDs — a substantial improvement over photometric-only cluster CMD cleaning, and directly relevant to disentangling multiple-population kinematic differences (see [[Photometric chromosome maps]]).
 
 **White dwarf astrometric parallax distances**: for the white dwarf cooling-sequence age-dating technique (see [[White dwarf cooling sequence on the CMD]]), an individually measured Gaia parallax for each candidate cluster white dwarf removes the systematic uncertainty from assuming a single cluster distance modulus for all stars, tightening the resulting cooling-age constraint.

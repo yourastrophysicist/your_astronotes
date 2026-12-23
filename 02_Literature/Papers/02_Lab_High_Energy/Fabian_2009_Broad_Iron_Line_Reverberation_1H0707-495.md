@@ -22,14 +22,18 @@ Fabian et al. report the detection of both broad iron K$\alpha$ ($\sim6.4$ keV, 
 **Fundamental postulate**: X-ray reflection off the inner accretion disk imprints fluorescent iron line emission on the illuminating coronal power-law continuum, gravitationally and Doppler-broadened by the strong-field relativistic disk kinematics (special-relativistic Doppler boosting/beaming plus general-relativistic gravitational redshift), following the relativistic line-broadening formalism of Fabian et al. (1989).
 
 **Relativistically broadened line profile** for a ring of disk material at radius $r$ inclined at angle $i$, emitting at rest-frame energy $E_0=6.4$ keV:
+
 $$\frac{dF}{dE} \propto \frac{\left[1 - \frac{r_g}{r}\right]^{1/2}}{\left[1 + \frac{r_g}{r}\right]^{1/2}}\, g(r,\phi,i)^{3+\Gamma}\, \delta\!\left(E - E_0\, g(r,\phi,i)\right)$$
+
 where:
 - $g(r,\phi,i)$ is the total (gravitational + Doppler + transverse) redshift/blueshift factor, a function of disk radius $r$, azimuth $\phi$, and inclination $i$
 - $\Gamma$ is the photon index of the illuminating power-law continuum, entering through relativistic beaming of the reflected flux
 - integrating over the full disk radial range ($r_{\mathrm{in}}$ to $r_{\mathrm{out}}$) and azimuth produces the characteristic double-horned, red-skewed broad iron line profile
 
 **X-ray reverberation lag**: the light-travel-time delay between the direct (power-law) continuum seen by the observer and its echo reflected off the disk,
+
 $$\tau_{\mathrm{rev}} \sim \frac{r_g}{c}\left(1+\cos i\right) = \frac{GM}{c^3}(1+\cos i)$$
+
 where the geometric factor $(1+\cos i)$ accounts for the extra path length light travels down to the disk and back compared to the direct sightline. Measuring $\tau_{\mathrm{rev}}\sim 30$ s and independently estimating $M$ (e.g. from the source's characteristic variability timescale or the $M$–$L_X$ relation) allows a self-consistent solution for the reflecting radius $r/r_g$.
 
 **Asymptotic checks**: as $r\to r_{\mathrm{ISCO}}$ (innermost stable circular orbit, which itself decreases toward $r_g$ for near-extremal spin — see [[Innermost Stable Circular Orbit ISCO]]), the gravitational redshift factor $g\to 0$ and the line profile develops the extended red wing that is the observational hallmark of a compact, high-spin reflecting region; in the limit $r\gg r_g$ (weak-field, Newtonian regime), $g\to 1$ and the line recovers a narrow, symmetric rest-frame profile with negligible reverberation lag — the AGN analogue of a distant, non-relativistic reflector.

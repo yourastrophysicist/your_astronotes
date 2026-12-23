@@ -8,15 +8,22 @@ Differential photometry cancels common-mode atmospheric extinction and transpare
 
 ## The Mathematical Mechanism
 For target star $T$ and comparison star $C$:
+
 $$F_T(t) = F_{T, 0} \cdot T_{\text{atm}}(t) \cdot T_{\text{opt}}(t)$$
+
 $$F_C(t) = F_{C, 0} \cdot T_{\text{atm}}(t) \cdot T_{\text{opt}}(t)$$
+
 Dividing fluxes cancels atmospheric transmission $T_{\text{atm}}(t)$ and telescope transmission $T_{\text{opt}}(t)$:
+
 $$\frac{F_T(t)}{F_C(t)} = \frac{F_{T, 0}}{F_{C, 0}} = \text{constant in the absence of transit}$$
 
 ## Artificial Ensemble Star
 To reduce photometric noise, an artificial comparison star is built from $M$ reference stars:
+
 $$F_{\text{ens}}(t) = \sum_{j=1}^M w_j \, F_j(t), \quad w_j = \frac{1 / \sigma_j^2}{\sum 1 / \sigma_k^2}$$
+
 Differential light curve:
+
 $$F_{\text{diff}}(t) = \frac{F_{\text{target}}(t)}{F_{\text{ens}}(t)}$$
 
 ## Comparison Star Selection Rules

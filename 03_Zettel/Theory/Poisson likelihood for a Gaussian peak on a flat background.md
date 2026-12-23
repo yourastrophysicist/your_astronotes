@@ -9,38 +9,50 @@ The first multi-parameter example of the course. Photon counts are collected in 
 ## Model for the expected counts
 
 For the datum at position $x_k$ the expected number of counts is
+
 $$D_k = n_0\left[A\, e^{-(x_k - x_0)^2/2w^2} + B\right].$$
+
 The centre $x_0$ and width $w$ of the peak and the sensitivity $n_0$ (exposure, gain, number of measurements) are assumed known, which is part of the background information $I$. A problem with five parameters is reduced to two, the signal amplitude $A$ and the background amplitude $B$.
 
 ## Likelihood
 
 A photon counting experiment gives integer counts $N_k$ scattered around $D_k$ with a Poisson distribution,
+
 $$\mathcal{L}(N_k \mid A, B, I) = \frac{D_k^{N_k}\, e^{-D_k}}{N_k!}.$$
+
 The parameters do not appear in the Poisson form itself. They sit inside the mean $D_k$, which makes the likelihood a nonlinear function of $A$ and $B$.
 
 With independent measurements the joint likelihood is the product over the data, so the logarithm is a sum,
+
 $$\ln \mathcal{L} = \text{const} + \sum_{k=1}^{M}\left[N_k \ln D_k - D_k\right],$$
+
 where the constant collects $-\ln N_k!$, which does not depend on the parameters. In class the data vector was extended to several channels, with $x_i^{(k)}$ the datum at detector position $i$ in channel $k$. Independence is then assumed across both positions and channels and the sum runs over both indices.
 
 ## Posterior
 
 With a flat prior on $A \geq 0$, $B \geq 0$ (see [[Improper flat priors with positivity bounds]]) the posterior is proportional to the likelihood inside the allowed quadrant,
+
 $$\ln p(A, B \mid \{N_k\}, I) = \text{const} + \sum_k \left[N_k \ln D_k - D_k\right], \qquad A, B \geq 0.$$
+
 The maximisation problem is formally the same as maximum likelihood, but the object is read as a probability for the parameters given the data.
 
 ## Maximum and curvature
 
 Write $g_k = e^{-(x_k - x_0)^2/2w^2}$. The gradient is
+
 $$\frac{\partial L}{\partial A} = n_0\sum_k \left(\frac{N_k}{D_k} - 1\right) g_k, \qquad \frac{\partial L}{\partial B} = n_0\sum_k \left(\frac{N_k}{D_k} - 1\right),$$
+
 and the second derivatives are
+
 $$H_{AA} = -n_0^2\sum_k \frac{N_k\, g_k^2}{D_k^2}, \qquad H_{AB} = -n_0^2\sum_k \frac{N_k\, g_k}{D_k^2}, \qquad H_{BB} = -n_0^2\sum_k \frac{N_k}{D_k^2}.$$
+
 The gradient equations have no closed solution, so the maximum is found numerically. $H_{AB}$ is negative, hence the covariance $\sigma_{AB} = H_{AB}/\det H$ is negative and the posterior ellipse is tilted with $A$ and $B$ anticorrelated, as in Sivia and Skilling Fig. 3.3. More background can be traded against less signal. These derivative formulas are worked out here from the model and were not written on the board.
 
 ## How to solve it in practice
 
 - With two parameters, evaluate the log posterior on a grid in the $(A, B)$ plane and pick the maximum, or use a gradient method.
 - The cost of a grid grows exponentially with the number of parameters. With 100 parameters the grid is impossible, which is the motivation for sampling methods later in the course ([[Monte Carlo integration and cursed dimensions]]).
-- If only the signal matters, $B$ is a nuisance parameter and is integrated out, $p(A \mid \{N_k\}, I) = \int p(A, B \mid \{N_k\}, I)\, dB$. If the science is in the background (CMB, cosmic infrared background, stochastic gravitational wave background), integrate out $A$ instead. See [[Marginalization and nuisance parameters]].
+- If only the signal matters, $B$ is a nuisance parameter and is integrated out, $p(A \mid \\{N_k\\}, I) = \int p(A, B \mid \\{N_k\\}, I)\, dB$. If the science is in the background (CMB, cosmic infrared background, stochastic gravitational wave background), integrate out $A$ instead. See [[Marginalization and nuisance parameters]].
 
 ## What the example teaches
 

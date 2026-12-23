@@ -7,22 +7,29 @@ the **Voigt profile** is the **convolution of a Gaussian and a Lorentzian**, the
 ## the convolution
 
 Gaussian (thermal Doppler + microturbulence):
+
 $$\phi_G(\nu) = \frac{1}{\Delta\nu_D \sqrt\pi}\,e^{-(\nu-\nu_0)^2/\Delta\nu_D^2}$$
 
 Lorentzian (natural + collisional):
+
 $$\phi_L(\nu) = \frac{\Gamma/(2\pi)}{(\nu-\nu_0)^2 + (\Gamma/2)^2}$$
 
 Voigt:
+
 $$\phi_V(\nu) = \int \phi_G(\nu - \nu')\,\phi_L(\nu')\,d\nu'$$
 
 ## the Voigt function
 
 usually written in terms of the dimensionless **damping parameter**:
+
 $$a = \frac{\Gamma}{4\pi\,\Delta\nu_D}$$
+
 and the dimensionless frequency offset:
+
 $$u = \frac{\nu - \nu_0}{\Delta\nu_D}$$
 
 then $\phi_V(\nu) = (1/(\Delta\nu_D \sqrt\pi))\,H(a, u)$, with $H(a, u)$ the **Voigt function**:
+
 $$H(a, u) = \frac{a}{\pi}\int_{-\infty}^{+\infty} \frac{e^{-y^2}}{(u-y)^2 + a^2}\,dy$$
 
 equivalently the real part of the **Faddeeva function** $w(z)$ with $z = u + ia$. computed efficiently via `scipy.special.wofz`.

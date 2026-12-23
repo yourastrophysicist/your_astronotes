@@ -45,11 +45,15 @@ the chief absorbers, in order: **water vapour** (NIR, mid-IR, sub-mm), **CO$_2$*
 ## extinction (atmospheric, the Bouguer line)
 
 at all transparent wavelengths the atmosphere still **dims** the photons by absorption + scattering. the path length depends on zenith distance $z$ via the **airmass** $X$:
+
 $$X(z) \approx \sec z = 1/\cos z$$
+
 (for $z \lesssim 60°$, and at higher $z$ a curved-Earth correction matters).
 
 Beer-Lambert law: the observed magnitude in some band $\lambda$ at airmass $X$ is
+
 $$m_{\rm obs}(\lambda) = m_0(\lambda) + k(\lambda)\, X$$
+
 where $m_0$ is the magnitude above the atmosphere and $k(\lambda) = (2.5/\ln 10)\,\tau_0(\lambda) \approx 1.086\,\tau_0(\lambda)$ is the **extinction coefficient** (mag per airmass) for that band on that night. typical values at a good site: $k_U \sim 0.5$, $k_B \sim 0.25$, $k_V \sim 0.15$, $k_R \sim 0.1$, $k_I \sim 0.07$ (Cassata 2026 slide 32 quotes representative optical values $k_U \approx 0.60$, $k_B \approx 0.40$, $k_V \approx 0.20$, $k_R \approx 0.10$, $k_I \approx 0.08$).
 
 physical breakdown of $k(\lambda)$:
@@ -66,7 +70,9 @@ a useful fact: for percent-level photometry you need $X \lesssim 1.5$ (zenith di
 ## scintillation, the temporal flicker
 
 short-timescale ($\sim 1$ to $100$ ms) intensity fluctuations of point sources, caused by interference between light paths through density inhomogeneities in the atmosphere. the relevant rough scaling for a small telescope:
+
 $$\frac{\sigma_I}{I} \propto X^{1.75}\, D^{-2/3}\, t^{-1/2}$$
+
 with $D$ the telescope aperture and $t$ the exposure time. so:
 - bigger telescopes scintillate less (the aperture averages over many independent atmospheric cells)
 - longer exposures scintillate less (in the photon-counting limit)
@@ -81,11 +87,13 @@ scintillation matters mainly for high-precision time-series photometry (transits
 the same turbulent cells that cause scintillation also distort the **wavefront** of incoming light. a plane wave from a distant star arrives at the telescope as a wrinkled wave, and the focal-plane image is no longer a diffraction-limited Airy disk. instead it is a smeared blob of width $\theta_{\rm seeing}$.
 
 the central scale is the **Fried parameter** $r_0$, the diameter of an atmospheric coherence patch over which the wavefront is roughly flat. for a Kolmogorov turbulent atmosphere:
+
 $$r_0 \propto \lambda^{6/5}\, (\sec z)^{-3/5}$$
 
 so $r_0$ grows with wavelength. seeing is **better in the IR**.
 
 the resulting image FWHM is
+
 $$\theta_{\rm seeing} \approx 0.98\,\frac{\lambda}{r_0} \propto \lambda^{-1/5}$$
 
 so the seeing FWHM has only a weak wavelength dependence. typical values: $r_0 \approx 10$ cm in the visible at a median site, giving $\theta_{\rm seeing} \approx 1''$. at Mauna Kea on a good night, $r_0 \approx 20$ cm and $\theta_{\rm seeing} \approx 0.5''$. this is the practical resolution of a ground-based optical telescope without correction, no matter how big the mirror.
@@ -140,7 +148,9 @@ practical consequence: faint-source imaging is **sky-noise-limited**, so the noi
 ## atmospheric refraction and dispersion
 
 **refraction**: the apparent zenith distance $z'$ is smaller than the true $z$ because atmospheric refractive index $> 1$ bends rays toward the vertical. for moderate altitudes:
+
 $$R \equiv z - z' \approx 60''\,\tan z$$
+
 diverges at the horizon (where standard formulas fail. the actual horizon refraction is $\sim 35'$ at sea level, which is why you see the Sun for a couple of minutes after it has geometrically set).
 
 refraction matters for absolute astrometry and for telescope tracking on short timescales.

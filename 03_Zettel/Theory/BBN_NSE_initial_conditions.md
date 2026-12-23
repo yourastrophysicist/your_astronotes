@@ -15,6 +15,7 @@ we are interested in particular in the n/p ratio, which is fixed at the beginnin
 ## kinetic equilibrium
 
 the number density of a non-relativistic species of mass number $A$ and $Z$ protons:
+
 $$n_A = g_A \left(\frac{m_A T}{2\pi}\right)^{3/2}\, e^{(\mu_A - m_A)/T} \qquad (1)$$
 
 (this is just the Maxwell-Boltzmann limit of the equilibrium distribution.) this applies to neutrons and protons too.
@@ -24,6 +25,7 @@ $$n_A = g_A \left(\frac{m_A T}{2\pi}\right)^{3/2}\, e^{(\mu_A - m_A)/T} \qquad (
 ## chemical equilibrium
 
 if the formation reactions occur rapidly compared to $H$, then chemical equilibrium also holds:
+
 $$\mu_A = Z\mu_p + (A - Z)\mu_n \qquad (2)$$
 
 this is the mass-action law for nuclear reactions: the chemical potential of a compound nucleus equals the sum of the constituent nucleon chemical potentials.
@@ -33,12 +35,15 @@ this is the mass-action law for nuclear reactions: the chemical potential of a c
 ## eliminating chemical potentials
 
 from (2):
+
 $$e^{\mu_A/T} = (e^{\mu_p/T})^Z (e^{\mu_n/T})^{A-Z} \qquad (3)$$
 
 inverting equation (1) for protons and neutrons themselves:
+
 $$e^{\mu_p/T} = (n_p/g_p)(2\pi/m_p T)^{3/2}\, e^{m_p/T} \qquad (4)$$
 
 similarly for neutrons. substituting both into (3):
+
 $$e^{\mu_A/T} = (n_p/g_p)^Z (n_n/g_n)^{A-Z}\, (2\pi/m_p T)^{3Z/2}\, (2\pi/m_n T)^{3(A-Z)/2}\, e^{(Zm_p + (A-Z)m_n)/T} \qquad (5)$$
 
 ![bbn-08](../../assets/images/bbn-08.png)
@@ -54,6 +59,7 @@ in the prefactor (not the exponential, which is much more sensitive):
 $$e^{\mu_A/T} = 2^{-A}(n_p)^Z(n_n)^{A-Z}\,(2\pi/m_N T)^{3A/2}\, e^{(Zm_p + (A-Z)m_n)/T} \qquad (6)$$
 
 substituting (6) into the original equation (1) and using the binding energy
+
 $$B_A = Z m_p + (A - Z) m_n - m_A$$
 
 we get the **master NSE expression**:
@@ -69,9 +75,11 @@ the exponential factor $e^{B_A/T}$ is the binding-energy enhancement we expect. 
 ## mass fractions
 
 quantify abundances using the total nucleon density:
+
 $$n_N = n_p + n_n + \sum_i (A n_A)_i$$
 
 and the **mass fraction** of nuclear species $A(Z)$:
+
 $$X_A = \frac{A\, n_A}{n_N}$$
 
 with $\sum_i X_i = 1$. this is the cleanest way to compare predictions to observations.

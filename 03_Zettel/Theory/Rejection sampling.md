@@ -29,6 +29,7 @@ this is the "draw a point in the bounding box, keep it if it falls under the cur
 ## efficiency
 
 the acceptance probability is
+
 $$\eta = \frac{\int P(x) dx}{M} = \frac{1}{M}$$
 
 if $P$ is normalized ($\int P = 1$). for the bounding-box version, $\eta = 1/(P_{\max}(b-a))$.

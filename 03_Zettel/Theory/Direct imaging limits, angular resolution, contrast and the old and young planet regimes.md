@@ -18,12 +18,16 @@ tags:
 ---
 
 ## Resolution
+
 $$\theta = 1.22\,\frac{\lambda}{D}, \qquad a = \theta\,d.$$
+
 A planet must be at least a few $\lambda/D$ from its star. On 8 m telescopes in the near infrared this is 100 to 300 mas, so $a$ is 3 to 9 AU at 30 pc (2026 deck, p. 19).
 
 ## Contrast
 Reflected light goes as
+
 $$\frac{F_p}{F_\star} \propto \left(\frac{R_p}{a}\right)^2,$$
+
 modulated by albedo and phase function, so a large separation helps resolution and hurts brightness. A mature Earth or Jupiter is 9 to 10 orders of magnitude below a Sun-like star in the visible, read off the spectra figure of the 2026 deck, p. 20 (the 2025 deck gave $10^{-10}$ in the visible and about $10^{-7}$ in the infrared for Earth, 2025, p. 9). Atmospheric turbulence makes this out of reach from the ground, so mature planets are a space job.
 
 ## Two regimes

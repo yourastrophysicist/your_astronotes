@@ -29,7 +29,9 @@ The lowest likelihood is the largest enclosed prior volume. Every point is a ran
 ## The naive constrained draw
 
 The simplest step 4 is rejection. Draw from the whole prior, keep the point only if $\mathcal L > \mathcal L^\ast$, otherwise draw again. The probability of acceptance is the prior volume still allowed,
+
 $$P_{\rm acc} = X_i \approx e^{-i/n},$$
+
 so the expected number of draws per replacement grows as $e^{i/n}$. The posterior mass typically sits at $X \sim e^{-H}$, with $H$ the information gained from prior to posterior (often tens of nats in cosmology), so blind rejection becomes impossible long before the run ends. Liguori, "an exponentially higher rate of rejection, so I cannot do it at random" (2026-12-02).
 
 ## The fix, in outline

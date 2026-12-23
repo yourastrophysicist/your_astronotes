@@ -24,19 +24,29 @@ Using the GRAVITY four-telescope beam combiner at the VLTI, the collaboration de
 **Fundamental postulate**: geodesic motion of an orbiting emission region in the Kerr metric, combined with the astrometric centroid-tracking capability of phase-referenced long-baseline near-IR interferometry (GRAVITY's dual-field mode), enabling milli-arcsecond to micro-arcsecond relative astrometry.
 
 **Astrometric phase-referencing precision**, the interferometric analogue of centroiding, scales as
+
 $$\sigma_{\theta} \sim \frac{\lambda}{2\pi B}\,\frac{1}{\mathrm{SNR}}$$
+
 where $\lambda$ is the observing wavelength, $B$ the interferometer baseline, and SNR the fringe signal-to-noise ratio — for VLTI baselines ($B\sim100$ m) at $2.2\,\mu\mathrm{m}$, this yields the $\mu$as-level astrometric precision required to trace the sub-milli-arcsecond ($\sim150\,\mu$as) flare centroid loops.
 
 **Keplerian estimate of the orbital radius**, applying Kepler's third law to the inferred period $P$ and enclosed mass $M$ (independently known from long-term S2 and S0-2 orbit monitoring, $M\approx4.0\times10^6\,M_\odot$):
+
 $$r_{\mathrm{orb}} = \left(\frac{GMP^2}{4\pi^2}\right)^{1/3}$$
+
 combined with the **gravitational radius**
+
 $$r_g = \frac{GM}{c^2}$$
+
 gives the orbital radius in horizon-scale units, $r_{\mathrm{orb}}/r_g$; the observed period of $\sim30$–$45$ minutes and inferred orbital speed $v\sim0.3c$ jointly imply $r_{\mathrm{orb}} \sim 6$–$10\,r_g$, consistent with the ISCO radius range
+
 $$r_{\mathrm{ISCO}} = r_g\left\{3+Z_2 \mp \left[(3-Z_1)(3+Z_1+2Z_2)\right]^{1/2}\right\}$$
+
 (see [[Innermost Stable Circular Orbit ISCO]] for the full $Z_1, Z_2$ spin-dependent definitions), which spans $6\,r_g$ (Schwarzschild, non-spinning) down to $1\,r_g$ (extremal, prograde Kerr).
 
 **Relativistic beaming of the observed flux** during the orbital loop, consistent with mildly relativistic orbital speeds:
+
 $$F_{\mathrm{obs}} = \delta^{3}\,F_{\mathrm{int}}, \qquad \delta = \frac{1}{\Gamma(1-\beta\cos\theta_{\mathrm{obs}})}$$
+
 which produces the observed asymmetric brightening as the hot spot's velocity vector swings toward and away from the line of sight during each loop.
 
 **Asymptotic checks**: for $r_{\mathrm{orb}}\gg r_g$ (weak-field/Newtonian limit), orbital velocities would be non-relativistic ($v\ll c$) and no significant beaming or redshift signature would appear — inconsistent with the data, which require the mildly relativistic regime; for $r_{\mathrm{orb}}\to r_{\mathrm{ISCO}}$, orbital stability is marginal, consistent with the flares being transient, decaying phenomena rather than persistent structures.

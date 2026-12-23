@@ -31,6 +31,7 @@ the Earth's rotation axis defines two **poles**: north (P) and south (P'). perpe
 ## distance between two points on Earth
 
 the great-circle distance between points $1$ and $2$ on the Earth's surface follows directly from the **spherical cosine rule** (see [[Spherical trigonometry]]):
+
 $$\cos a = \cos A \sin b \sin c + \cos b \cos c$$
 
 set up the spherical triangle with the north pole as one vertex, then:
@@ -39,7 +40,9 @@ set up the spherical triangle with the north pole as one vertex, then:
 - $A = \lambda_1 - \lambda_2$ (difference in longitude)
 
 so:
+
 $$\cos a = \cos(\lambda_1 - \lambda_2)\sin(90° - \phi_1)\sin(90° - \phi_2) + \cos(90° - \phi_1)\cos(90° - \phi_2)$$
+
 $$\quad = \cos(\lambda_1 - \lambda_2)\cos\phi_1\cos\phi_2 + \sin\phi_1\sin\phi_2$$
 
 then $a$ is in radians, and the surface distance is $d = a R_\oplus$ with $R_\oplus = 6400$ km.
@@ -51,10 +54,13 @@ with $\phi_1 = 60.0°, \lambda_1 = 25.0°$ (Helsinki) and $\phi_2 = 28.7°, \lam
 $\Delta\lambda = \lambda_1 - \lambda_2 = 42.9°$
 
 substituting into the spherical cosine rule:
+
 $$\cos\theta = \sin 60.0^\circ\sin 28.7^\circ + \cos 60.0^\circ\cos 28.7^\circ\cos 42.9^\circ \approx 0.7372$$
 
 so $\theta \approx 42.51^\circ \approx 0.7419$ rad, and
+
 $$d = R_\oplus \theta \approx 6400 \times 0.7419 \approx 4748~\text{km}$$
+
 using the mean Earth radius $R = 6371$ km gives $d \approx 4727$ km (on a spherical Earth; precise geodesy uses an oblate reference ellipsoid).
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 1; 1.1 slides 12-14.

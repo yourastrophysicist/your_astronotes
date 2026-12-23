@@ -15,6 +15,7 @@ the receiver-correlator chain has a *non-flat* frequency response. the gain $G_i
 - imperfect digital filterbank shapes
 
 without correction, the *measured* visibility has the bandpass shape baked in:
+
 $$V_{\rm meas}(\nu) = V_{\rm true}(\nu) \cdot G_1(\nu) G_2^*(\nu)$$
 
 so spectral-line measurements look distorted, and continuum photometry is biased.

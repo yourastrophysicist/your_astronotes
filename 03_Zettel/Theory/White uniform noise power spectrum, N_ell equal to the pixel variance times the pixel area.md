@@ -24,11 +24,17 @@ tags:
 
 ## Derivation (class up to the pixelisation step, the rest from slide 146)
 Noise multipoles, $n_{\ell m} = \int d\hat\gamma\,n(\hat\gamma)Y^\ast_{\ell m}(\hat\gamma)$. Their covariance,
+
 $$\langle n_{\ell_im_i}n^*_{\ell_jm_j}\rangle = \int d\hat\gamma_i\,d\hat\gamma_j\,\langle n(\hat\gamma_i)n(\hat\gamma_j)\rangle\,Y^*_{\ell_im_i}(\hat\gamma_i)Y_{\ell_jm_j}(\hat\gamma_j).$$
+
 Pixelise with $N$ pixels of area $\Delta\Omega$, $\int d\hat\gamma\,f \simeq \sum_{p=1}^{N}f(\hat\gamma_p)\Delta\Omega$,
+
 $$\langle n_{\ell_im_i}n^*_{\ell_jm_j}\rangle \simeq (\Delta\Omega)^2\sum_{p,q=1}^{N}C_n\delta_{pq}\,Y^*_{\ell_im_i}(\hat\gamma_p)Y_{\ell_jm_j}(\hat\gamma_q) = C_n\Delta\Omega\underbrace{\sum_p\Delta\Omega\,Y^*_{\ell_im_i}(\hat\gamma_p)Y_{\ell_jm_j}(\hat\gamma_p)}_{\simeq\int d\hat\gamma\,Y^*Y\, =\, \delta_{\ell_i\ell_j}\delta_{m_im_j}}.$$
+
 So
+
 $$\boxed{\langle n_{\ell m}n^*_{\ell'm'}\rangle = N_\ell\,\delta_{\ell\ell'}\delta_{mm'}, \qquad N_\ell = C_n\Delta\Omega = \frac{4\pi C_n}{N_{\rm pix}}}$$
+
 Diagonal and constant. The Kronecker delta of assumption 2 kills one pixel sum, the orthonormality of the $Y_{\ell m}$ does the rest.
 
 ## Reading it

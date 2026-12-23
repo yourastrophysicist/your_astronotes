@@ -11,7 +11,9 @@ so for each light element, we have to think carefully about whether we are measu
 ## deuterium
 
 **historically**: first measurements in solar system and interstellar medium (deuterated molecules, pre-solar meteorites, solar data). gives:
+
 $$D/H \sim (1\text{-}4) \times 10^{-10}$$
+
 (after correcting for non-primordial isotopic effects).
 
 D is **easily burned** at $T > 0.5 \times 10^6$ K (~50 eV) and **difficult to produce**. so historically these measurements gave a **lower bound** on the primordial abundance of D, hence an **upper limit on $\eta$** (≤ 10$^{-9}$).
@@ -45,6 +47,7 @@ measurements from:
 - the hyperfine line of $^3$He$^+$ in HII clouds
 
 these give:
+
 $$\frac{D + {}^3\text{He}}{H} \sim 10^{-5}$$
 
 (since D burns into $^3$He, the sum is what we measure.)
@@ -68,6 +71,7 @@ starting from 1982, $^7$Li lines were measured in **old, massive, metal-poor sta
 - a **plateau** of $^7$Li abundance for higher and higher star masses
 
 this was the sign that $^7$Li was destroyed in lower-mass stars, but not in higher-mass stars. so the plateau measures the primordial abundance:
+
 $$\boxed{\,\frac{^7\text{Li}}{H} \sim O(1) \times 10^{-10}\,}$$
 
 this measurement can be achieved around the **trough** of the $^7$Li($\eta$) curve, making it a sensitive probe of $\eta$.
@@ -95,6 +99,7 @@ extrapolating the $Y$ vs O/H correlation to zero metallicity gives the primordia
 ![bbn-44](../../assets/images/bbn-44.png)
 
 most up-to-date (Aver et al. 2015):
+
 $$\boxed{\,Y_p = \frac{4 n_{^4\text{He}}}{n_N} = 0.2449 \pm 0.0040 \quad (68\%~\text{CL})\,}$$
 
 consistent with the prediction of $\sim 25\%$.

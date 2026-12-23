@@ -18,7 +18,9 @@ tags:
 
 ## The geometry
 With $\vec r$ the Earth (observatory) position from the Solar System barycentre and $\hat n$ the direction to the target,
+
 $$\Delta t = \frac{\vec r\cdot\hat n}{c}, \qquad t_{\rm bary} = t_{\rm obs} + \Delta t$$
+
 - Earth on the target's side: light reaches us first, $\Delta t > 0$, add it.
 - Earth on the far side: light reaches us later, $\Delta t < 0$, subtract.
 - Zero when $\vec r \perp \hat n$.

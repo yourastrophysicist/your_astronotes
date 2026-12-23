@@ -4,6 +4,7 @@ title: "Pablo_02_Statistical_properties_of_galaxies"
 ---
 # statistical properties of galaxies — Pablo Pérez-González, lecture 1A
 
+
 *visiting professor, Observational Cosmology A.Y. 2024/2025, block: 31 March – 3 April*
 
 index: [[Observational_Cosmology_MOC]]
@@ -12,6 +13,7 @@ previous: [[Pablo_01_Introduction_to_galaxy_studies]]
 ---
 
 ## the question pablo is asking in this lecture
+
 
 "how are galaxies distributed according to their parameters?" that is the whole game. once the historical lecture has set the stage (galaxies are external, the universe expands, we have a tuning fork and a few cepheids), the next move is statistical: stop talking about *one* galaxy and start asking how the population is shaped.
 
@@ -28,6 +30,7 @@ reading list pablo recommends:
 
 ## the chain of the lecture
 
+
 1. **distributions of single parameters**: color, magnitude, morphological type. the bimodality of galaxy color is the first non-trivial fact.
 2. **galaxy counts** $N(m)$ as the most basic statistic, with cosmology baked in.
 3. **size-luminosity** as a non-parametric scaling.
@@ -40,6 +43,7 @@ reading list pablo recommends:
 ---
 
 ## block 1. distributions: color, magnitude, type
+
 
 galaxies are not uniformly distributed in their parameters. the cleanest example is color.
 
@@ -54,6 +58,7 @@ these atomic notes give the empirical shape of the population in the color-magni
 
 ## block 2. galaxy counts
 
+
 the simplest extragalactic statistic is "how many galaxies do i see brighter than magnitude $m$ per square degree?". Hubble himself plotted this in 1934.
 
 - [[Galaxy number counts N(m)]] — definition and the Euclidean prediction $N(< m) \propto 10^{0.6 m}$
@@ -67,6 +72,7 @@ the deviations from the Euclidean line at faint magnitudes encode $\Omega_m$, $\
 
 ## block 3. galaxy sizes
 
+
 a one-line statistic that already separates whole classes:
 
 - [[Galaxy size-luminosity relation]] — $R_e$ vs $M_B$ for dE, dSph, cE, UCD, ellipticals, spirals; the dwarf and giant branches
@@ -74,6 +80,7 @@ a one-line statistic that already separates whole classes:
 ---
 
 ## block 4. redshift distributions and biases
+
 
 if we just look at the $z$-distribution of a flux-limited sample, the universe lies to us. two kinds of lies:
 
@@ -87,6 +94,7 @@ without these, every higher-order statistic ($\phi(L,z)$, $\rho_{SFR}(z)$) would
 ---
 
 ## block 5. the luminosity function
+
 
 the master statistic. counts and color are 1-D projections; the LF is the *intrinsic* density of galaxies per unit luminosity per unit volume.
 
@@ -103,6 +111,7 @@ the master statistic. counts and color are 1-D projections; the LF is the *intri
 
 ## block 6. mass functions
 
+
 stellar mass is more physical than luminosity (it does not need a K-correction the same way and it integrates the star formation history). but to get it you need an SED fit, which means assumed IMF, dust, and stellar populations.
 
 - [[Stellar mass function]] — Cole 2001, Bell 2003, Pérez-González 2003 / 2008
@@ -116,6 +125,7 @@ these four notes are the bridge to the second half of the course (Cassata's bloc
 
 ## block 7. cosmic histories: integrals of the LF and SMF as functions of $z$
 
+
 once you have $\phi(L,z)$ and $\phi(M_\ast, z)$ in slices of redshift, you integrate.
 
 - [[Cosmic star formation history]] — Madau-Dickinson plot, peak at $z \sim 2$ (Pérez-González 2005, Bouwens 2010)
@@ -127,6 +137,7 @@ this is the punchline of every modern extragalactic survey, and it is what block
 ---
 
 ## block 8. scaling relations
+
 
 the 2-D cuts through parameter space.
 
@@ -142,6 +153,7 @@ every one of these is a clue to the underlying physics: dynamics + virial theore
 
 ## what i take from this lecture
 
+
 - the *form* of the distributions is the punchline. the Schechter exponential cutoff is real, the bimodality in color is real, the SMF/HMF gap is real, the main sequence is real. theory has to reproduce these or it is dead.
 - the LF is the central object. galaxy counts, color distributions, and size-luminosity are partial projections of it. mass functions are its "physical" cousin. cosmic densities are its integrals over $L$ and $M_\ast$ inside slices of $z$.
 - selection effects (Malmquist, K-correction, photo-z) are not corrections to apply at the end. they are the data-generating process. you cannot read $\phi(L,z)$ off a flux-limited catalog without modeling them first.
@@ -152,6 +164,7 @@ next lecture (Pablo 03) is on galaxy morphology, SEDs, and how we actually measu
 ---
 
 ## terms to remember going forward
+
 
 - **bimodality** — two peaks in galaxy color, $u-r \approx 1.5$ and $u-r \approx 2.5$
 - **red sequence / blue cloud / green valley** — passive, star-forming, and transitioning galaxies
@@ -166,9 +179,8 @@ next lecture (Pablo 03) is on galaxy morphology, SEDs, and how we actually measu
 - **main sequence** — tight SFR-$M_\ast$ correlation for star-forming galaxies, $\sim 0.3$ dex scatter
 - **fundamental plane / Tully-Fisher / Schmidt-Kennicutt / Magorrian** — the four canonical scaling relations
 
-
-
 ## Linked References
+
 
 - [[1Vmax estimator]]
 - [[Cosmic star formation history]]
@@ -197,5 +209,3 @@ next lecture (Pablo 03) is on galaxy morphology, SEDs, and how we actually measu
 - [[Stellar-to-halo mass ratio]]
 - [[Tully-Fisher relation]]
 - [[Observational_Cosmology_MOC]]
-
-

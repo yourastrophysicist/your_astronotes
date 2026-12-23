@@ -24,11 +24,13 @@ illuminate from above with a normal-incidence monochromatic light. the partial r
 ## the fringe pattern
 
 the OPD at radius $r$:
+
 $$\Lambda(r) = 2 d(r) = \frac{r^2}{R}$$
 
 (using $\cos\theta_t \approx 1$ for near-normal incidence).
 
 with one of the reflections being a $\pi$-phase shift (air-to-glass at the bottom interface), the *bright* fringes occur at:
+
 $$2d(r) = (m + 1/2) \lambda \implies r_m = \sqrt{(m + 1/2) R \lambda}$$
 
 so the bright rings have radii proportional to $\sqrt m$ — they get closer together at larger radii. the central spot at $r = 0$ is *dark* (because of the $\pi$ phase shift and zero geometric OPD).
@@ -36,6 +38,7 @@ so the bright rings have radii proportional to $\sqrt m$ — they get closer tog
 ## the wavelength-measurement trick
 
 count the radii of the bright rings, and you can solve for $\lambda$:
+
 $$\lambda = \frac{r_m^2}{(m + 1/2) R}$$
 
 for $R = 2$ m and $\lambda = 500$ nm: $r_1 \sim 1.2$ mm; the radii are $\sim$ mm-scale, easily measured with a ruler.

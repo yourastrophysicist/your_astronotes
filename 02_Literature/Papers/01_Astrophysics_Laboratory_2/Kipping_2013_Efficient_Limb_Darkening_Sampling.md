@@ -22,15 +22,23 @@ Fitting quadratic limb-darkening coefficients $(u_1, u_2)$ directly with uninfor
 
 ## Key Equations & Theoretical Framework
 The quadratic limb-darkening law is
+
 $$\frac{I(\mu)}{I(1)} = 1 - u_1(1-\mu) - u_2(1-\mu)^2, \qquad \mu = \cos\theta$$
+
 where $u_1, u_2$ are the linear and quadratic limb-darkening coefficients and $\theta$ is the angle between the line of sight and the local stellar surface normal. Physical admissibility (non-negative, monotonically decreasing intensity from disk center to limb) requires
+
 $$u_1 + u_2 < 1, \qquad u_1 > 0, \qquad u_1 + 2u_2 > 0$$
+
 which bounds $(u_1,u_2)$ to a triangular region of the $(u_1,u_2)$-plane with vertices at $(0,0)$, $(1,0)$, $(0,1)$ (approximately — the exact triangle from the three inequalities above).
 
 Kipping's reparametrization introduces
+
 $$q_1 = (u_1+u_2)^2, \qquad q_2 = \frac{u_1}{2(u_1+u_2)}$$
+
 with inverse transformation
+
 $$u_1 = 2\sqrt{q_1}\,q_2, \qquad u_2 = \sqrt{q_1}\,(1-2q_2)$$
+
 where:
 - $q_1 \in [0,1]$ maps to the "total limb-darkening strength" $(u_1+u_2)^2$
 - $q_2 \in [0,1]$ maps to the fractional partition between linear and quadratic contributions

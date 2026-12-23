@@ -21,10 +21,13 @@ tags:
 
 ## The two methods
 - **Aperture photometry.** The sky is the median of the pixels in an annulus around the star. The flux is the sum inside a circle minus the sky scaled to the number of pixels,
-$$N_\star = \sum_{i \in \rm ap} N_i - n_{\rm pix}\,\tilde N_{\rm sky} .$$
-For extended sources the aperture can take any shape.
+
+  $$N_\star = \sum_{i \in \rm ap} N_i - n_{\rm pix}\,\tilde N_{\rm sky} .$$
+
+  For extended sources the aperture can take any shape.
 - **PSF photometry.** A two dimensional model of the PSF, analytic or empirical, is fitted to the pixels. Flux, position and sky come out together from one fit,
-$$N_i \simeq F_\star\,\mathrm{PSF}(x_i - x_0,\ y_i - y_0) + N_{\rm sky} .$$
+
+  $$N_i \simeq F_\star\,\mathrm{PSF}(x_i - x_0,\ y_i - y_0) + N_{\rm sky} .$$
 
 ## The table of slide 40
 | | aperture | PSF fitting |

@@ -37,7 +37,9 @@ quantitatively: the comoving Hubble radius $(aH)^{-1}$ shrinks during inflation 
 ### puzzle 2, the flatness problem
 
 the Friedmann equation can be written as
+
 $$\Omega(t) - 1 = \frac{k}{(aH)^2}$$
+
 where $\Omega \equiv \rho/\rho_{\rm crit}$. the right-hand side **grows in absolute value** during both radiation and matter domination (since $aH$ decreases as $t^{1/2}$ or $t^{1/3}$ respectively). so any tiny initial deviation from $\Omega = 1$ gets amplified over time.
 
 today $\lvert \Omega - 1\rvert \lesssim 0.005$. running this back to the Planck time, $\lvert \Omega - 1\rvert$ at $t_{\rm Pl}$ must have been smaller than $\sim 10^{-62}$. why was the universe born so absurdly fine-tuned to flatness?
@@ -63,9 +65,11 @@ so the question becomes: **what physical mechanism causes $\ddot a > 0$?**
 ### the condition for accelerated expansion
 
 from the Q18 - derive the acceleration equation,
+
 $$\frac{\ddot a}{a} = -\frac{4\pi G}{3}(\rho + 3p)$$
 
 so $\ddot a > 0$ requires
+
 $$\boxed{\,p < -\tfrac13 \rho\,}$$
 
 i.e. matter with **strongly negative pressure**. this is exactly the "dark-energy-like" condition of Ch 7. for a cosmological constant, $w = p/\rho = -1$ exactly, and the universe expands as $a(t) \propto e^{Ht}$ with $H$ constant. this is **de Sitter space**.
@@ -75,12 +79,15 @@ inflation is essentially a temporary epoch of approximate de Sitter, lasting lon
 ### a scalar field as the driver
 
 the simplest realization: a single scalar field $\phi(t, \vec x)$ with potential $V(\phi)$, called the **inflaton**. its stress-energy is
+
 $$T_{\mu\nu} = \partial_\mu \phi\, \partial_\nu \phi - g_{\mu\nu}\bigl(\tfrac12 g^{\alpha\beta}\partial_\alpha \phi\,\partial_\beta\phi + V(\phi)\bigr)$$
 
 for a homogeneous configuration $\phi(t)$ in FLRW, this gives
+
 $$\rho_\phi = \tfrac12 \dot\phi^2 + V(\phi), \qquad p_\phi = \tfrac12 \dot\phi^2 - V(\phi)$$
 
 so the **equation of state** is
+
 $$w_\phi = \frac{\tfrac12 \dot\phi^2 - V}{\tfrac12\dot\phi^2 + V}$$
 
 if the field rolls slowly, $\tfrac12 \dot\phi^2 \ll V$, then $w_\phi \approx -1$ and the field behaves like a cosmological constant. this is the **slow-roll regime**.
@@ -90,6 +97,7 @@ if the field rolls slowly, $\tfrac12 \dot\phi^2 \ll V$, then $w_\phi \approx -1$
 ### slow-roll parameters
 
 the slowness of the roll is quantified by two dimensionless parameters:
+
 $$\boxed{\,\epsilon \equiv \frac{M_{\rm Pl}^2}{2}\Bigl(\frac{V'}{V}\Bigr)^2, \qquad \eta \equiv M_{\rm Pl}^2\, \frac{V''}{V}\,}$$
 
 where $M_{\rm Pl} \equiv (8\pi G)^{-1/2}$ is the reduced Planck mass. inflation requires $\epsilon \ll 1$ (so that $w \approx -1$) and ends when $\epsilon \sim 1$. the second parameter $\eta$ controls how the rolling rate evolves and feeds into observable spectral tilts.
@@ -97,6 +105,7 @@ where $M_{\rm Pl} \equiv (8\pi G)^{-1/2}$ is the reduced Planck mass. inflation 
 ### the number of e-folds
 
 the **e-fold count** measures expansion:
+
 $$N(t) \equiv \ln\bigl(a_{\rm end}/a(t)\bigr) = \int_t^{t_{\rm end}} H\, dt' = \int_{\phi_{\rm end}}^{\phi}\frac{d\phi'}{M_{\rm Pl}\sqrt{2\epsilon}}$$
 
 solving the horizon and flatness problems requires $N \gtrsim 60$. observationally, the modes we see today in the CMB exited the horizon roughly $N \sim 50$-$60$ e-folds before inflation ended, depending on the reheating temperature.
@@ -114,12 +123,17 @@ during inflation, the inflaton field has small quantum fluctuations $\delta\phi$
 ### the spectrum of scalar perturbations
 
 curvature perturbations $\mathcal{R}$ (gauge-invariant comoving curvature) have a power spectrum
+
 $$\boxed{\,\mathcal{P}_\mathcal{R}(k) = \frac{1}{8\pi^2 \epsilon}\frac{H^2}{M_{\rm Pl}^2}\bigg\vert_{k = aH}\,}$$
+
 evaluated at the moment mode $k$ exits the horizon. this is **nearly scale-invariant**, meaning $\mathcal{P}_\mathcal{R}(k) \propto k^{n_s - 1}$ with $n_s$ slightly less than 1. the deviation is
+
 $$n_s - 1 = -6\epsilon + 2\eta$$
 
 Planck (2018) measures
+
 $$n_s = 0.965 \pm 0.004$$
+
 so the spectrum is **slightly red-tilted**, exactly what slow-roll predicts. amplitude $\mathcal{P}_\mathcal{R} \sim 2 \times 10^{-9}$, fixing the energy scale of inflation through the combination $H^2/(\epsilon M_{\rm Pl}^2)$.
 
 ### the prediction that worked
@@ -137,13 +151,17 @@ scalar perturbations seed structure, and we've measured them. but inflation also
 ### the spectrum of tensor perturbations
 
 tensor modes have power spectrum
+
 $$\boxed{\,\mathcal{P}_t(k) = \frac{2}{\pi^2}\frac{H^2}{M_{\rm Pl}^2}\bigg\vert_{k = aH}\,}$$
+
 sourced by quantum fluctuations of the metric during inflation. unlike scalar perturbations, the tensor spectrum's amplitude **does not depend on $\epsilon$**: it is set purely by $H$, i.e. by the **energy scale of inflation**.
 
 the **tensor-to-scalar ratio** is therefore
+
 $$\boxed{\,r \equiv \frac{\mathcal{P}_t}{\mathcal{P}_\mathcal{R}} = 16\epsilon\,}$$
 
 so measuring $r$ gives a direct measurement of $\epsilon$ and (combined with $\mathcal{P}_\mathcal{R}$) of $H$ during inflation, hence of the inflationary energy scale:
+
 $$V^{1/4} \approx \bigl(r/0.01\bigr)^{1/4} \times 1.04 \times 10^{16}\,\mathrm{GeV}$$
 
 if $r$ turns out to be $\sim 0.01$, inflation happened near the GUT scale. this would be an extraordinary thing to know.
@@ -159,7 +177,9 @@ so a detection of **large-scale primordial B-modes** is a direct detection of in
 ### the experimental status
 
 current upper limits (BICEP/Keck + Planck, $\sim 2024$) give
+
 $$r < 0.036\ \text{at } 95\%\ \text{CL}$$
+
 which already rules out a large class of inflation models (including the simplest $V = \tfrac12 m^2\phi^2$). next-generation experiments (LiteBIRD, CMB-S4, the Simons Observatory) aim for sensitivity $r \sim 10^{-3}$ or better.
 
 > a useful piece of perspective: B-modes from primordial GWs are a polarization signal of order $\delta T/T \sim \sqrt{r} \times 10^{-6}$. that is roughly **$10^{-12}$** of the mean CMB temperature. to extract it you have to subtract Galactic foregrounds (synchrotron + dust) which are several orders of magnitude larger, and gravitational lensing which converts E-modes into B-modes on small scales. it is the most demanding measurement in observational cosmology, and a positive detection would be a Nobel-level event.

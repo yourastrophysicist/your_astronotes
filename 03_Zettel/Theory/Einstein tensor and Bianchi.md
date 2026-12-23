@@ -18,6 +18,7 @@ with $R_{\mu\nu}$ the Ricci tensor and $R$ the Ricci scalar.
 - $4 \times 5/2 = 10$ independent components in 4D.
 
 the divergence-free property is the one. comes from the **contracted Bianchi identity**:
+
 $$\nabla^\mu G_{\mu\nu} = 0$$
 
 ## why $G$ and not $R$
@@ -29,17 +30,23 @@ fixing this requires the trace-reversed combination $G$, which has $\nabla^\mu G
 ## the contracted Bianchi derivation
 
 start with the second Bianchi identity:
+
 $$\nabla_\rho R_{\mu\nu\sigma\tau} + \nabla_\mu R_{\nu\rho\sigma\tau} + \nabla_\nu R_{\rho\mu\sigma\tau} = 0$$
 
 contract over the indices $\rho$ and $\sigma$ using $g^{\rho\sigma}$:
+
 $$\nabla_\rho R^{\rho}_{\nu\mu\tau} - \nabla_\mu R_{\nu\tau} + \nabla_\nu R_{\rho\mu}^{\rho}{}_\tau = 0$$
+
 (after using Riemann symmetries to flip indices). simplifies to:
+
 $$\nabla^\rho R_{\rho\nu\mu\tau} = \nabla_\mu R_{\nu\tau} - \nabla_\nu R_{\mu\tau}$$
 
 contract once more (over $\nu$ and $\tau$):
+
 $$\nabla^\rho R_{\rho\mu} = \frac{1}{2}\nabla_\mu R$$
 
 equivalently:
+
 $$\nabla^\rho(R_{\rho\mu} - \tfrac{1}{2}g_{\rho\mu}R) = 0\quad\Rightarrow\quad \nabla^\rho G_{\rho\mu} = 0$$
 
 so $G$ is divergence-free, automatically.

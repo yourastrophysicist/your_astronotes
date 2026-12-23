@@ -10,18 +10,25 @@ the **$\mathrm{H}\alpha$ recombination line** ($\lambda_{\rm rest} = 6562.8$ Å 
 
 1. **production of ionizing photons**:
    very massive stars (spectral types O3 through O9) emit copious extreme-UV photons with energy above the hydrogen ionization threshold ($h\nu \ge 13.6$ eV, $\lambda \le 912$ Å) at a rate:
+
    $$Q(\mathrm{H}^0) = \int_{\nu_0}^\infty \frac{L_\nu}{h\nu}\,d\nu \quad [\mathrm{photons\,s^{-1}}]$$
+
    because $Q(\mathrm{H}^0) \propto M^{3.5\text{--}4.0}$ and main-sequence lifespans of O stars are only $3\text{--}10$ Myr, $Q(\mathrm{H}^0)$ responds virtually instantaneously to changes in the star formation rate.
 
 2. **Case B nebular recombination**:
    in ionization-bounded H II regions, the gas is optically thick to Lyman lines ($\tau_{\mathrm{Ly}\alpha} \gg 1$). Resonant scattering traps Lyman photons until they degrade via two-photon decay or cascade into the Balmer series (**Baker & Menzel Case B**). In steady-state photoionization equilibrium, the total ionization rate equals the Case B recombination rate:
+
    $$Q(\mathrm{H}^0)(1 - f_{\rm esc}) = \alpha_B(T_e)\,n_e\,n_p\,V$$
+
    where $\alpha_B(T_e)$ is the Case B recombination coefficient and $f_{\rm esc} \approx 0\text{--}0.05$ is the escape fraction of ionizing photons.
 
 3. **$\mathrm{H}\alpha$ emission line luminosity**:
    the resulting $\mathrm{H}\alpha$ line luminosity is directly proportional to the ionizing photon rate:
+
    $$L(\mathrm{H}\alpha) = \frac{\alpha_{\mathrm{H}\alpha}^{\rm eff}(T_e)}{\alpha_B(T_e)}\,h\nu_{\mathrm{H}\alpha}\,(1 - f_{\rm esc})\,Q(\mathrm{H}^0)$$
+
    for typical nebular conditions ($T_e = 10^4$ K, $n_e = 100\,\mathrm{cm^{-3}}$), $\frac{\alpha_{\mathrm{H}\alpha}^{\rm eff}}{\alpha_B} \approx 0.45$, yielding:
+
    $$L(\mathrm{H}\alpha) \approx 1.36 \times 10^{-12}\,Q(\mathrm{H}^0)\quad [\mathrm{erg}]$$
 
 ---
@@ -31,12 +38,15 @@ the **$\mathrm{H}\alpha$ recombination line** ($\lambda_{\rm rest} = 6562.8$ Å 
 calibrations are computed via stellar population synthesis models (e.g., Starburst99) assuming continuous star formation for $t > 10$ Myr and solar metallicity:
 
 #### Salpeter (1955) IMF ($0.1\text{--}100\,M_\odot$)
+
 $$\mathrm{SFR}_{\mathrm{H}\alpha} [M_\odot/\mathrm{yr}] = 7.9 \times 10^{-42}\,L(\mathrm{H}\alpha)\,[\mathrm{erg\,s^{-1}}] \quad (\text{Kennicutt 1998})$$
 
 #### Chabrier (2003) IMF
+
 $$\mathrm{SFR}_{\mathrm{H}\alpha} [M_\odot/\mathrm{yr}] = 4.4 \times 10^{-42}\,L(\mathrm{H}\alpha)\,[\mathrm{erg\,s^{-1}}] \quad (\text{Hao et al. 2011; Kennicutt \& Evans 2012})$$
 
 the conversion between IMFs is:
+
 $$\mathrm{SFR}_{\rm Chabrier} = \frac{\mathrm{SFR}_{\rm Salpeter}}{1.80} = \mathrm{SFR}_{\rm Salpeter} \times 10^{-0.25}$$
 
 ---
@@ -47,7 +57,9 @@ to recover the true, intrinsic $\mathrm{H}\alpha$ star formation rate from raw t
 
 1. **dust attenuation via the balmer decrement**:
    differential dust reddening attenuates $\mathrm{H}\beta$ ($\lambda = 4861$ Å) more strongly than $\mathrm{H}\alpha$ ($\lambda = 6563$ Å). The color excess $E(B-V)_{\rm neb}$ of the ionized gas is derived from the observed Balmer decrement:
+
    $$E(B-V)_{\rm neb} = \frac{2.5}{k(\mathrm{H}\beta) - k(\mathrm{H}\alpha)} \log_{10} \left[ \frac{(\mathrm{H}\alpha / \mathrm{H}\beta)_{\rm obs}}{(\mathrm{H}\alpha / \mathrm{H}\beta)_{\rm intrinsic}} \right]$$
+
    where $(\mathrm{H}\alpha / \mathrm{H}\beta)_{\rm intrinsic} = 2.86$ for Case B at $T_e = 10^4$ K. For a Cardelli extinction curve ($k(\mathrm{H}\beta) - k(\mathrm{H}\alpha) \approx 1.16$), the attenuation at $\mathrm{H}\alpha$ is $A_{\mathrm{H}\alpha} \approx 2.5\,E(B-V)_{\rm neb}$.
 2. **underlying stellar absorption**:
    stellar atmospheres of intermediate-age stars (especially A-type stars) produce intrinsic Balmer absorption troughs beneath the nebular emission lines ($\mathrm{EW}_{\rm abs} \sim 2\text{--}5$ Å). Failure to subtract stellar absorption causes severe underestimation of $\mathrm{H}\alpha$ emission in low-equivalent-width systems.

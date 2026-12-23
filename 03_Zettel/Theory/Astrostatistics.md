@@ -20,12 +20,14 @@ The mathematical foundations:
 - what probability distributions look like
 - their moments (mean, variance, skewness, kurtosis)
 - the **Poisson distribution** for photon counting in X-ray astronomy:
-$$f(k;\lambda) = \frac{\lambda^k e^{-\lambda}}{k!} \qquad E[k] = V[k] = \lambda$$
+
+  $$f(k;\lambda) = \frac{\lambda^k e^{-\lambda}}{k!} \qquad E[k] = V[k] = \lambda$$
 
 The key fact: the **noise** on a Poisson count is $\sigma = \sqrt{\lambda}$, so faint sources (few photons) have large fractional uncertainty $\sigma/\lambda = 1/\sqrt{\lambda}$
 
 ### Signal-to-noise ratio - [[Signal-Noise Ratio]]
 How many standard deviations is the source above the background? for source count rate $s$, background rate $b$, exposure time $t$:
+
 $$SNR = \frac{st}{\sqrt{(s+b)t}}$$
 
 Source-dominated ($b \ll s$): $SNR \approx \sqrt{st}$
@@ -36,20 +38,26 @@ Both scale as $\sqrt{t}$, doubling exposure improves SNR by $\sqrt{2}$
 Given observed counts $D_i$ in energy channel $i$ and a model predicting $M_i(\theta)$:
 
 **$\chi^2$ statistics** (Gaussian errors, $D_i \gtrsim 20$ counts):
+
 $$\chi^2 = \sum_i \frac{(D_i - M_i)^2}{\sigma_i^2}$$
+
 Good fit: $\chi^2_{red} = \chi^2/\nu \approx 1$, where $\nu = N - m$ (degrees of freedom)
 
 **C-statistics** (Poisson regime, $D_i$ small):
+
 $$Cstat = 2\sum_i \left[M_i - D_i + D_i \ln(D_i/M_i)\right]$$
+
 Minimizing $Cstat$ = maximizing the Poisson likelihood
 
 Spectral fitting always uses **forward folding**:
+
 $$C(I) = \int \mathcal{F}(E) \cdot R(I, E) \, dE$$
 
 where $R(I,E)$ is the redistribution matrix (RMF) and $\mathcal{F}(E)$ is the photon spectrum
 
 ### Hypothesis testing - [[p-value]]
 Is this source real? Is this spectral feature significant?
+
 $$p(S) = \int_S^\infty f(S') \, dS'$$
 
 the p-value is the probability of obtaining test statistic $\geq S$ if the null hypothesis is true

@@ -9,6 +9,7 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 19-20), 30-
 ## the Stefan-Boltzmann scaling
 
 for a star approximated as a blackbody:
+
 $$L = 4\pi R^2 \sigma_{SB}\, T^4$$
 
 so the power scales as the **fourth power of $T$** and as the **square of $R$**.
@@ -16,7 +17,9 @@ so the power scales as the **fourth power of $T$** and as the **square of $R$**.
 ## the main-sequence M-L relation
 
 stellar structure equations on the main sequence give roughly
+
 $$L \propto M^{3.5}$$
+
 ($\sim 4$ for $M > M_\odot$, $\sim 2.3$ for $M < M_\odot$). over the relevant mass range $0.1$ to $100\,M_\odot$, $L$ varies by **eight orders of magnitude**.
 
 physically: more massive stars have hotter cores, more efficient nuclear burning (CNO cycle dominates above $\sim 1.3\,M_\odot$), higher $T$ at the surface (steeper temperature gradient), and slightly larger $R$.
@@ -24,7 +27,9 @@ physically: more massive stars have hotter cores, more efficient nuclear burning
 ## the IMF weighting
 
 the [[Initial mass function]] $\xi(M) \propto M^{-2.35}$ (Salpeter) means most stars are low-mass. but the **bolometric light** from a stellar population is
+
 $$L_{\rm tot} = \int \xi(M)\, L(M)\, dM \propto \int M^{-2.35} M^{3.5}\, dM = \int M^{1.15}\, dM$$
+
 which is **dominated by the high-mass end** of the integration range.
 
 quantitatively, for a Salpeter SSP just after a burst:

@@ -19,7 +19,7 @@ four features per flower:
 - petal length (cm)
 - petal width (cm)
 
-so the input is $X \in \mathbb{R}^{150 \times 4}$, output $y \in \{0, 1, 2\}^{150}$.
+so the input is $X \in \mathbb{R}^{150 \times 4}$, output $y \in \\{0, 1, 2\\}^{150}$.
 
 ## why iris is a good first dataset
 

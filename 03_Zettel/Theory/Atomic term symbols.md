@@ -19,10 +19,10 @@ elements:
 
 ## reading examples
 
-- **$1\,^2S_{1/2}^e$**: $n = 1$, $S = 1/2$ (doublet), $L = 0$, $J = 1/2$, even parity. this is the H ground state.
-- **$2\,^3P_2^o$**: $n = 2$, $S = 1$ (triplet), $L = 1$, $J = 2$, odd parity. this is one sublevel of $2p$ excited state of He I.
-- **$3\,^2P_{3/2}^o$**: $n = 3$, doublet, $L = 1$, $J = 3/2$, odd. this is one of the Na D-line upper levels.
-- **$2\,^3P_0^e$, $2\,^3P_1^e$, $2\,^3P_2^e$**: the three sublevels of the $2p^2$ ground term of C I. two $p$ electrons give even parity. Hund puts $J = 0$ lowest because $2p^2$ is less than half-filled.
+- **$1\,{}^2S_{1/2}^e$**: $n = 1$, $S = 1/2$ (doublet), $L = 0$, $J = 1/2$, even parity. this is the H ground state.
+- **$2\,{}^3P_2^o$**: $n = 2$, $S = 1$ (triplet), $L = 1$, $J = 2$, odd parity. this is one sublevel of $2p$ excited state of He I.
+- **$3\,{}^2P_{3/2}^o$**: $n = 3$, doublet, $L = 1$, $J = 3/2$, odd. this is one of the Na D-line upper levels.
+- **$2\,{}^3P_0^e$, $2\,{}^3P_1^e$, $2\,{}^3P_2^e$**: the three sublevels of the $2p^2$ ground term of C I. two $p$ electrons give even parity. Hund puts $J = 0$ lowest because $2p^2$ is less than half-filled.
 
 ## fine structure
 

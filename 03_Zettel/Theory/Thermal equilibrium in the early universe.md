@@ -11,14 +11,17 @@ at high temperatures the universe is a hot, dense soup of particles in **thermal
 each particle species in equilibrium has a phase-space distribution function $f(p, T)$ depending only on its energy $E(p) = \sqrt{p^2 + m^2}$ and the temperature:
 
 **bosons** (Bose-Einstein):
+
 $$f_B(p) = \frac{1}{e^{(E - \mu)/T} - 1}$$
 
 **fermions** (Fermi-Dirac):
+
 $$f_F(p) = \frac{1}{e^{(E - \mu)/T} + 1}$$
 
 with chemical potential $\mu$, which is small or zero for most cosmologically relevant species (because particle/antiparticle asymmetries are tiny, $\sim 10^{-10}$).
 
 in the **classical limit** ($E \gg T + \mu$), both reduce to Maxwell-Boltzmann:
+
 $$f_{MB}(p) = e^{-(E-\mu)/T}$$
 
 ---
@@ -39,9 +42,11 @@ once $T$ drops below the particle's mass, that species becomes non-relativistic 
 for a relativistic species with $g$ internal degrees of freedom (helicity, color, etc.), in the limit $\mu = 0$:
 
 **bosons:**
+
 $$n_B = \frac{\zeta(3)}{\pi^2} g\, T^3, \qquad \rho_B = \frac{\pi^2}{30} g\, T^4$$
 
 **fermions:**
+
 $$n_F = \frac{3}{4} \cdot \frac{\zeta(3)}{\pi^2} g\, T^3, \qquad \rho_F = \frac{7}{8} \cdot \frac{\pi^2}{30} g\, T^4$$
 
 with $\zeta(3) \approx 1.20206$.
@@ -55,6 +60,7 @@ summing over all species in equilibrium:
 $$\rho = \frac{\pi^2}{30} g_*(T)\, T^4$$
 
 where
+
 $$g_*(T) = \sum_{\rm bosons} g_i \left(\frac{T_i}{T}\right)^4 + \frac{7}{8}\sum_{\rm fermions} g_i \left(\frac{T_i}{T}\right)^4$$
 
 (allowing different species to have different temperatures $T_i$ if they have decoupled.)
@@ -71,9 +77,11 @@ a sharp drop in $g_\ast$ happens at every mass threshold (electroweak, QCD, top,
 ## entropy density and $g_{\ast s}$
 
 a separately useful quantity:
+
 $$s = \frac{\rho + p}{T} = \frac{2\pi^2}{45} g_{*s}(T) T^3$$
 
 with
+
 $$g_{*s}(T) = \sum_{\rm bosons} g_i \left(\frac{T_i}{T}\right)^3 + \frac{7}{8}\sum_{\rm fermions} g_i \left(\frac{T_i}{T}\right)^3$$
 
 note the **$T^3$ vs $T^4$**: $g_{\ast s}$ uses cubes of the temperature ratio, $g_\ast$ uses fourths. they coincide when all species share the photon temperature, but differ after neutrino decoupling.
@@ -85,6 +93,7 @@ note the **$T^3$ vs $T^4$**: $g_{\ast s}$ uses cubes of the temperature ratio, $
 ## why thermal equilibrium is a useful idealization
 
 at most epochs in the early universe, **interactions are very fast compared to expansion**:
+
 $$\Gamma \gg H$$
 
 every particle scatters many times per Hubble time, so the distribution rapidly relaxes to the Bose-Einstein or Fermi-Dirac form regardless of details. the universe is then characterized by a single number, $T$.

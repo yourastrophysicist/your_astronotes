@@ -22,7 +22,9 @@ This paper presents the final cosmological parameter constraints from the full-m
 **Fundamental postulate**: the observed CMB temperature and polarization angular power spectra $C_\ell^{TT}, C_\ell^{TE}, C_\ell^{EE}$ are predicted by linearized cosmological perturbation theory evolved through the coupled photon-baryon-dark-matter-neutrino Boltzmann hierarchy from an assumed primordial power spectrum, and are compared to the observed spectra via a Gaussian (or, at low multipole, more exact) likelihood in a 6-dimensional $\Lambda$CDM parameter space.
 
 **Base $\Lambda$CDM parameter set**:
+
 $$\{\Omega_bh^2,\ \Omega_ch^2,\ 100\theta_*,\ \tau,\ \ln(10^{10}A_s),\ n_s\}$$
+
 where:
 - $\Omega_bh^2, \Omega_ch^2$ are the physical baryon and cold-dark-matter densities
 - $\theta_\ast$ is the angular size of the sound horizon at recombination (see [[CMB power spectrum]]), the single most precisely measured CMB observable, fixing the overall acoustic-peak spacing
@@ -30,7 +32,9 @@ where:
 - $A_s, n_s$ are the amplitude and spectral index of the primordial scalar power spectrum
 
 **Derived Hubble constant**: within flat $\Lambda$CDM, $H_0$ is not an independent parameter but is derived from the base set via the constraint that the angular sound-horizon scale $\theta_\ast = r_s(z_\ast)/D_A(z_\ast)$ matches its precisely measured value, where $D_A(z_\ast)$ depends on the full expansion history back to recombination:
+
 $$D_A(z_*) = \frac{c}{1+z_*}\int_0^{z_*}\frac{dz}{H(z)}, \qquad H(z) = H_0\sqrt{\Omega_m(1+z)^3+\Omega_\Lambda}$$
+
 This makes the Planck $H_0$ value **model-dependent**: it is the value of $H_0$ required to reproduce the observed $\theta_\ast$ *given* the assumption of flat $\Lambda$CDM, in contrast to a distance-ladder $H_0$, which is measured essentially model-independently in the late universe (see [[Riess_2022_SH0ES_Hubble_Constant]]) — this distinction is central to interpreting the Hubble tension as a possible signal of physics beyond $\Lambda$CDM rather than a simple measurement error.
 
 **Optical depth and reionization**: $\tau$ enters the polarization spectrum at low multipole, breaking the exact degeneracy between $A_s$ and $\tau$ that would otherwise persist if only temperature data were used, and jointly constraining the epoch of reionization.

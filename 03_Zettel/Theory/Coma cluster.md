@@ -26,29 +26,46 @@ In 1933, Swiss astrophysicist Fritz Zwicky compiled the radial velocities of eig
 ### Unbroken Mathematical Derivation of the Virial Mass Estimator
 Consider a cluster of $N$ galaxies of masses $m_i$, positions $\mathbf{r}_i$, and velocities $\mathbf{v}_i$ relative to the cluster center of mass.
 The moment of inertia tensor trace is
+
 $$I = \sum_{i=1}^N m_i r_i^2$$
+
 Taking the second time derivative of $I$ (Lagrange's identity)
+
 $$\frac{1}{2} \frac{d^2 I}{dt^2} = 2 K + U$$
+
 where $K$ is the total kinetic energy of galaxy peculiar motions, and $U$ is the total gravitational potential energy of mutual attraction
+
 $$K = \frac{1}{2} \sum_{i=1}^N m_i v_i^2 = \frac{1}{2} M_{\rm tot} \langle v^2 \rangle$$
+
 $$U = -G \sum_{i < j} \frac{m_i m_j}{|\mathbf{r}_i - \mathbf{r}_j|} = -\frac{1}{2} \frac{G M_{\rm tot}^2}{R_G}$$
+
 where $R_G$ is the gravitational radius of the cluster.
 For a dynamically relaxed, stationary system in statistical equilibrium, the time average of the second derivative of the moment of inertia vanishes ($\langle \ddot{I} \rangle = 0$). This yields the scalar Virial Theorem
+
 $$2 K + U = 0$$
 
 #### Connecting 3D Velocity to Observed Line-of-Sight Dispersion
 Under the assumption of velocity isotropy ($\langle v_x^2 \rangle = \langle v_y^2 \rangle = \langle v_z^2 \rangle = \sigma_r^2$)
+
 $$\langle v^2 \rangle = \langle v_x^2 \rangle + \langle v_y^2 \rangle + \langle v_z^2 \rangle = 3 \sigma_r^2$$
+
 Substituting into the kinetic energy
+
 $$K = \frac{1}{2} M_{\rm tot} (3 \sigma_r^2) = \frac{3}{2} M_{\rm tot} \sigma_r^2$$
 
 #### Solving for Virial Mass
 Substituting $K$ and $U$ into the virial condition $2K + U = 0$
+
 $$2 \left( \frac{3}{2} M_{\rm tot} \sigma_r^2 \right) - \frac{1}{2} \frac{G M_{\rm tot}^2}{R_G} = 0$$
+
 $$3 M_{\rm tot} \sigma_r^2 = \frac{1}{2} \frac{G M_{\rm tot}^2}{R_G}$$
+
 Dividing both sides by $M_{\rm tot}$ and solving for $M_{\rm tot}$
+
 $$M_{\rm vir} = \frac{6 \sigma_r^2 R_G}{G}$$
+
 In observational astronomy, using the harmonic mean projected radius $R_v \approx 2 R_G$
+
 $$M_{\rm vir} = \frac{3 \sigma_r^2 R_{\rm vir}}{G}$$
 
 ### Numerical Evaluation for Coma
@@ -57,19 +74,29 @@ Substituting the observational values for Coma
 - Virial radius - $R_{\rm vir} \approx 2.0 \text{ Mpc} = 2.0 \times (3.086 \times 10^{24} \text{ cm}) \approx 6.17 \times 10^{24} \text{ cm}$
 - Gravitational constant - $G = 6.674 \times 10^{-8} \text{ cm}^3 \text{ g}^{-1} \text{ s}^{-2}$
 
-$$M_{\rm vir} = \frac{3 \times (1.0 \times 10^8 \text{ cm s}^{-1})^2 \times (6.17 \times 10^{24} \text{ cm})}{6.674 \times 10^{-8} \text{ cm}^3 \text{ g}^{-1} \text{ s}^{-2}}$$
-Evaluating the numerator
-$$\text{Numerator} = 3 \times 1.0 \times 10^{16} \times 6.17 \times 10^{24} \approx 1.851 \times 10^{41} \text{ cm}^3 \text{ s}^{-2}$$
-Dividing by $G$
-$$M_{\rm vir} = \frac{1.851 \times 10^{41}}{6.674 \times 10^{-8}} \approx 2.773 \times 10^{48} \text{ g}$$
-Converting grams to solar masses ($1 M_\odot = 1.989 \times 10^{33}$ g)
-$$M_{\rm vir} = \frac{2.773 \times 10^{48} \text{ g}}{1.989 \times 10^{33} \text{ g } M_\odot^{-1}} \approx 1.39 \times 10^{15} M_\odot$$
+  $$M_{\rm vir} = \frac{3 \times (1.0 \times 10^8 \text{ cm s}^{-1})^2 \times (6.17 \times 10^{24} \text{ cm})}{6.674 \times 10^{-8} \text{ cm}^3 \text{ g}^{-1} \text{ s}^{-2}}$$
+
+  Evaluating the numerator
+
+  $$\text{Numerator} = 3 \times 1.0 \times 10^{16} \times 6.17 \times 10^{24} \approx 1.851 \times 10^{41} \text{ cm}^3 \text{ s}^{-2}$$
+
+  Dividing by $G$
+
+  $$M_{\rm vir} = \frac{1.851 \times 10^{41}}{6.674 \times 10^{-8}} \approx 2.773 \times 10^{48} \text{ g}$$
+
+  Converting grams to solar masses ($1 M_\odot = 1.989 \times 10^{33}$ g)
+
+  $$M_{\rm vir} = \frac{2.773 \times 10^{48} \text{ g}}{1.989 \times 10^{33} \text{ g } M_\odot^{-1}} \approx 1.39 \times 10^{15} M_\odot$$
 
 ### The Mass-to-Light Ratio Discrepancy
 The total integrated optical luminosity of all galaxies in the Coma cluster in the photographic B-band is
+
 $$L_B \approx 5.0 \times 10^{12} L_\odot$$
+
 The resulting dynamical mass-to-light ratio is
+
 $$\left(\frac{M}{L}\right)_B = \frac{1.39 \times 10^{15} M_\odot}{5.0 \times 10^{12} L_\odot} \approx 280 - 400 M_\odot / L_\odot$$
+
 Individual stars in the solar neighborhood have mass-to-light ratios of $(M/L)_B \sim 1 - 3$. Normal stellar populations in elliptical galaxies have $(M/L)_B \sim 6 - 10$.
 Zwicky concluded that the visible galaxies account for less than $2\%$ of the total mass required to hold the cluster together. If the cluster were composed solely of the mass of its luminous stars, the galaxies would disperse into intergalactic space in less than a crossing time ($t_{\rm cross} \sim R / \sigma_r \sim 2$ Gyr). This demanded the existence of large quantities of unseen dark matter.
 
@@ -81,39 +108,65 @@ Space-based X-ray astronomy (UHURU, Einstein, ROSAT, Chandra, XMM-Newton) reveal
 
 ### Thermal Bremsstrahlung Emission
 The ICM is a fully ionized hydrogen-helium plasma ($X \approx 0.70, Y \approx 0.28, Z \approx 0.3 Z_\odot$) heated to virial temperatures of
+
 $$T_X \approx 8.25 \pm 0.10 \text{ keV} \approx 9.6 \times 10^7 \text{ K}$$
+
 The gas radiates via thermal electron-ion bremsstrahlung (free-free radiation) and line emission from highly ionized iron (Fe XXV and Fe XXVI at $6.7$ keV). The total X-ray luminosity is $L_X \approx 1.5 \times 10^{44} \text{ erg s}^{-1}$.
 
 ### Unbroken Derivation of Hydrostatic Mass Profile
 Assuming the intracluster gas is in spherical hydrostatic equilibrium within the gravitational potential well of the cluster
+
 $$\frac{dP_{\rm gas}}{dr} = -\frac{G M(<r) \rho_{\rm gas}(r)}{r^2}$$
+
 Applying the ideal gas equation of state
+
 $$P_{\rm gas}(r) = \frac{\rho_{\rm gas}(r) k_B T_X(r)}{\mu m_p}$$
+
 where $\mu \approx 0.59$ is the mean molecular weight of the fully ionized primordial plasma.
 Differentiating $P_{\rm gas}$ with respect to radius
+
 $$\frac{dP_{\rm gas}}{dr} = \frac{k_B}{\mu m_p} \frac{d}{dr} \left[ \rho_{\rm gas}(r) T_X(r) \right] = \frac{k_B T_X}{\mu m_p} \frac{d\rho_{\rm gas}}{dr} + \frac{k_B \rho_{\rm gas}}{\mu m_p} \frac{dT_X}{dr}$$
+
 Dividing both sides by $P_{\rm gas} = \frac{\rho_{\rm gas} k_B T_X}{\mu m_p}$
+
 $$\frac{1}{P_{\rm gas}} \frac{dP_{\rm gas}}{dr} = \frac{1}{\rho_{\rm gas}} \frac{d\rho_{\rm gas}}{dr} + \frac{1}{T_X} \frac{dT_X}{dr} = \frac{d\ln\rho_{\rm gas}}{dr} + \frac{d\ln T_X}{dr}$$
+
 Multiplying by $r$ to express in terms of logarithmic derivatives
+
 $$\frac{r}{P_{\rm gas}} \frac{dP_{\rm gas}}{dr} = \frac{d\ln P_{\rm gas}}{d\ln r} = \frac{d\ln\rho_{\rm gas}}{d\ln r} + \frac{d\ln T_X}{d\ln r}$$
+
 Substituting $\frac{dP_{\rm gas}}{dr} = -\frac{G M(< r) \rho_{\rm gas}}{r^2}$ into this expression
+
 $$\frac{r}{\rho_{\rm gas} k_B T_X / (\mu m_p)} \left( -\frac{G M(<r) \rho_{\rm gas}}{r^2} \right) = \frac{d\ln\rho_{\rm gas}}{d\ln r} + \frac{d\ln T_X}{d\ln r}$$
+
 $$-\frac{G M(<r) \mu m_p}{k_B T_X r} = \frac{d\ln\rho_{\rm gas}}{d\ln r} + \frac{d\ln T_X}{d\ln r}$$
+
 Solving explicitly for the enclosed gravitational mass $M(< r)$
+
 $$M(<r) = -\frac{k_B T_X(r) r}{G \mu m_p} \left[ \frac{d\ln\rho_{\rm gas}}{d\ln r} + \frac{d\ln T_X}{d\ln r} \right]$$
 
 ### The Isothermal Beta-Model (Cavaliere & Fusco-Femiano 1976)
 The surface brightness profile of X-ray emission in Coma is fitted by the King-type $\beta$-model
+
 $$S_X(\theta) = S_0 \left[ 1 + \left(\frac{\theta}{\theta_c}\right)^2 \right]^{-3\beta + 1/2}$$
+
 For bremsstrahlung emissivity $\epsilon_X \propto \rho_{\rm gas}^2 \sqrt{T_X}$, the Abel inversion yields the 3D gas density profile
+
 $$\rho_{\rm gas}(r) = \rho_0 \left[ 1 + \left(\frac{r}{r_c}\right)^2 \right]^{-3\beta / 2}$$
+
 For Coma, ROSAT and XMM-Newton measurements give core radius $r_c \approx 250 \text{ kpc}$ and slope parameter $\beta \approx 0.75$.
 Assuming the gas is isothermal across the core ($dT_X / dr \approx 0 \implies d\ln T_X / d\ln r = 0$)
+
 $$\frac{d\ln\rho_{\rm gas}}{d\ln r} = r \frac{d}{dr}\left[ -\frac{3\beta}{2} \ln\left(1 + \frac{r^2}{r_c^2}\right) \right] = -\frac{3\beta r^2}{r^2 + r_c^2}$$
+
 Substituting into the hydrostatic mass formula
+
 $$M(<r) = \frac{3\beta k_B T_X r^3}{G \mu m_p (r^2 + r_c^2)}$$
+
 At large radii ($r \gg r_c$), the enclosed mass scales as
+
 $$M(<r) \propto r$$
+
 This proves that the gravitational mass continues to increase linearly with radius well beyond the optical galaxies, providing independent confirmation of an extended dark matter halo.
 
 ---
@@ -132,10 +185,14 @@ Within the virial boundary of the Coma cluster ($R_{200} \approx 2.2$ Mpc, where
 ### The Critical Exam Insights
 1. Hot Gas Out-Masses Stars by a Factor of 6 to 7 - The total baryonic mass is $M_{\rm bar} = M_{\rm gas} + M_\ast \approx 2.3 \times 10^{14} M_\odot$. Hot intergalactic gas accounts for $87\%$ of all baryons in the cluster. Galaxies are a minor trace constituent of the baryonic budget.
 2. The Universal Cosmic Baryon Fraction - The cluster baryon fraction evaluates to
-$$f_{\rm b, cluster} = \frac{M_{\rm bar}}{M_{\rm tot}} = \frac{2.3 \times 10^{14} M_\odot}{1.6 \times 10^{15} M_\odot} \approx 0.144$$
-This matches the cosmic baryon fraction determined from Planck Cosmic Microwave Background measurements
-$$f_{\rm b, cosmic} = \frac{\Omega_b}{\Omega_m} = \frac{0.049}{0.315} \approx 0.155$$
-Because galaxy clusters are the largest gravitationally collapsed structures in the universe, their deep potential wells retain all primordial gas, serving as fair samples of the cosmic matter distribution.
+
+   $$f_{\rm b, cluster} = \frac{M_{\rm bar}}{M_{\rm tot}} = \frac{2.3 \times 10^{14} M_\odot}{1.6 \times 10^{15} M_\odot} \approx 0.144$$
+
+   This matches the cosmic baryon fraction determined from Planck Cosmic Microwave Background measurements
+
+   $$f_{\rm b, cosmic} = \frac{\Omega_b}{\Omega_m} = \frac{0.049}{0.315} \approx 0.155$$
+
+   Because galaxy clusters are the largest gravitationally collapsed structures in the universe, their deep potential wells retain all primordial gas, serving as fair samples of the cosmic matter distribution.
 
 ---
 

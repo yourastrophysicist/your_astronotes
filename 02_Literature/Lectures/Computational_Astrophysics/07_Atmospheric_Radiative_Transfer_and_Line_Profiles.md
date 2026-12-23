@@ -4,6 +4,7 @@ title: "07_Atmospheric_Radiative_Transfer_and_Line_Profiles"
 ---
 # Lesson 07 – Atmospheric Radiative Transfer and Line Profiles
 
+
 *Computational Astrophysics, Prof. Tiziano Zingales*  
 *Index: [[Computational_Astrophysics_MOC]]*
 
@@ -13,9 +14,12 @@ title: "07_Atmospheric_Radiative_Transfer_and_Line_Profiles"
 
 ## Foundational Radiometric Quantities
 
+
 To model the propagation of electromagnetic energy through planetary atmospheres and stellar envelopes, we define the radiation field in terms of geometric differential bundles:
 
 ### 1. Specific Intensity (Spectral Radiance)
+
+
 The specific intensity $I_\lambda$ (or $I_\nu$) characterizes the directional distribution of radiant energy. The differential energy $dE_\lambda$ traversing a surface element $dA$ within time interval $dt$, wavelength interval $[\lambda, \lambda + d\lambda]$, and confined inside solid angle $d\Omega = \sin\theta d\theta d\phi$ oriented at angle $\theta$ to the surface normal is:
 
 $$dE_\lambda = I_\lambda(\mathbf{r}, \hat{\mathbf{n}}, t) \cos\theta \, dA \, d\Omega \, d\lambda \, dt$$
@@ -29,6 +33,8 @@ In terms of frequency $\nu$ or wavenumber $\tilde{\nu} \equiv \frac{1}{\lambda} 
 $$I_\nu d\nu = I_\lambda d\lambda = I_{\tilde{\nu}} d\tilde{\nu}$$
 
 ### 2. Monochromatic Flux Density (Irradiance)
+
+
 The monochromatic flux density $F_\lambda$ is the net energy crossing the surface element per unit area per unit time per unit wavelength, integrated over the hemisphere:
 
 $$F_\lambda = \int_{2\pi} I_\lambda(\theta, \phi) \cos\theta \, d\Omega = \int_0^{2\pi} d\phi \int_0^{\pi/2} I_\lambda(\theta, \phi) \cos\theta \sin\theta \, d\theta$$
@@ -41,9 +47,12 @@ $$F_\lambda = I_\lambda \int_0^{2\pi} d\phi \int_0^{\pi/2} \cos\theta \sin\theta
 
 ## Blackbody Radiation Laws and Thermodynamic Equilibrium
 
+
 A blackbody absorbs all incident electromagnetic radiation regardless of frequency or angle of incidence.
 
 ### 1. Planck's Law
+
+
 Max Planck (1901) postulated that atomic oscillators in thermal equilibrium emit and absorb energy in discrete quanta $\Delta E = h\nu$. Averaging the quantised oscillator energy with Boltzmann weights over the cavity modes gives the **Planck function** (the result now read as Bose-Einstein statistics for photons):
 
 $$B_\nu(T) = \frac{2 h \nu^3}{c^2} \frac{1}{\exp\left(\frac{h\nu}{k_B T}\right) - 1} \quad \left[\text{W m}^{-2} \text{ sr}^{-1} \text{ Hz}^{-1}\right]$$
@@ -55,6 +64,8 @@ $$B_\lambda(T) = \frac{2 h c^2}{\lambda^5} \frac{1}{\exp\left(\frac{h c}{k_B \la
 where $C_1 = 2\pi h c^2 \approx 3.7418 \times 10^{-16}\text{ W m}^2$ and $C_2 = \frac{hc}{k_B} \approx 1.4388 \times 10^{-2}\text{ m K}$ are the first and second radiation constants.
 
 ### 2. Stefan-Boltzmann Law
+
+
 Integrating the isotropic Planck flux $F_\lambda = \pi B_\lambda(T)$ over all wavelengths:
 
 $$F = \int_0^\infty \pi B_\lambda(T) d\lambda = \frac{2\pi k_B^4 T^4}{h^3 c^2} \int_0^\infty \frac{x^3}{e^x - 1} dx = \sigma T^4$$
@@ -64,11 +75,15 @@ where the Riemann zeta integral $\int_0^\infty \frac{x^3}{e^x - 1} dx = \frac{\p
 $$\sigma = \frac{2\pi^5 k_B^4}{15 c^2 h^3} \approx 5.67037 \times 10^{-8}\text{ W m}^{-2} \text{ K}^{-4}$$
 
 ### 3. Wien's Displacement Law
+
+
 Setting $\frac{\partial B_\lambda}{\partial \lambda} = 0$ yields the wavelength of maximum emission:
 
 $$\lambda_{\max} T = \frac{h c}{4.965114 \, k_B} \approx 2897.8\text{ }\mu\text{m K}$$
 
 ### 4. Kirchhoff's Law and LTE
+
+
 Under **Local Thermodynamic Equilibrium (LTE)**, the microscopic collision rate between molecules dominates over radiative de-excitation, ensuring the source function $S_\lambda$ equals the local Planck function:
 
 $$S_\lambda \equiv \frac{j_\lambda}{\alpha_\lambda} = B_\lambda(T)$$
@@ -78,6 +93,7 @@ where $j_\lambda$ is the monochromatic emission coefficient and $\alpha_\lambda$
 ---
 
 ## Scattering Regimes and Atmospheric Aerosols
+
 
 When radiation encounters atmospheric particles, it undergoes absorption and scattering. The scattering regime depends on the dimensionless **size parameter** $x$:
 
@@ -93,7 +109,9 @@ Molecules (N2, H2, He)                         Aerosols, condensates, cloud drop
 
 1. **Rayleigh Scattering ($x \ll 1$)**:
    The cross-section scales inversely with the fourth power of wavelength:
+
    $$\sigma_R(\lambda) \propto \frac{a^6}{\lambda^4} \left\lvert \frac{m^2 - 1}{m^2 + 2} \right\rvert^2$$
+
    Rayleigh scattering by molecular $\text{H}_2/\text{He}$ produces the steep blue spectral slope observed in exoplanet transmission spectra.
 2. **Lorenz-Mie Scattering ($x \gtrsim 1$)**:
    Applies to atmospheric clouds and mineral photochemical hazes (e.g., $\text{MgSiO}_3$, $\text{Fe}$, $\text{MnS}$). Produces a muted, flattened wavelength dependence that obscures molecular absorption features.
@@ -101,6 +119,7 @@ Molecules (N2, H2, He)                         Aerosols, condensates, cloud drop
 ---
 
 ## Molecular Transitions and Line Broadening Mechanisms
+
 
 Infrared absorption in planetary atmospheres arises from transitions between discrete quantum molecular states:
 - **Electronic transitions**: Ultraviolet and visible ($\Delta E \sim 1 - 10\text{ eV}$).
@@ -110,6 +129,8 @@ Infrared absorption in planetary atmospheres arises from transitions between dis
 Rovibrational band structures of molecules like $\text{H}_2\text{O}, \text{CO}_2, \text{CO},$ and $\text{CH}_4$ consist of thousands of individual spectral lines. Each line is broadened by physical processes.
 
 ### 1. Pressure (Collisional) Broadening: Lorentz Profile
+
+
 Molecular collisions perturb energy levels during radiative transition. Governed by the **Lorentz profile**:
 
 $$f_L(\nu - \nu_0) = \frac{1}{\pi} \frac{\alpha_L}{(\nu - \nu_0)^2 + \alpha_L^2}$$
@@ -121,6 +142,8 @@ $$\alpha_L(P, T) = \alpha_{L,0} \left(\frac{P}{P_0}\right) \left(\frac{T_0}{T}\r
 *Physical Domain*: Dominates in the dense lower atmosphere ($P \gtrsim 0.1\text{ bar}$). Features broad, extended power-law damping wings ($\propto (\nu - \nu_0)^{-2}$).
 
 ### 2. Thermal Doppler Broadening: Gaussian Profile
+
+
 Thermal kinetic motion of molecules creates Doppler shifts relative to the observer line of sight. For a Maxwellian velocity distribution, this produces a **Gaussian profile**:
 
 $$f_D(\nu - \nu_0) = \frac{1}{\alpha_D \sqrt{\pi}} \exp\left( -\frac{(\nu - \nu_0)^2}{\alpha_D^2} \right)$$
@@ -132,6 +155,8 @@ $$\alpha_D = \frac{\nu_0}{c} \sqrt{\frac{2 k_B T}{m}}$$
 *Physical Domain*: Dominates in the hot, low-pressure upper atmosphere ($P \lesssim 10^{-3}\text{ bar}$). Core is narrow; wings decay exponentially.
 
 ### 3. The Voigt Profile
+
+
 In intermediate planetary atmospheric layers ($10^{-3}\text{ bar} < P < 0.1\text{ bar}$), collisional and Doppler broadening act simultaneously. The resulting absorption profile is the mathematical **convolution of the Gaussian and Lorentzian functions**:
 
 $$f_V(\nu - \nu_0) = \int_{-\infty}^\infty f_D(\nu' - \nu_0) f_L(\nu - \nu') d\nu'$$
@@ -150,6 +175,7 @@ Near the line center ($x \approx 0$), Doppler thermal motion dominates. In the d
 
 ## The Equation of Radiative Transfer (RTE)
 
+
 Consider a pencil of radiation of intensity $I_\lambda$ traversing an infinitesimal path length $ds$ through an absorbing, emitting, and scattering medium with mass density $\rho$:
 
 $$dI_\lambda = -k_\lambda \rho I_\lambda ds + j_\lambda \rho ds$$
@@ -157,6 +183,8 @@ $$dI_\lambda = -k_\lambda \rho I_\lambda ds + j_\lambda \rho ds$$
 where $k_\lambda = \kappa_\lambda + \sigma_\lambda$ is the mass extinction cross-section ($\text{m}^2 \text{ kg}^{-1}$).
 
 ### 1. Beer-Bouguer-Lambert Law (Pure Extinction)
+
+
 In the absence of internal emission ($j_\lambda = 0$):
 
 $$\frac{dI_\lambda}{I_\lambda} = -k_\lambda \rho ds \implies I_\lambda(s_1) = I_\lambda(0) \exp\left( -\int_0^{s_1} k_\lambda \rho ds \right) = I_\lambda(0) e^{-\tau_\lambda}$$
@@ -166,6 +194,8 @@ where $\tau_\lambda = \int_0^{s_1} k_\lambda \rho ds$ is the dimensionless **opt
 - $\tau_\lambda \gg 1$: **Optically thick** medium (incident radiation is completely attenuated).
 
 ### 2. Schwarzschild's Equation (LTE Emission & Absorption)
+
+
 In a non-scattering medium in LTE, substituting $j_\lambda / k_\lambda = B_\lambda(T)$:
 
 $$\frac{dI_\lambda}{k_\lambda \rho ds} = -I_\lambda + B_\lambda(T)$$
@@ -181,6 +211,7 @@ $$I_\lambda(s_1) = I_\lambda(0) e^{-\tau_\lambda(0, s_1)} + \int_0^{s_1} B_\lamb
 
 ## Plane-Parallel Atmospheres
 
+
 In planetary and stellar atmospheres whose vertical scale height $H \ll R_p$, physical properties vary predominantly with altitude $z$ (or atmospheric pressure $P$).
 
 Let $z$ be vertical height and $\theta$ the angle relative to the upward vertical normal: $ds = \frac{dz}{\cos\theta} = \frac{dz}{\mu}$. Defining the vertical optical depth measured downward from the top of the atmosphere:
@@ -192,13 +223,20 @@ The plane-parallel RTE becomes:
 $$\mu \frac{dI_\lambda(\tau; \mu, \phi)}{d\tau} = I_\lambda(\tau; \mu, \phi) - S_\lambda(\tau)$$
 
 ### Formal Solutions for Upward and Downward Radiation
+
+
 1. **Upward Intensity ($\mu > 0$)**:
    Multiplying by integrating factor $e^{-\tau/\mu}$ and integrating from level $\tau$ to lower boundary $\tau_\ast$:
+
    $$I_\lambda(\tau; \mu, \phi) = I_\lambda(\tau_*; \mu, \phi) e^{-(\tau_* - \tau)/\mu} + \int_\tau^{\tau_*} S_\lambda(\tau') e^{-(\tau' - \tau)/\mu} \frac{d\tau'}{\mu}$$
+
    At the Top of Atmosphere ($\tau = 0$), the emergent upward intensity observed by a space telescope is:
+
    $$I_\lambda(0; \mu) = I_\lambda(\tau_*; \mu) e^{-\tau_* / \mu} + \int_0^{\tau_*} S_\lambda(\tau') e^{-\tau' / \mu} \frac{d\tau'}{\mu}$$
+
 2. **Downward Intensity ($\mu < 0$, setting $\mu \to -\mu$)**:
    Integrating from top boundary $\tau = 0$ downward to level $\tau$:
+
    $$I_\lambda(\tau; -\mu, \phi) = I_{\text{stellar}} e^{-\tau / \mu} + \int_0^\tau S_\lambda(\tau') e^{-(\tau - \tau')/\mu} \frac{d\tau'}{\mu}$$
 
 This plane-parallel integral formulation forms the computational core of atmospheric forward modeling engines.
@@ -206,6 +244,8 @@ This plane-parallel integral formulation forms the computational core of atmosph
 ---
 
 ## Related Notes
+
+
 - [[04_Exoplanet_Demographics_Orbital_Mechanics_and_Transits]]
 - [[06_Deep_Learning_Architectures_and_Optimization]]
 - [[08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx]]
@@ -213,11 +253,12 @@ This plane-parallel integral formulation forms the computational core of atmosph
 
 ## Computational Visuals & Radiative Transfer Solvers
 
+
 ![comp radtrans p05](../../../assets/images/comp_radtrans_p05.png)
 *Electromagnetic spectrum, definitions and units. $\lambda = c/\tilde\nu$ and the wavenumber $\nu = \tilde\nu/c$, so $10\,\mu$m is $1000$ cm$^{-1}$. Source: POD_CA25_Lecture4_Introduction to Radiative Transfer.pdf, p. 5.*
 
 ## Linked References
 
+
 - [[Atmospheric radiative transfer equation and Voigt profile]]
 - [[Computational_Astrophysics_MOC]]
-

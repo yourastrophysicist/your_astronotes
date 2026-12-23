@@ -4,6 +4,7 @@ title: "Piotto 02 - Atmospheric Characterization and Transit Spectroscopy"
 ---
 # Piotto 02 — Atmospheric Characterization and Transit Spectroscopy
 
+
 > **Prof source**: lecture_laboratory_07_10_2025.pdf, slides 58 to 67
 
 *Astrophysics Laboratory 2, Prof. Giampaolo Piotto (Lecture 07/10/2025)*  
@@ -13,32 +14,45 @@ title: "Piotto 02 - Atmospheric Characterization and Transit Spectroscopy"
 
 ## The Transit Geometry for Atmospheric Probing
 
+
 Exoplanetary atmospheres are investigated by observing systems at three distinct orbital phases:
 1. **Primary Transit (Transmission Spectroscopy)**: starlight filters through the planetary atmospheric annulus.
 2. **Secondary Eclipse / Occultation (Emission Spectroscopy)**: the planet passes behind the host star, revealing day-side thermal emission and reflected light.
 3. **Orbital Phase Curves**: monitoring flux throughout the entire orbit reveals day-night temperature contrasts and atmospheric circulation regimes.
 
-$$\text{Primary Transit (starlight through atmosphere)} \longleftrightarrow \text{Secondary Eclipse (day-side occultation)}$$
+   $$\text{Primary Transit (starlight through atmosphere)} \longleftrightarrow \text{Secondary Eclipse (day-side occultation)}$$
 
 ---
 
 ## Transmission Spectroscopy
 
+
 During primary transit, the effective planetary radius $R_p(\lambda)$ varies with wavelength due to wavelength-dependent atmospheric opacity $\kappa(\lambda)$:
+
 $$\delta(\lambda) = \frac{\Delta F(\lambda)}{F_\star(\lambda)} = \frac{R_p(\lambda)^2}{R_\star^2}$$
 
 ### Atmospheric Scale Height
+
+
 The vertical density structure of an isothermal atmosphere follows the hydrostatic equation:
+
 $$\rho(z) = \rho_0 \exp\left( -\frac{z}{H} \right)$$
+
 where $H$ is the pressure scale height:
+
 $$H = \frac{k_B T_{\text{eq}}}{\mu g_p} = \frac{k_B T_{\text{eq}} R_p^2}{\mu G M_p}$$
+
 - $T_{\text{eq}}$: planetary equilibrium temperature
 - $\mu$: mean molecular weight ($\,\sim 2.3\text{ amu}$ for $H_2/He$ atmospheres; $\,\sim 18?44\text{ amu}$ for water/metal-rich atmospheres)
 - $g_p$: planetary surface gravity
 
 ### Transmission Signal Amplitude
+
+
 The effective thickness of the atmosphere across an absorption feature spanning $N_H$ scale heights (typically $N_H \sim 3?5$) produces a differential transit depth:
+
 $$\Delta \delta_{\text{atm}} \approx \frac{2 R_p (N_H H)}{R_\star^2} \approx \frac{2 N_H R_p k_B T_{\text{eq}}}{\mu g_p R_\star^2}$$
+
 - Favorable targets: high equilibrium temperature $T_{\text{eq}}$, low mean molecular weight $\mu$, low surface gravity $g_p$, small host star $R_\star$ (M dwarfs).
 - Key spectral signatures:
 	- Alkali metal lines: neutral Sodium (Na I doublet at 589 nm) and Potassium (K I doublet at 770 nm) with pressure-broadened wings
@@ -50,8 +64,11 @@ $$\Delta \delta_{\text{atm}} \approx \frac{2 R_p (N_H H)}{R_\star^2} \approx \fr
 
 ## Secondary Eclipse and Phase Curves
 
+
 During secondary eclipse, the observed flux drops from $F_\star + F_p$ to $F_\star$. The eclipse depth gives the planet-to-star flux ratio:
+
 $$\frac{\Delta F_{\text{ecl}}}{F_\star} = \frac{F_p}{F_\star} = \left( \frac{R_p}{R_\star} \right)^2 \frac{B_\lambda(T_{\text{day}})}{B_\lambda(T_\star)} + A_g \left( \frac{R_p}{a} \right)^2$$
+
 - In the infrared, thermal emission dominates, enabling direct measurement of day-side brightness temperature and atmospheric temperature-pressure ($T-P$) profiles (thermal inversions).
 - Optical secondary eclipses yield the geometric albedo $A_g$.
 
@@ -63,9 +80,11 @@ Continuous phase curve monitoring measures the longitudinal brightness distribut
 
 ## The Rossiter-McLaughlin (RM) Effect
 
+
 When a transiting planet crosses a rotating stellar disk, it sequentially blocks blueshifted (approaching) and redshifted (receding) stellar surface elements.
 
 $$\text{Ingress blocks approaching limb} \to \text{apparent redshift in stellar spectrum}$$
+
 $$\text{Egress blocks receding limb} \to \text{apparent blueshift in stellar spectrum}$$
 
 The resulting radial velocity anomaly enables measurement of the **projected spin-orbit alignment angle** $\lambda$:
@@ -75,6 +94,7 @@ The resulting radial velocity anomaly enables measurement of the **projected spi
 ---
 
 ## Habitable Zones and Biosignatures
+
 
 The circumstellar habitable zone (HZ) is the orbital annulus where liquid water can remain stable on a rocky planet surface (Kasting et al. 1993; Kopparapu et al. 2013):
 - Inner edge: runaway greenhouse limit ($F_{\text{eff}} \sim 1.05 F_\oplus$)
@@ -87,14 +107,13 @@ Atmospheric Biosignatures:
 ---
 
 ## Related Notes
+
+
 - [[Piotto 01 - Exoplanet Detection and Demographics]]
 - [[Stellar Limb Darkening Laws]]
 - [[Transit Depth and Ingress-Egress Timescales]]
 
-
-
 ## Linked References
 
+
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

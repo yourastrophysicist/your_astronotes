@@ -9,7 +9,9 @@ a randomized algorithm for $\int_a^b f(x) dx$ that does not need a smooth integr
 ## the idea
 
 the integral
+
 $$I = \int_a^b f(x)\,dx$$
+
 is the average value of $f$ on $[a, b]$ times the interval length. so:
 
 $$I = (b - a) \cdot \langle f \rangle$$
@@ -85,6 +87,7 @@ since the error is $\sim \sigma_f/\sqrt{N}$, *reducing $\sigma_f$* reduces the e
 ## multi-dimensional MC
 
 the formula generalizes:
+
 $$\int_V f(\mathbf{x}) d\mathbf{x} = V \cdot \langle f \rangle$$
 
 with $V$ the volume of the domain and $\langle f \rangle$ averaged over uniform samples in $V$.

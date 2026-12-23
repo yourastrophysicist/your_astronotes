@@ -12,7 +12,9 @@ Low Surface Brightness (LSB) galaxies are defined photometrically as galaxies wh
 ## 1. Freeman's Law and Disney's Selection Effect
 
 In 1970, Kenneth Freeman analyzed optical surface photometry for 36 spiral and lenticular galaxies, discovering that 28 of them exhibited an apparently universal exponential central surface brightness -
+
 $$\mu_{0, B} = 21.65 \pm 0.30 \text{ mag arcsec}^{-2} \quad \left( I_0 \approx 140 \, L_{\odot, B} \text{ pc}^{-2} \right)$$
+
 This empirical constancy became known as Freeman's Law. In 1976, Michael Disney demonstrated that Freeman's Law is not a fundamental property of galaxy formation, but rather a profound observational selection effect imposed by the brightness of the night sky ($\mu_{\mathrm{sky}} \approx 22.5 \text{ mag arcsec}^{-2}$ in B).
 
 ---
@@ -23,49 +25,81 @@ Let us derive Disney's visibility curve analytically from first principles.
 
 ### Step 1 - The Exponential Disk Surface Brightness Profile
 Consider an exponential galactic disk whose surface brightness profile $I(R)$ in physical intensity units ($L_\odot \text{ pc}^{-2}$) is given by -
+
 $$I(R) = I_0 \exp\left( -\frac{R}{h} \right)$$
+
 where $I_0$ is the central surface brightness and $h$ is the radial exponential scale length. In astronomical magnitudes ($\text{mag arcsec}^{-2}$), this profile is expressed as -
+
 $$\mu(R) = \mu_0 + 1.0857 \left( \frac{R}{h} \right)$$
+
 where $\mu_0 = -2.5 \log_{10}(I_0) + \text{constant}$, and $1.0857 = 2.5 / \ln(10)$.
 
 ### Step 2 - Total Galaxy Luminosity
 The total luminosity $L$ of an axisymmetric thin exponential disk is obtained by integrating over all radii -
+
 $$L = \int_0^\infty I(R) \cdot 2\pi R \, dR = 2\pi I_0 \int_0^\infty R e^{-R/h} \, dR$$
+
 Using integration by parts ($\int u \, dv = uv - \int v \, du$ with $u = R$ and $dv = e^{-R/h} dR$) -
+
 $$\int_0^\infty R e^{-R/h} \, dR = \left[ -h R e^{-R/h} \right]_0^\infty + h \int_0^\infty e^{-R/h} \, dR = 0 + h \left[ -h e^{-R/h} \right]_0^\infty = h^2$$
+
 Therefore, the total luminosity is strictly -
+
 $$L = 2\pi I_0 h^2$$
+
 Solving for the scale length $h$ as a function of total luminosity $L$ and central intensity $I_0$ -
+
 $$h = \sqrt{\frac{L}{2\pi I_0}}$$
 
 ### Step 3 - Limiting Observable Radius
 On a photographic plate or CCD exposure with night-sky background, a galaxy can be detected only out to a limiting isophotal threshold surface brightness $I_{\mathrm{lim}}$ (corresponding to magnitude $\mu_{\mathrm{lim}}$). The limiting observable radius $R_{\mathrm{lim}}$ satisfies -
+
 $$I(R_{\mathrm{lim}}) = I_0 \exp\left( -\frac{R_{\mathrm{lim}}}{h} \right) = I_{\mathrm{lim}}$$
+
 Taking the natural logarithm of both sides -
+
 $$-\frac{R_{\mathrm{lim}}}{h} = \ln\left( \frac{I_{\mathrm{lim}}}{I_0} \right) = -\ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right)$$
+
 $$R_{\mathrm{lim}} = h \ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right)$$
+
 Substitute our previous expression for $h = \sqrt{L / (2\pi I_0)}$ -
+
 $$R_{\mathrm{lim}}(I_0) = \sqrt{\frac{L}{2\pi}} \frac{\ln(I_0 / I_{\mathrm{lim}})}{\sqrt{I_0}}$$
 
 ### Step 4 - Maximizing Observable Angular Size with Respect to Central Intensity
 To determine which central surface brightness $I_0$ produces the maximum detectable radius $R_{\mathrm{lim}}$ for a galaxy of fixed total luminosity $L$, we differentiate $R_{\mathrm{lim}}$ with respect to $I_0$ and set the derivative to zero -
+
 $$\frac{d R_{\mathrm{lim}}}{d I_0} = \sqrt{\frac{L}{2\pi}} \cdot \frac{d}{d I_0} \left[ I_0^{-1/2} \ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right) \right] = 0$$
+
 Applying the product rule of differentiation -
+
 $$\frac{d R_{\mathrm{lim}}}{d I_0} = \sqrt{\frac{L}{2\pi}} \left[ -\frac{1}{2} I_0^{-3/2} \ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right) + I_0^{-1/2} \cdot \frac{1}{I_0 / I_{\mathrm{lim}}} \cdot \frac{1}{I_{\mathrm{lim}}} \right] = 0$$
+
 $$\sqrt{\frac{L}{2\pi}} \left[ -\frac{1}{2} I_0^{-3/2} \ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right) + I_0^{-3/2} \right] = 0$$
+
 Factor out $I_0^{-3/2}$ -
+
 $$I_0^{-3/2} \left[ 1 - \frac{1}{2} \ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right) \right] = 0$$
+
 Setting the bracketed expression to zero -
+
 $$1 - \frac{1}{2} \ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right) = 0 \implies \ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right) = 2 \implies \frac{I_0}{I_{\mathrm{lim}}} = e^2 \approx 7.389$$
 
 ### Step 5 - Converting to Magnitude Coordinates
 Convert this intensity ratio into surface brightness magnitudes -
+
 $$\mu_0 - \mu_{\mathrm{lim}} = -2.5 \log_{10}\left( \frac{I_0}{I_{\mathrm{lim}}} \right) = -2.5 \log_{10}(e^2) = -5 \log_{10}(e)$$
+
 Since $\log_{10}(e) \approx 0.43429$ -
+
 $$\mu_0 - \mu_{\mathrm{lim}} = -5 (0.43429) \approx -2.17 \text{ mag arcsec}^{-2}$$
+
 $$\mu_{0, {\rm max}} = \mu_{\mathrm{lim}} - 2.17 \text{ mag arcsec}^{-2}$$
+
 On historical photographic survey plates (such as the Palomar Observatory Sky Survey, POSS), the detection limit for visual galaxy identification was $\mu_{\mathrm{lim}} \approx 24.0 \text{ mag arcsec}^{-2}$. Substituting this limit -
+
 $$\mu_{0, {\rm max}} \approx 24.0 - 2.17 = 21.83 \text{ mag arcsec}^{-2}$$
+
 This matches Freeman's observed value ($\mu_0 = 21.65 \pm 0.30$) with remarkable precision.
 
 ### Physical Conclusion
@@ -92,10 +126,14 @@ LSB galaxies are characterized by an extremely low star formation rate per unit 
 
 ### Kennicutt-Schmidt Threshold and Toomre Q Stability
 According to the Kennicutt-Schmidt star formation law, star formation operates efficiently only when gas surface density exceeds a critical threshold -
+
 $$\Sigma_{\mathrm{gas}} \ge \Sigma_{\mathrm{crit}} \approx 10 \, M_\odot \text{ pc}^{-2}$$
+
 In LSB galaxies, atomic hydrogen surveys demonstrate that the neutral gas surface density rarely exceeds $\Sigma_{\mathrm{gas}} \sim 1 - 5 \, M_\odot \text{ pc}^{-2}$ across the entire disk.
 Furthermore, the Toomre gravitational stability parameter for gas is -
+
 $$Q_{\mathrm{gas}} = \frac{\kappa \, \sigma_{\mathrm{gas}}}{\pi G \Sigma_{\mathrm{gas}}}$$
+
 Because $\Sigma_{\mathrm{gas}}$ is suppressed while epicyclic frequency $\kappa$ and turbulent velocity dispersion $\sigma_{\mathrm{gas}} \approx 8 - 10\text{ km s}^{-1}$ remain normal, the gas disk maintains $Q_{\mathrm{gas}} > 2 - 3$ everywhere. The interstellar medium is dynamically stable against large-scale gravitational collapse and molecular cloud condensation, keeping LSB galaxies in an un-evolved, gas-rich state over cosmic time.
 
 ---
@@ -104,14 +142,20 @@ Because $\Sigma_{\mathrm{gas}}$ is suppressed while epicyclic frequency $\kappa$
 
 In high surface brightness galaxies, the central gravitational potential is dominated by stars (the "maximum disk" scenario), creating an intractable degeneracy between stellar mass-to-light ratio $(M/L)_\ast$ and dark matter halo parameters.
 In LSB galaxies, because stellar surface mass density is negligible ($\Sigma_\ast \ll 100 \, M_\odot \text{ pc}^{-2}$), baryonic mass accounts for less than 10 percent of the total dynamical force at all radii -
+
 $$v_{\mathrm{circ}}^2(R) = v_*^2(R) + v_{\mathrm{gas}}^2(R) + v_{\mathrm{DM}}^2(R) \approx v_{\mathrm{DM}}^2(R) = \frac{G M_{\mathrm{DM}}(<R)}{R}$$
+
 Therefore, LSB rotation curves measure the dark matter halo potential directly without disk-halo degeneracies.
 
 ### Observational Impact on Cosmology
 High-resolution $\text{H}\alpha$ and H I rotation curves of LSB galaxies (de Blok, McGaugh, Pizzella) systematically reveal inner circular velocity curves that rise linearly with radius -
+
 $$v_{\mathrm{circ}}(R) \propto R \quad (\text{as } R \to 0)$$
+
 Since $M(< R) \propto R \, v_{\mathrm{circ}}^2 \propto R^3$, the enclosed density is -
+
 $$\rho(R) \propto \frac{M(<R)}{R^3} \propto R^0 = \text{constant}$$
+
 This constant-density core ($\rho \propto R^0$, described by Burkert or pseudo-isothermal profiles) directly conflicts with the steep inner density cusp ($\rho \propto R^{-1}$) predicted by cosmological N-body simulations of Cold Dark Matter (the NFW profile), formulating the foundational observational basis of the Core-Cusp Problem.
 
 ---
@@ -146,9 +190,13 @@ When asked by Prof. Pizzella - *"What are Low Surface Brightness galaxies, why w
 2. **Derive Disney's formula on the blackboard** -
    - Write $L = 2\pi I_0 h^2 \implies h = \sqrt{L / 2\pi I_0}$.
    - Write the limiting radius equation -
+
      $$R_{\mathrm{lim}} = h \ln(I_0 / I_{\mathrm{lim}}) = \sqrt{\frac{L}{2\pi}} \frac{\ln(I_0 / I_{\mathrm{lim}})}{\sqrt{I_0}}$$
+
    - Differentiate with respect to $I_0$ -
+
      $$\frac{d R_{\mathrm{lim}}}{d I_0} = 0 \implies \ln\left( \frac{I_0}{I_{\mathrm{lim}}} \right) = 2 \implies \frac{I_0}{I_{\mathrm{lim}}} = e^2$$
+
    - Convert to magnitudes - $\mu_0 = \mu_{\mathrm{lim}} - 5\log_{10}(e) \approx \mu_{\mathrm{lim}} - 2.17$.
    - Conclude - *"For photographic plates with $\mu_{\mathrm{lim}} \approx 24.0$, the maximum observable diameter occurs exactly at $\mu_0 = 21.83 \text{ mag arcsec}^{-2}$. Brighter galaxies look like stars, and fainter galaxies drown in sky noise."*
 

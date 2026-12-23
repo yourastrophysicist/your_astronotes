@@ -15,6 +15,7 @@ the professor uses "decoupling" for the physical separation of matter and photon
 ## the criterion
 
 a species **decouples** when its interaction rate $\Gamma$ falls below the Hubble expansion rate $H$:
+
 $$\Gamma(t) < H(t)$$
 
 before this: many interactions per Hubble time, equilibrium maintained.
@@ -23,6 +24,7 @@ after: no interactions, free streaming.
 ## photon decoupling
 
 photons interact with free electrons via Thomson scattering:
+
 $$\Gamma_\gamma = n_e\,\sigma_T\,c$$
 
 with $n_e$ free-electron density + $\sigma_T = 6.65 \times 10^{-25}$ cm$^2$.
@@ -57,6 +59,7 @@ so the CMB is a **fossil** of the last scattering moment.
 ## neutrino decoupling
 
 neutrinos decouple much earlier. at $T \sim 1$ MeV ($z \sim 10^{10}$, $t \sim 1$ s):
+
 $$\Gamma_\nu = n\sigma_W c \propto G_F^2 T^5$$
 
 (with $G_F$ Fermi constant). $\Gamma_\nu$ falls faster than $H \propto T^2$ in radiation era. crossover at $T \sim 1$ MeV.
@@ -68,9 +71,11 @@ after decoupling, neutrinos free-stream. cosmic neutrino background (CνB) remai
 ## dark matter decoupling
 
 cold dark matter (WIMP-like) decouples when Boltzmann-suppressed annihilations stop:
+
 $$\Gamma_\chi = n_\chi\langle\sigma v\rangle$$
 
 happens at $T \sim m_\chi/20$ (Boltzmann suppression). leaves a **relic abundance**:
+
 $$\Omega_\chi h^2 \sim 0.1 \cdot (3 \times 10^{-26}\,\text{cm}^3/\text{s})/\langle\sigma v\rangle$$
 
 the **WIMP miracle**: weak-scale cross sections give the right relic. partial of the original motivation for WIMP dark matter, though direct-detection experiments have ruled out much of the parameter space.

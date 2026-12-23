@@ -3,7 +3,9 @@ layout: "default"
 title: "Star formation history of a population"
 ---
 the **star formation history (SFH)** of a galaxy or stellar system is the time-dependent rate of star creation:
+
 $$\psi(t) \equiv \frac{dM_*}{dt} \quad [M_\odot/\text{yr}]$$
+
 as a function of cosmic time $t$ (or lookback time). in unresolved stellar population synthesis, the integrated spectral energy distribution of a galaxy is modeled as the convolution of its SFH with a library of coeval, single-metallicity **single stellar populations (SSPs)**:
 
 $$L_\lambda^{\rm gal}(t) = \int_0^t \psi(t - t')\,L_\lambda^{\rm SSP}(t', Z(t'))\,e^{-\tau_\lambda^{\rm dust}(t')}\,dt'$$
@@ -13,24 +15,34 @@ where $t'$ is the age of an individual generation, $Z(t')$ is the chemical enric
 ## mathematical models of SFH
 
 ### 1. single stellar population (instantaneous burst)
+
 $$\psi(t) = M_*\,\delta(t - t_0)$$
+
 all stars form at a single epoch $t_0$. this is the fundamental mathematical building block (the Green's function) of population synthesis. it provides an accurate description of star clusters and ancient monolithic ellipticals.
 
 ### 2. constant star formation
+
 $$\psi(t) = \psi_0 = \text{const}$$
+
 applicable to late-type spiral and irregular galaxies in dynamic steady state, where gas inflow balances star formation. predicts an SED with persistent, strong rest-frame ultraviolet flux and prominent nebular recombination lines.
 
 ### 3. exponentially declining ($\tau$-model)
+
 $$\psi(t) = \frac{M_*}{\tau}\,e^{-t/\tau}$$
+
 where $\tau$ is the characteristic e-folding star-formation timescale. as $\tau \to 0$, it approaches an instantaneous SSP; as $\tau \to \infty$, it approaches constant star formation. historically used as the standard parametrization for early-type galaxies experiencing monotonic gas exhaustion.
 
 ### 4. delayed-$\tau$ model
+
 $$\psi(t) = A\,t\,\exp(-t/\tau)$$
+
 rises linearly at early times, peaks at $t = \tau$, and decays exponentially thereafter. physically superior to simple $\tau$-models because it captures the initial growth and gas accumulation phase of proto-galaxies before quenching.
 
 ### 5. non-parametric SFH (modern Bayesian approach)
 modern SED-fitting pipelines (e.g. Prospector [Leja et al. 2019], BAGPIPES [Carnall et al. 2018]) abandon rigid analytical formulas in favor of flexible step functions:
+
 $$\psi(t) = \sum_{k=1}^{N_{\rm bins}} \psi_k\,\Pi_k(t)$$
+
 where the SFR $\psi_k$ is fit across $N_{\rm bins} \sim 6\text{--}14$ lookback-time bins. Bayesian priors (such as the **continuity prior** penalizing sharp jumps in $\Delta \log \psi$, or **Dirichlet priors**) prevent overfitting while capturing episodic bursts, rejuvenation events, and sharp quenching timescales without model bias.
 
 ## multi-wavelength probes and observational timescales
@@ -51,7 +63,9 @@ a robust reconstruction of $\psi(t)$ requires panchromatic coverage combining UV
 ## specific star formation rate and galaxy taxonomy
 
 the ratio of current star formation to accumulated stellar mass defines the **specific star formation rate (sSFR)**:
+
 $$\mathrm{sSFR} \equiv \frac{\mathrm{SFR}}{M_*} \quad [\text{yr}^{-1}]$$
+
 the inverse of sSFR is the **doubling timescale** $t_{\rm double} = 1/\mathrm{sSFR}$. in the local universe:
 - **star-forming main sequence (SFMS)**: $\mathrm{sSFR} \sim 10^{-10}\,\text{yr}^{-1}$ ($t_{\rm double} \sim 10$ Gyr, comparable to the Hubble time).
 - **starbursts**: $\mathrm{sSFR} \gtrsim 10^{-9}\,\text{yr}^{-1}$ ($t_{\rm double} \lesssim 1$ Gyr).
@@ -60,7 +74,9 @@ the inverse of sSFR is the **doubling timescale** $t_{\rm double} = 1/\mathrm{sS
 ## connection to the cosmic star formation rate density
 
 integrating individual galaxy SFHs over cosmological volumes generates the **cosmic star formation history (CSFH)** (Madau & Dickinson 2014):
+
 $$\rho_{\rm SFR}(z) = 0.015\,\frac{(1+z)^{2.7}}{1 + [(1+z)/2.9]^{5.6}} \quad [M_\odot\,\text{yr}^{-1}\,\text{Mpc}^{-3}]$$
+
 the cosmic star formation rate density peaked at $z \approx 1.9$ ("cosmic noon", $\sim 10$ Gyr ago) and declined by an order of magnitude toward $z = 0$.
 
 ## see also

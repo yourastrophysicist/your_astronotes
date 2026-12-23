@@ -14,6 +14,7 @@ Earth's rotation axis is not permanently fixed in space. because Earth is not a 
 the ecliptic plane is inclined by $\varepsilon \approx 23.4^\circ$ to the equatorial plane. the gravitational force from the Sun and the Moon acts unequally on the near and far sides of Earth's equatorial bulge. this creates a restoring torque $\vec{\tau}$ trying to pull the equatorial plane into alignment with the orbital plane.
 
 because Earth possesses rapid rotational angular momentum $\vec{L}$, this external torque does not tip the axis over, but causes it to precess gyroscopically:
+
 $$\frac{d\vec{L}}{dt} = \vec{\tau}_{\text{ext}}$$
 
 ![sphereastro2-09](../../assets/images/sphereastro2-09.png)
@@ -23,6 +24,7 @@ $$\frac{d\vec{L}}{dt} = \vec{\tau}_{\text{ext}}$$
 - **angular radius**: the rotation axis traces out a cone of half-angle equal to the obliquity $\varepsilon \approx 23^\circ 27'$ centered on the North Ecliptic Pole.
 - **direction**: clockwise when viewed from the North Ecliptic Pole (retrograde relative to Earth's orbital motion).
 - **drift rate**: the vernal equinox $\gamma$ shifts westward along the ecliptic at a rate of:
+
   $$\dot{\lambda}_{\text{prec}} \approx 50.3'' / \text{year} \approx 1^\circ \text{ every } 71.6 \text{ years}$$
 
 ![sphereastro2-10](../../assets/images/sphereastro2-10.png)
@@ -30,8 +32,11 @@ $$\frac{d\vec{L}}{dt} = \vec{\tau}_{\text{ext}}$$
 ### consequences of precession:
 1. **shift of the pole star**: currently the North Celestial Pole lies within $0.7^\circ$ of $\alpha$ Ursae Minoris (**Polaris**). in 3000 BCE it was near Thuban ($\alpha$ Draconis); in 14,000 CE it will be near **Vega** ($\alpha$ Lyrae), some $47^\circ$ away from today's Polaris!
 2. **secular change of equatorial coordinates**: because the vernal equinox $\gamma$ defines the origin $\alpha = 0$, and the equator defines $\delta = 0$, both right ascension and declination change continuously with time:
+
    $$\Delta\alpha \approx m + n\sin\alpha\tan\delta$$
+
    $$\Delta\delta \approx n\cos\alpha$$
+
    where $m \approx 3.075$ s/yr and $n \approx 1.336$ s/yr $\approx 20.0''$/yr.
 3. **need for astronomical epochs**: all precision star catalogs must specify their reference epoch (e.g. **B1950.0** or the modern standard **J2000.0**, referring to 1 January 2000 at 12:00 TT). to point a telescope today, catalog coordinates must be precessed to the epoch of observation.
 

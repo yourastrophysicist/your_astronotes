@@ -9,27 +9,40 @@ The matrix $C$ in the exponent of a multivariate Gaussian is the matrix of the s
 ## Statement
 
 $$\sigma_{ij}^2 = \langle (x_i - \mu_i)(x_j - \mu_j)\rangle = \int d^n x\, (x_i - \mu_i)(x_j - \mu_j)\, \mathcal{N}(\boldsymbol{x} \mid \boldsymbol\mu, C) = C_{ij}.$$
+
 On the diagonal this is the marginalised variance. Off the diagonal one could marginalise over everything except $x_i$ and $x_j$ and integrate the bivariate Gaussian explicitly. The slides follow another route.
 
 ## Proof
 
 1. Shift the variable, $\boldsymbol{y} = \boldsymbol{x} - \boldsymbol\mu$, and use the precision matrix $V = C^{-1}$,
+
    $$\langle y_i y_j \rangle = \frac{1}{N}\int d^n y\, y_i y_j \exp\left[-\frac{1}{2}\boldsymbol{y}^T V \boldsymbol{y}\right], \qquad N = \int d^n y\, \exp\left[-\frac{1}{2}\boldsymbol{y}^T V \boldsymbol{y}\right] = \frac{(2\pi)^{n/2}}{\sqrt{\det V}}.$$
+
 2. The trick. Since $\boldsymbol{y}^T V \boldsymbol{y} = \sum_{kl} V_{kl}\, y_k y_l$, a derivative with respect to $V_{ij}$ pulls down $-\tfrac{1}{2} y_i y_j$. Hence
+
    $$\langle y_i y_j \rangle = -2\frac{\partial}{\partial V_{ij}} \ln\left[\int d^n y\, \exp\left(-\frac{1}{2}\boldsymbol{y}^T V \boldsymbol{y}\right)\right].$$
+
 3. Insert the known value of the integral ([[Normalisation of the multivariate Gaussian by rotation to the eigenbasis of the precision matrix]]),
+
    $$\langle y_i y_j \rangle = -2\frac{\partial}{\partial V_{ij}} \ln\left[\frac{(2\pi)^{n/2}}{\sqrt{\det V}}\right] = \frac{\partial}{\partial V_{ij}} \ln \det V = \frac{1}{\det V}\frac{\partial \det V}{\partial V_{ij}}.$$
+
 4. Laplace expansion of the determinant along row $i$, with $K_{ip}$ the cofactor of $V_{ip}$,
+
    $$\det V = \sum_{p=1}^n V_{ip} K_{ip}.$$
+
    The cofactors $K_{ip}$ do not contain any element of row $i$, so $\partial \det V/\partial V_{ij} = K_{ij}$.
 5. Inverse through the cofactor matrix. $V$ is symmetric, so $K^T = K$ and
+
    $$V^{-1} = \frac{1}{\det V}K^T = \frac{1}{\det V}K.$$
+
 6. Putting everything together,
+
    $$\langle y_i y_j \rangle = \frac{K_{ij}}{\det V} = \left(V^{-1}\right)_{ij} = C_{ij}.$$
 
 ## Compact form
 
 The whole proof is the identity
+
 $$\frac{\partial \ln \det V}{\partial V_{ij}} = \left(V^{-1}\right)_{ji}.$$
 
 ## Why the trick works

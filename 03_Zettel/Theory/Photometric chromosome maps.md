@@ -14,11 +14,15 @@ the chromosome map is the diagnostic plot of multiple populations + Milone's sig
 the chromosome map is built from five HST passbands: F275W (NUV), F336W (U), F438W (~B), F606W (V), F814W (I). it uses two pseudo-colors:
 
 **vertical axis** (sensitive to He + light elements globally):
+
 $$\Delta_{F275W,\, F814W}$$
+
 defined as the rectified, dereddened color of each star in $F275W - F814W$ relative to the fiducial RGB (or MS). long baseline → strong sensitivity to $T_\text{eff}$ shifts induced by He enhancement.
 
 **horizontal axis** (sensitive to N via NH+CN, anti-correlated with O via OH):
+
 $$\Delta_{C\,F275W,\, F336W,\, F438W} \equiv (F275W - F336W) - (F336W - F438W)$$
+
 this is a "magic triplet" pseudo-color centered on the OH (F275W), NH (F336W), + CN+CH (F438W) absorption regions. it is essentially a high-contrast nitrogen index. N-rich 2G stars have stronger NH absorption + weaker OH/CH, shifting them along this axis.
 
 each star is plotted in $(\Delta_C, \Delta_{F275W,F814W})$ + the cluster's populations appear as compact knots or elongated streams.
@@ -26,9 +30,13 @@ each star is plotted in $(\Delta_C, \Delta_{F275W,F814W})$ + the cluster's popul
 ### formal definition of the pseudo-color axes
 
 Both chromosome-map axes are constructed as **verticalized, dereddened residuals** relative to a fiducial line fitted to the bulk of the cluster's red giant branch (or main sequence), rather than as the raw photometric colors themselves. Formally, for a star with observed color-color triplet $(m_{275}, m_{336}, m_{438})$ (shorthand for $m_{\mathrm{F275W}}$, etc.):
+
 $$\boxed{\, C_{\mathrm{F275W,F336W,F438W}} \equiv (m_{275}-m_{336}) - (m_{336}-m_{438}) \,}$$
+
 is the raw "magic-triplet" pseudo-color, and
+
 $$\boxed{\, \Delta_{C} \equiv \frac{C - C_{\mathrm{fid}}(m_{814})}{W_C}, \qquad \Delta_{\mathrm{F275W,F814W}} \equiv \frac{(m_{275}-m_{814}) - \mathrm{Col}_{\mathrm{fid}}(m_{814})}{W_{\mathrm{F275,F814}}} \,}$$
+
 where:
 - $C_{\mathrm{fid}}(m_{814})$ and $\mathrm{Col}_{\mathrm{fid}}(m_{814})$ are fiducial lines defined by the run of $C$ and $(m_{275}-m_{814})$ against $m_{814}$ for a reference (typically the bluest, most O-rich, He-normal) subset of cluster stars
 - $W_C$ and $W_{\mathrm{F275,F814}}$ are magnitude-dependent normalization widths, chosen so that both axes span a comparable dynamic range (of order unity) at every point along the fiducial sequence, correcting for the magnitude-dependent photometric error and intrinsic color width

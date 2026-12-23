@@ -28,7 +28,9 @@ spatial metric: $\gamma_{ij}\,dx^i\,dx^j = dr^2 + \sinh^2 r\,d\Omega^2$.
 ## the curvature parameter $K$
 
 related to $k$ by:
+
 $$K = k/R^2$$
+
 with $R$ a curvature radius (set to $\infty$ for $k = 0$). so:
 - $K = 0$ for $k = 0$.
 - $K > 0$ for $k = +1$.
@@ -39,6 +41,7 @@ $K$ is the **Gaussian curvature** of any 2D slice of constant curvature on the h
 ## the Friedmann equation
 
 $k$ enters the Friedmann equation directly:
+
 $$H^2 = \frac{8\pi G}{3}\rho - \frac{k c^2}{a^2}$$
 
 for $k > 0$ (closed): the curvature term acts like positive energy, slowing expansion.
@@ -48,6 +51,7 @@ for $k < 0$ (open): curvature term acts like negative energy, accelerating expan
 ## the curvature density parameter
 
 define:
+
 $$\Omega_k \equiv -\frac{k c^2}{a_0^2 H_0^2} = 1 - \Omega_{\rm tot}$$
 
 so:
@@ -60,6 +64,7 @@ equivalently, **flatness is equivalent to $\Omega_{\rm tot} = 1$**.
 ## observational constraint
 
 current bound (Planck 2018 + BAO):
+
 $$\lvert \Omega_k\rvert < 0.005\quad(95\%\,\text{CL})$$
 
 so the universe is **flat to better than 0.5%**. consistent with $k = 0$.

@@ -13,6 +13,7 @@ processes connecting the two levels:
 - (radiative absorption $1 \to 2$ from local radiation field; usually negligible in optically thin nebulae.)
 
 in steady state, the population of level $2$ is set by **rates in $=$ rates out**:
+
 $$n_1 n_e q_{12} = n_2 (A_{21} + n_e q_{21})$$
 
 ## solving for $n_2/n_1$
@@ -20,6 +21,7 @@ $$n_1 n_e q_{12} = n_2 (A_{21} + n_e q_{21})$$
 $$\frac{n_2}{n_1} = \frac{n_e q_{12}}{A_{21} + n_e q_{21}}$$
 
 using detailed balance ($q_{12} = (g_2/g_1) e^{-E_{21}/k_BT_e} q_{21}$):
+
 $$\frac{n_2}{n_1} = \frac{g_2}{g_1}\,e^{-E_{21}/k_BT_e}\,\frac{n_e q_{21}}{A_{21} + n_e q_{21}}$$
 
 the first factor is the Boltzmann ratio (LTE result). the second is a correction from non-LTE.
@@ -27,18 +29,23 @@ the first factor is the Boltzmann ratio (LTE result). the second is a correction
 ## the two limits: critical density
 
 define the **critical density**:
+
 $$\boxed{\, n_c \equiv A_{21}/q_{21} \,}$$
 
 then:
 
 ### low density ($n_e \ll n_c$)
 $A_{21} \gg n_e q_{21}$. the second factor reduces to $n_e q_{21}/A_{21}$. so:
+
 $$\frac{n_2}{n_1} \approx \frac{g_2}{g_1}\,e^{-E_{21}/k_BT_e}\,\frac{n_e}{n_c}$$
+
 **every collisional excitation produces a photon**; line emissivity $\propto n_1 n_e q_{12}$, so $\propto n_e$ at fixed $T$.
 
 ### high density ($n_e \gg n_c$)
 the second factor approaches $1$. so:
+
 $$\frac{n_2}{n_1} \to \frac{g_2}{g_1}\,e^{-E_{21}/k_BT_e}$$
+
 the Boltzmann ratio (LTE). collisional de-excitation removes excited atoms before they radiate. line emissivity saturates: $\propto A_{21}$, **independent of $n_e$**.
 
 so the line "thermalises" at $n_e \sim n_c$.
@@ -55,7 +62,9 @@ at high $n_e$: $j \propto n_1 A_{21} \propto n_e$, no $e^{-E/k_BT_e}$ in the sat
 ### temperature diagnostics
 
 if I take ratios of two transitions in the same atom with **different energy gaps**, the Boltzmann factor doesn't cancel:
+
 $$\frac{j_1}{j_2} \propto \frac{e^{-E_1/k_BT_e}}{e^{-E_2/k_BT_e}} = e^{-(E_1 - E_2)/k_BT_e}$$
+
 so the ratio is highly sensitive to $T_e$. this is the **temperature diagnostic** used by $[OIII]\,\lambda 4363/(\lambda 4959+5007)$ ([[OIII forbidden lines]]).
 
 ### density diagnostics

@@ -19,13 +19,17 @@ tags:
 ## Setup
 
 Model 1 with $N_1$ parameters, model 2 with $N_2 = N_1 + p$, nested (the first $N_1$ in common). Uniform priors, so ([[Bayes factor with uniform priors, average likelihood ratio times the ratio of prior volumes]])
+
 $$B_{12} = \frac{\int d\vec\theta_1\,\mathcal L_1}{\int d\vec\theta_2\,\mathcal L_2}\;\Delta\theta_2^{N_1+1}\cdots\Delta\theta_2^{N_2}.$$
 
 ## Gaussian likelihoods
 
 Expand $\ln\mathcal L_i$ to second order at its maximum (the [[Laplace quadratic approximation of the posterior]] applied to the likelihood),
+
 $$\mathcal L_i \simeq \mathcal L_0^{(i)}\exp\left[-\tfrac12\,\delta_i^T H_i\,\delta_i\right], \qquad \delta_i = \vec\theta_i - \vec\theta_i^{\rm ML}, \qquad H_i = -\nabla\nabla\ln\mathcal L_i\big|_{\rm ML}.$$
+
 Integrating over all of $\mathbb R^{N_i}$ (prior edges assumed far in the tails),
+
 $$\int d\vec\theta_i\,\mathcal L_i = (2\pi)^{N_i/2}(\det H_i)^{-1/2}\,\mathcal L_0^{(i)}.$$
 
 ## Result
@@ -40,7 +44,9 @@ $$\boxed{B_{12} \simeq (2\pi)^{-p/2}\;\frac{\mathcal L_0^{(1)}}{\mathcal L_0^{(2
 ## One extra parameter, a worked number
 
 If the extra parameter is uncorrelated with the others and has posterior width $\sigma$ and flat prior width $\Delta$,
+
 $$B_{\rm simple,\,complex} \simeq e^{-\Delta\chi^2/2}\,\frac{\Delta}{\sqrt{2\pi}\,\sigma}.$$
+
 $\Delta = 10\sigma$ gives a penalty of $3.99$, so the complex model needs $\Delta\chi^2 > 2.77$. $\Delta = 100\sigma$ gives $39.9$ and $\Delta\chi^2 > 7.37$.
 
 ## When it fails

@@ -26,6 +26,7 @@ the **Kolmogorov 2/3 power law**.
 
 
 formally, the second-order structure function:
+
 $$D_v(r) = \langle   \vert\mathbf v(\mathbf x + \mathbf r) - \mathbf v(\mathbf x)\vert ^2 \rangle = C_v^2 r^{2/3}$$
 
 with $C_v^2 \sim \epsilon^{2/3}$ a constant of proportionality.
@@ -33,11 +34,13 @@ with $C_v^2 \sim \epsilon^{2/3}$ a constant of proportionality.
 ## power spectrum
 
 the Wiener-Khinchin theorem relates structure function to power spectrum. for the Kolmogorov spectrum, in 3D:
+
 $$\Phi_v(\kappa) \propto \kappa^{-11/3}$$
 
 (the famous **5/3 + 2 = 11/3** that comes from dimensional integration). this is the velocity power spectrum *per unit volume of wavenumber space*. integrated over a single direction it gives the more familiar 1D spectrum.
 
 in 2D (e.g. integrated along the line of sight, projected onto a 2D wavefront):
+
 $$\Phi(\kappa) \propto \kappa^{-8/3}$$
 
 ## refractive-index fluctuations
@@ -61,6 +64,7 @@ $$D_\phi(r) = 2.91 \, k^2 r^{5/3} \int C_n^2(z) \, dz$$
 where $k = 2\pi/\lambda$. the **5/3 exponent for phase** is one *higher* than the 2/3 for velocity, because phase is the integrated path-length perturbation (an extra factor of $r$ in the integration).
 
 written compactly:
+
 $$D_\phi(r) = 6.88 \, (r/r_0)^{5/3}$$
 
 with $r_0$ the **Fried parameter** absorbing all the constants.

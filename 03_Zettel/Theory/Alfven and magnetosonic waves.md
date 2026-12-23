@@ -26,7 +26,9 @@ compressional modes where thermal gas pressure and magnetic pressure $\nabla(B^2
 
 phase speeds:
 - **fast magnetosonic wave** (gas and magnetic pressure in phase):
+
   $$\boxed{v_{\text{ms, fast}} = \sqrt{c_s^2 + v_A^2}}$$
+
 - **slow magnetosonic wave** (gas and magnetic pressure out of phase): $v_{\text{ms, slow}} = 0$ for perpendicular propagation.
 
 ## see also

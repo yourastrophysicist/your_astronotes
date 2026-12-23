@@ -9,9 +9,13 @@ Nested sampling computes the evidence as a one-dimensional sum over prior volume
 ## Prior volume and the evidence sum
 
 For a likelihood $\mathcal{L}(\vec x \mid \theta)$ and a threshold $\mathcal{L}^\ast$, the prior volume of the region above the threshold is
+
 $$X(\mathcal{L}^*) = \int \pi(\theta)\ \mathbb{1}\!\left(\mathcal{L}(\theta) > \mathcal{L}^*\right) d\theta, \qquad X_0 = 1 \ \text{(total prior volume)}.$$
+
 With a sequence of thresholds $\mathcal{L}^\ast_1 < \mathcal{L}^\ast_2 < \dots$ and volumes $X_1 > X_2 > \dots$ the evidence is approximated by
+
 $$\int \mathcal{L}(\vec x \mid \theta)\, \pi(\theta)\, d\theta \simeq \sum_{i=1}^{n} \mathcal{L}^*_i\, (X_{i-1} - X_i).$$
+
 Higher likelihood contours enclose smaller prior volumes, so $\mathcal{L}(X)$ is a decreasing curve and the sum is the area under it.
 
 ## How the points are sampled
@@ -26,23 +30,34 @@ The technique used to draw the constrained point is what defines the specific al
 ## How the volume is assigned
 
 If the previous volume was $X_{i-1}$, the $N$ points are spread uniformly in prior volume over $[0, X_{i-1}]$, and the one being removed has the largest volume. On average
+
 $$\frac{X_i}{X_{i-1}} = t, \qquad t = \frac{N}{N+1},$$
+
 the expectation value of the largest of $N$ random samples from $[0, 1]$. More precisely $X_i = t_i X_{i-1}$ with
+
 $$\mathrm{Prob}(t_i) = N\, t_i^{\,N-1}.$$
+
 The volume therefore shrinks exponentially as the sampling proceeds, roughly as $X_i \approx \left(\frac{N}{N+1}\right)^{i} \approx e^{-i/N}$, and it becomes harder and harder to find new points that satisfy $\mathcal{L} > \mathcal{L}_0$.
 
 ## Proof that $t = N/(N+1)$
 
-Take $N$ independent variables $x_1, \dots, x_N$, each uniform on $[0, 1]$, and let $y = \max\{x_1, \dots, x_N\}$.
+Take $N$ independent variables $x_1, \dots, x_N$, each uniform on $[0, 1]$, and let $y = \max\\{x_1, \dots, x_N\\}$.
 
 - By independence the cumulative distribution of the maximum factorises.
-$$\mathrm{Prob}(y \leq Y) = \mathrm{Prob}(x_1 \leq Y, \dots, x_N \leq Y) = \prod_{i=1}^{N} \mathrm{Prob}(x_i \leq Y)$$
+
+  $$\mathrm{Prob}(y \leq Y) = \mathrm{Prob}(x_1 \leq Y, \dots, x_N \leq Y) = \prod_{i=1}^{N} \mathrm{Prob}(x_i \leq Y)$$
+
 - The cumulative distribution of one uniform variable is $F(Y) = \mathrm{Prob}(x \leq Y) = Y$, the same for every $x_i$. Hence
-$$\mathrm{Prob}(y \leq Y) = [F(Y)]^{N} = Y^{N}.$$
+
+  $$\mathrm{Prob}(y \leq Y) = [F(Y)]^{N} = Y^{N}.$$
+
 - The density follows by differentiating.
-$$p(Y) = N\, Y^{N-1}$$
+
+  $$p(Y) = N\, Y^{N-1}$$
+
 - The mean is
-$$\langle y \rangle = \int_0^1 Y \left(N Y^{N-1}\right) dY = \frac{N}{N+1}.$$
+
+  $$\langle y \rangle = \int_0^1 Y \left(N Y^{N-1}\right) dY = \frac{N}{N+1}.$$
 
 ## Class version (2026-12-02)
 
@@ -55,7 +70,9 @@ Note on the error (context I added). $\langle\ln t\rangle = -1/n$ with standard 
 The proof above was given in class on 9 Dec, in the same order (CDF of the maximum by independence, ^N$, density ^{N-1}$, mean /(N+1)$). For step $, the volumes are uniform on $[0, X_{i-1}]$ and rescaling by {i-1}$ brings back the step 1 problem, so the same mean holds at every step.
 
 Before it, Liguori proved formally that $ is uniform, since the importance sampling argument "is unconvincing". With  = \mathcal L(\theta)$, $\theta \sim \pi$,
+
 $$p(l)\,dl = \pi(\theta)\,d\theta, \qquad X(l) = \int_l^\infty p(l')\,dl', \qquad \frac{dX}{dl} = -p(l) \quad\Longrightarrow\quad p(X) = \frac{p(l)}{|dX/dl|} = 1 .$$
+
 This is the probability integral transform, and it needs no likelihood plateaus. See 9 Dec note, sections 2 and 4.
 
 ## Exam points

@@ -16,9 +16,9 @@ within each stage, Boltzmann gives level populations.
 
 ## He I line strength
 
-He I lines come from excited levels of neutral He, e.g. $\lambda 4471$ from $4\,^3D \to 2\,^3P^o$. the lower level $2\,^3P$ is at $\sim 21$ eV above ground.
+He I lines come from excited levels of neutral He, e.g. $\lambda 4471$ from $4\,{}^3D \to 2\,{}^3P^o$. the lower level $2\,{}^3P$ is at $\sim 21$ eV above ground.
 
-so in the line-forming layer, $f_{2\,^3P}(T) = f_{\rm HeI} \cdot e^{-21/k_BT} \cdot g_2/Z_{\rm HeI}$.
+so in the line-forming layer, $f_{2\,{}^3P}(T) = f_{\rm HeI} \cdot e^{-21/k_BT} \cdot g_2/Z_{\rm HeI}$.
 
 at low $T$: $e^{-21/k_BT}$ is tiny.
 at high $T$ ($> 30\,000$ K): $f_{\rm HeI}$ drops as Saha ionises to He$^+$.
@@ -61,12 +61,12 @@ both peaks have the characteristic Saha + Boltzmann shape: cold rise, hot fall.
 
 ## why para vs ortho doesn't matter for the curves
 
-both singlet (para-) and triplet (ortho-) He I lines come from levels at similar $\sim 20$ eV excitation. their bell curves vs $T$ are essentially the same shape. orthohelium has a slightly more populated $2\,^3S$ level due to its triplet metastability, so He I $\lambda 5876$ (D3) is often slightly stronger than the singlet equivalent.
+both singlet (para-) and triplet (ortho-) He I lines come from levels at similar $\sim 20$ eV excitation. their bell curves vs $T$ are essentially the same shape. orthohelium has a slightly more populated $2\,{}^3S$ level due to its triplet metastability, so He I $\lambda 5876$ (D3) is often slightly stronger than the singlet equivalent.
 
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi uses the He I lines λ4026, λ4471, λ4713 and λ5876, all with lower level $2\,^3P_{2,1,0}$ at 20.964 eV, $g = 9$, $u_0 = 1$: $N_{02}/N_0 = 9e^{-243266.848/T}$. Ionisation with $P_e = 20$ Pa, $\chi_0 = 24.587$ eV, $\chi_1 = 54.416$ eV gives $N_1/N_0 \simeq 6.66\times10^{-3}T^{5/2}e^{-285307/T}$ and $N_2/N_1 \simeq 1.665\times10^{-3}T^{5/2}e^{-631442/T}$, the last one negligible below about 25\,000 K. For He II λ4686 the lower level $n = 3$ sits 48.372 eV above the He$^+$ ground ($g = 18$, $u_1 = 2$), so $N_{13}/N_1 = 9e^{-561307.7/T}$ (notes p. 25, notes p. 26). Result: He I maximum at $T \simeq 15\,800$ K (B5), He II at $T \simeq 34\,000$ K (O), confirmed by the spectra in Fig. 2.7 (notes p. 27). My recomputation gives 15\,790 K and 34\,270 K.
+Ciroi uses the He I lines λ4026, λ4471, λ4713 and λ5876, all with lower level $2\,{}^3P_{2,1,0}$ at 20.964 eV, $g = 9$, $u_0 = 1$: $N_{02}/N_0 = 9e^{-243266.848/T}$. Ionisation with $P_e = 20$ Pa, $\chi_0 = 24.587$ eV, $\chi_1 = 54.416$ eV gives $N_1/N_0 \simeq 6.66\times10^{-3}T^{5/2}e^{-285307/T}$ and $N_2/N_1 \simeq 1.665\times10^{-3}T^{5/2}e^{-631442/T}$, the last one negligible below about 25\,000 K. For He II λ4686 the lower level $n = 3$ sits 48.372 eV above the He$^+$ ground ($g = 18$, $u_1 = 2$), so $N_{13}/N_1 = 9e^{-561307.7/T}$ (notes p. 25, notes p. 26). Result: He I maximum at $T \simeq 15\,800$ K (B5), He II at $T \simeq 34\,000$ K (O), confirmed by the spectra in Fig. 2.7 (notes p. 27). My recomputation gives 15\,790 K and 34\,270 K.
 <!-- /ciroi-sync -->
 
 <!-- spec-figures -->

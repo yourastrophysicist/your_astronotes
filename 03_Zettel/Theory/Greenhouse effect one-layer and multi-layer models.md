@@ -9,6 +9,7 @@ Source 2026: [[2026_Earth_atmosphere]] (Deck 2 slides 19-28) / notes sec. 4. Rel
 ## radiative-equilibrium temperature
 
 a planet of radius $R_p$ at distance $d$ from the Sun (radius $R_\odot$, temperature $T_\odot$) intercepts incident flux $F_{\rm inc} = \sigma T_\odot^4 (R_\odot/d)^2$ over its projected disk $\pi R_p^2$ and reflects a fraction $A$ (Bond albedo). balancing absorbed power $L_{\rm abs} = (1-A)\pi R_p^2 F_{\rm inc}$ against global thermal emission $L_{\rm em} = 4\pi R_p^2 \sigma T_{\rm eff}^4$ cancels $R_p$:
+
 $$T_{\rm eff} = T_\odot \left(\frac{R_\odot}{2d}\right)^{1/2} (1 - A)^{1/4} = \left[\frac{(1 - A) F_{\rm inc}}{4\sigma}\right]^{1/4}$$
 
 at Earth's orbit, $F_{\rm inc} = S \approx 1361\ \mathrm{W\,m^{-2}}$ (the solar constant). with $A = 0.30$ and $\sigma = 5.67 \times 10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$:
@@ -33,11 +34,15 @@ for a tidally locked airless planet emitting only from its dayside ($2\pi R_p^2$
 model the atmosphere as a single thin layer at temperature $T_a$ that is completely transparent to incoming solar shortwave light and has infrared absorptivity (and, by Kirchhoff's law in LTE, emissivity) $\varepsilon$.
 
 1. **atmospheric energy balance** (the layer absorbs $\varepsilon \sigma T_s^4$ from the surface and radiates $\varepsilon \sigma T_a^4$ both upward and downward):
+
    $$\varepsilon \sigma T_s^4 = 2 \varepsilon \sigma T_a^4 \implies T_a^4 = \frac{T_s^4}{2}, \qquad T_a = 2^{-1/4} T_s$$
+
 2. **top-of-atmosphere energy balance** (absorbed solar flux equals transmitted surface emission plus upward atmospheric emission):
+
    $$\frac{(1 - A)S}{4} = (1 - \varepsilon)\sigma T_s^4 + \varepsilon \sigma T_a^4 = \sigma T_s^4 \left(1 - \frac{\varepsilon}{2}\right)$$
 
 solving for the surface temperature $T_s$:
+
 $$\boxed{\, T_s = \left[\frac{(1 - A)S}{4\sigma(1 - \varepsilon/2)}\right]^{1/4} = T_{\rm eff}\left(1 - \frac{\varepsilon}{2}\right)^{-1/4} \,}$$
 
 limiting cases for Earth ($T_{\rm eff} = 255\ \mathrm{K}$):
@@ -54,6 +59,7 @@ microscopic origin: homonuclear diatomics ($\mathrm{N_2, O_2}$) have no permanen
 for Venus ($T_{\rm eff} \approx 230\ \mathrm{K}$), even an opaque one-layer model ($\varepsilon = 1$) reaches only $2^{1/4} \times 230 = 273.5\ \mathrm{K} \approx 274\ \mathrm{K}$, nowhere near the observed $737\ \mathrm{K}$.
 
 stacking $N$ idealized shortwave-transparent, IR-opaque radiative layers gives:
+
 $$\boxed{\, T_s = (N + 1)^{1/4} T_{\rm eff} \,}$$
 
 for Venus, $N + 1 = (737/230)^4 = 105.4 \implies N \approx 104$ layers. physically, adding IR optical depth pushes the effective radiating level higher into colder gas, forcing the surface below to warm so the planet still radiates the absorbed solar power.

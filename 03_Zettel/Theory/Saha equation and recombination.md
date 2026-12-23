@@ -21,9 +21,11 @@ naive expectation: recombination happens at $T \sim B_H = 13.6$ eV. **wrong.** l
 ## the Saha equation
 
 at chemical equilibrium for the reaction $p + e \leftrightarrow H + \gamma$, the chemical potentials satisfy:
+
 $$\mu_p + \mu_e = \mu_H$$
 
 (photon chemical potential is zero in equilibrium.) using the equilibrium number densities for a non-relativistic species:
+
 $$n_i = g_i \left(\frac{m_i T}{2\pi}\right)^{3/2} e^{(\mu_i - m_i)/T}$$
 
 substituting and using $m_p + m_e = m_H + B_H$:
@@ -37,6 +39,7 @@ $$\boxed{\,\frac{n_e n_p}{n_H} = \left(\frac{m_e T}{2\pi}\right)^{3/2} e^{-B_H/T
 ## the ionization fraction
 
 defining the **ionization fraction**
+
 $$X_e = \frac{n_e}{n_b} = \frac{n_p}{n_b}$$
 
 (with $n_b = n_p + n_H$ the total baryon density) and using $n_b = \eta\, n_\gamma$:
@@ -54,9 +57,11 @@ with $\eta \sim 6 \times 10^{-10}$ extremely small. the entropy factor delays re
 ## when recombination actually happens
 
 setting $X_e = 0.5$ (half the electrons recombined) gives the Saha estimate:
+
 $$T_{\rm rec} \approx \frac{B_H}{\lvert \ln \eta\rvert} \approx \frac{13.6}{20} \approx 0.7\,\text{eV}$$
 
 a more careful treatment (the Saha equation breaks down once recombination is not fast enough — the **freeze-out** of the electron fraction) gives:
+
 $$T_{\rm rec} \approx 0.3\,\text{eV} \quad \Leftrightarrow \quad z_{\rm rec} \sim 1100$$
 
 at this point only $X_e \sim 10^{-3}$ remains free.
@@ -68,6 +73,7 @@ contrast this with the naive $T \sim B_H = 13.6$ eV, which would give $z \sim 50
 ## photon decoupling
 
 just before recombination, photons scatter off free electrons via Thomson scattering with a rate
+
 $$\Gamma_\gamma = n_e \sigma_T c$$
 
 while $\Gamma_\gamma \gg H$, photons are tightly coupled to baryons in a single fluid. when recombination depletes $n_e$ by orders of magnitude, $\Gamma_\gamma$ drops below $H$ — and **photons decouple**.

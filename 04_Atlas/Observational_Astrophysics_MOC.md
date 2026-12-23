@@ -4,9 +4,6 @@ title: "Observational_Astrophysics_MOC"
 ---
 # Observational Astrophysics — Map of Content
 
-My own writing for this course: Observational Astrophysics, in my words | 00 Start Here
-
-
 
 A.Y. 2025/2026 (first semester) and **2026/2027 update (synced 30 Nov, updated 21 Dec 2026)** at the University of Padova. Original 2025/26 decks in `~\Documents\Projects\1st_Semester\OBSERVATIONAL ASTROPHYSICS\` (Decks 1.1 through 7, 542 lecture slides extracted to `07_Images/Observational_Astrophysics/`), plus oral exam answer drafts `obs1.pdf` through `obs7.pdf`. Updated 2026/27 decks, lecture notes, and problem sets in `OBSERVATIONAL ASTROPHYSICS\2026-27\` and `02_Literature/Book/OBSERVATIONAL ASTROPHYSICS/` (synced across Blocks 1 through 6, with 2026 lecture notes and worked problem sets in `02_Literature/Lectures/Observational_Astrophysics/` and rendered 2026 slides `obs26_*.png`).
 
@@ -23,11 +20,13 @@ This course is the **observational pipeline**, end to end. Unlike [[Fundamentals
 > *Given a real telescope, on a real night, with a real detector behind the atmosphere, how do I turn raw photons into physical quantities with rigorous error bars?*
 
 The foundational methodological thread:
+
 $$\text{coordinates} \to \text{atmosphere} \to \text{photons in filter} \to \text{counts on CCD} \to \text{magnitude with errors} \to \text{distance} \to \text{intrinsic properties of stars / populations}$$
 
 ---
 
 ## Reference texts
+
 
 - **Karttunen, Oja, Poutanen, Donner**, *Fundamental Astronomy* — spherical astronomy backbone and stellar populations.
 - **Howell**, *Handbook of CCD Astronomy* (Cambridge) — the definitive guide for CCD physics, SNR derivation, and photometric calibration.
@@ -41,11 +40,13 @@ $$\text{coordinates} \to \text{atmosphere} \to \text{photons in filter} \to \tex
 
 ## Block 0 — Course Frame
 
+
 - [[Obs_astro_course_intro]] — what this course is, the observational pipeline from photons to populations, connection to Fundamentals and Galaxies.
 
 ---
 
 ## Block 1 — Spherical Astronomy and Practical Pointing
+
 
 Before opening the shutter: coordinate systems, transformations, and time standards. (2026/27: 1.1 slides 1-58, 1.2 slides 1-34, and Spherical astronomy v0.1 9oct26.pdf; new 2026 renders `obs26_sph1-30,42`, `obs26_sph2-05,21`).
 
@@ -73,6 +74,7 @@ Before opening the shutter: coordinate systems, transformations, and time standa
 
 ## Block 2 — Earth's Atmosphere as an Optical Element
 
+
 The 100 km of perturbed gas: absorption, extinction, scintillation, and seeing. (2026/27: 2. Earth atmosphere.pdf (slides 1-60) + 42-page notes + problem set / solutions; new 2026 renders `obs26_atm-14,22,31,32,40,59`).
 
 - [[Earth atmosphere for observations]] — master overview of atmospheric optics, scale height $H \approx 8$ km, thermal IR emission, site selection (Paranal, Mauna Kea, Asiago) (Deck 2 slides 1-60, notes secs. 1-7).
@@ -92,6 +94,7 @@ The 100 km of perturbed gas: absorption, extinction, scintillation, and seeing. 
 ---
 
 ## Block 3 — Radiative Mechanisms, Photometry and Extinction
+
 
 Converting photon flux into absolute stellar brightness and correcting for dust. (2026/27: 3. Radiative mechanisms, photometric concepts.pdf (slides 1-134) + Magnitude/Flux problem set; new 2026 renders `obs26_rad-100,101,123`; incorporating `obs2.pdf`, `obs3.pdf`, `obs4.pdf`, `obs6.pdf`).
 
@@ -118,6 +121,7 @@ Converting photon flux into absolute stellar brightness and correcting for dust.
 
 ## Block 4 — CCD Detectors and Signal-to-Noise Ratio
 
+
 The silicon workhorse: from photons to electrons to ADU counts and the master noise equation. (2026/27: 4. CCD and SNR.pdf (slides 1-41) + 5 worked problems; new 2026 renders `obs26_ccd-16,17,18,25,27,30,41`; incorporating `obs7.pdf`).
 
 - [[CCD detectors and SNR]] — master overview of CCD detectors, quantum efficiency $>90\%$, MOS potential wells, DAOPHOT aperture and PSF photometry (Deck 4 slides 1 to 41).
@@ -136,6 +140,7 @@ The silicon workhorse: from photons to electrons to ADU counts and the master no
 ---
 
 ## Block 5 — The Cosmic Distance Ladder
+
 
 Anchoring physical distances from the Astronomical Unit outward to the Hubble flow. (2026/27: 5. Distance ladder.pdf (slides 1-77) + 7 classroom problems + Hogg (2000); new 2026 renders `obs26_dist-19,26,27,31,55,70,75`; incorporating `obs1.pdf`, `obs2.pdf`).
 
@@ -161,6 +166,7 @@ Anchoring physical distances from the Astronomical Unit outward to the Hubble fl
 
 ## Block 6 — Stars and Stellar Populations
 
+
 Stellar structure, scaling relations, evolution, CMDs, stellar ages, and population taxonomy. (2026/27: 6. Stars and stellar populations.pdf (slides 1-109), new 2026 renders `obs26_stars-17,18,20,35,48,57,79,87,103,108`; 2025/26 population slides `obs_stars-077..106`).
 
 - [[HR diagram]] — theoretical plane $(\log L, \log T_{\rm eff})$ vs observational CMD $(M_V, B-V)$, lines of constant radius $R \propto L^{1/2} T_{\rm eff}^{-2}$, stellar families (Deck 6 slides 7-10, 24-25).
@@ -185,6 +191,7 @@ Stellar structure, scaling relations, evolution, CMDs, stellar ages, and populat
 
 ## Block 7 — Stellar Population Synthesis (SPS)
 
+
 The inverse problem: decoding unresolved galaxy light into physical parameters. (Slides `obs_sps-01..54`, incorporating `obs5.pdf`, `obs7.pdf`).
 
 - [[Stellar population synthesis]] — master convolution integral $L_\lambda(t) = \int_0^t \psi(t-\tau) L_{\lambda,{\rm SSP}}(\tau, Z(t-\tau)) d\tau$, $4000$ Å break ($D_{4000}$), Balmer break, panchromatic SED modeling (`obs_sps-01..12`).
@@ -201,6 +208,7 @@ The inverse problem: decoding unresolved galaxy light into physical parameters. 
 
 ## Literature & Primary Sources
 
+
 Canonical and modern arXiv astro-ph.IM benchmark papers underlying the detector characterization, adaptive optics, and survey design covered above.
 
 - [[Janesick_2001_CCD_Photon_Transfer_Method\|Janesick (2001) — Scientific CCDs and the Photon Transfer Method]] — empirical gain/read-noise/PRNU extraction from flat-field sequences
@@ -211,7 +219,9 @@ Canonical and modern arXiv astro-ph.IM benchmark papers underlying the detector 
 ---
 
 <!-- moc-sources:wiki-arxiv -->
+
 ## Wikipedia and arXiv sources
+
 
 Every zettel in this map ends with a short sourced section: a definition quoted from Wikipedia (80 zettels) or from the abstract of an arXiv review (22 zettels), and, where a free figure exists, the credited lead figure of the Wikipedia article (Wikimedia Commons) or a figure from an openly licensed arXiv paper. The lecture-slide figures above are unchanged.
 
@@ -302,6 +312,7 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 
 ## Prof. Paolo Cassata Oral Exam Defense Preparation Matrix
 
+
 This matrix prepares the student for the exact questions asked by Prof. Paolo Cassata, drawn directly from the verified course exam drafts (`obs1.pdf` through `obs7.pdf`).
 
 | Question # & Source | Typical Exam Question | Key Blackboard Derivations | Trap Points & Crucial Insights | Target Zettel |
@@ -317,6 +328,7 @@ This matrix prepares the student for the exact questions asked by Prof. Paolo Ca
 ---
 
 ## Essential Observational Formulas Quick Sheet
+
 
 $$\boxed{\cos z = \sin\phi\sin\delta + \cos\phi\cos\delta\cos h} \qquad \text{(Alt-Az / Equatorial Transformation)}$$
 
@@ -348,7 +360,9 @@ $$\boxed{\Delta\log(\text{age}) \approx 1.5 \Delta\log Z} \qquad \text{(Worthey 
 
 ## Master Figure Index: Observational Astrophysics (2026/27 Renders + 542 Slides)
 
+
 ### 2026/27 Updated Slide Renders (`obs26_*`, 37 Slides)
+
 
 | Slide Image | Originating 2026/27 Deck | Physical Topic Illustrated | Host Zettel / Lecture Note |
 | :--- | :--- | :--- | :--- |
@@ -392,6 +406,7 @@ $$\boxed{\Delta\log(\text{age}) \approx 1.5 \Delta\log Z} \qquad \text{(Worthey 
 
 ### 2026/27 Topic 6 Slide Map (`6. Stars and stellar populations.pdf`, 109 Slides)
 
+
 | Slides | Physical Topic Illustrated | Host Zettel / Lecture Note |
 | :--- | :--- | :--- |
 | Slides 1-6 | Stars as blackbodies, Harvard OBAFGKM spectral sequence, Cannon catalog | [[Stellar spectra and spectral classification]] |
@@ -407,6 +422,7 @@ $$\boxed{\Delta\log(\text{age}) \approx 1.5 \Delta\log Z} \qquad \text{(Worthey 
 | Slides 82-109 | Young star ages: PMS isochrones & NIR $JHK$, disk fraction, Li $6708$ Å, rotation, activity, asteroseismology | [[Young star age indicators]], [[2026_Stars_and_stellar_populations]] |
 
 ### 2025/26 Full Slide Archive (542 Slides)
+
 
 | Slide Image | Originating Slide Deck | Physical Topic Illustrated | Host Zettel Note |
 | :--- | :--- | :--- | :--- |
@@ -956,6 +972,7 @@ $$\boxed{\Delta\log(\text{age}) \approx 1.5 \Delta\log Z} \qquad \text{(Worthey 
 ---
 
 ## Dynamic Zettel Index (Dataview)
+
 
 ```dataview
 LIST

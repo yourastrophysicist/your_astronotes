@@ -27,9 +27,11 @@ with:
 - $\nu$: frequency
 
 the speed in a medium with refractive index $n > 1$:
+
 $$v = c/n$$
 
 and the wavelength in that medium:
+
 $$\lambda_n = \lambda/n$$
 
 so red light entering glass slows down and shrinks its wavelength, but its *frequency* stays the same. this is why frequency, not wavelength, is the fundamental quantity for spectroscopy.
@@ -63,9 +65,11 @@ each band has its own physics, instruments, and engineering. interferometry work
 ## the wave equation
 
 Maxwell's equations in vacuum reduce to:
+
 $$\nabla^2 \mathbf{E} = \frac{1}{c^2}\frac{\partial^2 \mathbf{E}}{\partial t^2}$$
 
 with the same equation for $\mathbf{B}$. plane-wave solutions:
+
 $$\mathbf{E}(\mathbf{r}, t) = \mathbf{E}_0 \cos(\mathbf{k}\cdot\mathbf{r} - \omega t + \phi_0)$$
 
 with $\mathbf{k}$ the wave vector ($\lvert \mathbf{k}\rvert = 2\pi/\lambda$), $\omega = 2\pi\nu$, and $\phi_0$ an arbitrary phase. **everything in interferometry follows from adding two such waves and squaring the result.**
@@ -83,6 +87,7 @@ polarization matters for interferometry through the Fresnel-Arago laws (see [[Fr
 ## the intensity
 
 the *intensity* (energy flux per unit area) of an EM wave:
+
 $$I = \frac{1}{2} \epsilon_0 c \lvert \mathbf{E}_0\rvert^2$$
 
 what a photodetector measures is intensity, time-averaged over many optical cycles (since detectors cannot follow the $\nu \sim 10^{14}$ Hz oscillations of visible light).

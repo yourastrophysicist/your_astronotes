@@ -225,6 +225,7 @@ the GR analog of $\partial_\lambda F_{\mu\nu} + \partial_\mu F_{\nu\lambda} + \p
 contractions:
 
 $$R_{\mu\nu} = R^\lambda{}_{\mu\lambda\nu} \quad\text{(Ricci tensor)}$$
+
 $$R = g^{\mu\nu}R_{\mu\nu} \quad\text{(Ricci scalar)}$$
 
 the **Ricci tensor** is the unique non-trivial trace of Riemann (other traces either vanish by antisymmetry or are equivalent by the symmetries). it is symmetric: $R_{\mu\nu} = R_{\nu\mu}$. it has 10 components in 4D.

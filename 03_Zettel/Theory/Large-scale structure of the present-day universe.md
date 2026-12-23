@@ -55,7 +55,9 @@ the professor treats it as "today of mostly historical interest" (notes §1.3.2,
 
 1. **mass around a galaxy.** the mean mass within $r$ of a galaxy is $\bar\rho\,[\tfrac{4}{3}\pi r^3 + 4\pi\int_0^r \xi r'^2 dr']$ (from [1.2]). where $\xi \gg 1$ the second term dominates.
 2. **insert the power law.** with $\xi = (r/r_0)^{-\gamma}$, $\int_0^r r'^{2-\gamma}dr' \propto r^{3-\gamma}$, so
-$$M(<r) \propto r^{3-\gamma} \equiv r^D, \qquad D = 3 - \gamma \simeq 1.2 \qquad [1.47]$$
+
+   $$M(<r) \propto r^{3-\gamma} \equiv r^D, \qquad D = 3 - \gamma \simeq 1.2 \qquad [1.47]$$
+
 3. **read the dimension.** filaments give $D = 1$, sheets $D = 2$, a uniformly filled volume $D = 3$.
 4. **large scales.** for $r \gg r_0$, $\xi \to 0$ and $M \propto r^3$: $D \to 3$.
 

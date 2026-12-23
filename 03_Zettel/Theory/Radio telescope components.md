@@ -22,9 +22,12 @@ the parabolic reflector collects the incoming planar electromagnetic wave across
 
 - **geometry & phase preservation**: a paraboloid of revolution has the unique geometric property that all path lengths from a distant planar wavefront (perpendicular to the optical axis) to the focus are **strictly equal**. thus, the spatial phase across the entire incoming wave packet is preserved during reflection.
 - **surface accuracy**: to avoid phase degradation across the reflector surface, the rms surface error $\epsilon$ must satisfy Ruze's criterion:
+
   $$\epsilon \le \frac{\lambda}{16}$$
+
   at $\lambda = 21\text{ cm}$, dish tolerances can be a few millimeters; at $\lambda = 1\text{ mm}$ (ALMA), dish panels must be shaped to within $\sim 10-20\ \mu\text{m}$.
 - **diffraction beam (PSF)**: the primary beam response of a dish of diameter $D$ is given by the Airy pattern with half-power beam width (HPBW):
+
   $$\theta_{\rm HPBW} \approx 1.22 \frac{\lambda}{D}$$
 
 ---
@@ -36,8 +39,11 @@ the **feed horn** sits at the focus (or subreflector focus in Cassegrain/Gregori
 - **waveguide transition**: the feed horn acts as a flared metallic waveguide. it collects the focused free-space electromagnetic wave and matches its spatial mode into a rectangular or circular waveguide.
 - **impedance matching**: free space has a characteristic wave impedance of $Z_0 = \sqrt{\mu_0/\epsilon_0} \approx 377\ \Omega$. standard coaxial cables and receiver electronics operate at $Z_0 = 50\ \Omega$. the feed horn provides smooth, low-reflection impedance matching between $377\ \Omega$ and $50\ \Omega$, maximizing energy transfer and preventing standing waves.
 - **conversion to current/voltage**: inside the waveguide behind the feed horn sits a conductive metal pin or dipole antenna element. the oscillating electric field $\mathbf{E}(t)$ of the guided wave exerts a Lorentz force $\mathbf{F} = q\mathbf{E}$ on free conduction electrons in the metal element, forcing them to oscillate:
+
   $$\mathbf{J}(t) = \sigma \mathbf{E}(t) \implies I(t) = \frac{dq}{dt} \propto E(t)$$
+
   this generates a radio-frequency (RF) electrical voltage signal $V_{\rm RF}(t)$ directly proportional to the incident electric field amplitude and phase:
+
   $$V_{\rm RF}(t) = v_0 \cos(2\pi \nu_{\rm RF} t + \phi_{\text{sky}})$$
 
 ---
@@ -57,12 +63,19 @@ because gigahertz to terahertz RF signals cannot be digitized or transmitted ove
 
 - **local oscillator (LO)**: an ultrastable atomic clock (e.g. hydrogen maser) feeds a pure sinusoidal reference voltage $V_{\rm LO}(t) = V_{0, \text{LO}} \cos(2\pi \nu_{\rm LO} t + \phi_{\text{LO}})$.
 - **mixer**: a non-linear element (e.g. Schottky diode or SIS superconducting tunnel junction) multiplies the incoming RF signal $V_{\rm RF}(t)$ with $V_{\rm LO}(t)$:
+
   $$V_{\rm mix}(t) = V_{\rm RF}(t) \cdot V_{\rm LO}(t) \propto \cos(2\pi \nu_{\rm RF} t + \phi_{\text{sky}}) \cdot \cos(2\pi \nu_{\rm LO} t + \phi_{\text{LO}})$$
+
   using trigonometric product identities:
+
   $$V_{\rm mix}(t) = \frac{A}{2} \left[ \cos(2\pi (\nu_{\rm RF} - \nu_{\rm LO}) t + (\phi_{\text{sky}} - \phi_{\text{LO}})) + \cos(2\pi (\nu_{\rm RF} + \nu_{\rm LO}) t + (\phi_{\text{sky}} + \phi_{\text{LO}})) \right]$$
+
 - **intermediate frequency (IF)**: a low-pass filter rejects the high-frequency sum term ($\nu_{\rm RF} + \nu_{\rm LO}$) and extracts the **difference frequency**:
+
   $$\nu_{\rm IF} = \lvert \nu_{\rm RF} - \nu_{\rm LO}\rvert$$
+
   Crucially, the resulting IF voltage signal retains the exact phase $\phi_{\text{sky}}$ and amplitude of the original astronomical wave:
+
   $$V_{\rm IF}(t) = V_{0, \text{IF}} \cos(2\pi \nu_{\rm IF} t + \phi_{\text{sky}} - \phi_{\text{LO}})$$
 
 ---
@@ -72,7 +85,9 @@ because gigahertz to terahertz RF signals cannot be digitized or transmitted ove
 in an interferometer, the IF signals $V_i(t)$ and $V_j(t)$ from antenna dishes $i$ and $j$ separated by baseline $\mathbf{B}$ are sent to a high-speed **digital correlator**.
 
 - **complex cross-correlation**: the correlator digitizes the voltages using ultra-fast Analog-to-Digital Converters (ADCs) and computes the time-averaged product:
+
   $$\mathcal{V}_{ij} = \langle V_i(t) V_j^*(t) \rangle = \frac{1}{\tau} \int_0^\tau V_i(t) V_j(t - \tau_g) \, dt$$
+
   where $\tau_g = \mathbf{B} \cdot \mathbf{s} / c$ is the geometric delay between the antennas.
 - **complex visibility output**: the correlated output gives the amplitude $\lvert V_{ij}\rvert$ and phase $\phi_{ij}$ of the complex visibility $\mathcal{V}(u,v)$ at spatial frequency $\mathbf{u} = \mathbf{B}/\lambda$, fulfilling the **Van Cittert-Zernike theorem**.
 

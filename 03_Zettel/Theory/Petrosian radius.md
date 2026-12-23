@@ -25,9 +25,13 @@ $$\boxed{\eta(r) \equiv \frac{I(r)}{\langle I(<r) \rangle} = \frac{I(r)}{\frac{2
 
 ### Boundary Behavior of $\eta(r)$
 1. At the galactic center ($r \to 0$), assuming a regular central core.
+
    $$\lim_{r \to 0} \langle I(<r) \rangle = I(0) \implies \eta(0) = 1$$
+
 2. For any monotonically decreasing galaxy surface brightness profile ($dI/dr < 0$), the local surface brightness falls faster than the cumulative interior average. Therefore.
+
    $$\frac{d\eta}{dr} < 0$$
+
    The function $\eta(r)$ decreases smoothly and monotonically from $\eta(0) = 1$ toward $\lim_{r \to \infty} \eta(r) = 0$.
 
 ### Definition of the Petrosian Radius $r_P$
@@ -113,20 +117,27 @@ The cumulative flux enclosed within radius $r$ is.
 $$F(<r) = 2\pi \int_0^r I(r') r' dr' = 2\pi I_0 h^2 \left[ 1 - (1 + x) e^{-x} \right] = L_{\rm tot} \left[ 1 - (1 + x) e^{-x} \right]$$
 
 - **Enclosed Flux within $r_P$ ($x = 3.622$)** -
+
   $$\frac{F(<r_P)}{L_{\rm tot}} = 1 - (1 + 3.622) e^{-3.622} \approx 1 - 4.622(0.0267) \approx 0.8765 \quad (87.7\%)$$
+
 - **Enclosed Flux within the Petrosian Aperture $2 r_P$ ($x = 7.245$)** -
+
   $$\frac{F(<2 r_P)}{L_{\rm tot}} = 1 - (1 + 7.245) e^{-7.245} \approx 1 - 8.245(0.00071) \approx 0.9941 \quad (99.4\%)$$
+
 For an exponential disk, the standard SDSS aperture of $2 r_P$ captures more than $99\%$ of the total galaxy light.
 
 ### 2. The de Vaucouleurs Profile ($n = 4$)
-For elliptical galaxies described by $I(r) = I_e \exp\{-7.6692 [(r/R_e)^{1/4} - 1]\}$.
+For elliptical galaxies described by $I(r) = I_e \exp\\{-7.6692 [(r/R_e)^{1/4} - 1]\\}$.
 Numerical solving of $\eta(r_P) = 0.20$ gives.
 
 $$r_P \approx 2.15 \, R_e$$
 
 - **Enclosed Flux within $r_P$** -
+
   $$\frac{F(<r_P)}{L_{\rm tot}} \approx 0.55 \quad (55\%)$$
+
 - **Enclosed Flux within $2 r_P$** -
+
   $$\frac{F(<2 r_P)}{L_{\rm tot}} \approx 0.82 \quad (82\%)$$
 
 ### The Aperture Flux Discrepancy on the Oral Exam
@@ -140,12 +151,18 @@ In SDSS, this effect causes the raw Petrosian magnitudes of luminous ellipticals
 
 In the SDSS photometric pipeline (Stoughton et al. 2002; Blanton et al. 2001).
 1. **Petrosian Flux ($F_P$)** - The flux measured inside a circular aperture of radius $2 r_P$.
+
    $$F_P = 2\pi \int_0^{2 r_P} I(r) \, r \, dr$$
+
 2. **Petrosian Magnitude ($m_P$)** - Calibrated on the AB magnitude system.
+
    $$m_P = -2.5 \log_{10}(F_P) + \text{zeropoint}$$
+
 3. **Petrosian Radii ($r_{50}$ and $r_{90}$)** - Radii enclosing $50\%$ and $90\%$ of the total Petrosian flux $F_P$.
 4. **Concentration Index ($C$)** - Defined as.
+
    $$C \equiv \frac{r_{90}}{r_{50}}$$
+
    Used in SDSS to separate early-type galaxies ($C > 2.6$) from late-type galaxies ($C < 2.6$).
 
 ---

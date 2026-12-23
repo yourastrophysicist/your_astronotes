@@ -25,16 +25,23 @@ Define the projected sky-plane separation between planet and star center in unit
 - **Full occultation of stellar disk by the planetary silhouette** (only possible for $p \geq 1$) or **complete immersion** ($z \leq 1-p$, planet fully inside stellar disk for $p< 1$).
 
 For a **uniform stellar disk**, the occulted area fraction is obtained purely from circle-circle intersection geometry:
+
 $$\kappa_0 = \cos^{-1}\!\left(\frac{p^2+z^2-1}{2pz}\right), \qquad \kappa_1 = \cos^{-1}\!\left(\frac{1-p^2+z^2}{2z}\right)$$
+
 $$\lambda_e(p,z) = \frac{1}{\pi}\left[p^2\kappa_0 + \kappa_1 - \frac{1}{2}\sqrt{4z^2-(1+z^2-p^2)^2}\right], \qquad F_{\mathrm{uniform}}(z) = 1-\lambda_e(p,z)$$
+
 where:
 - $\kappa_0, \kappa_1$ are the half-angles subtended by the chord of intersection as seen from the planet and star centers, respectively
 - the square-root term is twice the area of the kite formed by the two circle centers and the two intersection points
 
 For a **quadratically limb-darkened disk**, $I(\mu)/I(1) = 1 - u_1(1-\mu) - u_2(1-\mu)^2$ with $\mu=\cos\theta=\sqrt{1-r^2}$ ($r$ the normalized radial coordinate on the stellar disk), the occulted flux requires integrating $I(\mu)$ over the lens-shaped overlap region. Using Green's theorem to convert the area integral into a line integral around the overlap boundary, Mandel & Agol show the result reduces to two auxiliary functions $\lambda_d(p,z)$ and $\eta_d(p,z)$, expressible in closed form via the complete elliptic integrals
+
 $$\mathcal{K}(k) = \int_0^{\pi/2} \frac{d\theta}{\sqrt{1-k^2\sin^2\theta}}, \quad \mathcal{E}(k) = \int_0^{\pi/2}\sqrt{1-k^2\sin^2\theta}\,d\theta, \quad \Pi(n,k) = \int_0^{\pi/2}\frac{d\theta}{(1-n\sin^2\theta)\sqrt{1-k^2\sin^2\theta}}$$
+
 with elliptic modulus $k=k(p,z)$ and characteristic $n=n(p,z)$ set by the transit geometry. The normalized flux is then
+
 $$F(z) = 1 - \left[\frac{1-u_1-2u_2}{1-u_1/3-u_2/6}\right]\lambda_e(p,z) - \left[\frac{u_1+2u_2}{1-u_1/3-u_2/6}\right]\lambda_d(p,z) - \left[\frac{u_2}{1-u_1/3-u_2/6}\right]\eta_d(p,z)$$
+
 where the normalization constant $1-u_1/3-u_2/6$ is the disk-integrated mean intensity, ensuring $F\to 1$ as $z\to\infty$.
 
 **Asymptotic checks**: as $p\to 0$ the flux decrement reduces to $\Delta F \to p^2 I(\mu_0)/\langle I\rangle$, the instantaneous surface-brightness sampled at the transit chord — the point-source limit; for $u_1=u_2=0$, $\lambda_d, \eta_d \to 0$ and $F$ collapses exactly to the uniform-disk expression $F_{\mathrm{uniform}}$.

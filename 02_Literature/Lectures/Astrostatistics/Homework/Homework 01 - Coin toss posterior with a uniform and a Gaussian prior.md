@@ -17,6 +17,7 @@ tags:
 
 # Homework 01 - Coin toss posterior with a uniform and a Gaussian prior
 
+
 > [!abstract] Problem 1 of homework_astrostatistics.pdf
 > Consider the coin tossing example, discussed in the first lecture. Simulate 1000 tosses of the coin, setting $H = 0.3$. Consider a uniform prior and update the posterior at each toss. Plot the resulting posterior after 1, 50, 100, 300, 700, 1000 tosses. Repeat the simulated experiment by setting a Gaussian prior centered in $H = 0.5$, with standard deviation $\sigma = 0.1$. Do both posteriors converge to a similar distribution in the end? What does that mean? Which posterior converges faster and why?
 
@@ -33,7 +34,8 @@ tags:
 
 ## 1. Model and assumptions
 
-Let $H \in [0,1]$ be the probability of heads and $x_n \in \{0,1\}$ the outcome of toss $n$ (1 for heads). The assumptions, stated once so they can be quoted at the oral.
+
+Let $H \in [0,1]$ be the probability of heads and $x_n \in \\{0,1\\}$ the outcome of toss $n$ (1 for heads). The assumptions, stated once so they can be quoted at the oral.
 
 - **(A1) Bernoulli tosses.** $P(x_n \mid H, I) = H^{x_n}(1-H)^{1-x_n}$.
 - **(A2) Conditional independence.** Given $H$, the tosses are independent, $P(x_1,\dots,x_N \mid H, I) = \prod_n P(x_n \mid H, I)$.
@@ -41,18 +43,25 @@ Let $H \in [0,1]$ be the probability of heads and $x_n \in \{0,1\}$ the outcome 
 - **(A4) Prior support.** The prior density $\pi(H)$ is positive on $(0,1)$, in particular at the true value.
 
 With $k = \sum_{n \le N} x_n$ heads, (A1) and (A2) give the likelihood
+
 $$\mathcal L_N(H) \equiv P(x_1,\dots,x_N \mid H, I) = H^{k}(1-H)^{N-k} . \tag{1.1}$$
+
 It depends on the data only through $(N, k)$, so $k$ is a **sufficient statistic**.
 
 ## 2. Updating toss by toss equals one batch update
 
+
 > [!note] Proposition 1
 > Define $p_0 = \pi$ and, for $n \ge 1$,
+>
 > $$p_n(H) = \frac{P(x_n \mid H)\,p_{n-1}(H)}{\int_0^1 P(x_n \mid H')\,p_{n-1}(H')\,dH'} .$$
+>
 > Then $p_N(H) = \dfrac{\mathcal L_N(H)\,\pi(H)}{\int_0^1 \mathcal L_N(H')\,\pi(H')\,dH'}$, the posterior from all $N$ tosses at once.
 
 *Proof.* Induction on $N$. For $N = 1$ the two expressions coincide. Suppose $p_{N-1} = \mathcal L_{N-1}\pi / Z_{N-1}$ with $Z_{N-1} = \int \mathcal L_{N-1}\pi$. Then
+
 $$p_N \propto P(x_N \mid H)\,\mathcal L_{N-1}(H)\,\pi(H) = \mathcal L_N(H)\,\pi(H),$$
+
 where the equality is (A2). Both sides are normalised densities on $[0,1]$, so the constant is fixed and the claim holds for $N$. $\square$
 
 So "yesterday's posterior is today's prior" is not an extra principle, it is the product rule plus (A2). A corollary is that the order of the tosses does not matter.
@@ -61,41 +70,60 @@ So "yesterday's posterior is today's prior" is not an extra principle, it is the
 
 ## 3. Uniform prior, the exact posterior
 
+
 With $\pi(H) = 1$ on $[0,1]$ the posterior is $\mathcal L_N / Z$ with
+
 $$Z = \int_0^1 H^{k}(1-H)^{N-k}\,dH = B(k+1,\, N-k+1) = \frac{k!\,(N-k)!}{(N+1)!}, \tag{3.1}$$
+
 by Euler's Beta integral $B(a,b) = \int_0^1 t^{a-1}(1-t)^{b-1}dt = \Gamma(a)\Gamma(b)/\Gamma(a+b)$. Hence
+
 $$p(H \mid N, k) = \frac{(N+1)!}{k!\,(N-k)!}\,H^{k}(1-H)^{N-k} = \text{Beta}(H;\, k+1,\, N-k+1). \tag{3.2}$$
 
 **Summaries.** For $\text{Beta}(\alpha,\beta)$ the mean is $\alpha/(\alpha+\beta)$ and the variance is $\alpha\beta/[(\alpha+\beta)^2(\alpha+\beta+1)]$. With $\alpha = k+1$ and $\beta = N-k+1$,
+
 $$\hat H_{\rm MAP} = \frac{k}{N}, \qquad \langle H\rangle = \frac{k+1}{N+2}, \qquad \operatorname{Var}(H) = \frac{(k+1)(N-k+1)}{(N+2)^2(N+3)} . \tag{3.3}$$
+
 The MAP follows from $\frac{d}{dH}\ln\mathcal L_N = \frac{k}{H} - \frac{N-k}{1-H} = 0$.
 
 **The lecture's error bar.** With $L(H) = \ln p$, the second derivative at the maximum is
+
 $$L''(\hat H) = -\frac{k}{\hat H^2} - \frac{N-k}{(1-\hat H)^2} = -\frac{N}{\hat H(1-\hat H)},$$
+
 so the quadratic (Laplace) approximation gives $\sigma^2 = -1/L''(\hat H) = \hat H(1-\hat H)/N$. Expanding (3.3) for large $N$ at fixed $k/N$ gives the same leading term, $\operatorname{Var}(H) = \hat H(1-\hat H)/N + \mathcal O(N^{-2})$.
 
 *Check against the script.* At $N = 1000$, $k = 308$, $\langle H\rangle = 309/1002 = 0.3084$ and $\sqrt{0.308 \times 0.692/1000} = 0.0146$. The grid gives $0.3084 \pm 0.0146$.
 
 ## 4. Gaussian prior, and why it acts like extra data
 
+
 The prior is
+
 $$\pi_G(H) \propto \exp\!\left[-\frac{(H - H_0)^2}{2\tau^2}\right]\mathbb 1_{[0,1]}(H), \qquad H_0 = 0.5,\quad \tau = 0.1 .$$
+
 The truncation to $[0,1]$ is required because $H$ is a probability. It removes only the mass beyond $5\tau$ from $H_0$, a fraction $\approx 6\times 10^{-7}$, so nothing visible changes. The posterior $\propto H^k(1-H)^{N-k}e^{-(H-H_0)^2/2\tau^2}$ has no closed form, which is why it is computed on the grid.
 
 **Laplace approximation, to understand the grid result.** For large $N$ the likelihood is close to a Gaussian in $H$ with mean $\hat H = k/N$ and variance $\sigma_N^2 = \hat H(1-\hat H)/N$ (section 3). The product of two Gaussians in the same variable is a Gaussian whose **precisions add** and whose mean is the **precision weighted mean**,
+
 $$e^{-\frac{(H-\hat H)^2}{2\sigma_N^2}}\,e^{-\frac{(H-H_0)^2}{2\tau^2}} \propto e^{-\frac{(H-\bar H)^2}{2s^2}}, \qquad \frac{1}{s^2} = \frac{1}{\sigma_N^2} + \frac{1}{\tau^2}, \qquad \bar H = s^2\left(\frac{\hat H}{\sigma_N^2} + \frac{H_0}{\tau^2}\right). \tag{4.1}$$
+
 *Proof.* Expand both exponents, collect the $H^2$ and $H$ terms, and complete the square ([[Square completion formula for a quadratic form with a linear term]]). The constant left over does not depend on $H$ and goes into the normalisation. $\square$
 
 Two consequences follow from (4.1).
 
 1. **The prior is worth $n_0$ tosses.** The data precision is $N/[\hat H(1-\hat H)]$, so the prior precision $1/\tau^2$ equals the precision of
-$$n_0 = \frac{\hat H(1-\hat H)}{\tau^2} \approx \frac{0.3 \times 0.7}{0.01} = 21 \text{ tosses,}$$
-and the posterior width is $s = \sqrt{\hat H(1-\hat H)/(N + n_0)}$.
+
+   $$n_0 = \frac{\hat H(1-\hat H)}{\tau^2} \approx \frac{0.3 \times 0.7}{0.01} = 21 \text{ tosses,}$$
+
+   and the posterior width is $s = \sqrt{\hat H(1-\hat H)/(N + n_0)}$.
 2. **The pull toward $H_0$.** The shift of the mean is
-$$\bar H - \hat H = \frac{1/\tau^2}{1/\sigma_N^2 + 1/\tau^2}\,(H_0 - \hat H) = \frac{n_0}{N + n_0}\,(H_0 - \hat H). \tag{4.2}$$
-In units of the uniform prior width $\sigma_N$, for $N \gg n_0$,
-$$\frac{\bar H - \hat H}{\sigma_N} \simeq \frac{(H_0 - \hat H)\sqrt{\hat H(1-\hat H)}}{\tau^2}\,\frac{1}{\sqrt N} \approx \frac{9.2}{\sqrt N} \qquad (\hat H = 0.3). \tag{4.3}$$
-The width advantage decays like $1/N$. The bias, measured in posterior widths, decays only like $1/\sqrt N$.
+
+   $$\bar H - \hat H = \frac{1/\tau^2}{1/\sigma_N^2 + 1/\tau^2}\,(H_0 - \hat H) = \frac{n_0}{N + n_0}\,(H_0 - \hat H). \tag{4.2}$$
+
+   In units of the uniform prior width $\sigma_N$, for $N \gg n_0$,
+
+   $$\frac{\bar H - \hat H}{\sigma_N} \simeq \frac{(H_0 - \hat H)\sqrt{\hat H(1-\hat H)}}{\tau^2}\,\frac{1}{\sqrt N} \approx \frac{9.2}{\sqrt N} \qquad (\hat H = 0.3). \tag{4.3}$$
+
+   The width advantage decays like $1/N$. The bias, measured in posterior widths, decays only like $1/\sqrt N$.
 
 *Check against the grid.* Laplace numbers from a numpy check of (4.1) and (4.2) run on 2026-10-27, grid numbers from `hw01_coin.py`.
 
@@ -109,6 +137,7 @@ The width advantage decays like $1/N$. The bias, measured in posterior widths, d
 The approximation is rough at $N = 50$, where the likelihood is still skewed, and agrees to the second decimal from $N \approx 100$ on. So (4.1) to (4.3) describe what the simulation does.
 
 ## 5. Results of the simulation
+
 
 ![hw01 coin posteriors](../../../../assets/images/hw01_coin_posteriors.png)
 
@@ -129,21 +158,27 @@ After one toss (tails) the uniform posterior is the straight line $p = 2(1-H)$, 
 
 ## 6. Answers to the three questions
 
+
 ### 6.1 Do both posteriors converge to a similar distribution?
+
 
 Yes. At $N = 1000$ they have the same width ($0.0146$ against $0.0145$) and their means differ by $0.004$, a quarter of a posterior width.
 
 The theorem behind it is **Bernstein-von Mises**. Let the tosses be generated with a true value $H_\star \in (0,1)$, and let the prior be continuous and positive at $H_\star$, which is (A4). Then, as $N \to \infty$,
+
 $$\sup_{A}\left|\,P(H \in A \mid x_{1:N}) - \mathcal N\!\left(A;\ \hat H_N,\ \tfrac{1}{N\,I(H_\star)}\right)\right| \xrightarrow{\ P\ } 0, \qquad I(H) = \frac{1}{H(1-H)},$$
+
 where $I$ is the Fisher information of one toss and $\hat H_N = k/N$. Both priors satisfy the hypothesis, so both posteriors approach **the same** Gaussian, and therefore each other, in total variation.
 
 ### 6.2 What does it mean?
+
 
 - **Data dominate.** $\ln p_N(H) = \ln\mathcal L_N(H) + \ln\pi(H) + \text{const}$. The first term is a sum of $N$ terms and grows like $N$, the second does not change. Once $N \gg n_0$ the prior is negligible ([[Prior wash-out and data domination]]).
 - **Agreement between analysts.** Two people who start from different reasonable priors end up with the same posterior. The conclusion becomes a property of the data, which answers the usual objection that Bayesian results are subjective.
 - **What "reasonable" hides.** (i) The prior must be positive at $H_\star$. If $\pi(H_\star) = 0$ then $p_N(H_\star) = 0$ for every $N$, so no amount of data can recover. A prior uniform on $[0.4, 0.6]$ would converge to a spike at $0.4$, the point of its support closest to $0.3$. (ii) The model must be right. If the tosses were correlated, or $H$ drifted, the posterior would still become narrow, but around the wrong value.
 
 ### 6.3 Which converges faster, and why?
+
 
 "Faster" has two meanings, and each prior wins one.
 
@@ -154,6 +189,7 @@ where $I$ is the Fisher information of one toss and $\hat H_N = k/N$. Both prior
 
 ## 7. Exam traps
 
+
 - Sequential updating equals batch updating **because** the likelihood factorises (A2). Say why, do not just assert it.
 - "Converges" is a statement about $N \to \infty$. At $N = 1000$ a quarter of a posterior width of prior memory is still there.
 - A prior that is zero somewhere cannot be corrected by data there.
@@ -161,6 +197,7 @@ where $I$ is the Fisher information of one toss and $\hat H_N = k/N$. Both prior
 - A Gaussian prior on a probability must be truncated to $[0,1]$. Here the truncation is numerically irrelevant, and saying so shows you checked.
 
 ## Related
+
 
 - Next problem [[Homework 02 - Two politicians and sequential testimony]]
 - [[Homework_Problems_and_Solutions\|Older combined solutions file]] (superseded by the 12 notes in this folder)

@@ -20,9 +20,13 @@ where $H_0$ is the **Hubble Constant** (la costante di Hubble), representing the
 
 ### modern values of $H_0$ and the Hubble Tension
 - **Planck CMB (Early Universe, $\Lambda$CDM model)**:
+
   $$H_0 = 67.4 \pm 0.5 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
+
 - **SH0ES / SN Ia (Late Universe, local distance ladder)**:
+
   $$H_0 = 73.04 \pm 1.04 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
+
 this persistent $> 5\sigma$ discrepancy between early-universe and local determinations is the famous **Hubble Tension**.
 
 ---
@@ -32,17 +36,23 @@ this persistent $> 5\sigma$ discrepancy between early-universe and local determi
 Hubble's law does **not** describe galaxies flying through static space away from Earth (Earth is not at any unique cosmic center). 
 instead, general relativity reveals that **the fabric of spacetime itself is expanding uniformly in all directions**:
 - the physical coordinate $\vec{r}(t)$ between two galaxies separated by comoving coordinate $\vec{x}$ is:
+
   $$\vec{r}(t) = a(t) \, \vec{x}$$
+
   where $a(t)$ is the dimensionless **scale factor** of the universe (normalized to $a(t_0) = 1$ today).
 - differentiating with respect to cosmic time $t$:
+
   $$\vec{v} = \frac{d\vec{r}}{dt} = \dot{a}(t) \, \vec{x} = \frac{\dot{a}(t)}{a(t)} \, \vec{r}(t) = H(t) \, \vec{r}$$
+
 yielding Hubble's law with $H(t) \equiv \frac{\dot{a}}{a}$.
 
 ![distancescale-21](../../assets/images/distancescale-21.png)
 
 ### the Hubble time $t_H$
 extrapolating the expansion backwards in time: if expansion were constant, all galaxies would have been on top of each other at time $t_H$:
+
 $$t_H \equiv \frac{1}{H_0} = \frac{1}{70 \text{ km s}^{-1}\text{ Mpc}^{-1}} = \frac{3.086 \times 10^{19}\text{ km}}{70 \text{ km/s}} \approx 4.41 \times 10^{17} \text{ s} \approx 14.0 \text{ billion years}$$
+
 this provides the observational evidence that our universe had a finite beginning: the **Big Bang**.
 
 ---

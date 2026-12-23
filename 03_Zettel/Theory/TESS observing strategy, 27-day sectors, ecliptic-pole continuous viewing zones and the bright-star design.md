@@ -31,7 +31,9 @@ tags:
 
 ## Consequence for periods
 A period needs at least two transits in the window, so in one sector
+
 $$P \lesssim \frac{27\ \text{d}}{2} \approx 13.5\ \text{d}.$$
+
 Longer periods come only from single transits, from revisits a year or more later, or from the polar caps. This is why PLATO, staring for years, dominates the yield beyond about 10 days, see [[PLATO expected yield against Kepler and TESS, noise per hour, long periods and the eta Earth constraint]]. Single transits also leave a poor ephemeris, see [[CHEOPS as a follow-up mission, ephemeris upkeep, TTV discoveries and targets for JWST and Ariel]].
 
 ## Census and Padova pipeline (updated 20 Dec 2026, `lecture_EP_21_12_2026.pdf pp. 18 to 21`)

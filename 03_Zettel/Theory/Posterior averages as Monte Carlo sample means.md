@@ -9,22 +9,33 @@ Almost everything we want from a posterior is an integral, a marginal or an aver
 ## The integrals
 
 Bayes theorem with the evidence written as a normalisation,
+
 $$p(\boldsymbol\theta \mid \boldsymbol{d}) = \frac{\mathcal{L}(\boldsymbol{d} \mid \boldsymbol\theta)\,\pi(\boldsymbol\theta)}{\int \mathcal{L}(\boldsymbol{d} \mid \boldsymbol\theta)\,\pi(\boldsymbol\theta)\,d\boldsymbol\theta} = \frac{\tilde p}{Z_p}, \qquad \tilde p = \mathcal{L}\pi .$$
+
 $Z_p$ is the evidence, written $Z$ like a partition function ([[Statistical mechanics analogy for Bayesian inference, evidence as partition function]]). For maximising, $\tilde p$ is enough. For everything else we need integrals.
 
 - **Marginal** of one parameter, an $(n-1)$ dimensional integral, 999 dimensions for 1,000 parameters,
-$$p(\theta_i) = \int p(\boldsymbol\theta \mid \boldsymbol{d})\, d\theta_1 \cdots d\theta_{i-1}\, d\theta_{i+1} \cdots d\theta_n .$$
+
+  $$p(\theta_i) = \int p(\boldsymbol\theta \mid \boldsymbol{d})\, d\theta_1 \cdots d\theta_{i-1}\, d\theta_{i+1} \cdots d\theta_n .$$
+
 - **Mean and variance**,
-$$\langle \theta_i \rangle = \int \theta_i\, p(\boldsymbol\theta)\, d\boldsymbol\theta, \qquad \langle \theta_i^2 \rangle = \int \theta_i^2\, p(\boldsymbol\theta)\, d\boldsymbol\theta, \qquad \sigma_i^2 = \langle \theta_i^2 \rangle - \langle \theta_i \rangle^2 .$$
+
+  $$\langle \theta_i \rangle = \int \theta_i\, p(\boldsymbol\theta)\, d\boldsymbol\theta, \qquad \langle \theta_i^2 \rangle = \int \theta_i^2\, p(\boldsymbol\theta)\, d\boldsymbol\theta, \qquad \sigma_i^2 = \langle \theta_i^2 \rangle - \langle \theta_i \rangle^2 .$$
+
 - All of them are the **average of some function** $g$ of the parameters,
-$$\langle g(\boldsymbol\theta) \rangle = \int g(\boldsymbol\theta)\, p(\boldsymbol\theta)\, d\boldsymbol\theta, \qquad p = \frac{\tilde p}{Z}.$$
+
+  $$\langle g(\boldsymbol\theta) \rangle = \int g(\boldsymbol\theta)\, p(\boldsymbol\theta)\, d\boldsymbol\theta, \qquad p = \frac{\tilde p}{Z}.$$
 
 ## The Monte Carlo replacement
 
 Suppose we can draw a sample $\boldsymbol\theta_k \sim p(\boldsymbol\theta)$, $k = 1, \dots, N$, of parameter vectors distributed as the normalised posterior. Then by the law of large numbers
+
 $$\langle g(\boldsymbol\theta) \rangle \equiv E[g(\boldsymbol\theta)] \simeq \hat E[g] = \frac{1}{N}\sum_{k=1}^{N} g(\boldsymbol\theta_k), \qquad \hat E \xrightarrow{N \to \infty} E .$$
+
 The error shrinks with the sample size,
+
 $$\frac{\sigma_{\hat E}}{\hat E} \sim \frac{1}{\sqrt N},$$
+
 the Monte Carlo error. It does not depend on the number of parameters ([[Monte Carlo integration and cursed dimensions]]). With $N = 10^4$ points, $1/\sqrt{N} = 0.01$, a relative error of order 1%.
 
 What the sample gives directly.

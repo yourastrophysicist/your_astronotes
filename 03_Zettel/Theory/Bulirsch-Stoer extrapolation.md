@@ -20,8 +20,11 @@ for one macrostep from $t$ to $t + H$:
 
 1. integrate from $t$ to $t + H$ using modified midpoint with $n_1, n_2, n_3, \ldots$ substeps (typical sequence: $n_k = 2k$, so $h_k = H/(2k)$)
 2. build a triangular extrapolation table $T_{k,j}$ via Neville's formula:
-$$T_{k,0} = \text{modified midpoint at } n_k \text{ substeps}$$
-$$T_{k,j} = T_{k,j-1} + \frac{T_{k,j-1} - T_{k-1,j-1}}{(h_{k-j}/h_k)^2 - 1}$$
+
+   $$T_{k,0} = \text{modified midpoint at } n_k \text{ substeps}$$
+
+   $$T_{k,j} = T_{k,j-1} + \frac{T_{k,j-1} - T_{k-1,j-1}}{(h_{k-j}/h_k)^2 - 1}$$
+
 3. continue adding rows until the diagonal $T_{k,k}$ converges to the desired tolerance
 4. the final $T_{k,k}$ is the result for this macrostep, accurate to order $2k$
 

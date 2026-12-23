@@ -9,7 +9,9 @@ With two parameters the credible interval becomes a region of the parameter plan
 ## Definition
 
 The 95% credible region is the domain $\mathcal{D}$ of smallest area that contains the maximum and satisfies
+
 $$\int_{\mathcal{D}} p(A, B \mid \text{data}, I)\, dA\, dB = 0.95.$$
+
 The same construction with 0.68 gives the 68% region. Smallest area at fixed probability content means that the boundary is a contour of constant posterior density, the two dimensional version of the highest posterior density interval.
 
 ## Construction by horizontal cuts
@@ -25,7 +27,9 @@ For a general posterior the integration is numerical. It is feasible on a grid w
 ## Gaussian shortcut
 
 If the posterior is approximated by a bivariate Gaussian ([[Hessian of the log posterior and the parameter covariance matrix]]) the contours are ellipses $Q = k$ with $Q = \boldsymbol\delta^T \Sigma^{-1} \boldsymbol\delta$ and $\boldsymbol\delta = (x - x_0, y - y_0)^T$. Since $Q$ follows a $\chi^2$ distribution with two degrees of freedom, the content inside the contour is
+
 $$P(Q \leq k) = 1 - e^{-k/2},$$
+
 which gives $k = 2.30$ for 68.3%, $k = 5.99$ for 95% and $k = 6.18$ for 95.4%. These standard levels were mentioned in class without the numbers, the values here are the standard ones. The geometry of the ellipse is in [[Error ellipse from the eigenvectors of the precision matrix]].
 
 ## Joint region versus one parameter intervals

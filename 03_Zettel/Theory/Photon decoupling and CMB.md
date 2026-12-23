@@ -9,6 +9,7 @@ when the universe cools below $\sim 0.3$ eV, recombination depletes the free ele
 ## why $T_{\rm dec} \sim 0.3$ eV, not 13.6 eV
 
 same logic as BBN. the rate of Thomson scattering for a photon is
+
 $$\Gamma_\gamma = n_e \sigma_T c$$
 
 where $n_e$ is the free-electron number density and $\sigma_T = 6.65 \times 10^{-25}$ cm$^2$ is the Thomson cross-section.
@@ -16,6 +17,7 @@ where $n_e$ is the free-electron number density and $\sigma_T = 6.65 \times 10^{
 while $X_e \sim 1$ (full ionization, $T \gg 0.3$ eV), $\Gamma_\gamma \gg H$, photons are tightly coupled.
 
 once recombination depletes $n_e$ by orders of magnitude (Saha equation, see [[Saha equation and recombination]]), $\Gamma_\gamma$ drops below $H$ — and **photons decouple**. this happens at:
+
 $$z_{\rm dec} \approx 1100, \qquad T_{\rm dec} \approx 0.27\,\text{eV} \approx 3000\,\text{K}$$
 
 note the temperature is well below the H binding energy of 13.6 eV. why? because there are about $10^9$ photons per baryon, and even small numbers of high-energy photons in the Wien tail can ionize hydrogen. you need $T$ low enough that the Wien-tail population is suppressed below the (small) baryon density. → see [[Saha equation and recombination]].
@@ -27,6 +29,7 @@ note the temperature is well below the H binding energy of 13.6 eV. why? because
 at $z \approx 1100$, photons last scattered off free electrons. since then they free-streamed without interaction. we see them today as the CMB, coming from a 2D shell at $z = 1100$ called the **last scattering surface**.
 
 the comoving distance to the last scattering surface (in flat ΛCDM):
+
 $$d_C(z = 1100) \approx 14\text{ Gpc}$$
 
 the horizon at last scattering subtends about **1° on the sky** today — see [[Standard model problems]].
@@ -36,6 +39,7 @@ the horizon at last scattering subtends about **1° on the sky** today — see [
 ## the CMB temperature today
 
 the photon temperature redshifts as $T \propto 1/a = (1+z)$:
+
 $$T(z) = T_0 (1+z)$$
 
 with $T_0 = 2.725$ K today, this gives $T(z=1100) \approx 3000$ K — close to but slightly above the recombination temperature, consistent with the Saha analysis.

@@ -37,7 +37,9 @@ In Old Javanese charters recording the consecration of temples and royal *sīma*
 
 1. **The Nakṣatra System (Lunar Mansions)**:
    The ecliptic was divided into 27 equal arcs of sidereal longitude:
+
    $$\Delta \lambda = \frac{360^\circ}{27} = 13^\circ 20' = 13.333^\circ$$
+
    Representing the daily sidereal displacement of the Moon against the stellar background. Inscriptions systematically identify which *nakṣatra* the Moon occupied at the moment of the royal ceremony.
 2. **Multi-Parameter Epigraphic Elements**:
    Prasasti records contain up to seven parameters governed strictly by celestial positions:
@@ -61,11 +63,15 @@ Astronomical orientation was directly embedded into the stone architecture of Ja
 
 1. **Cardinal Alignment (Equinoctial Gnomons)**:
    Surveys by Hapsoro (1980s) demonstrated that major 8th-to-10th-century complexes (Prambanan, Sewu, Kalasan, Gunung Wukir) align to cardinal directions within fractions of a degree. Such precision required the Indian circle gnomon method (*śanku*):
+
    $$\tan \theta_{\text{noon}} = \frac{L_{\text{shadow}}}{h_{\text{gnomon}}}$$
+
    tracking the shadow path to establish the true East-West equinoctial line.
 2. **Solsticial Alignment at Candi Cetho**:
    Candi Cetho, a 15th-century terraced sanctuary on the western slope of Mount Lawu (elevation $1,496\text{ m}$), faces an azimuth of:
+
    $$A \approx 287.88^\circ$$
+
    This corresponds precisely to the azimuth of the setting Sun during the summer solsticial window (May and July) for the construction epoch (1451–1470 CE), marking the transition into the dry agricultural season.
 
 ---

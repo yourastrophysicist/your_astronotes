@@ -33,12 +33,16 @@ $$\mathcal{Z} = \int_0^1 \mathcal{L}(X) \, dX$$
 2. **iteration $i$**:
    - find the live point with the lowest likelihood: $\mathcal{L}_i = \min \mathcal{L}(\boldsymbol{\theta})$.
    - record this point and add its contribution to the evidence:
+
      $$\Delta \mathcal{Z}_i = \mathcal{L}_i \Delta X_i, \quad \Delta X_i = \frac{1}{2}(X_{i-1} - X_{i+1})$$
+
    - discard the worst point.
    - sample a **new** point from the prior subject to the strict constraint $\mathcal{L}(\boldsymbol{\theta}_{\text{new}}) > \mathcal{L}_i$.
 3. **prior shrinkage**:
    at each step, the enclosed prior mass shrinks by an exponential factor:
+
    $$X_i = t_i X_{i-1}, \quad \langle \ln t_i \rangle = -\frac{1}{N_{\text{live}}} \implies X_i \approx \exp\left(-\frac{i}{N_{\text{live}}}\right)$$
+
 4. **termination**:
    terminate when the remaining live points contribute negligibly to $\mathcal{Z}$ ($\Delta \mathcal{Z} < \text{tol}$), then recycle the final $K$ live points with uniform shrinkage.
 5. **posteriors "for free"**:

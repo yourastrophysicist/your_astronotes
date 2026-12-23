@@ -7,13 +7,17 @@ in hot enough plasma, **collisional ionisation** by free electrons becomes impor
 ## the rate
 
 per atom, the collisional ionisation rate is:
+
 $$C_i = n_e \int v\,\sigma_{\rm CI}(v)\,f(v)\,dv\quad\text{s}^{-1}$$
 
 with $\sigma_{\rm CI}(v)$ the collisional ionisation cross section and $f(v)$ the Maxwellian. for a Maxwell-Boltzmann at temperature $T_e$:
+
 $$C \approx 6.7 \times 10^7\,\frac{n_e}{T_e^{1/2}}\,\langle\sigma v\rangle\,e^{-\chi/k_BT_e}\,\text{s}^{-1}$$
+
 with $\chi$ the ionisation potential.
 
 approximate "Lotz formula" (Lotz 1968):
+
 $$\sigma_{\rm CI}(E) \approx 4\pi a_0^2\,\sum_i \xi_i\,\frac{R^2}{\chi_i E}\,\ln(E/\chi_i)\quad\text{above threshold}$$
 
 with $\xi_i$ the number of equivalent electrons at level $i$ and $R$ the Rydberg energy.
@@ -52,6 +56,7 @@ in solar / stellar transition regions, $T$ rises from $10^4$ to $10^6$ K over a 
 ## the equilibrium ratio
 
 if photoionisation is absent, the steady-state ratio of two adjacent ionisation stages is set by collisional ionisation balanced by recombination:
+
 $$\frac{n_{i+1}}{n_i} = \frac{C_i}{n_e \alpha_{\rm rec}}$$
 
 solving gives the **collisional ionisation equilibrium (CIE)** abundance vs $T$ for each species. tabulated by SPEX, AtomDB, and CHIANTI.

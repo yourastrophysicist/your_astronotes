@@ -20,16 +20,23 @@ This review synthesizes four decades of theoretical and observational progress o
 
 ## Key Equations & Theoretical Framework
 **Jet power budget**, combining the Blandford-Znajek spin-powered channel and the disk-wind (Blandford-Payne) channel:
+
 $$P_{\mathrm{jet}} = P_{\mathrm{BZ}} + P_{\mathrm{wind}}, \qquad P_{\mathrm{BZ}} \approx \frac{\kappa}{4\pi}\Phi_H^2\Omega_H^2$$
+
 (see [[Blandford_Znajek_1977_Electromagnetic_Extraction_Kerr_BH]] for the full derivation of $\Phi_H$, $\Omega_H$), with the magnetic flux $\Phi_H$ set self-consistently by the accretion flow's ability to advect flux inward against outward diffusion/reconnection — the **magnetically arrested disk (MAD)** state saturates $\Phi_H$ at
+
 $$\phi \equiv \frac{\Phi_H}{\sqrt{\dot{M}r_g^2 c}} \approx 50 \;\;(\text{dimensionless, MAD saturation value from GRMHD simulations})$$
 
 **Jet collimation via hoop stress**: for a force-free, axisymmetric poloidal-toroidal field configuration, the transverse (pinching) magnetic force per unit volume balancing the outflow's tendency to expand is
+
 $$f_{\mathrm{hoop}} = -\frac{B_\phi^2}{4\pi \varpi}, \qquad \varpi = r\sin\theta$$
+
 where $B_\phi$ is the toroidal field component wound up by the differential rotation of the footpoints, and $\varpi$ is the cylindrical radius from the jet axis; equilibrium collimation requires the hoop stress to balance the jet's internal pressure gradient, producing the observed parabolic-to-conical shape transition seen in VLBI jet imaging (e.g. M87).
 
 **Bulk relativistic beaming**, relating observed (Doppler-boosted) and intrinsic jet luminosities:
+
 $$L_{\mathrm{obs}} = \delta^{3+\alpha}\, L_{\mathrm{int}}, \qquad \delta = \frac{1}{\Gamma(1-\beta\cos\theta_{\mathrm{obs}})}$$
+
 where $\delta$ is the Doppler factor, $\Gamma=(1-\beta^2)^{-1/2}$ the bulk Lorentz factor, $\theta_{\mathrm{obs}}$ the angle between the jet axis and the line of sight, and $\alpha$ the spectral index — this is the mechanism responsible for blazar-class one-sided superluminal apparent motions and extreme flux variability when $\theta_{\mathrm{obs}}\lesssim 1/\Gamma$.
 
 **Asymptotic regimes**:

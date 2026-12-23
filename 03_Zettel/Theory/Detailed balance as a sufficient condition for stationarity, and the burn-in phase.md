@@ -9,13 +9,17 @@ The constructive criterion that turns the existence theorem of [[Irreducible, ap
 ## Definition
 
 A Markov chain is **reversible** if there is a distribution $p$ on $\Omega$ such that
+
 $$T(x \mid y)\, p(y) = T(y \mid x)\, p(x) \qquad \forall\, x, y \in \Omega .$$
+
 This is **detailed balance**. The probability flow from $x$ to $y$ equals the flow back. Liguori's analogy is a chemical reaction where the rate of $A \to B$ equals the rate of $B \to A$, which fixes an equilibrium mixture.
 
 ## Proof that it gives stationarity
 
 Sum the left hand side over $y$, use detailed balance, take $p(x)$ out, and use $\sum_y T(y \mid x) = 1$,
+
 $$\sum_{y} T(x \mid y)\, p(y) = \sum_{y} T(y \mid x)\, p(x) = p(x) \sum_{y} T(y \mid x) = p(x) .$$
+
 The first and last terms are the definition of a stationary distribution. So detailed balance is a **sufficient** condition. It shows that a stationary distribution exists and also tells us which one it is.
 
 It is not necessary (chains can be stationary without being reversible), and it does not give convergence by itself. Irreducibility must still be checked, since a rule can satisfy detailed balance on two islands that never connect.

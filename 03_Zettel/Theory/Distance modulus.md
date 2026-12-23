@@ -9,9 +9,11 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 69-72) (der
 ## the derivation
 
 inverse-square law: $F \propto 1/d^2$. take two observers of the same source at distances $d_1$ and $d_2$:
+
 $$\frac{F_1}{F_2} = \left(\frac{d_2}{d_1}\right)^2$$
 
 apply Pogson:
+
 $$m_1 - m_2 = -2.5 \log_{10}(F_1/F_2) = +2.5 \log_{10}(d_1^2/d_2^2) = 5 \log_{10}(d_1/d_2)$$
 
 now define **absolute magnitude** $M$: the magnitude the source would have if placed at $d_{\rm ref} = 10$ pc. setting $d_2 = 10$ pc, $m_2 = M$, $d_1 = d$, $m_1 = m$:
@@ -19,6 +21,7 @@ now define **absolute magnitude** $M$: the magnitude the source would have if pl
 $$\boxed{\, \mu \equiv m - M = 5\log_{10}(d/10\,\text{pc}) = 5\log_{10}(d_{\rm pc}) - 5 \,}$$
 
 equivalently:
+
 $$d = 10^{(\mu + 5)/5}\,\text{pc} = 10^{1 + \mu/5}\,\text{pc}$$
 
 ## benchmark values
@@ -40,9 +43,11 @@ a useful rule of thumb: each $\Delta\mu = 5$ corresponds to factor 10 in distanc
 ## with extinction
 
 dust dims by $A_\lambda$ magnitudes in band $\lambda$. observed magnitude is fainter (larger magnitude) by $A_\lambda$ than what the inverse-square law alone predicts:
+
 $$m_{\rm obs} = m_0 + A_\lambda$$
 
 so the **dust-corrected** distance modulus is:
+
 $$\mu = m_{\rm obs} - M - A_\lambda$$
 
 this is **smaller** than $m_{\rm obs} - M$, hence the inferred distance is **smaller** than the dust-naive estimate. forgetting to correct for $A_\lambda$ overestimates distance.
@@ -54,8 +59,11 @@ quick numerical example: $m_V = 15$, $M_V = 5$, $A_V = 1$.
 ## the cosmological generalisation
 
 at cosmological distances, photons are redshifted (energy loss) and the arrival rate is dilated, so the simple $\mu = 5\log d - 5$ becomes
+
 $$\mu = 5 \log_{10}(d_L/10\,\text{pc})$$
+
 with $d_L$ the **luminosity distance**. for flat $\Lambda$CDM:
+
 $$d_L(z) = (1+z)\,\frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}$$
 
 at low $z$, $d_L \approx cz/H_0$, recovering the Hubble flow. see [[Luminosity distance]] and [[Distance ladder derivations]].

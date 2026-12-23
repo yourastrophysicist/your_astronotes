@@ -11,7 +11,9 @@ Recipe used in DPACP-211, following Lépine & Bongiorno (2007) and El-Badry et a
 2. Run the same pair selection on real and shifted catalogues.
 3. Describe each pair by a vector $x$ of 7 quantities: angular separation, distance, parallax difference uncertainty, local sky density, tangential velocity, parallax difference over error, proper motion difference over error. Rescale each to an order-unity range.
 4. Fit Gaussian KDEs to both sets and take
-$$R(x) = N_\mathrm{chance}(x)/N_\mathrm{candidates}(x).$$
+
+   $$R(x) = N_\mathrm{chance}(x)/N_\mathrm{candidates}(x).$$
+
 5. Average the shifted realisations (DPACP-211 divides the combined density by three) to cut noise.
 
 $R(x)$ is a local contamination fraction. DPACP-211 calls $R < 0.1$ "high confidence". This leaves 426,179 of 2,115,396 GBMS binary candidates within 500 pc. Stricter limits, down to $10^{-10}$, give clean samples out to wide separations.

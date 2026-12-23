@@ -4,6 +4,7 @@ title: "Malavolta 08 - TESS Mission Architecture and Target Pixel Files"
 ---
 # Malavolta 08 — TESS Mission Architecture and Target Pixel Files
 
+
 > **Prof source**: lecture01_TESS_target_pixel_files.pdf (9 pp.)
 
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
@@ -13,9 +14,12 @@ title: "Malavolta 08 - TESS Mission Architecture and Target Pixel Files"
 
 ## The TESS Space Mission
 
+
 The Transiting Exoplanet Survey Satellite (TESS; Ricker et al. 2015) is a NASA Explorer-class space telescope designed to perform an all-sky survey discovering transiting exoplanets around bright, nearby stars ($T < 13.5\text{ mag}$).
 
 ### Orbital and Optical Architecture
+
+
 - **Orbit**: highly elliptical, high-Earth orbit in a $2:1$ orbital resonance with the Moon ($P_{\text{orb}} \approx 13.7\text{ days}$, apogee $\sim 375,000\text{ km}$, perigee $\sim 108,000\text{ km}$). This orbit provides an exceptionally stable thermal environment and unhindered viewing angles, with low radiation outside the Van Allen belts.
 - **Instrument Payload**: four wide-field optical cameras ($f/1.4$, $105\text{ mm}$ pupil aperture).
 - **Total Field of View**: $24^\circ \times 96^\circ$ strip of the sky, oriented along a line of ecliptic longitude.
@@ -26,6 +30,7 @@ The Transiting Exoplanet Survey Satellite (TESS; Ricker et al. 2015) is a NASA E
 ---
 
 ## Target Pixel Files (TPFs)
+
 
 Rather than transmitting full-frame images at high cadence, TESS collects cut-out "postage stamp" sub-arrays around pre-selected targets of high scientific priority.
 - Cadences: 2-minute cadence (standard) and 20-second cadence (fast mode).
@@ -45,6 +50,7 @@ Rather than transmitting full-frame images at high cadence, TESS collects cut-ou
 ---
 
 ## Querying and Parsing TPFs with Python
+
 
 Target Pixel Files are downloaded from the Mikulski Archive for Space Telescopes (MAST) using `astroquery`:
 
@@ -72,6 +78,7 @@ with fits.open('GJ3470_sector44_tp.fits') as hdu:
 
 ## Custom Aperture Mask Definition
 
+
 The pipeline aperture mask (bit value 2 in Extension 2) is designed for general star extraction. In crowded fields or for faint targets, a custom aperture mask can be defined using thresholding:
 
 ```python
@@ -91,15 +98,14 @@ custom_lightcurve = np.nansum(flux[:, custom_mask], axis=1)
 ---
 
 ## Related Notes
+
+
 - [[TESS Target Pixel Files and Custom Aperture Masks]]
 - [[Malavolta 09 - TESS Light Curve Processing and Systematic Correction]]
 - [[Laboratory Exercise - TESS Target Pixel Extraction and Filtering]]
 
-
-
 ## Linked References
+
 
 - [[TESS Target Pixel Files and Custom Aperture Masks]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

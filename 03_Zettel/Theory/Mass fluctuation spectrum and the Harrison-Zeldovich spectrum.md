@@ -33,7 +33,9 @@ the turnover between the two regimes is the maximum of $P(k)$ "on a scale of $30
 1. **mass and scale.** at fixed mean density $M \sim \langle\rho\rangle r^3$, so $r \sim M^{1/3}$.
 2. **power law in $\xi$.** from [1.35], $\xi(r) \propto r^{-(3+n)}$, hence $\xi(M) \propto M^{-(3+n)/3}$.
 3. **variance in mass.** $\xi(M) \propto \sigma^2(R) \propto \sigma^2(M)$, and the rms relative fluctuation is its square root:
-$$\boxed{\,\Delta(M) \equiv \frac{\delta\rho}{\rho}(M) \propto \xi^{1/2}(M) \propto M^{-(3+n)/6}\,} \qquad [1.43]$$
+
+   $$\boxed{\,\Delta(M) \equiv \frac{\delta\rho}{\rho}(M) \propto \xi^{1/2}(M) \propto M^{-(3+n)/6}\,} \qquad [1.43]$$
+
 4. **$n = 1$.** $\Delta(M) \propto M^{-2/3}$.
 
 check, the cosmological principle: $\Delta(M)$ must decrease with $M$ (no divergence on large scales), which needs $n > -3$. both $n = 1$ and $n = -1.2$ satisfy it.
@@ -49,7 +51,9 @@ check, the cosmological principle: $\Delta(M)$ must decrease with $M$ (no diverg
 
 1. **density.** $\Delta^2(k) = k^3P(k)/2\pi^2 \propto k^{3+n}$.
 2. **potential.** Poisson's equation in Fourier space, $k^2\Phi_k \propto \delta_k$, so $P_\Phi \propto k^{-4}P$ and
-$$\Delta^2_\Phi(k) = \frac{1}{2\pi^2}k^3P_\Phi(k) \propto k^{-4}\Delta^2(k) \propto k^{n-1}$$
+
+   $$\Delta^2_\Phi(k) = \frac{1}{2\pi^2}k^3P_\Phi(k) \propto k^{-4}\Delta^2(k) \propto k^{n-1}$$
+
 3. **$n = 1$.** $\Delta^2_\Phi$ is independent of $k$: the potential fluctuation is the same on every scale, finite on both large and small scales (notes p. 1.36).
 
 consequences listed in the notes: a much smaller $n$ would give huge metric perturbations on small scales, collapsing into black holes; $n = 1$ does not diverge on large scales; and (Section 8) the density contrast had the same amplitude on all scales when each scale entered the horizon. it is named after Harrison (1970) and Zel'dovich (1972) (slide 63).

@@ -77,6 +77,7 @@ When an X-ray photon is absorbed in the depletion region:
 	this charge is collected and measured — that is the detector signal
 
 The depletion depth $d$ under reverse bias voltage $V_R$ for a doping concentration $N_D$:
+
 $$d = \sqrt{\frac{2\varepsilon_0 \varepsilon_r V_R}{eN_D}}$$
 
 Increasing the reverse bias → deeper depletion → higher energy photons can be absorbed → better QE at high E

@@ -13,9 +13,13 @@ the professor (Rodighiero slides, Chapter 0, slides 51-52; notes Section 0, pp. 
 ## the general rule
 
 from the notes' definition, for a band at $\nu_0$:
+
 $$K(z) \approx (1+z)\frac{L[\nu_0(1+z)]}{L(\nu_0)}$$
+
 for a local power law $L_\nu \propto \nu^{\gamma}$ ($\gamma$ = slope of $L_\nu$ in frequency):
+
 $$K(z) = (1+z)^{1+\gamma}, \qquad K_{\rm mag} = -2.5(1+\gamma)\log_{10}(1+z)$$
+
 - $\gamma < -1$ (spectrum falling toward higher $\nu$, i.e. the blue side of a peak in $\nu L_\nu$): positive $K_{\rm mag}$, fainter.
 - $\gamma > -1$ (rising toward higher $\nu$): negative $K_{\rm mag}$, brighter.
 
@@ -33,7 +37,9 @@ a typical galaxy SED in $\nu L_\nu$ peaks in the near-IR and falls into the UV, 
 ## sub-mm: negative
 
 the far-IR SED of a star-forming galaxy is thermal dust emission peaking near 100 $\mu$m rest frame. at 850 $\mu$m and $z \approx 0$-$5$ the band sits on the **Rayleigh-Jeans side**, where $L_\nu \propto \nu^{2+\beta}$ ($\beta \approx 1.5$-2 for the dust emissivity). so $\gamma = 2+\beta \approx 3.5$-4 and
+
 $$K(z) = (1+z)^{3+\beta}$$
+
 which grows fast enough to cancel the $1/d_L^2$ dimming over a wide range. once $\nu_0(1+z)$ passes the dust peak the band moves to the Wien side and the flux finally drops.
 
 pure Rayleigh-Jeans blackbody, $\gamma = 2$: $K_{\rm mag} = -7.5\log_{10}(1+z) = -5.8$ mag at $z = 5$ (my check); with $\beta > 0$ even more negative.

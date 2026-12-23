@@ -13,7 +13,9 @@ the **current standard dynamical model**: a flat universe with cold dark matter,
 Wikipedia ([Lambda-CDM model](https://en.wikipedia.org/wiki/Lambda-CDM_model)): "The Lambda-CDM, Lambda cold dark matter, or ΛCDM model is the standard form of the Big Bang theory of cosmology". "the model postulates a cosmological constant, denoted by lambda (Λ), associated with dark energy, cold dark matter, denoted by CDM as well as ordinary matter."
 
 the professor (notes Section 0, p. 0.31, "The current standard dynamical model of the Universe"; Rodighiero slides, Chapter 0, slide 56): "a vast variety of high-precision cosmological observations ... have determined the cosmological parameters to assume the following approximate values":
+
 $$H_0 \simeq 70~\text{km/s/Mpc}, \quad \Omega_m \simeq 0.3, \quad \Omega_\Lambda \simeq 0.7, \quad \Omega_\gamma \simeq 0.001$$
+
 these round values are the ones to use in exam estimates. the $\Omega_\gamma$ value is too large: the CMB gives $\Omega_\gamma \approx 5\times10^{-5}$ and all radiation $\Omega_r \approx 9\times10^{-5}$ (my check, see [[Density parameters]]).
 
 ![obscos notes s0 p031](../../assets/images/obscos_notes_s0_p031.png)
@@ -59,7 +61,9 @@ with BAO added, the curvature is $\Omega_K = 0.0007 \pm 0.0019$ and the age $13.
 ## the Hubble tension
 
 the local distance ladder (SH0ES, Riess et al. 2022):
+
 $$H_0 = 73.04 \pm 1.04~\text{km s}^{-1}\,\text{Mpc}^{-1}$$
+
 disagrees with Planck at about $5\sigma$. proposed fixes include early dark energy, extra relativistic species, or unrecognized ladder systematics.
 
 ## what the professor stresses

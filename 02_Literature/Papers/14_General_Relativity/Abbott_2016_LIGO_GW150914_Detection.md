@@ -20,17 +20,23 @@ This paper reports the first direct detection of gravitational waves: a transien
 
 ## Key Equations & Theoretical Framework
 **Fundamental postulate**: linearized general relativity predicts that any time-varying, non-spherically-symmetric mass-energy distribution radiates gravitational waves, described (in the weak-field, far-field limit) by the transverse-traceless metric perturbation $h_{\mu\nu}$ satisfying the wave equation sourced by the second time derivative of the system's mass quadrupole moment (see [[Quadrupole formula]]):
+
 $$h_{jk}^{TT} = \frac{2G}{c^4 D}\ddot{Q}_{jk}^{TT}(t-D/c)$$
+
 where $D$ is the distance to the source and $Q_{jk}$ the reduced mass quadrupole moment.
 
 **Inspiral frequency evolution**, from the leading-order (quadrupole) gravitational-wave energy-loss formula applied to a compact binary in a slowly shrinking, quasi-circular orbit, giving the characteristic "chirp" — frequency increasing as the orbit decays:
+
 $$\dot{f}_{\rm GW} = \frac{96}{5}\pi^{8/3}\left(\frac{G\mathcal{M}}{c^3}\right)^{5/3}f_{\rm GW}^{11/3}$$
+
 where $\mathcal{M} = (m_1m_2)^{3/5}/(m_1+m_2)^{1/5}$ is the **chirp mass** — the single combination of the two component masses directly measurable from the observed frequency sweep rate alone, independent of the details of either component mass individually.
 
 **Merger and ringdown**: as the orbital separation approaches the ISCO scale (see [[Bardeen_Press_Teukolsky_1972_Rotating_Black_Holes]]), the post-Newtonian inspiral approximation breaks down and the system enters a fully non-linear merger phase, requiring numerical-relativity simulation to predict; the resulting single remnant black hole then "rings down," radiating its remaining asphericity as exponentially damped quasinormal-mode oscillations at a frequency and damping time set purely by the remnant's mass and spin — a direct observational test of the Kerr "no-hair" structure of the remnant.
 
 **Total radiated energy**, obtained by integrating the gravitational-wave luminosity over the observed waveform and comparing initial and final system masses:
+
 $$E_{\rm rad}c^2 = (m_1+m_2)c^2 - M_{\rm f}c^2 \approx 3\,M_\odot c^2$$
+
 peaking at a gravitational-wave luminosity $L_{\rm GW}\sim200\,M_\odot c^2/{\rm s}$ at merger — for a brief instant, exceeding the electromagnetic luminosity of the entire observable universe.
 
 **Asymptotic checks**: at large orbital separation (early inspiral), the post-Newtonian chirp formula above is highly accurate, since the compact objects' relative velocity remains $v/c\ll1$; as the objects approach merger ($v/c\to$ a substantial fraction of unity), post-Newtonian expansion terms of increasingly high order are required, and ultimately full numerical relativity is needed — the excellent agreement between the observed GW150914 waveform and numerical-relativity templates across this entire regime, from early inspiral through ringdown, constitutes a stringent, multi-regime test of general relativity in the previously untested strong-field, highly dynamical regime.

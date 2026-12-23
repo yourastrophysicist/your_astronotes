@@ -8,7 +8,9 @@ Full well capacity defines the maximum quantity of photo-electrons an individual
 
 ## Physical Limits of the Potential Well
 The maximum collected charge $Q_{\text{max}}$ in a MOS capacitor is determined by oxide capacitance $C_{\text{ox}}$, pixel surface area $A_{\text{pix}}$, and gate voltage swing:
+
 $$N_{\text{well}} \approx \frac{C_{\text{ox}} A_{\text{pix}} (V_{\text{high}} - V_{\text{low}})}{q}$$
+
 - Typical scientific CCDs: $N_{\text{well}} \sim 100,000 - 200,000\, e^-$.
 - In ADU units: $\text{Well}_{\text{ADU}} = N_{\text{well}} / g$.
 

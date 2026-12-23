@@ -4,6 +4,7 @@ title: "00_Course_Overview_and_Computational_Laboratories"
 ---
 # Lesson 00 – Course Overview and Computational Laboratories
 
+
 > **Prof source**: POD_CA25_Lecture0.pdf (36 slides) and POD_CA25_Laboratory0.pdf (13 slides)
 
 *Computational Astrophysics, Prof. Tiziano Zingales*  
@@ -12,6 +13,7 @@ title: "00_Course_Overview_and_Computational_Laboratories"
 ---
 
 ## The Role of Simulations in Modern Astrophysics
+
 
 Astrophysics is fundamentally an observational rather than an experimental science. Unlike laboratory physics, where experimental conditions can be precisely controlled, altered, and repeated, astrophysics deals with a single observable universe viewed from a single vantage point. Observations are inherently:
 1. **Time-limited**: Dynamical timescales of astrophysical systems—such as stellar evolution ($10^6 - 10^{10}\text{ yr}$), galaxy collisions ($10^8 - 10^9\text{ yr}$), or cosmological structure formation ($10^{10}\text{ yr}$)—far exceed human observational baselines.
@@ -37,6 +39,7 @@ Numerical simulations bridge the interpretive gap between raw telescope data and
 
 ## Course Structure and Syllabus Pillars
 
+
 The course is divided into three core pedagogical phases, balancing theoretical foundations with software engineering and high-performance computing:
 
 ```mermaid
@@ -46,6 +49,8 @@ flowchart TD
 ```
 
 ### Logistics and Instruction Team
+
+
 - **Instructor**: Prof. Tiziano Zingales
 - **Teaching Assistants**: Bartolomeo Bottazzi Baldi, Riccardo Simonetto
 - **Theory Lectures**: Tuesdays 12:30 – 14:15 (Aula P1C, Edificio Ricci Curbastro)
@@ -54,6 +59,7 @@ flowchart TD
 ---
 
 ## Scientific Software Development Workflow
+
 
 In professional computational astrophysics, practitioners fall along a spectrum:
 - **Code Developers**: Construct numerical engines, design core solvers, optimize low-level performance, and maintain software releases.
@@ -67,6 +73,8 @@ A central objective of this course is transitioning students from passive code r
 3. **Modular Python Architecture**: Rather than writing disjointed, monolithic scripts, all algorithms are structured into an installable, object-oriented Python package following PEP standards (`pyproject.toml` / `setup.py`), complete with tests and documentation.
 
 ### Why Python in Computational Astrophysics?
+
+
 While extreme-scale hydrodynamic and N-body solvers (e.g., GADGET, FLASH, PLUTO, RAMSES) are written in C, C++, or Fortran to maximize bare-metal performance, Python has become the standard interface for scientific analysis, forward modeling, and statistical retrieval pipelines because:
 - **Rapid prototyping cycle**: High-level dynamic syntax allows rapid implementation of physical equations without recompilation overhead.
 - **C/C++ and Fortran bridging**: Heavy numerical loops are offloaded to compiled backends (`numpy`, `scipy`, `cython`, C-extensions) while preserving high-level orchestration in Python.
@@ -82,12 +90,15 @@ While extreme-scale hydrodynamic and N-body solvers (e.g., GADGET, FLASH, PLUTO,
 
 ## Group Development and Examination Structure
 
+
 Students organize into working groups of 3–4 members. The collaborative group develops a modular Python library across two progressive milestones:
 - **Development Module 1 (Mid/Late November)**: Machine learning and regression algorithms applied to light curves and transit detection.
 - **Development Module 2 (Mid/Late December)**: 
 - Atmospheric modeling, radiative transfer calculation, and retrieval analysis interfacing with TauREx.
 
 ### Examination and Grading Scheme
+
+
 The final exam grade is evaluated on a **35-point scale** (scores $> 30$ receive *30 e lode*):
 
 $$\text{Final Grade} = \text{Score}_A + \text{Score}_B + \text{Score}_C$$
@@ -101,15 +112,14 @@ $$\text{Final Grade} = \text{Score}_A + \text{Score}_B + \text{Score}_C$$
 ---
 
 ## Related Notes
+
+
 - [[Computational_Astrophysics_MOC]]
 - [[01_Linux_Containers_and_Docker_Architecture]]
 - [[02_Version_Control_with_Git_and_GitLab]]
 - [[03_Modular_Python_Software_Architecture_and_Packaging]]
 
-
-
 ## Linked References
 
+
 - [[Computational_Astrophysics_MOC]]
-
-

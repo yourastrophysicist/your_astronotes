@@ -26,7 +26,9 @@ the **2175 angstrom bump** is a broad UV absorption feature commonly attributed 
 ## systematic impact on the Hubble constant ($H_0$)
 
 since the Hubble constant is defined as $H_0 = v/d$, systematic errors in distance determination propagate directly into $H_0$. because distance $d$ is derived from the de-reddened distance modulus:
+
 $$d = 10^{(m - M_0 - A_V + 5)/5}$$
+
 overestimating or underestimating $R_V$ (and thus $A_V$) creates systematic distance shifts:
 - **overestimating distances** (e.g. by underestimating $A_V$) $\to$ smaller $H_0$.
 - **underestimating distances** (e.g. by overestimating $A_V$) $\to$ larger $H_0$.

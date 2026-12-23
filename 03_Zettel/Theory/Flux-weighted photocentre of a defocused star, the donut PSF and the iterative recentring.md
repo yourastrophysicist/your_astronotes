@@ -25,7 +25,9 @@ Strong defocus shows the telescope pupil: the star is flat with a small hole in 
 
 ## The photocentre
 Pixels within radius $r$ (15 px in class) of the current guess:
+
 $$x_c = \frac{\sum_i x_i F_i}{\sum_i F_i}, \qquad y_c = \frac{\sum_i y_i F_i}{\sum_i F_i}$$
+
 ```python
 dist = np.sqrt((X - x_guess)**2 + (Y - y_guess)**2)
 sel = dist < 15

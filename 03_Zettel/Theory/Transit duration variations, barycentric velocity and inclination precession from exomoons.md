@@ -27,7 +27,9 @@ $$\mathrm{TDV}(N) = T_{\rm dur}(N) - \langle T_{\rm dur} \rangle.$$
 
 1. **Barycentric velocity variation ($\mathrm{TDV\text{-}V}$, `p. 8`)**. A planet and its moon orbit their common planet-moon barycentre (as Earth does around the Earth-Moon barycentre, mass ratio $1/81.3$). During transit, the planet's sky-projected tangential velocity relative to the star combines the barycentric orbital speed with the planet's own wobble around the planet-moon barycentre. Because maximum radial displacement occurs at quadrature while maximum tangential velocity offset occurs at conjunction, $\mathrm{TDV\text{-}V}$ is **$\pi/2$ ($90^\circ$) out of phase** with the barycentric TTV signal. The amplitude scales with the moon's mass without requiring an external mean-motion resonance, reaching tens of seconds for Earth-mass moons.
 2. **Orbital-plane reorientation ($\mathrm{TDV\text{-}TIP}$, `p. 9`)**. Gravitational torques from an inclined exomoon (or an outer inclined planet) cause nodal precession and inclination nutation $\Delta i(t)$. Because the impact parameter $b = (a\cos i)/R_\star$ sets the transit chord length across the stellar disk,
+
    $$T_{\rm dur}(t) \propto \sqrt{1 - b(t)^2},$$
+
    even a tiny tilt in $i$ shifts the transit chord and produces large, long-timescale duration changes.
 
 ![exo 2025-12-16 p09 tdv](../../assets/images/exo_2025-12-16_p09_tdv.png)

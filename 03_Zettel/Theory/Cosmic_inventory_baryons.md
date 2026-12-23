@@ -22,6 +22,7 @@ methods 3 and 4 are in **excellent agreement** with each other. method 1 histori
 ## the answer
 
 from Planck 2018:
+
 $$\boxed{\,\Omega_b h^2 = 0.0224 \pm 0.0001\,}$$
 
 with $h \approx 0.674$, this gives $\Omega_b \approx 0.049$, about 5% of the critical density.

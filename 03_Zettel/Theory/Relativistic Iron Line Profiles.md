@@ -17,15 +17,21 @@ A ring of disk material at Kerr-metric radius $r$, orbiting at the local Kepleri
 ### 2. Intermediate Steps & Integration
 
 The combined redshift factor for a photon emitted at disk radius $r$, azimuth $\phi$, and received at inclination $i$ is a function $g(r,\phi,i)$ derivable from the Kerr photon geodesic equations, such that the observed photon energy is
+
 $$E_{\rm obs} = g(r,\phi,i)\,E_0$$
+
 For a single narrow ring at radius $r$, integrating the emission over azimuth $\phi\in[0,2\pi)$ produces a characteristic **double-horned** line profile: two peaks corresponding to the maximally blueshifted (disk material moving directly toward the observer) and maximally redshifted (moving directly away) azimuths, with the blue peak *taller* than the red peak because relativistic beaming preferentially enhances flux from the approaching side:
+
 $$\frac{dF}{dE}\bigg|_{\rm ring}(r) \propto g(r,\phi,i)^{3+\Gamma}\Big|_{\phi:\,g(r,\phi,i)E_0=E}$$
+
 where the exponent $3+\Gamma$ (with $\Gamma$ the illuminating continuum's photon index) captures both the relativistic beaming of the reflected flux ($\propto g^3$, from the Lorentz transformation of specific intensity) and the additional blueshift-dependent flux enhancement from the reflected continuum's spectral slope.
 
 ### 3. Final Analytic Expression & Asymptotics
 
 The full observed line profile is obtained by integrating the single-ring profile over the full disk radial range, weighted by the local emissivity $\epsilon(r)$ (typically taken as a power law, $\epsilon(r)\propto r^{-q}$, reflecting the radial dependence of the illuminating coronal flux):
+
 $$\boxed{\, \frac{dF}{dE} \propto \int_{r_{\rm in}}^{r_{\rm out}} \epsilon(r)\, r\,dr \oint d\phi\; g(r,\phi,i)^{3+\Gamma}\,\delta\!\left[E-g(r,\phi,i)E_0\right] \,}$$
+
 The inner radial integration limit $r_{\rm in}$ is set physically by the ISCO (see [[Innermost Stable Circular Orbit ISCO]]) — matter cannot maintain a stable, coherently orbiting reflecting surface any closer in, so the profile's extended red wing is truncated at the redshift corresponding to $g(r_{\rm ISCO},\phi,i)$. Because $r_{\rm ISCO}$ shrinks toward the horizon as black hole spin increases, **a smaller (higher-spin) $r_{\rm ISCO}$ produces a more extended red wing**, reaching deeper gravitational redshifts — this is the physical basis for spin measurement via iron-line fitting.
 
 **Asymptotic checks**:

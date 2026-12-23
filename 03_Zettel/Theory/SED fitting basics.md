@@ -8,10 +8,11 @@ title: "SED fitting basics"
 
 ### the forward model
 
-the core of SED fitting is a forward model mapping a physical parameter vector $\mathbf{\theta} = \{M_\ast, \mathrm{SFR}, \tau, Z, A_V, z\}$ into synthetic photometric fluxes.
+the core of SED fitting is a forward model mapping a physical parameter vector $\mathbf{\theta} = \\{M_\ast, \mathrm{SFR}, \tau, Z, A_V, z\\}$ into synthetic photometric fluxes.
 
 1. **intrinsic composite stellar spectrum**:
    an assumed star formation history $\psi(t)$ and chemical enrichment path $Z(t)$ are convolved with a single stellar population (SSP) library:
+
    $$L_\lambda^{\rm stars}(t) = \int_0^t \psi(t - \tau)\,L_\lambda^{\rm SSP}(\tau, Z(\tau))\,d\tau$$
 
 2. **nebular emission**:
@@ -19,13 +20,18 @@ the core of SED fitting is a forward model mapping a physical parameter vector $
 
 3. **dust attenuation and re-emission**:
    interstellar dust grains absorb and scatter ultraviolet and optical photons according to an effective attenuation curve $k(\lambda)$:
+
    $$L_\lambda^{\rm attenuated} = \left[ L_\lambda^{\rm stars} + L_\lambda^{\rm neb} \right] \cdot 10^{-0.4\,A_\lambda}$$
+
    by the **panchromatic energy balance principle**, the bolometric energy absorbed by dust at short wavelengths must equal the total infrared energy re-radiated thermally at $\lambda \approx 3\text{--}1000\,\mu\mathrm{m}$:
+
    $$L_{\rm dust}^{\rm abs} = \int_0^\infty \left(1 - 10^{-0.4\,A_\lambda}\right) \left[ L_\lambda^{\rm stars} + L_\lambda^{\rm neb} \right] d\lambda \equiv L_{\rm IR}^{\rm dust} = \int_0^\infty L_\lambda^{\rm IR, emit}\,d\lambda$$
 
 4. **synthetic bandpass photometry**:
    the redshifted, dust-attenuated spectrum is passed through the normalized transmission curve $T_X(\lambda)$ of each photometric filter $X$:
+
    $$F_X^{\rm model}(\mathbf{\theta}) = \frac{\int \frac{\lambda}{hc} f_\lambda^{\rm model}(\lambda, \mathbf{\theta})\,T_X(\lambda)\,d\lambda}{\int \frac{\lambda}{hc} T_X(\lambda)\,d\lambda} = \frac{\int f_\nu^{\rm model}(\nu, \mathbf{\theta})\,\frac{T_X(\nu)}{\nu}\,d\nu}{\int \frac{T_X(\nu)}{\nu}\,d\nu}$$
+
    where $f_\nu^{\rm model} = \frac{1+z}{4\pi d_L^2(z)} L_{\nu / (1+z)}$.
 
 ---

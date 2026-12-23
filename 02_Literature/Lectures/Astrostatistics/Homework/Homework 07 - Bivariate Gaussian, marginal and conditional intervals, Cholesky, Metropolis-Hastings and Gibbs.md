@@ -19,6 +19,7 @@ tags:
 
 # Homework 07 - Bivariate Gaussian, marginal and conditional intervals, Cholesky, Metropolis-Hastings and Gibbs
 
+
 > [!abstract] Problem 7 of homework_astrostatistics.pdf
 > Consider a bivariate Gaussian distribution $\mathcal N(\boldsymbol\mu, \Sigma)$, where $\boldsymbol\mu = (4, 2)$, $\Sigma_{11} = 1.44$, $\Sigma_{22} = 0.81$, $\Sigma_{12} = \Sigma_{21} = -0.702$. Assume that such distribution describes the posterior of two parameters $X_1$ and $X_2$. Plot contours of this distribution and tell what are the boundaries of the 95% credible interval for each parameter, after marginalizing over the other. Tell how these boundaries change if, instead of marginalizing, we fix either parameter to a known value. Now, re-obtain the same boundaries via Monte Carlo sampling of the posterior, in three ways. a) By directly drawing values of $(X_1, X_2)$, by means of a Cholesky decomposition of the covariance (check in the literature how to do this). b) Via Metropolis-Hastings sampling of the posterior. c) Via Gibbs sampling of the posterior. In all cases, do not rely on pre-made code, but write your own (you can use libraries to generate known distributions, do Cholesky decomposition, and so on, but you should not use a pre-made library with a command like "Gibbs-sampling"). In all cases, provide final contour plots, and marginalized posteriors. In the MCMC analysis, produce also trace plots to test for convergence of the chains.
 
@@ -49,18 +50,24 @@ tags:
 
 ## Part 1. Analytic answers
 
+
 ### 1.1 The numbers
 
+
 $$\sigma_1 = \sqrt{1.44} = 1.2, \qquad \sigma_2 = \sqrt{0.81} = 0.9, \qquad \rho = \frac{\Sigma_{12}}{\sigma_1\sigma_2} = \frac{-0.702}{1.08} = -0.65 .$$
+
 $$\det\Sigma = 1.44 \times 0.81 - 0.702^2 = 0.673596 > 0, \qquad V \equiv \Sigma^{-1} = \frac{1}{\det\Sigma}\begin{pmatrix} 0.81 & 0.702 \\ 0.702 & 1.44 \end{pmatrix} = \begin{pmatrix} 1.2025 & 1.0422 \\ 1.0422 & 2.1378 \end{pmatrix} .$$
+
 $\Sigma_{11} > 0$ and $\det\Sigma > 0$, so $\Sigma$ is positive definite (Sylvester's criterion) and the density exists. Write $\boldsymbol\delta = \boldsymbol x - \boldsymbol\mu$ and $\chi^2(\boldsymbol x) = \boldsymbol\delta^T V\boldsymbol\delta$, so $p(\boldsymbol x) \propto e^{-\chi^2/2}$.
 
 ### 1.2 Contours, and which $\chi^2$ level encloses which probability
+
 
 > [!note] Lemma 1
 > If $\boldsymbol x \sim \mathcal N(\boldsymbol\mu, \Sigma)$ in two dimensions, then $P(\chi^2 \le q) = 1 - e^{-q/2}$.
 
 *Proof.* Let $\Sigma = LL^T$ (section 2.1) and $\boldsymbol z = L^{-1}\boldsymbol\delta$. Then $\boldsymbol z \sim \mathcal N(\boldsymbol 0, \mathbb 1)$ by the linear map rule of [[Homework 04 - Characteristic function of the multivariate Gaussian\|problem 4]], and $\chi^2 = \boldsymbol\delta^T (LL^T)^{-1}\boldsymbol\delta = \boldsymbol z^T\boldsymbol z = r^2$. In polar coordinates,
+
 $$P(r^2 \le q) = \int_0^{2\pi}\!\!d\theta\int_0^{\sqrt q} \frac{e^{-r^2/2}}{2\pi}\,r\,dr = \left[-e^{-r^2/2}\right]_0^{\sqrt q} = 1 - e^{-q/2} . \qquad\square$$
 
 So the region with probability $P$ is $\chi^2 \le -2\ln(1-P)$, which is $2.30$ for $68.3\%$ and $6.18$ for $95.4\%$. These are ellipses centred on $\boldsymbol\mu$, with axes along the eigenvectors of $V$ and semi-axes $\sqrt{q/v_i}$ for eigenvalues $v_i$ of $V$ ([[Error ellipse from the eigenvectors of the precision matrix]]). They tilt from top left to bottom right because $\rho < 0$.
@@ -69,23 +76,31 @@ So the region with probability $P$ is $\chi^2 \le -2\ln(1-P)$, which is $2.30$ f
 
 ### 1.3 Marginalised 95% intervals
 
+
 > [!note] Lemma 2 (marginal)
 > $X_1 \sim \mathcal N(\mu_1, \Sigma_{11})$. Marginalising keeps the corresponding entries of the **covariance**.
 
 *Proof.* $X_1 = A\boldsymbol x$ with $A = (1\ \ 0)$. By problem 4, section 4, $X_1 \sim \mathcal N(A\boldsymbol\mu, A\Sigma A^T) = \mathcal N(\mu_1, \Sigma_{11})$. $\square$
 
 The 95% central interval of $\mathcal N(m, s^2)$ is $m \pm z_{0.975}\,s$ with $z_{0.975} = 1.95996$. Hence
+
 $$X_1 \in [4 \mp 1.96 \times 1.2] = [1.648,\ 6.352], \qquad X_2 \in [2 \mp 1.96 \times 0.9] = [0.236,\ 3.764] .$$
+
 (For a symmetric unimodal posterior the central interval is also the highest density interval.)
 
 ### 1.4 Fixing the other parameter, conditioning
 
+
 > [!note] Lemma 3 (conditional)
+>
 > $$X_1 \mid X_2 = x_2 \;\sim\; \mathcal N\!\left(\mu_1 + \frac{\Sigma_{12}}{\Sigma_{22}}(x_2 - \mu_2),\ \ \Sigma_{11} - \frac{\Sigma_{12}^2}{\Sigma_{22}}\right), \qquad \Sigma_{11} - \frac{\Sigma_{12}^2}{\Sigma_{22}} = \sigma_1^2(1 - \rho^2) = \frac{1}{V_{11}} .$$
+>
 > Conditioning keeps the corresponding entries of the **precision**.
 
 *Proof.* As a function of $x_1$ at fixed $x_2$, $p(x_1 \mid x_2) \propto p(x_1, x_2)$. Complete the square in $\delta_1$,
+
 $$\chi^2 = V_{11}\delta_1^2 + 2V_{12}\delta_1\delta_2 + V_{22}\delta_2^2 = V_{11}\Big(\delta_1 + \frac{V_{12}}{V_{11}}\delta_2\Big)^2 + \Big(V_{22} - \frac{V_{12}^2}{V_{11}}\Big)\delta_2^2 .$$
+
 The last term does not depend on $x_1$. So $X_1 \mid x_2$ is Gaussian with mean $\mu_1 - (V_{12}/V_{11})\delta_2$ and variance $1/V_{11}$. With the 2D inverse, $V_{11} = \Sigma_{22}/\det\Sigma$ and $V_{12} = -\Sigma_{12}/\det\Sigma$, so $-V_{12}/V_{11} = \Sigma_{12}/\Sigma_{22}$ and $1/V_{11} = \det\Sigma/\Sigma_{22} = \Sigma_{11} - \Sigma_{12}^2/\Sigma_{22}$. $\square$
 
 The same with indices swapped gives $X_2 \mid x_1$. Numbers.
@@ -93,6 +108,7 @@ The same with indices swapped gives $X_2 \mid x_1$. Numbers.
 - $\sigma_{2\mid 1} = 0.9\sqrt{1 - 0.4225} = 0.6839$, and the centre moves by $\Sigma_{12}/\Sigma_{11} = -0.4875$ per unit of $x_1 - 4$.
 
 Fixed at the means,
+
 $$X_1 \mid X_2{=}2 \in [2.213,\ 5.787], \qquad X_2 \mid X_1{=}4 \in [0.660,\ 3.340] .$$
 
 **How the boundaries change, two separate effects.**
@@ -103,32 +119,41 @@ In the figure above the green band is the marginal interval of $X_1$ and the red
 
 ## Part 2. Three samplers, with the reason each one works
 
+
 ### 2.1 a) Direct draws with a Cholesky factor
+
 
 **Algorithm.** Factor $\Sigma = LL^T$ with $L$ lower triangular. Draw $\boldsymbol z \sim \mathcal N(\boldsymbol 0, \mathbb 1)$ (two independent standard normals) and set $\boldsymbol x = \boldsymbol\mu + L\boldsymbol z$.
 
 **Proof that $\boldsymbol x \sim \mathcal N(\boldsymbol\mu, \Sigma)$.** An affine map of a Gaussian vector is Gaussian (problem 4, section 4), with
+
 $$E[\boldsymbol x] = \boldsymbol\mu + L\,E[\boldsymbol z] = \boldsymbol\mu, \qquad \operatorname{Cov}(\boldsymbol x) = L\,E[\boldsymbol z\boldsymbol z^T]\,L^T = LL^T = \Sigma . \qquad\square$$
+
 Any $A$ with $AA^T = \Sigma$ works (for example $O\Lambda^{1/2}$ from the eigen decomposition). Cholesky exists and is unique with positive diagonal for every positive definite $\Sigma$, and it is the cheapest and most stable choice.
 
-**The factor by hand.** $L = \begin{pmatrix} L_{11} & 0 \\ L_{21} & L_{22}\end{pmatrix}$, and $LL^T = \Sigma$ reads $L_{11}^2 = \Sigma_{11}$, $L_{21}L_{11} = \Sigma_{21}$, $L_{21}^2 + L_{22}^2 = \Sigma_{22}$. So
+**The factor by hand.** $L = \begin{pmatrix} L_{11} & 0 \\\\ L_{21} & L_{22}\end{pmatrix}$, and $LL^T = \Sigma$ reads $L_{11}^2 = \Sigma_{11}$, $L_{21}L_{11} = \Sigma_{21}$, $L_{21}^2 + L_{22}^2 = \Sigma_{22}$. So
+
 $$L_{11} = 1.2, \qquad L_{21} = -0.702/1.2 = -0.585, \qquad L_{22} = \sqrt{0.81 - 0.342225} = 0.68394,$$
+
 the same as `np.linalg.cholesky`. Read it as $x_1 = 4 + 1.2\,z_1$ and $x_2 = 2 - 0.585\,z_1 + 0.684\,z_2$. The second coordinate copies part of the first, which is what builds the correlation.
 
 The draws are independent, so there is no burn-in and no autocorrelation. This is the reference.
 
 ### 2.2 b) Metropolis-Hastings
 
+
 **Algorithm** (as taught on 21 and 26 October). From the current state $\boldsymbol x$,
 1. propose $\boldsymbol y = \boldsymbol x + s\,\boldsymbol z$, $\boldsymbol z \sim \mathcal N(\boldsymbol 0, \mathbb 1)$, a symmetric proposal $Q(\boldsymbol y \mid \boldsymbol x) = Q(\boldsymbol x \mid \boldsymbol y)$,
-2. accept with probability $\alpha(\boldsymbol y \mid \boldsymbol x) = \min\{1,\ \tilde p(\boldsymbol y)/\tilde p(\boldsymbol x)\}$. In code, accept if $\ln u < \ln\tilde p(\boldsymbol y) - \ln\tilde p(\boldsymbol x)$ with $u \sim U(0,1)$. Only the unnormalised $\ln\tilde p = -\chi^2/2$ is needed,
+2. accept with probability $\alpha(\boldsymbol y \mid \boldsymbol x) = \min\\{1,\ \tilde p(\boldsymbol y)/\tilde p(\boldsymbol x)\\}$. In code, accept if $\ln u < \ln\tilde p(\boldsymbol y) - \ln\tilde p(\boldsymbol x)$ with $u \sim U(0,1)$. Only the unnormalised $\ln\tilde p = -\chi^2/2$ is needed,
 3. if rejected, stay, and **record the current point again**.
 
 > [!note] Proposition 4 (detailed balance)
 > For $\boldsymbol y \neq \boldsymbol x$ the transition density is $T(\boldsymbol y \mid \boldsymbol x) = Q(\boldsymbol y \mid \boldsymbol x)\,\alpha(\boldsymbol y \mid \boldsymbol x)$, and $T(\boldsymbol y \mid \boldsymbol x)\,p(\boldsymbol x) = T(\boldsymbol x \mid \boldsymbol y)\,p(\boldsymbol y)$.
 
-*Proof.* For $a, b > 0$, $\min\{1, a/b\} = \min\{a, b\}/b$. With $a = p(\boldsymbol y)Q(\boldsymbol x \mid \boldsymbol y)$ and $b = p(\boldsymbol x)Q(\boldsymbol y \mid \boldsymbol x)$ (the general Hastings ratio, which reduces to $p(\boldsymbol y)/p(\boldsymbol x)$ for symmetric $Q$),
+*Proof.* For $a, b > 0$, $\min\\{1, a/b\\} = \min\\{a, b\\}/b$. With $a = p(\boldsymbol y)Q(\boldsymbol x \mid \boldsymbol y)$ and $b = p(\boldsymbol x)Q(\boldsymbol y \mid \boldsymbol x)$ (the general Hastings ratio, which reduces to $p(\boldsymbol y)/p(\boldsymbol x)$ for symmetric $Q$),
+
 $$T(\boldsymbol y \mid \boldsymbol x)\,p(\boldsymbol x) = Q(\boldsymbol y \mid \boldsymbol x)\,p(\boldsymbol x)\,\frac{\min\{a, b\}}{p(\boldsymbol x)Q(\boldsymbol y \mid \boldsymbol x)} = \min\{p(\boldsymbol y)Q(\boldsymbol x \mid \boldsymbol y),\ p(\boldsymbol x)Q(\boldsymbol y \mid \boldsymbol x)\},$$
+
 which is symmetric under $\boldsymbol x \leftrightarrow \boldsymbol y$. $\square$
 
 Detailed balance implies stationarity, $\int T(\boldsymbol y \mid \boldsymbol x)p(\boldsymbol x)\,d\boldsymbol x = p(\boldsymbol y)$ (the rejection part of the kernel balances trivially). The Gaussian proposal has positive density everywhere, so the chain is irreducible, and rejections have positive probability, so it is aperiodic. Under these conditions the chain converges to $p$ and sample averages converge to posterior expectations (the ergodic theorem quoted in class on 21 October). Only ratios of $p$ enter, so the evidence is never needed.
@@ -149,8 +174,11 @@ $\tau_{\rm int}$ is the integrated autocorrelation time, $\tau_{\rm int} = 1 + 2
 
 ### 2.3 c) Gibbs sampling
 
+
 **Algorithm.** Alternate exact draws from the two full conditionals of Lemma 3,
+
 $$x_1^{(t+1)} \sim \mathcal N\!\left(4 - 0.8667\,(x_2^{(t)} - 2),\ 0.9119^2\right), \qquad x_2^{(t+1)} \sim \mathcal N\!\left(2 - 0.4875\,(x_1^{(t+1)} - 4),\ 0.6839^2\right) .$$
+
 Every draw is kept, there is no accept or reject step. The draw of $x_2$ uses the **new** $x_1^{(t+1)}$. In class he called this the crucial detail, the sampling version of Gauss-Seidel against Jacobi.
 
 > [!note] Proposition 5 (each Gibbs half step leaves $p$ invariant)
@@ -161,14 +189,21 @@ Every draw is kept, there is no accept or reject step. The draw of $x_2$ uses th
 A full sweep is the composition of two kernels that each leave $p$ invariant, so it leaves $p$ invariant. Equivalently, each half step is a Metropolis-Hastings move whose proposal is the exact conditional, and its Hastings ratio is identically 1. In class he added that the sequential scan does not by itself satisfy detailed balance (the sweep $1 \to 2$ is not the reverse of $2 \to 1$), a random scan does, and stationarity of the sequential scan is shown by the invariance argument above instead.
 
 **How fast it mixes, computed exactly.** One sweep gives
+
 $$\delta_1^{(t+1)} = \frac{\Sigma_{12}}{\Sigma_{22}}\,\delta_2^{(t)} + \varepsilon_1, \qquad \delta_2^{(t)} = \frac{\Sigma_{12}}{\Sigma_{11}}\,\delta_1^{(t)} + \varepsilon_2,$$
+
 with independent zero mean Gaussian noises. Substituting the second into the first, $\delta_1$ is an AR(1) process with coefficient
+
 $$a = \frac{\Sigma_{12}}{\Sigma_{22}}\cdot\frac{\Sigma_{12}}{\Sigma_{11}} = \rho^2 = 0.4225 .$$
+
 An AR(1) process has autocorrelation $\rho(k) = a^k$, so
+
 $$\tau_{\rm int} = 1 + 2\sum_{k\ge1}a^k = \frac{1 + a}{1 - a} = \frac{1.4225}{0.5775} = 2.46 .$$
+
 The script measures $2.4$. This makes the weak point of Gibbs mentioned in class quantitative. As $\lvert\rho\rvert \to 1$ (a degeneracy), $\tau_{\rm int} \to \infty$, because each conditional is a thin slice and the chain zig-zags slowly along the ridge. At $\rho = -0.65$ Gibbs is still five to six times more efficient than tuned Metropolis-Hastings.
 
 ## Part 3. Results
+
 
 | method | $X_1$ 95% | $X_2$ 95% | mean | covariance ($\Sigma_{11}, \Sigma_{12}, \Sigma_{22}$) | $\tau_{\rm int}(X_1)$ |
 | :--- | :---: | :---: | :---: | :---: | ---: |
@@ -187,6 +222,7 @@ Left column, 68% and 95% contours of the 2D histogram of the samples, analytic e
 
 ## Part 4. Trace plots and convergence
 
+
 ![hw07 trace plots](../../../../assets/images/hw07_trace_plots.png)
 
 Both chains start at $(0, -2)$, about $3.3\sigma$ from the mean in $X_1$ and $4.4\sigma$ in $X_2$. Reading the trace plots as in class.
@@ -203,6 +239,7 @@ Both samplers forget the start, Gibbs within about 30 steps, Metropolis-Hastings
 
 ## Part 5. Exam traps
 
+
 - Marginal error uses $\Sigma_{ii}$, conditional error uses $1/V_{ii}$. Quoting $1/\sqrt{V_{11}}$ as "the error on $X_1$" understates it by the factor $\sqrt{1-\rho^2}$.
 - Conditioning moves the centre, marginalising does not ([[Conditioning shifts the mean, marginalising does not]]).
 - The 95% joint contour ($\chi^2 = 5.99$) does not project onto the 95% marginal interval ($\chi^2 = 3.84$). The 2D region is larger.
@@ -212,5 +249,6 @@ Both samplers forget the start, Gibbs within about 30 steps, Metropolis-Hastings
 - Burn-in samples are thrown away before any histogram or average.
 
 ## Related
+
 
 - Previous [[Homework 06 - The characteristic function of a Gaussian is a Gaussian]], next [[Homework 08 - Template fitting and the generalised least squares amplitudes]]

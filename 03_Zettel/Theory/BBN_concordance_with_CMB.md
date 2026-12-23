@@ -11,6 +11,7 @@ this concordance is one of the strongest validations of the standard hot Big Ban
 ## the two measurements
 
 from **CMB** (Planck 2018):
+
 $$\Omega_b h^2 = 0.0224 \pm 0.0001$$
 
 from the height of the acoustic peaks in the CMB temperature power spectrum, which is set by the baryon-photon fluid dynamics before recombination.
@@ -18,6 +19,7 @@ from the height of the acoustic peaks in the CMB temperature power spectrum, whi
 ![bbn-46](../../assets/images/bbn-46.png)
 
 from **BBN** (Cooke et al. 2018, primarily from D/H in high-z quasar absorbers):
+
 $$\Omega_b h^2 = 0.0224 \pm 0.0001$$
 
 from the abundance of light elements forged when the universe was three minutes old.

@@ -3,6 +3,7 @@ layout: "default"
 title: "Source function"
 ---
 the **source function** $S_\nu$ is the ratio of emission to absorption coefficient at a given frequency:
+
 $$\boxed{\, S_\nu \equiv j_\nu / \kappa_\nu \,}$$
 
 it has units of intensity (erg s$^{-1}$ cm$^{-2}$ Hz$^{-1}$ sr$^{-1}$), and is the local "thermal" intensity that the gas would radiate if optically thick at that $\nu$. central in the radiative-transfer equation.
@@ -10,7 +11,9 @@ it has units of intensity (erg s$^{-1}$ cm$^{-2}$ Hz$^{-1}$ sr$^{-1}$), and is t
 ## why it appears
 
 the radiative-transfer equation
+
 $$\frac{dI_\nu}{d\tau_\nu} = -I_\nu + S_\nu$$
+
 shows that the intensity relaxes toward $S_\nu$ as $\tau$ grows. equilibrium ($dI/d\tau = 0$): $I_\nu = S_\nu$.
 
 so:
@@ -20,6 +23,7 @@ so:
 ## the LTE limit
 
 in **local thermodynamic equilibrium** (LTE), populations follow Boltzmann + Saha at the local $T$, and detailed balance enforces:
+
 $$S_\nu^{\rm LTE} = B_\nu(T) = \frac{2h\nu^3}{c^2}\,\frac{1}{e^{h\nu/k_BT} - 1}$$
 
 so in LTE, $S_\nu$ is the Planck function at the local temperature. this is the most-used assumption for stellar photospheres. valid where collisions are fast enough that populations relax to LTE.
@@ -27,7 +31,9 @@ so in LTE, $S_\nu$ is the Planck function at the local temperature. this is the 
 ## the non-LTE regime
 
 in **non-LTE** (NLTE), populations don't track local $T$; they are set by the radiation field as well as collisions. then $S_\nu$ is **not** $B_\nu(T)$, and must be computed self-consistently with the populations:
+
 $$S_\nu = \frac{2h\nu^3/c^2}{n_l g_u/(n_u g_l) - 1}$$
+
 in terms of the populations of upper $u$ and lower $l$ levels of the line.
 
 NLTE matters in:
@@ -41,11 +47,15 @@ at the cost of more computation, modern atmospheric codes (NLTE versions of TLUS
 ## scattering
 
 if scattering dominates over absorption, $S_\nu$ is **not** $B_\nu$ even if collisions thermalise populations. for pure scattering:
+
 $$S_\nu = J_\nu = \frac{1}{4\pi}\int I_\nu\,d\Omega$$
+
 the mean intensity. scattering doesn't add or remove energy, just redirects.
 
 partial scattering (continuum + line scattering both present) gives a mixed source function:
+
 $$S_\nu = (1-\omega) B_\nu + \omega J_\nu$$
+
 with $\omega$ the scattering fraction (albedo).
 
 <!-- spec-figures -->

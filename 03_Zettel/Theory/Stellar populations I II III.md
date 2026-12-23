@@ -41,6 +41,7 @@ measuring stellar velocity dispersions demonstrates that the two populations hav
 ## cosmic chemical evolution and Population III
 
 metallicity is defined astrophysically as the mass fraction of all elements heavier than Helium ($Z \equiv M_{\text{metals}}/M_{\text{total}}$):
+
 $$[\text{Fe}/\text{H}] \equiv \log_{10}\left(\frac{N_{\text{Fe}}}{N_{\text{H}}}\right)_* - \log_{10}\left(\frac{N_{\text{Fe}}}{N_{\text{H}}}\right)_\odot$$
 
 because Big Bang nucleosynthesis produced strictly Hydrogen ($75\%$) and Helium ($25\%$) with only trace Lithium ($Z = 0$), the chemical enrichment of the Universe proceeds unidirectionally via stellar nucleosynthesis:

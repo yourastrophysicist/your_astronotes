@@ -13,6 +13,7 @@ a point $P$ on a unit sphere can be parametrized by two angles:
 - $\psi$: counter-clockwise angle from the positive $x$-axis along the equatorial plane
 
 so on a unit sphere
+
 $$x = \cos\psi\cos\theta, \quad y = \sin\psi\cos\theta, \quad z = \sin\theta$$
 
 now consider a second system $(x', y', z')$ obtained by rotating around the $x$-axis by an angle $\chi$:
@@ -24,17 +25,23 @@ now consider a second system $(x', y', z')$ obtained by rotating around the $x$-
 ## the cartesian rotation around the x-axis
 
 rotating around the $x$-axis by $\chi$:
+
 $$x' = x, \qquad y' = y\cos\chi + z\sin\chi, \qquad z' = z\cos\chi - y\sin\chi$$
 
 substituting the angular form of $(x, y, z)$:
+
 $$x' = \cos\psi'\cos\theta' = \cos\psi\cos\theta$$
+
 $$y' = \sin\psi'\cos\theta' = \sin\psi\cos\theta\cos\chi + \sin\theta\sin\chi$$
+
 $$z' = \sin\theta' = \sin\theta\cos\chi - \sin\chi\sin\psi\cos\theta$$
 
 these are the **three master equations** of spherical trigonometry. every rotation in spherical astronomy is one of these three lines:
 
 $$\boxed{\,\cos\psi'\cos\theta' = \cos\psi\cos\theta\,}$$
+
 $$\boxed{\,\sin\psi'\cos\theta' = \sin\psi\cos\theta\cos\chi + \sin\theta\sin\chi\,}$$
+
 $$\boxed{\,\sin\theta' = \sin\theta\cos\chi - \sin\chi\sin\psi\cos\theta\,}$$
 
 useful for coordinate transformations.
@@ -50,13 +57,17 @@ now reinterpret the same setup as a spherical triangle on the celestial sphere, 
 ![sphereastro-13](../../assets/images/sphereastro-13.png)
 
 reading the triangle:
+
 $$\psi = A - 90°, \qquad \theta = 90° - b, \qquad \chi = c$$
+
 $$\psi' = 90° - B, \qquad \theta' = 90° - a$$
 
 substituting into the master equations and using $\cos(90° - x) = \sin x$, $\sin(90° - x) = \cos x$:
 
 $$\cos(90° - B)\cos(90° - a) = \cos(A - 90°)\cos(90° - b)$$
+
 $$\sin(90° - B)\cos(90° - a) = \sin(A - 90°)\cos(90° - b)\cos c + \sin(90° - b)\sin c$$
+
 $$\sin(90° - a) = -\sin(A - 90°)\cos(90° - b)\sin c + \sin(90° - b)\cos c$$
 
 ![sphereastro-14](../../assets/images/sphereastro-14.png)
@@ -64,7 +75,9 @@ $$\sin(90° - a) = -\sin(A - 90°)\cos(90° - b)\sin c + \sin(90° - b)\cos c$$
 cleaning up:
 
 $$\sin B \sin a = \sin A \sin b$$
+
 $$\cos B \sin a = -\cos A \sin b \cos c + \cos b \sin c$$
+
 $$\cos a = \cos A \sin b \sin c + \cos b \cos c$$
 
 ---
@@ -72,9 +85,11 @@ $$\cos a = \cos A \sin b \sin c + \cos b \cos c$$
 ## the sine rule on the sphere
 
 permuting the indices of the first equation gives
+
 $$\sin C \sin b = \sin B \sin c, \qquad \sin A \sin c = \sin C \sin a$$
 
 stitching them together:
+
 $$\boxed{\,\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}\,}$$
 
 this is the spherical analog of the planar sine rule. useful for computing distances (i.e. arc lengths) between points on the sphere when the angles are known.
@@ -86,10 +101,13 @@ this is the spherical analog of the planar sine rule. useful for computing dista
 ## the cosine rule on the sphere
 
 the third equation,
+
 $$\cos a = \cos A \sin b \sin c + \cos b \cos c$$
 
 is the **spherical cosine rule**. by permuting indices we can produce two more variants:
+
 $$\cos b = \cos B \sin a \sin c + \cos a \cos c$$
+
 $$\cos c = \cos C \sin a \sin b + \cos a \cos b$$
 
 useful for computing angular distance between two points whose angular position is known in some shared frame.

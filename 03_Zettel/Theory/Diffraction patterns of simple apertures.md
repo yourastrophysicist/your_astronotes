@@ -11,6 +11,7 @@ the standard Fraunhofer-diffraction patterns. each one shows up somewhere in int
 aperture: width $a$, infinitely tall.
 
 intensity:
+
 $$I(\theta) \propto \text{sinc}^2\!\left(\frac{\pi a \sin\theta}{\lambda}\right)$$
 
 with $\text{sinc}(x) = \sin x/x$.
@@ -20,6 +21,7 @@ first null at $\sin\theta = \lambda/a$, i.e. $\theta \approx \lambda/a$ for smal
 ## rectangular aperture
 
 width $a \times b$. intensity:
+
 $$I(\theta_x, \theta_y) \propto \text{sinc}^2(\pi a \theta_x/\lambda) \cdot \text{sinc}^2(\pi b \theta_y/\lambda)$$
 
 independent in two directions. resolution different along the two axes if $a \neq b$.
@@ -43,6 +45,7 @@ this is what the PSF of HST or any ideal circular telescope looks like.
 ## double slit (Young)
 
 slit width $a$, separation $d$:
+
 $$I(\theta) \propto \text{sinc}^2(\pi a \theta/\lambda) \cdot \cos^2(\pi d \theta/\lambda)$$
 
 a sinc² envelope (each slit's diffraction) modulating cosine² fringes (interference between the two slits).
@@ -52,6 +55,7 @@ fringe spacing: $\Delta\theta = \lambda/d$.
 ## N-slit grating
 
 $N$ slits, each width $a$, separation $d$:
+
 $$I(\theta) \propto \text{sinc}^2(\pi a \theta/\lambda) \cdot \frac{\sin^2(N \pi d \theta/\lambda)}{\sin^2(\pi d \theta/\lambda)}$$
 
 sharp peaks ("principal maxima") at $\theta = m \lambda/d$ for integer $m$, with width $\sim \lambda/(Nd)$. the more slits, the sharper the peaks.
@@ -63,6 +67,7 @@ this is how *spectrographs* work: a grating with thousands of slits separates wa
 a circular aperture of diameter $D$ with a central obstruction of diameter $\epsilon D$ (the secondary mirror).
 
 intensity:
+
 $$I(\theta) \propto \left[\frac{2 J_1(\pi D \theta/\lambda)}{\pi D \theta/\lambda} - \epsilon^2 \frac{2 J_1(\pi \epsilon D \theta/\lambda)}{\pi \epsilon D \theta/\lambda}\right]^2 / (1 - \epsilon^2)^2$$
 
 central obstruction:
@@ -74,9 +79,11 @@ a Cassegrain telescope with $\epsilon \approx 0.3$ has $\sim 8\%$ first-side-lob
 ## Gaussian aperture
 
 if the aperture amplitude is Gaussian rather than uniform:
+
 $$A(r) = e^{-r^2/2 w^2}$$
 
 the diffraction pattern is also Gaussian:
+
 $$I(\theta) \propto e^{-\pi^2 w^2 \theta^2/\lambda^2}$$
 
 no side lobes. the "ideal" PSF for high-contrast imaging, at the cost of 50% of the light. this is what **apodization** with a Gaussian mask achieves.
@@ -98,6 +105,7 @@ $N$ subapertures (diameter $D$ each) at arbitrary positions $\mathbf r_i$ in the
 $$\tilde A(\mathbf u) = \tilde A_{\rm sub}(\mathbf u) \cdot \sum_i e^{-2\pi i \mathbf r_i \cdot \mathbf u}$$
 
 intensity:
+
 $$I(\mathbf u) \propto \lvert \tilde A_{\rm sub}\rvert^2 \cdot \left\lvert\sum_i e^{-2\pi i \mathbf r_i \cdot \mathbf u}\right\rvert^2$$
 
 the second factor is a function of the **array geometry**. its peaks are at the spatial frequencies $\mathbf u$ such that all sub-apertures interfere constructively. these peaks form the **(u, v) coverage** of the array.

@@ -93,6 +93,7 @@ $$S_\nu = \int B_\nu \, d\Omega$$
 units: **Jansky** = $10^{-26}$ W m$^{-2}$ Hz$^{-1}$. a typical bright radio source has $S \sim$ Jy. weak ones $\sim$ μJy.
 
 conversion to brightness temperature for a source filling a beam:
+
 $$T_b = \frac{\lambda^2 S_\nu}{2 k_B \Omega_{\rm beam}}$$
 
 with $\Omega_{\rm beam}$ the beam solid angle.

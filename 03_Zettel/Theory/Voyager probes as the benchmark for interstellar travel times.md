@@ -36,13 +36,17 @@ tags:
 
 ## The arithmetic
 Light time. One astronomical unit is 499 light seconds, so
+
 $$t = \frac{d}{c} = 172.4 \times 499\ \text{s} = 8.60 \times 10^4\ \text{s} = 23.9\ \text{h}.$$
+
 Voyager 1 will be one full light day away (173.1 AU) within a few months of the lecture.
 
 Speed. Voyager 1 recedes at about 17 km/s, which is 3.6 AU per year.
 
 Travel time to the distance of Proxima Centauri (4.24 light years, or $2.68 \times 10^5$ AU),
+
 $$t = \frac{2.68 \times 10^5\ \text{AU}}{3.6\ \text{AU/yr}} \simeq 7.5 \times 10^4\ \text{yr}.$$
+
 This is the 75,000 years quoted in class. Voyager 1 is not travelling in that direction, so it will never arrive there.
 
 ## Why it matters for exoplanets

@@ -4,8 +4,6 @@ title: "04_Atlas Hub"
 ---
 # 04_Atlas — Master Maps of Content Hub (Academic Scope: Semesters 1 – 3)
 
-My own writing for every exam course lives in 00 Start Here.
-
 Welcome to the central cartography of the astrophysics second brain. This directory organizes the entire Master's in Astrophysics and Cosmology curriculum at the Università degli Studi di Padova across foundational coursework and advanced specializations.
 
 ---

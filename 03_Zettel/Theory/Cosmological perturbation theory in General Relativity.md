@@ -19,6 +19,7 @@ By invoking the spatial rotational symmetry of the background, perturbations dec
 ## key derivation & equations
 
 The perturbed line element in conformal time $\tau$ is:
+
 $$ds^2 = a^2(\tau)\left[ -(1 + 2\psi)d\tau^2 + 2 w_i d\tau dx^i + \left((1 - 2\phi)\delta_{ij} + 2 \chi_{ij}\right) dx^i dx^j \right]$$
 
 ### Scalar-Vector-Tensor (SVT) decomposition
@@ -31,6 +32,7 @@ Total degrees of freedom:
 * **Tensors (2)**: $h_{ij}$ (gravitational waves)
 
 The linearized Einstein tensor is:
+
 $$\delta G^\mu_\nu = 8\pi G\, \delta T^\mu_\nu$$
 
 ---

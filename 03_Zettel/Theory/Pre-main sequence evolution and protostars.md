@@ -17,7 +17,9 @@ the core collapses rapidly on the dynamical timescale $t_{\text{ff}} \approx 10^
 once the core becomes optically thick, trapped radiation heats the gas, establishing hydrostatic equilibrium. the object is now a **protostar**, embedded in an infalling circumstellar envelope and rotating accretion disk (observed in sub-mm by ALMA).
 
 Chushiro Hayashi (1961) showed that a fully convective star has a nearly constant effective temperature:
+
 $$T_{\text{eff}} \approx 3000 - 4500 \text{ K}$$
+
 the protostar contracts along a nearly vertical path downward in the HR diagram called the **Hayashi track**:
 - radius $R$ decreases substantially.
 - $T_{\text{eff}} \approx \text{constant}$.

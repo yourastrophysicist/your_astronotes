@@ -4,6 +4,7 @@ title: "Homework_Problems_and_Solutions"
 ---
 # Astrostatistics Homework Problems and Complete Solutions
 
+
 Graduate problem set solutions in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 Prof source homework_astrostatistics.pdf
@@ -16,11 +17,16 @@ Prof source homework_astrostatistics.pdf
 
 ## Problem 1. Sequential Bayesian Updating in Coin Tossing
 
+
 ### Statement
+
+
 Consider the coin tossing example discussed in the first lecture. Simulate 1000 tosses of the coin, setting the true probability of heads to $H = 0.3$. Consider a uniform prior on $H$ and update the posterior at each toss. Plot the resulting posterior after 1, 50, 100, 300, 700, and 1000 tosses. Repeat the simulated experiment by setting a Gaussian prior centered at $H = 0.5$, with standard deviation $\sigma = 0.1$.
 Do both posteriors converge to a similar distribution in the end? What does that mean? Which posterior converges faster and why?
 
 ### Analytical Solution
+
+
 Let $H \in [0, 1]$ denote the unknown bias of the coin. In a sequence of $N$ independent tosses resulting in $k$ heads and $N - k$ tails, the likelihood is given by the Binomial distribution
 
 $$\mathcal{L}(H) \propto H^k (1 - H)^{N - k}$$
@@ -87,13 +93,18 @@ plt.show()
 
 ## Problem 2. Politician Credibility and Sequential Testimony
 
+
 ### Statement
+
+
 Politician A makes a statement about proposition $S$ you knew nothing about before. Assume your starting prior on $S$ is uniform with $0.5$ probability of $S$ being true or false. Update your probability of $S$ being true knowing that you trust Mr. A to tell the truth with probability $P(A_T) = 4/5$.
 At this point Mr. B, another politician, declares that he agrees with Mr. A on $S$ being true. You trust Mr. B much less, and believe that the probability of him lying is $P(B_L) = 3/4$.
 What is your final degree of belief in proposition $S$?
 
 ### Analytical Solution
-Let $S \in \{T, F\}$ denote the truth of the proposition, with prior $P(S = T) = P(S = F) = 0.5$.
+
+
+Let $S \in \\{T, F\\}$ denote the truth of the proposition, with prior $P(S = T) = P(S = F) = 0.5$.
 
 First update (Politician A asserts $S = T$).
 Let $E_A$ denote the event that Politician A declares $S = T$.
@@ -126,11 +137,16 @@ Conclusion. Because Politician B is habitual in lying ($75\%$ lie rate), his agr
 
 ## Problem 3. Disease Screening and the Base Rate Fallacy
 
+
 ### Statement
+
+
 You test positive for a dangerous disease named "Bacillum Bayesianum" (BB). You know that the general incidence of BB in the population is $1\%$. Moreover, you know that your test has a false negative rate of $5\%$ (you have BB but test negative) and a false positive rate of $5\%$ (you do not have BB but test positive).
 What is the probability that you have actually contracted BB?
 
 ### Analytical Solution
+
+
 Define the events
 - $D$ - patient has contracted Bacillum Bayesianum.
 - $\bar{D}$ - patient does not have the disease.
@@ -156,7 +172,10 @@ Conclusion. Despite a test accuracy of $95\%$, the probability of actually havin
 
 ## Problem 4. Characteristic Function of a Multivariate Gaussian
 
+
 ### Statement
+
+
 *(Convention note: homework_astrostatistics.pdf defines $\phi(\boldsymbol k) \equiv E[\exp(-i\boldsymbol k\cdot\boldsymbol x)] = \exp(-i\boldsymbol\mu^T\boldsymbol k - \tfrac12\boldsymbol k^T\boldsymbol C\boldsymbol k)$, whereas this combined summary writes $e^{+i\boldsymbol k^T\boldsymbol x}$; see [[Homework 04 - Characteristic function of the multivariate Gaussian]] for the sheet sign convention.)*
 The characteristic function of a probability distribution $p(\boldsymbol{x})$ is defined as $\phi(\boldsymbol{k}) \equiv \langle \exp(i \boldsymbol{k}^T \boldsymbol{x}) \rangle = \int \exp(i \boldsymbol{k}^T \boldsymbol{x}) p(\boldsymbol{x}) d^n\boldsymbol{x}$.
 Show that for a multivariate Gaussian distribution $\mathcal{N}(\boldsymbol{\mu}, \boldsymbol{C})$, the characteristic function is
@@ -168,6 +187,7 @@ Prove this in two distinct ways
 2. By performing an orthogonal rotation to diagonalize the covariance matrix.
 
 ### Analytical Solution
+
 
 Method 1 (Completing the Square).
 Let $\boldsymbol{y} = \boldsymbol{x} - \boldsymbol{\mu}$, so $\boldsymbol{x} = \boldsymbol{y} + \boldsymbol{\mu}$ and $d^n\boldsymbol{x} = d^n\boldsymbol{y}$
@@ -209,7 +229,10 @@ Combining with $\exp(i \boldsymbol{k}^T \boldsymbol{\mu})$ establishes the resul
 
 ## Problem 5. Moment Generation via the Characteristic Function
 
+
 ### Statement
+
+
 Show how the characteristic function generates moments via differentiation
 
 $$\langle x_{\alpha_1} \dots x_{\alpha_m} \rangle = \left. \frac{\partial^m \phi(\boldsymbol{k})}{\partial (i k_{\alpha_1}) \dots \partial (i k_{\alpha_m})} \right\rvert_{\boldsymbol{k} = \mathbf{0}}$$
@@ -217,6 +240,8 @@ $$\langle x_{\alpha_1} \dots x_{\alpha_m} \rangle = \left. \frac{\partial^m \phi
 Apply this to $\mathcal{N}(\boldsymbol{\mu}, \boldsymbol{\Sigma})$ to find its mean and covariance.
 
 ### Analytical Solution
+
+
 The characteristic function is $\phi(\boldsymbol{k}) = \int e^{i \boldsymbol{k}^T \boldsymbol{x}} p(\boldsymbol{x}) d^n\boldsymbol{x}$.
 Differentiating with respect to $i k_\alpha$ pulls down one factor of $x_\alpha$ inside the expectation value
 
@@ -248,10 +273,15 @@ The covariance matrix is $\operatorname{Cov}(x_\alpha, x_\beta) = \langle x_\alp
 
 ## Problem 6. Gaussian Nature of the Characteristic Function
 
+
 ### Statement
+
+
 Show that the characteristic function of a multivariate Gaussian $\mathcal{N}(\boldsymbol{\mu}, \boldsymbol{\Sigma})$ is another unnormalized multivariate Gaussian.
 
 ### Analytical Solution
+
+
 The characteristic function is
 
 $$\phi(\boldsymbol{k}) = \exp\left( i \boldsymbol{\mu}^T \boldsymbol{k} - \frac{1}{2} \boldsymbol{k}^T \boldsymbol{\Sigma} \boldsymbol{k} \right)$$
@@ -278,7 +308,10 @@ This is an unnormalized complex multivariate Gaussian distribution centered at $
 
 ## Problem 7. Bivariate Gaussian Marginalization, Conditioning, and Sampling
 
+
 ### Statement
+
+
 Consider a bivariate Gaussian $\mathcal{N}(\boldsymbol{\mu}, \boldsymbol{\Sigma})$ with $\boldsymbol{\mu} = (4, 2)^T$ and covariance elements $\Sigma_{11} = 1.44$, $\Sigma_{22} = 0.81$, $\Sigma_{12} = \Sigma_{21} = -0.702$.
 1. Compute the $95\%$ credible intervals for each parameter after marginalizing over the other.
 2. Compute how these boundaries change if we fix (condition on) the other parameter at its mean.
@@ -288,6 +321,8 @@ Consider a bivariate Gaussian $\mathcal{N}(\boldsymbol{\mu}, \boldsymbol{\Sigma}
    - Gibbs sampling.
 
 ### Analytical Solution
+
+
 Given
 - $\mu_1 = 4$, $\sigma_1 = \sqrt{1.44} = 1.2$.
 - $\mu_2 = 2$, $\sigma_2 = \sqrt{0.81} = 0.9$.
@@ -368,13 +403,18 @@ print("X2:", np.percentile(samples_cholesky[:, 1], [2.5, 97.5]))
 
 ## Problem 8. Template Fitting via Chi-Squared Maximization
 
+
 ### Statement
+
+
 We consider a data vector $\vec{d}$ of length $N$. We want to fit the data using a linear combination of $M$ templates $\vec{t}_i$ with unknown amplitudes $\vec{A}$, where $\langle \vec{d} \rangle = \sum_{i=1}^M A_i \vec{t}_i \equiv \vec{A}^T \boldsymbol{T}$.
 Assuming Gaussian distributed data with covariance $\boldsymbol{C}$, find the best-fit amplitude vector $\vec{A}$ by minimizing the chi-squared statistic
 
 $$\chi^2 = (\vec{d} - \boldsymbol{T}^T \vec{A})^T \boldsymbol{C}^{-1} (\vec{d} - \boldsymbol{T}^T \vec{A})$$
 
 ### Analytical Solution
+
+
 Let $\boldsymbol{T}$ be the $M \times N$ template matrix whose rows are the templates $\vec{t}_i^T$. Then $\boldsymbol{T}^T$ is an $N \times M$ matrix, and the model vector is $\boldsymbol{T}^T \vec{A}$.
 
 Expand the chi-squared scalar
@@ -401,13 +441,18 @@ $$\operatorname{Cov}(\hat{\vec{A}}) = (\boldsymbol{T} \boldsymbol{C}^{-1} \bolds
 
 ## Problem 9. Linear Regression as a Maximum A Posteriori Problem
 
+
 ### Statement
+
+
 Consider dataset $\boldsymbol{d} = (d_1, \dots, d_N)$ measured at positions $x_i$, with $\langle d_i \rangle = \omega x_i + b$. Noise is Gaussian and uncorrelated with variance $\sigma^2$. Find the MAP estimate of parameters $\omega, b$ and their covariance matrix assuming a uniform prior.
 
 ### Analytical Solution
+
+
 This is a special case of Problem 8 with $M = 2$ templates and diagonal covariance $\boldsymbol{C} = \sigma^2 \boldsymbol{I}$.
 The parameter vector is $\vec{A} = (\omega, b)^T$.
-The template matrix is $\boldsymbol{T} = \begin{pmatrix} x_1 & x_2 & \dots & x_N \\ 1 & 1 & \dots & 1 \end{pmatrix}$.
+The template matrix is $\boldsymbol{T} = \begin{pmatrix} x_1 & x_2 & \dots & x_N \\\\ 1 & 1 & \dots & 1 \end{pmatrix}$.
 
 The design matrix product is
 
@@ -437,13 +482,18 @@ $$\operatorname{Cov}(\hat{\omega}, \hat{b}) = \sigma^2 (\boldsymbol{T} \boldsymb
 
 ## Problem 10. Regularized Linear Regression (LASSO and Ridge)
 
+
 ### Statement
+
+
 Consider data $d_i = \beta_0 + \sum_{j=1}^p \beta_j x_{ij} + \epsilon_i$ with independent Gaussian noise $\epsilon_i \sim \mathcal{N}(0, \sigma^2)$. The residual sum of squares is $\operatorname{RSS} \equiv \sum_{i=1}^n (d_i - \beta_0 - \sum_{j=1}^p \beta_j x_{ij})^2$.
 Show that
 1. An independent Laplace prior $p(\beta_j) = \frac{1}{2b}\exp(- \mid \beta_j \mid /b)$ leads to LASSO regression with $L_1$ penalty $\frac{2\sigma^2}{b} \sum_{j=1}^p \lvert \beta_j\rvert$.
 2. An independent Gaussian prior $p(\beta_j) = \mathcal{N}(0, c)$ leads to Ridge regression with $L_2$ penalty $\frac{\sigma^2}{c} \sum_{j=1}^p \beta_j^2$.
 
 ### Analytical Solution
+
+
 The log-likelihood for $n$ independent Gaussian measurements is
 
 $$\ln \mathcal{L}(\boldsymbol{\beta}) = -\frac{n}{2}\ln(2\pi\sigma^2) - \frac{1}{2\sigma^2} \operatorname{RSS}$$
@@ -483,11 +533,16 @@ $$\hat{\boldsymbol{\beta}}_{\text{MAP}} = \operatorname{argmin}_{\boldsymbol{\be
 
 ## Problem 11. Analytical Marginalization over an Amplitude Parameter
 
+
 ### Statement
+
+
 Consider the likelihood $\mathcal{L}(\Theta, \boldsymbol{x}) = \frac{1}{(2\pi)^{N/2} \sqrt{\det \boldsymbol{C}}} \exp\left( -\frac{1}{2}(\boldsymbol{x} - A\bar{\boldsymbol{x}})^T \boldsymbol{C}^{-1} (\boldsymbol{x} - A\bar{\boldsymbol{x}}) \right)$, where $\bar{\boldsymbol{x}}(\Theta)$ is the theoretical expectation with amplitude set to $A = 1$.
 Marginalize over $A$ assuming an improper uniform prior $p(A) = 1$.
 
 ### Analytical Solution
+
+
 The marginalized likelihood is
 
 $$\mathcal{L}_{\text{marg}}(\Theta, \boldsymbol{x}) = \int_{-\infty}^\infty \mathcal{L}(\Theta, \boldsymbol{x}) \, dA = \frac{1}{(2\pi)^{N/2} \sqrt{\det \boldsymbol{C}}} \int_{-\infty}^\infty \exp\left( -\frac{1}{2} Q(A) \right) dA$$
@@ -515,8 +570,11 @@ This exact analytic marginalization is used in cosmic microwave background and g
 
 ## Problem 12. Bayesian Spectral Analysis and the Lomb-Scargle Periodogram
 
+
 ### Statement
-You observe an evenly spaced time series $D = \{d_1, \dots, d_N\}$ at times $t_i$ ($t_{i+1} - t_i = \Delta$).
+
+
+You observe an evenly spaced time series $D = \\{d_1, \dots, d_N\\}$ at times $t_i$ ($t_{i+1} - t_i = \Delta$).
 Model $d_i = B_1 \cos(\omega t_i) + B_2 \sin(\omega t_i) + n_i$, with independent Gaussian noise $n_i \sim \mathcal{N}(0, \sigma^2)$.
 1. Show that the likelihood can be written as $\mathcal{L} \propto \exp\left( -\frac{Q}{2\sigma^2} \right)$ with $Q = N \overline{d^2} - 2[B_1 R(\omega) + B_2 I(\omega)] + B_1^2 c + B_2^2 s$.
 2. Show that $s$ and $c$ are well approximated as $\omega$-independent constants in the high-frequency limit.
@@ -524,6 +582,7 @@ Model $d_i = B_1 \cos(\omega t_i) + B_2 \sin(\omega t_i) + n_i$, with independen
 4. Show that the MAP estimate of $\omega$ maximizes the discrete Fourier power spectrum (periodogram) $C(\omega) = \frac{2}{N} \lvert \sum_k d_k e^{-i\omega t_k}\rvert^2$.
 
 ### Analytical Solution
+
 
 Part 1. Derivation of Quadratic Form $Q$.
 Because noise is independent Gaussian, the likelihood is
@@ -612,6 +671,7 @@ Least squares minimises $Q$ jointly over $(\omega, B_1, B_2)$, giving $\hat\omeg
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations]] - Foundational rules for Problems 1, 2, and 3
 - [[03_Multivariate_Gaussians_Marginalization_Conditioning_and_Linear_Models]] - Theory for Problems 4, 5, 6, 7, 8, and 9
@@ -620,10 +680,7 @@ Least squares minimises $Q$ jointly over $(\omega, B_1, B_2)$, giving $\hat\omeg
 - [[10_Prior_Assignment_Transformation_Invariance_and_Maximum_Entropy]] - Regularization priors for Problem 10
 - [[11_Model_Selection_Bayesian_Evidence_and_Savage_Dickey_Ratio]] - Occam volume factor for Problems 11 and 12
 
-
-
 ## Linked References
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

@@ -27,7 +27,9 @@ tags:
 - From a table of features (shift, depth) and labels (candidate, false positive) the tree splits the parameter space into boxes, one class per box.
 
 ## Choosing a split, Gini impurity
+
 $$G = 1 - \sum_{k} p_k^2$$
+
 with $p_k$ the fraction of points of class $k$ in the node. Zero for a pure node, 0.5 at most for two classes.
 - **His board case.** 75% in $C_1$, 25% in $C_2$, $G = 1 - 0.75^2 - 0.25^2 = 0.375$.
 - **Slide case.** 5 candidates and 5 false positives, $G = 0.5$. A split into 5/1 ($G = 1 - (5/6)^2 - (1/6)^2 = 0.278$) and 0/4 ($G = 0$) gives the weighted impurity $\frac{6}{10}(0.278) + \frac{4}{10}(0) = 0.167$, a gain of 0.333.

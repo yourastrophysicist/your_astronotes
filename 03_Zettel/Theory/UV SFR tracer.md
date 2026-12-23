@@ -21,12 +21,15 @@ once this steady state is reached, the emergent monochromatic UV luminosity $L_\
 calibrations are derived from stellar population synthesis models (e.g., Starburst99, BC03) assuming constant star formation, solar metallicity, and a specified IMF:
 
 #### Salpeter (1955) IMF ($0.1\text{--}100\,M_\odot$):
+
 $$\mathrm{SFR}_{\rm UV} [M_\odot/\mathrm{yr}] = 1.4 \times 10^{-28}\, L_\nu(\mathrm{UV})\,[\mathrm{erg\,s^{-1}\,Hz^{-1}}] \quad (\text{Kennicutt 1998})$$
 
 #### Chabrier (2003) IMF:
+
 $$\mathrm{SFR}_{\rm UV} [M_\odot/\mathrm{yr}] = 0.88 \times 10^{-28}\, L_\nu(\mathrm{UV})\,[\mathrm{erg\,s^{-1}\,Hz^{-1}}] \quad (\text{Madau \& Dickinson 2014})$$
 
 the conversion between IMFs is:
+
 $$\mathrm{SFR}_{\rm Chabrier} = \frac{\mathrm{SFR}_{\rm Salpeter}}{1.58} = \mathrm{SFR}_{\rm Salpeter} \times 10^{-0.24}$$
 
 ---
@@ -34,23 +37,30 @@ $$\mathrm{SFR}_{\rm Chabrier} = \frac{\mathrm{SFR}_{\rm Salpeter}}{1.58} = \math
 ### the dust challenge: attenuation and the IRX-$\beta$ relation
 
 the primary systematic uncertainty in UV star formation rates is **dust attenuation**. Interstellar dust preferentially absorbs and scatters ultraviolet photons:
+
 $$A_{1500} \approx (2.5\text{--}4.5) \times A_V$$
+
 in typical star-forming disk galaxies ($A_V \sim 1$), the emergent UV flux is suppressed by factors of $10\text{--}50$ ($A_{1500} \approx 2.5\text{--}4$ mag). Raw, uncorrected UV star formation rates can underestimate the true SFR by an order of magnitude.
 
 #### 1. panchromatic energy balance (UV + IR)
 when far-infrared photometry is available, the most robust total star formation rate combines unobscured UV and obscured IR emission:
+
 $$\mathrm{SFR}_{\rm tot} = \mathrm{SFR}_{\rm UV, obs} + \mathrm{SFR}_{\rm IR}$$
 
 #### 2. the UV continuum slope $\beta$ and the meurer relation
 when infrared data are unavailable (e.g., for faint galaxies at $z > 3$), dust attenuation must be inferred from the rest-frame UV continuum slope $\beta$, defined by:
+
 $$f_\lambda \propto \lambda^\beta \quad (\text{measured over } 1250\text{--}2600\text{ Å})$$
 
 dust reddening tilts the spectrum to redder (less negative) values of $\beta$. Meurer, Heckman & Calzetti (1999) established the empirical **IRX-$\beta$ relation** for local starburst galaxies:
+
 $$\mathrm{IRX} \equiv \log_{10}\left( \frac{L_{\rm TIR}}{L_{\rm UV}} \right) = \log_{10}\left( 10^{0.4\,A_{1600}} - 1 \right) + \mathrm{const}$$
+
 $$A_{1600} = 4.43 + 1.99\,\beta$$
 
 - an unattenuated, dust-free young starburst has an intrinsic slope $\beta_0 \approx -2.23$ ($A_{1600} = 0$).
 - measuring $\beta$ allows direct reconstruction of the dust-corrected UV luminosity:
+
   $$L_\nu^{\rm corrected}(\mathrm{UV}) = L_\nu^{\rm obs}(\mathrm{UV}) \cdot 10^{0.4\,A_{1600}}$$
 
 ---

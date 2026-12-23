@@ -19,7 +19,9 @@ so the only "input" for the radiative-transfer problem is the temperature profil
 LTE holds when **collisions are fast compared to radiative processes**. then collisional excitation/de-excitation enforces a Boltzmann distribution at the local kinetic $T$, regardless of the radiation field passing through.
 
 quantitatively: collisional excitation rate $C_{lu} \propto n_e \langle\sigma v\rangle_{lu}$. for this to dominate over the radiative pumping, you need
+
 $$n_e \gtrsim 10^{15} \text{ to } 10^{17}\,\text{cm}^{-3}$$
+
 (scaling with line and species). at lower densities, departures grow.
 
 ## where LTE works well

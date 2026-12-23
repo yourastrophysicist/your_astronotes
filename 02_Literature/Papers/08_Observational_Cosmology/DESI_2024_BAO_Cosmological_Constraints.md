@@ -19,13 +19,17 @@ DESI measures the baryon acoustic oscillation (BAO) scale in galaxies, quasars a
 
 ## Key Equations & Theoretical Framework
 **Observables.** BAO is a standard ruler of comoving length $r_d$ (the sound horizon at the baryon drag epoch, $\approx 147$ Mpc in Planck $\Lambda$CDM). DESI quotes, per redshift bin,
+
 $$\frac{D_M(z)}{r_d},\qquad \frac{D_H(z)}{r_d} = \frac{c}{H(z)\,r_d},\qquad \frac{D_V(z)}{r_d},\quad D_V \equiv \left[z\,D_M^2(z)\,D_H(z)\right]^{1/3}$$
+
 the transverse one from the angular BAO scale, the radial one from the BAO scale along the line of sight, and $D_V$ where the signal is too weak to split them. $D_M$ is the transverse comoving distance of [[Radial comoving distance]] and [[Angular diameter distance]] ($D_M = (1+z)\,d_A$).
 
 **Why BAO alone constrains $\Omega_m$ but not $H_0$.** All distances scale as $c/H_0$, so BAO alone measures $H_0 r_d$ and the shape of $E(z) = H(z)/H_0$, hence $\Omega_m$. Breaking the $H_0$-$r_d$ degeneracy needs a prior on $r_d$, which DESI takes from BBN ($\Omega_b h^2$) plus the CMB acoustic angle $\theta_\ast$.
 
 **Dark energy parametrization** (CPL):
+
 $$w(a) = w_0 + w_a(1-a)$$
+
 $\Lambda$ is $w_0=-1$, $w_a=0$.
 
 ---

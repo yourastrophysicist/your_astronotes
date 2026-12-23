@@ -25,10 +25,14 @@ tags:
 - He called this part of the course "a sort of nightmare", because the rate depends on many stellar and planetary parameters at once.
 
 ## The naive estimate and why it is wrong
+
 $$f_{\rm naive} = \frac{N_{\rm det}}{N_\star}$$
+
 - No survey is 100% complete, far from it. Each detected planet stands for others that were missed, either because they do not transit or because their signal is below the noise.
 - The corrected estimate weights each detection by the inverse of its probability of being found (my notation).
-$$f = \frac{1}{N_\star}\sum_{i=1}^{N_{\rm det}} \frac{1}{p_{ {\rm tr},i}\; p_{ {\rm det},i}}, \qquad p_{ {\rm tr}} \simeq \frac{R_\star}{a}$$
+
+  $$f = \frac{1}{N_\star}\sum_{i=1}^{N_{\rm det}} \frac{1}{p_{ {\rm tr},i}\; p_{ {\rm det},i}}, \qquad p_{ {\rm tr}} \simeq \frac{R_\star}{a}$$
+
   where $p_{\rm det}$ is the chance that the pipeline recovers a transiting planet of that size and period around that star. The tools for computing it come in the next lecture ([[Exoplanet demographic distributions and survey completeness]]).
 - What enters the detection probability, as listed in class. Photometric and radial velocity errors, **stellar activity noise** (a huge contribution), the transit geometry, and the size and mass of the planet, its distance and the size of the star (a planet is harder to see in front of a large star).
 - The geometry alone. For an Earth around the Sun $R_\odot / 1\,{\rm AU} = 4.65\times10^{-3}$, about one in 215, so roughly **200 solar-type stars** must be surveyed to catch one Earth transit even if every star had one.
@@ -64,7 +68,9 @@ $$f = \frac{1}{N_\star}\sum_{i=1}^{N_{\rm det}} \frac{1}{p_{ {\rm tr},i}\; p_{ {
 
 ### Added 20 October 2026
 - **Definition used in class.** The same density as for the other planets, but in the **flux** $S$ the planet receives from the star and the radius $R$,
-$$\eta_\oplus = \int_{\rm HZ}\int_{R \simeq R_\oplus} \frac{d^2 N}{d\ln S\; d\ln R}\, d\ln S\, d\ln R$$
+
+  $$\eta_\oplus = \int_{\rm HZ}\int_{R \simeq R_\oplus} \frac{d^2 N}{d\ln S\; d\ln R}\, d\ln S\, d\ln R$$
+
   Flux and not distance, because the habitable zone is set by the irradiation, which links distance and stellar luminosity. "Earth-like" means a planet of Earth size in the habitable zone of a Sun-like star.
 - **Today's range.** "From a very small value to 60 or 70 percent" (yesterday he said 0 to 80). Zero is not really correct, "we have at least the Earth".
 - **The slide definitions (2026-10-20).** $\eta_\oplus$ integrates $\partial^2 n/\partial\log S\,\partial\log R$ between flux and radius limits chosen for a solid surface with liquid water, so they depend on the assumed atmosphere and stellar spectrum. A second quantity, $\Gamma_\oplus = \partial^2 n/\partial\log P\,\partial\log R$ evaluated at $P = 1$ yr and $R = R_\oplus$, is a **density**, not a fraction. No Earth analogue has been found and no Earth-like planet has both radius and mass measured, so both are extrapolated from larger, shorter-period planets.

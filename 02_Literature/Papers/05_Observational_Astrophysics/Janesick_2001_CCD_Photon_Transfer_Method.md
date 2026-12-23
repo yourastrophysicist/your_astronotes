@@ -19,14 +19,18 @@ Janesick's monograph establishes the **photon transfer method**, a purely empiri
 
 ## Key Equations & Theoretical Framework
 **Fundamental postulate**: photon arrival at a CCD pixel is a Poisson process, so the photon shot-noise variance equals the mean signal in photon (electron) units: $\sigma_{\mathrm{shot}}^2 = \bar{N}_e$. Combined with a fixed-pattern PRNU term and an additive, signal-independent read-noise term, the total measured variance (in ADU) as a function of mean signal (in ADU) is
+
 $$\sigma_{\mathrm{ADU}}^2(\bar{S}) = \sigma_{\mathrm{RON}}^2 + \frac{\bar{S}}{g} + \left(\sigma_{\mathrm{PRNU}}\,\bar{S}\right)^2$$
+
 where:
 - $\sigma_{\mathrm{RON}}$ is the read noise in ADU (signal-independent, dominates at low signal)
 - $g$ is the system gain in $e^-/\mathrm{ADU}$ (the shot-noise term $\bar S/g$ dominates at intermediate signal)
 - $\sigma_{\mathrm{PRNU}}$ is the fractional pixel-to-pixel response non-uniformity (the quadratic term dominates at high signal, near full well)
 
 **Photon transfer curve (PTC)**: plotting $\log\sigma_{\mathrm{ADU}}^2$ against $\log\bar{S}$ from a stack of flat-field exposures at increasing exposure time/illumination reveals three characteristic regimes with slopes $0$, $1$, and $2$ respectively, corresponding to the three terms above. The **gain** is extracted directly from the slope-1 (shot-noise-dominated) regime:
+
 $$g = \frac{\bar{S}}{\sigma_{\mathrm{ADU}}^2 - \sigma_{\mathrm{RON}}^2} \quad \text{(in the shot-noise-dominated regime)}$$
+
 via linear regression on $\sigma_{\mathrm{ADU}}^2$ vs. $\bar{S}$, with the read noise $\sigma_{\mathrm{RON}}$ obtained as the y-intercept, and $\sigma_{\mathrm{PRNU}}$ obtained from the high-signal quadratic departure from linearity.
 
 **Full-well capacity** is identified as the signal level at which the PTC curve turns sharply downward (variance collapses) due to charge saturation, and is read directly off the same flat-field sequence.

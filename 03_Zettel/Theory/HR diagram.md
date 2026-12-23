@@ -48,6 +48,7 @@ stars do not populate the HR diagram randomly: over $99\%$ of stars fall into fo
 ## lines of constant stellar radius
 
 from the Stefan-Boltzmann relation $L = 4\pi R^2 \sigma T_{\text{eff}}^4$, taking the logarithm yields:
+
 $$\log L = 4 \log T_{\text{eff}} + 2 \log R + \text{const}$$
 
 for a fixed radius $R = \text{constant}$, $\log L$ is a linear function of $\log T_{\text{eff}}$ with slope $+4$.
@@ -73,6 +74,7 @@ along the main sequence, stellar mass $M$ increases monotonically from bottom-ri
 ![stellar-14](../../assets/images/stellar-14.png)
 
 the duration of the main sequence phase is governed by nuclear fuel consumption:
+
 $$t_{\text{MS}} \approx 10^{10} \left(\frac{M}{M_\odot}\right) \left(\frac{L}{L_\odot}\right)^{-1} \approx 10^{10} \left(\frac{M}{M_\odot}\right)^{-2.5} \text{ yr}$$
 
 ![stellar-15](../../assets/images/stellar-15.png)

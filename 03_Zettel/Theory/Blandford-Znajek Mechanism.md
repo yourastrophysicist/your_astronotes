@@ -13,28 +13,38 @@ A black hole in vacuum has no way to radiate energy — it can only grow. Yet th
 ### 1. Fundamental Postulates & Geometry
 
 The mechanism operates in the **force-free electrodynamics** approximation: the magnetic field is dynamically dominant over the plasma's inertia and pressure, so the plasma exerts negligible back-reaction and simply co-moves with the field, subject to
+
 $$\rho_e E^\mu + \frac{1}{c}(J\times B)^\mu = 0$$
+
 This is combined with the **membrane paradigm**, which treats the black hole's event horizon as a fictitious, physical 2-surface with an effective surface resistivity
+
 $$R_H = \frac{4\pi}{c} = 377\,\Omega$$
+
 (numerically equal to the impedance of free space) — turning the otherwise purely geometric problem of field lines threading a horizon into an exactly solvable electrical-circuit problem.
 
 ### 2. Intermediate Steps & Integration
 
 The horizon, rotating at angular velocity $\Omega_H = a/(r_+^2+a^2)$ (see [[Kerr Metric Horizon and Ergosphere Geometry]]), threaded by poloidal magnetic flux $\Phi_H$, acts as a battery with electromotive force
+
 $$\mathcal{E} = \frac{\Omega_H\,\Phi_H}{2\pi c}$$
+
 This EMF drives a current $I$ around a circuit that includes the horizon's own resistance $R_H$ in series with an external load resistance $R_L$ set by the resistive properties of the surrounding plasma and the jet itself (analogous to a battery of internal resistance $R_H$ driving current through an external load $R_L$). The power delivered to the external load — the jet — is maximized, by the standard maximum-power-transfer theorem of circuit theory, when the load is impedance-matched to the source, $R_L\sim R_H$.
 
 ### 3. Final Analytic Expression & Asymptotics
 
 Carrying through the full force-free solution for an assumed large-scale poloidal field geometry (e.g. split-monopole or paraboloidal field threading the horizon), the extracted power is
+
 $$\boxed{\, P_{\rm BZ} = \frac{\kappa}{4\pi c}\,\Phi_H^2\,\Omega_H^2 \,}$$
+
 where:
 - $\Phi_H$ is the magnetic flux threading the horizon
 - $\Omega_H$ is the horizon angular velocity
 - $\kappa$ is an $\mathcal{O}(1)$ dimensionless constant depending on the assumed field geometry, with modern GRMHD simulations of magnetically arrested disks (MAD) giving $\kappa\approx0.05$–$0.1$ for realistic, disk-fed magnetic flux distributions
 
 **Low-spin expansion**: since $\Omega_H = a/(r_+^2+a^2) \to a/(4M^2)$ for $a\ll M$ (using $r_+\to2M$ in this limit), the power scales as
+
 $$P_{\rm BZ} \propto \Phi_H^2\,a^2 \quad (a\ll M)$$
+
 i.e. quadratically in spin at low spin.
 
 **Asymptotic checks**:

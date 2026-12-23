@@ -14,7 +14,9 @@ Quenching is the physical process by which a star-forming galaxy ceases star for
 
 1. **halo mass quenching (virial shock heating)**:
    - When a dark matter halo exceeds a critical mass $M_{\rm shock} \approx 10^{12} M_\odot$ (Dekel & Birnboim 2006), infalling gas is shock-heated at the virial radius to the virial temperature:
+
      $$T_{\rm vir} = \frac{\mu m_p G M_{\rm halo}}{2 k_B R_{\rm vir}} \sim 10^6 \text{ K}$$
+
    - The cooling timescale becomes longer than the gravitational dynamical timescale ($\tau_{\rm cool} > \tau_{\rm dyn}$), terminating cold gas accretion onto the central galaxy.
 2. **AGN feedback**:
    - *ejective / quasar mode*: radiatively driven nuclear winds during peak accretion blow cold gas out of the galaxy potential well.

@@ -29,6 +29,7 @@ the result on the CCD: along one axis, **wavelength** ($\propto x$); along the o
 ## sampling the slit on the detector
 
 the slit image at the detector has size:
+
 $$s' = s\,(f_{\rm cam}/f_{\rm coll})$$
 
 this is the **width of a spectral line** on the detector (in mm). divided by the dispersion (in Å/mm), it gives the spectral linewidth $\Delta\lambda$.
@@ -42,6 +43,7 @@ an efficient spectrograph has $F_{\rm coll} = F_{\rm tel}$, so the collimator ca
 ## throughput (efficiency)
 
 end-to-end throughput is the product:
+
 $$\eta_{\rm tot} = \eta_{\rm slit} \cdot \eta_{\rm coll} \cdot \eta_{\rm grat} \cdot \eta_{\rm cam} \cdot \eta_{\rm CCD}$$
 
 typical values:

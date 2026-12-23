@@ -8,7 +8,8 @@ Na has a low ionisation potential ($\chi_{\rm Na I} = 5.14$ eV, the lowest among
 
 Saha for Na: $\chi = 5.14$ eV. at any temperature where $k_BT \gtrsim 0.5$ eV ($T \gtrsim 6000$ K), Saha factor is large and Na is mostly ionised.
 
-within neutral Na, the lower level of D is the ground state $3\,^2S_{1/2}$, so Boltzmann factor $= 1$ for the lower level. the line strength is proportional to:
+within neutral Na, the lower level of D is the ground state $3\,{}^2S_{1/2}$, so Boltzmann factor $= 1$ for the lower level. the line strength is proportional to:
+
 $$f_{\rm NaI}(T) = n_{\rm NaI}/n_{\rm Na} \quad\to\quad \text{decreases with $T$}$$
 
 monotonically decreasing, not bell-shaped. at low $T$ the lines are very strong; at high $T$ they vanish.

@@ -9,7 +9,9 @@ surface gravity $g = GM/R^2$ controls photospheric pressure: hydrostatic equilib
 ## 1. ionisation balance
 
 the [[Saha ionisation equation]] relates the populations of two consecutive ionisation stages of an element to electron pressure $P_e$ (hence to gravity) and temperature:
+
 $$\frac{N_{i+1}\,N_e}{N_i} = \frac{(2\pi m_e k T)^{3/2}}{h^3}\,\frac{2 U_{i+1}}{U_i}\,e^{-\chi_{\rm ion}/kT}.$$
+
 the standard procedure: derive abundances from neutral and singly ionised lines of the same element (commonly Fe I and Fe II) using equivalent widths and the [[Curve of growth]]. the correct $\log g$ is the one that produces **the same abundance from both species**.
 
 physical intuition for cool stars: in late-type photospheres Fe I is the minority species and Fe II the majority. raising $\log g$ raises $P_e$, which favours recombination of Fe II $\to$ Fe I, increasing Fe I lines slightly while decreasing Fe II lines markedly. ionisation balance is thus a sensitive lever on gravity.
@@ -32,7 +34,9 @@ for white dwarfs, Stark-broadened H Balmer lines give $\log g$ to $\sim 0.05$ de
 ## 3. asteroseismic gravity
 
 scaling relations from solar-like oscillations give
+
 $$g \propto \nu_{\rm max}\sqrt{T_{\rm eff}}$$
+
 to $\sim 0.05$ dex precision, calibrated against the sun. with Kepler/TESS this is now the gold standard for FGK giants and dwarfs.
 
 ## 4. parallax + photometry (the "Gaia gravity")

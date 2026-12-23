@@ -21,6 +21,7 @@ tags:
 
 ## Definition used in the lecture
 The region around a star where the surface temperature of a planet could be between about **0 and 100 degrees Celsius**, so liquid water is possible. It follows from the stellar luminosity (known because we know the star) and the distance of the planet. An estimate of the equilibrium temperature (standard formula, albedo $A$) is
+
 $$T_{\rm eq}=T_\star\sqrt{\frac{R_\star}{2a}}\,(1-A)^{1/4}.$$
 
 ## Why the definition is only a starting point

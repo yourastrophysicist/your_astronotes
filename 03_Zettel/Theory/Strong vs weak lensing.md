@@ -25,6 +25,7 @@ so $\kappa = \Sigma/\Sigma^\ast$ is the single number that decides the regime ([
 
 ### the regime
 mass concentration high enough that surface mass density exceeds the **critical surface density**:
+
 $$\Sigma_{\rm crit} = \frac{c^2}{4\pi G}\frac{d_S}{d_L\,d_{LS}}$$
 
 at galaxy + cluster scales, $\Sigma_{\rm crit} \sim 2$ kg/m$^2$ (more precisely $3.5\,(D/1\,\text{Gpc})^{-1}$ kg/m$^2$ with $D = d_Ld_{LS}/d_S$, my check). galaxy clusters routinely exceed this in their central regions: $10^{14}\,M_\odot$ within 350 kpc already reaches it (notes p. 2.25).

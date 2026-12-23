@@ -9,6 +9,7 @@ direct imaging spatially resolves photons emitted or reflected by an exoplanet s
 the ratio of planet flux to stellar flux is severe:
 - **reflected light**: $C = \frac{F_p}{F_\star} = A_g \left(\frac{R_p}{a}\right)^2 \Phi(\alpha) \sim 10^{-9}$ for Jupiter, $\sim 10^{-10}$ for Earth.
 - **thermal emission (young systems)**: for young gas giants ($t \sim 10 - 100\text{ Myr}$) retaining heat from gravitational contraction, near-infrared contrast improves dramatically:
+
   $$C = \frac{F_p}{F_\star} \sim 10^{-4} - 10^{-6} \quad (1 - 5\text{ }\mu\text{m})$$
 
 ## planetary cooling tracks: hot-start versus cold-start

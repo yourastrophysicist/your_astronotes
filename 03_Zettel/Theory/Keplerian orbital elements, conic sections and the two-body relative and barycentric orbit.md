@@ -22,7 +22,9 @@ tags:
 
 ## Orbit shape
 For an ellipse with the star in one focus, the separation at true anomaly $f$ is
+
 $$r(f)=\frac{a\,(1-e^{2})}{1+e\cos f}.$$
+
 For a circle $e=0$ and $r=a$. In Cartesian form $x^2/a^2+y^2/b^2=1$ with $b=a\sqrt{1-e^2}$.
 
 ## Conic sections (quiz)
@@ -41,8 +43,10 @@ The semi-major axis $a$, eccentricity $e$, period $P$ (linked to $a$ by the thir
 - **Relative orbit.** $a$ is the star-planet separation, third law with the sum of masses.
 - **Absolute (barycentric) orbit.** The star moves on its own ellipse of semi-major axis $a_\star=a\,M_p/(M_\star+M_p)$ about the barycentre. Its position along the line of sight is $z$. Differentiating, $\dot z$ is the radial velocity, which depends on $i$, $e$, $\omega$ and the phase. For a circular orbit the variation is a sinusoid, for $e>0$ it is distorted.
 - With $M_p\ll M_\star$ and the third law the amplitude condenses into
-$$K=\left(\frac{2\pi G}{P}\right)^{1/3}\frac{M_p\sin i}{M_\star^{2/3}\sqrt{1-e^{2}}}.$$
-Fit $P$, $K$, $e$, $\omega$ and $T_0$ from nightly measurements. More data give a better prediction.
+
+  $$K=\left(\frac{2\pi G}{P}\right)^{1/3}\frac{M_p\sin i}{M_\star^{2/3}\sqrt{1-e^{2}}}.$$
+
+  Fit $P$, $K$, $e$, $\omega$ and $T_0$ from nightly measurements. More data give a better prediction.
 
 Orbits are described the same way in the transit method, see [[Geometric transit probability R star over a]].
 

@@ -22,6 +22,7 @@ so the *choice* of rewriting determines whether the method works.
 ## convergence condition
 
 the iteration $x_{n+1} = g(x_n)$ converges to a fixed point $x^\ast$ iff $\lvert g'(x^\ast)\rvert < 1$ (and we start close enough). proof: by Taylor,
+
 $$x_{n+1} - x^* = g(x_n) - g(x^*) \approx g'(x^*)(x_n - x^*)$$
 
 so the error multiplies by $g'(x^\ast)$ each step. if $\lvert g'\rvert < 1$ the error shrinks (linear convergence with rate $\lvert g'\rvert$). if $\lvert g'\rvert > 1$ it grows. if $\lvert g'\rvert = 0$, convergence is super-linear (this is what Newton achieves by construction).
@@ -29,6 +30,7 @@ so the error multiplies by $g'(x^\ast)$ each step. if $\lvert g'\rvert < 1$ the 
 ## convergence rate
 
 linear: error $\sim \lvert g'(x^\ast)\rvert^n$. iterations to tolerance $\epsilon$:
+
 $$n \sim \frac{\log(1/\epsilon)}{\log(1/\lvert g'(x^*)\rvert)}$$
 
 for $\lvert g'\rvert = 0.9$: 219 steps to $\epsilon = 10^{-10}$. for $\lvert g'\rvert = 0.5$: 33 steps. for $\lvert g'\rvert = 0.1$: 10 steps. compare: bisection is $\log_2(1/\epsilon) \approx 33$ steps for $\epsilon = 10^{-10}$, regardless of the function.

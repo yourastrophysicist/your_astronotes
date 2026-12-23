@@ -13,13 +13,20 @@ the professor (notes Section 0, pp. 0.26-0.27; Rodighiero slides, Chapter 0, sli
 ## the derivation (notes p. 0.26-0.27)
 
 1. **energy in a frequency interval** is conserved between emission and reception, apart from the bolometric factors in $d_L$:
-$$S(\nu_0)\,d\nu_0 = \frac{L(\nu_e)\,d\nu_e}{4\pi d_L^2}$$
+
+   $$S(\nu_0)\,d\nu_0 = \frac{L(\nu_e)\,d\nu_e}{4\pi d_L^2}$$
+
 2. **interval compression**: $d\nu_e = (1+z)\,d\nu_0$, so
-$$S(\nu_0) = \frac{L(\nu_e)(1+z)}{4\pi d_L^2}$$
+
+   $$S(\nu_0) = \frac{L(\nu_e)(1+z)}{4\pi d_L^2}$$
+
 3. **compare with the luminosity at the observed frequency**, through the band response $\Phi(\nu)$ centred on $\nu_0$:
-$$S(\nu_0) = \frac{1}{4\pi d_L^2}\,L(\nu_0)\cdot K(z), \qquad S(\nu_0) \equiv \int_{\rm band}\Phi(\nu)\,S(\nu)\,d\nu, \quad L(\nu_0) \equiv \int\Phi(\nu)L(\nu)\,d\nu$$
+
+   $$S(\nu_0) = \frac{1}{4\pi d_L^2}\,L(\nu_0)\cdot K(z), \qquad S(\nu_0) \equiv \int_{\rm band}\Phi(\nu)\,S(\nu)\,d\nu, \quad L(\nu_0) \equiv \int\Phi(\nu)L(\nu)\,d\nu$$
+
 4. **the K-correction** as a flux ratio:
-$$\boxed{\,K(z) \equiv (1+z)\,\frac{\int_{\rm band}\Phi(\nu)\,L[\nu(1+z)]\,d\nu}{\int_{\rm band}\Phi(\nu)\,L(\nu)\,d\nu} \approx (1+z)\frac{L[\nu_0(1+z)]}{L(\nu_0)}\,}$$
+
+   $$\boxed{\,K(z) \equiv (1+z)\,\frac{\int_{\rm band}\Phi(\nu)\,L[\nu(1+z)]\,d\nu}{\int_{\rm band}\Phi(\nu)\,L(\nu)\,d\nu} \approx (1+z)\frac{L[\nu_0(1+z)]}{L(\nu_0)}\,}$$
 
 **checks.** $K = 1$ at $z = 0$. for $L_\nu \propto \nu^{-1}$ ($\nu L_\nu$ flat) $K = 1$ at all $z$. the notes' $K$ is multiplicative: $K > 1$ means the source is brighter than the naive estimate.
 
@@ -29,12 +36,15 @@ $$\boxed{\,K(z) \equiv (1+z)\,\frac{\int_{\rm band}\Phi(\nu)\,L[\nu(1+z)]\,d\nu}
 ## in magnitudes
 
 slide 50 writes the magnitude form
+
 $$\boxed{\, m = M + 5\log_{10} D_{L,\rm Mpc} + 25 + K(z) \,}, \qquad K(z) = -2.5\log_{10}\left[(1+z)\frac{\int L_\nu((1+z)\nu)\,\phi(\nu)\,d\nu}{\int L_\nu(\nu)\,\phi(\nu)\,d\nu}\right]$$
+
 so $K_{\rm mag} = -2.5\log_{10}K_{\rm notes}$. the sign flips between the two conventions: a positive magnitude K-correction is a flux ratio below 1. the slide also notes that the term goes back to Wirtz (1918).
 
 ## power-law spectra
 
 slide 50: for $L_\nu \propto \nu^{-\alpha}$,
+
 $$S_{\nu_0} = \frac{L_{\nu_0}}{4\pi D_L^2}(1+z)^{1-\alpha}, \qquad K_{\rm mag} = -2.5(1-\alpha)\log_{10}(1+z)$$
 
 in the other common sign convention, $f_\nu \propto \nu^{\alpha}$, the same result reads $K_{\rm mag} = -2.5(1+\alpha)\log_{10}(1+z)$:

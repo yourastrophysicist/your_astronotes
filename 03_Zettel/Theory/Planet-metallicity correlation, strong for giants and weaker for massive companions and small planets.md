@@ -22,7 +22,9 @@ tags:
 ## The relation
 - Same density as for mass and period ([[Occurrence rate density in log mass and log period, power laws and the giant planet rise beyond the snow line]]), with an explicit dependence on the metallicity of the host star in place of mass or radius.
 - Parameterised as an exponential law in metallicity. The best known form is for giants (Fischer and Valenti 2005, my addition from [[Exoplanet demographic distributions and survey completeness]]),
-$$f_{\rm giant} \propto 10^{\,2.0\,[\mathrm{Fe/H}]}$$
+
+  $$f_{\rm giant} \propto 10^{\,2.0\,[\mathrm{Fe/H}]}$$
+
   so a star with twice the solar iron abundance ($[\mathrm{Fe/H}] = +0.3$) is about four times more likely to host a giant.
 - **The form on the slide (2026-10-20).** $\Gamma_{P,z} = \partial^2 N/\partial\log P\,\partial\log z = C\,P^{\alpha} z^{\beta}$, with **$\beta = 3.4 \pm 0.9$ from Petigura et al. (2018)**. Reading $z$ as the metal content relative to the Sun, $z = 10^{[\mathrm{Fe/H}]}$ (my reading), this is $10^{3.4[\mathrm{Fe/H}]}$, steeper than Fischer and Valenti. Then $[\mathrm{Fe/H}] = +0.3$ gives a factor $10^{1.0} \approx 10$. The early surveys on the slide are Santos (2003) and Fischer and Valenti (2005).
 - The metallicity of the star is taken as the metallicity of the disk the planets formed from.

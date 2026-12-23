@@ -9,7 +9,9 @@ unlike normal stars, where bigger mass means bigger radius, white dwarfs obey an
 ## non-relativistic limit
 
 for non-relativistic degenerate electrons the equation of state is $P \propto \rho^{5/3}$. polytropic structure ($n = 3/2$) gives
+
 $$R \propto M^{-1/3}.$$
+
 qualitatively: doubling the mass squeezes the WD by a factor $2^{1/3} \approx 1.26$, raising the central density and the typical electron Fermi momentum. typical numbers: a $0.6\,M_\odot$ WD has $R \approx 0.012\,R_\odot$, while a $1.0\,M_\odot$ WD has $R \approx 0.008\,R_\odot$.
 
 ## relativistic correction and the Chandrasekhar limit
@@ -24,7 +26,9 @@ this divergence is what enforces the upper-mass cutoff: there is simply no equil
 ## composition dependence
 
 the prefactor in the mass-radius relation depends on the mean molecular weight per electron, $\mu_e$:
+
 $$R \propto \mu_e^{-5/3}\,M^{-1/3}\quad\text{(NR limit)}.$$
+
 for fully ionised material, $\mu_e \approx A/Z \approx 2$ for both He and C-O and O-Ne-Mg. so He, CO, and ONeMg WDs lie close to the same curve. the curve is nearly independent of metallicity of the progenitor. this is one reason the [[White dwarf cooling theory]] gives ages that don't suffer from the same age-metallicity degeneracy as the main-sequence turnoff.
 
 ## observational verification

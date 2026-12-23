@@ -25,7 +25,9 @@ The main observational demonstration of environmental dependence is the morpholo
 ### Definition of Projected Local Galaxy Density
 
 To quantify environment without assuming cluster symmetry, Dressler defined the projected surface number density $\Sigma_{10}$ using the distance to the 10th nearest neighboring galaxy brighter than a fixed absolute magnitude threshold (typically $M_V \le -20.4$)
+
 $$\Sigma_{10} \equiv \frac{10}{\pi d_{10}^2}$$
+
 where $d_{10}$ is the projected metric distance in Megaparsecs to the 10th neighbor.
 
 ### Quantitative Empirical Fractions Across Four Decades in Density
@@ -63,19 +65,25 @@ Why do dense environments extinguish star formation and alter galaxy morphology?
 As a spiral galaxy falls into a rich cluster at typical speeds $v \sim 1000 - 2000 \text{ km s}^{-1}$, it ploughs through the hot, diffuse Intracluster Medium (ICM) with electron density $n_e \sim 10^{-4} - 10^{-2} \text{ cm}^{-3}$ and temperature $T \sim 10^7 - 10^8 \text{ K}$.
 
 The galaxy experiences an aerodynamic ram pressure exerted by the ICM
+
 $$P_{\text{ram}} = \rho_{\text{ICM}} v^2$$
+
 where $\rho_{\text{ICM}} = \mu m_p n_{\text{ICM}}$ is the mass density of the intracluster gas.
 
 Opposing this ram pressure is the restoring gravitational force per unit area exerted by the galaxy stellar and gas disk. Following Gunn and Gott (1972), the gravitational anchoring force per unit area is
+
 $$F_{\text{grav}} = 2\pi G \Sigma_*(R) \Sigma_g(R)$$
+
 where $\Sigma_\ast(R)$ is the stellar surface mass density and $\Sigma_g(R)$ is the interstellar gas surface mass density at galactocentric radius $R$.
 
 The Gunn-Gott condition for ram-pressure stripping states that cold interstellar gas is stripped from the disk at all radii where ram pressure exceeds gravitational binding
+
 $$\rho_{\text{ICM}} v^2 > 2\pi G \Sigma_*(R) \Sigma_g(R)$$
 
 Because $\Sigma_\ast(R) = \Sigma_0 e^{-R/R_d}$ and $\Sigma_g(R)$ decline exponentially with radius, the gravitational restoring force is weakest in the outer galactic disk.
 
 Setting $P_{\text{ram}} = F_{\text{grav}}$ defines the truncation radius $R_{\text{strip}}$
+
 $$R_{\text{strip}} \approx \frac{R_d}{2} \ln\left[\frac{2\pi G \Sigma_{*,0} \Sigma_{g,0}}{\rho_{\text{ICM}} v^2}\right]$$
 
 Gas at $R > R_{\text{strip}}$ is swept backward out of the potential well, forming elongated tails of stripped neutral and ionized gas (jellyfish galaxies observed in Coma, Virgo, and WINGS clusters). Star formation ceases immediately outside $R_{\text{strip}}$, producing truncated H-alpha and H I disks.
@@ -85,6 +93,7 @@ Gas at $R > R_{\text{strip}}$ is swept backward out of the potential well, formi
 In lower-density environments or during initial cluster infall, the ram pressure may not be strong enough to overcome the dense, thin cold gas disk ($P_{\text{ram}} < 2\pi G \Sigma_\ast \Sigma_g$), but it easily strips the tenuous, extended hot gas halo reservoir surrounding the galaxy.
 
 Without this hot halo reservoir to replenish the interstellar medium via cooling, the galaxy exhausts its existing cold gas reservoir via star formation on the gas depletion timescale
+
 $$\tau_{\text{depl}} = \frac{M_{\text{gas}}}{\text{SFR}} \approx 1 \text{ to } 2 \text{ Gyr}$$
 
 Once the gas is consumed, star formation terminates gently. Because star formation dies out gradually over $\sim 1 \text{ Gyr}$, the galaxy preserves its smooth stellar disk and becomes an S0 lenticular galaxy without undergoing violent structural disruption.
@@ -94,6 +103,7 @@ Once the gas is consumed, star formation terminates gently. Because star formati
 In rich cluster cores, galaxies do not merge because their relative encounter velocities ($\Delta v \sim \sqrt{2} \sigma_{\text{cl}} \approx 1500 \text{ km s}^{-1}$) greatly exceed the stellar internal velocity dispersions ($\sigma_\ast \sim 150 \text{ km s}^{-1}$).
 
 Instead, galaxies undergo repeated, rapid, high-speed tidal encounters with other cluster members and with the global cluster tidal field. In the impulse approximation, the velocity perturbation delivered to stars during an encounter with impact parameter $b$ and relative speed $V$ is
+
 $$\Delta \mathbf{v} \approx \frac{2 G M_{\text{pert}}}{b^2 V} \mathbf{b}$$
 
 The energy injected per unit mass is $\Delta E \approx \frac{1}{2} \lvert\Delta \mathbf{v}\rvert^2 \propto b^{-4} V^{-2}$. Over billions of years, the cumulative effect of hundreds of impulsive encounters heats the disk dynamically

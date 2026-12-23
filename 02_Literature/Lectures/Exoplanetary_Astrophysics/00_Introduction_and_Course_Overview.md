@@ -4,6 +4,7 @@ title: "00_Introduction_and_Course_Overview"
 ---
 # Lesson 00 – Introduction and Course Overview
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 28/09/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
@@ -12,6 +13,7 @@ title: "00_Introduction_and_Course_Overview"
 ---
 
 ## Foundations and Scope of Exoplanetary Astrophysics
+
 
 Exoplanetary astrophysics addresses the detection, physical characterization, internal structure, atmospheric physics, and formation pathways of planets orbiting stars other than the Sun. Historically rooted in speculative philosophy—from ancient atomism to Giordano Bruno (1584)—the discipline transitioned into an empirical branch of astrophysics with the discovery of the first planet orbiting a main-sequence solar-type star: **51 Pegasi b** (Mayor & Queloz 1995, Nature 378, 355; awarded the 2019 Nobel Prize in Physics).
 
@@ -34,6 +36,7 @@ The primary empirical realization from three decades of exoplanet surveys is **d
 
 ## Course Objectives and Competence Matrix
 
+
 The pedagogical objective of this course is to provide master-level competence in observational and theoretical exoplanetary physics:
 
 1. **Detection Physics**: Mathematical formulation, instrumental limits, sensitivity functions, and systematic noise sources across all major detection channels (Radial Velocity, Transit Photometry, Microlensing, Direct Imaging, Astrometry, and Timing).
@@ -45,6 +48,7 @@ The pedagogical objective of this course is to provide master-level competence i
 ---
 
 ## Primary Detection Channels: Governing Physics
+
 
 | Detection Method | Primary Observable | Physical Constraint | Governing Scaling / Equation |
 |---|---|---|---|
@@ -59,17 +63,24 @@ The pedagogical objective of this course is to provide master-level competence i
 
 ## Course Logistics, Textbooks, and Digital Resources
 
+
 ### Reference Textbooks
+
+
 - **Michael Perryman**, *The Exoplanet Handbook* (2nd Edition, 2018, Cambridge University Press). Comprehensive reference covering detection mechanics, demographics, and orbital dynamics.
 - **Hans J. Deeg & Juan Antonio Belmonte** (Eds.), *Handbook of Exoplanets* (Springer, 2018 / updated edition 2024–2025). Exhaustive multi-volume handbook containing dedicated chapters on survey completeness, instrumentation, and atmospheric retrieval.
 - **Sara Seager**, *Exoplanets* (University of Arizona Press, 2010). Core foundation for planetary atmospheres and interior modeling.
 
 ### Canonical Exoplanet Databases
+
+
 - **The Extrasolar Planets Encyclopaedia**: [exoplanet.eu](https://exoplanet.eu) (Maintained by Jean Schneider / Paris Observatory). Comprehensive historical and active catalog.
 - **NASA Exoplanet Archive**: [exoplanetarchive.ipac.caltech.edu](https://exoplanetarchive.ipac.caltech.edu) (IPAC/Caltech). Standard repository for confirmed planets, Kepler/K2/TESS candidates, transmission spectra, and stellar host parameters.
 - **Open Exoplanet Catalogue**: [openexoplanetcatalogue.com](https://www.openexoplanetcatalogue.com). Community-driven XML/database.
 
 ### Examination Requirements
+
+
 The examination consists of:
 1. Selection and oral presentation of an accepted peer-reviewed paper from recent literature (e.g., from arXiv astro-ph.EP).
 2. Theoretical discussion extending from the paper to the foundational topics of the course: detection methods, orbital mechanics, planetary interiors, atmospheres, and formation scenarios.
@@ -77,14 +88,13 @@ The examination consists of:
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Next Lecture: [[01_Global_Architecture_of_the_Solar_System]]
 - Related Courses: [[Astrophysics_Laboratory_2_MOC]] | [[Computational_Astrophysics_MOC]]
 
-
-
 ## Linked References
 
+
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

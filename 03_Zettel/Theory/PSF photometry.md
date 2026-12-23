@@ -7,10 +7,13 @@ title: "PSF photometry"
 ## the idea
 
 the image of a star is the convolution of a delta function (the source) with the PSF. so the pixel counts in a region around a star are
+
 $$D_{ij} = f \cdot P_{ij}(x_0, y_0) + S + \epsilon_{ij}$$
+
 where $f$ is the total source flux, $P_{ij}(x_0, y_0)$ is the PSF model centered at $(x_0, y_0)$ evaluated at pixel $(i, j)$, $S$ is a local sky level, and $\epsilon_{ij}$ is noise.
 
 the **PSF photometry** problem: solve for $f$, $x_0$, $y_0$, $S$ (and possibly a list of overlapping sources) by minimising 
+
 $$\chi^2 = \sum_{ij} \frac{(D_{ij} - f P_{ij}(x_0, y_0) - S)^2}{\sigma_{ij}^2}$$
 
 the optimisation simultaneously fits all detected sources in the field. **blending** is handled because overlapping PSF models compete in the fit.

@@ -28,14 +28,18 @@ For an azimuthally symmetric mirror shell:
 ## Sources of image blur
 
 The blur circle radius $\sigma_{blur}$ of the [[Point Spread Function (PSF)]] has contributions:
+
 $$\sigma_{blur}^2 = \sigma_{diff}^2 + \sigma_{geom}^2 + \sigma_{rough}^2 + \sigma_{align}^2$$
 
 ### Diffraction ($\sigma_{diff}$)
+
 $$\sigma_{diff} \approx 1.22\lambda/D$$
+
 At X-ray energies: $\sigma_{diff} \sim 10^{-4}$ to $10^{-3}$ arcsec, **completely negligible**
 
 ### Geometric aberrations ($\sigma_{geom}$)
 For a [[Wolter Telescope\|Wolter I]] telescope, the on-axis coma and field curvature, from the formula for the blur circle radius at off-axis angle $\theta$ and graze angle $\alpha$:
+
 $$\sigma_{blur} \simeq 0.2\frac{\tan^2\theta}{\tan\alpha}\left(\frac{L}{f}\right) + 4\tan\theta\tan^2\alpha$$
 
 first term: spherical aberration and field curvature. second term: coma from the Wolter I configuration (does not exactly satisfy the Abbe sine condition)

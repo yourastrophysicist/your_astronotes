@@ -19,12 +19,15 @@ for forward difference $f'(x) \approx [f(x+h) - f(x)]/h$:
 - roundoff: $\sim \epsilon \lvert f(x)\rvert/h$ (where $\epsilon \sim 10^{-16}$ is machine epsilon)
 
 total:
+
 $$E(h) \sim \frac{h \lvert f''\rvert}{2} + \frac{\epsilon \lvert f\rvert}{h}$$
 
 minimum at $dE/dh = 0$:
+
 $$h_{\rm opt} \sim \sqrt{\frac{2\epsilon \lvert f\rvert}{\lvert f''\rvert}} \approx \sqrt\epsilon \approx 10^{-8}$$
 
 minimum error:
+
 $$E_{\min} \sim \sqrt{\epsilon \lvert f\rvert \lvert f''\rvert} \approx 10^{-8}$$
 
 so the **best forward-difference accuracy is only $\sim 10^{-8}$**, not the $10^{-16}$ of double precision. **going smaller than $h \sim 10^{-8}$ makes the answer *worse*.**

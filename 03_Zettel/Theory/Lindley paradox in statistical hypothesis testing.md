@@ -9,16 +9,21 @@ Lindley's paradox (Lindley 1957) exposes a fundamental divergence between freque
 ## Formal Formulation
 
 Consider testing a sharp point null hypothesis against a continuous alternative:
+
 $$H_0: \theta = \theta_0 \quad \text{versus} \quad H_1: \theta \ne \theta_0$$
 
-Let $D = \{x_1, \dots, x_N\}$ be $N$ independent measurements drawn from a normal distribution with known variance $\sigma^2$:
+Let $D = \\{x_1, \dots, x_N\\}$ be $N$ independent measurements drawn from a normal distribution with known variance $\sigma^2$:
+
 $$\bar{x} \sim \mathcal{N}\left(\theta, \frac{\sigma^2}{N}\right)$$
 
 Under $H_1$, assign a diffuse prior over the parameter space:
+
 $$\theta \mid H_1 \sim \mathcal{N}(\theta_0, \sigma_0^2)$$
+
 with $\sigma_0 \gg \sigma/\sqrt{N}$.
 
 The standard frequentist test statistic is:
+
 $$z = \frac{\bar{x} - \theta_0}{\sigma / \sqrt{N}}$$
 
 Suppose the sample mean lands at a fixed boundary, say $z = 1.96$, corresponding to a two-sided frequentist $p$-value of $p = 0.05$. A frequentist rejects $H_0$ at the 5% significance level, regardless of sample size $N$.
@@ -26,15 +31,19 @@ Suppose the sample mean lands at a fixed boundary, say $z = 1.96$, corresponding
 ## Bayesian Evidence Computation
 
 The marginal likelihood under $H_0$ is:
+
 $$p(D \mid H_0) = \frac{1}{\sqrt{2\pi \sigma^2/N}} \exp\left[ -\frac{1}{2} z^2 \right]$$
 
 The marginal likelihood under $H_1$ integrates over the prior:
+
 $$p(D \mid H_1) = \int_{-\infty}^\infty p(D \mid \theta) p(\theta \mid H_1) \, d\theta = \frac{1}{\sqrt{2\pi (\sigma_0^2 + \sigma^2/N)}} \exp\left[ -\frac{1}{2} \frac{(\bar{x} - \theta_0)^2}{\sigma_0^2 + \sigma^2/N} \right]$$
 
 The Bayes factor $B_{01} \equiv p(D \mid H_0) / p(D \mid H_1)$ simplifies to:
+
 $$B_{01} = \sqrt{1 + \frac{N\sigma_0^2}{\sigma^2}} \exp\left[ -\frac{1}{2} \frac{z^2}{1 + \sigma^2 / (N\sigma_0^2)} \right]$$
 
 In the limit $N \to \infty$ with $z$ held fixed (e.g. $z = 1.96$):
+
 $$B_{01} \approx \sqrt{\frac{N\sigma_0^2}{\sigma^2}} \exp\left[ -\frac{z^2}{2} \right] \propto \sqrt{N} \to \infty$$
 
 As $N \to \infty$, the Bayes factor in favor of the null hypothesis grows without bound ($B_{01} \to \infty$), even though the frequentist test rejects $H_0$ with $p = 0.05$.

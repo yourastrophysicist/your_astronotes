@@ -13,7 +13,9 @@ Precise timing in exoplanet transit observations requires transforming local ter
 
 ## Definition of $BJD_{\text{TDB}}$
 Barycentric Julian Date in Barycentric Dynamical Time ($BJD_{\text{TDB}}$) corrects for all geometric and relativistic effects:
+
 $$BJD_{\text{TDB}} = JD_{\text{UTC}} + \Delta t_{\text{leap}} + \Delta t_{\text{Einstein}} + \frac{\vec{r}_{\text{topo}} \cdot \hat{n}_\star}{c} + \Delta t_{\text{Shapiro}}$$
+
 where:
 - $\vec{r}_{\text{topo}}$ is the vector from the Solar System Barycenter to the observatory.
 - $\hat{n}_\star$ is the unit vector pointing toward the target star.

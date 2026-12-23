@@ -19,12 +19,17 @@ tags:
 
 ## Definitions
 Let $\delta(\vec x) = (\rho-\bar\rho)/\bar\rho$, with $\xi(\vec x_2-\vec x_1) = \langle\delta(\vec x_1)\delta(\vec x_2)\rangle$ and
+
 $$\delta(\vec x) = \int\frac{d^3k}{(2\pi)^3}\,\delta(\vec k)\,e^{i\vec k\cdot\vec x}, \qquad P(\vec k) = \int d^3x\,\xi(\vec x)\,e^{-i\vec k\cdot\vec x}.$$
 
 ## Derivation
+
 $$\langle\delta(\vec k_1)\delta(\vec k_2)\rangle = \int d^3x_1\,d^3x_2\;\xi(\vec x_2-\vec x_1)\,e^{-i\vec k_1\cdot\vec x_1 - i\vec k_2\cdot\vec x_2}.$$
+
 Put $\vec x_2 = \vec x_1+\vec r$. The $\vec r$ integral gives $P(\vec k_2)$. The $\vec x_1$ integral gives $(2\pi)^3\delta_D(\vec k_1+\vec k_2)$. So
+
 $$\langle\delta(\vec k_1)\delta(\vec k_2)\rangle = (2\pi)^3\,\delta_D(\vec k_1+\vec k_2)\,P(k_1).$$
+
 Different modes do not correlate. For a real field $\delta(-\vec k) = \delta^\ast(\vec k)$, so this is the variance of each mode.
 
 ## Why use it

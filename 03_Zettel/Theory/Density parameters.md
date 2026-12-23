@@ -9,13 +9,17 @@ title: "Density parameters"
 Wikipedia ([Friedmann equations, Density parameter](https://en.wikipedia.org/wiki/Friedmann_equations#Density_parameter)): "The density parameter $\Omega$ is defined as the ratio of the actual (or observed) density $\rho$ to the critical density $\rho_c$ of the Friedmann universe". "Both the density $\rho(t)$ and the Hubble parameter $H(t)$ depend upon time and thus the density parameter varies with time."
 
 the professor (notes Section 0, p. 0.15; Rodighiero slides, Chapter 0, slide 22):
+
 $$H(t) = \frac{\dot a(t)}{a(t)}; \quad H_0 = H(t_0); \quad \Omega_m(t) = \frac{8\pi G\rho_m(t)}{3H^2(t)}; \quad \Omega_m \equiv \Omega_m(t_0) = \frac{8\pi G}{3H_0^2}\rho_m(t_0)$$
+
 "quantities appearing without the symbol $(t)$ are defined to be the corresponding values at present time".
 
 ## the critical density
 
 the density that makes the universe flat, $\Omega_{\rm tot} = 1$:
+
 $$\rho_c(t_0) \equiv \frac{3 H_0^2}{8\pi G} = 1.878\times 10^{-29}\,h^2\,\text{g/cm}^3$$
+
 dividing by the proton mass this is $11.2\,h^2$ protons per m$^3$, about 5 per m$^3$ for $h = 0.67$ (my check).
 
 note: the notes write $\Omega_m(t) = \rho_m(t)/\rho_C(t_0)$ (p. 0.15). that is only right at $t_0$; at other times the denominator is $\rho_c(t) = 3H^2(t)/(8\pi G)$, as in the line just above it.
@@ -33,12 +37,15 @@ Planck 2018 $\Lambda$CDM (see [[ΛCDM current parameters]]):
 - $\Omega_K = 0.0007 \pm 0.0019$.
 
 normalisation (by definition of the Friedmann equation today):
+
 $$\Omega_m + \Omega_r + \Omega_\Lambda + \Omega_K = 1$$
 
 ## the Friedmann equation in $\Omega$ form
 
 (0.22) in the notes, with $a = 1/(1+z)$:
+
 $$\frac{H(z)^2}{H_0^2} = \Omega_r(1+z)^4 + \Omega_m(1+z)^3 + \Omega_K(1+z)^2 + \Omega_\Lambda$$
+
 each term has its own scaling, from $\rho_m \propto a^{-3}$, $\rho_\gamma \propto a^{-4}$ (p. 0.21): radiation dominates at high $z$, matter at intermediate $z$, $\Lambda$ at low $z$.
 
 ## time evolution of the parameters
@@ -49,7 +56,9 @@ each term has its own scaling, from $\rho_m \propto a^{-3}$, $\rho_\gamma \propt
 the notes' point (p. 0.22): the sum "remains constant to unity in spite that all quantities vary with time. This is also required by the constancy of the $k$ parameter." if the universe is flat today, it was flat always, with $\Omega_{\rm tot}(t) = 1$ at every $t$. for a non-flat universe $\lvert\Omega_{\rm tot}(t) - 1\rvert$ grows with time in the matter and radiation eras (the flatness problem).
 
 flat case, matter and $\Lambda$ only:
+
 $$\Omega_m(z) = \frac{\Omega_m(1+z)^3}{\Omega_m(1+z)^3 + \Omega_\Lambda}$$
+
 so $\Omega_m(z) \to 1$ at $z \gg 1$: the past is EdS-like (p. 0.15).
 
 ## the radiation term: a source inconsistency
@@ -59,6 +68,7 @@ the notes give $\Omega_\gamma \simeq 10^{-3}\,\Omega_m$ (0.21a), i.e. $3\times10
 ## the deceleration parameter
 
 $$q_0 = \frac{1}{2}\Omega_m + \Omega_r - \Omega_\Lambda$$
+
 the notes' (0.8) drops $\Omega_r$: $q_0 = \Omega_m/2 - \Omega_\Lambda = -0.55$ for $0.3$, $0.7$ (my check). see [[Deceleration parameter]].
 
 ## the $\Omega h^2$ values

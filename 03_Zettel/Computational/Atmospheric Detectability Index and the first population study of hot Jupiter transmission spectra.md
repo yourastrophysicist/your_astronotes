@@ -33,7 +33,9 @@ Thirty hot Jupiters observed with Hubble WFC3 and retrieved homogeneously. Each 
 
 ## What ADI is (my check, Tsiaras et al. 2018)
 The positive log Bayes factor between the best atmospheric model and a flat-line model with no atmosphere,
+
 $$\mathrm{ADI} = \max\!\left(0,\ \ln E_{\rm atm} - \ln E_{\rm flat}\right).$$
+
 On slide 30 the dashed lines mark ADI $\approx 3$ (3σ) and ADI $\approx 11$ (5σ). The evidence comes from nested sampling ([[Nested sampling algorithm and Bayesian evidence computation]]).
 
 ## Any correlations yet? (slide 30)

@@ -83,7 +83,7 @@ luminosity class is essentially set by [[Spectroscopic determination of log g]]:
 
 
 ![spec notes fig2-15 the population of the fundamental and](../../assets/images/spec_notes_fig2-15_the_population_of_the_fundamental_and.png)
-*Ca II ionization fraction and population of the fundamental ($4\,^2S_{1/2}$, H&K) and first excited ($3\,^2D$, Near-Infrared Triplet) levels vs temperature.* (notes p. 33)
+*Ca II ionization fraction and population of the fundamental ($4\,{}^2S_{1/2}$, H&K) and first excited ($3\,{}^2D$, Near-Infrared Triplet) levels vs temperature.* (notes p. 33)
 
 
 ![spec notes fig2-16 ca ii k and h lines](../../assets/images/spec_notes_fig2-16_ca_ii_k_and_h_lines.png)

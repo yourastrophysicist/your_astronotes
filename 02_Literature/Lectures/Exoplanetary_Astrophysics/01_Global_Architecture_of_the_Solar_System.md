@@ -4,12 +4,14 @@ title: "01_Global_Architecture_of_the_Solar_System"
 ---
 # Lesson 01 – Global Architecture of the Solar System
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 06/10/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
 ---
 
 ## The Solar System as an Observational Baseline
+
 
 Understanding the Solar System is fundamental for exoplanetary astrophysics: it represents the only planetary system where in situ physical, chemical, and geological measurements can be conducted. Prior to 1995, all planetary formation theories were tuned to reproduce the Solar System architecture:
 1. Inner, small, high-density rocky terrestrial planets ($0.4 - 1.5\text{ AU}$).
@@ -24,9 +26,12 @@ Exoplanet discoveries have proven that this architecture is far from unique, ser
 
 ## Dynamical and Physical Taxonomy: The IAU 2006 Definition
 
+
 The discovery of massive trans-Neptunian objects (e.g., Eris, Makemake, Haumea) necessitated a rigorous physical definition of planetary bodies. The International Astronomical Union (IAU General Assembly 2006, Prague, Resolutions 5A & 6A) established a three-tier taxonomy:
 
 ### 1. Planet
+
+
 A celestial body that:
 1. Is in orbit around the Sun.
 2. Has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a **hydrostatic equilibrium** (nearly round) shape.
@@ -39,6 +44,8 @@ $$\mu_S = \frac{M_{\text{body}}}{\sum M_{\text{other}}} \gg 1$$
 For the eight canonical planets, $\mu_S > 10^4$; for Pluto, $\mu_S \approx 0.07$, and for Ceres, $\mu_S \approx 0.33$.
 
 ### 2. Dwarf Planet
+
+
 A celestial body that satisfies hydrostatic equilibrium (nearly spherical) and orbits the Sun, but has **not cleared its orbital neighborhood** and is **not a satellite**.
 - **Ceres**: Discovered Jan 1, 1801 by Piazzi; diameter $D \approx 940\text{ km}$; accounts for $\sim 1/3$ of Asteroid Belt mass.
 - **Pluto**: Discovered 1930 by Tombaugh; 3:2 mean-motion resonance with Neptune (Plutino); reclassified Aug 24, 2006.
@@ -46,11 +53,14 @@ A celestial body that satisfies hydrostatic equilibrium (nearly spherical) and o
 - **Makemake & Haumea**: Accepted 2008; Haumea is notable for fast rotation ($P \approx 3.9\text{ h}$) and triaxial ellipsoid shape.
 
 ### 3. Small Solar-System Bodies (SSSBs)
+
+
 All other bodies orbiting the Sun (asteroids, comets, Centaurs, classical TNOs).
 
 ---
 
 ## Comparative Planetology: Densities and Bulk Compositions
+
 
 ![exo 2025-10-06 p03 density](../../../assets/images/exo_2025-10-06_p03_density.png)
 *Planet density falls from the inner to the outer Solar System, and Saturn is less dense than water. Source: lecture_exoplanets_06_10_2025.pdf, p. 3.*
@@ -58,24 +68,32 @@ All other bodies orbiting the Sun (asteroids, comets, Centaurs, classical TNOs).
 A fundamental trend in the Solar System is the decrease in bulk density from the terrestrial region to the gas giants, reflecting the condensation sequence in the protosolar nebula:
 
 ### Terrestrial Planets
+
+
 - **Mercury**: $a = 0.387\text{ AU}, \bar{\rho} = 5.43\text{ g cm}^{-3}$. Exceptionally large iron core ($\approx 70\%$ of total mass, $R_{\text{core}} / R_p \approx 0.75$). High orbital eccentricity ($e \approx 0.206$) and 3:2 spin-orbit resonance.
 - **Venus**: $a = 0.723\text{ AU}, \bar{\rho} = 5.24\text{ g cm}^{-3}$. Dense $CO_2$ atmosphere ($96.5\%$), surface pressure $P_0 \approx 92\text{ bar}$, runaway greenhouse temperature $T_{\text{surf}} \approx 737\text{ K}$. Retrograde rotation ($P_{\text{rot}} = -243\text{ d}$).
 - **Earth**: $a = 1.000\text{ AU}, \bar{\rho} = 5.51\text{ g cm}^{-3}$. Geodynamo magnetic field ($B \approx 30-60\ \mu\text{T}$), surface liquid water, active plate tectonics.
 - **Mars**: $a = 1.524\text{ AU}, \bar{\rho} = 3.93\text{ g cm}^{-3}$. Thin $CO_2$ atmosphere ($P_0 \approx 6\text{ mbar}$), crustal magnetic remanence indicating extinct core dynamo.
 
 ### The Main Asteroid Belt ($2.1 - 3.3\text{ AU}$)
+
+
 Total mass is small: $M_{\text{belt}} \approx 4 \times 10^{-4} M_\oplus$ ($\approx 0.04 M_{\text{Moon}}$). The belt structure is sculpted by gravitational perturbations from Jupiter, giving rise to the **Kirkwood gaps**—empty orbital zones corresponding to mean-motion resonances (MMR):
 
 $$\frac{P_J}{P} = \frac{p}{q} \in \left\{ \frac{3}{1}, \frac{5}{2}, \frac{7}{3}, \frac{2}{1} \right\}$$
 
 ### Gas Giants (Jupiter and Saturn)
+
+
 - Composed predominantly of hydrogen and helium ($X \sim 0.70-0.75, Y \sim 0.23-0.28$).
 - **Jupiter**: $a = 5.20\text{ AU}, M = 317.8 M_\oplus \approx 1 M_J, \bar{\rho} = 1.33\text{ g cm}^{-3}$. Under internal pressures $P > 1.5-2\text{ Mbar}$, hydrogen undergoes phase transition to degenerate liquid metallic hydrogen, powering an intense magnetic dipole ($\sim 4.2\text{ G}$ at equator).
 - **Saturn**: $a = 9.54\text{ AU}, M = 95.2 M_\oplus, \bar{\rho} = 0.69\text{ g cm}^{-3}$ (lowest bulk density in the Solar System, less dense than liquid water). Complex ring system spanning inside the Roche limit:
 
-$$d_{\text{Roche}} \approx 2.456 \, R_p \left( \frac{\rho_p}{\rho_{\text{satellite}}} \right)^{1/3}$$
+  $$d_{\text{Roche}} \approx 2.456 \, R_p \left( \frac{\rho_p}{\rho_{\text{satellite}}} \right)^{1/3}$$
 
 ### Ice Giants (Uranus and Neptune)
+
+
 - Distinct class from gas giants: envelopes contain only $10-15\%$ H/He by mass.
 - The bulk interior consists of a hot, high-pressure mantle of "ices" (supercritical fluid mixture of $H_2O, NH_3, CH_4$).
 - **Uranus**: $a = 19.2\text{ AU}, M = 14.5 M_\oplus, \bar{\rho} = 1.27\text{ g cm}^{-3}$. Extreme obliquity ($97.8^\circ$), generating radical seasonal forcing. Very low intrinsic thermal heat flux.
@@ -85,10 +103,13 @@ $$d_{\text{Roche}} \approx 2.456 \, R_p \left( \frac{\rho_p}{\rho_{\text{satelli
 
 ## Satellite Geophysics and Astrobiological Analogs
 
+
 The moons of the outer planets provide primary templates for understanding tidal dissipation and ocean worlds:
 
 1. **Galilean Satellites (Laplace Resonance $4:2:1$)**:
+
    $$\nu_{\text{Io}} - 3\nu_{\text{Europa}} + 2\nu_{\text{Ganymede}} = 0$$
+
    This resonant lock forces orbital eccentricities against tidal circularization, driving continuous tidal heating:
    - **Io**: Innermost; intense tidal flexing dissipates $\sim 10^{14}\text{ W}$, sustaining continuous silicate volcanism and sulfur dioxide surface frost.
    - **Europa**: Subsurface global liquid water ocean ($100-150\text{ km}$ depth) beneath a $15-25\text{ km}$ brittle ice shell, kept liquid by tidal heat dissipation.
@@ -106,6 +127,7 @@ The moons of the outer planets provide primary templates for understanding tidal
 
 ## Outer Debris Reservoirs: Kuiper Belt and Oort Cloud
 
+
 ![exo 2025-10-06 p145 oort kuiper](../../../assets/images/exo_2025-10-06_p145_oort_kuiper.png)
 *The Kuiper belt and the outer planetary orbits, with the Oort cloud of comets around them (NASA/JPL illustration). Source: lecture_exoplanets_06_10_2025.pdf, p. 145.*
 
@@ -121,6 +143,7 @@ The moons of the outer planets provide primary templates for understanding tidal
 
 ## Architectural Discrepancies with Exoplanetary Systems
 
+
 Comparing the Solar System with exoplanet survey demographics reveals several structural peculiarities:
 1. **Absence of Super-Earths / Sub-Neptunes**: In the Galaxy, the most abundant class of planets has radii $1.2 - 3.0 R_\oplus$. The Solar System completely lacks any planet in the mass range between Earth ($1 M_\oplus$) and Uranus ($14.5 M_\oplus$).
 2. **Absence of Close-In Planets**: The innermost planet, Mercury, orbits at $0.387\text{ AU}$ ($P \approx 88\text{ d}$). More than $50\%$ of Sun-like stars in the field host planets with periods shorter than $100\text{ days}$.
@@ -129,15 +152,14 @@ Comparing the Solar System with exoplanet survey demographics reveals several st
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[00_Introduction_and_Course_Overview]]
 - Next Lecture: [[02_Exoplanet_Discovery_and_Taxonomy]]
 - Related Notes: Mass-radius diagram and interior models | Planetary system dynamics and resonance
 
-
-
 ## Linked References
 
+
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

@@ -39,6 +39,7 @@ measuring the received apparent flux $F$ (or apparent magnitude $m$) allows astr
 $$F = \frac{L}{4\pi d^2} \implies \boxed{\, d = \sqrt{\frac{L}{4\pi F}} \,}$$
 
 or equivalently via the **distance modulus**:
+
 $$\boxed{\, \mu = m - M = 5 \log_{10} d - 5 \implies d(\text{pc}) = 10^{\frac{m - M + 5}{5}} \,}$$
 
 ![distancescale-07](../../assets/images/distancescale-07.png)

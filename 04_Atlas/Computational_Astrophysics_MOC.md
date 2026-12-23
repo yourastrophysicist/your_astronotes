@@ -4,7 +4,6 @@ title: "Computational_Astrophysics_MOC"
 ---
 # Computational Astrophysics — Map of Content
 
-My own writing for this course: Computational Astrophysics, in my words | 00 Start Here
 
 > **Master Year 2 Semester 1** | **A.Y. 2026/2027**  
 > **Lecturer**: **Prof. Tiziano Zingales**  
@@ -15,10 +14,10 @@ My own writing for this course: Computational Astrophysics, in my words | 00 Sta
 > *(times changed on 2026-10-02 after a class vote, previously Tue 12:30 and Fri 08:30)*  
 > **Timetable Dashboard**: Master Year 2 Semester 1 Timetable | Exams autumn 2026 sprint
 
-
 ---
 
 ## Course Overview
+
 
 Computational Astrophysics introduces the numerical techniques, statistical inverse methods, and high-performance computing (HPC) workflows required to model and interpret astrophysical systems—with a focused application on exoplanetary detection and atmospheric characterization.
 
@@ -35,7 +34,10 @@ The curriculum balances algorithmic theory with collaborative scientific softwar
 
 ## Complete Lecture & Laboratory Notes
 
+
 ### Pillar I: Scientific Software Engineering & Environment
+
+
 - 2026-10-16 Lecture 05 - First lab on `daneel` and Assignment 1. Modules, packages and imports, function arguments, the repository layout, `pyproject.toml` with hatchling and the `daneel` entry point, `pip install -e .`, conda environments, docstrings and Sphinx, the YAML input file, `argparse`, batman and the ExoCTK limb darkening calculator. Written from the recording, checked against the course repository, and cross-checked section by section (2026-12-02) against POD_CA25_Laboratory_PyModule.pdf (pp. 1 to 32; discrepancies marked for `import numpy as np` on p. 3, legacy `setup.py` on p. 11, and `yaml.FullLoader` on p. 16; ExoCTK `c1`/`c2` mean confirmed on p. 30).
 - 2026-10-09 Lecture 03 - Git and GitHub, fork of the course repository, the three layers (working directory, staging area, repository), undoing, remotes, branches, cherry-pick, rebase and merge conflicts. Slides: POD_CA25_Laboratory_Git.pdf.
 - 2026-10-06 Lecture 02 - Introduction to exoplanets as the science case, direct imaging, radial velocity and transit methods, orbital elements, limb darkening and the Mandel and Agol model. Slides: POD_CA25_Lecture1_introduction to_Exoplanets.pdf.
@@ -46,9 +48,13 @@ The curriculum balances algorithmic theory with collaborative scientific softwar
 - [[03_Modular_Python_Software_Architecture_and_Packaging]] — Module namespaces, `pyproject.toml`, editable installs (`pip -e .`), Sphinx documentation, and testing. Slides: POD_CA25_Laboratory_PyModule.pdf.
 
 ### Pillar II: Exoplanet Mechanics & Transit Photometry
+
+
 - [[04_Exoplanet_Demographics_Orbital_Mechanics_and_Transits]] — Exoplanet detection methods, 3D Keplerian orbits, RV semi-amplitude, Mandel & Agol (2002) transit geometry, and Seager & Mallén-Ornelas stellar density inversion. Slides: POD_CA25_Lecture1_introduction to_Exoplanets.pdf.
 
 ### Pillar III: Machine Learning & Deep Learning Foundations
+
+
 - 2026-10-27 Lecture 07 - Introduction to deep learning (Lecture 3, slides 3 to 102). Biological neuron and perceptron, deep and feed-forward networks written layer by layer, ReLU, sigmoid, tanh and softmax, MNIST with one-hot labels and cross-entropy, the training loop and the weight update, then CNNs (kernels, convolution, pooling, ReLU, deep stacking, fully connected vote) with the X and O example, the transit-stacking idea and the loss functions. Written from POD_CA26_Lecture3_Deep Learning.pdf, slides 3 to 102 and the recording, 17 slides embedded. GANs next time. Lessons of 30 October and three December dates to be rescheduled, mostly on Mondays. **Rescheduled on 29 Oct (Moodle):** Mon 9 Nov (LABP140), 16 Nov and 23 Nov (LABP036) hands-on, Mon 14 Dec theoretical lecture (P2C), all 16:30–18:30 in Ricci Curbastro, replacing 30 Oct and 1, 4, 11 Dec. See Master Year 2 Semester 1 Timetable.
 - 2026-10-20 Lecture 06 - Second half of the machine learning slides (Lecture 2, slides 39 to 71). Least squares for classification and why linear models are the baseline (Ariel Data Challenge), Fisher's linear discriminant, PCA and a linear classifier on the iris flowers in PyTorch, decision trees with the Gini impurity on a vetting example, random forests with out-of-bag error and feature importance, and the Deep Learning book. Written from POD_CA26_Lecture2_Machine_Learning.pdf, slides 39 to 71 and the recording. The note also keeps the deep learning outline (Lecture 3 slides) read before class, which starts next time. Lab of Friday 30 October to be rescheduled by poll.
 - 2026-10-13 Lecture 04 - Introduction to machine learning. Weak and strong AI, the AI winters, CPU, GPU and TPU, the kinds of learning, then linear models for regression with basis functions, Gaussian noise and maximum likelihood as least squares, the pseudo-inverse, gradient descent and stochastic gradient descent, and a linear regression in PyTorch. Written from the recording, with my handwritten page, checked against the slides (POD_CA26 Lecture 2) on 2026-10-20, checked against POD_CA26_Lecture2_Machine_Learning.pdf (slides 1 to 38 lectured; 39 to 70 summarised).
@@ -56,6 +62,8 @@ The curriculum balances algorithmic theory with collaborative scientific softwar
 - [[06_Deep_Learning_Architectures_and_Optimization]] — Perceptrons, Multi-Layer Perceptrons, activation functions, backpropagation derivation, CNN convolution/pooling layers, and Zingales & Waldmann (2018) GAN exoplanet spectral generators. Slides: POD_CA26_Lecture3_Deep Learning.pdf.
 
 ### Pillar IV: Atmospheric Physics, Inverse Modeling, & HPC
+
+
 - 2026-11-03 Lecture 08 - Introduction to radiation transfer (Lecture 4 deck, 61 slides, after Liou). Radiometric quantities and solid angle, Rayleigh and Mie scattering by size parameter, Planck, Stefan-Boltzmann, Wien and Kirchhoff with LTE, Bohr levels and the P and R branches, Lorentz, Doppler and Voigt broadening, Beer-Bouguer-Lambert, Schwarzschild's equation and the plane-parallel upward and downward solutions. No recording, written from the slides, with a slide-typo table (Wien constant, $C_1$, signs and squares). 8 slides embedded. Slides: POD_CA26_Lecture4_Introduction to Radiative Transfer.pdf. Assignment 2 out, due 30/11/2026.
 - 2026-11-10 Lecture 09 - Radiative transfer, continued from the same Lecture 4 deck (no new deck, no recording). The note points to the 3 November write-up and its zettels, and keeps the slide typos to remember. Slides: POD_CA26_Lecture4_Introduction to Radiative Transfer.pdf. Slides covered today still to be filled in.
 - 2026-11-17 Lecture 10 - Live note still an empty stub. Expected sources, the end of POD_CA26_Lecture4_Introduction to Radiative Transfer.pdf or the start of retrieval in POD_CA25_Lecture5_Retrieval_frameworks.pdf (2025/2026 deck). To fill from the recording or the decks.
@@ -78,6 +86,7 @@ The curriculum balances algorithmic theory with collaborative scientific softwar
 
 ## Examination Structure & Grading (0 – 35 Scale)
 
+
 $$\text{Final Grade} = \text{Score}_A + \text{Score}_B + \text{Score}_C$$
 
 - **Part A: Laboratory Exercises (Mandatory)**: Development of group Python package (`daneel`) across two milestone deadlines:
@@ -95,7 +104,10 @@ $$\text{Final Grade} = \text{Score}_A + \text{Score}_B + \text{Score}_C$$
 
 ## Conceptual Zettelkasten Index (`03_Zettel/Computational/`)
 
+
 ### Scientific Software Infrastructure
+
+
 - [[Data-driven astrophysics and the computational approach]] — Course framing: model, code, data, validation loop, and why generative models blur real versus simulated data.
 - [[Linux containers and Docker architecture in astrophysics]] — Virtualization vs containerization, namespaces, cgroups, and HPC Apptainer/Singularity.
 - [[Dockerfile, images and container lifecycle commands]] — Dockerfile to image to container, keep-alive Jupyter trick, and the core `docker` commands.
@@ -125,6 +137,8 @@ $$\text{Final Grade} = \text{Score}_A + \text{Score}_B + \text{Score}_C$$
 - [[Python Class Architecture for Astronomical Pipelines]] — Clean inheritance, dataclasses, and vectorized pipeline modules.
 
 ### Machine Learning & Surrogate Emulators
+
+
 - [[Weak AI, strong AI and the nesting of artificial intelligence, machine learning and deep learning]] - Three nested sets, and why every tool of today counts as weak AI.
 - [[AI winters and the milestones from McCulloch and Pitts to deep networks]] - 1943 to 2006, the two winters, and the limits of energy, water and concentration ahead.
 - [[CPU, GPU and TPU as hardware for machine learning]] - Serial against parallel processors and why training runs on GPUs.
@@ -149,6 +163,8 @@ $$\text{Final Grade} = \text{Score}_A + \text{Score}_B + \text{Score}_C$$
 - [[Pooling, ReLU and fully connected layers, stacking a CNN from pixels to votes]] - Max and average pooling, ReLU, deep stacking from edges to objects, and the fully connected vote.
 
 ### Atmospheric Physics & Inverse Modeling
+
+
 - [[Atmospheric radiative transfer equation and Voigt profile]] — Specific intensity, plane-parallel Schwarzschild RTE, Doppler/Lorentz broadening, and Voigt convolution. Upward, downward and emergent solutions added 2026-11-03.
 - [[Radiometric quantities, solid angle, specific intensity, flux density and the frequency-wavelength conversion]] - Solid angle, $I_\lambda$, $F_\lambda = \pi I_\lambda$ for isotropic light, wavenumber.
 - [[Scattering regimes by size parameter, Rayleigh and Lorenz-Mie, and multiple scattering]] - $x = 2\pi a/\lambda$, molecules to hail, sunsets.
@@ -167,6 +183,8 @@ $$\text{Final Grade} = \text{Score}_A + \text{Score}_B + \text{Score}_C$$
 - [[Quadratic limb darkening coefficients from the ExoCTK calculator for batman]] - The quadratic law, the ExoCTK steps and my WASP-12 b values.
 
 ### Bayesian Inference, Sampling & HPC
+
+
 - [[Nested sampling algorithm and Bayesian evidence computation]] — Skilling 1D prior mass transformation, live points, prior shrinkage, MultiNest, PolyChord, and `dynesty` free posteriors.
 - [[Nested sampling stopping criteria and recycling the final live points, exponential versus uniform shrinkage]] - Uniform-slab interior evidence bound $\mathcal{L}_{(K)}\hat{X}_n$ and recycling the final $K$ live points via uniform shrinkage. Added 2026-12-14.
 - [[Nested sampling uncertainties, KL divergence error scaling and single-run strand bootstrapping]] - Statistical vs sampling uncertainties, $\mathbb{V}[\ln\hat{\mathcal{Z}}] \sim H(\pi\mid p)/K$, strand bootstrapping, and KLD stopping. Added 2026-12-14.
@@ -183,21 +201,22 @@ $$\text{Final Grade} = \text{Score}_A + \text{Score}_B + \text{Score}_C$$
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]] — OpenStack cloud architecture, SSH ProxyJump bastions, port forwarding, and remote VS Code.
 
 ### Related Master Courses
+
+
 - [[Astro-Statistics_and_Cosmology_MOC]] — Bayesian foundations, Cox's theorem, Fisher matrices, and Markov Chain Monte Carlo.
 - [[Astrophysics_Laboratory_2_MOC]] — CCD detector calibration, aperture photometry, detrending, and TESS time series analysis.
 - [[Exoplanetary_Astrophysics_MOC]] — Exoplanet formation, migration, interior structures, and planetary atmospheres.
 - Fluid_and_Plasma_Dynamics_MOC — Hydrodynamics, accretion disks, and astrophysical fluid instabilities.
 
-
 ---
 
 ## Literature & Primary Sources
+
 
 **Course slides from Prof. Zingales** (`02_Literature/Book/COMPUTATIONAL ASTROPHYSICS/`):
 - 2026 decks: POD_CA26_Lecture2_Machine_Learning.pdf, POD_CA26_Lecture3_Deep Learning.pdf, POD_CA26_Lecture4_Introduction to Radiative Transfer.pdf, POD_CA26_Lecture5_Retrieval_frameworks.pdf, POD_CA26_Lecture6_Bayesian_methods.pdf, POD_CA26_Lecture7_Nested_Sampling.pdf
 - 2025/2026 decks: POD_CA25_Lecture0.pdf, POD_CA25_Lecture1_introduction to_Exoplanets.pdf, POD_CA25_Lecture5_Retrieval_frameworks.pdf, POD_CA25_Lecture6_Bayesian_methods.pdf, POD_CA25_Lecture7_Nested_Sampling.pdf, POD_CA25_Lecture8_Parallelization_and_MPI.pdf, POD_CA25_Lecture9_MPI.pdf, POD_CA25_Laboratory0.pdf, POD_CA25_Laboratory_Docker.pdf, POD_CA25_Laboratory_Git.pdf, POD_CA25_Laboratory_PyModule.pdf, POD_CA25_Laboratory_TauREx.pdf
 - Assignment brief: Assignment2_exoplanets.pdf
-
 
 Canonical and modern arXiv astro-ph.IM benchmark papers underlying the simulation-code architecture above.
 
@@ -208,6 +227,7 @@ Canonical and modern arXiv astro-ph.IM benchmark papers underlying the simulatio
 ---
 
 ## Master Figure Index (Computational Astrophysics)
+
 
 > Every figure is a page or crop from the course material (slides, lecture notes, handwritten notes), or from Wikipedia. Nothing is drawn or plotted by us. Slides that were only section titles or off topic were removed on 2026-10-27.
 
@@ -240,19 +260,21 @@ Canonical and modern arXiv astro-ph.IM benchmark papers underlying the simulatio
 
 ## Professor Tiziano Zingales Oral Exam Defense Preparation Matrix
 
+
 | Exam Question | Governing Equation(s) | Blackboard Derivation Flow & Strategy | Professor Trap Points & Pitfalls |
 | :--- | :--- | :--- | :--- |
 | **1. Nested Sampling Algorithm and Evidence Calculation** | $\mathcal{Z} = \int \mathcal{L}(\theta) \pi(\theta) d\theta = \int_0^1 \mathcal{L}(X) dX$<br>$X(\lambda) = \int_{\mathcal{L}(\theta) > \lambda} \pi(\theta) d\theta$ | 1. State the limitation of standard MCMC in calculating Bayesian evidence $\mathcal{Z}$ (requires normalized harmonic mean which has infinite variance).<br>2. Define Skilling's 1D prior volume mapping $X \in [0, 1]$.<br>3. Walk through algorithm: initialize $N_{\mathrm{live}}$ points from prior; find lowest likelihood $\mathcal{L}_{\mathrm{min}}$; shrink volume $\langle X_i \rangle = \exp(-i/N_{\mathrm{live}})$; replace with sample from prior having $\mathcal{L} > \mathcal{L}_{\mathrm{min}}$.<br>4. Compute evidence trapezoidal sum $\mathcal{Z} = \sum \mathcal{L}_i w_i$ with $w_i = \frac{1}{2}(X_{i-1} - X_{i+1})$.<br>5. Explain stopping criterion: $\mathcal{L}_{\mathrm{max}} X_i < \epsilon \mathcal{Z}$. | **Trap**: Confusing evidence calculation with posterior parameter sampling; failing to explain how MultiNest performs ellipsoidal clustering to sample multi-modal posteriors. |
 | **2. Exoplanet Atmospheric Transmission Retrieval in TauREx 3** | $\Delta \delta(\lambda) \approx \frac{2 R_p n H}{R_\ast^2}$<br>$H = \frac{k_B T}{\mu g}$ | 1. Formulate the non-linear inverse problem: observed transmission spectrum $\mathbf{d} \to$ atmospheric forward model $\mathbf{F}(\boldsymbol{\theta})$.<br>2. Structure forward model: hydrostatic equilibrium $\frac{dP}{dz} = -\rho g \to$ vertical $P-T$ profile parametrization $\to$ chemical equilibrium / molecular opacities $\kappa_\nu(P, T) \to$ formal radiative transfer.<br>3. Derive transmission chord optical depth $\tau_\lambda(b) = 2 \int_0^\infty \kappa_\lambda(r) \frac{r dr}{\sqrt{r^2 - b^2}}$.<br>4. Explain scale height modulation: why transit depth increases logarithmically with absorption cross-section $\sigma(\lambda)$.<br>5. Connect forward model to nested sampler (MultiNest) to retrieve gas abundances. | **Trap**: Neglecting the strong degeneracy between reference radius $R_0$ and atmospheric base pressure $P_0$; omitting collision-induced absorption ($\mathrm{H_2}-\mathrm{H_2}, \mathrm{H_2}-\mathrm{He}$). |
 | **3. Parallel Computing with `mpi4py` and Amdahl's Law** | $S(N) = \frac{1}{(1-p) + \frac{p}{N}}$<br>$\lim_{N \to \infty} S(N) = \frac{1}{1-p}$ | 1. Present Flynn's taxonomy (focusing on MIMD distributed memory architectures).<br>2. Derive Amdahl's law for strong scaling: show that if $5\%$ of code is strictly serial ($p = 0.95$), maximum possible speedup on an infinite number of processors is $S \le 20$.<br>3. Contrast with Gustafson's law for weak scaling ($S(N) = N - (1-p)(N-1)$).<br>4. Write on the blackboard the core `mpi4py` distributed pattern: `MPI.COMM_WORLD`, `comm.Get_rank()`, `comm.Get_size()`, `comm.Scatterv`, and `comm.Allreduce`.<br>5. Explain non-blocking communications (`MPI.Isend`, `MPI.Irecv`) to overlap computation and network communication. | **Trap**: Causing deadlocks by using blocking synchronous `Send`/`Recv` in ring configurations; ignoring communication latency overhead when decomposing small grid sizes. |
-| **4. Regularized Machine Learning: Ridge ($L_2$) vs Lasso ($L_1$)** | $\mathcal{L}_{\mathrm{Ridge}} = \|\mathbf{y} - X\mathbf{w}\|^2 + \lambda \|\mathbf{w}\|_2^2$<br>$\mathcal{L}_{\mathrm{Lasso}} = \|\mathbf{y} - X\mathbf{w}\|^2 + \lambda \|\mathbf{w}\|_1$ | 1. Formulate linear regression and ordinary least-squares normal equations $\mathbf{w} = (X^T X)^{-1} X^T \mathbf{y}$.<br>2. Add $L_2$ regularization: solve analytically $\mathbf{w}_{\mathrm{Ridge}} = (X^T X + \lambda I)^{-1} X^T \mathbf{y}$, showing how $\lambda I$ guarantees matrix invertibility.<br>3. Add $L_1$ regularization: draw the geometric contours of the quadratic loss function intersecting the $L_1$ diamond ($\lvert w_1\rvert + \lvert w_2\rvert \le C$) vs $L_2$ sphere ($w_1^2 + w_2^2 \le C$).<br>4. Prove geometrically why $L_1$ corners force non-essential weights to exact zero, performing automatic sparse feature selection. | **Trap**: Claiming Lasso has an analytical closed-form solution (it requires coordinate descent or subgradient optimization); failing to standardize input features prior to regularized fitting. |
+| **4. Regularized Machine Learning: Ridge ($L_2$) vs Lasso ($L_1$)** | $\mathcal{L}_{\mathrm{Ridge}} = \\\|\mathbf{y} - X\mathbf{w}\\\|^2 + \lambda \\\|\mathbf{w}\\\|_2^2$<br>$\mathcal{L}_{\mathrm{Lasso}} = \\\|\mathbf{y} - X\mathbf{w}\\\|^2 + \lambda \\\|\mathbf{w}\\\|_1$ | 1. Formulate linear regression and ordinary least-squares normal equations $\mathbf{w} = (X^T X)^{-1} X^T \mathbf{y}$.<br>2. Add $L_2$ regularization: solve analytically $\mathbf{w}_{\mathrm{Ridge}} = (X^T X + \lambda I)^{-1} X^T \mathbf{y}$, showing how $\lambda I$ guarantees matrix invertibility.<br>3. Add $L_1$ regularization: draw the geometric contours of the quadratic loss function intersecting the $L_1$ diamond ($\lvert w_1\rvert + \lvert w_2\rvert \le C$) vs $L_2$ sphere ($w_1^2 + w_2^2 \le C$).<br>4. Prove geometrically why $L_1$ corners force non-essential weights to exact zero, performing automatic sparse feature selection. | **Trap**: Claiming Lasso has an analytical closed-form solution (it requires coordinate descent or subgradient optimization); failing to standardize input features prior to regularized fitting. |
 | **5. From folder to `daneel` command** | `daneel = "daneel.__main__:main"`<br>`daneel -i params.yaml -t -o lc.png` | 1. Make and activate a conda environment, check `which python`.<br>2. Walk through `pyproject.toml`: build backend (hatchling), dependencies, `[project.scripts]`.<br>3. `pip install -e .` and why it links instead of copying.<br>4. Follow a call: `argparse` reads `-i` and `-t`, `Parameters` reads the YAML into a dict, the `transit` section goes to batman.<br>5. Name the three things that make the plot reproducible: commit hash, `conda list`, input file. See Lecture 05. | **Trap**: saying `pip install .` shows your edits (only `-e` does); confusing a module (file) with a package (folder); calling the `>=` bounds in the course file exact pins. |
-| **6. From a linear classifier to a random forest** | $\tilde{\mathbf{W}} = \tilde{\mathbf{X}}^\dagger\mathbf{T}$<br>$J(\mathbf{w}) = \frac{\mathbf{w}^T\mathbf{S}_B\mathbf{w}}{\mathbf{w}^T\mathbf{S}_W\mathbf{w}}$, $\mathbf{w} \propto \mathbf{S}_W^{-1}(\mathbf{m}_2 - \mathbf{m}_1)$<br>$G = 1 - \sum_k p_k^2$ | 1. Least squares classification, one model per class, pseudo-inverse, and why outliers hurt.<br>2. Fisher. Means alone give $\|\mathbf{w}\| \to \infty$ and overlap, so maximise between over within scatter, derive the direction.<br>3. A tree for vetting (centroid shift, depth), Gini of a node and the gain of a split, greedy growth, overfitting and pruning.<br>4. Random forest, bootstrap plus random features, majority vote, out-of-bag error ($1 - 1/e$ in bag), feature importance (depth and period for transits).<br>5. Why the linear model stays as the baseline (Ariel challenge). See Lecture 06. | **Trap**: saying Gini is minimised by gradient descent (it is a greedy search); reading 15 ppt as parts per trillion; calling Fisher a classifier without a threshold; treating out-of-bag error as a test set or importance as causality; standardising with the statistics of the whole data set. |
+| **6. From a linear classifier to a random forest** | $\tilde{\mathbf{W}} = \tilde{\mathbf{X}}^\dagger\mathbf{T}$<br>$J(\mathbf{w}) = \frac{\mathbf{w}^T\mathbf{S}_B\mathbf{w}}{\mathbf{w}^T\mathbf{S}_W\mathbf{w}}$, $\mathbf{w} \propto \mathbf{S}_W^{-1}(\mathbf{m}_2 - \mathbf{m}_1)$<br>$G = 1 - \sum_k p_k^2$ | 1. Least squares classification, one model per class, pseudo-inverse, and why outliers hurt.<br>2. Fisher. Means alone give $\\\|\mathbf{w}\\\| \to \infty$ and overlap, so maximise between over within scatter, derive the direction.<br>3. A tree for vetting (centroid shift, depth), Gini of a node and the gain of a split, greedy growth, overfitting and pruning.<br>4. Random forest, bootstrap plus random features, majority vote, out-of-bag error ($1 - 1/e$ in bag), feature importance (depth and period for transits).<br>5. Why the linear model stays as the baseline (Ariel challenge). See Lecture 06. | **Trap**: saying Gini is minimised by gradient descent (it is a greedy search); reading 15 ppt as parts per trillion; calling Fisher a classifier without a threshold; treating out-of-bag error as a test set or importance as causality; standardising with the statistics of the whole data set. |
 | **7. From a perceptron to a convolutional network** | $y = \phi(\sum_i w_i x_i + b)$<br>$y_k = \sigma\big(\sum_j w^{(2)}_{kj} h(\sum_i w^{(1)}_{ji} x_i)\big)$<br>$y_k = e^{a_k}/\sum_j e^{a_j}$, $E = -\sum_k t_k \ln y_k$, $\partial E/\partial a_k = y_k - t_k$<br>$S(i,j) = \sum_{m,n} I(i+m,j+n)K(m,n)$ | 1. The perceptron from the biological neuron, and why the activation is needed (two linear layers are one).<br>2. Write the two-layer network, count its parameters, state universal approximation and its limits.<br>3. MNIST, flatten to 784, one-hot labels, softmax, cross-entropy, derive $y_k - t_k$.<br>4. The training loop and the update with the minus sign, backpropagation of $\delta_j$.<br>5. Why flattening loses structure (faces, transits stacked by period), the convolution with a numerical example, feature maps.<br>6. Pooling, ReLU, deep stacking, flatten and the fully connected vote, and the loss for regression or classification. See Lecture 07. | **Trap**: the plus sign in the weight update (board); saying a single perceptron solves XOR; reading universal approximation as "training will find it"; binary cross-entropy for 10 classes; saying CNN kernels are cut out of images rather than learned; two sigmoid outputs for a binary task. |
 
 ---
 
 ## Essential Formulas Quick Sheet (Computational Astrophysics)
+
 
 - **Kepler's Equation**: $M = E - e \sin E$ solved via $E_{n+1} = E_n - \frac{E_n - e \sin E_n - M}{1 - e \cos E_n}$
 - **True Anomaly**: $\tan\left(\frac{\nu}{2}\right) = \sqrt{\frac{1+e}{1-e}} \tan\left(\frac{E}{2}\right)$

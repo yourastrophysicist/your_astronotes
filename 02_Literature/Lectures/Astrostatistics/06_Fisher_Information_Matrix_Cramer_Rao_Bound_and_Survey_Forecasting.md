@@ -4,6 +4,7 @@ title: "06_Fisher_Information_Matrix_Cramer_Rao_Bound_and_Survey_Forecasting"
 ---
 # Fisher Information Matrix, Cramér-Rao Bound, and Survey Forecasting
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -14,6 +15,7 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 ---
 
 ## The Score Function and Information Measure
+
 
 When planning next-generation cosmological surveys (such as the Euclid space telescope, the Dark Energy Spectroscopic Instrument, or the Vera C. Rubin Observatory), astrophysicists must forecast the constraining power of the experiment before building hardware. We must determine how precisely a planned instrument will measure cosmological parameters, such as the dark energy equation of state $w(a) = w_0 + w_a(1-a)$ or the sum of neutrino masses $\sum m_\nu$.
 
@@ -45,6 +47,7 @@ $$\langle \boldsymbol{S}(\boldsymbol{\theta}) \rangle = \mathbf{0}$$
 
 ## The Fisher Information Matrix
 
+
 Because the first moment of the score function vanishes, the information content of the experiment is measured by its second moment.
 
 The Fisher Information Matrix $\boldsymbol{F} \in \mathbb{R}^{M \times M}$ is defined as the covariance matrix of the score vector
@@ -75,6 +78,7 @@ The Fisher matrix measures the average curvature of the log-likelihood function 
 
 ## The Cramér-Rao Inequality
 
+
 The practical importance of the Fisher information matrix stems from the Cramér-Rao inequality, which establishes the ultimate fundamental limit on parameter measurement precision for any unbiased estimator.
 
 Let $\hat{\boldsymbol{\theta}}(\boldsymbol{d})$ be any unbiased estimator of $\boldsymbol{\theta}$, meaning $\langle \hat{\boldsymbol{\theta}} \rangle = \boldsymbol{\theta}$.
@@ -86,6 +90,7 @@ $$\operatorname{Cov}(\hat{\boldsymbol{\theta}}) \ge \boldsymbol{F}^{-1}$$
 where $\boldsymbol{A} \ge \boldsymbol{B}$ means that the matrix difference $\boldsymbol{A} - \boldsymbol{B}$ is positive semi-definite.
 
 ### Derivation for a Scalar Parameter
+
 
 For a single scalar parameter $\theta$, the proof follows from the Cauchy-Schwarz inequality.
 
@@ -119,6 +124,7 @@ An estimator that achieves this equality is called an efficient estimator, or a 
 
 ## Marginalized versus Conditional Parameter Errors
 
+
 When analyzing an experiment constraining multiple parameters simultaneously, one must carefully distinguish between two types of forecasted errors.
 
 Expanding the log-likelihood around the maximum likelihood point $\hat{\boldsymbol{\theta}}$ to second order
@@ -131,6 +137,7 @@ $$(\boldsymbol{\theta} - \hat{\boldsymbol{\theta}})^T \boldsymbol{F} (\boldsymbo
 
 ### Conditional (Unmarginalized) Error
 
+
 If all other parameters $\theta_{j \neq i}$ are assumed to be known exactly from theoretical principles or external experiments, the conditional error on parameter $\theta_i$ is determined by slicing the likelihood surface along the $\theta_i$ axis through the peak.
 
 The conditional variance is
@@ -138,6 +145,7 @@ The conditional variance is
 $$\sigma^2(\theta_i \, \mid \, \theta_{j \neq i}) = \frac{1}{F_{ii}}$$
 
 ### Marginalized Error
+
 
 In real astrophysical analyses, all cosmological parameters are uncertain and must be determined jointly from the data. The marginalized error on parameter $\theta_i$ accounts for the full degradation caused by parameter degeneracies with all other parameters.
 
@@ -161,6 +169,7 @@ Geometrically, the conditional error corresponds to the width of the slice of th
 
 ## General Fisher Matrix for Gaussian Distributed Data
 
+
 In cosmological observations, data vectors frequently follow a Gaussian distribution where both the theoretical expectation value $\boldsymbol{\mu}(\boldsymbol{\theta})$ and the covariance matrix $\boldsymbol{C}(\boldsymbol{\theta})$ depend on the cosmological parameters.
 
 The exact log-likelihood is
@@ -179,9 +188,11 @@ This master formula decomposes the total information into two distinct physical 
 
 ## Survey Forecasting and the Figure of Merit
 
+
 The primary utility of the Fisher formalism is experimental design and survey optimization.
 
 ### Combining Independent Probes
+
 
 If an experiment combines multiple independent observational probes (such as CMB temperature from Planck, galaxy clustering from DESI, and weak lensing from Euclid), the joint likelihood is the product of the independent likelihoods. Consequently, their Fisher information matrices simply add
 
@@ -190,6 +201,7 @@ $$\boldsymbol{F}_{\text{total}} = \boldsymbol{F}_{\text{CMB}} + \boldsymbol{F}_{
 Adding independent Fisher matrices rotates and shrinks the joint error ellipses. When two probes have degenerate parameter directions oriented at different angles in parameter space, combining them shatters the degeneracy, yielding constraints far tighter than either probe could achieve alone.
 
 ### The Dark Energy Task Force Figure of Merit (FoM)
+
 
 To evaluate and rank proposed telescope mission designs, the Dark Energy Task Force (Albrecht et al. 2006) defined the Figure of Merit (FoM) quantifying constraining power on dynamical dark energy.
 
@@ -203,6 +215,7 @@ A survey architecture that yields a higher Figure of Merit delivers tighter cons
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals]] - Maximum likelihood estimators achieving the Cramér-Rao bound
 - [[03_Multivariate_Gaussians_Marginalization_Conditioning_and_Linear_Models]] - Linear model covariance matching the inverse Fisher matrix
@@ -212,11 +225,9 @@ A survey architecture that yields a higher Figure of Merit delivers tighter cons
 - [[Homework 08 - Template fitting and the generalised least squares amplitudes]] - Generalized least squares saturating the Cramér-Rao bound at $F^{-1}$
 - [[Homework 10 - LASSO and ridge regression as MAP estimates]] - Shrinkage / James-Stein bias-variance trade-off as MAP priors
 
-
 ## Linked References
+
 
 - [[Fisher information matrix and Cramer-Rao bound]]
 - [[Marginalized versus conditional parameter errors in Fisher forecasting]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

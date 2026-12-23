@@ -7,9 +7,11 @@ the starting point of grating physics: a single slit of width $b$ illuminated by
 ## the intensity pattern
 
 at angle $\theta$ from the slit normal:
+
 $$I(\theta) = A_0^2 \frac{\sin^2\beta}{\beta^2}, \quad \beta = \frac{\pi}{\lambda} b\sin\theta$$
 
 central maximum at $\theta = 0$ (most of the energy). zeros where $\sin\beta = 0$ but $\beta \ne 0$, i.e. $\beta = \pm\pi, \pm 2\pi, \dots, m\pi$:
+
 $$\boxed{\, b\sin\theta = m\lambda \quad m = \pm 1, \pm 2, \dots \quad\text{(zeros)}\,}$$
 
 between consecutive zeros, secondary maxima with rapidly decreasing amplitude (about $4.7\%$ of the central peak for the first secondary).
@@ -17,7 +19,9 @@ between consecutive zeros, secondary maxima with rapidly decreasing amplitude (a
 ## the angular width of the central peak
 
 the central peak extends from the first zero on one side to the first zero on the other:
+
 $$\Delta\theta_{\rm central} = 2\lambda/b$$
+
 narrower for wider slits, broader for narrower slits. classical Heisenberg-style position-momentum relation in optics.
 
 ## why this matters for spectroscopy

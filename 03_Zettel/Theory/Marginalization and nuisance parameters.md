@@ -8,15 +8,20 @@ Marginalization is the operation that removes variables of no interest from a jo
 
 ## Discrete case
 
-Let $x$ be a proposition and $\{y_k\}_{k=1}^{n}$ a set of propositions that are **mutually exclusive** and **exhaustive**, so that
+Let $x$ be a proposition and $\\{y_k\\}_{k=1}^{n}$ a set of propositions that are **mutually exclusive** and **exhaustive**, so that
+
 $$\sum_{k=1}^{n} p(y_k \mid I) = 1.$$
 
 Start from the product rule in both orders,
+
 $$p(x, y_k \mid I) = p(y_k \mid x, I)\, p(x \mid I).$$
 
 Summing over $k$, the factor $p(x \mid I)$ does not depend on $k$ and leaves the sum,
+
 $$\sum_{k} p(x, y_k \mid I) = p(x \mid I) \sum_{k} p(y_k \mid x, I) = p(x \mid I),$$
+
 because the $y_k$ remain exclusive and exhaustive after conditioning on $x$. Hence
+
 $$\boxed{p(x \mid I) = \sum_{k=1}^{n} p(x, y_k \mid I)}$$
 
 Both conditions matter. If the events overlap the sum double counts, and if they are not exhaustive the sum of conditional probabilities is smaller than one.
@@ -26,12 +31,15 @@ A weather example. The probability of rain today irrespective of the month is th
 ## Continuous case
 
 For a vector $\boldsymbol{y}$ with probability density defined on a domain $\mathcal{D}$,
+
 $$p(x \mid I) = \int_{\mathcal{D}} p(x, \boldsymbol{y} \mid I)\, d\boldsymbol{y}.$$
 
 ## Nuisance parameters
 
 A measurement of a temperature with a bolometer depends on the temperature of interest and on instrumental random variables (thermal noise, gain drifts). The latter are nuisance parameters. They cannot be ignored because they propagate error into the quantity of interest, and they are not measured for their own sake. The Bayesian answer is to integrate them out,
+
 $$p(\theta \mid D, I) = \int p(\theta, \boldsymbol{\eta} \mid D, I)\, d\boldsymbol{\eta},$$
+
 where $\boldsymbol{\eta}$ are the nuisance parameters.
 
 ## Marginalized posteriors

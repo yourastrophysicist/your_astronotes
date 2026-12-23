@@ -27,6 +27,7 @@ two galaxies at fixed comoving separation $r$ have proper separation $r$ today, 
 ## the Hubble flow
 
 a galaxy at fixed $r$:
+
 $$\dot d = \dot a\,r = \frac{\dot a}{a}\, d = H(t)\,d$$
 
 this is the [[Hubble law]] with $H = \dot a/a$, exact for proper quantities.
@@ -42,6 +43,7 @@ so $dx = c\,\lvert dt\rvert$: summed along the ray it gives the light-travel dis
 ## peculiar velocity
 
 galaxies also have **peculiar velocities** relative to the local Hubble flow:
+
 $$v_{\rm obs} = H_0\,d + v_{\rm pec}$$
 
 typical $v_{\rm pec} \sim 300$ km/s, up to $\sim 600$ km/s near Virgo. for $z \lesssim 0.01$ the peculiar term is comparable to the Hubble term.

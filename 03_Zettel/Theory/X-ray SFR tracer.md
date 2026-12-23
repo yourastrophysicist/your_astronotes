@@ -19,6 +19,7 @@ in a typical star-forming galaxy, HMXBs + diffuse gas make $L_X$ roughly proport
 ## Ranalli 2003 calibration
 
 $$\text{SFR}\;[M_\odot/\text{yr}] = 2.2 \times 10^{-40}\, L_{0.5-2\,\text{keV}}\;[\text{erg}/\text{s}]$$
+
 $$\text{SFR}\;[M_\odot/\text{yr}] = 2.0 \times 10^{-40}\, L_{2-10\,\text{keV}}\;[\text{erg}/\text{s}]$$
 
 Mineo 2014 updated with Chandra data and separated HMXB + gas contributions, giving a slightly steeper (non-linear) relation at low SFR because LMXB contamination becomes important.

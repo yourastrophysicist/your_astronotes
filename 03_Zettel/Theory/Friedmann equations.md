@@ -7,11 +7,13 @@ the **Friedmann equations** are Einstein's equations applied to the homogeneous-
 ## the equations
 
 ### Friedmann equation (constraint)
+
 $$\boxed{\, H^2 = \left(\frac{\dot a}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2} + \frac{\Lambda c^2}{3} \,}$$
 
 with $H \equiv \dot a/a$ the Hubble parameter. the constraint relating the rate of expansion to energy density + spatial curvature + cosmological constant.
 
 ### acceleration equation (Raychaudhuri)
+
 $$\boxed{\, \frac{\ddot a}{a} = -\frac{4\pi G}{3}(\rho + 3p) + \frac{\Lambda c^2}{3} \,}$$
 
 the source of cosmic acceleration is $\rho + 3p$, not just $\rho$. for ordinary matter ($p > 0$), gravity decelerates. for dark energy ($p < -\rho/3$), gravity accelerates.
@@ -19,6 +21,7 @@ the source of cosmic acceleration is $\rho + 3p$, not just $\rho$. for ordinary 
 ### continuity equation (conservation)
 
 stress-energy conservation gives:
+
 $$\dot \rho + 3H(\rho + p) = 0$$
 
 see [[Continuity equation]].
@@ -35,6 +38,7 @@ this redundancy is a useful property. it's what makes the system over-determined
 ## the derivation
 
 start with FLRW metric $ds^2 = -dt^2 + a^2(t)\gamma_{ij}\,dx^i dx^j$. compute Einstein tensor:
+
 $$G_{00} = 3\!\left(\frac{\dot a}{a}\right)^2 + \frac{3 k}{a^2}, \quad G_{ij} = -\!\left(2\frac{\ddot a}{a} + \!\left(\frac{\dot a}{a}\right)^2 + \frac{k}{a^2}\right)g_{ij}$$
 
 set equal to $8\pi G\,T_{\mu\nu}$ for a perfect fluid: $T_{00} = \rho$, $T_{ij} = p g_{ij}$.
@@ -47,6 +51,7 @@ see Q18 - derive the acceleration equation.
 ## the equations in dimensionless form
 
 defining critical density $\rho_c = 3H^2/(8\pi G)$ and $\Omega_X = \rho_X/\rho_c$:
+
 $$1 = \sum_X \Omega_X = \Omega_m + \Omega_r + \Omega_\Lambda + \Omega_k$$
 
 with $\Omega_k = -kc^2/(a_0^2 H_0^2)$. so the universe today has:
@@ -60,6 +65,7 @@ summing: $\Omega_{\rm tot} \approx 1$, consistent with flatness.
 ## the Hubble equation in cosmology
 
 writing the Friedmann equation in terms of redshift:
+
 $$H(z)^2 = H_0^2\!\left[\Omega_r(1+z)^4 + \Omega_m(1+z)^3 + \Omega_\Lambda + \Omega_k(1+z)^2\right]$$
 
 each species's contribution scales with $z$ according to its equation of state. used for distance + age calculations in cosmology.

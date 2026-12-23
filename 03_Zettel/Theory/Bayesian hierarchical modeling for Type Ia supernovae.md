@@ -9,7 +9,9 @@ Type Ia Supernovae (SNIa) serve as standardizable candles across cosmological di
 ## The Tripp Standardization Relation
 
 Observed peak B-band apparent magnitude $m_B$ is standardized using light-curve stretch $x_1$ and color $c$ (Tripp 1998):
+
 $$\mu_{\rm obs} = m_B - M_0 + \alpha x_1 - \beta c$$
+
 where $M_0$ is the absolute magnitude, $\alpha$ is the stretch-luminosity slope, $\beta$ is the color-luminosity slope, and $\mu = 5\log_{10}(d_L / 10\text{pc})$ is the cosmological distance modulus.
 
 ### Failures of Classical Chi-Squared Fitting
@@ -33,16 +35,21 @@ A Bayesian Hierarchical Model decomposes the physical system into three coupled 
 
 ### Level 3: Observational Likelihood
 Conditioned on the latent true properties $\hat{v}_i = (M_i^t, x_{1, i}^t, c_i^t)$, the observed data $v_i = (m_{B, i}, x_{1, i}, c_i)$ follows a multivariate Gaussian:
+
 $$p(v_i \mid \hat{v}_i, C_i) = \frac{1}{(2\pi)^{3/2} \lvert C_i\rvert^{1/2}} \exp\left[ -\frac{1}{2} (v_i - \hat{v}_i)^T C_i^{-1} (v_i - \hat{v}_i) \right]$$
 
 ### Level 2: Latent Population Prior
 The true properties are drawn from an underlying parent population:
+
 $$x_{1, i}^t \sim \mathcal{N}(\bar{x}_1, \sigma_{x_1}^2), \quad c_i^t \sim \mathcal{N}(\bar{c}, \sigma_c^2)$$
+
 $$M_i^t \sim \mathcal{N}\left( M_0 - \alpha x_{1, i}^t + \beta c_i^t, \sigma_{\rm int}^2 \right)$$
+
 where $\sigma_{\rm int}$ is the fundamental intrinsic scatter of Type Ia supernovae.
 
 ### Level 1: Selection Effects (Malmquist Correction)
 The probability that a supernova enters the survey catalog depends on a selection probability function $S(m_B)$. The normalized likelihood is:
+
 $$p(v_i \mid \hat{v}_i, \text{detected}) = \frac{p(v_i \mid \hat{v}_i) S(m_{B, i})}{\int p(v' \mid \hat{v}_i) S(m_B') \, dv'}$$
 
 ## Analytical Marginalization over Latent Variables
@@ -50,9 +57,13 @@ $$p(v_i \mid \hat{v}_i, \text{detected}) = \frac{p(v_i \mid \hat{v}_i) S(m_{B, i
 Because all conditional distributions are Gaussian, the high-dimensional latent variables $\hat{v}_i$ can be integrated out analytically using Schur complement Gaussian identities.
 
 The marginalized distance modulus $\mu_i = m_{B, i} - M_0 + \alpha x_{1, i} - \beta c_i$ follows an effective 1D Gaussian likelihood:
+
 $$-2\ln \mathcal{L} = \sum_{i=1}^{N_{\rm SN}} \left[ \frac{\left( \mu_i - \mu_{\rm cosmo}(z_i; \Omega_m, w) \right)^2}{\sigma_{i, \rm tot}^2} + \ln \sigma_{i, \rm tot}^2 \right]$$
+
 where the total propagated variance is:
+
 $$\sigma_{i, \rm tot}^2 = \sigma_{\rm int}^2 + \sigma_{\mu, \rm cosmo}^2 + w^T C_i w$$
+
 with projection vector $w = (1, \alpha, -\beta)^T$.
 
 This model delivers completely debiased, robust cosmological constraints from modern datasets (Pantheon+, DES-SN5YR).

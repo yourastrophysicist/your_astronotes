@@ -19,13 +19,16 @@ In X-ray astronomy, **luminosity** and **flux** are the two fundamental quantiti
 ### Spectral (monochromatic) luminosity
 
 The most general definition is the **spectral luminosity** $L_\nu$:
+
 $$L_\nu \equiv \frac{dL}{d\nu} \qquad \left[\text{erg s}^{-1} \text{Hz}^{-1}\right]$$
 
 this is the power emitted per unit frequency interval
 	equivalently, one can define the luminosity per unit wavelength $L_\lambda$:
+
 $$L_\lambda \equiv \frac{dL}{d\lambda} \qquad \left[\text{erg s}^{-1} \text{Å}^{-1}\right]$$
 
 the two are related by noting that $\nu\lambda = c$, so $\lvert d\nu\rvert = (c/\lambda^2)\lvert d\lambda\rvert$:
+
 $$L_\nu \, d\nu = L_\lambda \, d\lambda \implies L_\lambda = L_\nu \frac{c}{\lambda^2}$$
 
 ### Band luminosity
@@ -33,9 +36,11 @@ $$L_\nu \, d\nu = L_\lambda \, d\lambda \implies L_\lambda = L_\nu \frac{c}{\lam
 In X-ray astronomy, we never observe the full spectrum at once
 	instruments are sensitive over a finite energy band $[E_1, E_2]$
 		the **band luminosity** is therefore:
+
 $$L_{E_1 - E_2} = \int_{E_1}^{E_2} L_E \, dE$$
 
 where $L_E = dL/dE$ is the luminosity per unit energy (related to $L_\nu$ via $E = h\nu$):
+
 $$L_E = h \cdot L_\nu$$
 
 **Standard X-ray bands used in instrumentation:**
@@ -50,11 +55,13 @@ $$L_E = h \cdot L_\nu$$
 ### Bolometric luminosity
 
 The **bolometric luminosity** is the total power across all frequencies:
+
 $$L_{bol} = \int_0^{\infty} L_\nu \, d\nu = \int_0^{\infty} L_E \, dE$$
 
 in practice, no single instrument covers the full spectrum
 	so $L_{bol}$ requires combining multiple observations across the [[Spectral Energy Distribution (SED)]]
 	\tor applying a **bolometric correction** $k_{bol}$:
+
 $$L_{bol} = k_{bol} \times L_{band}$$
 
 where $k_{bol}$ depends on the source's spectral shape
@@ -74,6 +81,7 @@ Consider a source emitting isotropically with luminosity $L$
 		the surface area of that sphere is $4\pi d^2$
 
 therefore the power per unit area at distance $d$ is:
+
 $$\boxed{F = \frac{L}{4\pi d^2}} \qquad \left[\text{erg s}^{-1} \text{cm}^{-2}\right]$$
 
 this relation assumes:
@@ -83,6 +91,7 @@ this relation assumes:
 	the source and observer are at **non-cosmological** distances (no redshift)
 
 the same relation holds band by band:
+
 $$F_{E_1-E_2} = \frac{L_{E_1-E_2}}{4\pi d^2}$$
 
 ### Specific intensity (surface brightness)
@@ -91,6 +100,7 @@ When the source is **spatially resolved** — extended on the sky — the releva
 	also called **surface brightness**
 
 It is defined as the energy flowing per unit time, per unit projected area, per unit solid angle, per unit frequency:
+
 $$I_\nu \equiv \frac{dE}{dA \cos\theta \, dt \, d\nu \, d\Omega} \qquad \left[\text{erg s}^{-1} \text{cm}^{-2} \text{Hz}^{-1} \text{sr}^{-1}\right]$$
 
 where
@@ -107,6 +117,7 @@ where
 ### Flux density from specific intensity
 
 The **flux density** $F_\nu$ — the power per unit area per unit frequency — is obtained by integrating $I_\nu$ over all incoming directions:
+
 $$F_\nu = \int_{2\pi} I_\nu \cos\theta \, d\Omega \qquad \left[\text{erg s}^{-1} \text{cm}^{-2} \text{Hz}^{-1}\right]$$
 
 the integral is over the upper hemisphere ($2\pi$ sr) of incoming directions
@@ -121,6 +132,7 @@ the integral is over the upper hemisphere ($2\pi$ sr) of incoming directions
 		each resolution element contributes independently to the total flux
 
 The total flux is recovered by integrating over frequency:
+
 $$F = \int_0^\infty F_\nu \, d\nu$$
 
 ---
@@ -134,12 +146,14 @@ In high-energy astronomy, detectors count **individual photons**
 ### Photon flux
 
 The **photon flux** $f$ is the number of photons per unit time per unit area:
+
 $$f = \int_{E_1}^{E_2} \frac{F_E}{E} \, dE \qquad \left[\text{ph s}^{-1} \text{cm}^{-2}\right]$$
 
 where $F_E / E$ converts energy flux to photon number flux
 	(each photon of energy $E$ contributes $1/E$ photons per unit energy)
 
 the **spectral photon flux** (or photon flux density) is:
+
 $$\mathcal{F}(E) = \frac{F_E}{E} = \frac{dF}{E \, dE} \qquad \left[\text{ph s}^{-1} \text{cm}^{-2} \text{keV}^{-1}\right]$$
 
 this is what X-ray spectral fitting software (XSPEC, Sherpa) actually models
@@ -149,9 +163,11 @@ this is what X-ray spectral fitting software (XSPEC, Sherpa) actually models
 ### Photon intensity
 
 The **photon intensity** $n_\nu$ is the photon equivalent of $I_\nu$:
+
 $$n_\nu = \frac{I_\nu}{h\nu} \qquad \left[\text{ph s}^{-1} \text{cm}^{-2} \text{Hz}^{-1} \text{sr}^{-1}\right]$$
 
 for the **photon number density per energy**:
+
 $$n(E) = \frac{I_E}{E}$$
 
 ![Screenshot 2026-04-04 at 19.34.51](../../assets/images/Screenshot%202026-04-04%20at%2019.34.51.png)
@@ -167,9 +183,11 @@ What an X-ray detector actually measures is not flux — it is a **count rate** 
 		in each energy channel of the detector
 
 The connection between the incident photon flux and the observed count rate is through the **effective area** $A_{eff}(E)$:
+
 $$C = \int_{E_1}^{E_2} \mathcal{F}(E) \cdot A_{eff}(E) \, dE \qquad \left[\text{cts s}^{-1}\right]$$
 
 where $A_{eff}(E)$ encodes all the instrumental effects:
+
 $$A_{eff}(E) = A_{geo} \times R_{mirrors}(E) \times QE(E) \times T_{filter}(E)$$
 
 with
@@ -185,6 +203,7 @@ with
 				adjusting model parameters until they match
 
 the formal expression is:
+
 $$C(I) = \int_0^\infty \mathcal{F}(E) \cdot R(I, E) \, dE$$
 
 where $R(I, E)$ is the **Redistribution Matrix Function (RMF)**
@@ -199,6 +218,7 @@ Between the source and the detector, photons can be absorbed
 	by gas and dust along the line of sight
 
 The **observed (absorbed) flux** is related to the **intrinsic flux** by:
+
 $$F_{obs}(E) = F_{int}(E) \times e^{-\sigma(E) \cdot N_H}$$
 
 where
@@ -213,6 +233,7 @@ This has a critical consequence for luminosity calculations:
 			by fitting $N_H$ as a free parameter in spectral analysis
 
 The luminosity is then:
+
 $$L = 4\pi d^2 \times F_{int} = 4\pi d^2 \times F_{obs} \times e^{+\sigma(E) N_H}$$
 
 In practice, one separates:
@@ -227,12 +248,15 @@ For sources at cosmological distances (redshift $z > 0$),
 	the simple $F = L/4\pi d^2$ requires modification
 
 The relevant distance is the **luminosity distance** $d_L$:
+
 $$d_L = (1+z) \cdot d_C$$
 
 where $d_C$ is the **comoving distance**:
+
 $$d_C = \frac{c}{H_0} \int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}$$
 
 so the flux–luminosity relation becomes:
+
 $$F = \frac{L}{4\pi d_L^2}$$
 
 ### K-correction
@@ -245,9 +269,11 @@ This is the **K-correction**
 		is redshifted relative to the observed band
 
 For a power-law X-ray spectrum $\mathcal{F}(E) \propto E^{-\Gamma}$ (photon index $\Gamma$):
+
 $$K(z) = (1+z)^{2-\Gamma}$$
 
 so the fully corrected luminosity is:
+
 $$L_{E_1-E_2}^{rest} = 4\pi d_L^2 \cdot F_{obs} \cdot K(z)$$
 
 the $K$-correction can be positive or negative depending on $\Gamma$ and $z$:
@@ -260,6 +286,7 @@ the $K$-correction can be positive or negative depending on $\Gamma$ and $z$:
 
 In practice, X-ray astronomers often convert count rates to fluxes using a
 	pre-computed **energy conversion factor (ECF)**:
+
 $$F = \frac{C}{ECF} \qquad \left[\text{erg s}^{-1} \text{cm}^{-2}\right]$$
 
 where the ECF has units of cts s$^{-1}$ per erg s$^{-1}$ cm$^{-2}$
@@ -279,6 +306,7 @@ For ROSAT, XMM-Newton, and Chandra, ECFs are tabulated for standard models
 
 When photon statistics are insufficient for spectral fitting,
 	the **hardness ratio** $HR$ provides a crude spectral indicator:
+
 $$HR = \frac{H - S}{H + S}$$
 
 where

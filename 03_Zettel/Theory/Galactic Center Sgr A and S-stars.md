@@ -35,49 +35,84 @@ The star S2 (also cataloged as S0-2) follows a clean, single-body Keplerian orbi
 
 #### Physical Semi-Major Axis
 Converting the angular semi-major axis into physical linear distance
+
 $$a = R_0 \tan(a_{\rm ang}) \approx R_0 a_{\rm ang}$$
+
 Substituting the numerical values with 1 radian $= 206265$ arcseconds
+
 $$a = (8275 \text{ pc}) \times \left(\frac{0.1255}{206265}\right) = 5.034 \times 10^{-3} \text{ pc}$$
+
 Converting parsecs to Astronomical Units ($1 \text{ pc} = 206265 \text{ AU}$) and SI meters ($1 \text{ AU} = 1.496 \times 10^{11} \text{ m}$)
+
 $$a = (5.034 \times 10^{-3}) \times 206265 \approx 1038.3 \text{ AU} = 1.553 \times 10^{14} \text{ m}$$
 
 #### Pericenter Distance and Velocity
 The pericenter distance $r_p$ is achieved when the true anomaly is zero
+
 $$r_p = a (1 - e) = 1038.3 \text{ AU} \times (1 - 0.8847) \approx 119.7 \text{ AU} = 1.791 \times 10^{13} \text{ m}$$
+
 Expressing $r_p$ in light-travel time
+
 $$t_{\rm light} = \frac{r_p}{c} = \frac{1.791 \times 10^{13} \text{ m}}{2.998 \times 10^8 \text{ m s}^{-1}} \approx 59740 \text{ s} \approx 16.6 \text{ light-hours}$$
+
 In units of the gravitational Schwarzschild radius of Sgr A* ($R_s = \frac{2 G M_\bullet}{c^2}$)
 For $M_\bullet = 4.15 \times 10^6 M_\odot$
+
 $$R_s = \frac{2 \times (6.674 \times 10^{-11}) \times (4.15 \times 10^6 \times 1.989 \times 10^{30})}{(2.998 \times 10^8)^2} \approx 1.226 \times 10^{10} \text{ m} \approx 0.082 \text{ AU}$$
+
 Therefore the pericenter distance evaluates to
+
 $$\frac{r_p}{R_s} = \frac{1.791 \times 10^{13} \text{ m}}{1.226 \times 10^{10} \text{ m}} \approx 1460 R_s$$
+
 The apocenter distance corresponds to
+
 $$r_a = a (1 + e) = 1038.3 \times (1 + 0.8847) \approx 1957 \text{ AU} \approx 0.0095 \text{ pc}$$
 
 The orbital velocity at pericenter follows from the vis-viva equation $v^2 = G M_\bullet \left(\frac{2}{r} - \frac{1}{a}\right)$
+
 $$v_p = \sqrt{\frac{G M_\bullet}{a} \left(\frac{1 + e}{1 - e}\right)}$$
+
 Substituting numerical values
+
 $$v_p \approx \sqrt{\frac{(6.674 \times 10^{-11}) \times (8.254 \times 10^{36})}{1.553 \times 10^{14}} \times \left(\frac{1.8847}{0.1153}\right)} \approx \sqrt{(3.547 \times 10^{12}) \times 16.346} \approx 7615 \text{ km s}^{-1}$$
+
 Expressed as a fraction of the speed of light
+
 $$\frac{v_p}{c} = \frac{7615 \text{ km s}^{-1}}{299792 \text{ km s}^{-1}} \approx 0.0254 \approx 2.54\%$$
 
 #### Enclosed Mass from Kepler Third Law
 Assuming the mass of the test star is negligible compared to the central black hole ($m_\ast \ll M_\bullet$), Newton's generalization of Kepler's third law states
+
 $$P^2 = \frac{4\pi^2 a^3}{G M_\bullet}$$
+
 Solving explicitly for the black hole mass $M_\bullet$
+
 $$M_\bullet = \frac{4\pi^2 a^3}{G P^2}$$
+
 Converting orbital period to seconds ($1 \text{ tropical year} = 3.1557 \times 10^7 \text{ s}$)
+
 $$P = 16.051 \times (3.1557 \times 10^7) \approx 5.065 \times 10^8 \text{ s}$$
+
 Substituting $a = 1.553 \times 10^{14}$ m and $P = 5.065 \times 10^8$ s
+
 $$M_\bullet = \frac{4 \pi^2 \times (1.553 \times 10^{14} \text{ m})^3}{(6.6743 \times 10^{-11} \text{ m}^3 \text{ kg}^{-1} \text{ s}^{-2}) \times (5.065 \times 10^8 \text{ s})^2}$$
+
 Evaluating the numerator and denominator
+
 $$\text{Numerator} = 39.4784 \times 3.746 \times 10^{42} \approx 1.479 \times 10^{44} \text{ m}^3$$
+
 $$\text{Denominator} = (6.6743 \times 10^{-11}) \times (2.565 \times 10^{17}) \approx 1.712 \times 10^7 \text{ m}^3 \text{ kg}^{-1}$$
+
 Dividing numerator by denominator
+
 $$M_\bullet = \frac{1.479 \times 10^{44}}{1.712 \times 10^7} \approx 8.638 \times 10^{36} \text{ kg}$$
+
 Dividing by the solar mass ($M_\odot = 1.9885 \times 10^{30}$ kg)
+
 $$M_\bullet \approx 4.34 \times 10^6 M_\odot$$
+
 When combined with joint astrometric and radial velocity likelihood modeling across all monitored S-stars (Gillessen et al. 2017, GRAVITY Collaboration 2020), the resulting high-precision mass is
+
 $$M_\bullet = (4.15 \pm 0.13) \times 10^6 M_\odot \quad \text{or} \quad (4.297 \pm 0.012) \times 10^6 M_\odot$$
 
 ---
@@ -86,11 +121,17 @@ $$M_\bullet = (4.15 \pm 0.13) \times 10^6 M_\odot \quad \text{or} \quad (4.297 \
 
 #### Calculation of Enclosed Central Density
 The entire mass $M_\bullet$ must reside strictly inside the pericenter sphere of star S2, because any extended mass distribution $M(r)$ inside $r_p$ would cause observable non-Keplerian prograde or retrograde orbital precession. The minimum central volume density is
+
 $$\rho_{\rm min} = \frac{M_\bullet}{\frac{4}{3}\pi r_p^3}$$
+
 Substituting $M_\bullet = 4.15 \times 10^6 M_\odot$ and $r_p = 119.7 \text{ AU} = 5.803 \times 10^{-4} \text{ pc}$
+
 $$\rho_{\rm min} = \frac{4.15 \times 10^6 M_\odot}{\frac{4}{3}\pi \times (5.803 \times 10^{-4} \text{ pc})^3} = \frac{4.15 \times 10^6}{8.182 \times 10^{-10}} \approx 5.07 \times 10^{15} M_\odot \text{ pc}^{-3}$$
+
 Converting to cgs units ($1 M_\odot \text{ pc}^{-3} \approx 6.77 \times 10^{-23} \text{ g cm}^{-3}$)
+
 $$\rho_{\rm min} \approx 3.4 \times 10^{-7} \text{ g cm}^{-3}$$
+
 Observing infrared and X-ray flares originating from radii $r \sim 3-5 R_s \sim 0.3$ AU pushes the empirical density bound beyond $\rho > 10^{19} M_\odot \text{ pc}^{-3}$.
 
 #### Theoretical Refutation of Dark Cluster Alternatives
@@ -99,16 +140,24 @@ Examiners frequently ask why Sgr A* cannot be an extremely dense cluster of dark
 1. Dark cluster of stellar remnants (white dwarfs, neutron stars, or stellar-mass black holes)
    Consider a cluster of $N$ objects of individual mass $m = 1 M_\odot$ totaling $M = 4.15 \times 10^6 M_\odot$ inside radius $R = 120$ AU.
    The two-body dynamical relaxation timescale is given by (Spitzer 1987, Binney & Tremaine 2008)
+
    $$t_{\rm relax} \approx \frac{0.14 N}{\ln N} \sqrt{\frac{R^3}{G M}}$$
+
    Substituting $N = 4.15 \times 10^6$, $\ln N \approx 15.24$, and crossing time $t_{\rm cross} = \sqrt{R^3 / G M} \approx 0.6$ yr
+
    $$t_{\rm relax} \approx \frac{0.14 \times (4.15 \times 10^6)}{15.24} \times 0.6 \text{ yr} \approx 2.3 \times 10^4 \text{ yr}$$
+
    A self-gravitating cluster collapses via the gravothermal catastrophe on a timescale of roughly $t_{\rm coll} \sim 10-15 t_{\rm relax} \sim 3 \times 10^5$ yr. Core collapse leads to runaway physical collisions and relativistic merger into a single supermassive black hole. A stable dark cluster cannot survive over the $10^{10}$ yr age of the Milky Way.
 
 2. Degenerate fermion ball (massive sterile neutrinos or neutralinos)
    If Sgr A* were composed of degenerate non-interacting fermions of mass $m_f$, Pauli exclusion principle demands a maximum degenerate mass before gravitational collapse (analogous to the Chandrasekhar limit)
+
    $$M_{\rm deg, max} \approx 0.384 \frac{m_{\rm Planck}^3}{m_f^2}$$
+
    To pack $4.15 \times 10^6 M_\odot$ within radius $R \le 120$ AU without exceeding the degeneracy threshold requires the constituent fermion mass to satisfy
+
    $$m_f \ge 55 \text{ keV}$$
+
    However, particle physics constraints from cosmological structure formation and laboratory decay experiments rule out stable sterile neutrinos in this mass range with sufficient abundance.
 
 3. Boson star or scalar field configurations
@@ -122,31 +171,52 @@ During the close pericenter passage in May 2018, the orbital velocity of S2 reac
 
 ### Gravitational Redshift Test
 The total observed spectroscopic frequency shift at pericenter is composed of classical line-of-sight Doppler motion, special relativistic transverse Doppler time dilation, and general relativistic gravitational time dilation
+
 $$z_{\rm tot} = \frac{\Delta\lambda}{\lambda_0} = \frac{v_r}{c} + \frac{1}{2}\frac{v^2}{c^2} + \frac{G M_\bullet}{r c^2}$$
+
 Here $v_r$ is the radial velocity along the line of sight, while the combined relativistic correction $\Delta z_{\rm GR}$ contributes an apparent velocity excess of
+
 $$\Delta v_{\rm GR} = c \left[ \frac{1}{2}\frac{v^2}{c^2} + \frac{G M_\bullet}{r c^2} \right] \approx 200 \text{ km s}^{-1}$$
+
 The GRAVITY and SINFONI collaborations parameterized this correction using a dimensionless scaling factor $f_{\rm redshift}$
+
 $$z_{\rm model} = z_{\rm Kepler} + f_{\rm redshift} \times \Delta z_{\rm GR}$$
+
 Pure Newtonian gravity requires $f_{\rm redshift} = 0$, whereas General Relativity predicts $f_{\rm redshift} = 1.0$.
 The measured value (GRAVITY Collaboration 2018) yielded
+
 $$f_{\rm redshift} = 1.00 \pm 0.10$$
+
 This established the first direct detection of gravitational redshift around a supermassive black hole.
 
 ### Schwarzschild Pericenter Precession
 In General Relativity, the pericenter of an eccentric orbit advances in the orbital plane after each revolution due to the non-Newtonian post-Newtonian effective potential term $\Delta\Phi = -\frac{G M_\bullet L^2}{c^2 r^3}$.
 The angular precession per complete orbit is given by
+
 $$\Delta\phi_{\rm SP} = \frac{6 \pi G M_\bullet}{c^2 a (1 - e^2)}$$
+
 Substituting $a = 1.553 \times 10^{14}$ m, $e = 0.8847$, and $M_\bullet = 8.254 \times 10^{36}$ kg
+
 $$\Delta\phi_{\rm SP} = \frac{6 \pi \times (6.674 \times 10^{-11}) \times (8.254 \times 10^{36})}{(2.998 \times 10^8)^2 \times (1.553 \times 10^{14}) \times (1 - 0.8847^2)}$$
+
 Evaluating the term $(1 - e^2) = 1 - 0.7827 = 0.2173$
+
 $$\text{Denominator} = (8.988 \times 10^{16}) \times (1.553 \times 10^{14}) \times 0.2173 \approx 3.033 \times 10^{30} \text{ m}^3 \text{ s}^{-2}$$
+
 $$\text{Numerator} = 18.85 \times 5.509 \times 10^{26} \approx 1.038 \times 10^{28} \text{ m}^3 \text{ s}^{-2}$$
+
 Dividing numerator by denominator
+
 $$\Delta\phi_{\rm SP} = \frac{1.038 \times 10^{28}}{3.033 \times 10^{30}} \approx 3.424 \times 10^{-3} \text{ radians}$$
+
 Converting radians to arcminutes ($1 \text{ rad} = 3437.75'$)
+
 $$\Delta\phi_{\rm SP} \approx 3.424 \times 10^{-3} \times 3437.75' \approx 11.8' \text{ to } 12.1' \text{ per orbit} \approx 0.20^\circ \text{ per orbit}$$
+
 GRAVITY Collaboration (2020) fitted the orbit with a parameter $f_{\rm SP}$ scaling this shift, obtaining
+
 $$f_{\rm SP} = 1.10 \pm 0.19$$
+
 The detection definitively confirmed prograde Schwarzschild precession, ruling out Newtonian point-mass gravity at greater than $5\sigma$.
 
 ---

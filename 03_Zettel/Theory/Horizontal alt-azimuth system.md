@@ -23,7 +23,9 @@ reference plane: the plane tangent to the Earth that passes through the observer
 ## the two coordinates
 
 **azimuth** $A$: in Cassata's notes, the angle along the horizon measured **clockwise from the south cardinal point** to the foot of the body's vertical circle, $A_S \in [0^\circ, 360^\circ)$. many modern software packages instead measure azimuth eastward from North ($A_N$); the conversion is:
+
 $$A_N = (A_S + 180^\circ) \bmod 360^\circ$$
+
 a formula for azimuth is meaningless unless its zero point and positive direction are stated.
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 2; 1.1 slides 15-16, 52 (see also [[Telescope mounts tracking and active optics]]).

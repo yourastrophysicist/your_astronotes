@@ -7,6 +7,7 @@ gravitational waves carry **energy + momentum + angular momentum** away from sou
 ## the Isaacson stress-energy tensor
 
 in the wave zone (far from the source), the GW has wavelength $\lambda$ much shorter than the background curvature radius $R$. the **Isaacson tensor** averages over a few wavelengths:
+
 $$T^{\rm GW}_{\mu\nu} = \frac{c^4}{32\pi G}\langle\partial_\mu h^{TT}_{\rho\sigma}\,\partial_\nu h^{TT,\rho\sigma}\rangle$$
 
 with angle brackets the spacetime average over scales $\gg \lambda$.
@@ -16,9 +17,11 @@ this is **not** a true tensor at every point (gravity has no local stress-energy
 ## energy flux
 
 the energy flux radiated to infinity in direction $\hat n$:
+
 $$\frac{dE}{dt\,d\Omega} = \frac{r^2 c^3}{16\pi G}\langle\dot h^{TT}_{ij}\,\dot h^{TT, ij}\rangle$$
 
 integrated over solid angle: total power radiated, the **quadrupole formula**:
+
 $$P_{\rm GW} = \frac{G}{5 c^5}\langle\dddot Q^{TT}_{ij}\dddot Q^{TT, ij}\rangle$$
 
 ## angular momentum flux
@@ -28,12 +31,15 @@ similarly, angular momentum is radiated at rate $\propto Q^{TT}\,\dot Q^{TT}$. t
 ## the binary inspiral, revisited
 
 energy emitted by GW $\Rightarrow$ binary's orbital energy decreases:
+
 $$\frac{dE_{\rm orb}}{dt} = -P_{\rm GW}$$
 
 Newtonian orbital energy: $E_{\rm orb} = -G m_1 m_2/(2a)$. so $\dot E_{\rm orb} \propto \dot a/a^2$. setting equal to $-P_{\rm GW}$:
+
 $$\dot a = -\frac{64}{5}\,\frac{G^3}{c^5}\,\frac{m_1 m_2(m_1 + m_2)}{a^3}$$
 
 integrated:
+
 $$a(t) = a_0\!\left(1 - t/t_{\rm coalesce}\right)^{1/4}$$
 
 with $t_{\rm coalesce} \propto a_0^4$. so close binaries inspiral fast. wide binaries take much longer than the universe's age.
@@ -50,6 +56,7 @@ modern waveform models (IMRPhenom, EOB) match analytic post-Newtonian + numerica
 ## the analogy - EM Larmor formula
 
 EM radiated power from accelerating charges:
+
 $$P_{\rm EM} = \frac{q^2 a^2}{6\pi\epsilon_0 c^3}$$
 
 depends on $a^2$, the squared acceleration. GR analog has $\dddot Q^2$ (squared third derivative of quadrupole). higher derivative reflects the higher-multipole leading order.

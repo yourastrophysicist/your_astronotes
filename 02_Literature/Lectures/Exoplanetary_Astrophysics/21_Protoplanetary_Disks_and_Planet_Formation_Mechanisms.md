@@ -4,6 +4,7 @@ title: "21_Protoplanetary_Disks_and_Planet_Formation_Mechanisms"
 ---
 # Lesson 21 – Protoplanetary Disks and Planet Formation Mechanisms
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 12/01/2026)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
@@ -11,19 +12,26 @@ title: "21_Protoplanetary_Disks_and_Planet_Formation_Mechanisms"
 
 ## Protoplanetary Disks as Planet Factories
 
+
 Planets are the natural by-products of star formation. When a dense molecular cloud core ($M \lesssim 8 M_\odot$) collapses under self-gravity, conservation of angular momentum forces the infalling gas and dust into a rotationally supported circumstellar accretion disk (**Shu et al. 1987**):
 
 ![exo 2026-01-12 p07 disk evolution](../../../assets/images/exo_2026-01-12_p07_disk_evolution.png)
 *Phases of disk evolution. The disk accretes and photoevaporates while grains grow and settle (Williams and Cieza 2011). Source: lecture_EP_12_01_2026.pdf, p. 7.*
 
 ### 1. Canonical Disk Properties
+
+
 - **Composition**: $99\%$ gas (primarily $H_2$ and $He$) and $1\%$ dust (sub-micron amorphous carbon and crystalline silicates: olivines and pyroxenes).
 - **Disk Mass**: Typically $M_{\text{disk}} \sim 0.01 - 0.1 M_\star$ (canonical Minimum Mass Solar Nebula MMSN: $M_{\text{disk}} \sim 0.01 - 0.02 M_\odot$).
 - **Gas Dissipation Lifetime**: Observations of young clusters (T Tauri stars in Taurus, Ophiuchus) reveal that disk gas accretes onto the star and photoevaporates within:
+
   $$\tau_{\text{disk}} \approx 2 - 5\text{ Myr}$$
+
   This timescale sets a strict upper limit on the formation of gas giant planets.
 
 ### 2. Disk Gravitational Instability: The Toomre Criterion
+
+
 A thin gaseous disk is prone to axisymmetric gravitational fragmentation if self-gravity overcomes thermal pressure and epicyclic shear (**Toomre 1964**):
 
 $$Q \equiv \frac{c_s \Omega_K}{\pi G \Sigma} < 1$$
@@ -39,7 +47,10 @@ If $Q < 1$ and the local cooling timescale satisfies the Gammie criterion $t_{\t
 
 ## The Growth from Dust to Planetesimals
 
+
 ### 1. Gas Drag and the Radial Drift Barrier
+
+
 In a protoplanetary disk, the gas is partially supported against stellar gravity by an outward radial pressure gradient ($\partial P / \partial r < 0$). Consequently, the gas orbits at slightly **sub-Keplerian** velocity:
 
 $$v_{\text{gas}} = v_K (1 - \eta)^{1/2} \approx v_K (1 - \eta)$$
@@ -51,23 +62,32 @@ $$\eta \equiv -\frac{1}{2} \left( \frac{H_g}{r} \right)^2 \frac{\partial \ln P}{
 Solid particles do not experience pressure gradients and attempt to orbit at the true Keplerian speed $v_K$. They encounter a continuous aerodynamic headwind ($\Delta v = \eta v_K \sim 50\text{ m s}^{-1}$):
 - Friction removes angular momentum from the particles, causing them to spiral rapidly inward toward the host star.
 - Aerodynamic coupling is parameterized by the dimensionless **Stokes number**:
+
   $$\text{St} \equiv \Omega_K t_{\text{stop}}$$
+
 - The radial drift velocity is maximized at $\text{St} = 1$:
+
   $$v_r = -2 \eta v_K \frac{\text{St}}{\text{St}^2 + 1}$$
+
 - For decimeter-to-meter sized bodies at $1\text{ AU}$, $\text{St} \approx 1$. These bodies drift into the star in **less than $100\text{ years}$**! This is the infamous **meter-size radial drift barrier**.
 
 ![exo 2026-01-12 p23 growth schematic](../../../assets/images/exo_2026-01-12_p23_growth_schematic.png)
 *Growth from sub-micron dust to planetary cores, with the timescales and the meter-size barrier. Source: lecture_EP_12_01_2026.pdf, p. 23.*
 
 ### 2. Overcoming the Barrier: The Streaming Instability
+
+
 Because binary collisions between meter-sized boulders produce fragmentation rather than sticking, planetesimals cannot form via simple pairwise coagulation.
 - **Streaming Instability (Youdin & Goodman 2005)**: As solid particles drift inward, their drag force accelerates the gas, reducing the headwind for trailing particles. This positive feedback concentrates pebbles into dense, self-gravitating filaments where local dust density exceeds the Roche density:
+
   $$\rho_{\text{dust}} > \rho_{\text{Roche}} \approx \frac{3.5 M_\star}{r^3}$$
+
 - The filament collapses under its own gravity directly into bound **$10 - 100\text{ km}$ planetesimals**, bypassing the meter-size barrier.
 
 ---
 
 ## Core Growth: Planetesimal Accretion vs Pebble Accretion
+
 
 ```
                      PLANETESIMAL VS PEBBLE ACCRETION REGIMES
@@ -79,6 +99,8 @@ Because binary collisions between meter-sized boulders produce fragmentation rat
 ```
 
 ### Pebble Accretion Dynamics (Ormel & Klahr 2010, Lambrechts & Johansen 2012)
+
+
 When a proto-core reaches $M_{\text{seed}} \sim 10^{-2} - 10^{-1} M_\oplus$, it accretes drifting millimeter-to-centimeter pebbles assisted by gas drag within its **Hill sphere**:
 
 $$R_H = r \left( \frac{M_{\text{core}}}{3 M_\star} \right)^{1/3}$$
@@ -90,6 +112,7 @@ $$R_H = r \left( \frac{M_{\text{core}}}{3 M_\star} \right)^{1/3}$$
 ---
 
 ## Giant Planet Assembly: The Core Accretion Paradigm
+
 
 The standard model for giant planet formation is **Core Accretion** (**Pollack et al. 1996**):
 
@@ -105,16 +128,22 @@ The standard model for giant planet formation is **Core Accretion** (**Pollack e
 
 ## Orbital Migration and Resonances
 
+
 Planets do not remain at their birth locations; gravitational interactions with the gaseous disk drive large-scale radial migration:
 
 ### 1. Type I Migration (Low-Mass Planets: $M_p \lesssim 10 - 20 M_\oplus$)
+
+
 A sub-Neptune launches spiral density waves at inner and outer Lindblad resonances in the gas disk:
 - The outer spiral arm exerts a negative gravitational torque; the inner arm exerts a positive torque.
 - In flared disks with negative temperature and surface density gradients, the outer Lindblad torque is stronger ($\Gamma_{\text{outer}} + \Gamma_{\text{inner}} < 0$).
 - The planet undergoes rapid **inward migration** on timescales:
+
   $$\tau_I \approx \frac{1}{\gamma} \left( \frac{M_\star}{M_p} \right) \left( \frac{M_\star}{\Sigma r^2} \right) \left( \frac{H_g}{r} \right)^2 \Omega_K^{-1} \sim 10^5\text{ yr}$$
 
 ### 2. Type II Migration (Giant Planets: $M_p \gtrsim 1 M_J$)
+
+
 A massive planet opens a wide annular gap in the disk when tidal torques exceed viscous torques:
 
 $$\frac{3}{4} \frac{M_p}{M_\star} \left( \frac{r}{H_g} \right)^3 \ge 1 \quad \text{and} \quad \frac{M_p}{M_\star} \ge 3 \pi \alpha \left( \frac{H_g}{r} \right)^2$$
@@ -124,23 +153,24 @@ The planet is locked into the gap and migrates inward on the viscous timescale o
 $$\tau_{II} \approx \frac{r^2}{\nu} \approx \frac{r^2}{\alpha c_s H_g} \sim 10^5 - 10^6\text{ yr}$$
 
 ### 3. Mean Motion Resonance Capture and Dynamical Scattering
+
+
 - **Resonant Trapping**: Differential inward migration of multiple planets leads to convergent orbits, locking planets into orbital resonance chains (e.g., TRAPPIST-1, Kepler-223).
 - **Planet-Planet Scattering**: Once the gas disk dissipates, gravitational damping vanishes. Closely packed systems undergo chaotic orbital crossing: close encounters eject planets (producing free-floating planets), collide bodies, and scatter surviving planets onto eccentric, inclined orbits.
 
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[20_Exoplanet_Atmospheres_and_Transmission_Spectroscopy]]
 - Next Lecture: [[22_Case_Study_K2_19_System_and_Atmospheric_Dynamics]]
 - Related Notes: Planetary system dynamics and resonance | Mass-radius diagram and interior models
 
-
-
 ## Linked References
+
 
 - [[Pebble accretion and planetary orbital migration]]
 - [[Protoplanetary disk evolution and core accretion paradigm]]
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

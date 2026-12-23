@@ -79,7 +79,9 @@ $$\boxed{L = \left(\frac{C_R^2}{2\pi G^2 \Upsilon^2 I_0}\right) V_{\rm max}^4 \p
 This rigorous derivation reveals that $L \propto V_{\rm max}^4$ holds if and only if two conditions are satisfied.
 1. **Constant Central Surface Brightness ($I_0 = \text{const}$) -**
    Empirically confirmed by **Freeman's Law (1970)**, which found that normal high-surface-brightness spirals have nearly invariant central surface brightness.
+
    $$\mu_0(B) \approx 21.65 \pm 0.30\,\text{mag\,arcsec}^{-2}$$
+
 2. **Constant Mass-to-Light Ratio ($\Upsilon = \text{const}$) -**
    Satisfied in the near-infrared ($K$-band, $3.6\,\mu\mathrm{m}$), where starlight is dominated by old, low-mass stars whose light directly traces stellar mass, unperturbed by young starbursts or dust extinction.
 
@@ -90,7 +92,9 @@ This rigorous derivation reveals that $L \propto V_{\rm max}^4$ holds if and onl
 In low-mass dwarf galaxies ($V_{\rm flat} < 50\,\mathrm{km\,s^{-1}}$), the cold interstellar gas mass ($M_{\rm gas} = 1.4 M_{\rm HI}$) exceeds the stellar mass ($M_{\rm gas} \gg M_\ast$). Plotting optical luminosity $L$ causes dwarf galaxies to peel off below the classical Tully-Fisher line.
 
 McGaugh (2000, 2005) showed that replacing optical luminosity with total **baryonic mass**.
+
 $$M_{\rm bar} \equiv M_* + M_{\rm gas} = \Upsilon_* L + 1.4 M_{\rm HI}$$
+
 restores a single, unbroken power law spanning over five decades in mass down to the smallest dwarf irregulars.
 
 $$\boxed{M_{\rm bar} = A\, V_{\rm flat}^4}$$
@@ -99,7 +103,9 @@ with zero-point $A \approx 50 M_\odot\,\mathrm{km}^{-4}\,\mathrm{s}^4$.
 
 ### MOND Interpretation
 In Modified Newtonian Dynamics (Milgrom 1983), the deep-MOND acceleration regime ($a \ll a_0 \approx 1.2 \times 10^{-10}\mathrm{m\,s^{-2}}$) gives.
+
 $$a = \sqrt{a_N a_0} = \sqrt{\frac{G M}{R^2} a_0} = \frac{V_{\rm flat}^2}{R} \implies \frac{G M a_0}{R^2} = \frac{V_{\rm flat}^4}{R^2} \implies M_{\rm bar} = \frac{V_{\rm flat}^4}{G a_0}$$
+
 BTFR is thus an exact, parameter-free prediction of MOND.
 
 ---
@@ -107,7 +113,9 @@ BTFR is thus an exact, parameter-free prediction of MOND.
 ## Observational Measurement from 21 cm HI Profiles
 
 The rotation velocity $V_{\rm max}$ is measured directly from the Doppler broadening of the spatially integrated 21 cm neutral hydrogen line profile.
+
 $$W_{20} = 2 V_{\rm max} \sin i + W_{\rm turb}$$
+
 where $W_{20}$ is the full line width measured at $20\%$ of peak intensity, $i$ is the disk inclination angle ($i = 0^\circ$ face-on, $i = 90^\circ$ edge-on, determined from isophotal axis ratio $\cos^2 i = \frac{(b/a)^2 - q_0^2}{1 - q_0^2}$), and $W_{\rm turb} \approx 5-10\,\mathrm{km\,s^{-1}}$ accounts for thermal/turbulent velocity dispersion.
 
 ---

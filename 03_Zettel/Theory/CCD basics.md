@@ -17,6 +17,7 @@ at the end of integration, the gate voltages are clocked to shift charge along t
 ## quantum efficiency $\eta(\lambda)$
 
 probability that an arriving photon produces a detected electron:
+
 $$\eta(\lambda) = \frac{N_{\rm electrons}}{N_{\rm photons}}$$
 
 modern back-illuminated, thinned, anti-reflection-coated science CCDs: $\eta > 0.9$ across most of the visible. front-illuminated CCDs lose photons to gate absorption, especially in the blue.

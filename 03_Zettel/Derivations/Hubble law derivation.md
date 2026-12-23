@@ -7,11 +7,16 @@ title: "Hubble law derivation"
 three statements that are all called "Hubble's law" and should be kept apart.
 
 1. the exact velocity-distance law for proper distance at fixed cosmic time,
-$$v_p(t) = H(t)\, d_p(t)$$
+
+   $$v_p(t) = H(t)\, d_p(t)$$
+
 2. the observable low-redshift law,
-$$c z \approx H_0\, d \qquad (z \ll 1)$$
+
+   $$c z \approx H_0\, d \qquad (z \ll 1)$$
+
 3. its second-order extension, which carries the deceleration parameter,
-$$d_L = \frac{c}{H_0}\left[z + \frac{1}{2}(1 - q_0)\, z^2 + \mathcal O(z^3)\right]$$
+
+   $$d_L = \frac{c}{H_0}\left[z + \frac{1}{2}(1 - q_0)\, z^2 + \mathcal O(z^3)\right]$$
 
 ## conventions and symbols
 

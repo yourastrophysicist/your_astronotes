@@ -63,6 +63,7 @@ photon (null) geodesics in expanding universe give cosmological redshift. timeli
 ## the variational principle in practice
 
 for a metric $g_{\mu\nu}$, the Lagrangian $L = g_{\mu\nu}\dot x^\mu \dot x^\nu$ (with $\dot{} = d/d\tau$, no square root for convenience). Euler-Lagrange equations:
+
 $$\frac{d}{d\tau}\!\left(\frac{\partial L}{\partial \dot x^\mu}\right) - \frac{\partial L}{\partial x^\mu} = 0$$
 
 reproduces the geodesic equation. this is often the fastest way to compute Christoffels in practice: write $L$, do EL, read off $\Gamma$ from coefficient of $\dot x \dot x$.

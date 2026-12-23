@@ -21,7 +21,9 @@ tags:
 ---
 
 ## The duty cycle
+
 $$\eta = \frac{t_{\rm exp}}{t_{\rm exp} + t_{\rm read}}$$
+
 the fraction of the total time spent collecting light. The readout is not part of the exposure.
 
 ## The example from the lecture

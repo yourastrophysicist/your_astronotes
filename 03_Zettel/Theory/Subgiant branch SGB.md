@@ -7,7 +7,9 @@ the **subgiant branch** is the relatively short, near-horizontal stretch on the 
 at the TO, central H exhaustion ($X_c \to 0$) leaves the star with an essentially pure He core that is initially isothermal (no nuclear source, so heat flux through the core implies a temperature gradient; "isothermal" here is the limiting equilibrium configuration). H burning ignites in a thin shell at the base of the H-rich envelope, just above this He core. the star is now a *shell-burning star with an inert isothermal He core*.
 
 the schönberg-chandrasekhar (SC) result says that an isothermal core in pressure equilibrium with an envelope of mean molecular weight $\mu_\mathrm{env}$ can support at most a fraction
+
 $$ q_\mathrm{SC} = \left(\frac{\mu_\mathrm{env}}{\mu_\mathrm{core}}\right)^2 \times 0.37 $$
+
 of the stellar mass before being unable to maintain hydrostatic balance with the envelope's weight. for a normal H envelope ($\mu_\mathrm{env} \approx 0.6$) and pure He core ($\mu_\mathrm{core} \approx 1.34$) this gives $q_\mathrm{SC} \approx 0.10$.
 
 while $M_\mathrm{core}/M_\star < q_\mathrm{SC}$ the core sits in slow thermal equilibrium and shell H-burning ash accumulates at modest rate. on the CMD this phase is the *flat* SGB: the luminosity stays roughly constant (within $\Delta \log L \lesssim 0.3$) because the shell H-burning rate is set by the shell temperature, which evolves slowly, while the radius expands and $T_\mathrm{eff}$ drops. the star moves *redward at near-constant $L$*.

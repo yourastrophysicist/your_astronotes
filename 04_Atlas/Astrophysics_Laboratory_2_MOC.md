@@ -4,22 +4,22 @@ title: "Astrophysics_Laboratory_2_MOC"
 ---
 # Astrophysics Laboratory 2 — Map of Content
 
-My own writing for this course: Astrophysics Laboratory 2, in my words | 00 Start Here
 
 > **Master Year 2 Semester 1** | **Università degli Studi di Padova**
 > **Lecturers**: Prof. Luca Malavolta (36h) & Prof. Giampaolo Piotto (12h)
 > **Primary Laboratories**: LabP104 (Edificio Ricci Curbastro) and Aula A (Ex Rizzato)
 > **Target Project**: End-to-end exoplanet transit characterization combining TASTE ground-based differential photometry and space-based TESS observations
 
-
 ---
 
 The core thread of this laboratory course is empirical measurement and inference:
+
 $$\text{exoplanetary transit} \to \text{photons} \to \text{atmosphere / optics} \to \text{CCD detector} \to \text{ADU counts} \to \text{calibration pipeline} \to \text{differential light curve} \to \text{Bayesian MCMC inference} \to \text{planetary parameters}$$
 
 All lecture notes, observational concepts, data reduction scripts, and theoretical derivations are indexed below.
 
 ## Live Lecture Notes 2026/2027
+
 
 - 2026-09-30 Linux environment and scientific Python setup - First hands-on session in LabP104, the `astrolab2` Conda environment for the reduction pipeline. Prof sources: Lesson 00 - Course Introduction.pdf and Lesson 01 - Linux and Python Introduction.pdf.
 - 2026-10-06 Introduction by Prof. Piotto - Detection methods, Kepler, TESS, CHEOPS and PLATO, habitable zone and mass-radius diversity. Slides (2025/2026): lecture_laboratory_30_09_2025.pdf and lecture_laboratory_07_10_2025.pdf.
@@ -51,6 +51,8 @@ All lecture notes, observational concepts, data reduction scripts, and theoretic
 - 2026-12-16 Session - Live note still an empty stub (16:30 session, LabP104).
 
 ### Course notebooks of Prof. Malavolta (GJ 3470 example, added 6 November)
+
+
 - [[Malavolta 01 - Bias Analysis and Detector Calibration]], from lecture01_bias_analysis.pdf (15 Oct, 17 pp.) - noise sources, FITS, list files, stack, median bias, four error estimates, pickle.
   - New zettel. [[Four noise sources of a CCD image, and why no operation on a single frame removes noise]]. Updated with the notebook values, [[FITS file structure, header data units, the primary HDU and its keywords]], [[Three estimates of the error of a master bias, header RON, pixel by pixel scatter and the scatter of the frame]], [[A gradient in the bias frame, and why a constant overscan level cannot replace the master bias]], [[Saving calibrated frames with pickle, the name built from the original, and no header inside]].
 - [[Malavolta 02 - Flat Field Analysis and Sensitivity Mapping]], from lecture02_flat_analysis.pdf (27 Oct, 16 pp.) - the flat lecture, which has no live note.
@@ -61,6 +63,7 @@ All lecture notes, observational concepts, data reduction scripts, and theoretic
 ---
 
 ## Block 1 — Research Protocol, Unix Workflow, and Scientific Standards
+
 
 Foundations of scientific data handling, environment configuration, and A&A publication guidelines.
 
@@ -73,6 +76,7 @@ Foundations of scientific data handling, environment configuration, and A&A publ
 ---
 
 ## Block 2 — Detector Physics and CCD Operation
+
 
 Physical processes governing charge generation, transfer, readout, and noise in astronomical detectors.
 
@@ -108,6 +112,7 @@ Physical processes governing charge generation, transfer, readout, and noise in 
 ---
 
 ## Block 3 — Ground-Based CCD Reduction and Calibration Pipeline
+
 
 Deterministic calibration steps converting raw ADU frames into calibrated photon counts with propagated error arrays.
 
@@ -149,6 +154,7 @@ Deterministic calibration steps converting raw ADU frames into calibrated photon
 
 ## Block 4 — Aperture, PSF, and Differential Photometry Pipelines
 
+
 Extracting stellar fluxes from calibrated science frames and correcting for atmospheric transmission variations.
 
 - [[Malavolta 04 - Stellar Centroiding and Coordinate Tracking]] — star identification via SIMBAD, 1D/2D Gaussian fitting, center-of-mass moments, and drift tracking
@@ -179,6 +185,7 @@ Extracting stellar fluxes from calibrated science frames and correcting for atmo
 
 ## Block 5 — Space-Based Photometry and Time-Series Detrending
 
+
 High-precision space photometry from TESS, target pixel files, and systematic detrending algorithms.
 
 - [[Malavolta 08 - TESS Mission Architecture and Target Pixel Files]] — TESS orbital characteristics, cameras, sectors, MAST queries, and Target Pixel Files (TPF)
@@ -197,6 +204,7 @@ High-precision space photometry from TESS, target pixel files, and systematic de
 ---
 
 ## Block 6 — Exoplanet Demographics, Transit Geometry, and Physical Modeling
+
 
 Physical mechanisms of planetary transits, limb darkening, and analytical light curve computation.
 
@@ -217,6 +225,7 @@ Physical mechanisms of planetary transits, limb darkening, and analytical light 
 ---
 
 ## Block 7 — Bayesian Parameter Estimation, Likelihood Functions, and MCMC
+
 
 Statistical parameter inference, Markov Chain Monte Carlo sampling, and convergence diagnostics.
 
@@ -243,6 +252,7 @@ Statistical parameter inference, Markov Chain Monte Carlo sampling, and converge
 
 ## WASP-12 b Report Companion & Atomic Zettels (TASTE + TESS, Dec 2026)
 
+
 Complete walkthrough, derivations, tables, sensitivity tests, 15-minute oral outline, and defense Q&A in WASP-12 b Report Companion, every section and every choice explained (`~/Documents/Projects/Code/Astrolab/5_report/main.pdf`).
 
 - [[Mean period from a joint fit of a decaying orbit, and why it cannot predict later transits]]
@@ -266,6 +276,7 @@ Complete walkthrough, derivations, tables, sensitivity tests, 15-minute oral out
 
 ## Literature & Primary Sources
 
+
 - Course notebooks of Prof. Malavolta (2026), PDF exports in `05_Projects/Astrolab`: lecture01_bias_analysis.pdf, lecture02_flat_analysis.pdf, lecture03_science_analysis.pdf, lecture04_centroid_measurement.pdf, lecture05_aperture_photometry.pdf, lecture06_python_classes.pdf, lecture07_differential_photometry.pdf
 - Slides of Prof. Piotto: 2026-10-13 lecture_13_10_2026.pdf, 2026/2027 report guidelines Lecture 02 - Report instructions.pdf, plus 2025/2026 slides and TESS/modelling PDFs in `02_Literature/Book/ASTROPHYSICS LABORATORY 2/`: Lesson 00 - Course Introduction.pdf, Lesson 01 - Linux and Python Introduction.pdf, lecture_laboratory_30_09_2025.pdf, lecture_laboratory_07_10_2025.pdf, lecture_08_10_2025.pdf, lecture01_TESS_target_pixel_files.pdf, lecture02_TESS_lightcurve_file.pdf, lecture03_TESS_filtering.pdf, 2026 notebooks lecture01_TESS_target_pixel_files.pdf and lecture03_TESS_lightcurve_filtering.pdf, Filtering methods.pdf, Light curve modelling.pdf, Lesson 10 - MCMC.pdf, Report instructions.pdf
 
@@ -285,16 +296,17 @@ Canonical and modern arXiv astro-ph.EP / astro-ph.IM benchmark papers underlying
 
 ## Cross-Course Connections
 
+
 - [[Exoplanetary_Astrophysics_MOC]] — planetary formation, migration, interior structure, and atmospheric dynamics
 - [[Observational_Astrophysics_MOC]] — ground-based telescope instrumentation, atmospheric seeing, and optical systems
 - [[Lab_High-Energy_MOC]] — X-ray detectors, photon counting, Poisson statistics, and forward folding
 - [[Astronomical_Spectroscopy_MOC]] — stellar atmospheric parameters ($T_{\text{eff}}, \log g, [\text{Fe}/\text{H}]$) used to constrain limb darkening
 - [[Mathematical_Numerical_Methods_MOC]] — $\chi^2$ minimization, Levenberg-Marquardt, spline interpolation, and Monte Carlo integration
 
-
 ---
 
 ## Master Figure Index (Astrophysics Laboratory 2)
+
 
 > Course assets are pages or crops from the course material (`lab2_*`), and WASP-12 b report figures (`report_*.png`) are exported at 130 dpi from `Astrolab/5_report/figures/` (notebook pipelines plus $O-C$ diagram). Slides that were only section titles or off topic were removed on 2026-10-27.
 
@@ -324,11 +336,12 @@ Canonical and modern arXiv astro-ph.EP / astro-ph.IM benchmark papers underlying
 
 ## Professors Luca Malavolta & Giampaolo Piotto Oral Exam Defense Preparation Matrix
 
+
 | Exam Question | Governing Equation(s) | Blackboard Derivation Flow & Strategy | Professor Trap Points & Pitfalls |
 | :--- | :--- | :--- | :--- |
 | **1. Contact Times, Transit Geometry, and Stellar Density Inversion** | $b = \frac{a \cos i}{R_\ast} \frac{1-e^2}{1+e\sin\omega}$<br>$\rho_\ast = \frac{3\pi}{G P^2} \left(\frac{a}{R_\ast}\right)^3$ | 1. Draw the projected star-planet disk geometry at 1st ($t_1$), 2nd ($t_2$), 3rd ($t_3$), and 4th ($t_4$) contact.<br>2. Derive total duration $T_{14} = \frac{P}{\pi} \arcsin\left[\frac{R_\ast}{a} \frac{\sqrt{(1+k)^2 - b^2}}{\sin i}\right]$ where $k = R_p/R_\ast$.<br>3. Derive flat bottom duration $T_{23} = \frac{P}{\pi} \arcsin\left[\frac{R_\ast}{a} \frac{\sqrt{(1-k)^2 - b^2}}{\sin i}\right]$.<br>4. Substitute Kepler's third law $a^3 = \frac{G M_\ast P^2}{4\pi^2}$ into $(a/R_\ast)^3$ to prove that transit light curves directly measure mean stellar density $\rho_\ast$ independently of stellar models. | **Trap**: Assuming circular orbits without caveat ($e \ne 0$ dramatically alters contact durations); claiming transit depth is exactly $(R_p/R_\ast)^2$ without correcting for limb darkening. |
 | **2. Mandel & Agol Analytic Formulation and Elliptic Integrals** | $F(z, p) = 1 - \frac{1}{4\Omega} \int \int I(r) dA$<br>$I(\mu) = 1 - u_1(1-\mu) - u_2(1-\mu)^2$ | 1. Define projected normalized separation $z = d/R_\ast$ and radius ratio $p = R_p/R_\ast$.<br>2. Divide parameter space into 3 regimes: out of transit ($z > 1+p$), partial occultation ($\lvert 1-p\rvert < z \le 1+p$), and complete immersion ($z \le 1-p$).<br>3. For uniform disk ($u_1 = u_2 = 0$), derive area of intersection using geometric circular segment formulas.<br>4. Introduce quadratic limb darkening and show how green's theorem converts surface integral into line integrals evaluated with complete elliptic integrals $\mathcal{K}(k), \mathcal{E}(k), \Pi(n, k)$.<br>5. Explain exposure time smearing and the necessity of supersampling numerical integration. | **Trap**: Failing to account for exposure time smearing in long-cadence observations (e.g. 30-minute Kepler / TESS FFIs), which artificially suppresses transit depth and smears ingress/egress slopes. |
-| **3. Correlated Red Noise and Gaussian Process Modeling** | $K_{ij} = k(t_i, t_j) + \sigma_i^2 \delta_{ij}$<br>$\ln \mathcal{L} = -\frac{1}{2}\mathbf{r}^T K^{-1} \mathbf{r} - \frac{1}{2}\ln\|K\| - \frac{N}{2}\ln(2\pi)$ | 1. Define white noise ($\sigma^2 \delta_{ij}$) vs correlated red noise (time-dependent covariance matrix $K_{ij}$).<br>2. Formulate the Matérn-3/2 kernel $k(\tau) = \sigma^2 (1 + \frac{\sqrt{3}\tau}{\rho})\exp(-\frac{\sqrt{3}\tau}{\rho})$ and Quasi-Periodic kernel.<br>3. Write the GP marginal log-likelihood and explain the inversion cost $\mathcal{O}(N^3)$ and $\mathcal{O}(N)$ acceleration via `celerite`.<br>4. Demonstrate how GP hyperparameters $(\sigma, \rho, P_{\mathrm{rot}})$ are simultaneously sampled with physical transit parameters to avoid absorbing the transit signal. | **Trap**: Allowing GP flexibility to overfit and swallow the transit signal; selecting inappropriate prior bounds on the GP correlation length $\rho$. |
+| **3. Correlated Red Noise and Gaussian Process Modeling** | $K_{ij} = k(t_i, t_j) + \sigma_i^2 \delta_{ij}$<br>$\ln \mathcal{L} = -\frac{1}{2}\mathbf{r}^T K^{-1} \mathbf{r} - \frac{1}{2}\ln\\\|K\\\| - \frac{N}{2}\ln(2\pi)$ | 1. Define white noise ($\sigma^2 \delta_{ij}$) vs correlated red noise (time-dependent covariance matrix $K_{ij}$).<br>2. Formulate the Matérn-3/2 kernel $k(\tau) = \sigma^2 (1 + \frac{\sqrt{3}\tau}{\rho})\exp(-\frac{\sqrt{3}\tau}{\rho})$ and Quasi-Periodic kernel.<br>3. Write the GP marginal log-likelihood and explain the inversion cost $\mathcal{O}(N^3)$ and $\mathcal{O}(N)$ acceleration via `celerite`.<br>4. Demonstrate how GP hyperparameters $(\sigma, \rho, P_{\mathrm{rot}})$ are simultaneously sampled with physical transit parameters to avoid absorbing the transit signal. | **Trap**: Allowing GP flexibility to overfit and swallow the transit signal; selecting inappropriate prior bounds on the GP correlation length $\rho$. |
 | **4. Affine-Invariant MCMC Sampling and Parameter Degeneracies** | $\theta_j(t+1) = \theta_k(t) + Z [\theta_j(t) - \theta_k(t)]$<br>$g(z) \propto \frac{1}{\sqrt{z}}, z \in [1/a, a]$ | 1. Explain why standard Metropolis-Hastings fails in high-dimensional anisotropic parameter spaces.<br>2. Derive the affine-invariance property: invariance under linear transformations $\theta' = A \theta$, enabling efficient sampling of degenerate parameter valleys.<br>3. Detail the ensemble stretch move implemented in `emcee`.<br>4. Discuss the physical degeneracy between impact parameter $b$ and scaled semi-major axis $a/R_\ast$ (or inclination $i$).<br>5. State convergence criteria: integrated autocorrelation time $\tau_f$ and requirement $N_{\mathrm{steps}} > 50 \tau_f$. | **Trap**: Stopping MCMC before chains have mixed ($N_{\mathrm{steps}} < 10 \tau$); failing to discard the burn-in phase; treating correlated posterior samples as independent points. |
 | **5. CCD Calibration Flow and Error Budget (Piotto, 13 October)** | $S^{\rm corr} = \frac{S - B}{f}$, $f = \frac{F - B}{\langle F - B\rangle}$<br>$\sigma_e = \sqrt{g\,N_{\rm ADU} + \sigma_{\rm RON}^{2}}$ | 1. List the frames, science, bias (0 s), dark (same exposure, shutter closed), flat (uniform light, same filter).<br>2. Bias frame gives the offset from its mean and the readout noise from its scatter.<br>3. Subtract, normalise the flat to one, divide.<br>4. Convert ADU to electrons with the gain before the square root.<br>5. Propagate with $\sigma_F^{2} = \sum_i (\partial F/\partial x_i\,\sigma_i)^{2}$, master frames from 30 exposures. | **Trap**: square root of the ADU instead of the electrons. Dividing by a flat that is not normalised. A flat in the wrong filter. Calling a one sided trail saturation (it is charge transfer, saturation bleeds on both sides). |
 | **6. From Counts to Magnitudes, PSF and Photometry Method (Piotto, 13 October)** | $m_1 - m_2 = -2.5\log_{10}\frac{F_1}{F_2}$<br>$\theta = 1.22\,\lambda/D$ | 1. Pogson law as a differential definition, colour index and the A0 V convention.<br>2. Zero points link a magnitude to a flux and a photon rate.<br>3. Counts are the integral of $F\,E\,R^{n}\,T\,\mathrm{QE}$.<br>4. A star is the diffraction pattern widened by seeing and by the optics.<br>5. Aperture photometry for isolated stars, PSF fitting for crowded or undersampled images.<br>6. Differential photometry with comparison stars close in position, brightness and colour. | **Trap**: 10 magnitudes are a factor $10^{4}$. Zero colour of Vega is a convention. Aperture sums fail in crowded fields. Comparison stars of a different colour leave a trend with airmass. |
@@ -340,6 +353,7 @@ Canonical and modern arXiv astro-ph.EP / astro-ph.IM benchmark papers underlying
 ---
 
 ## Essential Formulas Quick Sheet (Astrophysics Lab 2)
+
 
 - **Impact Parameter**: $b = \frac{a \cos i}{R_\ast} \left(\frac{1-e^2}{1+e\sin\omega}\right)$
 - **Transit Depth (approximate)**: $\Delta F \approx \left(\frac{R_p}{R_\ast}\right)^2$

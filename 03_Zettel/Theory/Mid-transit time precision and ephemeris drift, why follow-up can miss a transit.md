@@ -21,12 +21,16 @@ tags:
 
 ## The ephemeris
 The mid-transit times of successive transits give the period $P$. With a reference epoch $T_0$ the $n$-th transit is predicted at
+
 $$T_n = T_0 + nP, \qquad \sigma_{T_n} = \sqrt{\sigma_{T_0}^2 + n^2\sigma_P^2},$$
+
 so after enough orbits the error grows as $n\sigma_P$. Times are given in BJD_TDB, see [[Two problems of a Julian Date in UTC, leap seconds and the TDB scale, and why transit times are given in BJD_TDB]].
 
 ## Photon limit on one mid-time
 Holman and Murray 2005 (via Perryman, eq. 6.4; 2026 deck p. 17). With $S$ the photon rate and $t_T$ the duration,
+
 $$\frac{\sigma_{t_c}}{t_T} \sim (S\,t_T)^{-1/2}\left(\frac{R_p}{R_\star}\right)^{-3/2}.$$
+
 Kepler, 0.95 m, Sun-like star at $V = 12$ ($S \approx 7.8\times10^8$ photons h$^{-1}$), $t_T = 13$ h, gives about **20 s** for a Jupiter and **500 s** for an Earth-size planet, from photons alone, before limb darkening or red noise. Best Kepler timings 0.3 s, typical 1 to 2 s.
 
 The 2026 deck (p. 17) still prints the radius-ratio factor with exponent $+1$. Only $-3/2$ reproduces its own 20 s and 500 s (15 s and 530 s, *computed*).

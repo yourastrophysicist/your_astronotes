@@ -15,6 +15,7 @@ an electron passes near an ion, accelerates due to Coulomb force, radiates a pho
 ## the spectrum
 
 emissivity per unit frequency from a thermal plasma with electron $T_e$:
+
 $$j_\nu^{\rm ff} = \frac{8}{3}\sqrt{\frac{2\pi}{3 m_e}}\,\frac{e^6}{m_e c^3}\,(k_BT_e)^{-1/2}\,n_e n_i\,Z^2\,e^{-h\nu/k_BT_e}\,g_{\rm ff}(\nu, T)$$
 
 with $g_{\rm ff}$ the **free-free Gaunt factor** (slowly varying with $\nu$ and $T_e$, of order unity).

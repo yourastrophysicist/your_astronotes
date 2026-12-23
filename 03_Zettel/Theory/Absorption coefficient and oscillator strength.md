@@ -7,6 +7,7 @@ the **absorption coefficient** $\kappa_\nu$ for a spectral line connects the obs
 ## the formula
 
 for a transition between lower level $l$ and upper level $u$:
+
 $$\kappa_\nu = \frac{\pi e^2}{m_e c}\,n_l\,f_{lu}\,\phi(\nu)$$
 
 units: cm$^{-1}$. constants:
@@ -18,7 +19,9 @@ units: cm$^{-1}$. constants:
 ## what the oscillator strength is
 
 $f_{lu}$ is the **dimensionless transition strength**, comparing a real quantum transition to a classical harmonic oscillator. mathematically:
+
 $$f_{lu} = \frac{2 m_e (E_u - E_l)}{3\hbar^2\,g_l}\sum_{m_l, m_u}\lvert \langle u \vert \vec r \vert l \rangle\rvert^2$$
+
 summed over the magnetic substates. dimensionless, proportional to the squared dipole matrix element. (an older version had $\hbar e^2$ in the denominator, which is not dimensionless.)
 
 for permitted transitions, $f \sim 0.1$ to $2$. for forbidden lines (M1, E2), $f \sim 10^{-6}$ to $10^{-3}$. for semi-forbidden (intersystem), $\sim 10^{-3}$ to $10^{-1}$.
@@ -28,7 +31,9 @@ tabulated in atomic-line databases (NIST ASD, VALD, Kurucz). usually given as $\
 ## relation to Einstein coefficients
 
 equivalent forms encode the same physics:
+
 $$f_{lu} = \frac{m_e c}{8\pi^2 e^2}\,\lambda_0^2\,A_{ul}\,\frac{g_u}{g_l}$$
+
 relates $f_{lu}$ (absorption) to $A_{ul}$ (spontaneous emission). $A_{ul}$ has units s$^{-1}$, the rate of spontaneous decay.
 
 so an oscillator strength is essentially a packaged Einstein $A$.
@@ -36,6 +41,7 @@ so an oscillator strength is essentially a packaged Einstein $A$.
 ## connection to the cross section
 
 the **integrated absorption cross section** over the line is:
+
 $$\sigma_{\rm tot} = \int \sigma_\nu d\nu = \frac{\pi e^2}{m_e c}\,f_{lu}$$
 
 units: cm$^2$ Hz. independent of line width. this is a fixed atomic property. the line profile redistributes this cross section in $\nu$.
@@ -43,10 +49,13 @@ units: cm$^2$ Hz. independent of line width. this is a fixed atomic property. th
 ## the absorbing column
 
 the **optical depth** at frequency $\nu$ along a line of sight is:
+
 $$\tau_\nu = \int n_l \sigma_\nu ds = N_l\,\frac{\pi e^2}{m_e c}\,f_{lu}\,\phi(\nu)$$
+
 with $N_l = \int n_l\,ds$ the **column density** of absorbers (cm$^{-2}$).
 
 at line center for a Doppler profile, $\phi(\nu_0) \approx 1/(\Delta\nu_D \sqrt\pi)$, so
+
 $$\tau_0 \approx N_l \cdot \frac{\pi e^2 f}{m_e c \Delta\nu_D \sqrt\pi}$$
 
 practical: knowing $\tau_0$ and $f$ from atomic data, you get $N_l$. column densities of interstellar absorbers are routinely measured this way.

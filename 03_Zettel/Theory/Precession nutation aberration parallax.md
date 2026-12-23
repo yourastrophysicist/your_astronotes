@@ -9,7 +9,9 @@ on top of the equatorial coordinate frame ([[Equatorial system]]) sit four small
 the Earth's rotation axis is not fixed in space. solar and lunar gravitational torques on Earth's equatorial bulge cause the rotation axis to precess around the ecliptic pole on a $\sim 26\,000$ year cycle. this shifts the vernal equinox $\gamma$ westward along the ecliptic, so the ecliptic longitude of a fixed star increases at $d\lambda/dt \approx 50''/\text{yr}$ while $d\beta/dt = 0$ (in the fixed-ecliptic model).
 
 differentiating the ecliptic-equatorial transformation gives the first-order annual precession rates in equatorial coordinates:
+
 $$\frac{d\alpha}{dt} = m + n_t\sin\alpha\tan\delta \quad [\text{s yr}^{-1}], \qquad \frac{d\delta}{dt} = n\cos\alpha \quad [''\,\text{yr}^{-1}]$$
+
 where $m = \frac{1}{15}\frac{d\lambda}{dt}\cos\varepsilon$, $n_t = \frac{1}{15}\frac{d\lambda}{dt}\sin\varepsilon$, and $n = 15 n_t = \frac{d\lambda}{dt}\sin\varepsilon$. at epoch 2000: $m = 3.07419\text{ s/yr}$, $n_t = 1.33589\text{ s/yr}$, and $n = 20.0383''/\text{yr}$ (so $\dot\delta$ reaches up to $\approx 20''/\text{yr}$, not just a few arcsec/yr).
 
 **consequence**: catalog positions are *epoch-dependent*. I quote a star's coordinates as J2000.0 (or B1950.0 historically); to point a telescope at it tonight I have to precess to the current epoch. modern software uses standard rotation matrices rather than extrapolating the first-order rates over long intervals.
@@ -30,7 +32,9 @@ a small wobble superimposed on the long-period precession, dominated by the $18.
 ## stellar aberration
 
 light arriving from a distant source seems displaced toward the direction of the observer's motion. for Earth's orbit (velocity $v \approx 30$ km/s), the aberration angle is
+
 $$\theta_{\rm ab} \approx v/c \approx 20''$$
+
 in the direction of Earth's instantaneous velocity, with annual variation tracing a small ellipse on the sky.
 
 **consequence**: discovered by Bradley (1729) when looking for parallax. it provided the first direct evidence of Earth's orbital motion, predating Bessel's parallax by a century. has nothing to do with the source's distance.
@@ -40,7 +44,9 @@ aberration $\neq$ parallax. aberration is geometric (motion of the observer); pa
 ## annual stellar parallax
 
 apparent shift of a nearby star against distant background as Earth orbits the Sun. for a star at distance $d$:
+
 $$p = \frac{1\,\text{AU}}{d}$$
+
 maximum amplitude $p \le 0.76''$ (Proxima Centauri, $1.3$ pc). decreases linearly with distance. defines the parsec: $d({\rm pc}) = 1/p({\rm arcsec})$.
 
 **consequence**: must be removed for precision astrometry of background stars; *measured* for foreground stars, where it is the only fully geometric distance method. see [[Distance ladder derivations]] and [[Annual stellar parallax]].

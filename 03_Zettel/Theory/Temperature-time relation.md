@@ -16,12 +16,17 @@ assumptions: $k = 0$ (fine for $z > 1000$), radiation dominates, $\rho \propto a
 
 1. **Friedmann with radiation.** $\dot a^2 = \frac{8\pi G}{3}\rho a^2 \propto a^{-2}$, so $\dot a \propto a^{-1}$.
 2. **integrate.** $a\,da \propto dt$ gives $a^2 \propto t$:
-$$a(t) = \left(\frac{t}{t_0}\right)^{1/2} \qquad [5.11]$$
-"different from Einstein-de Sitter", where $a \propto t^{2/3}$.
+
+   $$a(t) = \left(\frac{t}{t_0}\right)^{1/2} \qquad [5.11]$$
+
+   "different from Einstein-de Sitter", where $a \propto t^{2/3}$.
 3. **calibrate at equivalence.** with $t_{\rm eq} \simeq 65\,000$ yr and $1 + z_{\rm eq} \simeq 3300$ [5.26], [5.28]:
-$$a(t) = a_{\rm eq}\left(\frac{t}{t_{\rm eq}}\right)^{1/2}, \qquad (1+z) = 3300\left(\frac{65\,000\ {\rm yr}}{t}\right)^{1/2} \qquad [5.31]$$
+
+   $$a(t) = a_{\rm eq}\left(\frac{t}{t_{\rm eq}}\right)^{1/2}, \qquad (1+z) = 3300\left(\frac{65\,000\ {\rm yr}}{t}\right)^{1/2} \qquad [5.31]$$
+
 4. **convert to temperature** with $T \propto 1+z$ and $T_{\rm eq} = 8200$ K:
-$$\frac{T}{8200\ {\rm K}} = \left(\frac{65\,000\ {\rm yr}}{t}\right)^{1/2} \quad\Rightarrow\quad t[{\rm s}] \simeq \left(\frac{1.1\times10^{10}\ {\rm K}}{T}\right)^{2} = \left(\frac{1\ {\rm MeV}}{kT}\right)^{2} \qquad [5.32]$$
+
+   $$\frac{T}{8200\ {\rm K}} = \left(\frac{65\,000\ {\rm yr}}{t}\right)^{1/2} \quad\Rightarrow\quad t[{\rm s}] \simeq \left(\frac{1.1\times10^{10}\ {\rm K}}{T}\right)^{2} = \left(\frac{1\ {\rm MeV}}{kT}\right)^{2} \qquad [5.32]$$
 
 checks (my check): $65\,000$ yr $= 2.05\times10^{12}$ s, and $2.05\times10^{12}\,(8200/1.1\times10^{10})^2 \approx 1.1$ s. 1 MeV $= 1.16\times10^{10}$ K. the standard result is $t = 2.42\,g_\ast^{-1/2}\,(T/{\rm MeV})^{-2}$ s; the professor's coefficient 1 sits between $g_\ast = 10.75$ (0.74 s) and $g_\ast = 3.36$ (1.32 s), because calibrating at equivalence uses today's mix of photons and neutrinos.
 
@@ -33,12 +38,15 @@ the notes' readings of [5.32]: $T \sim 10^{13}$ K at $t \sim 10^{-6}$ s (end of 
 ## the Friedmann equation in radiation domination
 
 with the energy density of relativistic species
+
 $$\rho_{\rm rad} = \frac{\pi^2}{30}\, g_*(T)\, T^4$$
 
 (see [[Number density and energy density at thermal equilibrium]]), the Friedmann equation is:
+
 $$H^2 = \frac{8\pi G}{3}\rho_{\rm rad} = \frac{8\pi^3 G}{90}\, g_*(T)\, T^4$$
 
 so:
+
 $$H = \sqrt{\frac{8\pi^3}{90}\, g_*}\, \frac{T^2}{M_{\rm Pl}}$$
 
 with $M_{\rm Pl} = (8\pi G)^{-1/2} \approx 2.4 \times 10^{18}$ GeV the reduced Planck mass.
@@ -48,15 +56,19 @@ with $M_{\rm Pl} = (8\pi G)^{-1/2} \approx 2.4 \times 10^{18}$ GeV the reduced P
 ## solution: $T \propto 1/\sqrt t$
 
 if $g_\ast$ is approximately constant over the time interval, then $H = 1/(2t)$ in radiation domination ($a \propto t^{1/2}$), so:
+
 $$\frac{1}{2t} = \sqrt{\frac{8\pi^3}{90}\, g_*}\, \frac{T^2}{M_{\rm Pl}}$$
 
 solving for $T$:
+
 $$\boxed{\,T(t) = \left(\frac{45}{16\pi^3 g_*}\right)^{1/4}\sqrt{\frac{M_{\rm Pl}}{t}}\,}$$
 
 equivalently:
+
 $$T^2 t = \frac{1}{2}\sqrt{\frac{90}{8\pi^3 g_*}}\, M_{\rm Pl}$$
 
 a useful numerical form, with $T$ in MeV and $t$ in seconds:
+
 $$T_{\rm MeV} \approx \frac{1.56}{g_*^{1/4}}\, t_{\rm sec}^{-1/2}$$
 
 so:
@@ -81,6 +93,7 @@ a famous BBN application: extra light degrees of freedom (a fourth neutrino spec
 ## $T \propto 1/a$ as a corollary
 
 combined with entropy conservation $g_{\ast s} T^3 a^3 =$ const (see [[Conservation of entropy in a comoving volume]]), this gives:
+
 $$T \propto \frac{1}{a\, [g_{*s}]^{1/3}}$$
 
 across smooth epochs (constant $g_{\ast s}$), this reduces to $T \propto 1/a$. the photon temperature redshifts inversely with the scale factor. that's why the CMB is so cold today even though it was 3000 K at recombination.

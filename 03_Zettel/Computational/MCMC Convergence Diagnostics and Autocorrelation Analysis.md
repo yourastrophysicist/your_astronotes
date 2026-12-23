@@ -8,12 +8,16 @@ Before extracting parameter estimates from an MCMC chain, convergence to the tar
 
 ## 1. Integrated Autocorrelation Time $\tau$
 The autocorrelation time measures the number of steps required for a chain to draw an independent sample:
+
 $$\tau_f = 1 + 2 \sum_{t=1}^\infty \rho_f(t)$$
+
 where $\rho_f(t)$ is the normalized autocorrelation function at lag $t$.
 
 ### Convergence Criterion
 - A chain is considered converged when the number of steps $N$ satisfies:
-$$N > 50 \, \tau$$
+
+  $$N > 50 \, \tau$$
+
 - The estimated $\tau$ must remain stable, changing by less than $1\%$ between consecutive iterations.
 
 ## 2. Burn-In Period
@@ -22,7 +26,9 @@ Walkers are typically initialized in a small cluster around an initial guess. Th
 
 ## 3. Gelman-Rubin Statistic $\hat{R}$
 Compares between-chain variance to within-chain variance across independent walker trajectories:
+
 $$\hat{R} = \sqrt{\frac{\text{Var}^+(\theta)}{W}} < 1.05$$
+
 Values close to 1.0 indicate proper mixing across the parameter space.
 
 ## In our WASP-12 b report

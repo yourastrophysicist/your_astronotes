@@ -60,7 +60,9 @@ at Mauna Kea, Cerro Paranal, La Palma: $\mu_V \approx 21.7$ to $22.0$ mag/arcsec
 ## practical consequence: sky-limited regime
 
 for faint sources, photon noise from sky pixels dominates the noise budget (see [[CCD detectors and SNR]] and [[The CCD equation]]). the signal-to-noise ratio is then
+
 $${\rm SNR} \approx \frac{N_*}{\sqrt{n_{\rm pix} N_{\rm sky}}}$$
+
 which says:
 - a darker sky (fewer $N_{\rm sky}$ photons per pixel per second) gives higher SNR at fixed $t$.
 - a smaller PSF (fewer $n_{\rm pix}$ in the aperture) gives higher SNR.

@@ -9,6 +9,7 @@ the algorithm that computes the [[Discrete Fourier transform]] in $O(N \log N)$ 
 ## the idea - divide and conquer
 
 the DFT formula
+
 $$X_k = \sum_{n=0}^{N-1} x_n \, e^{-2\pi i k n/N}$$
 
 splits into even-$n$ and odd-$n$ terms (assume $N$ even):
@@ -38,6 +39,7 @@ at level $\ell$, there are $2^\ell$ DFTs each of length $N/2^\ell$, with $N$ "bu
 at each level, one combines two half-DFTs $E_k, O_k$ using
 
 $$X_k = E_k + e^{-2\pi i k/N} O_k$$
+
 $$X_{k+N/2} = E_k - e^{-2\pi i k/N} O_k$$
 
 (the second equation uses $e^{-2\pi i (k+N/2)/N} = -e^{-2\pi i k/N}$).

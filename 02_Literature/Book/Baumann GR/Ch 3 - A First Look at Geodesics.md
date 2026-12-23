@@ -178,6 +178,7 @@ $$\mathcal{L} = f \dot t^2 - f^{-1}\dot r^2 - r^2 \dot \theta^2 - r^2\sin^2\thet
 $t$ and $\phi$ are cyclic. Euler-Lagrange gives:
 
 $$E \equiv \tfrac12 \frac{\partial \mathcal{L}}{\partial \dot t} = f \dot t \quad\text{(energy per unit mass)}$$
+
 $$L \equiv -\tfrac12 \frac{\partial \mathcal{L}}{\partial \dot \phi} = r^2 \sin^2\theta\, \dot \phi \quad\text{(angular momentum per unit mass)}$$
 
 both conserved along any geodesic.

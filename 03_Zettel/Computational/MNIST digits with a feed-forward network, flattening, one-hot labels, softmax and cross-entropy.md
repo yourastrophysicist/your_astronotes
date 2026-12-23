@@ -25,15 +25,21 @@ tags:
 
 ## Labels as one-hot vectors (slide 23)
 - A label like "4", "dog" or "planet" is encoded as a vector of length $K$ with a 1 in its class and 0 elsewhere. For the digit 4,
-$$\mathbf{t} = (0,0,0,0,1,0,0,0,0,0)$$
+
+  $$\mathbf{t} = (0,0,0,0,1,0,0,0,0,0)$$
+
 - The encoding matters, not the name of the label. Any string can be mapped this way.
 
 ## Softmax output and cross-entropy loss (slides 22 and 23)
+
 $$y_k = \frac{e^{a_k}}{\sum_{j} e^{a_j}}, \qquad E(\mathbf{w}) = -\sum_{n}\sum_{k=1}^{K} t_{nk}\,\ln y_k(\mathbf{x}_n, \mathbf{w})$$
+
 - With a one-hot target only the true class contributes, so the loss of one image is $-\ln y_{\text{true}}$. It is 0 when the network gives the true class probability 1 and grows without bound as that probability goes to 0.
 - **Gradient (my derivation).** Using $\partial y_k/\partial a_j = y_k(\delta_{kj} - y_j)$ and $\sum_k t_k = 1$,
-$$\frac{\partial E}{\partial a_j} = -\sum_k t_k\,(\delta_{kj} - y_j) = y_j - t_j$$
-the prediction minus the target. The same simple form appears for the sigmoid with binary cross-entropy and for the identity with the sum of squares, which is why these output and loss pairs are used together.
+
+  $$\frac{\partial E}{\partial a_j} = -\sum_k t_k\,(\delta_{kj} - y_j) = y_j - t_j$$
+
+  the prediction minus the target. The same simple form appears for the sigmoid with binary cross-entropy and for the identity with the sum of squares, which is why these output and loss pairs are used together.
 - In class Zingales mentioned "binary cross-entropy" and the mean squared error as options. For 10 classes the slide uses the categorical cross-entropy written above.
 
 ## Choosing the loss (slides 98 to 100)

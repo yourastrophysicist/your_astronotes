@@ -9,7 +9,9 @@ the **cosmic microwave background (CMB)** is the thermal relic radiation release
 Wikipedia ([Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background)): the cosmic microwave background is microwave radiation that fills all space in the observable universe, a remnant providing an important source of data on the primordial universe.
 
 the professor (course notes, Section 6, pp. 6.1-6.12; Rodighiero/Cassata slides, Chapter 6-a, slides 1-3): measured by COBE/FIRAS over $0.5-2.5$ mm, deviations from an ideal Planck blackbody
+
 $$I_\nu = \frac{2h\nu^3}{c^2}\left[\exp\!\left(\frac{h\nu}{k_B T_r}\right) - 1\right]^{-1}$$
+
 are less than $0.03\%$ of peak intensity (50 ppm rms), with brightness temperature $T_B = c^2 I(\nu)/(2 k_B \nu^2)$ in the Rayleigh-Jeans limit.
 
 ![obscos deck ch6a s03](../../assets/images/obscos_deck_ch6a_s03.png)

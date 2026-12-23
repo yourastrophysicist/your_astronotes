@@ -13,13 +13,17 @@ so the alt-azimuth ↔ equatorial transformation is just the master spherical-tr
 ## alt-azimuth → equatorial
 
 substitute into the master equations (see [[Spherical trigonometry]]):
+
 $$\psi = 90° - A, \qquad \theta = a, \qquad \chi = 90° - \phi$$
+
 $$\psi' = 90° - h, \qquad \theta' = \delta$$
 
 resulting transformation:
 
 $$\boxed{\,\sin h\cos\delta = \sin A\cos a\,}$$
+
 $$\boxed{\,\cos h\cos\delta = \cos A\cos a\sin\phi + \sin a\cos\phi\,}$$
+
 $$\boxed{\,\sin\delta = -\cos A\cos a\cos\phi + \sin a\sin\phi\,}$$
 
 given $(A, a, \phi)$ I get $(h, \delta)$. then the local sidereal time gives me $\alpha = \Theta - h$.
@@ -29,7 +33,9 @@ given $(A, a, \phi)$ I get $(h, \delta)$. then the local sidereal time gives me 
 ## equatorial → alt-azimuth
 
 now I want to invert. the same triangle, but reading the other way:
+
 $$\psi = 90° - h, \qquad \theta = \delta, \qquad \chi = -(90° - \phi)$$
+
 $$\psi' = 90° - A, \qquad \theta' = a$$
 
 (the sign of $\chi$ flips because we're rotating the *other* way.)
@@ -37,7 +43,9 @@ $$\psi' = 90° - A, \qquad \theta' = a$$
 resulting transformation:
 
 $$\boxed{\,\sin A\cos a = \sin h\cos\delta\,}$$
+
 $$\boxed{\,\cos A\cos a = \cos h\cos\delta\sin\phi - \sin\delta\cos\phi\,}$$
+
 $$\boxed{\,\sin a = \cos h\cos\delta\cos\phi + \sin\delta\sin\phi\,}$$
 
 given $(h, \delta, \phi)$ I get $(A, a)$.
@@ -53,8 +61,11 @@ given $(h, \delta, \phi)$ I get $(A, a)$.
 - **second equation**: needed to disambiguate the quadrant of $A$ once you've found $\sin A$ and $\cos A$.
 
 using $\operatorname{atan2}(y, x)$ avoids quadrant ambiguity directly (with $A = A_S$ clockwise from South; add $360^\circ$ if negative, and $A_N = (A_S + 180^\circ) \bmod 360^\circ$):
+
 $$A_S = \operatorname{atan2}(\sin h\cos\delta,\ \cos h\cos\delta\sin\phi - \sin\delta\cos\phi)$$
+
 $$h = \operatorname{atan2}(\sin A\cos a,\ \cos A\cos a\sin\phi + \sin a\cos\phi)$$
+
 then $\alpha = \Theta - h \pmod{24^{\rm h}}$. at the zenith the azimuth is undefined, and at a celestial pole $h$ and $\alpha$ are singular (geometrical coordinate singularities).
 
 ---
@@ -65,7 +76,8 @@ at the position of the source $S$, the **parallactic angle** $q$ is the angle be
 - sine rule: $\dfrac{\sin q}{\sin(90^\circ - \phi)} = \dfrac{\sin h}{\sin z} \implies \sin q = \dfrac{\cos\phi\sin h}{\cos a}$
 - cosine rule on side $PZ$: $\sin\phi = \sin\delta\sin a + \cos\delta\cos a\cos q \implies \cos q = \dfrac{\sin\phi\cos\delta - \cos\phi\sin\delta\cos h}{\cos a}$
 - ratio:
-$$\boxed{\,\tan q = \frac{\sin h}{\tan\phi\cos\delta - \sin\delta\cos h}\,}$$
+
+  $$\boxed{\,\tan q = \frac{\sin h}{\tan\phi\cos\delta - \sin\delta\cos h}\,}$$
 
 since $h$ changes during the night, $q(h)$ changes continuously. this drives field rotation on alt-azimuth mounts ([[Telescope mounts tracking and active optics]]) and sets the orientation of [[Atmospheric dispersion]] along the vertical circle.
 

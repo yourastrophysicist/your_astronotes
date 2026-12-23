@@ -16,7 +16,7 @@ $$\det A(\theta) = (1-\kappa)^2 - \gamma^2 = (1-\kappa-\gamma)(1-\kappa+\gamma) 
 
 - **tangential critical curve**: $1 - \kappa - \gamma = 0$. images stretched tangentially (arcs).
 - **radial critical curve**: $1 - \kappa + \gamma = 0$. images stretched radially (exists only if the central profile is shallower than isothermal).
-- **caustic** $= \{\beta(\theta) : \theta \in \text{critical curve}\}$.
+- **caustic** $= \\{\beta(\theta) : \theta \in \text{critical curve}\\}$.
 
 near a fold caustic the magnification falls as $\mu \propto d^{-1/2}$ with $d$ the source distance from the caustic (standard result, Narayan and Bartelmann; not in the course notes), so the formal divergence integrates to a finite flux.
 

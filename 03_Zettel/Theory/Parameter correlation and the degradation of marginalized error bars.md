@@ -9,13 +9,17 @@ When two parameters are correlated, the error bar on each after marginalising th
 ## Statistical correlation
 
 Two parameters are correlated when the value of one fluctuates in a way that depends on the value of the other. Examples from class were the month of the year and the probability of rain, and the age and the state of health of a person. The off-diagonal element of the covariance matrix quantifies it,
+
 $$\sigma_{xy} = \langle (x - x_0)(y - y_0) \rangle, \qquad \rho = \frac{\sigma_{xy}}{\sigma_x \sigma_y}, \qquad -1 \leq \rho \leq 1,$$
+
 where $\rho$ is the Pearson correlation coefficient.
 
 ## Marginalised error bar
 
 From $\Sigma = -H^{-1}$ ([[Hessian of the log posterior and the parameter covariance matrix]]),
+
 $$\sigma_x = \left(\frac{-H_{22}}{H_{11}H_{22} - H_{12}^2}\right)^{1/2}, \qquad \sigma_y = \left(\frac{-H_{11}}{H_{11}H_{22} - H_{12}^2}\right)^{1/2}, \qquad \sigma_{xy} = \frac{H_{12}}{H_{11}H_{22} - H_{12}^2}.$$
+
 These are the errors on $x$ after marginalising $y$ and on $y$ after marginalising $x$.
 
 ## Check with no correlation
@@ -25,7 +29,9 @@ For $H_{12} = 0$ the factor $H_{22}$ cancels and $\sigma_x^2 = -1/H_{11}$, the o
 ## Degradation factor
 
 In terms of the Hessian, $\rho = H_{12}/\sqrt{H_{11}H_{22}}$ and
+
 $$\sigma_x^2 = \frac{-1}{H_{11}} \cdot \frac{1}{1 - \rho^2}.$$
+
 The first factor is the **conditional** variance, the error on $x$ if $y$ were fixed at $y_0$. Marginalisation inflates it by $1/(1 - \rho^2)$, which equals 1 for uncorrelated parameters and diverges for $\lvert\rho\rvert \to 1$. This rewriting is not on the board, it follows from the formulas above.
 
 ## Positive definiteness

@@ -25,12 +25,18 @@ gravitational torques exchanged between an embedded planet and the surrounding g
 
 1. **Type I migration (low-mass planets, no gap)**:
    the planet launches spiral density waves at Lindblad resonances and corotation resonances. because the outer disk is closer to the star in relative velocity than the inner disk, the outer Lindblad torque is stronger:
+
    $$\Gamma_{\text{net}} = \Gamma_{\text{inner}} + \Gamma_{\text{outer}} < 0$$
+
    the planet loses angular momentum, migrating inward on fast timescales:
+
    $$\tau_{\text{I}} \sim 10^5\text{ yr} \left( \frac{M_p}{M_\oplus} \right)^{-1}$$
+
 2. **Type II migration (gap-opening giant planets)**:
    when tidal torque exceeds viscous torque ($M_p > M_{\text{gap}} \sim M_{\text{Jup}}$), the planet clears a deep annular gap in the disk. migration locks to the slow viscous accretion timescale of the gas disk:
+
    $$\tau_{\text{II}} \sim \frac{r^2}{\nu_{\text{visc}}} \sim 10^5 - 10^6\text{ yr}$$
+
    Type II migration drives gas giants into short-period orbits, explaining the existence of **Hot Jupiters**.
 
 ## see also

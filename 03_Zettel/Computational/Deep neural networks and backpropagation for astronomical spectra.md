@@ -20,10 +20,15 @@ $$\mathbf{W}^{(l)} \leftarrow \mathbf{W}^{(l)} - \eta \frac{\partial J}{\partial
 
 defining the error vector at layer $l$ as $\boldsymbol{\delta}^{(l)} \equiv \frac{\partial J}{\partial \mathbf{z}^{(l)}}$:
 1. **output layer error**:
+
    $$\boldsymbol{\delta}^{(L)} = \nabla_{\mathbf{a}^{(L)}} \mathcal{L} \odot \sigma'\left(\mathbf{z}^{(L)}\right)$$
+
 2. **backward error propagation (chain rule)**:
+
    $$\boldsymbol{\delta}^{(l)} = \left( (\mathbf{W}^{(l+1)})^T \boldsymbol{\delta}^{(l+1)} \right) \odot \sigma'\left(\mathbf{z}^{(l)}\right)$$
+
 3. **parameter gradients**:
+
    $$\frac{\partial J}{\partial \mathbf{W}^{(l)}} = \boldsymbol{\delta}^{(l)} (\mathbf{a}^{(l-1)})^T, \quad \frac{\partial J}{\partial \mathbf{b}^{(l)}} = \boldsymbol{\delta}^{(l)}$$
 
 computed efficiently in $\mathcal{O}(N_{\text{params}})$ operations via reverse-mode automatic differentiation.

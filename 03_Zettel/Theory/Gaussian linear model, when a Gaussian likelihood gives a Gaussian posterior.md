@@ -9,12 +9,15 @@ Gaussian noise makes the likelihood a multivariate normal in the **data**. It do
 ## Two places where the parameters can sit
 
 $$\mathcal{L}(\boldsymbol{d} \mid \boldsymbol\theta) = \frac{1}{(2\pi)^{n/2}\sqrt{\det C(\boldsymbol\theta)}}\exp\left[-\frac{1}{2}\left(\boldsymbol{d} - \boldsymbol\mu(\boldsymbol\theta)\right)^T C^{-1}(\boldsymbol\theta)\left(\boldsymbol{d} - \boldsymbol\mu(\boldsymbol\theta)\right)\right].$$
+
 The model can predict the mean $\boldsymbol\mu(\boldsymbol\theta)$, the covariance $C(\boldsymbol\theta)$, or both. The dimension of the Gaussian is the length of the data vector, 15 million for the CMB map of the lecture.
 
 ## Example of a non-Gaussian posterior
 
 One datum $x$, known $\sigma$, and a mean that is nonlinear in the parameter, $\mu = \theta^2$.
+
 $$p(\theta \mid x) \propto \exp\left[-\frac{(x - \theta^2)^2}{2\sigma^2}\right] = \exp\left[-\frac{\theta^4 - 2x\theta^2 + x^2}{2\sigma^2}\right].$$
+
 As a function of $x$ this is a Gaussian. As a function of $\theta$ it is quartic in the exponent, with two symmetric maxima at $\theta = \pm\sqrt{x}$ for $x > 0$. It is not a Gaussian.
 
 ## The four conditions
@@ -29,12 +32,15 @@ Under these conditions the exponent is quadratic in $\boldsymbol\theta$ and the 
 ## Posterior
 
 Completing the square in $\boldsymbol\theta$ ([[Square completion formula for a quadratic form with a linear term]]),
+
 $$p(\boldsymbol\theta \mid \boldsymbol{d}) = \mathcal{N}\left(\boldsymbol\theta \mid \hat{\boldsymbol\theta}, \Sigma_\theta\right), \qquad \hat{\boldsymbol\theta} = \left(A^T C^{-1} A\right)^{-1}A^T C^{-1}(\boldsymbol{d} - \boldsymbol{b}), \qquad \Sigma_\theta = \left(A^T C^{-1} A\right)^{-1}.$$
+
 The Hessian of the log posterior is $-A^T C^{-1} A$ everywhere, not only at the maximum, so the Laplace approximation is exact ([[Laplace quadratic approximation of the posterior]]).
 
 ## Link with chi-square
 
 $$-2\ln p(\boldsymbol\theta \mid \boldsymbol{d}) = \chi^2(\boldsymbol\theta) + \text{const}, \qquad \chi^2 = (\boldsymbol{d} - A\boldsymbol\theta - \boldsymbol{b})^T C^{-1}(\boldsymbol{d} - A\boldsymbol\theta - \boldsymbol{b}).$$
+
 Maximising the posterior is minimising the chi-square. Statement from the lecture. Chi-square minimisation is the maximum likelihood or maximum posterior estimate only in the Gaussian linear model. In other cases one can still minimise a chi-square, but the result is not the maximum likelihood estimator.
 
 My own breakdown of the cases, to check against the next lectures.

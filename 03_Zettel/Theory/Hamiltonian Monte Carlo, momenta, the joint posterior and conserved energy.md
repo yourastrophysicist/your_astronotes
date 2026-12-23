@@ -9,7 +9,9 @@ In many dimensions the posterior mass sits in a thin shell, the typical set. A M
 ## The joint posterior
 
 Call the parameters a position, $\vec q \equiv (\theta_1, \dots, \theta_N)$, with posterior $\pi(\vec q)$. Add auxiliary momenta $\vec p = (p_1, \dots, p_N)$ and define
+
 $$\pi(\vec p, \vec q) = \pi(\vec p \mid \vec q)\,\pi(\vec q).$$
+
 $\pi(\vec q)$ is given by the problem. $\pi(\vec p \mid \vec q)$ is ours to choose, and the usual choice is $\mathcal N(0, M)$ with covariance $M$, which plays the part of a mass. The simplest is $M = 1$. A better one is $M$ proportional to a guess of the parameter covariance from a short chain or a Fisher matrix.
 
 The original posterior comes back by marginalising, $\pi(\vec q) = \int d\vec p\;\pi(\vec p, \vec q)$. In a sample this means dropping the $\vec p$ values.
@@ -17,16 +19,23 @@ The original posterior comes back by marginalising, $\pi(\vec q) = \int d\vec p\
 ## The Hamiltonian
 
 $$V(\vec q) = -\log\pi(\vec q), \qquad K(\vec p) = -\log\pi(\vec p \mid \vec q) = \frac12\vec p^{\,T}M^{-1}\vec p + \frac12\log|M| + \text{const}$$
+
 With $M = 1$, $K = \frac12\sum_i p_i^2$. Liguori's Eq. 4.66 has $\log\lvert M\rvert$ without the $\frac12$, and it is a constant for fixed $M$, so nothing depends on it. Then
+
 $$H(\vec q, \vec p) = K + V = -\log\pi(\vec p, \vec q) \quad\Rightarrow\quad \pi(\vec p, \vec q) = e^{-H(\vec q, \vec p)}.$$
 
 ## The motion
 
 $$\frac{d\vec q}{d\tau} = \frac{\partial H}{\partial\vec p}, \qquad \frac{d\vec p}{d\tau} = -\frac{\partial H}{\partial\vec q}.$$
+
 Since $V$ has no $\vec p$ and $K$ has no $\vec q$ for fixed $M$,
+
 $$\frac{d\vec q}{d\tau} = M^{-1}\vec p, \qquad \frac{d\vec p}{d\tau} = -\frac{\partial V}{\partial\vec q} = \nabla_q\log\pi(\vec q).$$
+
 Along the path
+
 $$\frac{dH}{d\tau} = \frac{\partial H}{\partial\vec q}\cdot\frac{d\vec q}{d\tau} + \frac{\partial H}{\partial\vec p}\cdot\frac{d\vec p}{d\tau} = 0,$$
+
 so the joint posterior $e^{-H}$ is conserved. The hard part of the algorithm is the gradient of the log posterior.
 
 ## The algorithm

@@ -37,6 +37,7 @@ apply:
 - first Bianchi: subtract $\binom{n}{4}$.
 
 result: independent components of Riemann are
+
 $$\boxed{\, \frac{n^2(n^2 - 1)}{12} \,}$$
 
 | $n$ | components |

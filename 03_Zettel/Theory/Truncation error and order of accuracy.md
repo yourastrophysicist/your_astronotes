@@ -17,16 +17,19 @@ every algorithm that uses values of $f$ at neighboring points effectively rearra
 ## first-derivative approximations as the textbook example
 
 **forward difference**:
+
 $$\frac{f(x+h) - f(x)}{h} = f'(x) + \tfrac{h}{2}f''(x) + O(h^2) \quad\Rightarrow\quad O(h)$$
 
 **backward difference**: same order, $O(h)$.
 
 **central difference**:
+
 $$\frac{f(x+h) - f(x-h)}{2h} = f'(x) + \tfrac{h^2}{6}f'''(x) + O(h^4) \quad\Rightarrow\quad O(h^2)$$
 
 the symmetric subtraction kills the $f''$ term, gaining one order of accuracy at the same cost (two function evaluations).
 
 **second derivative**:
+
 $$\frac{f(x+h) - 2f(x) + f(x-h)}{h^2} = f''(x) + \tfrac{h^2}{12}f^{(4)}(x) + O(h^4) \quad\Rightarrow\quad O(h^2)$$
 
 three function evaluations, $O(h^2)$.

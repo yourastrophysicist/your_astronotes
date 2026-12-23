@@ -9,6 +9,7 @@ a variance-reduction trick for Monte Carlo integration. instead of sampling unif
 ## the math
 
 rewrite the integral:
+
 $$I = \int_a^b f(x) dx = \int_a^b \frac{f(x)}{g(x)} g(x) dx = \mathbb{E}_{x \sim g}\!\left[\frac{f(x)}{g(x)}\right]$$
 
 where $g(x)$ is any non-negative function on $[a, b]$ that integrates to 1 (a normalized pdf) and is non-zero wherever $f$ is. estimate the expectation by drawing $N$ samples from $g$:
@@ -18,6 +19,7 @@ $$\hat I_{\rm IS} = \frac{1}{N} \sum_{i=1}^N \frac{f(x_i)}{g(x_i)}, \quad x_i \s
 ## why it reduces variance
 
 the variance of the estimator is
+
 $$\text{Var}(\hat I_{\rm IS}) = \frac{1}{N}\left[\int \frac{f^2(x)}{g(x)} dx - I^2\right]$$
 
 minimized when $g \propto \lvert f\rvert$ (the optimal $g^\ast(x) = \lvert f(x)\rvert/\int\lvert f\rvert$ gives variance zero if $f \geq 0$). in practice we cannot reach the optimum (we would need to know $\int f$ to normalize $g^\ast$), but a $g$ that *roughly* tracks $f$ already reduces variance dramatically.

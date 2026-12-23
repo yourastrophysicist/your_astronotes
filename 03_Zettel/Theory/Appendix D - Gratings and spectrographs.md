@@ -9,6 +9,7 @@ A **diffraction grating** is a surface with many equally-spaced grooves (or slit
 When light hits the grating, each groove acts as a secondary source, and the waves interfere constructively only in specific directions
 
 The **grating equation** is:
+
 $$d(\sin i + \sin \vartheta) = m\lambda$$
 
 where
@@ -28,9 +29,11 @@ For $m \neq 0$: different wavelengths are diffracted at different angles
 ## Angular dispersion
 
 Differentiating the grating equation at fixed $i$:
+
 $$d \cos\vartheta \, d\vartheta = m \, d\lambda$$
 
 The **angular dispersion** is:
+
 $$\frac{d\vartheta}{d\lambda} = \frac{m}{d \cos\vartheta}$$
 
 A larger order $m$ or a smaller grating constant $d$ gives higher angular dispersion, meaning wavelengths are more spread out
@@ -40,6 +43,7 @@ A larger order $m$ or a smaller grating constant $d$ gives higher angular disper
 ## Resolving power
 
 The **resolving power** $R$ quantifies the ability to distinguish two nearby wavelengths $\lambda$ and $\lambda + \Delta\lambda$:
+
 $$R = \frac{\lambda}{\Delta\lambda} = mN$$
 
 where
@@ -57,6 +61,7 @@ To achieve high resolving power:
 A standard grating wastes light by spreading it across many orders, a **blazed grating** has grooves cut at a specific angle (the **blaze angle** $\gamma$), to concentrate the diffracted light into a specific order
 
 The **blaze wavelength** $\lambda_b$ is the wavelength at which efficiency is maximized:
+
 $$\lambda_b = \frac{2d \sin\gamma}{m}$$
 
 where $\gamma$ is the blaze angle, most of the light is concentrated near $\lambda_b$, making blazed gratings much more efficient than flat-groove gratings
@@ -78,6 +83,7 @@ Basic layout:
 The entrance **slit** defines the spectral resolution by limiting the beam width, the image of the slit at each wavelength falls at a different position on the detector
 
 The **reciprocal linear dispersion** gives the wavelength range per unit length on the detector:
+
 $$\frac{d\lambda}{dx} = \frac{d\cos\vartheta}{m f_{cam}}$$
 
 where $f_{cam}$ is the focal length of the camera lens

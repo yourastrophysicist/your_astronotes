@@ -32,7 +32,9 @@ The field is too large to download images. Photometry is computed on board for l
 2. **Follow-up metric** ($\mathcal{R}_2$). Proportional to the RV signal to noise of a 1 $M_\oplus$ habitable-zone planet, normalised so $\mathcal{R}_2 = 1$ is as easy as an Earth twin around a G2 V star at $V = 11$.
 
 The scalings follow from simple physics (my derivation, white noise, circular orbit). With $L \propto R_\star^2T_{\rm eff}^4$ the habitable zone sits at $a_{\rm HZ} \propto R_\star T_{\rm eff}^2$, so
+
 $$P_{\rm HZ} \propto R_\star^{3/2}T_{\rm eff}^3M_\star^{-1/2}, \qquad K_{\rm HZ} \propto M_p\,P_{\rm HZ}^{-1/3}M_\star^{-2/3} \propto M_\star^{-1/2}\,T_{\rm eff}^{-1}\,R_\star^{-1/2}.$$
+
 With photon-limited RV noise $\propto 10^{0.2V}$, $\mathcal{R}_2 \propto M_\star^{-1/2}T_{\rm eff}^{-1}R_\star^{-1/2}\,10^{-0.2V}$, which favours small, cool, bright stars. The transit side favours small stars through $\delta \propto R_\star^{-2}$.
 
 The prime sample takes $\mathcal{M}_2$ as the base metric, forces in the brightest sample, excludes large ($> 1.5\,R_\odot$) and faint ($V > 14$) stars, and tunes the $\mathcal{R}_2$ cut to reach 15,000 stars (slide).

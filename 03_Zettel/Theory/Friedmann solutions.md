@@ -16,20 +16,27 @@ the professor (notes Section 0, pp. 0.11-0.13; Rodighiero slides, Chapter 0, sli
 ## the master equation
 
 for matter plus curvature (Newtonian form, notes p. 0.11):
+
 $$\dot a^2 = \frac{8\pi}{3}G\rho_0\,a^{-1} - kc^2$$
+
 in general (0.22):
+
 $$\dot a^2 = H_0^2\left[\frac{\Omega_m}{a} + \frac{\Omega_\gamma}{a^2} + \Omega_\Lambda a^2 + \Omega_k\right]$$
 
 ## Milne universe ($\rho = 0$, $k = -1$)
 
 $\dot a^2 = c^2$ (with the notes' convention $c^2k$), so
+
 $$R(t) \propto t$$
+
 the notes: "the solution for $R(t)$ can be immediately found from the Friedmann by setting $\rho_0 = 0$" (p. 0.11). no deceleration, $q_0 = 0$. it is flat Minkowski space in expanding coordinates. the "empty" model is the reference line in SN residual plots (p. 0.29).
 
 ## Einstein-de Sitter ($k = 0$, $\Lambda = 0$, matter)
 
 $\dot a^2 \propto a^{-1}$ gives
+
 $$\boxed{\, a(t) = \left(\frac{t}{t_0}\right)^{2/3} \,}$$
+
 with $q_0 = 0.5$ and curvature radius $R_c \to \infty$ (p. 0.12). $H = 2/(3t)$, so the age is $t_0 = 2/(3H_0) = 9.3$ Gyr for $H_0 = 70$ (my check).
 
 EdS was the standard model from 1932 to 1998. ruled out by: ages younger than globular clusters, $\Omega_m \approx 0.3$ not 1, and the SN Ia Hubble diagram.
@@ -39,13 +46,17 @@ the notes add that EdS is still a good approximation for "most of the Hubble tim
 ## radiation-only flat ($k = 0$, $\rho_r \propto a^{-4}$)
 
 $\dot a^2 \propto a^{-2}$:
+
 $$\boxed{\, a(t) \propto t^{1/2} \,}$$
+
 $H = 1/(2t)$. valid before matter-radiation equality, $z_{\rm eq} \approx 3400$ (Planck 2018: $3387$). notes p. 0.31: "was dominated by radiation, $a(t) \sim t^{0.5}$".
 
 ## $\Lambda$-only (de Sitter)
 
 $\rho = 0$, $k = 0$:
+
 $$H^2 = \frac{\Lambda c^2}{3} = \text{const}, \qquad \boxed{\, a(t) \propto e^{H_\Lambda t},\quad H_\Lambda = c\sqrt{\Lambda/3} \,}$$
+
 exponential expansion, $q = -1$. the asymptotic future of $\Lambda$CDM and the template for inflation.
 
 note: the notes (p. 0.31) write $a(t) \sim \exp(\Lambda t/3)$. dimensionally the exponent must be $\sqrt{\Lambda/3}\,t$ (in $c = 1$ units, with $\Lambda = 8\pi G\rho_V$ as in eq. 0.3).
@@ -53,23 +64,29 @@ note: the notes (p. 0.31) write $a(t) \sim \exp(\Lambda t/3)$. dimensionally the
 ## closed universe (matter, $k = +1$)
 
 cycloid, in terms of the development angle $\eta$:
+
 $$a(\eta) = \frac{a_{\max}}{2}(1 - \cos\eta), \qquad t(\eta) = \frac{a_{\max}}{2c}(\eta - \sin\eta)$$
+
 expands to $a_{\max}$, then recollapses. $q_0 > 0.5$ (p. 0.13, the red arc).
 
 ## open universe (matter, $k = -1$)
 
 $$a(\eta) = \frac{a_*}{2}(\cosh\eta - 1), \qquad t(\eta) = \frac{a_*}{2c}(\sinh\eta - \eta)$$
+
 expands forever and tends to $a \propto t$ (Milne) once curvature dominates. $q_0 < 0.5$.
 
 ## $\Lambda$CDM (matter + $\Lambda$, flat)
 
 $$\dot a^2 = H_0^2\left[\frac{\Omega_m}{a} + \Omega_\Lambda a^2\right]$$
+
 - small $a$: matter dominates, $a \propto t^{2/3}$.
 - large $a$: $\Lambda$ dominates, $a \propto e^{H_\Lambda t}$.
 - densities equal at $a = (\Omega_m/\Omega_\Lambda)^{1/3} \approx 0.77$, $z \approx 0.3$; acceleration starts earlier, at $z \approx 0.6$-$0.7$ (see [[Deceleration parameter]]).
 
 age:
+
 $$t_0 = \frac{2}{3 H_0\sqrt{\Omega_\Lambda}}\,\sinh^{-1}\!\sqrt{\Omega_\Lambda/\Omega_m}$$
+
 $\approx 13.8$ Gyr for $\Omega_m = 0.315$, $H_0 = 67.4$ (my check); $13.47$ Gyr for the notes' $70$, $0.3$, $0.7$ (my check, astropy).
 
 ## why these matter

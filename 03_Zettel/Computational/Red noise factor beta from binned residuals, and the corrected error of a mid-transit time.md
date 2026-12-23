@@ -21,7 +21,9 @@ tags:
 
 ## Definition
 Bin the residuals in groups of $n$ points, with $m$ bins. For white noise of scatter $\sigma_1$ the scatter of the bin means is
+
 $$\sigma_n^{\rm white} = \frac{\sigma_1}{\sqrt n}\sqrt{\frac{m}{m-1}}, \qquad \beta(n) = \frac{\sigma_n^{\rm measured}}{\sigma_n^{\rm white}} .$$
+
 $\beta = 1$ is white noise. With a correlated part, $\sigma_n^2 = \sigma_w^2/n + \sigma_r^2$, $\beta$ grows with $n$.
 
 ## Which bin size

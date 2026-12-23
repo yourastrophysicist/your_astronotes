@@ -7,9 +7,11 @@ the **photon sphere** is the radius at which photons can orbit a Schwarzschild b
 ## the location
 
 for null geodesics, the effective potential is:
+
 $$V_{\rm eff}^{\rm null}(r) = \left(1 - \frac{2GM}{r}\right)\frac{L^2}{r^2}$$
 
 setting $dV_{\rm eff}/dr = 0$:
+
 $$\boxed{\, r_{\rm ph} = 3GM \,}$$
 
 the unique extremum (a maximum, hence unstable). all photons at this radius with the matching impact parameter orbit the BH on a circle.
@@ -17,6 +19,7 @@ the unique extremum (a maximum, hence unstable). all photons at this radius with
 ## the critical impact parameter
 
 related to the photon sphere is the **critical impact parameter** $b_{\rm crit}$. for a photon coming from infinity:
+
 $$b_{\rm crit} = 3\sqrt{3}\,GM \approx 5.196 GM$$
 
 photons with $b > b_{\rm crit}$: scatter (deflected, escape).

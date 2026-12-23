@@ -4,12 +4,14 @@ title: "02_Version_Control_with_Git_and_GitLab"
 ---
 # Lesson 02 – Version Control with Git and GitLab
 
+
 *Computational Astrophysics, Prof. Tiziano Zingales*  
 *Index: [[Computational_Astrophysics_MOC]]*
 
 ---
 
 ## The Version Control Problem in Scientific Research
+
 
 Scientific codes evolve continuously as physical approximations change, numerical algorithms are refined, and new observational datasets arrive. Without a formal version control system, scientific development degrades into fragile workarounds:
 - Folder proliferation: `code_v1/`, `code_v2_final/`, `code_v2_final_really/`, `code_review_october/`
@@ -23,18 +25,23 @@ Scientific codes evolve continuously as physical approximations change, numerica
 
 ## The Git Object Model and State Machine
 
+
 Unlike older version control systems (such as CVS or Subversion) that record file changes as delta lists, **Git records project history as a directed acyclic graph (DAG) of snapshots**.
 
 ![comp 2025 git p26 file status](../../../assets/images/comp_2025_git_p26_file_status.png)
 *The Git file states. Files move from the working directory to the staging area and are committed to the .git repository. Source: POD_CA25_Laboratory_Git.pdf, p. 26.*
 
 ### The Four File States
+
+
 1. **Untracked**: A file exists in the working directory but is not monitored by Git.
 2. **Modified**: A tracked file has been altered in the working directory relative to its state in the last commit.
 3. **Staged (Index)**: A modified file whose updated contents have been added to the staging area via `git add`, scheduled for inclusion in the upcoming commit snapshot.
 4. **Committed**: Changes are permanently written to the `.git` database.
 
 ### Internal Commit Structure
+
+
 Every commit in Git is an immutable object identified by a 40-character hexadecimal SHA hash (or SHA-256 in newer versions). A commit contains:
 - A pointer to a root **Tree object** (representing the directory structure and file contents/blobs at that moment)
 - Pointers to **parent commits** (one parent for standard commits, two or more for merge commits, none for the initial root commit)
@@ -45,7 +52,10 @@ Every commit in Git is an immutable object identified by a 40-character hexadeci
 
 ## Local Setup and Basic Operations
 
+
 ### 1. Global Identity Configuration
+
+
 Before issuing commits, set your global author credentials (matching your GitLab/GitHub account):
 
 ```bash
@@ -106,9 +116,12 @@ git log --oneline --graph --all --decorate
 
 ## Undoing and Restoring State
 
+
 Git provides commands to rollback edits at every stage of the pipeline:
 
 ### 1. Modifying the Most Recent Commit
+
+
 If a commit was made prematurely or a typo exists in the commit message:
 ```bash
 # Stage the forgotten file, then amend without creating a new commit node
@@ -128,6 +141,8 @@ git restore src/transit_model.py
 ```
 
 ### 3. Stashing In-Progress Work
+
+
 When switching branches while working tree changes are unfinished:
 ```bash
 # Save uncommitted changes to a temporary stack and clean the working directory
@@ -143,6 +158,7 @@ git stash pop
 ---
 
 ## Branching Architecture and Integration
+
 
 A **branch** in Git is simply a lightweight, movable pointer to a commit hash. The special pointer **`HEAD`** indicates which branch and commit is currently checked out in your working directory.
 
@@ -168,7 +184,10 @@ git checkout -b feature/lightcurve-detrending
 
 ### 2. Merging Strategies
 
+
 #### Fast-Forward Merge
+
+
 When the target branch (`main`) has no intermediate commits since the branch diverged, Git simply moves the `main` pointer forward to the tip of the feature branch:
 
 ```bash
@@ -177,6 +196,8 @@ git merge feature/lightcurve-detrending
 ```
 
 #### Three-Way Recursive Merge
+
+
 When `main` and `feature/mcmc` have diverged (both have new commits), Git locates their lowest common ancestor commit, computes differences across both paths, and creates a synthetic **Merge Commit** with two parents:
 
 ```bash
@@ -185,6 +206,8 @@ git merge feature/mcmc
 ```
 
 ### 3. Rebase vs. Merge
+
+
 An alternative integration method is **`git rebase`**, which replays commits from the active branch on top of another base commit, creating a linear history:
 
 ```bash
@@ -203,6 +226,8 @@ git rebase main
 | **Safety Rule** | Always safe on public and private branches. | **Golden Rule**: Never rebase commits that have been pushed to a public/shared branch. |
 
 ### 4. Cherry-Picking
+
+
 To extract a single commit from another branch without merging the entire history:
 ```bash
 git cherry-pick <commit-hash>
@@ -211,6 +236,7 @@ git cherry-pick <commit-hash>
 ---
 
 ## Merge Conflicts and Resolution
+
 
 When two branches modify the exact same lines of code in different ways, Git halts the merge and injects conflict delimiters directly into the affected file:
 
@@ -226,6 +252,8 @@ def compute_transit_depth(radius_planet, radius_star):
 ```
 
 ### Conflict Resolution Protocol
+
+
 1. Run `git status` to identify all files listed under `Unmerged paths:`.
 2. Open each conflicted file, analyze the physical logic, and manually edit the code to the desired unified state.
 3. Remove the conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`).
@@ -242,6 +270,7 @@ def compute_transit_depth(radius_planet, radius_star):
 ---
 
 ## Remote Workflows with GitLab and GitHub
+
 
 In collaborative research groups, developers interact with remote repositories:
 
@@ -266,6 +295,8 @@ git checkout -t origin/feature/mcmc
 ```
 
 ### Collaborative Workflow for the Course Project
+
+
 1. **Fork** the course template repository on GitHub/GitLab.
 2. Add teammates as **Collaborators** under repository settings with write permissions.
 3. Clone your group fork to your local environment (laptop / Docker container / CloudVeneto VM).
@@ -275,15 +306,14 @@ git checkout -t origin/feature/mcmc
 ---
 
 ## Related Notes
+
+
 - [[00_Course_Overview_and_Computational_Laboratories]]
 - [[01_Linux_Containers_and_Docker_Architecture]]
 - [[03_Modular_Python_Software_Architecture_and_Packaging]]
 
-
-
 ## Linked References
+
 
 - [[Distributed version control DAG and GitLab workflows]]
 - [[Computational_Astrophysics_MOC]]
-
-

@@ -15,9 +15,11 @@ but Riemann is finite there (Kretschmann scalar = $48G^2M^2/r^6$, finite at hori
 ## Eddington-Finkelstein (EF)
 
 introduce **ingoing** EF coordinate $v = t + r^\ast$ with the **tortoise coordinate**:
+
 $$r^* = r + 2GM\ln\lvert r/2GM - 1\rvert$$
 
 the metric becomes:
+
 $$ds^2 = -\left(1 - \frac{2GM}{r}\right)dv^2 + 2\,dv\,dr + r^2 d\Omega^2$$
 
 properties:
@@ -34,11 +36,15 @@ Schwarzschild has more than one horizon when extended through the coordinate sin
 ## Kruskal-Szekeres
 
 the maximally-extended Schwarzschild spacetime, covered by Kruskal coordinates $(T, X, \theta, \phi)$:
+
 $$T = \sqrt{r/2GM - 1}\,e^{r/4GM}\sinh(t/4GM)$$
+
 $$X = \sqrt{r/2GM - 1}\,e^{r/4GM}\cosh(t/4GM)$$
+
 (for $r > 2GM$, analytic continuation handles $r < 2GM$).
 
 metric in Kruskal:
+
 $$ds^2 = \frac{32 G^3 M^3}{r}e^{-r/2GM}(-dT^2 + dX^2) + r^2 d\Omega^2$$
 
 properties:

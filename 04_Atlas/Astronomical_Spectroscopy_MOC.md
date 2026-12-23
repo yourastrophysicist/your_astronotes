@@ -4,8 +4,6 @@ title: "Astronomical_Spectroscopy_MOC"
 ---
 # Astronomical Spectroscopy - Map of Content
 
-My own writing for this course: Astronomical Spectroscopy, in my words | 00 Start Here
-
 
 A.Y. 2025/2026, second semester at the University of Padova. **Prof. Stefano Ciroi**, with course materials based on lectures from Prof. Piero Rafanelli and Dr. Giovanni La Mura. lecture material in the vault: intro_spec.pdf (instrumentation and objects, 37 slides) and notes_28Jul2021.pdf (theory, 119 pages), in `02_Literature/Lectures/Spectroscopy/`.
 
@@ -15,11 +13,13 @@ unlike [[Observational_Astrophysics_MOC]] which treats the photon as a single nu
 2. **photoionised nebulae**: optically thin gas, far from LTE, emission lines + recombination continuum.
 
 the conceptual chain:
+
 $$\text{atom physics} \to \text{level populations} \to \text{radiative transfer} \to \text{spectral lines} \to \text{spectrograph} \to \text{calibrated spectrum} \to \text{plasma diagnostics}$$
 
 every later course (Stellar Astrophysics, Galaxies, Lab High-Energy in X-ray spectroscopy mode) builds on a piece of this chain. so this MOC sits next to [[Observational_Astrophysics_MOC]] as the **other half** of the observational toolkit.
 
 ## reference texts
+
 
 - **Ciroi**, *Astronomical Spectroscopy* (Padova lecture notes, 2019-2020), the course backbone.
 - **Rutten**, *Radiative Transfer in Stellar Atmospheres* (Utrecht lectures), free online, the standard graduate text.
@@ -30,9 +30,11 @@ every later course (Stellar Astrophysics, Galaxies, Lab High-Energy in X-ray spe
 
 ## Block 0 - course frame
 
+
 - [[Spectroscopy_course_intro]] - what this course is, the chain from atomic physics to plasma diagnostics, how it relates to other MOCs
 
 ## Block 1 - diffraction, gratings, and the spectrograph
+
 
 before any astrophysics, the **instrument**: how do we disperse light into a spectrum? this block is about the physics of the dispersing element (the grating), the optical layout of the spectrograph, the figures of merit, and the families of spectrograph design.
 
@@ -52,12 +54,13 @@ before any astrophysics, the **instrument**: how do we disperse light into a spe
 
 ## Block 2 - atomic spectroscopy fundamentals
 
+
 the **language of spectra**: every line corresponds to a transition between two specific atomic states, labelled by quantum numbers, with a specific transition probability. this block is the QM minimum needed to read a spectrum.
 
 - [[Quantum numbers and atomic states]] - $n, \ell, m_\ell, s$, $L = \sum \vec\ell$, $S = \sum \vec s$, $J = L + S$, total $LS$ and $J$
 - [[Russell-Saunders LS coupling]] - vectorial sum of $\vec L$ and $\vec S$, valid for light atoms ($Z \lesssim 30$)
 - [[jj coupling]] - heavier atoms, individual $\vec j_i = \vec\ell_i + \vec s_i$ couple
-- [[Atomic term symbols]] - $n^{(2S+1)}L_J^{p}$ form: example $1\,^2\!S_{1/2}^e$ for H ground, parity $(-1)^{\sum\ell_i}$
+- [[Atomic term symbols]] - $n^{(2S+1)}L_J^{p}$ form: example $1\,{}^2\\!S_{1/2}^e$ for H ground, parity $(-1)^{\sum\ell_i}$
 - [[Hund's rules]] - ground state from highest $S$, then highest $L$, then $J = \lvert L-S\rvert$ if shell less than half-filled, $J = L+S$ otherwise
 - [[Statistical weight g]] - $g = (2L+1)(2S+1)$ for an $LS$ term, $g = 2J+1$ for a sublevel, total state degeneracy
 - [[Pauli principle and electron configurations]] - $1s^2 2s^2 2p^6 3s^1$ etc., shells and valence electrons
@@ -69,10 +72,11 @@ the **language of spectra**: every line corresponds to a transition between two 
 - [[Hydrogen spectral series]] - Lyman ($n = 1$, UV), Balmer ($n = 2$, optical), Paschen ($n = 3$, NIR), Brackett ($n = 4$, NIR)
 - [[Helium energy levels]] - singlet ($S = 0$, parahelium) vs triplet ($S = 1$, orthohelium), $1s^1 2s^1$, $1s^1 2p^1$ etc.
 - [[Sodium and alkalis]] - $3s^1$ ground, D-doublet at $5890, 5896$ Å from $3p \to 3s$
-- [[Magnesium and alkali earths]] - ground $1\,^1\!S_0$, b-triplet λ5167, 5173, 5184 Å between $3s3p\,^3P^o_{0,1,2}$ (lower, 2.71 eV) and $3s4s\,^3S_1$ (upper, 5.11 eV)
-- [[Calcium and CaII H+K]] - one valence electron, ground $3p^6 4s\;^2S_{1/2}$, K $3934$ Å ($^2P_{3/2}$), H $3968$ Å ($^2P_{1/2}$), red triplet λ8498, 8542, 8662 from $3d\,^2D$, very strong in cool stars
+- [[Magnesium and alkali earths]] - ground $1\,{}^1\\!S_0$, b-triplet λ5167, 5173, 5184 Å between $3s3p\,{}^3P^o_{0,1,2}$ (lower, 2.71 eV) and $3s4s\,{}^3S_1$ (upper, 5.11 eV)
+- [[Calcium and CaII H+K]] - one valence electron, ground $3p^6 4s\;{}^2S_{1/2}$, K $3934$ Å ($^2P_{3/2}$), H $3968$ Å ($^2P_{1/2}$), red triplet λ8498, 8542, 8662 from $3d\,{}^2D$, very strong in cool stars
 
 ## Block 3 - population of energy levels
+
 
 a spectral line has strength $\propto$ number of atoms in the lower level. so to predict a spectrum I need to know **how atoms distribute themselves across levels and ionisation stages**. this block is the statistical-mechanics input.
 
@@ -89,6 +93,7 @@ a spectral line has strength $\propto$ number of atoms in the lower level. so to
 
 ## Block 4 - radiation transport
 
+
 photons emitted somewhere in a hot gas are absorbed and re-emitted on their way out. the equation of **radiative transfer** describes this. this block sets up the formalism for **stellar atmospheres** specifically.
 
 - [[Equation of radiative transfer]] - $dI_\nu/ds = -\kappa_\nu I_\nu + j_\nu$, absorption $\kappa$ and emission $j$
@@ -101,6 +106,7 @@ photons emitted somewhere in a hot gas are absorbed and re-emitted on their way 
 - [[Continuum opacity sources]] - H$^-$ in cool stars, electron scattering in hot stars, bound-free absorption
 
 ## Block 5 - absorption lines
+
 
 how an absorption line forms, what shape it has, and what physical conditions broaden it. this block is the diagnostic-by-line-shape framework.
 
@@ -120,6 +126,7 @@ how an absorption line forms, what shape it has, and what physical conditions br
 
 ## Block 6 - emission lines
 
+
 in low-density photoionised gas, the line emission comes from collisional excitation, recombination cascades, and forbidden de-excitations. this block is the framework for **HII regions, planetary nebulae, AGN narrow-line regions**.
 
 - [[Collisional excitation rate]] - $q_{lu} = \int v\,\sigma(v)\,f(v)\,dv$, function of electron $T_e$
@@ -138,6 +145,7 @@ in low-density photoionised gas, the line emission comes from collisional excita
 
 ## Block 7 - continuum sources
 
+
 emission and absorption of the continuum in stellar atmospheres and ionised gas. each mechanism has a distinct spectral signature.
 
 - [[Recombination continuum]] - free electron + ion $\to$ atom + photon. emissivity $j_\nu \propto n_e n_i T_e^{-1/2}$ above the recombination edge $h\nu \ge \chi$
@@ -149,6 +157,7 @@ emission and absorption of the continuum in stellar atmospheres and ionised gas.
 
 ## Block 8 - ionisation equilibrium
 
+
 balance of photoionisations and recombinations in a photoionised cloud. determines the ionisation state of every species.
 
 - [[Photoionization rate]] - $\Gamma = \int_{\nu_0}^\infty (4\pi J_\nu/h\nu)\,\sigma_\nu\,d\nu$ where $\sigma_\nu$ is the bound-free cross section
@@ -158,6 +167,7 @@ balance of photoionisations and recombinations in a photoionised cloud. determin
 - [[Ionisation parameter U]] - $U = Q_{H,\rm ion}/(4\pi r^2 n_H c)$, dimensionless ratio of photons to atoms
 
 ## Block 9 - ionisation structure
+
 
 once the ionisation balance per cell is known, the **spatial structure** of an ionised region follows. the canonical case is the Strömgren sphere.
 
@@ -170,6 +180,7 @@ once the ionisation balance per cell is known, the **spatial structure** of an i
 
 ## Block 10 - thermal equilibrium
 
+
 what sets the **temperature** of an ionised gas? balance of heating (mainly photoelectric heating) and cooling (mainly forbidden-line emission).
 
 - [[Heating rate in HII regions]] - $G \propto n_H \int \sigma_\nu (h\nu - \chi) (4\pi J_\nu / h\nu) d\nu$, from photoelectrons leaving energy in the gas
@@ -178,6 +189,7 @@ what sets the **temperature** of an ionised gas? balance of heating (mainly phot
 - [[Cooling curve]] - $\Lambda(T) = L/n_e n_H$, has features at $\sim 10^4$ K (Ly$\alpha$), $\sim 10^5$ K (CIV, OVI), $\sim 10^7$ K (free-free)
 
 ## Block 11 - applications, real-world spectra
+
 
 object-by-object catalogue of what their spectra look like and what each line tells you. this is the part of the course that turns a lecture into a working diagnostic toolkit.
 
@@ -197,6 +209,7 @@ object-by-object catalogue of what their spectra look like and what each line te
 
 ## Block 12 - diagnostic toolkit
 
+
 quick-reference summary of what each line ratio tells you. this is the "exam answer" version of the course.
 
 - [[Spectroscopic Te diagnostics]] - $[OIII]\,\lambda 4363/(\lambda 4959+5007)$, $[NII]\,\lambda 5755/(\lambda 6548+6584)$
@@ -213,6 +226,7 @@ quick-reference summary of what each line ratio tells you. this is the "exam ans
 
 ## Literature & Primary Sources
 
+
 Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abundance-analysis and spectral-diagnostic techniques above.
 
 - Asplund et al. (2009) - The Chemical Composition of the Sun - 3D RHD solar abundance redetermination, solar modeling problem *(paper note removed from vault)*
@@ -220,6 +234,7 @@ Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abunda
 - [[Maiolino_2024_JADES_Broad_Line_AGN_High_Redshift\|Maiolino et al. (2024) - JADES Infant Black Holes at 4 < z < 11]] - JWST/NIRSpec broad-H$\alpha$ virial black-hole masses at high redshift
 
 ## connections to other MOCs
+
 
 - [[Observational_Astrophysics_MOC]] - the broadband / photometric counterpart. magnitudes count photons, spectroscopy *resolves* them.
 - [[Fundamentals_Astrophysics_Cosmology_MOC]] - Block 2 (radiative mechanisms) and Block 5 (Saha + recombination) overlap with this course's atomic-physics blocks.
@@ -229,12 +244,14 @@ Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abunda
 
 ## the exam-answer drafts I have
 
+
 - Figure by figure - every figure of Ciroi's notes, axes, shape, step-by-step physics, numbers, traps, and the zettels for each one (24 Nov 2026)
 - Block by block - the course as a sequence of exam answers
 - The full story and The complete companion - the narrative versions
 - Master Derivations and Mathematical Rigor - the derivations
 
 ## see also
+
 
 - Moc - vault root MOC
 - [[Spectroscopy_course_intro]]
@@ -251,9 +268,11 @@ Canonical and modern arXiv astro-ph.SR/GA benchmark papers underlying the abunda
 
 ## Master Figure Index (154 images)
 
+
 Every figure in `07_Images/Astronomical_Spectroscopy/`, embedded as a thumbnail, with the zettels that use it. Ciroi's material is `intro_spec.pdf` (37 slides) and `notes_28Jul2021.pdf` (119 pages) in `02_Literature/Lectures/Spectroscopy/`.
 
 ### Ciroi's notes, figures cropped with their captions
+
 
 > Each of these 53 figures is explained step by step in Figure by figure, with its zettels.
 
@@ -273,7 +292,7 @@ Every figure in `07_Images/Astronomical_Spectroscopy/`, embedded as a thumbnail,
 | ![spec notes fig2-09 the population of the fundamental level](../assets/images/spec_notes_fig2-09_the_population_of_the_fundamental_level.png) | Figure 2.9 of Ciroi's notes: The population of the fundamental level in Na I. | notes Fig. 2.9 | [[Sodium population vs T]] |
 | ![spec notes fig2-10 sodium doublet 5890 5896 in different](../assets/images/spec_notes_fig2-10_sodium_doublet_5890_5896_in_different.png) | Figure 2.10 of Ciroi's notes: Sodium doublet λλ5890,5896 in different spectral types. The dashed vertical lines indicate the positions of He I λ5876 a | notes Fig. 2.10 | [[Sodium population vs T]] |
 | ![spec notes fig2-11 the magnesium partition functions calculated by](../assets/images/spec_notes_fig2-11_the_magnesium_partition_functions_calculated_by.png) | Figure 2.11 of Ciroi's notes: The magnesium partition functions calculated by Irwin (1981). | notes Fig. 2.11 | [[Magnesium population vs T]] |
-| ![spec notes fig2-12 the population of the excited level](../assets/images/spec_notes_fig2-12_the_population_of_the_excited_level.png) | Figure 2.12 of Ciroi's notes: The population of the excited level $3\,^3P_{0,1,2}$ in Mg I. | notes Fig. 2.12 | [[Magnesium population vs T]] |
+| ![spec notes fig2-12 the population of the excited level](../assets/images/spec_notes_fig2-12_the_population_of_the_excited_level.png) | Figure 2.12 of Ciroi's notes: The population of the excited level $3\,{}^3P_{0,1,2}$ in Mg I. | notes Fig. 2.12 | [[Magnesium population vs T]] |
 | ![spec notes fig2-13 magnesium triplet 5175 in different spectral](../assets/images/spec_notes_fig2-13_magnesium_triplet_5175_in_different_spectral.png) | Figure 2.13 of Ciroi's notes: Magnesium triplet λ5175 in different spectral types. The dashed vertical lines indicate the positions of the three lines | notes Fig. 2.13 | [[Magnesium and alkali earths]], [[Magnesium population vs T]] |
 | ![spec notes fig2-14 the calcium partition functions calculated by](../assets/images/spec_notes_fig2-14_the_calcium_partition_functions_calculated_by.png) | Figure 2.14 of Ciroi's notes: The calcium partition functions calculated by Irwin (1981). | notes Fig. 2.14 | [[Calcium population vs T]] |
 | ![spec notes fig2-15 the population of the fundamental and](../assets/images/spec_notes_fig2-15_the_population_of_the_fundamental_and.png) | Figure 2.15 of Ciroi's notes: The population of the fundamental and the first excited levels of Ca II. | notes Fig. 2.15 | [[Calcium population vs T]] |
@@ -315,6 +334,7 @@ Every figure in `07_Images/Astronomical_Spectroscopy/`, embedded as a thumbnail,
 
 ### Ciroi's slides, Introduction to Astronomical Spectroscopy
 
+
 | Figure | What it shows | Source | Used in |
 |---|---|---|---|
 | ![spec slide02 b i a0 2 sin](../assets/images/spec_slide02_b_i_a0_2_sin.png) | Single slit diffraction, Ciroi's slides | slide 2 | [[Single slit diffraction]] |
@@ -354,6 +374,7 @@ Every figure in `07_Images/Astronomical_Spectroscopy/`, embedded as a thumbnail,
 | ![spec slide37 examples of agn](../assets/images/spec_slide37_examples_of_agn.png) | AGN spectra, Ciroi's slides | slide 37 | [[AGN spectroscopy]] |
 
 ### Wikimedia Commons, credited in each zettel
+
 
 | Figure | What it shows | Source | Used in |
 |---|---|---|---|
@@ -405,12 +426,15 @@ Every figure in `07_Images/Astronomical_Spectroscopy/`, embedded as a thumbnail,
 
 ### Older images already in the folder
 
+
 These came from earlier passes and are embedded directly in [[Stellar spectral types OBAFGKM]], [[Stellar spectra and spectral classification]] and the grating zettels: `HI_pop_T.png`, `Halfa_stelle.png`, `HeI_HeII_pop_T.png`, `HeI_HeII_stelle.png`, `HeI_NaI_stelle.png`, `HeI_pop_T.png`, `MgI_pop_T.png`, `MgI_stelle.png`, `NaI_pop_T.png`, `spec_optics_p03.png`, `spec_optics_p08.png`, `spec_optics_p14.png`, `spec_optics_p20.png`, `spec_optics_p26.png`, `spec_optics_p32.png`, `spec_theory_p104.png`, `spec_theory_p12.png`, `spec_theory_p28.png`, `spec_theory_p45.png`, `spec_theory_p62.png`, `spec_theory_p85.png`.
 
 ---
 
 <!-- moc-sources:wiki-arxiv -->
+
 ## Wikipedia and arXiv sources
+
 
 Every zettel in this map ends with a short sourced section: a definition quoted from Wikipedia (118 zettels) or from the abstract of an arXiv review (6 zettels), and, where a free figure exists, the credited lead figure of the Wikipedia article (Wikimedia Commons) or a figure from an openly licensed arXiv paper. The lecture-slide figures above are unchanged.
 
@@ -539,40 +563,61 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 
 ## Prof. Stefano Ciroi Oral Exam Defense Preparation Matrix
 
+
 ### Question 1 - The Grating Equation, Angular Dispersion, and Resolving Power
+
+
 - **Blackboard Prompt**: *Derive the grating equation for a reflection grating. Derive the theoretical resolving power $R = \lambda/\Delta\lambda$ as a function of groove density $\rho$, order $m$, and illuminated width $W$. How does slit width limit actual resolution?*
 - **Starting Equation**: 
+
   $$\sin\alpha + \sin\beta = \rho m \lambda = \frac{m\lambda}{d}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. Consider parallel rays incident at angle $\alpha$ onto a grating with groove spacing $d = 1/\rho$. Diffracted rays leave at angle $\beta$.
   2. The optical path difference between rays diffracted from adjacent facets is: $\Delta = d\sin\alpha + d\sin\beta$. Constructive interference occurs when $\Delta = m\lambda$, yielding the **grating equation**.
   3. Differentiating with respect to $\lambda$ at fixed incidence $\alpha$ gives the **angular dispersion**:
+
      $$\cos\beta d\beta = \frac{m}{d} d\lambda \implies \frac{d\beta}{d\lambda} = \frac{m}{d\cos\beta} = \frac{\rho m}{\cos\beta}$$
+
   4. At the camera focal plane of focal length $f_{\rm cam}$, the linear dispersion is $\frac{dx}{d\lambda} = f_{\rm cam}\frac{d\beta}{d\lambda}$. The reciprocal linear dispersion is $P = \frac{d\lambda}{dx} = \frac{d\cos\beta}{m f_{\rm cam}}$.
   5. The diffraction limit of an aperture of width $W$ projected along the beam ($W\cos\beta$) sets the minimum angular separation (Rayleigh criterion): $\Delta\beta = \frac{\lambda}{W\cos\beta}$.
   6. Substituting into angular dispersion gives the **theoretical resolving power**:
+
      $$R_{\rm theo} = \frac{\lambda}{\Delta\lambda} = \lambda \frac{d\beta/d\lambda}{\Delta\beta} = \lambda \left(\frac{m}{d\cos\beta}\right) \left(\frac{W\cos\beta}{\lambda}\right) = m \frac{W}{d} = m N$$
+
      where $N = W/d$ is the total number of illuminated grooves.
   7. **Slit-Limited Resolution**: In practice, the entrance slit of physical width $s$ is projected onto the detector with magnification $M = f_{\rm cam}/f_{\rm coll}$. The projected slit width is $w_{\rm proj} = s \frac{f_{\rm cam}}{f_{\rm coll}} \frac{\cos\alpha}{\cos\beta}$. The actual resolving power is:
+
      $$R_{\rm slit} = \frac{\lambda}{\Delta\lambda_{\rm slit}} = \frac{\lambda}{w_{\rm proj} P} = \frac{\rho m W}{\alpha_{\rm slit} D_{\rm tel}}$$
+
      where $\alpha_{\rm slit} = s/f_{\rm tel}$ is the slit angular width on the sky.
 
 ### Question 2 - The Boltzmann-Saha Balance and the Balmer Line Maximum in A-Stars
+
+
 - **Blackboard Prompt**: *Why are hydrogen Balmer absorption lines strongest in A0 stars ($T \approx 9,520$ K), and virtually vanish in both hot O-type stars ($T > 30,000$ K) and cool M-type stars ($T < 3,500$ K)? Derive the temperature of the maximum.*
 - **Starting Equation**: 
+
   $$\frac{N_2}{N_{\rm total}} = \frac{N_2}{N_1}\frac{N_1}{N_0 + N_1 + N_2} \approx \frac{N_{1,2}}{N_1} \frac{N_1}{N_{\rm total}}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. Balmer absorption lines (H$\alpha$, H$\beta$, etc.) originate exclusively from the $n=2$ excited level of neutral hydrogen H I.
   2. The fraction of neutral hydrogen atoms excited to $n=2$ is given by the **Boltzmann equation**:
+
      $$\frac{N_{1,2}}{N_{1,1}} = \frac{g_{1,2}}{g_{1,1}} e^{-\frac{E_2 - E_1}{k_B T}} = \frac{2(2)^2}{2(1)^2} e^{-\frac{10.2\,{\rm eV}}{k_B T}} = 4 e^{-\frac{1.184 \times 10^5}{T}}$$
+
      Because the excitation energy $\Delta E = 10.2$ eV is very high, at low temperatures ($T < 4,000$ K), virtually all atoms sit in the ground state $n=1$ ($N_{1,2}/N_1 \sim 10^{-13}$). Thus, cool stars have no Balmer lines.
   3. Conversely, the fraction of hydrogen that remains neutral is governed by the **Saha ionization equation**:
+
      $$\frac{N_{\rm II}}{N_{\rm I}} = \frac{2 k_B T}{P_e}\frac{u_{\rm II}}{u_{\rm I}}\left(\frac{2\pi m_e k_B T}{h^2}\right)^{3/2} e^{-\frac{\chi_{\rm ion}}{k_B T}}$$
+
      where $\chi_{\rm ion} = 13.6$ eV. At high temperatures ($T > 15,000$ K), hydrogen becomes almost completely ionized ($N_{\rm I}/N_{\rm total} \to 0$). Hot O and B stars have abundant free protons, but no neutral atoms to absorb Balmer photons!
   4. The population of the absorbing state is the product of Boltzmann excitation and Saha neutral fraction: $N_{1,2}(T) \propto e^{-10.2/kT} \left[1 + \frac{N_{\rm II}}{N_{\rm I}}\right]^{-1}$.
   5. Setting $\frac{d N_{1,2}}{dT} = 0$ for typical photospheric electron pressures $P_e \sim 20$ N/m$^2$ yields an exact peak at $T \approx 9,520$ K, corresponding precisely to spectral type **A0V** (Vega).
 
 ### Question 3 - Plasma Diagnostics - Electron Temperature and Density from Emission Lines
+
+
 - **Blackboard Prompt**: *Explain how forbidden emission lines in photoionized gaseous nebulae (H II regions, planetary nebulae, AGN) determine electron temperature $T_e$ and electron density $n_e$. Derive the $[{\rm O\,III}]$ and $[{\rm S\,II}]$ line ratios.*
 - **Derivation & Blackboard Walkthrough**:
   1. In low-density nebular plasmas ($n_e \sim 10^2-10^4\,{\rm cm}^{-3}$), collisional excitation by thermal electrons is balanced by spontaneous radiative de-excitation and collisional de-excitation.
@@ -581,7 +626,9 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
      - Transitions from $^1D_2 \to ^3P_{2,1}$ produce nebular green lines at $\lambda 5007$ and $\lambda 4959$ Å.
      - Transition from $^1S_0 \to ^1D_2$ produces the auroral line at $\lambda 4363$ Å.
      - The relative collisional excitation rate depends exponentially on the energy difference $\Delta E = E(^1S_0) - E(^1D_2) = 2.84$ eV:
+
        $$\frac{I(\lambda 4959 + \lambda 5007)}{I(\lambda 4363)} \approx \frac{7.9 \exp(3.29 \times 10^4 / T_e)}{1 + 4.5 \times 10^{-4}(n_e / \sqrt{T_e})}$$
+
      - Because the exponential dependence on $T_e$ dominates, this ratio serves as an exquisite **nebular thermometer** ($T_e \sim 8,000 - 15,000$ K).
   3. **Density Diagnostic ($[{\rm S\,II}]$)**:
      - The $S^+$ ion ($3p^3$ configuration) has a $^4S_{3/2}$ ground state and two close excited levels: $^2D_{5/2}$ and $^2D_{3/2}$ at nearly identical excitation energies ($E \approx 1.84$ eV, $\Delta E \ll k_B T$).
@@ -591,6 +638,8 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
      - Between $n_e \sim 10^2$ and $10^4\,{\rm cm}^{-3}$, the ratio drops monotonically from 1.5 to 0.44, providing a clean **nebular densitometer**!
 
 ### Oral exam questions on this course
+
+
 Questions in the order they came:
 1. **Balmer $n=2$ peak and Ca II H+K vs $\mathrm{H}\epsilon$ blend** (`Figs. 2.4, 2.16`): Why Balmer lines peak at A0, and why Ca II H ($\lambda 3968.47$ Å) stays deep in hot stars while Ca II K ($\lambda 3933.66$ Å) fades cleanly. See [[Hydrogen population vs T]], [[Calcium and CaII H+K]].
 2. **Eddington-Barbier line depth and ground vs space spectra** (`Figs. 3.3, 4.1`): Continuum ($\tau = 2/3$ at $T_{\rm eff}$) vs wings/core, and why Earth's atmosphere changes spectral shape via airmass-dependent extinction and telluric molecular absorption rather than adding random noise. See [[Eddington-Barbier approximation]], [[Flux calibration]].
@@ -601,10 +650,10 @@ Questions in the order they came:
 7. **Strömgren radius, neutral $\mathrm{H}^0$, and ionisation stratification** (`Figs. 8.1, 8.6`): $R_S$ as the photon-exhaustion limit (with 21 cm $\mathrm{H}^0$ outside in ionisation-bounded vs matter-bounded nebulae) and radial $\mathrm{He}^{++}/\mathrm{He}^+/\mathrm{He}^0$ and oxygen stratification. See [[Stromgren sphere]], [[Ionisation stratification]].
 8. **H II region thermal balance and why Bremsstrahlung cools** (`Fig. 9.1`): Step-by-step physics of free-free braking decelerating electrons, reducing kinetic energy and $T_e$, distinct from forbidden-line cooling (plus a brief digression on exoplanet transmission spectroscopy contrast). See [[Bremsstrahlung]], [[Cooling rate in HII regions]], [[Exoplanet atmospheric scale height and transmission spectroscopy]].
 
-
 ---
 
 ## Essential Astronomical Spectroscopy Formulas Quick Sheet
+
 
 | Law / Relation | Mathematical Formulation | Key Parameters & Diagnostics |
 |---|---|---|

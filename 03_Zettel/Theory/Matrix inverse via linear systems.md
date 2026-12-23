@@ -40,6 +40,7 @@ internally this does one LU factorization of $A$ and $N$ triangular solves, $O(N
 ## adjugate / cofactor formula (do NOT do this)
 
 textbook formula:
+
 $$A^{-1} = \frac{1}{\det A} \text{adj}(A)$$
 
 where $\text{adj}(A)_{ij} = (-1)^{i+j} M_{ji}$ and $M_{ji}$ is a minor determinant. **the cost is $O(N!)$**. for $N = 20$ this is $\sim 10^{18}$ operations, infeasible. only useful for $2 \times 2$ and $3 \times 3$ where you can do it by hand.

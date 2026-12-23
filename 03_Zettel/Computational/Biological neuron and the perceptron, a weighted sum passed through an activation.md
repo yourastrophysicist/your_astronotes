@@ -23,6 +23,7 @@ tags:
 - A BBC Horizon documentary (2012, "How big is our unconscious?") was shown to make the point that most brain activity is unconscious.
 
 ## The artificial neuron (slide 9)
+
 $$y(\mathbf{x}) = \phi\!\left(\sum_{i=1}^{D} w_i x_i + b\right)$$
 
 | biology | perceptron |

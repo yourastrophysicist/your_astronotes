@@ -15,15 +15,22 @@ the professor (course notes, Section 8, pp. 8.1-8.32; Cassata slides, Topic 3 `O
 assumptions: pressureless spherical top-hat perturbation in an EdS ($\Omega_m = 1$) background, no shell crossing before turnaround, energy conservation during virialisation ($2K + U = 0$).
 
 1. **cycloid parametric solution** of $\ddot R = -GM/R^2$:
+
    $$R(\theta) = A(1 - \cos\theta), \qquad t(\theta) = B(\theta - \sin\theta), \qquad A^3 = GMB^2$$
+
    turnaround ($\dot R = 0$) occurs at $\theta = \pi$ ($R_{\rm turn} = 2A$, $t_{\rm turn} = \pi B$); formal collapse ($R \to 0$) occurs at $\theta = 2\pi$ ($t_{\rm coll} = 2\pi B = 2 t_{\rm turn}$).
 2. **true nonlinear density ratio** $\rho/\bar\rho$ using $\rho = 3M/(4\pi R^3)$ and $\bar\rho = (6\pi G t^2)^{-1}$:
+
    $$1 + \delta_{\rm nl} = \frac{9}{2}\frac{(\theta - \sin\theta)^2}{(1 - \cos\theta)^3}$$
+
    at turnaround ($\theta = \pi$): $1 + \delta_{\rm turn} = 9\pi^2/16 \approx 5.55$ (my check).
 3. **linear extrapolation** ($\theta \ll 1$): expanding $1 - \cos\theta \approx \frac{\theta^2}{2}(1 - \frac{\theta^2}{12})$ and $\theta - \sin\theta \approx \frac{\theta^3}{6}(1 - \frac{\theta^2}{20})$ gives $\delta_{\rm lin}(\theta) \approx \frac{3}{20}\theta^2 = \frac{3}{20}(6t/B)^{2/3} \propto t^{2/3} \propto a$.
 4. **linear thresholds:** evaluating $\delta_{\rm lin}$ at turnaround ($t = \pi B$) and formal collapse ($t = 2\pi B$):
+
    $$\delta_{\rm lin,turn} = \frac{3}{20}(6\pi)^{2/3} \approx 1.062, \qquad \boxed{\delta_c = \frac{3}{20}(12\pi)^{2/3} \approx 1.686}$$
+
 5. **virialisation:** at turnaround $K = 0$, so $E = U_{\rm turn} = -\frac{3}{5}GM^2/R_{\rm turn}$. After virialisation ($2K + U = 0$), $E = \frac{1}{2}U_{\rm vir} = -\frac{3}{10}GM^2/R_{\rm vir}$, so energy conservation requires $R_{\rm vir} = R_{\rm turn}/2$. Thus $\rho_{\rm vir} = 8\rho_{\rm turn}$ while $\bar\rho(t_{\rm coll}) = \bar\rho(t_{\rm turn})/4$ (since $t_{\rm coll} = 2t_{\rm turn}$ and $\bar\rho \propto t^{-2}$), giving
+
    $$\boxed{\Delta_{\rm vir} = \frac{\rho_{\rm vir}}{\bar\rho(t_{\rm coll})} = 8 \times 4 \times \frac{9\pi^2}{16} = 18\pi^2 \approx 177.7 \approx 178}$$
 
 checks: $\delta_c \approx 1.686$ varies by less than $1\%$ across $\Lambda$CDM. In flat $\Lambda$CDM today ($\Omega_m = 0.315$), $\Delta_{\rm vir} \approx 103$ relative to $\rho_c$ ($\approx 330$ relative to $\bar\rho_m$, Bryan & Norman 1998, my check), motivating the standard $M_{200}$ halo convention.

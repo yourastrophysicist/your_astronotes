@@ -11,11 +11,13 @@ the fix for the failure mode of plain [[Gauss elimination]]: zero or tiny pivots
 at step $k$ of Gauss elimination, every row below uses the multiplier $m = A_{ik}/A_{kk}$. if $A_{kk}$ is tiny, $m$ is huge. multiplying a row by a huge number and subtracting amplifies any roundoff in that row. the answer becomes garbage.
 
 extreme example without pivoting:
+
 $$\begin{pmatrix} 10^{-20} & 1 \\ 1 & 1 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}$$
 
 forward elimination uses $m = 1/10^{-20} = 10^{20}$. row 2 becomes $(0, 1 - 10^{20})$, RHS $2 - 10^{20}$. in floating point $1 - 10^{20} \approx -10^{20}$ exactly, the $1$ is lost, and back-substitution gives $y \approx 1$, $x \approx 0$. true answer: $y \approx 1$, $x \approx 1$. the $x$ answer is *wrong by 100%*.
 
 with partial pivoting, swap rows first:
+
 $$\begin{pmatrix} 1 & 1 \\ 10^{-20} & 1 \end{pmatrix}$$
 
 then $m = 10^{-20}$, the multiplications stay tiny, and the answer is correct to machine precision.
@@ -24,7 +26,7 @@ then $m = 10^{-20}$, the multiplications stay tiny, and the answer is correct to
 
 at the start of step $k$:
 
-1. find $i^\ast \in \{k, k+1, \ldots, N\}$ with $\lvert A_{i^\ast,k}\rvert = \max_i \lvert A_{ik}\rvert$
+1. find $i^\ast \in \\{k, k+1, \ldots, N\\}$ with $\lvert A_{i^\ast,k}\rvert = \max_i \lvert A_{ik}\rvert$
 2. swap rows $k$ and $i^\ast$ of both $A$ and $\mathbf{b}$
 3. proceed with normal Gauss elimination
 

@@ -13,6 +13,7 @@ repeatedly factor $A_k = Q_k R_k$ via [[QR decomposition]], then form $A_{k+1} =
 ## why it works
 
 at each step,
+
 $$A_{k+1} = R_k Q_k = Q_k^T(Q_k R_k) Q_k = Q_k^T A_k Q_k$$
 
 so $A_{k+1}$ is a *similarity transform* of $A_k$ — it has the same eigenvalues. iterating, $A_k = (Q_0 Q_1 \cdots Q_{k-1})^T A (Q_0 Q_1 \cdots Q_{k-1})$. as $k \to \infty$, this similarity transform converges to a diagonal matrix because the QR step gradually concentrates "energy" on the diagonal (a precise statement requires the theory of subspace iteration).

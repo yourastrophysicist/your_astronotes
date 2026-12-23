@@ -34,21 +34,21 @@ formula: Rydberg-Ritz $\Delta E_{nm} = R_H(1/n^2 - 1/m^2)$, $R_H = 13.6$ eV.
 ## helium Grötrian
 
 He has two electrons, with two distinct spin systems:
-- **parahelium** (singlet, $S = 0$): $1\,^1S$, $2\,^1S$, $2\,^1P$, ....
-- **orthohelium** (triplet, $S = 1$): $2\,^3S$, $2\,^3P$, $3\,^3S$, ....
+- **parahelium** (singlet, $S = 0$): $1\,{}^1S$, $2\,{}^1S$, $2\,{}^1P$, ....
+- **orthohelium** (triplet, $S = 1$): $2\,{}^3S$, $2\,{}^3P$, $3\,{}^3S$, ....
 
 between para and ortho, $\Delta S = 1$ so transitions are spin-forbidden (intersystem). singlet and triplet manifolds are essentially **decoupled** in the Grötrian, each acting like a separate atom.
 
 key transitions:
-- He I $\lambda 5876$ (D3): triplet, $3\,^3D \to 2\,^3P^o$.
-- He I $\lambda 6678$: singlet, $3\,^1D \to 2\,^1P^o$.
+- He I $\lambda 5876$ (D3): triplet, $3\,{}^3D \to 2\,{}^3P^o$.
+- He I $\lambda 6678$: singlet, $3\,{}^1D \to 2\,{}^1P^o$.
 - He II $\lambda 4686$: hydrogenic, $4 \to 3$, second-most ionised so deep in the diagram.
 
 ## sodium and the alkali D-doublet
 
-Na ground $3\,^2S_{1/2}$. first excited state $3\,^2P_{1/2,3/2}$, split by spin-orbit. the $3p \to 3s$ transition gives the famous **D-doublet**:
-- D$_2$: $3\,^2P_{3/2} \to 3\,^2S_{1/2}$, $\lambda = 5889.95$ Å.
-- D$_1$: $3\,^2P_{1/2} \to 3\,^2S_{1/2}$, $\lambda = 5895.94$ Å.
+Na ground $3\,{}^2S_{1/2}$. first excited state $3\,{}^2P_{1/2,3/2}$, split by spin-orbit. the $3p \to 3s$ transition gives the famous **D-doublet**:
+- D$_2$: $3\,{}^2P_{3/2} \to 3\,{}^2S_{1/2}$, $\lambda = 5889.95$ Å.
+- D$_1$: $3\,{}^2P_{1/2} \to 3\,{}^2S_{1/2}$, $\lambda = 5895.94$ Å.
 
 ## CI, NI, OI Grötrian diagrams
 

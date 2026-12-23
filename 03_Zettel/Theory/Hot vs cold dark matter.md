@@ -15,6 +15,7 @@ this distinction has dramatic consequences for **structure formation**.
 ## hot dark matter
 
 a hot relic is relativistic at decoupling, so it has a large velocity dispersion. in the matter era, particles **free-stream** out of any density perturbation smaller than their free-streaming length:
+
 $$\lambda_{\rm fs} \sim \int v\, dt$$
 
 this **erases** small-scale structure. for hot dark matter (e.g. eV-scale neutrinos), the free-streaming length is huge, comparable to a galaxy supercluster. so HDM cannot produce the observed small-scale structure (galaxies on the scale of $\sim 100$ kpc).

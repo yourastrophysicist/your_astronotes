@@ -61,6 +61,7 @@ $$f'(x) \approx \frac{f(x(1 + h_{\rm rel})) - f(x(1 - h_{\rm rel}))}{2 x h_{\rm 
 with $h_{\rm rel} \sim \epsilon^{1/3} \sim 10^{-5}$. this avoids the issue where $h \to 0$ relative to $\lvert x\rvert$ for large $x$, eating up significant figures.
 
 a robust compromise:
+
 $$h = h_0 + h_{\rm rel} \lvert x\rvert$$
 
 with $h_0 \sim 10^{-8}$ as a floor for $x \approx 0$.

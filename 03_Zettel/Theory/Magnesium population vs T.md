@@ -6,14 +6,15 @@ Mg has $\chi_{\rm MgI} = 7.65$ eV (modest) and $\chi_{\rm MgII} = 15$ eV. Mg I l
 
 ## Mg I b-triplet
 
-lower level of b-triplet is $3\,^3S_1$ at $2.7$ eV above ground (it's an excited triplet). so the line strength scales as
+lower level of b-triplet is $3\,{}^3S_1$ at $2.7$ eV above ground (it's an excited triplet). so the line strength scales as
+
 $$f(T) = f_{\rm MgI}(T) \cdot e^{-2.7/k_BT}\,g/Z$$
 
-Boltzmann factor needs $T$ high enough to populate $3\,^3S$, but Saha needs $T$ low enough to keep Mg neutral.
+Boltzmann factor needs $T$ high enough to populate $3\,{}^3S$, but Saha needs $T$ low enough to keep Mg neutral.
 
 peak: $T \sim 5000$ K (G stars, including Sun). Mg I b is strongest in solar-type stars.
 
-at lower $T$ ($M$ stars): the $3\,^3S$ level is too far above ground to be appreciably populated (Boltzmann suppresses), so Mg I b weakens despite full neutrality.
+at lower $T$ ($M$ stars): the $3\,{}^3S$ level is too far above ground to be appreciably populated (Boltzmann suppresses), so Mg I b weakens despite full neutrality.
 
 at higher $T$ ($A$ stars): Saha ionises away the neutral Mg, lines weaken.
 
@@ -44,7 +45,7 @@ peak strength as Mg II in stellar populations: $T \sim 8000$ to $10\,000$ K (A0)
 *Figure 2.11 of Ciroi's notes: The magnesium partition functions calculated by Irwin (1981).* (notes p. 30)
 
 ![spec notes fig2-12 the population of the excited level](../../assets/images/spec_notes_fig2-12_the_population_of_the_excited_level.png)
-*Figure 2.12 of Ciroi's notes: The population of the excited level $3\,^3P_{0,1,2}$ in Mg I.* (notes p. 31)
+*Figure 2.12 of Ciroi's notes: The population of the excited level $3\,{}^3P_{0,1,2}$ in Mg I.* (notes p. 31)
 
 ![spec notes fig2-13 magnesium triplet 5175 in different spectral](../../assets/images/spec_notes_fig2-13_magnesium_triplet_5175_in_different_spectral.png)
 *Figure 2.13 of Ciroi's notes: Magnesium triplet $\lambda 5175$ in different spectral types. The dashed vertical lines indicate the positions of the three lines: $5167.32$, $5172.68$, $5183.60$ Å. The Y axis is in arbitrary units to make the comparison easier.* (notes p. 31)

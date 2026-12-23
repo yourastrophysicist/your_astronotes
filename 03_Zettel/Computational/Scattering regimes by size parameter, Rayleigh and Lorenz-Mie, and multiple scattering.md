@@ -16,7 +16,9 @@ tags:
 > *Whether a particle scatters like a molecule or like a droplet depends on its size compared with the wavelength, x = 2 pi a / lambda.*
 
 ## Size parameter (slides 14 to 15)
+
 $$x = \frac{2\pi a}{\lambda}.$$
+
 - $x \ll 1$, **Rayleigh scattering**, nearly symmetric forward and backward.
 - $x \gtrsim 1$, **Lorenz-Mie scattering**, strongly peaked forward.
 

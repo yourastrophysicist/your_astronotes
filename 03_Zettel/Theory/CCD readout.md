@@ -47,6 +47,7 @@ The signal is then digitized by an **analog-to-digital converter (ADC)**, the ou
 The on-chip amplifier introduces **readout noise** $\sigma_{RON}$, it is the dominant noise source for very faint signals, typical values: $\sigma_{RON} \approx 2$ to $10~e^-$ rms for scientific CCDs, for X-ray CCDs: $\sigma_{RON} \approx 5~e^-$ (e.g. Chandra ACIS, XMM-Newton EPIC-pn)
 
 The signal-to-noise ratio in the **readout-noise dominated regime**:
+
 $$SNR = \frac{N_e}{\sqrt{N_e + \sigma_{RON}^2}} \approx \frac{N_e}{\sigma_{RON}} \quad \text{when } N_e \ll \sigma_{RON}^2$$
 
 For X-ray photons this is rarely the bottleneck:
@@ -57,6 +58,7 @@ For X-ray photons this is rarely the bottleneck:
 ## Charge Transfer Efficiency (CTE)
 
 In each pixel-to-pixel transfer, a small fraction of charge $\epsilon$ is **left behind**, after $N$ transfers, the fraction of charge remaining is:
+
 $$\text{fraction} = (1-\epsilon)^N \approx e^{-\epsilon N}$$
 
 For $\epsilon = 10^{-5}$ and $N = 1000$ transfers:
@@ -84,9 +86,11 @@ One spatial dimension is sacrificed to continuous readout, frame time $\sim 3$ m
 ## Connection to energy measurement
 
 The total energy measurement chain for an X-ray photon:
+
 $$E_{ph} \xrightarrow{w = 3.68~\text{eV}} N_e = E_{ph}/w \xrightarrow{Q=N_e \cdot e} V = Q/C \xrightarrow{\text{ADC}} \text{DN}$$
 
 The energy resolution (FWHM in eV) is:
+
 $$\text{FWHM} = 2.35w\sqrt{\sigma_{RON}^2 + F \cdot \frac{E_{ph}}{w}}$$
 
 where $F = 0.115$ is the Fano factor for silicon, see [[CCDs for X-rays]]

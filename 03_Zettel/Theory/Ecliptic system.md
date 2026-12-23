@@ -11,7 +11,9 @@ the **ecliptic system** uses the plane of Earth's orbit around the Sun as the pr
 ## the orbital geometry and obliquity
 
 Earth's rotational axis is tilted with respect to the normal of its orbital plane by the **obliquity of the ecliptic**:
+
 $$\varepsilon \approx 23^\circ 27' \approx 23.44^\circ$$
+
 (varying slowly over time due to planetary perturbations and precession). 
 
 as Earth orbits the Sun, the Sun appears from Earth to trace an annual path along a great circle on the celestial sphere called the **ecliptic**. the celestial equator and the ecliptic intersect at two points called the **equinoxes**:
@@ -49,13 +51,19 @@ transforming between the equatorial system $(\alpha, \delta)$ and the ecliptic s
 applying spherical trigonometry to the spherical triangle formed by the North Celestial Pole (NCP), the North Ecliptic Pole (NEP), and the celestial body $X$:
 
 ### ecliptic $(\lambda, \beta) \to$ equatorial $(\alpha, \delta)$
+
 $$\sin\delta = \sin\beta \cos\varepsilon + \cos\beta \sin\varepsilon \sin\lambda$$
+
 $$\cos\delta \cos\alpha = \cos\beta \cos\lambda$$
+
 $$\cos\delta \sin\alpha = -\sin\beta \sin\varepsilon + \cos\beta \cos\varepsilon \sin\lambda$$
 
 ### equatorial $(\alpha, \delta) \to$ ecliptic $(\lambda, \beta)$
+
 $$\sin\beta = \sin\delta \cos\varepsilon - \cos\delta \sin\varepsilon \sin\alpha$$
+
 $$\cos\beta \cos\lambda = \cos\delta \cos\alpha$$
+
 $$\cos\beta \sin\lambda = \sin\delta \sin\varepsilon + \cos\delta \cos\varepsilon \sin\alpha$$
 
 ---

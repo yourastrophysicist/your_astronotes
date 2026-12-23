@@ -16,7 +16,9 @@ high-precision instruments (HARPS, HARPS-N, ESPRESSO, EXPRES) share key design p
 1. **Thorium-Argon (ThAr) lamps**: traditional emission line sources; limited by line blending, uneven spacing, and isotopic aging shifts ($\sim 0.5 - 1\text{ m s}^{-1}$ floor).
 2. **Fabry-Pérot etalons**: passive cavities illuminated by white light producing a dense comb of transmission peaks; excellent short-term interpolation but subject to cavity drift.
 3. **Laser Frequency Combs (LFC / Astro-Combs)**: mode-locked femtosecond lasers linked to atomic clocks (GPS/Rubidium). output is a series of equally spaced, phase-coherent delta peaks with absolute accuracy $\Delta\nu / \nu < 10^{-11}$:
+
    $$f_n = f_0 + n f_{\text{rep}}$$
+
    where $f_{\text{rep}}$ is repetition rate and $f_0$ is carrier-envelope offset frequency, providing an absolute wavelength calibrator enabling ESPRESSO to achieve $< 10\text{ cm s}^{-1}$ repeatability.
 
 ## In class, 17 Nov 2026 (17 Nov lecture)

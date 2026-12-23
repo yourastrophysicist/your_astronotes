@@ -24,14 +24,19 @@ The SH0ES team presents a local (distance-ladder) measurement of the Hubble cons
 **Three-rung distance ladder**:
 1. **Geometric anchors** — *Gaia* parallaxes of Milky Way Cepheids, detached eclipsing binary distances to the LMC, and the geometric maser distance to NGC 4258 — fix the absolute Cepheid period-luminosity zero point without relying on any standard candle further up the ladder.
 2. **Cepheid period-luminosity relation**, calibrated by the anchors and applied to Cepheids in the host galaxies of Type Ia supernovae:
-$$M_V = -2.43\left[\log_{10}P - 1\right] - 4.05 \quad\text{(illustrative Leavitt-law form; slope/zero-point refit per band and metallicity)}$$
+
+   $$M_V = -2.43\left[\log_{10}P - 1\right] - 4.05 \quad\text{(illustrative Leavitt-law form; slope/zero-point refit per band and metallicity)}$$
+
 3. **Type Ia supernova standardization**, using the Cepheid-calibrated host distances to fix the SN Ia absolute peak magnitude $M_B$, then applying that calibration to the much larger sample of SNe Ia in the smooth Hubble flow ($z\sim0.01$–$0.15$), where peculiar velocities are negligible:
-$$\mu = m_B - M_B = 5\log_{10}\left(\frac{cz}{H_0}\right) + 25 \quad\text{(low-}z\text{ Hubble-law limit)}$$
+
+   $$\mu = m_B - M_B = 5\log_{10}\left(\frac{cz}{H_0}\right) + 25 \quad\text{(low-}z\text{ Hubble-law limit)}$$
 
 **Combined distance-ladder $H_0$**: simultaneously fitting all three rungs in a single global maximum-likelihood framework (rather than sequentially fixing each rung's parameters before propagating to the next) minimizes correlated systematic propagation between rungs.
 
 **Hubble tension significance**: with both the CMB-based and distance-ladder-based $H_0$ values now each known to $\lesssim1\%$ precision,
+
 $$\frac{|H_0^{\mathrm{SH0ES}} - H_0^{\mathrm{Planck}}|}{\sqrt{\sigma_{\mathrm{SH0ES}}^2+\sigma_{\mathrm{Planck}}^2}} \approx 5\sigma$$
+
 **Asymptotic checks**: if the two methods measured the same physical quantity under correct systematics and a correct cosmological model, this ratio should be $\lesssim1$–$2\sigma$ from pure statistical fluctuation; a persistent $5\sigma$ offset that does not shrink as both sides' uncertainties independently improve is the operational definition of a genuine "tension" rather than a statistical fluke — motivating either a late-universe systematic (unlikely, given the ladder's now-multiple, largely independent calibrator geometries) or new physics altering the sound horizon or expansion history between recombination and today (e.g. early dark energy).
 
 ---

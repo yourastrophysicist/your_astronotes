@@ -26,7 +26,9 @@ tags:
 
 ## Why these planets are special
 - The astrometric signal grows with the distance of the planet from its star, so the method finds long periods and wide orbits.
-$$\alpha = \frac{M_p}{M_\star}\,\frac{a}{d}$$
+
+  $$\alpha = \frac{M_p}{M_\star}\,\frac{a}{d}$$
+
 - Transits and radial velocities lose sensitivity there. Astrometry is complementary to them and reaches planets beyond the distance of Jupiter and Saturn ([[Astrometric exoplanet detection and Gaia astrometry]]).
 - Astrometry measures the orbit on the sky, so it gives the **inclination**, and with it the true mass and not a minimum mass.
 

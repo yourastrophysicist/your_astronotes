@@ -9,6 +9,7 @@ the hot Big Bang model is a fantastic match to observations. but extrapolating i
 ## the flatness problem
 
 the curvature density parameter is
+
 $$\Omega_K = -\frac{kc^2}{H^2 a^2}$$
 
 today: $\Omega_K = 0.001 \pm 0.002$ — the universe is flat to a fraction of a percent.
@@ -20,6 +21,7 @@ but $\Omega_K$ **grows with time** in a matter or radiation dominated universe:
 so extrapolating *backward* in time, $\lvert \Omega_K\rvert$ has to be **fantastically small** in the early universe to give the present-day value.
 
 at the Planck epoch ($T \sim 10^{19}$ GeV, $a \sim 10^{-31}$):
+
 $$\lvert \Omega_K(t_{\rm Pl})\rvert \lesssim 10^{-60}$$
 
 why was the early universe so close to flat? if $\lvert \Omega_K\rvert$ was anything but tiny, the universe would either have recollapsed within Planck times (closed) or expanded so fast that no structure could form (open).
@@ -31,6 +33,7 @@ why was the early universe so close to flat? if $\lvert \Omega_K\rvert$ was anyt
 ## the horizon problem
 
 the **particle horizon** at cosmic time $t$ is the maximum comoving distance light could have traveled since the Big Bang:
+
 $$\chi_{\rm ph}(t) = \int_0^t \frac{c\, dt'}{a(t')}$$
 
 regions separated by more than $\chi_{\rm ph}$ have **never been in causal contact**.

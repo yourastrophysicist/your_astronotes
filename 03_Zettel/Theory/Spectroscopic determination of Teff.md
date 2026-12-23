@@ -9,7 +9,9 @@ the effective temperature is the most fundamental atmospheric parameter (see [[A
 ## 1. excitation balance (Boltzmann method)
 
 within a given ionisation stage of one element (typically Fe I), the populations of different excitation levels follow the Boltzmann distribution,
+
 $$\frac{N_i}{N_j} = \frac{g_i}{g_j}\,e^{-(\chi_i - \chi_j)/kT}.$$
+
 lines arising from different lower excitation potentials $\chi_{\rm exc}$ have different temperature sensitivities. if you derive the iron abundance line by line (using each line's equivalent width and the [[Curve of growth]]) and plot [Fe/H] vs $\chi_{\rm exc}$, the correct $T_{\rm eff}$ is the one for which the **slope is zero**, i.e. all lines yield the same abundance.
 
 practical requirements:

@@ -12,24 +12,33 @@ in unresolved stellar populations, individual stars cannot be counted. The **sta
 - **physical origin**: non-ionizing continuum ($1500\text{--}2800$ Å) radiated directly by the photospheres of hot O, B, and early A main-sequence stars ($M \gtrsim 3\text{--}5\,M_\odot$).
 - **timescale**: $\tau \approx 10\text{--}100$ Myr, reaching a steady state after $\sim 100$ Myr of continuous star formation.
 - **calibration (Kennicutt 1998; Madau & Dickinson 2014)**:
+
   $$\mathrm{SFR}_{\rm UV} [M_\odot/\mathrm{yr}] = 1.4 \times 10^{-28} L_\nu(\mathrm{UV})\,[\mathrm{erg\,s^{-1}\,Hz^{-1}}] \quad (\mathrm{Salpeter\ IMF})$$
+
   $$\mathrm{SFR}_{\rm UV} [M_\odot/\mathrm{yr}] = 0.88 \times 10^{-28} L_\nu(\mathrm{UV})\,[\mathrm{erg\,s^{-1}\,Hz^{-1}}] \quad (\mathrm{Chabrier\ IMF})$$
+
 - **dust sensitivity**: extremely severe. Interstellar dust grains attenuate UV flux by $A_{1500} \approx 2.5\text{--}4.5 \times A_V$. Uncorrected UV fluxes systematically underestimate the true SFR by factors of $3\text{--}50$.
 
 #### 2. $\mathrm{H}\alpha$ recombination line (instantaneous ionized star formation)
 - **physical origin**: ionizing photons ($h\nu \ge 13.6$ eV, $\lambda \le 912$ Å) produced by very massive, short-lived O and early B stars ($M \ge 15\text{--}20\,M_\odot$) photoionize surrounding H II regions. Under Case B recombination, hydrogen atoms cascade down to the $n = 2$ state, emitting the $\mathrm{H}\alpha$ line at $\lambda = 6563$ Å.
 - **timescale**: $\tau \le 10$ Myr, tracking the instantaneous star formation rate.
 - **calibration (Kennicutt 1998; Hao et al. 2011)**:
+
   $$\mathrm{SFR}_{\mathrm{H}\alpha} [M_\odot/\mathrm{yr}] = 7.9 \times 10^{-42} L(\mathrm{H}\alpha)\,[\mathrm{erg\,s^{-1}}] \quad (\mathrm{Salpeter\ IMF})$$
+
   $$\mathrm{SFR}_{\mathrm{H}\alpha} [M_\odot/\mathrm{yr}] = 4.4 \times 10^{-42} L(\mathrm{H}\alpha)\,[\mathrm{erg\,s^{-1}}] \quad (\mathrm{Chabrier\ IMF})$$
+
 - **dust correction**: determined spectroscopically from the **Balmer decrement** ($(\mathrm{H}\alpha/\mathrm{H}\beta)_{\rm obs}$ relative to Case B intrinsic value $2.86$).
 
 #### 3. total infrared thermal emission (obscured star formation)
 - **physical origin**: UV and optical starlight absorbed by interstellar dust grains is thermally re-emitted in the mid- and far-infrared ($8\text{--}1000\,\mu\mathrm{m}$) at equilibrium temperatures $T_{\rm dust} \approx 20\text{--}60$ K.
 - **timescale**: $\tau \approx 10\text{--}100$ Myr.
 - **calibration (Kennicutt 1998; Murphy et al. 2011)**:
+
   $$\mathrm{SFR}_{\rm IR} [M_\odot/\mathrm{yr}] = 4.5 \times 10^{-44} L_{\rm TIR}\,[\mathrm{erg\,s^{-1}}] \quad (\mathrm{Salpeter\ IMF})$$
+
   $$\mathrm{SFR}_{\rm IR} [M_\odot/\mathrm{yr}] = 2.8 \times 10^{-44} L_{\rm TIR}\,[\mathrm{erg\,s^{-1}}] \quad (\mathrm{Chabrier\ IMF})$$
+
 - **dust sensitivity**: virtually immune to optical depth effects; directly captures obscured starbursts where $\gtrsim 99\%$ of star formation is hidden from UV/optical view (e.g., LIRGs and ULIRGs).
 
 ---
@@ -41,6 +50,7 @@ because neither UV nor IR alone provides a complete inventory of star formation 
 $$\mathrm{SFR}_{\rm tot} = \mathrm{SFR}_{\rm UV,obs} + \mathrm{SFR}_{\rm IR}$$
 
 using Chabrier IMF calibrations:
+
 $$\mathrm{SFR}_{\rm tot} [M_\odot/\mathrm{yr}] = 10^{-28} \left[ 0.88\,L_\nu(\mathrm{UV}) + 2.8 \times 10^{-16}\,L_{\rm TIR} \right]$$
 
 this formulation enforces global energy conservation: every UV photon emitted by young stars either escapes the galaxy (counted in $L_\nu(\mathrm{UV})$) or is absorbed and re-radiated by dust (counted in $L_{\rm TIR}$).
@@ -74,6 +84,7 @@ this formulation enforces global energy conservation: every UV photon emitted by
 all SFR calibrations scale linearly with the ratio of high-mass stars to total formed mass. Converting SFR values derived under different IMF assumptions requires simple multiplicative offsets:
 
 $$\log_{10} \mathrm{SFR}_{\rm Chabrier} = \log_{10} \mathrm{SFR}_{\rm Salpeter} - 0.24$$
+
 $$\log_{10} \mathrm{SFR}_{\rm Kroupa} = \log_{10} \mathrm{SFR}_{\rm Salpeter} - 0.20$$
 
 ---

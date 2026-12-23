@@ -9,7 +9,9 @@ a one-step ODE integrator with second-order accuracy ($O(h^2)$ local truncation,
 ## the formulas
 
 $$\mathbf{k}_1 = \mathbf{f}(\mathbf{y}_n, t_n)$$
+
 $$\mathbf{k}_2 = \mathbf{f}(\mathbf{y}_n + \tfrac{h}{2} \mathbf{k}_1,\; t_n + \tfrac{h}{2})$$
+
 $$\mathbf{y}_{n+1} = \mathbf{y}_n + h \mathbf{k}_2$$
 
 intuition: $\mathbf{k}_1$ is the Euler slope at the start. step *halfway* with $\mathbf{k}_1$ to get a midpoint estimate of $\mathbf{y}$. evaluate the slope $\mathbf{k}_2$ at that midpoint. take the *full* step using $\mathbf{k}_2$ as the slope.
@@ -17,9 +19,11 @@ intuition: $\mathbf{k}_1$ is the Euler slope at the start. step *halfway* with $
 ## why it is $O(h^2)$
 
 Taylor-expand the true solution:
+
 $$\mathbf{y}(t + h) = \mathbf{y}(t) + h\dot{\mathbf{y}} + \tfrac{h^2}{2}\ddot{\mathbf{y}} + O(h^3)$$
 
 with $\dot{\mathbf{y}} = \mathbf{f}$ and $\ddot{\mathbf{y}} = \partial_t \mathbf{f} + (\nabla_y \mathbf{f}) \mathbf{f}$. the midpoint method's $\mathbf{k}_2$ Taylor-expands as
+
 $$\mathbf{k}_2 = \mathbf{f}(\mathbf{y}_n, t_n) + \tfrac{h}{2}[\partial_t \mathbf{f} + (\nabla_y \mathbf{f}) \mathbf{f}] + O(h^2)$$
 
 so $h\mathbf{k}_2 = h\mathbf{f} + \tfrac{h^2}{2}\ddot{\mathbf{y}} + O(h^3)$, matching the true expansion through $h^2$. the leading error is $O(h^3)$ per step, $O(h^2)$ global.
@@ -55,6 +59,7 @@ doubling the cost (Euler → RK2) buys *one extra order* of accuracy. for any se
 Heun's method is also second-order. it averages the slope at the start and the slope at the *full step*:
 
 $$\mathbf{k}_1 = \mathbf{f}(\mathbf{y}_n, t_n), \quad \mathbf{k}_2 = \mathbf{f}(\mathbf{y}_n + h\mathbf{k}_1, t_n + h)$$
+
 $$\mathbf{y}_{n+1} = \mathbf{y}_n + \tfrac{h}{2}(\mathbf{k}_1 + \mathbf{k}_2)$$
 
 equivalent to a "predict with Euler, correct with trapezoidal." accuracy is the same $O(h^2)$ but the constant coefficient differs. for general use, the midpoint method is slightly more accurate; Heun's is sometimes preferred for boundary cases.

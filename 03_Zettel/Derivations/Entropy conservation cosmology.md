@@ -5,9 +5,13 @@ title: "Entropy conservation cosmology"
 ## what I'm deriving
 
 1. the entropy density of a fluid in equilibrium with $\mu = 0$,
-$$s = \frac{\rho + P}{T}$$
+
+   $$s = \frac{\rho + P}{T}$$
+
 2. its conservation in a comoving volume,
-$$\frac{d}{dt}\left(s\,a^3\right) = 0, \qquad s\,a^3 = \frac{2\pi^2}{45}\, g_{*s}(T)\, T^3 a^3 = \text{const}$$
+
+   $$\frac{d}{dt}\left(s\,a^3\right) = 0, \qquad s\,a^3 = \frac{2\pi^2}{45}\, g_{*s}(T)\, T^3 a^3 = \text{const}$$
+
 3. the consequence $T \propto g_{\ast s}^{-1/3}\,a^{-1}$.
 
 natural units $c = \hbar = k_B = 1$. $P$ is the pressure.

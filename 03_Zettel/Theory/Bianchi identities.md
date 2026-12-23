@@ -7,6 +7,7 @@ the **Bianchi identities** are differential constraints on the Riemann tensor th
 ## the first Bianchi identity (algebraic, cyclic)
 
 cyclic over the last three indices:
+
 $$R_{\rho\sigma\mu\nu} + R_{\rho\mu\nu\sigma} + R_{\rho\nu\sigma\mu} = 0$$
 
 equivalently $R_{\rho[\sigma\mu\nu]} = 0$. this is one of the four symmetries of Riemann (see [[Riemann tensor symmetries]]).
@@ -24,9 +25,11 @@ this is differential: it relates Riemann derivatives at neighbouring points. con
 ## the contracted Bianchi (the key)
 
 contract the second Bianchi identity twice with the metric:
+
 $$\nabla^\lambda(R_{\lambda\mu} - \frac{1}{2}g_{\lambda\mu}R) = 0$$
 
 equivalently:
+
 $$\nabla^\mu G_{\mu\nu} = 0$$
 
 with the **Einstein tensor** $G_{\mu\nu} = R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R$. so the contracted Bianchi identity says **Einstein tensor is automatically conserved**.

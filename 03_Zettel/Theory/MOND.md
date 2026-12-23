@@ -13,9 +13,11 @@ Modified Newtonian Dynamics (MOND) was formulated by Mordehai Milgrom in 1983 as
 ### The Universal Acceleration Scale $a_0$
 
 Milgrom recognized that the mass discrepancy in galaxies appears not at a characteristic spatial scale, but whenever the gravitational acceleration falls below a universal threshold
+
 $$a_0 \approx 1.2 \times 10^{-10} \text{ m s}^{-2} = 1.2 \text{ Å} \text{ s}^{-2}$$
 
 Cosmological coincidence - This empirical acceleration constant is remarkably close to cosmic acceleration scales formed by the speed of light $c$ and the Hubble constant $H_0$ or the cosmological constant $\Lambda$
+
 $$a_0 \approx \frac{c H_0}{6} \approx \frac{c \sqrt{\Lambda / 3}}{2\pi}$$
 
 In the Solar System and high-surface-brightness stellar cores, gravitational accelerations are orders of magnitude greater than $a_0$ ($g_{\text{Earth}} \approx 9.8 \text{ m s}^{-2} \sim 10^{11} a_0$, at Pluto's orbit $g \sim 10^4 a_0$), ensuring that all classical tests of General Relativity and Newtonian mechanics are preserved.
@@ -25,15 +27,20 @@ In the outer regions of spiral galaxies, in low-surface-brightness galaxies, and
 ## 2. Mathematical Formulation and Deep-MOND Regime
 
 In its pristine phenomenological formulation, the true physical acceleration $\mathbf{a}$ relates to the Newtonian gravitational acceleration $\mathbf{g}_N$ via an interpolation function $\mu(x)$
+
 $$\mu\left(\frac{a}{a_0}\right) \mathbf{a} = \mathbf{g}_N = -\nabla \Phi_N$$
+
 where $a = \lvert\mathbf{a}\rvert$, and $\Phi_N$ is the conventional Newtonian potential satisfying Poisson's equation $\nabla^2 \Phi_N = 4\pi G \rho_{\text{baryon}}$.
 
 ### Properties of the Interpolation Function $\mu(x)$
 
 The dimensionless interpolation function $\mu(x)$ must satisfy two asymptotic boundary conditions
 1. Newtonian limit ($x \gg 1$)
+
    $$\lim_{x \to \infty} \mu(x) = 1 \implies \mathbf{a} = \mathbf{g}_N$$
+
 2. Deep-MOND limit ($x \ll 1$)
+
    $$\lim_{x \to 0} \mu(x) = x \implies \left(\frac{a}{a_0}\right) \mathbf{a} = \mathbf{g}_N \implies a^2 = a_0 g_N$$
 
 Standard analytical forms for $\mu(x)$ used in rotation curve modeling include
@@ -41,7 +48,9 @@ Standard analytical forms for $\mu(x)$ used in rotation curve modeling include
 - The "Simple" function - $\mu(x) = \frac{x}{1 + x}$
 
 In the deep-MOND regime ($a \ll a_0$), taking magnitudes yields the fundamental deep-MOND acceleration
+
 $$a = \sqrt{a_0 g_N} = \sqrt{\frac{G M_b a_0}{r^2}} = \frac{\sqrt{G M_b a_0}}{r}$$
+
 where $M_b$ is the enclosed baryonic mass.
 
 Notice that the effective gravitational force falls off as $1/r$ rather than the Newtonian $1/r^2$.
@@ -51,6 +60,7 @@ Notice that the effective gravitational force falls off as $1/r$ rather than the
 The pristine formula $\mu(a/a_0)\mathbf{a} = \mathbf{g}_N$ violates momentum conservation for multi-body systems. To resolve this, Bekenstein and Milgrom (1984) derived the Aquadratic Lagrangian (AQUAL) theory from a modified gravitational action.
 
 The field equation of AQUAL is a non-linear generalization of Poisson's equation
+
 $$\nabla \cdot \left[ \mu\left(\frac{|\nabla \Phi|}{a_0}\right) \nabla \Phi \right] = 4\pi G \rho_{\text{baryon}}$$
 
 This modified Poisson equation strictly guarantees the conservation of energy, linear momentum, and angular momentum, while recovering standard MOND in spherically symmetric geometries.
@@ -62,15 +72,19 @@ This modified Poisson equation strictly guarantees the conservation of energy, l
 Consider a test particle orbiting in the midplane of a galaxy at galactocentric radius $r$. Let the total baryonic mass of the galaxy be $M_b$.
 
 In the outer limits of the galaxy, the acceleration is well below $a_0$. Equating the deep-MOND gravitational acceleration to the kinematic centripetal acceleration $a = v^2 / r$
+
 $$\frac{v^2}{r} = \frac{\sqrt{G M_b a_0}}{r}$$
 
 Multiplying both sides of the equation by $r$
+
 $$v^2 = \sqrt{G M_b a_0}$$
 
 Squaring both sides yields
+
 $$v^4 = G M_b a_0$$
 
 Taking the fourth root
+
 $$v_{\text{flat}} = \left(G M_b a_0\right)^{1/4}$$
 
 Crucial mathematical deduction - The radial coordinate $r$ cancels out completely. The orbital velocity at large radii becomes asymptotically independent of radius ($dv/dr = 0$).
@@ -80,9 +94,11 @@ Thus, MOND explains flat rotation curves as an inevitable consequence of modifie
 ### Derivation 2. The Baryonic Tully-Fisher Relation (BTFR)
 
 Rearranging the asymptotic velocity formula $v_{\text{flat}}^4 = G M_b a_0$ for the baryonic mass $M_b$
+
 $$M_b = \frac{1}{G a_0} v_{\text{flat}}^4$$
 
 Taking the base-10 logarithm on both sides
+
 $$\log_{10} M_b = 4 \log_{10} v_{\text{flat}} - \log_{10}(G a_0)$$
 
 Quantitative predictions of MOND for the Tully-Fisher relation
@@ -99,7 +115,9 @@ In standard Lambda-CDM, the virial mass of dark matter halos scales as $M_{\text
 In 2016, McGaugh, Lelli and Schombert analyzed 153 spiral galaxies from the SPARC database, measuring 2693 individual spatially resolved data points of observed radial acceleration $g_{\text{obs}} = v_{\text{obs}}^2 / r$ against the expected baryonic gravitational acceleration $g_{\text{bar}} = - \partial \Phi_{\text{bar}} / \partial r$.
 
 They discovered the universal Radial Acceleration Relation
+
 $$g_{\text{obs}} = \frac{g_{\text{bar}}}{1 - \exp\left(-\sqrt{g_{\text{bar}} / g_\dagger}\right)}$$
+
 with the single empirical scale $g_\dagger = (1.20 \pm 0.02 \pm 0.24) \times 10^{-10} \text{ m s}^{-2}$, exactly identical to Milgrom's $a_0$.
 
 This empirical relation demonstrates that the local acceleration in galaxies is entirely determined by the local baryonic distribution.

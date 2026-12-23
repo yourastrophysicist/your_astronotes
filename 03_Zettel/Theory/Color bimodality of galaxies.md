@@ -37,10 +37,14 @@ $$\mu_{\rm blue}(M_r) \approx 1.40 - 0.15 \, (M_r + 20)$$
 ### The Canonical Color and Morphology Delimiters
 Statistical analysis by Strateva et al. (2001) established optimal boundary criteria.
 - **Color Delimiter** - At $M_r \approx -20$, the minimum of the bimodal distribution sits at.
+
   $$u - r = 2.22$$
+
   Galaxies with $u - r > 2.22$ are classified as red sequence. Those with $u - r < 2.22$ belong to the blue cloud.
 - **Concentration Index Delimiter** - The Petrosian concentration index $C \equiv r_{90} / r_{50}$ (ratio of radii enclosing $90\%$ and $50\%$ of total Petrosian light) provides an orthogonal morphological separation.
+
   $$C = 2.6$$
+
   Galaxies with $C > 2.6$ are early-type spheroids (de Vaucouleurs profiles have $C \approx 3.3$). Galaxies with $C < 2.6$ are late-type disks (exponential disks have $C \approx 2.3$).
 
 ---
@@ -74,11 +78,15 @@ Two physical pathways govern galaxy quenching.
 
 ### Slow Quenching Channel (Halo Virial Shock Heating and Strangulation)
 - When a host dark matter halo reaches the critical shock-heating threshold.
+
   $$M_{\rm halo} \approx 10^{12} \, M_\odot$$
+
   infalling gas is shock-heated at the virial radius to the halo virial temperature ($T_{\rm vir} \sim 10^6\,\mathrm{K}$), terminating cold-flow accretion (Dekel & Birnboim 2006).
 - The galaxy cannot replenish its cold interstellar reservoir.
 - It consumes its existing cold gas via normal star formation on a depletion timescale.
+
   $$\tau_{\rm depl} = \frac{M_{\rm gas}}{\mathrm{SFR}} \approx 1.5 - 3.0 \, \mathrm{Gyr}$$
+
 - Star formation fades smoothly, moving the galaxy gradually across the green valley.
 
 ---

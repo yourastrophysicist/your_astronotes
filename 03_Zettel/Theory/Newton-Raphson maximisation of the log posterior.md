@@ -9,17 +9,25 @@ The first tool for a posterior whose gradient is not linear in the parameters. P
 ## Notation
 
 Parameters $\boldsymbol{x} = (x_1, \dots, x_n)$, log posterior $L(\boldsymbol{x}) = \ln P(\boldsymbol{x} \mid \boldsymbol{d})$,
+
 $$\nabla L = \left(\frac{\partial L}{\partial x_1}, \dots, \frac{\partial L}{\partial x_n}\right), \qquad (\nabla\nabla L)_{ij} = \frac{\partial^2 L}{\partial x_i \partial x_j}.$$
+
 The maximum $\boldsymbol{x}_0$ solves $\nabla L(\boldsymbol{x}_0) = \boldsymbol{0}$, with $\nabla\nabla L$ negative definite there. If $\nabla L = A\boldsymbol{x} + \boldsymbol{c}$ this is one linear system ([[Linear gradient of the log posterior, the maximum as a linear system]]). Here it is not.
 
 ## The step
 
 Start from a trial point $\boldsymbol{x}_1$, not the maximum. The gradient there is not zero, so the first order term stays in the expansion,
+
 $$L(\boldsymbol{x}) \simeq L(\boldsymbol{x}_1) + \nabla L(\boldsymbol{x}_1)\cdot(\boldsymbol{x} - \boldsymbol{x}_1) + \frac{1}{2}(\boldsymbol{x} - \boldsymbol{x}_1)^T\,\nabla\nabla L(\boldsymbol{x}_1)\,(\boldsymbol{x} - \boldsymbol{x}_1).$$
+
 Take the gradient with respect to $\boldsymbol{x}$. $L(\boldsymbol{x}_1)$ is a constant and drops. The linear term gives $\nabla L(\boldsymbol{x}_1)$. The quadratic term gives a factor 2 because the Hessian is symmetric, which cancels the $\frac12$,
+
 $$\nabla L(\boldsymbol{x}) \simeq \nabla L(\boldsymbol{x}_1) + \nabla\nabla L(\boldsymbol{x}_1)\,(\boldsymbol{x} - \boldsymbol{x}_1).$$
+
 The gradient has been linearised. Set it to zero and solve the linear system,
+
 $$\boxed{\boldsymbol{x}_0 \simeq \boldsymbol{x}_1 - \left[\nabla\nabla L(\boldsymbol{x}_1)\right]^{-1}\nabla L(\boldsymbol{x}_1)}$$
+
 This is the Newton-Raphson step. In one dimension it reduces to $x_0 = x_1 - L'(x_1)/L''(x_1)$, Newton's tangent method applied to $L'$.
 
 ## Iterating

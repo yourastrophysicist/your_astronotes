@@ -10,14 +10,21 @@ Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 25 to 26, 39). Worked problems:
 
 1. **center the aperture** on the source using a centroid (intensity-weighted or PSF-fit position).
 2. **sum** all pixel counts inside the aperture of radius $r_{\rm ap}$:
-$$F_{\rm raw} = \sum_{\rm pixels\ in\ aperture} \mathrm{counts}$$
+
+   $$F_{\rm raw} = \sum_{\rm pixels\ in\ aperture} \mathrm{counts}$$
+
 3. **estimate the sky** from a surrounding annulus (inner radius $r_{\rm in}$, outer $r_{\rm out}$):
-$$\bar S = \mathrm{median}_{r_{\rm in} < r < r_{\rm out}}\,(\mathrm{counts/pixel})$$
-the median is more robust than the mean against contamination by faint background sources.
+
+   $$\bar S = \mathrm{median}_{r_{\rm in} < r < r_{\rm out}}\,(\mathrm{counts/pixel})$$
+
+   the median is more robust than the mean against contamination by faint background sources.
 4. **subtract sky** times the aperture area $A_{\rm ap}$:
-$$F_{\rm src} = F_{\rm raw} - \bar S \cdot A_{\rm ap}$$
+
+   $$F_{\rm src} = F_{\rm raw} - \bar S \cdot A_{\rm ap}$$
+
 5. **convert to magnitude** via the system zeropoint $Z$:
-$$m = -2.5 \log_{10}(F_{\rm src}) + Z$$
+
+   $$m = -2.5 \log_{10}(F_{\rm src}) + Z$$
 
 in Cassata's 2026 notation (slide 25), the number of pixels in a circular aperture of angular radius $r_{\rm ap}$ is $N_{\rm pix} \approx \pi (r_{\rm ap}/\text{scale})^2$. a practical empirical way to measure the detection S/N directly on a reduced image (slide 39) is to sum $\sum f_{\rm pix} = S + \mathrm{bkg}$ in the source aperture, place $N$ identical apertures at random empty sky positions to measure the mean $\mathrm{bkg}$ and empirical scatter $\mathrm{rms}$, and compute $\mathrm{S/N} = S/\mathrm{rms}$. this automatically includes correlated noise and residual background structure.
 
@@ -28,7 +35,9 @@ trade-off:
 - **large aperture**: captures all source flux but more sky pixels = more noise.
 
 for a Gaussian PSF on a flat sky background, the SNR-optimising radius is
+
 $$r_{\rm opt} \approx 1.4 \cdot \mathrm{FWHM}$$
+
 about $93\%$ enclosed flux. for sharper-cored PSFs (Moffat with low $\beta$), the optimum is slightly smaller, and for broader PSFs, slightly larger.
 
 a common default: $r_{\rm ap} =$ FWHM (about $76\%$ enclosed flux for Gaussian) for SNR-balanced photometry, and **aperture corrections** to recover the rest.n 

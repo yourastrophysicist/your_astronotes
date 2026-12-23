@@ -4,6 +4,7 @@ title: "02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals"
 ---
 # Parameter Estimation, Gaussian Noise, and Credible Intervals
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -12,6 +13,7 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 ---
 
 ## The Parameter Estimation Problem in Astrophysics
+
 
 In astronomical data analysis, the typical observational configuration consists of measuring a data vector $\boldsymbol{d} = (d_1, d_2, \dots, d_N)^T$ at discrete sampling points (such as time coordinates $t_i$, spatial positions $\boldsymbol{x}_i$, or wavelengths $\lambda_i$). We assume a theoretical generative model that predicts the physical signal $\boldsymbol{s}(\boldsymbol{\theta})$ as a deterministic function of a parameter vector $\boldsymbol{\theta} = (\theta_1, \theta_2, \dots, \theta_M)^T$.
 
@@ -25,9 +27,11 @@ The statistical properties of the noise field $\boldsymbol{n}$ govern the form o
 
 ## Gaussian Noise and the Likelihood Function
 
+
 In vast astrophysical applications, noise arises from the sum of numerous independent microphysical disturbances (Johnson-Nyquist thermal fluctuations in bolometer detectors, photon shot noise in high-flux Poisson regimes, readout amplifier noise). By the Central Limit Theorem, the joint probability distribution of the noise vector $\boldsymbol{n}$ is extraordinarily well approximated by a multivariate Gaussian distribution.
 
 ### Zero-Mean Uncorrelated Gaussian Noise
+
 
 Assume each measurement $d_i$ suffers from independent, zero-mean Gaussian noise with known standard deviation $\sigma_i$. The noise covariance matrix is diagonal, $C_{ij} = \sigma_i^2 \delta_{ij}$.
 
@@ -49,6 +53,7 @@ $$\mathcal{L}(\boldsymbol{\theta}) \propto \exp\left( -\frac{1}{2} \chi^2(\bolds
 
 ### Correlated Gaussian Noise
 
+
 When detector pixels cross-talk, or when systematic foreground fluctuations produce spatial correlations across pixels, the off-diagonal elements of the noise covariance matrix $\boldsymbol{C} \equiv \langle \boldsymbol{n} \boldsymbol{n}^T \rangle$ do not vanish.
 
 The general multivariate Gaussian likelihood becomes
@@ -65,9 +70,11 @@ where $\boldsymbol{C}^{-1}$ is the precision or inverse covariance matrix.
 
 ## Maximum Likelihood and Maximum A Posteriori Estimation
 
+
 When reducing a full continuous probability distribution to a single representative point estimate, two primary criteria emerge.
 
 ### The Maximum Likelihood Estimator (MLE)
+
 
 The Maximum Likelihood Estimator, denoted $\hat{\boldsymbol{\theta}}_{\text{MLE}}$, selects the parameter vector that maximizes the forward probability of generating the observed dataset
 
@@ -84,6 +91,7 @@ The MLE exhibits remarkable asymptotic properties under regular conditions
 
 ### The Maximum A Posteriori Estimator (MAP)
 
+
 The Maximum A Posteriori estimator, denoted $\hat{\boldsymbol{\theta}}_{\text{MAP}}$, incorporates prior knowledge by finding the mode of the posterior probability density function
 
 $$\hat{\boldsymbol{\theta}}_{\text{MAP}} \equiv \operatorname{argmax}_{\boldsymbol{\theta}} p(\boldsymbol{\theta} \mid \boldsymbol{d}) = \operatorname{argmax}_{\boldsymbol{\theta}} \left[ \ln \mathcal{L}(\boldsymbol{\theta}) + \ln \pi(\boldsymbol{\theta}) \right]$$
@@ -95,6 +103,7 @@ When the prior is informative, the MAP estimator balances goodness-of-fit agains
 ---
 
 ## Asymptotic Convergence and the Bernstein-von Mises Theorem
+
 
 A foundational theorem in Bayesian asymptotics is the Bernstein-von Mises theorem (often described as the Bayesian Central Limit Theorem).
 
@@ -127,6 +136,7 @@ The physical implication in astrophysics is profound. In the data-rich regime (s
 ---
 
 ## Analytical 1D Example - Updating Knowledge of a Scalar Mean
+
 
 To observe this mechanics analytically, consider measuring a constant scalar quantity $\mu$ (for example, the absolute flux of a stationary celestial standard candle) corrupted by Gaussian noise with known variance $\sigma^2$.
 
@@ -172,6 +182,7 @@ This closed-form derivation demonstrates fundamental Bayesian principles
 
 ## Credible Intervals and Bayesian Error Bars
 
+
 In Bayesian statistics, uncertainty on a physical parameter $\theta$ is fully characterized by the continuous posterior distribution $p(\theta \mid \boldsymbol{d})$. To convey this uncertainty compactly, we construct a credible interval.
 
 A $100(1 - \alpha)\%$ credible region $\mathcal{R}_\alpha$ in parameter space is a subset satisfying the condition that the integrated posterior probability within the region equals $1 - \alpha$
@@ -184,6 +195,7 @@ Because infinitely many intervals can enclose probability $1 - \alpha$, two form
 
 ### Equal-Tailed Credible Interval
 
+
 For a one-dimensional parameter $\theta \in [\theta_{\text{min}}, \theta_{\text{max}}]$, the equal-tailed credible interval $[\theta_1, \theta_2]$ places equal probability mass $\alpha/2$ in each of the two tails
 
 $$\int_{-\infty}^{\theta_1} p(\theta \mid \boldsymbol{d}) \, d\theta = \frac{\alpha}{2} \qquad \text{and} \qquad \int_{\theta_2}^\infty p(\theta \mid \boldsymbol{d}) \, d\theta = \frac{\alpha}{2}$$
@@ -191,6 +203,7 @@ $$\int_{-\infty}^{\theta_1} p(\theta \mid \boldsymbol{d}) \, d\theta = \frac{\al
 The boundaries correspond directly to the $\alpha/2$ and $1 - \alpha/2$ quantiles of the cumulative distribution function. Equal-tailed intervals are computationally trivial to extract from MCMC chain samples by simple rank ordering. However, for skewed, asymmetric, or bounded distributions (such as neutrino mass sums $\sum m_\nu > 0$), equal-tailed intervals can include regions of lower probability density while excluding regions of higher density.
 
 ### Highest Posterior Density (HPD) Credible Interval
+
 
 The Highest Posterior Density region $\mathcal{R}_{\text{HPD}}$ is defined by the property that the posterior density at every point inside the region is strictly greater than the posterior density at any point outside the region
 
@@ -210,6 +223,7 @@ For a symmetric unimodal distribution (such as a Gaussian), the equal-tailed int
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations]] - Cox theorem and product/sum rules
 - [[03_Multivariate_Gaussians_Marginalization_Conditioning_and_Linear_Models]] - Linear models, chi-squared surfaces, and error ellipses
@@ -217,8 +231,8 @@ For a symmetric unimodal distribution (such as a Gaussian), the equal-tailed int
 - [[06_Fisher_Information_Matrix_Cramer_Rao_Bound_and_Survey_Forecasting]] - Cramér-Rao inequality and asymptotic covariance calculation
 - [[Homework 01 - Coin toss posterior with a uniform and a Gaussian prior]] - Sequential updating, Laplace approximation, and Bernstein-von Mises convergence (`hw01_coin.py`)
 
-
 ## Lecture Visuals & Parameter Estimation
+
 
 ![astrostat liguori p10](../../../assets/images/astrostat_liguori_p10.png)
 *Chapter 2, parameter estimation, introduction. Likelihood, prior and posterior for a set of model parameters. Source: notes_liguori_astrostatistics.pdf, p. 10.*
@@ -226,12 +240,9 @@ For a symmetric unimodal distribution (such as a Gaussian), the equal-tailed int
 ![astrostat liguori p18](../../../assets/images/astrostat_liguori_p18.png)
 *Section 2.3.1, coin tossing. MAP estimate $H_0 = R/N$ and its error bar from the second derivative of the log posterior. Source: notes_liguori_astrostatistics.pdf, p. 18.*
 
-
-
 ## Linked References
+
 
 - [[Bernstein-von Mises theorem and Bayesian asymptotics]]
 - [[Maximum likelihood versus maximum a posteriori estimation]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

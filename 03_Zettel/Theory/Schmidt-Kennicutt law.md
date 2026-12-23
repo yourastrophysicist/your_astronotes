@@ -91,8 +91,11 @@ $$Q_{\rm gas} \equiv \frac{\kappa \, \sigma_g}{\pi G \Sigma_{\rm gas}}$$
 where.
 - $\sigma_g \approx 6 - 8\,\mathrm{km\,s^{-1}}$ is the 1D gas velocity dispersion
 - $\kappa$ is the epicyclic frequency.
+
   $$\kappa = \sqrt{R \frac{d\Omega^2}{dR} + 4\Omega^2}$$
+
   In a flat rotation curve region where $v_{\rm circ} = \mathrm{constant}$, $\Omega = v_{\rm circ}/R$, which simplifies to.
+
   $$\kappa = \sqrt{2} \, \Omega = \sqrt{2} \, \frac{v_{\rm circ}}{R}$$
 
 ### The Critical Surface Density Gate
@@ -120,13 +123,17 @@ $$t_{\rm depl} \equiv \frac{\Sigma_{\rm gas}}{\Sigma_{\rm SFR}}$$
 ### 1. Normal Spiral Disks
 - Gas surface density - $\Sigma_{\rm gas} \sim 10 - 50 \, M_\odot \, \mathrm{pc}^{-2}$
 - Depletion timescale -
+
   $$t_{\rm depl} \approx 1.5 - 2.0 \, \mathrm{Gyr}$$
+
 - Because $t_{\rm depl}$ is far shorter than the Hubble time ($13.8\,\mathrm{Gyr}$), spiral galaxies must be sustained by continuous gas replenishment via cosmological accretion from the cosmic web.
 
 ### 2. Circumnuclear Starbursts and ULIRGs
 - Gas surface density - $\Sigma_{\rm gas} \sim 10^3 - 10^5 \, M_\odot \, \mathrm{pc}^{-2}$
 - Depletion timescale -
+
   $$t_{\rm depl} \approx 10^7 - 10^8 \, \mathrm{yr}$$
+
 - Gas is consumed impulsively on a single dynamical timescale, terminating the starburst phase and triggering quenching.
 
 ---

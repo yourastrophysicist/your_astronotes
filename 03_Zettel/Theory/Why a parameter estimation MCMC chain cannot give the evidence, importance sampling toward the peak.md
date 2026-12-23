@@ -18,11 +18,13 @@ tags:
 
 ## Two tempting ideas and why they fail
 
-The target is $\mathcal Z = \int d\theta\,\mathcal L(\theta)\,\pi(\theta)$, and a converged chain gives $\{\theta_i\}_{i=1}^N$ distributed as $p(\theta \mid D) = \mathcal L\pi/\mathcal Z$.
+The target is $\mathcal Z = \int d\theta\,\mathcal L(\theta)\,\pi(\theta)$, and a converged chain gives $\\{\theta_i\\}_{i=1}^N$ distributed as $p(\theta \mid D) = \mathcal L\pi/\mathcal Z$.
 
 1. **Integrate the chain's posterior.** The histogram of the chain is the normalised posterior, so its integral is one by construction. $\mathcal Z$ cancelled in the Metropolis acceptance ratio and never entered the chain. That was the point of MCMC, and it is now the problem.
 2. **Use the points as quadrature nodes**, Riemann style,
+
    $$\mathcal Z \approx \sum_{i=1}^N \mathcal L(\theta_i)\,\pi(\theta_i)\,\Delta\theta_i .$$
+
    $\mathcal L$ and $\pi$ can be evaluated anywhere, but the nodes are not a grid. Their density is proportional to the posterior, very dense at the peak and very sparse in the tails. Monte Carlo accuracy goes as $1/\sqrt{N_{\rm local}}$, so the bulk is accurate and the tails are poorly known.
 
 ## Importance sampling in reverse

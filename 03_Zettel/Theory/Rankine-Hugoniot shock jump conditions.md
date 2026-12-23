@@ -5,7 +5,9 @@ title: "Rankine-Hugoniot shock jump conditions"
 in the rest frame of a steady 1D shock front, conservation laws relate upstream (pre-shock, index 1) and downstream (post-shock, index 2) states:
 
 $$\rho_1 v_1 = \rho_2 v_2$$
+
 $$P_1 + \rho_1 v_1^2 = P_2 + \rho_2 v_2^2$$
+
 $$\frac{1}{2}v_1^2 + \frac{\gamma}{\gamma - 1}\frac{P_1}{\rho_1} = \frac{1}{2}v_2^2 + \frac{\gamma}{\gamma - 1}\frac{P_2}{\rho_2}$$
 
 ## adiabatic strong shocks ($\mathcal{M}_1 \gg 1$)

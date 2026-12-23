@@ -149,6 +149,7 @@ $$\frac{d^2 B^x}{dt^2} = -\frac{\omega^2}{2}H_+ e^{i\omega t}\,B^x, \qquad \frac
 solving perturbatively:
 
 $$B^x(t) = B^x(0)\bigl(1 + \tfrac12 H_+ \cos\omega t + \cdots\bigr)$$
+
 $$B^y(t) = B^y(0)\bigl(1 - \tfrac12 H_+ \cos\omega t + \cdots\bigr)$$
 
 so a **circular ring of test masses oscillates into an ellipse**, alternately stretching along $x$ and squeezing along $y$, then reversing. this is the **+ pattern**.

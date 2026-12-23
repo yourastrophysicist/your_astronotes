@@ -18,7 +18,9 @@ the professor (notes Section 0, pp. 0.28-0.29; Rodighiero slides, Chapter 0, sli
 each SN gives one point: its peak magnitude, standardized with the light-curve width (stretch) and colour, and an absolute magnitude $M \approx -19.3$ calibrated on nearby hosts.
 
 flat $\Lambda$CDM:
+
 $$d_L(z) = (1+z)\frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}$$
+
 $H_0$ only shifts the curve vertically (degenerate with $M$); the **shape** measures $\Omega_m$, $\Omega_\Lambda$, or $q_0$ at low $z$ (see [[Luminosity distance]]).
 
 ## the discovery

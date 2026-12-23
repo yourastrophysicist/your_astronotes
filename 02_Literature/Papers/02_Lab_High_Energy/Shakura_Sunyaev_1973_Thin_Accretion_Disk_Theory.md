@@ -22,17 +22,25 @@ Shakura & Sunyaev construct the first physically complete model of a geometrical
 **Fundamental postulate**: local conservation of mass, angular momentum, and energy in a geometrically thin ($H \ll r$), steady-state ($\partial/\partial t = 0$), axisymmetric disk, with turbulent viscosity $\nu = \alpha c_s H$ parametrizing angular-momentum transport ($\alpha$-prescription).
 
 **Mass conservation** (steady accretion rate independent of radius):
+
 $$\dot{M} = 2\pi r \Sigma(r) v_r(r) = \mathrm{const}$$
+
 where $\Sigma(r)$ is the surface density and $v_r$ the radial inflow velocity.
 
 **Angular momentum conservation**, integrating the viscous torque balance and imposing a zero-torque inner boundary condition at $r_{\mathrm{in}}$ (radius of the innermost stable orbit or stellar surface):
+
 $$\dot{M}\left[\ell(r) - \ell(r_{\mathrm{in}})\right] = 2\pi r^2 \nu \Sigma \frac{d\Omega}{dr}, \qquad \ell(r) = \sqrt{GMr}$$
+
 where $\Omega(r) = \sqrt{GM/r^3}$ is the Keplerian angular velocity.
 
 **Energy balance** — viscous dissipation is radiated locally (thin-disk approximation, negligible radial advection), giving the local flux emitted per unit disk face area:
+
 $$D(r) = \frac{3GM\dot{M}}{8\pi r^3}\left[1-\sqrt{\frac{r_{\mathrm{in}}}{r}}\right]$$
+
 Equating $D(r)$ to blackbody emission $\sigma_{\mathrm{SB}}T^4(r)$ from both disk faces yields the **effective temperature profile**:
+
 $$T(r) = \left[\frac{3GM\dot{M}}{8\pi\sigma_{\mathrm{SB}}r^3}\left(1-\sqrt{\frac{r_{\mathrm{in}}}{r}}\right)\right]^{1/4}$$
+
 where:
 - $M$ is the central compact-object mass
 - $\dot{M}$ is the mass accretion rate
@@ -40,7 +48,9 @@ where:
 - $r_{\mathrm{in}}$ is the inner disk edge
 
 The Eddington-limited maximum luminosity for spherical accretion, used throughout to normalize $\dot{M}$, is
+
 $$L_{\mathrm{Edd}} = \frac{4\pi GMm_p c}{\sigma_T} \approx 1.26\times10^{38}\left(\frac{M}{M_\odot}\right)\,\mathrm{erg\,s^{-1}}$$
+
 where $m_p$ is the proton mass and $\sigma_T$ the Thomson cross-section.
 
 **Asymptotic regimes**:

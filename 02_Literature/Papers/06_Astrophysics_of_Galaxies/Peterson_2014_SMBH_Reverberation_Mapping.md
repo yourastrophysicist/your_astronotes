@@ -23,20 +23,28 @@ Peterson reviews the reverberation-mapping technique for measuring supermassive 
 **Fundamental postulate**: BLR gas clouds respond to continuum-ionizing photon variations with a time delay set by the light-travel time across the BLR, and orbit the black hole with velocities set by the local Keplerian (virial) potential.
 
 **Cross-correlation lag measurement**: the interpolated cross-correlation function (ICCF) between the continuum light curve $C(t)$ and emission-line light curve $L(t)$,
+
 $$\mathrm{CCF}(\tau) = \frac{\int C(t)\,L(t+\tau)\,dt}{\left[\int C^2(t)\,dt \int L^2(t)\,dt\right]^{1/2}}$$
+
 peaks at the lag $\tau_{\mathrm{cent}}$ (typically the centroid of the CCF peak above some threshold, e.g. $0.8\,\mathrm{CCF}_{\max}$), giving the **emissivity-weighted BLR radius**:
+
 $$R_{\mathrm{BLR}} = c\,\tau_{\mathrm{cent}}$$
 
 **Virial black-hole mass**:
+
 $$M_\bullet = f\,\frac{c\,\tau_{\mathrm{cent}}\,\sigma_{\mathrm{line}}^2}{G}$$
+
 where:
 - $\tau_{\mathrm{cent}}$ is the measured continuum-to-line reverberation lag
 - $\sigma_{\mathrm{line}}$ is the velocity dispersion of the variable (rms) broad-line profile, measured from the line width in the rms spectrum (removing the constant, non-varying narrow-line and host-galaxy contributions)
 - $f$ is a dimensionless virial factor of order unity, encoding the unknown BLR geometry, inclination, and kinematics (in-fall, outflow, or Keplerian orbit), calibrated empirically by requiring AGN reverberation masses to lie on the same $M_\bullet$–$\sigma_\ast$ relation as quiescent, dynamically measured galaxies (see [[Kormendy_Ho_2013_SMBH_Host_Galaxy_Coevolution]])
 
 **Radius-luminosity relation**: because $R_{\mathrm{BLR}}$ scales with the ionizing continuum's photoionization equilibrium radius, reverberation-mapped AGN reveal an empirical relation
+
 $$R_{\mathrm{BLR}} \propto L^{0.5}$$
+
 (approximately, for the H$\beta$-emitting BLR against optical/UV continuum luminosity $L$), which — once calibrated on a reverberation-mapped subsample — enables the **single-epoch virial mass estimator** used for the vast majority of AGN (including all high-redshift black-hole mass estimates, since direct reverberation monitoring is impractical at cosmological distances):
+
 $$M_\bullet \approx f\,\frac{R_{\mathrm{BLR}}(L)\,\mathrm{FWHM}^2}{G}, \qquad R_{\mathrm{BLR}}(L)\ \text{from the calibrated }R\text{–}L\text{ relation}$$
 
 **Asymptotic checks**: as the BLR geometry approaches a thin, face-on Keplerian disk viewed close to pole-on, $\sigma_{\mathrm{line}}$ underestimates the true orbital velocity and $f$ must be correspondingly larger to recover the correct $M_\bullet$; conversely, for an edge-on, isotropically randomized cloud distribution, $f\to$ its canonical order-unity calibrated value — the persistent object-to-object scatter in $f$ (rather than a single universal value) is the dominant systematic uncertainty in reverberation-based black-hole masses.

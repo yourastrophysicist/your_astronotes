@@ -35,7 +35,7 @@ natural units $c = \hbar = k_B = 1$ in all the thermal-history files. temperatur
 
 ### step 1 - grand-canonical weight
 
-a microstate of the gas is specified by the set of occupation numbers $\{n_\alpha\}$. it has $N = \sum_\alpha n_\alpha$ particles and energy $E_{\rm tot} = \sum_\alpha n_\alpha\epsilon_\alpha$. its probability is
+a microstate of the gas is specified by the set of occupation numbers $\\{n_\alpha\\}$. it has $N = \sum_\alpha n_\alpha$ particles and energy $E_{\rm tot} = \sum_\alpha n_\alpha\epsilon_\alpha$. its probability is
 
 $$P\{n_\alpha\} = \frac{1}{\mathcal Z}\exp\left[-\beta\left(E_{\rm tot} - \mu N\right)\right] = \frac{1}{\mathcal Z}\prod_\alpha x_\alpha^{\,n_\alpha}, \qquad x_\alpha \equiv e^{-\beta(\epsilon_\alpha - \mu)}$$
 

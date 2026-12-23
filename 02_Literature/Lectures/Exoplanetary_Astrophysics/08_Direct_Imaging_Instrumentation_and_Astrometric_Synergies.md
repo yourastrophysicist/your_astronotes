@@ -4,6 +4,7 @@ title: "08_Direct_Imaging_Instrumentation_and_Astrometric_Synergies"
 ---
 # Lesson 08 – Direct Imaging II: Instrumentation and Astrometric Synergies
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 03/11/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
@@ -11,12 +12,15 @@ title: "08_Direct_Imaging_Instrumentation_and_Astrometric_Synergies"
 
 ## State-of-the-Art Extreme Adaptive Optics Facilities
 
+
 To overcome atmospheric seeing and optical aberrations, 8-meter class observatories deployed second-generation instruments dedicated to high-contrast coronagraphy and integral field spectroscopy.
 
 ![exo 2025-11-03 p04 sphere](../../../assets/images/exo_2025-11-03_p04_sphere.png)
 *SPHERE at the VLT. The common adaptive optics part feeds the three science instruments IRDIS, IFS and ZIMPOL. Source: lecture_EP_03_11_2025.pdf, p. 4.*
 
 ### SPHERE (Spectro-Polarimetric High-contrast Exoplanet Research @ VLT)
+
+
 Installed at the UT3 Nasmyth focus of the ESO Very Large Telescope (Paranal):
 - **Wavefront Control (SAXO)**: 41×41 actuator deformable mirror (1377 active actuators) running at $1.2\text{ kHz}$, delivering Strehl ratios $S > 90\%$ in the $H$-band ($1.6\ \mu\text{m}$).
 - **IRDIS Subsystem**: Dual-band imager covering $0.95 - 2.32\ \mu\text{m}$. Operates in Dual-Band Imaging (DBI) across adjacent molecular absorption pairs (e.g., $K1/K2$ or $H2/H3$), Dual-Polarization Imaging (DPI), and Long-Slit Spectroscopy (LSS; $R \sim 50-350$).
@@ -24,6 +28,8 @@ Installed at the UT3 Nasmyth focus of the ESO Very Large Telescope (Paranal):
 - **ZIMPOL Subsystem**: Zurich Imaging Polarimeter operating in the visible ($0.5 - 0.9\ \mu\text{m}$) down to $< 30\text{ mas}$ angular resolution. Highly sensitive to polarized scattered light from circumstellar dust and debris disks.
 
 ### Complementary Instruments
+
+
 - **GPI (Gemini Planet Imager)**: Deployed on Gemini South; 4096-actuator MEMS deformable mirror with an Apodized Pupil Lyot Coronagraph (APLC) and near-IR IFS.
 - **SHARK-VIS & SHARK-NIR**: Commissioned on the Large Binocular Telescope (LBT, Mt. Graham, Arizona). Exploits the adaptive secondary mirrors (ASM) and binocular baseline for high angular resolution imaging in visible and near-IR wavelengths.
 
@@ -31,23 +37,31 @@ Installed at the UT3 Nasmyth focus of the ESO Very Large Telescope (Paranal):
 
 ## Protoplanetary Systems and Accreting Protoplanets: PDS 70
 
+
 Direct imaging offers the only empirical window into active planet formation within circumstellar transition disks:
 
 ![exo 2025-11-03 p08 pds70](../../../assets/images/exo_2025-11-03_p08_pds70.png)
 *PDS 70 with planets b and c, the circumplanetary disk of c, and the multi-epoch images. Source: lecture_EP_03_11_2025.pdf, p. 8.*
 
 ### The PDS 70 Benchmark (Keppler et al. 2018, Müller et al. 2018, Mesa et al. 2019)
+
+
 - **Host Star**: K7 dwarf in Upper Centaurus-Lupus, age $\approx 5.4\text{ Myr}$, distance $d = 113\text{ pc}$.
 - **PDS 70 b**: First unambiguous detection of an actively accreting protoplanet embedded inside a cleared circumstellar disk gap:
+
   $$M_b \approx 5 - 9 M_{\text{Jup}}, \quad a \approx 22\text{ AU}, \quad P \approx 123.6\text{ yr}$$
+
   Detected in $H\alpha$ emission ($656\text{ nm}$) with MUSE@VLT and MagAO-X, indicating active magnetospheric accretion shocks.
 - **PDS 70 c**: Second companion detected near the outer edge of the gap:
+
   $$M_c \approx 4.4 M_{\text{Jup}}, \quad a \approx 30.2\text{ AU}, \quad P \approx 191.6\text{ yr}$$
+
   Orbiting in a near $2:1$ mean-motion resonance with PDS 70 b. ALMA submillimeter observations resolved a **circumplanetary disk (CPD)** around PDS 70 c containing $\approx 0.03 M_\oplus$ of dust, confirming the theoretical site of satellite (exomoon) formation.
 
 ---
 
 ## Proper Motion Anomaly (PMa): Astrometric Synergies
+
 
 Direct imaging blind surveys suffer from low detection rates ($\lesssim 1-2\%$) because wide-separation giant planets are intrinsically rare. Targeted searches resolve this bottleneck by exploiting **Proper Motion Anomalies (PMa)**:
 
@@ -55,13 +69,18 @@ Direct imaging blind surveys suffer from low detection rates ($\lesssim 1-2\%$) 
 *Proper motion anomaly from Hipparcos and Gaia, and the mass against separation degeneracy of the companion (Kervella et al. 2022, Brandt et al. 2021). Source: lecture_EP_03_11_2025.pdf, p. 33.*
 
 ### Mathematical Principle
+
+
 By cross-calibrating the **Hipparcos** catalog (epoch $T_{\text{Hip}} \approx 1991.25$) and **Gaia DR3** (epoch $T_{\text{Gaia}} \approx 2016.0$), astronomers construct three proper motion vectors:
 1. Short-term instantaneous proper motion at 1991.25: $\boldsymbol{\mu}_{\text{Hip}}$
 2. Short-term instantaneous proper motion at 2016.0: $\boldsymbol{\mu}_{\text{Gaia}}$
 3. Long-term mean positional difference vector over $\Delta T \approx 24.75\text{ yr}$:
+
    $$\boldsymbol{\mu}_{\text{HG}} = \frac{\mathbf{x}_{\text{Gaia}} - \mathbf{x}_{\text{Hip}}}{T_{\text{Gaia}} - T_{\text{Hip}}}$$
 
 ### Detecting Massive Companions
+
+
 For an isolated, unperturbed single star, all three vectors are identical within measurement errors: $\boldsymbol{\mu}_{\text{Hip}} = \boldsymbol{\mu}_{\text{Gaia}} = \boldsymbol{\mu}_{\text{HG}}$.
 
 If an unseen substellar companion orbits the star with an orbital period comparable to or longer than the 25-year baseline, the star's velocity vector changes. The difference vector:
@@ -79,6 +98,7 @@ $$\mathbf{a}_\star \approx \frac{\Delta \boldsymbol{\mu} \cdot d}{\Delta t}$$
 
 ## Future High-Contrast Observatories
 
+
 ![exo 2025-11-03 p36 pcs elt](../../../assets/images/exo_2025-11-03_p36_pcs_elt.png)
 *PCS at the ELT. Planet to star contrast against separation for known planets (Kasper et al. 2021). Source: lecture_EP_03_11_2025.pdf, p. 36.*
 
@@ -94,16 +114,15 @@ $$\mathbf{a}_\star \approx \frac{\Delta \boldsymbol{\mu} \cdot d}{\Delta t}$$
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[07_Direct_Imaging_Physics_and_High_Contrast_Techniques]]
 - Next Lecture: [[09_Astrometric_Detection_and_Gaia_Capabilities]]
 - Related Notes: [[Adaptive optics]] | Exoplanetary atmospheres and transmission spectroscopy
 
-
-
 ## Linked References
+
 
 - [[Coronagraphy and angular differential imaging]]
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

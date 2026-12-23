@@ -9,12 +9,15 @@ Because Markov Chain Monte Carlo (MCMC) samples are inherently serially correlat
 ## Autocorrelation Time and Effective Sample Size
 
 For a scalar chain $\theta^{(1)}, \theta^{(2)}, \dots, \theta^{(N)}$, the autocovariance at lag $k$ is:
+
 $$\gamma(k) = \frac{1}{N-k}\sum_{i=1}^{N-k} \left(\theta^{(i)} - \bar{\theta}\right)\left(\theta^{(i+k)} - \bar{\theta}\right)$$
 
 The autocorrelation function is $\rho(k) = \gamma(k) / \gamma(0)$. The integrated autocorrelation time $\tau$ measures the number of steps required to obtain an independent sample:
+
 $$\tau = 1 + 2\sum_{k=1}^\infty \rho(k)$$
 
 The **Effective Sample Size** ($N_{\rm eff}$) indicates the equivalent number of independent draws:
+
 $$N_{\rm eff} = \frac{N}{\tau}$$
 
 In high-precision cosmological parameter estimation (e.g. Planck or DES), chains should satisfy $N \ge 50\tau$ to reliably compute credible intervals.
@@ -28,15 +31,21 @@ Let $M$ independent chains of length $N$ be run simultaneously. Let $\theta_{m, 
 1. **Mean of chain $m$**: $\bar{\theta}_m = \frac{1}{N}\sum_{n=1}^N \theta_{m, n}$
 2. **Global mean**: $\bar{\theta}_{\bullet} = \frac{1}{M}\sum_{m=1}^M \bar{\theta}_m$
 3. **Between-chain variance ($B$)**:
-$$\frac{B}{N} = \frac{1}{M-1}\sum_{m=1}^M (\bar{\theta}_m - \bar{\theta}_{\bullet})^2$$
+
+   $$\frac{B}{N} = \frac{1}{M-1}\sum_{m=1}^M (\bar{\theta}_m - \bar{\theta}_{\bullet})^2$$
+
 4. **Within-chain variance ($W$)**:
-$$s_m^2 = \frac{1}{N-1}\sum_{n=1}^N (\theta_{m, n} - \bar{\theta}_m)^2$$
-$$W = \frac{1}{M}\sum_{m=1}^M s_m^2$$
+
+   $$s_m^2 = \frac{1}{N-1}\sum_{n=1}^N (\theta_{m, n} - \bar{\theta}_m)^2$$
+
+   $$W = \frac{1}{M}\sum_{m=1}^M s_m^2$$
 
 5. **Pooled marginal posterior variance estimate ($\widehat{\text{Var}}(\theta \mid D)$)**:
-$$\widehat{\text{Var}}(\theta \mid D) = \frac{N-1}{N} W + \frac{1}{N} B$$
+
+   $$\widehat{\text{Var}}(\theta \mid D) = \frac{N-1}{N} W + \frac{1}{N} B$$
 
 The potential scale reduction factor $\hat{R}$ is defined as:
+
 $$\hat{R} = \sqrt{\frac{\widehat{\text{Var}}(\theta \mid D)}{W}} = \sqrt{\frac{N-1}{N} + \frac{1}{N}\frac{B}{W}}$$
 
 ### Convergence Threshold

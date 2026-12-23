@@ -102,7 +102,9 @@ $$\boxed{\frac{d \log_{10} \Phi(M)}{dM} = -0.4 \, (\alpha + 1)}$$
 #### Physical Meaning of the Faint-End Slope on the Exam
 - If $\alpha = -1.0$ - $-0.4(-1.0 + 1) = 0$. The luminosity function is **strictly horizontal and flat** in magnitude space.
 - In optical galaxy surveys (e.g. SDSS $r$-band where $\alpha \approx -1.15$ to $-1.25$).
+
   $$-0.4(\alpha + 1) = -0.4(-0.20) = +0.08$$
+
   The number density $\log_{10}\Phi(M)$ **increases** by $0.08\,\mathrm{dex}$ per magnitude toward fainter galaxies.
 - Contrast with the luminosity form - in $\Phi(L) dL$, the power law is $L^\alpha$; in $\Phi(M) dM$, the logarithmic slope is $-0.4(\alpha + 1)$. This difference of $+1$ in exponent arises directly from the Jacobian $\lvert dL/dM\rvert \propto L \propto 10^{-0.4 M}$.
 

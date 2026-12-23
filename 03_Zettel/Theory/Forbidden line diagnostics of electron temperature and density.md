@@ -27,8 +27,11 @@ $$\frac{F(\lambda 6717)}{F(\lambda 6731)} = 1.49 \left(\frac{1 + 3.77 x}{1 + 12.
 
 ### limiting cases
 1. **Low-density limit ($n_e \rightarrow 0$)**: collisional de-excitation is negligible. All collisions emit photons:
+
    $$\frac{F(6717)}{F(6731)} \rightarrow 1.49 \approx \frac{g_2}{g_3} = \frac{6}{4} = 1.50$$
+
 2. **High-density limit ($n_e \rightarrow \infty$)**: collisional de-excitation thermalizes populations to Boltzmann ratio:
+
    $$\frac{F(6717)}{F(6731)} \rightarrow 1.49 \times \frac{3.77}{12.8} \approx 0.44 \approx \frac{g_3 A_{31}}{g_2 A_{21}}$$
 
 the ratio is a sensitive barometer for $n_e \sim 10^2 - 10^4\text{ cm}^{-3}$. an identical diagnostic applies to [O II] $\lambda 3729 / \lambda 3726$.

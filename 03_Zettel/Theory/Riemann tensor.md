@@ -7,6 +7,7 @@ the **Riemann tensor** $R^\rho{}_{\sigma\mu\nu}$ is the **true curvature of a ma
 ## the formula
 
 built from Christoffel symbols and their derivatives:
+
 $$\boxed{\, R^\rho{}_{\sigma\mu\nu} = \partial_\mu \Gamma^\rho{}_{\nu\sigma} - \partial_\nu \Gamma^\rho{}_{\mu\sigma} + \Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\sigma} - \Gamma^\rho{}_{\nu\lambda}\Gamma^\lambda{}_{\mu\sigma} \,}$$
 
 four terms: two with $\partial\Gamma$, two with $\Gamma\Gamma$.
@@ -14,6 +15,7 @@ four terms: two with $\partial\Gamma$, two with $\Gamma\Gamma$.
 ## the operational definition
 
 equivalent definition via covariant derivatives: the failure of $\nabla_\mu$ and $\nabla_\nu$ to commute when acting on a vector is the Riemann tensor:
+
 $$[\nabla_\mu, \nabla_\nu] V^\rho = R^\rho{}_{\sigma\mu\nu} V^\sigma$$
 
 so Riemann measures **how curved the connection is**, measured by the non-commutativity of covariant derivatives.
@@ -21,6 +23,7 @@ so Riemann measures **how curved the connection is**, measured by the non-commut
 ## the geometric meaning
 
 parallel-transport a vector $V^\sigma$ around an infinitesimal loop with sides $\delta x^\mu$ and $\delta x^\nu$. the vector returns rotated by:
+
 $$\delta V^\rho \approx -R^\rho{}_{\sigma\mu\nu}\,V^\sigma\,\delta x^\mu \,\delta x^\nu$$
 
 so Riemann is the **holonomy per unit area** of the loop. if Riemann vanishes everywhere, the manifold is flat.
@@ -39,6 +42,7 @@ $R_{\rho\sigma\mu\nu} = g_{\rho\alpha}R^\alpha{}_{\sigma\mu\nu}$. has more symme
 ## the operational interpretation: tidal forces
 
 Riemann gives the **relative acceleration** of two nearby free-falling test particles. two geodesics initially parallel (equal velocities) but at slightly different positions don't stay parallel; they accelerate relative to each other due to **geodesic deviation**:
+
 $$\frac{D^2 \xi^\mu}{D\tau^2} = -R^\mu{}_{\nu\rho\sigma}u^\nu u^\rho \xi^\sigma$$
 
 with $\xi^\mu$ the separation vector and $u^\mu$ the four-velocity. this is the GR version of **tidal force**: the moon's tide on Earth is geodesic deviation due to spatial curvature.

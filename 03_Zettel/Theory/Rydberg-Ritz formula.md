@@ -9,6 +9,7 @@ the **Rydberg-Ritz formula** gives the energy difference (and hence the photon w
 $$\boxed{\, \Delta E_{nm} = R_H\!\left(\frac{1}{n^2} - \frac{1}{m^2}\right) \,}$$
 
 with $m > n$ (so $\Delta E > 0$, energy of an absorbed photon). $R_H$ is the **Rydberg constant** for hydrogen:
+
 $$R_H = 13.6056923\,\text{eV} = 911.267\,\text{Å}^{-1} = 3.29 \times 10^{15}\,\text{Hz}$$
 
 ## the wavelength version
@@ -20,6 +21,7 @@ equivalently, $\lambda$(Å) $= 12398.42 / \Delta E$(eV) for any $\Delta E$.
 ## hydrogenic ions ($Z$ generalisation)
 
 for an ion with $Z$ protons and one electron (He$^+$, Li$^{2+}$, ...):
+
 $$\Delta E_{nm}(Z) = R_H Z^2\!\left(\frac{1}{n^2} - \frac{1}{m^2}\right)$$
 
 so He$^+$ has the same series structure as H but at $4\times$ the energy. He II Pickering series $n = 4 \to m \ge 5$ is at optical wavelengths because of this.
@@ -40,7 +42,9 @@ higher series (Pfund, Humphreys, ...) extend to the radio, used for radio recomb
 ## why the formula works
 
 quantum mechanically, the energies of hydrogenic states are
+
 $$E_n = -\frac{R_H Z^2}{n^2}$$
+
 all states with the same $n$ are degenerate (Coulomb degeneracy, removed only by relativistic and QED effects). so any transition $n \to m$ has $\Delta E = E_m - E_n$ as written. all $\ell$ sublevels contribute to a given series line.
 
 (in practice for H, fine-structure splitting is $\sim 10^{-4}$ eV, so $H\alpha$ at $6563$ Å is actually a multiplet at high resolution, but at $R = 100$ to $10\,000$ it appears as a single line.)

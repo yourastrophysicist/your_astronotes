@@ -32,15 +32,19 @@ Because in-situ formation of a gas giant at $0.05\text{ AU}$ is physically forbi
 The detection was accomplished via high-precision Doppler spectroscopy using the **ELODIE spectrograph** at the Observatoire de Haute-Provence (OHP).
 
 The line-of-sight radial velocity of the host star follows the Keplerian formula:
+
 $$v_r(t) = \gamma + K [\cos(\nu(t) + \omega) + e \cos\omega]$$
 
 For 51 Peg b, the orbit is circularized by strong tidal dissipation ($e \approx 0$). The radial velocity semi-amplitude is given by:
+
 $$K = \left( \frac{2\pi G}{P} \right)^{1/3} \frac{M_p \sin i}{(M_\star + M_p)^{2/3}} \frac{1}{\sqrt{1 - e^2}}$$
 
 Evaluating this semi-amplitude for 51 Peg b ($M_\star \approx 1.11 M_\odot$, $P = 4.2308\text{ d}$, $M_p \sin i \approx 0.472 M_{\text{Jup}}$):
+
 $$K_{\text{obs}} \approx 55.9 \pm 3.4\text{ m s}^{-1}$$
 
 The equilibrium temperature under zero Albedo ($A_B = 0$) and uniform heat redistribution:
+
 $$T_{\text{eq}} = T_\star \left( \frac{R_\star}{2a} \right)^{1/2} \approx 5768\text{ K} \left( \frac{1.24 R_\odot}{2 \times 0.0527\text{ AU}} \right)^{1/2} \approx 1280\text{ K}$$
 
 ---

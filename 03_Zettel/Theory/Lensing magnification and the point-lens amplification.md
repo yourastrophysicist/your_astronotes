@@ -3,6 +3,7 @@ layout: "default"
 title: "Lensing magnification and the point-lens amplification"
 ---
 **lensing magnification** $\mu$ is the ratio of image solid angle to source solid angle. since lensing conserves surface brightness, the same ratio is the flux amplification. for a point lens the total amplification of the two images depends only on $x = \beta/\theta_E$:
+
 $$\mu(x) = \frac{x^2+2}{x\sqrt{x^2+4}}$$
 
 ## definition
@@ -16,6 +17,7 @@ the professor's framing (course notes, Section 2.3, p. 2.13): "magnification = i
 $$\mu_\pm = \frac{\theta_\pm}{\beta}\frac{d\theta_\pm}{d\beta}, \qquad \boxed{\,\mu = |\mu_+| + |\mu_-| = \frac{1 + x^2/2}{x\sqrt{1+x^2/4}} = \frac{x^2+2}{x\sqrt{x^2+4}}\,} \qquad [2.46]$$
 
 in a moving geometry (microlensing, [2.58]-[2.60]):
+
 $$x(t) = \sqrt{p^2 + \left(\frac{t-t_0}{t_E}\right)^2}, \qquad S(t) = S_0\,\mu[x(t)]$$
 
 ## the derivation
@@ -23,8 +25,10 @@ $$x(t) = \sqrt{p^2 + \left(\frac{t-t_0}{t_E}\right)^2}, \qquad S(t) = S_0\,\mu[x
 1. **surface brightness is conserved** ([2.18]). $I_\nu/\nu^3$ is invariant; the photon is blueshifted falling into the thin lens and redshifted by the same amount climbing out, so $\nu$ and therefore $I_\nu$ are unchanged (p. 2.14). flux = $I_\nu \times$ solid angle, so flux ratio = area ratio.
 2. **area ratio for a symmetric lens.** an annulus $\beta\,d\beta\,d\phi$ in the source plane maps to $\theta\,d\theta\,d\phi$, so $\mu = \frac{\theta\,d\theta}{\beta\,d\beta}$ ([2.17]).
 3. **differentiate the image positions** $\theta_\pm = \frac12(\beta \pm \sqrt{\beta^2+4\theta_E^2})$ (sign as corrected in [[Lens equation and Einstein radius]]). with $x = \beta/\theta_E$:
-$$\mu_{1,2} = \frac{1 + 2x^{-2} \pm \sqrt{1+4x^{-2}}}{2\sqrt{1+4x^{-2}}}\cdot(\pm 1)$$
-the second image has negative parity; the notes write its absolute value.
+
+   $$\mu_{1,2} = \frac{1 + 2x^{-2} \pm \sqrt{1+4x^{-2}}}{2\sqrt{1+4x^{-2}}}\cdot(\pm 1)$$
+
+   the second image has negative parity; the notes write its absolute value.
 4. **sum**: the square roots cancel, $\mu = \frac{1+2x^{-2}}{\sqrt{1+4x^{-2}}}$, which is [2.46].
 
 checks:
@@ -42,7 +46,9 @@ checks:
 ## the light curve and the degeneracy
 
 $S(t)$ depends on four numbers: $S_0$ (baseline), $t_0$ (peak time), $p$ (from $\mu_{\max}$), $t_E$ (width). only
+
 $$t_E = \frac{\theta_E}{\dot\theta} \propto \frac{\sqrt{M D_D}}{v} \qquad [2.57]$$
+
 carries information on the lens, and it mixes mass, distance and transverse velocity (p. 2.41). typical $t_E \approx 0.2$ yr for $1\,M_\odot$, $D_D = 10$ kpc, $v = 200$ km/s ([2.57]).
 
 signatures that separate lensing from stellar variability (p. 2.41; Enia Lesson 2, slide 48): the curve is **symmetric** about the peak, **achromatic**, and has this **specific shape**.

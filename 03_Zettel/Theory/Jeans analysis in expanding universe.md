@@ -13,12 +13,17 @@ the professor (course notes, Section 3, pp. 3.11-3.14; Cassata slides, Topic 1, 
 ## the formula and derivation
 
 starting from the linear perturbation equation in Fourier space (see [[Cosmological evolution of perturbations in the cosmic fluid]]):
+
 $$\ddot\Delta_k + 2H\dot\Delta_k + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho\right)\Delta_k = 0$$
 
 1. **critical wavenumber:** setting the restoring bracket to zero defines the comoving Jeans wavenumber $k_J$ and physical Jeans length $\lambda_J$:
+
    $$k_J = \frac{a\sqrt{4\pi G\bar\rho}}{c_s}, \qquad \boxed{\lambda_J = \frac{2\pi a}{k_J} = c_s\sqrt{\frac{\pi}{G\bar\rho}}}$$
+
 2. **Jeans mass:** the mass enclosed in a sphere of diameter $\lambda_J$ (radius $\lambda_J/2$) is
+
    $$M_J = \frac{4\pi}{3}\bar\rho\left(\frac{\lambda_J}{2}\right)^3 = \frac{\pi^{5/2}}{6}\frac{c_s^3}{G^{3/2}\bar\rho^{1/2}}$$
+
 3. **regimes:**
    - $\lambda < \lambda_J$ ($k > k_J$): pressure wins, perturbations oscillate as damped acoustic waves.
    - $\lambda > \lambda_J$ ($k < k_J$): gravity wins, perturbations grow (power-law $\Delta \propto a$ in a matter-dominated expanding universe, rather than exponential as in a static medium).
@@ -29,7 +34,9 @@ checks: $[G\bar\rho] = \text{s}^{-2}$, so $[c_s/\sqrt{G\bar\rho}] = \text{m}$ an
 
 - **baryons before recombination ($z > 1100$):** tightly coupled to photons, so $c_s \approx c/\sqrt{3}$. The Jeans length is comparable to the Hubble horizon and $M_J \sim 10^{16}\,M_\odot$, larger than galaxy clusters. No baryon perturbation can collapse; they oscillate as acoustic waves, imprinting the CMB peaks and BAO.
 - **baryons after recombination ($z < 1100$):** photons decouple and the baryon sound speed drops from $c/\sqrt{3}$ to the thermal speed $c_s = \sqrt{5 k_B T / (3 m_p)} \sim 6$ km/s at $T \approx 3000$ K (my check). Because $M_J \propto c_s^3$, the baryon Jeans mass plummets by a factor of $\sim 10^{10}$ to
+
   $$M_J \sim 10^4 - 10^5\,M_\odot$$
+
   enabling gas to fall immediately into existing dark-matter potential wells.
 - **cold dark matter:** collisionless with negligible thermal velocity dispersion ($c_s \approx 0$), so $\lambda_J \approx 0$ and all scales are Jeans-unstable after matter-radiation equality. Hot dark matter (relativistic neutrinos) has a large free-streaming length that erases small-scale structure.
 

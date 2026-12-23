@@ -21,7 +21,9 @@ tags:
 
 ## Duty cycle
 With exposure time $t_{\rm exp}$ and readout time $t_{\rm read}$
+
 $$\eta = \frac{t_{\rm exp}}{t_{\rm exp} + t_{\rm read}}, \qquad \Delta t_{\rm cadence} = t_{\rm exp} + t_{\rm read}.$$
+
 - 1987 case from the lecture. $t_{\rm exp} = 2$ s on bright cluster stars, $t_{\rm read} = 150$ s, so $\eta \approx 1.3\%$. Almost the whole night is spent reading.
 - Today the readout takes from a fraction of a second to about a minute.
 - $t_{\rm read}$ grows with the number of pixels, since a larger CCD needs more transfers, and depends on the electronics. Reading faster raises the read noise (standard addition).

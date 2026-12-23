@@ -7,11 +7,13 @@ the **covariant derivative** $\nabla$ is the differentiation operator on a curve
 ## the formula for vectors
 
 for a vector $V^\nu$:
+
 $$\boxed{\, \nabla_\mu V^\nu = \partial_\mu V^\nu + \Gamma^\nu{}_{\mu\rho} V^\rho \,}$$
 
 the $\Gamma$ correction accounts for the change in coordinate basis vectors as you move. without it, $\partial_\mu V^\nu$ wouldn't be a tensor.
 
 for a covector $\omega_\nu$:
+
 $$\nabla_\mu \omega_\nu = \partial_\mu \omega_\nu - \Gamma^\rho{}_{\mu\nu}\omega_\rho$$
 
 note the **minus** sign. covectors transform inversely to vectors, hence the opposite sign.
@@ -19,6 +21,7 @@ note the **minus** sign. covectors transform inversely to vectors, hence the opp
 ## the rule for higher-rank tensors
 
 each upper index gets a $+\Gamma$ correction. each lower index gets a $-\Gamma$. example for a $(1, 1)$-tensor:
+
 $$\nabla_\mu T^\nu{}_\rho = \partial_\mu T^\nu{}_\rho + \Gamma^\nu{}_{\mu\sigma}T^\sigma{}_\rho - \Gamma^\sigma{}_{\mu\rho}T^\nu{}_\sigma$$
 
 each tensor index brings one Christoffel correction with appropriate sign.
@@ -44,6 +47,7 @@ $\nabla_\mu \phi = \partial_\mu \phi$. simple.
 $\nabla_\mu V^\mu = \partial_\mu V^\mu + \Gamma^\mu{}_{\mu\nu} V^\nu$.
 
 a useful identity: $\Gamma^\mu{}_{\mu\nu} = \frac{1}{\sqrt{\lvert g\rvert}}\partial_\nu \sqrt{\lvert g\rvert}$, so:
+
 $$\nabla_\mu V^\mu = \frac{1}{\sqrt{\lvert g\rvert}}\partial_\mu(\sqrt{\lvert g\rvert}\,V^\mu)$$
 
 this is how to compute divergence in any coordinate system. very useful.
@@ -55,7 +59,9 @@ so for antisymmetrised gradients, $\nabla = \partial$. used in computing the fie
 
 ### second covariant derivative
 $\nabla_\mu \nabla_\nu V^\rho \ne \nabla_\nu \nabla_\mu V^\rho$ in general. the failure to commute is the **Riemann tensor**:
+
 $$[\nabla_\mu, \nabla_\nu] V^\rho = R^\rho{}_{\sigma\mu\nu} V^\sigma$$
+
 this is the operational definition of curvature.
 
 ## practical computation

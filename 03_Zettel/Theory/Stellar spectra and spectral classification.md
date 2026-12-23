@@ -34,6 +34,7 @@ in a star, the hot, dense **photosphere** produces the continuous spectrum, whil
 historically classified by Williamina Fleming and Annie Jump Cannon at Harvard according to hydrogen Balmer line strength (A, B, C... P), the sequence was rearranged into an ordered **temperature sequence**:
 
 $$\boxed{\, \textbf{O} \quad \textbf{B} \quad \textbf{A} \quad \textbf{F} \quad \textbf{G} \quad \textbf{K} \quad \textbf{M} \,}$$
+
 *(mnemonic: "Oh Be A Fine Girl/Guy, Kiss Me")*
 
 each class is subdivided into 10 decimal subclasses ($0$ to $9$, e.g. G0 to G9). the Sun is a **G2V** star.
@@ -62,14 +63,18 @@ the observed differences in spectral lines are entirely governed by **temperatur
 
 ### 1. the Boltzmann excitation equation:
 for atoms in a given ionization stage, the ratio of populations between excited energy level $E_b$ and lower level $E_a$ is:
+
 $$\frac{N_b}{N_a} = \frac{g_b}{g_a} e^{-\frac{E_b - E_a}{k_B T}}$$
+
 where $g_a, g_b$ are statistical weights (degeneracy $g = 2j+1$). at higher temperature $T$, more electrons occupy higher energy levels.
 
 ![radiative-31](../../assets/images/radiative-31.png)
 
 ### 2. the Saha ionization equation:
 the ratio between the population of ionized state $N_{j+1}$ and neutral/lower state $N_j$ is:
+
 $$\frac{N_{j+1} N_e}{N_j} = \frac{2 g_{j+1}}{g_j} \left(\frac{2\pi m_e k_B T}{h^2}\right)^{3/2} e^{-\frac{\chi_j}{k_B T}}$$
+
 where $N_e$ is the free electron density, and $\chi_j$ is the ionization potential. higher temperature strongly favors ionization, while higher electron density (pressure) favors recombination.
 
 ![radiative-32](../../assets/images/radiative-32.png)

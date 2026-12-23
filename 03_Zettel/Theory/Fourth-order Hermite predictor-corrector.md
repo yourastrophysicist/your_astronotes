@@ -19,6 +19,7 @@ at the start of the step, I have $(\mathbf{r}_n, \mathbf{v}_n, \mathbf{a}_n, \do
 **predictor** (third-order Taylor):
 
 $$\mathbf{r}_{n+1}^P = \mathbf{r}_n + \mathbf{v}_n h + \tfrac12 \mathbf{a}_n h^2 + \tfrac16 \dot{\mathbf{a}}_n h^3$$
+
 $$\mathbf{v}_{n+1}^P = \mathbf{v}_n + \mathbf{a}_n h + \tfrac12 \dot{\mathbf{a}}_n h^2$$
 
 **evaluate** at $\mathbf{r}_{n+1}^P$: get $\mathbf{a}_{n+1}, \dot{\mathbf{a}}_{n+1}$.
@@ -26,6 +27,7 @@ $$\mathbf{v}_{n+1}^P = \mathbf{v}_n + \mathbf{a}_n h + \tfrac12 \dot{\mathbf{a}}
 **corrector**:
 
 $$\mathbf{v}_{n+1} = \mathbf{v}_n + \tfrac{h}{2}(\mathbf{a}_n + \mathbf{a}_{n+1}) + \tfrac{h^2}{12}(\dot{\mathbf{a}}_n - \dot{\mathbf{a}}_{n+1})$$
+
 $$\mathbf{r}_{n+1} = \mathbf{r}_n + \tfrac{h}{2}(\mathbf{v}_n + \mathbf{v}_{n+1}) + \tfrac{h^2}{12}(\mathbf{a}_n - \mathbf{a}_{n+1})$$
 
 note the asymmetric structure: positions are corrected using *velocity* and *acceleration* differences, velocities using *acceleration* and *jerk* differences.

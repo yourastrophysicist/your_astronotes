@@ -9,6 +9,7 @@ Baldwin, Phillips, & Terlevich (BPT, 1981) introduced optical emission line flux
 the classic BPT diagram plots two pairs of neighboring recombination and collisionally excited forbidden lines:
 
 $$\text{Vertical axis}: \log_{10}\left( \frac{[\text{O III}] \,\lambda 5007}{\text{H}\beta} \right)$$
+
 $$\text{Horizontal axis}: \log_{10}\left( \frac{[\text{N II}] \,\lambda 6584}{\text{H}\alpha} \right)$$
 
 ### advantages of line selection
@@ -24,10 +25,14 @@ galaxies separate into distinct branches:
    ionized by young OB stars whose spectra have a sharp Wien exponential cutoff at the He II ionization edge ($54.4\text{ eV}$). this limits the production of collisionally excited high-ionization forbidden lines.
 2. **Kewley et al. (2001) extreme starburst boundary**:
    the theoretical upper limit achievable by pure stellar photoionization:
+
    $$\log_{10}\left( \frac{[\text{O III}]}{\text{H}\beta} \right) = \frac{0.61}{\log_{10}([\text{N II}] / \text{H}\alpha) - 0.47} + 1.19$$
+
 3. **Kauffmann et al. (2003) empirical boundary**:
    derived from SDSS data to separate pure star-forming galaxies from composite systems:
+
    $$\log_{10}\left( \frac{[\text{O III}]}{\text{H}\beta} \right) = \frac{0.61}{\log_{10}([\text{N II}] / \text{H}\alpha) - 0.05} + 1.30$$
+
 4. **AGN branch (above Kewley curve)**:
    accretion disks produce a hard power-law ionizing continuum ($F_\nu \propto \nu^{-\alpha}$) extending into the extreme UV and X-rays, producing extended partially ionized zones.
    - **Seyferts**: high $[\text{O III}] / \text{H}\beta$ and high $[\text{N II}] / \text{H}\alpha$.

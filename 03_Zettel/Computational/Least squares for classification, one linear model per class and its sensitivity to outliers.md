@@ -19,15 +19,21 @@ tags:
 ## The model
 - Two classes $C_1$, $C_2$ in a plane $(x_1, x_2)$. The task is the hyperplane (a line in 2D) that separates them. Above a threshold a point belongs to $C_1$, otherwise to $C_2$.
 - For $K$ classes, one linear model per class,
-$$y_k(\mathbf{x}) = \mathbf{w}_k^T \mathbf{x} + w_{k0}, \qquad k = 1, \dots, K$$
+
+  $$y_k(\mathbf{x}) = \mathbf{w}_k^T \mathbf{x} + w_{k0}, \qquad k = 1, \dots, K$$
+
   grouped as $\mathbf{y}(\mathbf{x}) = \tilde{\mathbf{W}}^T \tilde{\mathbf{x}}$, with $\tilde{\mathbf{x}} = (1, \mathbf{x}^T)^T$ absorbing the bias. $\tilde{\mathbf{W}}$ is $(D+1) \times K$.
 - A point goes to the class with the largest $y_k(\mathbf{x})$.
 
 ## The weights
 - Targets $\mathbf{t}_n$ in "one hot" coding, collected in the $N \times K$ matrix $\mathbf{T}$, inputs in the $N \times (D+1)$ matrix $\tilde{\mathbf{X}}$. The sum of squares
-$$E_D(\tilde{\mathbf{W}}) = \tfrac12\, \mathrm{Tr}\!\left\{(\tilde{\mathbf{X}}\tilde{\mathbf{W}} - \mathbf{T})^T(\tilde{\mathbf{X}}\tilde{\mathbf{W}} - \mathbf{T})\right\}$$
+
+  $$E_D(\tilde{\mathbf{W}}) = \tfrac12\, \mathrm{Tr}\!\left\{(\tilde{\mathbf{X}}\tilde{\mathbf{W}} - \mathbf{T})^T(\tilde{\mathbf{X}}\tilde{\mathbf{W}} - \mathbf{T})\right\}$$
+
   is minimised by setting the derivative to zero, exactly as for regression,
-$$\tilde{\mathbf{W}} = (\tilde{\mathbf{X}}^T\tilde{\mathbf{X}})^{-1}\tilde{\mathbf{X}}^T \mathbf{T} = \tilde{\mathbf{X}}^\dagger \mathbf{T}$$
+
+  $$\tilde{\mathbf{W}} = (\tilde{\mathbf{X}}^T\tilde{\mathbf{X}})^{-1}\tilde{\mathbf{X}}^T \mathbf{T} = \tilde{\mathbf{X}}^\dagger \mathbf{T}$$
+
   with $\tilde{\mathbf{X}}^\dagger$ the Moore-Penrose pseudo-inverse, the inverse for a square matrix and its generalisation for a rectangular one ([[Maximum likelihood with Gaussian noise gives least squares and the Moore-Penrose pseudo-inverse]]).
 - **A linear constraint survives.** If every target obeys $\mathbf{a}^T\mathbf{t}_n + b = 0$ for some $\mathbf{a}$ and $b$, every prediction obeys $\mathbf{a}^T\mathbf{y}(\mathbf{x}) + b = 0$ too. With one hot targets the outputs sum to 1, but they are not probabilities, since they can leave the interval $[0, 1]$ (Bishop, section 4.1.3).
 

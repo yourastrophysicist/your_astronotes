@@ -55,7 +55,9 @@ apply the sensitivity function from a spectrophotometric standard. see [[Flux ca
 ### 9. heliocentric / barycentric correction
 
 correct the wavelength scale for Earth's motion around the Sun (and barycentric motion):
+
 $$\lambda_{\rm bary} = \lambda_{\rm obs}(1 - v_{\rm bary}/c)$$
+
 with $v_{\rm bary}$ up to $30$ km/s depending on time of year and target direction. essential for radial-velocity work.
 
 ### 10. telluric correction

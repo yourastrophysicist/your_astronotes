@@ -18,6 +18,7 @@ at a fixed pupil point, these passing patches produce time-varying intensity = t
 if turbulence were right at the telescope (ground-layer only), the rays would be deflected but the *intensity* would not yet have changed (no propagation distance). it is the *propagation* from the turbulence layer down to the ground (height $z$) that converts phase fluctuations into amplitude fluctuations.
 
 quantitatively, the **Fresnel scale**:
+
 $$r_F = \sqrt{\lambda z}$$
 
 is the natural diffraction scale over which a phase fluctuation evolves into amplitude. for $z = 10$ km and $\lambda = 500$ nm: $r_F \sim 7$ cm.
@@ -35,6 +36,7 @@ quantify scintillation by the relative variance of intensity:
 $$\sigma_I^2 = \frac{\langle (I - \langle I \rangle)^2 \rangle}{\langle I \rangle^2}$$
 
 for **weak scintillation** (small phase variance):
+
 $$\sigma_I^2 \approx 19.2 \, \lambda^{-7/6} \int C_n^2(z) \, z^{5/6} \, dz$$
 
 scaling: $\sigma_I^2 \propto \lambda^{-7/6}$, slightly stronger at shorter wavelengths.

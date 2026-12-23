@@ -20,7 +20,9 @@ tags:
 ## The law
 
 The quadratic limb darkening law, with $\mu = \cos\theta$ the cosine of the angle between the line of sight and the normal to the stellar surface,
+
 $$\frac{I(\mu)}{I(1)} = 1 - u_1(1-\mu) - u_2(1-\mu)^2 .$$
+
 At the centre of the disc $\mu = 1$ and $I = I(1)$. At the limb $\mu = 0$ and $I(0)/I(1) = 1 - u_1 - u_2$. See [[Stellar limb darkening, intensity profile and polynomial laws]].
 
 ## Getting the coefficients

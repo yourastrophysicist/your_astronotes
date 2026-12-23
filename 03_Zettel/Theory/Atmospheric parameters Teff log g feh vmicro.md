@@ -9,11 +9,15 @@ a stellar atmosphere is, to first approximation, a 1D plane-parallel radiative-c
 ## the four parameters
 
 **effective temperature $T_{\rm eff}$.** the temperature of a blackbody with the same total luminosity and radius as the real star,
+
 $$L = 4\pi R^2 \sigma T_{\rm eff}^4.$$
+
 typical range: 2500 K (late M dwarfs) to 50{,}000+ K (O stars). it sets the shape of the continuum and the populations of atomic levels (via Boltzmann), hence the relative line strengths. see [[Spectroscopic determination of Teff]].
 
 **surface gravity $\log g$.** the local gravitational acceleration at the photosphere,
+
 $$g = \frac{GM}{R^2},$$
+
 expressed in cgs and $\log_{10}$. typical values:
 - $\log g \approx 4.4$ for the sun and other dwarfs.
 - $\log g \approx 2\text{-}3$ for red giants.
@@ -22,7 +26,9 @@ expressed in cgs and $\log_{10}$. typical values:
 $\log g$ controls the photospheric pressure (because hydrostatic equilibrium gives $P \propto g$), and therefore pressure broadening (Stark, van der Waals) and the ionisation balance through the [[Saha ionisation equation]]. see [[Spectroscopic determination of log g]].
 
 **metallicity [Fe/H].** the abundance of iron, typically used as a proxy for "all metals". defined as
+
 $$[\text{Fe/H}] = \log_{10}\!\frac{(N_{\rm Fe}/N_{\rm H})_*}{(N_{\rm Fe}/N_{\rm H})_\odot},$$
+
 so [Fe/H] $= 0$ is solar, [Fe/H] $= -2$ is one hundredth of solar (a metal-poor halo star), [Fe/H] $= +0.4$ is a metal-rich open cluster. there is also the "12 scale" $\log\varepsilon(X) = \log(N_X/N_H) + 12$, with $\log\varepsilon(\text{Fe})_\odot \approx 7.5$. metallicity sets the strength of all metallic lines and shifts the [[Color-magnitude diagrams of clusters]] main-sequence position. see [[Spectroscopic determination of metallicity]].
 
 **microturbulent velocity $\xi_t$ (vmicro).** an empirical fudge representing small-scale, sub-resolution velocity fields in the photosphere that broaden lines beyond what thermal motion alone would do. typical values are 0.5-2 km/s for dwarfs, up to 5 km/s for giants and supergiants. it is determined by demanding that strong and weak lines of the same species give the same abundance (see [[Microturbulence]]).

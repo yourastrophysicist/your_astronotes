@@ -25,6 +25,7 @@ tags:
 ## The update rule
 
 Start from random weights $\mathbf{w}^{(0)}$. At iteration $\tau$,
+
 $$\mathbf{w}^{(\tau+1)} = \mathbf{w}^{(\tau)} - \eta\, \nabla E\!\left(\mathbf{w}^{(\tau)}\right)$$
 
 - $\nabla E$ points uphill, so the minus sign moves the weights downhill.
@@ -41,6 +42,7 @@ $$\mathbf{w}^{(\tau+1)} = \mathbf{w}^{(\tau)} - \eta\, \nabla E\!\left(\mathbf{w
 | suited to | small data sets, convex losses | large data sets, non-convex losses, online learning |
 
 For the sum of squares the gradient of one term is analytical, so one stochastic step is
+
 $$\mathbf{w}^{(\tau+1)} = \mathbf{w}^{(\tau)} + \eta \left(t_n - \mathbf{w}^{(\tau)T} \boldsymbol{\phi}_n\right)\boldsymbol{\phi}_n$$
 
 ## Learning rate

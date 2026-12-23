@@ -44,7 +44,9 @@ Under this narrative, non-Western traditions are often dismissed as mere mytholo
   - Established a 5-year lunisolar cycle (*yuga*) containing 1,830 solar days, 62 synodic months, and 67 sidereal months.
   - Formulated the 27/28 *nakṣatra* sidereal coordinate system, dividing the ecliptic into equal arcs of $13^\circ 20'$ to track the Moon's sidereal orbit ($P_{\text{sid}} \approx 27.32\text{ d}$).
   - Provided exact mathematical rules for calculating the variation of diurnal day length between summer and winter solstices using water clocks (*ghaṭikā*):
+
     $$\frac{T_{\text{max}}}{T_{\text{min}}} = \frac{18\text{ muhūrttas}}{12\text{ muhūrttas}} = \frac{3}{2}$$
+
     which accurately reflects the latitude of northwestern India ($\phi \approx 34^\circ\text{N}$).
 
 ### 3. Early Chinese Observational Astronomy (~1300 BCE – 500 BCE)

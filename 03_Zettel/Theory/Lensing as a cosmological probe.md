@@ -39,6 +39,7 @@ weak-lensing tomography slices the universe into redshift bins. lensing strength
 ### $H_0$ via time delays
 
 multiply-lensed quasars produce **time delays** between images, since photons take different paths through the lens. delays scale as:
+
 $$c\,\Delta t = (1+z_D)\,\frac{D_DD_S}{D_{DS}}\left[\tfrac12(\theta-\beta)^2 - \psi(\theta)\right]$$
 
 (course notes [2.52]-[2.53]). every distance is proportional to $c/H_0$, so $\Delta t \propto 1/H_0$. measuring $\Delta t$ + lens model gives $H_0$.

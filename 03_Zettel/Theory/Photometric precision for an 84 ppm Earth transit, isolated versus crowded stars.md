@@ -21,16 +21,22 @@ tags:
 ---
 
 ## Size of the signal
+
 $$\delta = \left(\frac{R_p}{R_\star}\right)^{2}, \qquad \delta_{\rm Jup} = \left(\frac{71\,492}{695\,700}\right)^{2} \approx 1.06\%, \qquad \delta_\oplus = \left(\frac{6\,371}{695\,700}\right)^{2} \approx 84\ \text{ppm}$$
+
 The lecture quotes 2% for a Jupiter, the geometric value is about 1%.
 
 ## Photon budget
 A light curve is a set of points, one per exposure, and each point has an error bar. With photon noise alone the relative error of a point with $N$ detected photoelectrons is $1/\sqrt{N}$, so reaching $\sigma = \delta_\oplus$ in one point needs
+
 $$N \geq \frac{1}{\delta_\oplus^{2}} \approx 1.4\times10^{8}\ e^-,$$
+
 more than a thousand full wells of $10^{5}\ e^-$. The flux must be spread over many pixels and many exposures (PLATO adds many 25 s images and many cameras). This estimate is a standard addition, not from the lecture.
 
 ## Everything else adds on top
+
 $$\sigma_{\rm tot}^{2} = \sigma_{\rm photon}^{2} + \sigma_{\rm sky}^{2} + \sigma_{\rm dark}^{2} + \sigma_{\rm RON}^{2} + \sigma_{\rm flat}^{2} + \sigma_{\rm CTE,\,nonlin}^{2} + \sigma_{\rm star}^{2}$$
+
 - The host star itself is active. Even the Sun, a quiet star, varies.
 - The detector terms are the subject of the parameter table, see [[CCD parameter table and what each number means for photometry]].
 

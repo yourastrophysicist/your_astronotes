@@ -21,12 +21,15 @@ Because the antennas are physically separated, the wavefront from a source reach
 ## key derivation & equations
 
 The basic cross-correlation function $R_{ij}(\tau)$ between the voltage $V_i$ of antenna $i$ and $V_j$ of antenna $j$ as a function of delay $\tau$ is
+
 $$R_{ij}(\tau) = \langle V_i(t) V_j^*(t+\tau) \rangle$$
 
 For a monochromatic source at frequency $\nu$ with a geometric delay $\tau_g$ between the antennas, the correlated signal oscillates as
+
 $$R_{ij} \propto e^{-2\pi i \nu \tau_g}$$
 
 This averaged output represents the complex visibility $\mathcal{V}$ of the source on that specific baseline, which has an amplitude and a phase
+
 $$\mathcal{V} = \lvert \mathcal{V}\rvert e^{i\phi}$$
 
 ---

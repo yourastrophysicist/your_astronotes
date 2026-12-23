@@ -9,6 +9,7 @@ the answer to "why should I care?" — angular resolution sets *what we can see*
 ## the diffraction limit
 
 a telescope of diameter $D$ observing at wavelength $\lambda$ has fundamental angular resolution
+
 $$\theta_{\rm diff} = 1.22 \, \frac{\lambda}{D}$$
 
 set by the Airy disk's first null. this is **the best a single aperture can do**, even with perfect optics and no atmosphere.

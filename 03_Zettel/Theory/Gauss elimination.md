@@ -9,8 +9,11 @@ the textbook algorithm for solving $A\mathbf{x} = \mathbf{b}$ where $A$ is a squ
 ## the math
 
 the system
+
 $$A_{11} x_1 + A_{12} x_2 + \cdots + A_{1n} x_n = b_1$$
+
 $$A_{21} x_1 + A_{22} x_2 + \cdots + A_{2n} x_n = b_2$$
+
 $$\vdots$$
 
 written as a matrix equation $A\mathbf{x} = \mathbf{b}$. if $\det A \neq 0$ there is a unique solution. if $\det A = 0$ the matrix is *singular* and there is either no solution or infinitely many (Gauss elimination will detect this by hitting a zero pivot).
@@ -28,8 +31,11 @@ after $N-1$ such steps the matrix is upper triangular. the entry $A_{kk}$ at ste
 once upper triangular, solve from the bottom up:
 
 $$x_N = b_N / A_{NN}$$
+
 $$x_{N-1} = (b_{N-1} - A_{N-1,N} x_N) / A_{N-1,N-1}$$
+
 $$\vdots$$
+
 $$x_k = \left(b_k - \sum_{j=k+1}^{N} A_{kj} x_j\right) / A_{kk}$$
 
 ## python implementation (educational, not for production)

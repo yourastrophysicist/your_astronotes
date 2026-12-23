@@ -22,17 +22,23 @@ Peebles derives the first quantitative, non-equilibrium treatment of hydrogen re
 **Fundamental postulate**: local thermal and chemical equilibrium (LTE) between hydrogen, protons, electrons, and photons, described by the **Saha equation** (see [[Saha equation and recombination]]), breaks down once the recombination rate becomes too slow to track the equilibrium ionization fraction as the universe expands and cools — recombination must instead be followed via a rate (Boltzmann) equation.
 
 **Saha equilibrium ionization fraction** (the naive, equilibrium baseline):
+
 $$\frac{n_p n_e}{n_H} = \left(\frac{m_e k_B T}{2\pi\hbar^2}\right)^{3/2}\exp\left(-\frac{\chi_H}{k_B T}\right)$$
+
 where $\chi_H = 13.6\,\mathrm{eV}$ is the hydrogen ionization energy — this equation alone predicts recombination completing near $T\sim4000$ K, but Peebles shows the *actual* free-electron fraction $x_e(t)$ freezes out above this equilibrium value because the recombination rate cannot keep pace with the Hubble expansion rate at late times.
 
 **Peebles rate equation**, tracking the free-electron fraction $x_e \equiv n_e/n_H$ through the competing effects of direct recombination (net of photoionization, which is self-limiting via the recycling of ground-state recombination photons) and the $2s$-$1s$ two-photon decay bottleneck:
+
 $$\frac{dx_e}{dt} = -C\left[\alpha_B n_H x_e^2 - \beta_B(1-x_e)e^{-h\nu_{2s1s}/k_BT}\right]$$
+
 where:
 - $\alpha_B$ is the "Case B" recombination coefficient (recombination to all levels *except* directly to the ground state, since ground-state recombinations are immediately reversed by their own emitted photon)
 - $\beta_B$ is the corresponding photoionization rate from excited states, related to $\alpha_B$ by detailed balance
 - $C$ is the **Peebles $C$-factor**, the probability that an atom in the $2s$ or $2p$ state decays to the ground state (via the two-photon $2s\to1s$ transition or via a Lyman-$\alpha$ photon that redshifts out of resonance before being reabsorbed) before being photoionized again:
-$$C = \frac{\Lambda_{2s,1s} + \Lambda_{\mathrm{Ly}\alpha}}{\Lambda_{2s,1s} + \Lambda_{\mathrm{Ly}\alpha} + \beta_B}$$
-with $\Lambda_{2s,1s}\approx8.23\,\mathrm{s^{-1}}$ the two-photon decay rate.
+
+  $$C = \frac{\Lambda_{2s,1s} + \Lambda_{\mathrm{Ly}\alpha}}{\Lambda_{2s,1s} + \Lambda_{\mathrm{Ly}\alpha} + \beta_B}$$
+
+  with $\Lambda_{2s,1s}\approx8.23\,\mathrm{s^{-1}}$ the two-photon decay rate.
 
 **Asymptotic regimes**:
 - Early times ($T\gg4000$ K): recombination and photoionization rates both far exceed $H(t)$, $x_e$ tracks the Saha equilibrium value essentially exactly.

@@ -24,8 +24,10 @@ tags:
 - Take a spectrum of the star **out of transit** and one **in transit**. In transit a small part of the starlight crosses the planet atmosphere, so the two spectra differ.
 - The difference carries absorption lines of the atoms and molecules in the atmosphere, and its shape depends on the composition, the temperature and the pressure profile from the top of the atmosphere to the surface.
 - In terms of transit depth, the planet looks larger at wavelengths where the atmosphere absorbs,
-$$\delta(\lambda) = \left(\frac{R_p + n(\lambda)\,H}{R_\star}\right)^{2} \simeq \delta_0 + \frac{2 R_p\, n(\lambda)\, H}{R_\star^{2}}, \qquad H = \frac{k_B T}{\mu m_u g},$$
-with $H$ the scale height and $n(\lambda)$ of order a few. For a hot Jupiter the extra depth is about $10^{-4}$, for an Earth twin about $10^{-6}$ (standard estimates, not quoted in the lecture).
+
+  $$\delta(\lambda) = \left(\frac{R_p + n(\lambda)\,H}{R_\star}\right)^{2} \simeq \delta_0 + \frac{2 R_p\, n(\lambda)\, H}{R_\star^{2}}, \qquad H = \frac{k_B T}{\mu m_u g},$$
+
+  with $H$ the scale height and $n(\lambda)$ of order a few. For a hot Jupiter the extra depth is about $10^{-4}$, for an Earth twin about $10^{-6}$ (standard estimates, not quoted in the lecture).
 - This is the method for planets that are hundreds of millions to billions of years old. They are cold, so we rely only on the light of the star.
 - First detected species was **sodium** (the Na doublet in the transit spectrum). Water, $\mathrm{CO_2}$ and CO are now routinely identified.
 

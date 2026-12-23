@@ -9,18 +9,26 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 59, 126-134
 ## the conversion formula
 
 a typical empirical conversion between two systems is
+
 $$\boxed{\, m_1 = m_2 + a + b\,(c_2)\,}$$
+
 where $c_2$ is a color in system 2, $a$ is a constant offset, and $b$ is the **color coefficient** (or "color term"). the $b$-term encodes the SED dependence.
 
 example, SDSS to Johnson:
+
 $$V \approx g - 0.59 (g - r) - 0.01\quad\text{(Lupton 2005)}$$
+
 the coefficient $-0.59$ is the color term. without it, the conversion is wrong by $\sim 0.1$ to $0.5$ mag depending on the source color.
 
 ### two-band color transformation and HST example (Cassata 2026 slides 129-134)
 for two bands $(b, v)$ transformed to standard $(B, V)$:
+
 $$V - v = K_V(B - V) + C_V, \qquad B - b = K_B(B - V) + C_B$$
+
 eliminating $B - V$ on the left yields:
+
 $$B - V = \frac{b - v}{1 + K_V - K_B} + \frac{C_B - C_V}{1 + K_V - K_B}$$
+
 - if $1 + K_V - K_B > 1$, then $B - V$ is **compressed** relative to $b - v$; if $1 + K_V - K_B < 1$, then $B - V$ is **expanded** relative to $b - v$ (corrected on slide 131).
 - worked HST example (slides 132-134): $B - \mathrm{F435W} = -0.066(B-V) + 0.002$ and $V - \mathrm{F555W} = -0.111(B-V) + 0.002$ give $B - V = (\mathrm{F435W} - \mathrm{F555W}) / (1 - 0.111 + 0.066) = (\mathrm{F435W} - \mathrm{F555W}) / 0.955$, with linear-fit residuals $< 0.01\text{ mag}$.
 
@@ -29,6 +37,7 @@ $$B - V = \frac{b - v}{1 + K_V - K_B} + \frac{C_B - C_V}{1 + K_V - K_B}$$
 consider two filters, $i_{\rm SDSS}$ and $I_{\rm Cousins}$, both centred near $\sim 760$ nm but with different bandpass shapes. let $T_1(\lambda)$ and $T_2(\lambda)$ be the throughputs.
 
 flux measured in each:
+
 $$F_1 = \int F_\lambda\, T_1(\lambda)\, d\lambda, \qquad F_2 = \int F_\lambda\, T_2(\lambda)\, d\lambda$$
 
 if $T_1 \neq T_2$, the ratio $F_1/F_2$ depends on the **shape** of $F_\lambda$, not just its overall normalisation.
@@ -50,7 +59,9 @@ published conversions exist for almost any pair of major systems (Smith et al. 2
 ## limits of the linear color-term
 
 the linear term works when the two filters are similar enough that a single color captures the SED-shape difference. for very different bandpass shapes, or for very red/very blue sources, second-order terms matter:
+
 $$m_1 = m_2 + a + b\,c_2 + c\,c_2^2$$
+
 or you need a different proxy color. extreme cases (e.g. emission-line galaxies, brown dwarfs, quasars at specific redshifts where Lyman-$\alpha$ enters the band) require **synthetic photometry** instead: take the source's spectrum, integrate through both filter shapes, and predict $m_1 - m_2$ directly.
 
 ## consequence for archival data

@@ -9,6 +9,7 @@ the **linear growth factor** $D(z)$ describes how the amplitude of a linear matt
 Wikipedia ([Structure formation](https://en.wikipedia.org/wiki/Structure_formation)): in linear perturbation theory, density fluctuations in pressureless matter grow at a rate independent of spatial scale, governed by a single time-dependent growth factor $D(a)$.
 
 the professor (course notes, Section 3, Section 3.4, pp. 3.18-3.22, eq. 3.47; Cassata slides, Topic 1, slides 36-48): in the matter-dominated era for any $\Omega_m$ and $\Omega_\Lambda$, the pressureless perturbation equation is
+
 $$\frac{d^2\Delta}{dt^2} + 2\left(\frac{\dot a}{a}\right)\frac{d\Delta}{dt} = \frac{3\Omega_m H_0^2}{2}a^{-3}\Delta \quad (3.47)$$
 
 ## three cosmological regimes
@@ -18,6 +19,7 @@ $$\frac{d^2\Delta}{dt^2} + 2\left(\frac{\dot a}{a}\right)\frac{d\Delta}{dt} = \f
 3. **open or $\Lambda$-dominated era ($z \lesssim 1$):** once curvature ($\Omega_m < 1$, $\Omega_\Lambda = 0$, below $1 + z \approx \Omega_m^{-1}$) or dark energy ($\Omega_\Lambda > 0$, below $z \approx 0.5$) dominates $H(z)$, the source term $\propto a^{-3}$ falls behind Hubble drag and growth freezes toward a constant.
 
 for a flat universe with matter and $\Lambda$, Heath's exact integral solution is
+
 $$D(a) \propto H(a)\int_0^a \frac{da'}{[a' H(a')]^3}$$
 
 ![obscos notes s3 p154](../../assets/images/obscos_notes_s3_p154.png)
@@ -29,7 +31,9 @@ $$D(a) \propto H(a)\int_0^a \frac{da'}{[a' H(a')]^3}$$
 ## growth rate $f(z)$ and redshift-space distortions
 
 the logarithmic **growth rate** is
+
 $$f(z) \equiv \frac{d\ln D}{d\ln a} \approx \Omega_m(z)^\gamma$$
+
 with $\gamma \approx 0.55$ in general relativity ($\Lambda$CDM; Peebles 1980 used $\Omega_m^{0.6}$). At $z = 0$ with Planck $\Omega_m = 0.315$, $f_0 = 0.315^{0.55} \approx 0.53$ (my check). Spectroscopic galaxy surveys (BOSS, eBOSS, DESI, Euclid) measure the combination $f(z)\sigma_8(z)$ via [[Redshift-space distortions]], testing both dark energy and modified gravity.
 
 ## what the professor stresses

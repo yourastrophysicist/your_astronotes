@@ -43,6 +43,7 @@ formally, treating spatial curvature as a "fluid": $\rho_k \propto a^{-2}$. does
 ## the universe as a multi-fluid
 
 at any time:
+
 $$\rho_{\rm tot}(a) = \rho_{m,0}\,a^{-3} + \rho_{r,0}\,a^{-4} + \rho_\Lambda + \rho_{k,0}\,a^{-2}$$
 
 different terms dominate at different times:
@@ -55,6 +56,7 @@ transition at **matter-radiation equality** $a_{\rm eq} = \Omega_r/\Omega_m \app
 ## the Hubble parameter as a function of $z$
 
 combining:
+
 $$H(z)^2 = H_0^2\!\left[\Omega_r(1+z)^4 + \Omega_m(1+z)^3 + \Omega_\Lambda + \Omega_k(1+z)^2\right]$$
 
 dominant term at each redshift:

@@ -30,14 +30,17 @@ write $\tilde I_n(\mathbf u) = \tilde O(\mathbf u) \tilde S_n(\mathbf u)$ where 
 $$B_n(\mathbf u_1, \mathbf u_2) = \tilde O(\mathbf u_1) \tilde S_n(\mathbf u_1) \cdot \tilde O(\mathbf u_2) \tilde S_n(\mathbf u_2) \cdot \tilde O^*(\mathbf u_1 + \mathbf u_2) \tilde S_n^*(\mathbf u_1 + \mathbf u_2)$$
 
 the *source* part:
+
 $$\tilde O(\mathbf u_1) \tilde O(\mathbf u_2) \tilde O^*(\mathbf u_1 + \mathbf u_2)$$
 
 the *atmospheric* part:
+
 $$\tilde S_n(\mathbf u_1) \tilde S_n(\mathbf u_2) \tilde S_n^*(\mathbf u_1 + \mathbf u_2)$$
 
 the atmospheric part is the bispectrum of the random PSF $S_n$. on time-average over many frames, this *bispectrum of the atmosphere* is *real and positive* (the **bispectrum transfer function**), its phase averages to zero.
 
 so:
+
 $$\langle B_n \rangle = \tilde O(\mathbf u_1) \tilde O(\mathbf u_2) \tilde O^*(\mathbf u_1 + \mathbf u_2) \cdot T_B(\mathbf u_1, \mathbf u_2)$$
 
 where $T_B$ is the (real, positive) bispectrum transfer function. **the phase of the time-averaged bispectrum equals the phase of the source's bispectrum**.
@@ -78,6 +81,7 @@ step 7 is the hard part. it's a non-linear optimization over a redundant set of 
 ## the spectral version
 
 if I have *spectral* data (e.g. integral-field spectroscopy), the bispectrum extends naturally:
+
 $$B(\mathbf u_1, \mathbf u_2, \nu) = \tilde I(\mathbf u_1, \nu) \tilde I(\mathbf u_2, \nu) \tilde I^*(\mathbf u_1 + \mathbf u_2, \nu)$$
 
 at each frequency channel. lets us image the spatial structure at each emission line independently.

@@ -27,6 +27,7 @@ in practical astronomical units:
 $$K \approx 28.43\text{ m s}^{-1} \left( \frac{M_p \sin i}{M_{\text{Jup}}} \right) \left( \frac{M_\star}{M_\odot} \right)^{-2/3} \left( \frac{P}{1\text{ yr}} \right)^{-1/3} \frac{1}{\sqrt{1 - e^2}}$$
 
 for Earth around the Sun, the reflex semi-amplitude is a minuscule:
+
 $$K_\oplus \approx 8.9\text{ cm s}^{-1}$$
 
 measuring $K$ determines the minimum planetary mass $M_p \sin i$. the $\sin i$ degeneracy is broken if the planet also transits ($i \approx 90^\circ$) or via astrometry.

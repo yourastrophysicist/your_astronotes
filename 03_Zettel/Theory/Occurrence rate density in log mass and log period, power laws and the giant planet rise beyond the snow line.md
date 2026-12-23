@@ -21,13 +21,17 @@ tags:
 ## From a count to a density
 - The simplest rate is detected planets over observed stars, divided by the probability of detection (transit geometry, noise, stellar activity, data reduction). See [[Exoplanet occurrence rates, more than one planet per star, and the unknown eta Earth]].
 - Since the rate depends on many parameters, it is written as a density over the ones that matter most, per **logarithmic** interval,
-$$\frac{d^2 N}{d\ln M\; d\ln P} \quad \text{or} \quad \frac{d^2 N}{d\ln R\; d\ln P}$$
+
+  $$\frac{d^2 N}{d\ln M\; d\ln P} \quad \text{or} \quad \frac{d^2 N}{d\ln R\; d\ln P}$$
+
   the number of planets per star with mass (or radius) and period in a small box of $\ln M$ and $\ln P$.
 - The integral over a box gives the occurrence in that box. The density is called $\Gamma$, planets per star per log interval. The slides (Winn and Petigura, *Handbook of Exoplanets* 2024) write $\Gamma_{R,P} = \partial^2 n/\partial\log R\,\partial\log P$, with base-10 logs. Base 10 or $e$ changes only the constant $C$, not the exponents.
 - The corrected rate for a group $i$ of similar planets is $n_i \approx N_{ {\rm det},i}/\sum_j p_{ {\rm det},ij}$, the sum running over the searched stars $j$ (slide 5). For transits $p_{\rm det}$ includes the transit probability.
 
 ## Power-law parameterisation
+
 $$\frac{d^2 N}{d\ln M\; d\ln P} = C\, M^{\alpha} P^{\beta}$$
+
 - $\alpha$ says how the rate changes with mass, $\beta$ with period. More parameters can be added ($\ln a$, metallicity, stellar mass), but with about 6,500 planets each extra dimension leaves fewer planets per bin and lowers the significance.
 - **RV giants (Cumming et al. 2008).** For Sun-like stars, $M\sin i > 0.3\,M_J$ and $P < 2000$ d, $\alpha = -0.31 \pm 0.20$ and $\beta = 0.26 \pm 0.10$, normalised so that **10.5%** of Sun-like stars host a planet of 0.3 to 10 $M_J$ with $P$ = 2 to 2000 d (paper abstract). The slide of 2026-10-20 prints "0.31" without the minus sign, and the recording heard "0.96" for $\beta$. Negative $\alpha$, lighter giants are more common. Positive $\beta$, the rate grows with period.
 - **An equally good reading.** The same data fit a rate that is flat in $\log P$ from 2 to 300 days ($\beta = 0$) and then jumps by a factor of 4 to 5 (slide 6). Piotto said 100 to 200 days in voice. Kepler agrees with this reading (Santerne et al. 2016). With the present error bars both shapes are acceptable.

@@ -30,7 +30,9 @@ so a He-enhanced 2G shows up in a CMD as:
 the cleanest method is fitting isochrones to a split MS. piotto et al. 2007 in NGC 2808 found three discrete MS branches. the bluest required $Y \sim 0.40$ (vs primordial $Y \sim 0.245$ from [[Big Bang nucleosynthesis]]), giving $\Delta Y \sim 0.15$. the intermediate branch needed $Y \sim 0.32$. all three agreed in age + [Fe/H], so the only free parameter was helium.
 
 milone et al. (2012, 2014, 2018) extended this to many clusters using HST UV+optical photometry. the helium spread is mass-dependent: more massive GCs show larger $\Delta Y$. an empirical scaling roughly:
+
 $$\Delta Y_\text{max} \sim 0.05 + 0.04 \log_{10}(M / 10^5\, M_\odot)$$
+
 with substantial scatter. clusters below $\sim 10^{4.5}\, M_\odot$ often show no measurable He spread.
 
 ## measuring ΔY from HB morphology

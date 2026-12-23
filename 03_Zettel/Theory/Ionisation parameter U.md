@@ -19,6 +19,7 @@ equivalently, $U =$ photon density / atom density. dimensionless.
 ## interpretation
 
 $U$ measures how many ionising photons are available per H atom in the gas. since each atom is ionised by absorbing one photon, $U$ controls the ionisation rate **per atom** vs the local density:
+
 $$\Gamma/n_e \propto U \cdot c$$
 
 so high $U$ = high ionisation rate per atom = highly ionised gas.
@@ -38,7 +39,9 @@ so $U$ spans $\sim 5$ orders of magnitude across astrophysical environments. AGN
 ## the relation to ionisation stratification
 
 within a single source, $U$ varies with distance:
+
 $$U(r) = Q/(4\pi r^2 n_H c) \propto 1/r^2$$
+
 so $U$ decreases outward. consequently, the ionisation state stratifies:
 - inner region: high $U$, [OIII], He II, [Ne III] dominant.
 - middle: $[OIII], [NII]$.
@@ -66,6 +69,7 @@ so a 2D plot of $R_{23}$ vs $[OIII]/[OII]$ separates metallicity and ionisation 
 ## the dimensionless conversion
 
 dimensionless $U$ relates to the dimensional **photoionisation rate per H atom**:
+
 $$\Gamma_{\rm per\,atom} = c\,n_\gamma\,\bar\sigma \approx c\,(U \cdot n_H)\,\bar\sigma$$
 
 so $U$ is essentially the dimensionless control parameter. $c$ and atomic constants enter only as overall normalisation.

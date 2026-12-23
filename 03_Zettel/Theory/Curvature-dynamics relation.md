@@ -18,16 +18,25 @@ the professor (notes Section 0, pp. 0.17-0.18; Rodighiero slides, Chapter 0, sli
 assumptions: the Friedmann equations in parameter form (0.6), $k$ constant in time, $a(t_0) = 1$.
 
 1. **take the second of (0.6)**:
-$$\dot a^2(t) = \frac{\Omega_{m}H_0^2}{a(t)} - kc^2 + \Omega_\Lambda H_0^2 a^2(t)$$
+
+   $$\dot a^2(t) = \frac{\Omega_{m}H_0^2}{a(t)} - kc^2 + \Omega_\Lambda H_0^2 a^2(t)$$
+
 2. **evaluate today**, where $a = 1$ and $\dot a = H_0$ ("because $k$ does not vary with time"):
-$$H_0^2 = \Omega_m H_0^2 - kc^2 + \Omega_\Lambda H_0^2$$
+
+   $$H_0^2 = \Omega_m H_0^2 - kc^2 + \Omega_\Lambda H_0^2$$
+
 3. **solve for the curvature term**:
-$$\boxed{\,c^2 k = H_0^2\left[\Omega_m + \Omega_\Lambda - 1\right]\,} \quad (0.7)$$
+
+   $$\boxed{\,c^2 k = H_0^2\left[\Omega_m + \Omega_\Lambda - 1\right]\,} \quad (0.7)$$
+
 4. **as a length**, (0.7bis):
-$$k = \frac{\Omega_m + \Omega_\Lambda - 1}{(c/H_0)^2} = \frac{\Omega_m + \Omega_\Lambda - 1}{R_H^2}$$
-with $R_H = c/H_0$ the Hubble radius. $k$ has dimension length$^{-2}$ and $k = 1/\Re^2$, $\Re$ the curvature radius today, (0.9)-(0.10).
+
+   $$k = \frac{\Omega_m + \Omega_\Lambda - 1}{(c/H_0)^2} = \frac{\Omega_m + \Omega_\Lambda - 1}{R_H^2}$$
+
+   with $R_H = c/H_0$ the Hubble radius. $k$ has dimension length$^{-2}$ and $k = 1/\Re^2$, $\Re$ the curvature radius today, (0.9)-(0.10).
 
 with radiation and the curvature density parameter:
+
 $$\Omega_m + \Omega_r + \Omega_\Lambda + \Omega_K = 1, \qquad \Omega_K \equiv -\frac{kc^2}{H_0^2 a_0^2}$$
 
 **check.** substituting (0.7) back into (0.6) gives (0.11), $H^2 = H_0^2[\Omega_m a^{-3} - (\Omega_m + \Omega_\Lambda - 1)a^{-2} + \Omega_\Lambda]$: curvature disappears as an independent parameter (p. 0.18).
@@ -49,7 +58,9 @@ the curvature radius $\Re = (c/H_0)/\sqrt{\lvert\Omega_K\rvert}$ exceeds $4448/\
 ## the measurement: CMB acoustic angle
 
 the sound horizon at last scattering is a comoving ruler of $\approx 145$-$147$ Mpc. its angle on the sky is
+
 $$\theta_* = \frac{r_*}{D_M(z_*)}$$
+
 with $D_M$ the transverse comoving distance (equivalently proper size over $d_A$). Planck measures $100\,\theta_\ast = 1.0411 \pm 0.0003$, i.e. $\theta_\ast \approx 0.60°$. with $r_d = 147$ Mpc and $D_M = 13.9$ Gpc I get $0.61°$ (my check). the first acoustic peak sits at $\ell \approx 220$.
 
 $D_M$ depends on curvature through the $\text{sinn}$ in (0.17): closed models bend rays together, making the ruler look bigger (peak at lower $\ell$); open models make it smaller (higher $\ell$). the CMB alone has a geometric degeneracy with $H_0$; adding BAO breaks it.

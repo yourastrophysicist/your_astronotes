@@ -5,9 +5,11 @@ title: "CCDs for X-rays"
 A visible light photon produces a **single electron-hole pair**, a large number of photons must be captured per pixel, requiring long exposure times (minutes or hours)
 
 An X-ray photon has enough energy to produce **many electrons and holes**, through the process of secondary ionization by the primary photoelectron, in silicon, an average of 1 electron-hole pair is liberated for each:
+
 $$w = 3.68~\text{eV of photon energy absorbed}$$
 
 The number of produced electrons is given by:
+
 $$N_e = \frac{E_{ph}}{w}$$
 
 for example, a $6~\text{keV}$ photon alone liberates **1630 electrons**, generating a sufficient signal to be measured, this means long exposure time per frame is not necessary, and the detector can be used as a **photon counter**, with the measured signal charges proportional to the photon energies
@@ -67,9 +69,11 @@ In case of observing extremely bright and compact sources, it is difficult to ap
 While in visible light the QE curve is plotted as a function of wavelength, in X-rays it is given as a function of **energy**, it is a combination of two processes:
 
 **Transmission** $T$ through the dead layers (channel stops, gates, oxide layers):
+
 $$T = \Pi \cdot e^{-\mu t}$$
 
 **Absorption** $A$ in the depletion region:
+
 $$A = 1 - e^{-\mu_{Si} \cdot d}$$
 
 where
@@ -89,9 +93,12 @@ CCDs for X-rays are however sensitive to visible photons too, causing noise and 
 The **energy and angular resolution** of an instrument defines its ability, to discriminate photons of different energy and at different positions
 
 The **energy response function** is the energy distribution of the pulses generated in the detector, it is not a $\delta$ function but a **Gaussian function** due to errors, if $\Delta E = \text{FWHM}$ of the response function, the energy resolution is:
+
 $$R = \frac{\Delta E}{E} = \frac{\text{FWHM}}{E_0}$$
+
 ![Screenshot 2026-04-07 at 01.53.44](../../assets/images/Screenshot%202026-04-07%20at%2001.53.44.png)
 The FWHM in eV is given by:
+
 $$\text{FWHM} = 2.35w\sqrt{\sigma^2_{RON} + 0.115\frac{E_{ph}}{w}}$$
 
 where

@@ -17,6 +17,7 @@ $$\boxed{\, \vec v = H_0\,\vec d \,}$$
 with $H_0$ the Hubble constant, $\sim 67$ to $73$ km/s/Mpc. the notes use $H_0 \simeq 70$ km/s/Mpc.
 
 at low $z$ the recession velocity relates to redshift by $v \approx cz$, so:
+
 $$d \approx \frac{cz}{H_0}$$
 
 ## the derivation from the metric
@@ -46,6 +47,7 @@ the balloon analogy (notes p. 0.7, slide 8): dots on an inflating balloon. every
 ## the Hubble parameter
 
 $H_0$ is the **current** value of the Hubble parameter $H(t) \equiv \dot a/a$. at other times it is set by the Friedmann equation, eq. (0.22) in the notes:
+
 $$H(z)^2 = H_0^2[\Omega_m(1+z)^3 + \Omega_r(1+z)^4 + \Omega_\Lambda + \Omega_k(1+z)^2]$$
 
 so $H$ was much higher in the past and tends to a constant in the $\Lambda$-dominated future.

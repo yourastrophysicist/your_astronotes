@@ -20,11 +20,16 @@ A flat field frame is a calibration image of an optically uniform light source u
 
 ## Normalization and Application
 1. Individual flat frames are bias-subtracted and stacked via median:
-$$F_{\text{stack}}(x, y) = \text{median}\left( \{ F_{i, \text{raw}}(x, y) - \text{MasterBias}(x, y) \}_{i=1}^N \right)$$
+
+   $$F_{\text{stack}}(x, y) = \text{median}\left( \{ F_{i, \text{raw}}(x, y) - \text{MasterBias}(x, y) \}_{i=1}^N \right)$$
+
 2. Normalization by the global median:
-$$\text{MasterFlat}_{\text{norm}}(x, y) = \frac{F_{\text{stack}}(x, y)}{\text{median}(F_{\text{stack}})}$$
+
+   $$\text{MasterFlat}_{\text{norm}}(x, y) = \frac{F_{\text{stack}}(x, y)}{\text{median}(F_{\text{stack}})}$$
+
 3. Application to science frames:
-$$I_{\text{flat-corrected}}(x, y) = \frac{I_{\text{raw}}(x, y) - \text{MasterBias}(x, y)}{\text{MasterFlat}_{\text{norm}}(x, y)}$$
+
+   $$I_{\text{flat-corrected}}(x, y) = \frac{I_{\text{raw}}(x, y) - \text{MasterBias}(x, y)}{\text{MasterFlat}_{\text{norm}}(x, y)}$$
 
 ## Related Notes
 - [[Full Well Capacity and Charge Saturation]]

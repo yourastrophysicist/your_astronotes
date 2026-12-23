@@ -9,7 +9,9 @@ The first practical checks on a Markov chain, as given in the 2026-10-26 lecture
 ## Trace plot as a running mean
 
 For a parameter $\theta_i$ compute the running average over the first $n$ points,
+
 $$\bar\theta_i(n) = \frac1n\sum_{k=1}^{n}\theta_i^{(k)},$$
+
 and plot it against $n$. Two averages over $m < n$ points that are both drawn from the posterior estimate the same number, with smaller fluctuations for the larger one. So
 - during burn-in the running mean drifts, because the points come from a distribution that is still changing,
 - after convergence it stops drifting and oscillates around a constant, the true mean plus an offset left over from the burn-in points.

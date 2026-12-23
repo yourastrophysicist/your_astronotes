@@ -28,7 +28,9 @@ Order of work stressed in Astrophysics Laboratory 2:
 3. Only then **use** it, to save time.
 
 Example: for the standard deviation, state the estimator and the degrees of freedom,
+
 $$\sigma_{\text{pop}} = \sqrt{\frac{1}{N}\sum_i (x_i-\bar{x})^2}, \qquad s = \sqrt{\frac{1}{N-1}\sum_i (x_i-\bar{x})^2},$$
+
 which correspond to `np.std(x)` (`ddof=0`) and `np.std(x, ddof=1)`. The same applies to percentiles, the median and weighted averages.
 
 ## Version Discipline

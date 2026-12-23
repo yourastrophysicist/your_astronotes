@@ -53,10 +53,12 @@ $$H_{ij} = \frac{\partial^2 f}{\partial x_i \partial x_j}$$
 central-difference formulas:
 
 - diagonal $H_{ii}$: 1D second derivative along axis $i$
-$$H_{ii} \approx \frac{f(\mathbf{x} + h\mathbf{e}_i) - 2f(\mathbf{x}) + f(\mathbf{x} - h\mathbf{e}_i)}{h^2}$$
+
+  $$H_{ii} \approx \frac{f(\mathbf{x} + h\mathbf{e}_i) - 2f(\mathbf{x}) + f(\mathbf{x} - h\mathbf{e}_i)}{h^2}$$
 
 - off-diagonal $H_{ij}$: 4-point mixed partial
-$$H_{ij} \approx \frac{f(\mathbf{x} + h\mathbf{e}_i + h\mathbf{e}_j) - f(\mathbf{x} + h\mathbf{e}_i - h\mathbf{e}_j) - f(\mathbf{x} - h\mathbf{e}_i + h\mathbf{e}_j) + f(\mathbf{x} - h\mathbf{e}_i - h\mathbf{e}_j)}{4 h^2}$$
+
+  $$H_{ij} \approx \frac{f(\mathbf{x} + h\mathbf{e}_i + h\mathbf{e}_j) - f(\mathbf{x} + h\mathbf{e}_i - h\mathbf{e}_j) - f(\mathbf{x} - h\mathbf{e}_i + h\mathbf{e}_j) + f(\mathbf{x} - h\mathbf{e}_i - h\mathbf{e}_j)}{4 h^2}$$
 
 cost: $n + n^2/2 + n$ function evaluations for the full $n \times n$ Hessian (roughly $n^2/2$ for the off-diagonals).
 

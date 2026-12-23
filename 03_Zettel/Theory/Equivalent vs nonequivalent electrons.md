@@ -12,6 +12,7 @@ a subtle but important distinction in working out the allowed terms of an atomic
 ## counting microstates
 
 for $n_e$ equivalent electrons in a shell of capacity $t = 2(2\ell+1)$, the number of allowed microstates is
+
 $$N_{\rm states} = \binom{t}{n_e} = \frac{t!}{n_e!(t - n_e)!}$$
 
 each microstate has specific values of $M_L = \sum m_{\ell,i}$ and $M_S = \sum m_{s,i}$. the allowed $(L, S)$ terms are then the unique values of $(M_L, M_S)$ that organise into proper terms.
@@ -21,7 +22,9 @@ each microstate has specific values of $M_L = \sum m_{\ell,i}$ and $M_S = \sum m
 two equivalent $p$ electrons. capacity $t = 6$, $n_e = 2$, $N = 15$ microstates.
 
 after listing all and grouping into terms, the allowed terms are:
-$$np^2: \quad ^3P, ^1D, ^1S$$
+
+$$np^2: \quad {}^3P, ^1D, ^1S$$
+
 totalling $9 + 5 + 1 = 15$ states. 
 
 these are the terms of carbon ground configuration. by [[Hund's rules]], $^3P$ is the ground term.
@@ -31,7 +34,9 @@ these are the terms of carbon ground configuration. by [[Hund's rules]], $^3P$ i
 three equivalent $p$ electrons, $N = 20$ microstates.
 
 allowed terms:
-$$np^3: \quad ^4S, ^2D, ^2P$$
+
+$$np^3: \quad {}^4S, ^2D, ^2P$$
+
 totalling $4 + 10 + 6 = 20$. 
 
 ground state: $^4S_{3/2}$ (nitrogen).
@@ -39,7 +44,9 @@ ground state: $^4S_{3/2}$ (nitrogen).
 ## the $np^4$ example (= $np^2$ holes)
 
 four equivalent $p$ electrons. by **particle-hole symmetry**, $np^4$ has the same allowed terms as $np^2$ (since two empty orbitals have the same coupling structure as two filled ones):
-$$np^4: \quad ^3P, ^1D, ^1S$$
+
+$$np^4: \quad {}^3P, ^1D, ^1S$$
+
 ground: $^3P_2$ (oxygen, since shell more than half-filled).
 
 ## why nonequivalent electrons are easier

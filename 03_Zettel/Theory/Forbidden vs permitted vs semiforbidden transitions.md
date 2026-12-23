@@ -30,7 +30,9 @@ the bulk of stellar absorption / emission spectroscopy is permitted. Balmer line
 violate $\Delta S = 0$ but otherwise satisfy E1 rules. spin-orbit coupling mixes singlet and triplet states slightly, so what looks pure-singlet has a small triplet admixture. transitions between "different" multiplicities then proceed at small but non-zero rate.
 
 notation: square bracket on the right side of the species, e.g.
+
 $$\mathrm{C}\,{\scriptstyle\mathrm{III}}]\,\lambda 1909, \quad \mathrm{N}\,{\scriptstyle\mathrm{IV}}]\,\lambda 1486, \quad \mathrm{C}\,{\scriptstyle\mathrm{II}}]\,\lambda 2326$$
+
 (the "]" originally from typewriter notation for "intersystem.")
 
 importance: prominent in the **UV spectra of AGN broad-line regions and starburst galaxies**, where they coexist with strong permitted lines and provide independent diagnostics.
@@ -40,6 +42,7 @@ importance: prominent in the **UV spectra of AGN broad-line regions and starburs
 violate parity-change requirement. proceed only by **magnetic dipole** (M1) or **electric quadrupole** (E2), $10^5$ to $10^8$ times weaker than E1.
 
 notation: square brackets on both sides of the species:
+
 $$[\mathrm{O}\,{\scriptstyle\mathrm{III}}]\,\lambda 4959, 5007, \quad [\mathrm{S}\,{\scriptstyle\mathrm{II}}]\,\lambda 6716, 6731, \quad [\mathrm{N}\,{\scriptstyle\mathrm{II}}]\,\lambda 6548, 6584$$
 
 at terrestrial-laboratory densities, forbidden states are collisionally de-excited before they radiate (lifetime $\sim 1$ s vs collision timescale $\sim 10^{-9}$ s). they were dubbed "nebulium" lines for decades until Bowen 1927 identified them as forbidden $[OIII]$ transitions in low-density nebulae.

@@ -25,6 +25,7 @@ the line perpendicular to a great circle through the center pierces the sphere a
 ## arc length and the central angle
 
 on a sphere of radius $r$, a great-circle arc $\lvert AB\rvert$ corresponds to a central angle $c$ (in radians) by
+
 $$\lvert AB\rvert = r c, \qquad [c] = \text{rad}$$
 
 so on a unit sphere ($r = 1$), the angle *is* the arc length. this is why the radius of the celestial sphere never appears in any practical formula. I always work with angles.
@@ -38,11 +39,15 @@ so on a unit sphere ($r = 1$), the angle *is* the arc length. this is why the ra
 a **spherical triangle** is the region bounded by three arcs of great circles. its three vertices $A, B, C$ have **angles** $A, B, C$ (between the arcs at each vertex), and its three sides $a, b, c$ are great-circle arcs (opposite the corresponding vertex), measured by their central angles.
 
 key fact: the sum of the angles of a spherical triangle is **always greater than $180°$**:
+
 $$A + B + C > 180°$$
 
 the excess
+
 $$E = A + B + C - 180°$$
+
 is called the **spherical excess** ("eccesso sferico"), and it is geometric: the area of the triangle is exactly
+
 $$\text{Area}(ABC) = E\, r^2, \qquad [E] = \text{rad}$$
 
 quick check: an octant of a unit sphere has all three angles equal to $90°$, so $E = 90° = \pi/2$ rad and area $\pi/2$, which is $1/8$ of the full $4\pi$ surface, consistent. for a very small triangle, $E \to 0$, which is why plane trigonometry is an accurate local approximation over small angular scales.

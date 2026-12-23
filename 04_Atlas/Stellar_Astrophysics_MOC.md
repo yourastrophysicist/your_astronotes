@@ -4,6 +4,7 @@ title: "Stellar_Astrophysics_MOC"
 ---
 # Stellar Astrophysics — Map of Content
 
+
 A.Y. 2025/2026, second semester at U Padova. course taught by **Antonino Milone** (GALFOR group, ERC starting grant). lecture material at `~/Documents/2/Stellar Astrophysics/`. course page: <http://progetti.dfa.unipd.it/GALFOR/teaching.html>.
 
 this course is a **CMD-driven** course on stellar populations. unlike a textbook stellar-structure course, it treats stars as observed objects in the **color-magnitude diagram** of resolved star clusters and dwarf galaxies, and uses the morphology of the CMD to extract **ages, metallicities, distances, reddening, IMF, multiple populations, and Galactic formation history**.
@@ -12,11 +13,13 @@ central question:
 > *what does the morphology of the CMD of a resolved stellar system tell us about the physics of stars and the formation history of the host galaxy?*
 
 the chain that the course walks:
+
 $$\text{photometry of resolved system} \to \text{CMD} \to \text{evolutionary sequences (MS, TO, SGB, RGB, HB, AGB, WD)} \to \text{age, [Fe/H], distance, reddening, IMF, multiple populations} \to \text{galaxy formation}$$
 
 every one of the 19 lectures handles a piece of this chain. Milone's research on **multiple populations in globular clusters** is the methodological climax: chromosome maps + extended main sequences are unique to this course in the U Padova MSc.
 
 ## reference texts
+
 
 - **Salaris & Cassisi**, *Evolution of Stars and Stellar Populations* (Wiley 2005). the standard text for stellar populations + CMDs.
 - **Carroll & Ostlie**, *An Introduction to Modern Astrophysics* (background stellar physics).
@@ -30,6 +33,7 @@ every one of the 19 lectures handles a piece of this chain. Milone's research on
 
 ## prerequisites + connections
 
+
 - [[Fundamentals_Astrophysics_Cosmology_MOC]] — first-semester foundation. introduced stellar structure equations + nuclear burning + early CMDs.
 - [[Observational_Astrophysics_MOC]] — methodological foundation. Covers the detector, photometry, atmospheric, and population synthesis framework for interpreting unresolved light when individual stars cannot be resolved.
 - [[Astrophysics_of_Galaxies_MOC]] — parallel course on galaxies. Block 11 (early-type galaxy stellar populations) + Block 8 (Local Group) overlap directly.
@@ -38,6 +42,7 @@ every one of the 19 lectures handles a piece of this chain. Milone's research on
 - [[Mathematical_Numerical_Methods_MOC]] — isochrone fitting + IMF inversion are numerical problems.
 
 ## the 19 lectures
+
 
 | # | title | block |
 |---|---|---|
@@ -65,6 +70,7 @@ every one of the 19 lectures handles a piece of this chain. Milone's research on
 
 ## Block 0 — course frame + foundational definitions
 
+
 before any CMD physics, the **objects** of the course: what is a stellar population, what kinds of clusters exist, what are Population I/II.
 
 - [[Resolved vs unresolved stellar populations]] — the fundamental observational distinction; a resolved system gives individual-star measurements (luminosity, position, $v_r$, abundances), unresolved gives only integrated light.
@@ -76,6 +82,7 @@ before any CMD physics, the **objects** of the course: what is a stellar populat
 - [[Extragalactic star clusters]] — Andromeda, M87, Sparkler galaxy via JWST. clusters as cosmological probes.
 
 ## Block 1 — reading the CMD
+
 
 the **central methodological block**: Milone's expertise. a CMD is a scatter plot of magnitude vs color for stars in a single cluster, and its morphology encodes age + metallicity + distance + reddening + multiplicity + binarity.
 
@@ -96,6 +103,7 @@ the **central methodological block**: Milone's expertise. a CMD is a scatter plo
 
 ## Block 2 — interstellar reddening
 
+
 dust between us + the cluster reddens + dims observed colors. key correction for CMDs.
 
 - [[Interstellar absorption]] — $A_\lambda$, optical depth, total extinction. (exists)
@@ -107,6 +115,7 @@ dust between us + the cluster reddens + dims observed colors. key correction for
 
 ## Block 3 — formation of the Galaxy from the CMD
 
+
 GCs as fossil records of Galactic assembly. ages from CMDs $\to$ chemical enrichment timeline.
 
 - [[Galactic halo and bulge formation timescales]] — GCs in halo: $\sim 13$ Gyr, low [Fe/H]. inner Galaxy: rapid enrichment.
@@ -117,6 +126,7 @@ GCs as fossil records of Galactic assembly. ages from CMDs $\to$ chemical enrich
 
 ## Block 4 — ultra-faint dwarf galaxies
 
+
 discovered post-2005 via SDSS + DES + Pan-STARRS. extreme low-luminosity ($L < 10^5 L_\odot$), high $M/L$, very metal-poor.
 
 - [[Ultra-faint dwarf galaxies definition]] — $M_V \gtrsim -7.7$, $\sigma_v \sim$ few km/s, [Fe/H] $\lesssim -2$. probable fossils of pre-reionisation halos.
@@ -126,6 +136,7 @@ discovered post-2005 via SDSS + DES + Pan-STARRS. extreme low-luminosity ($L < 1
 - [[Pop III remnants in UFDGs]] — abundance patterns reveal first-star nucleosynthesis (r-process, light-element enrichment).
 
 ## Block 5 — white dwarfs
+
 
 evolutionary endpoint for $\sim 95\%$ of stars. faint $\to$ observable only in nearby clusters + Solar neighbourhood. cooling sequence used as independent age clock.
 
@@ -140,6 +151,7 @@ evolutionary endpoint for $\sim 95\%$ of stars. faint $\to$ observable only in n
 - [[Initial-final mass relation IFMR]] — $M_{\rm WD}(M_{\rm i})$ from open cluster WDs.
 
 ## Block 6 — stellar spectroscopy + atmospheric parameters
+
 
 how to extract $T_{\rm eff}$, $\log g$, [Fe/H], chemical abundances, $v_r$, rotation from spectra.
 
@@ -161,12 +173,14 @@ how to extract $T_{\rm eff}$, $\log g$, [Fe/H], chemical abundances, $v_r$, rota
 
 ## Block 7 — differential reddening (Lecture 10)
 
+
 extension of Block 2; how to map + correct differential reddening across a cluster field.
 
 - [[Differential reddening maps]] — Milone et al. 2012 technique. uses position-dependent fiducial-line offsets in CMD.
 - [[Effects of differential reddening on CMD analysis]] — broadens MS + TO; can be confused with multiple populations or spread in metallicity. critical to correct before interpreting MPs.
 
 ## Block 8 — binaries, blue stragglers, and exotic objects
+
 
 these populate the **off-isochrone** regions of the CMD.
 
@@ -181,6 +195,7 @@ these populate the **off-isochrone** regions of the CMD.
 
 ## Block 9 — stellar mass function + hunting black holes
 
+
 inferring the IMF + present-day MF from cluster CMDs. inferring black hole populations from dynamics + accretion.
 
 - [[Stellar mass function xi(M)]] — distribution of stars per unit mass: $\xi(M) = dN/dM$, IMF vs PDMF in clusters, Salpeter/Kroupa/Chabrier forms.
@@ -194,6 +209,7 @@ inferring the IMF + present-day MF from cluster CMDs. inferring black hole popul
 
 ## Block 10 — the first stars (Pop III)
 
+
 the predicted zero-metallicity first generation.
 
 - [[Population III stars]] — $Z = 0$, top-heavy IMF predicted (no metal-line cooling), $M \sim 10$ to $1000 M_\odot$.
@@ -203,6 +219,7 @@ the predicted zero-metallicity first generation.
 - [[JWST and the first stars]] — direct detection of Pop III SF regions at $z \sim 10$-$15$.
 
 ## Block 11 — multiple stellar populations in globular clusters
+
 
 **Milone's signature topic**. since 2000s it is clear GCs are NOT simple SSPs but host $\geq 2$ populations differing in light-element abundances.
 
@@ -219,6 +236,7 @@ the predicted zero-metallicity first generation.
 
 ## Block 12 — the extended main sequence phenomenon
 
+
 young + intermediate-age clusters in the LMC + SMC + Milky Way show a broadened MS turn-off.
 
 - [[Extended main sequence turn-off eMSTO]] — observed in $1$-$2$ Gyr clusters; turn-off width $\sim 0.1$-$0.3$ mag.
@@ -229,6 +247,7 @@ young + intermediate-age clusters in the LMC + SMC + Milky Way show a broadened 
 
 ## Block 13 — the Bulge (carryover Lecture 19 from AY 24/25)
 
+
 old, metal-rich population at the centre of the Milky Way. boxy/peanut bar.
 
 - [[The Galactic Bulge]] — $\sim 10$ Gyr, $-1 <$ [Fe/H] $< +0.5$, boxy/peanut shape from bar buckling.
@@ -237,9 +256,12 @@ old, metal-rich population at the centre of the Milky Way. boxy/peanut bar.
 
 ## the 12 cold derivations + 8 conceptual essays (T1)
 
+
 these are the things I should master cold for the exam.
 
 ### derivations
+
+
 1. **mass-luminosity scaling on the MS**: $L \propto M^4$ (low-mass), $L \propto M^3$ (high-mass). MS lifetime $\tau \propto M^{-2.5}$.
 2. **MSTO age**: relate $M_{\rm TO}$ to age via $\tau \approx 10\,(M/M_\odot)^{-2.5}$ Gyr.
 3. **distance modulus** $m - M = 5\log_{10}(d/10\,{\rm pc}) + A_V$. with reddening.
@@ -254,6 +276,8 @@ these are the things I should master cold for the exam.
 12. **chromosome map construction**: pseudo-colour definitions $\Delta_{F275W,F814W}$ + $\Delta_{C\,F275W,F336W,F438W}$ — formal verticalized-residual construction in [[Photometric chromosome maps]].
 
 ### conceptual essays
+
+
 1. why is a CMD better than an HRD for **observers**? (filters not bolometric).
 2. why are **GCs the gold standard SSP laboratories**? old + populous + chemically homogeneous (almost).
 3. what makes the **WDCS** an independent age clock from the MSTO?
@@ -264,6 +288,7 @@ these are the things I should master cold for the exam.
 8. how does the **age-metallicity relation of GCs** trace **two channels of Galactic assembly** (in situ + accretion)?
 
 ## Literature & Primary Sources
+
 
 Canonical and modern arXiv astro-ph.SR benchmark papers underlying the stellar-structure formalism, isochrone modeling, and multiple-populations diagnostics above.
 
@@ -281,11 +306,13 @@ Canonical and modern arXiv astro-ph.SR benchmark papers underlying the stellar-s
 
 ## the panic page (for exam morning)
 
+
 a 90-second version of the entire course:
 
 > stellar astrophysics is the science of reading the **color-magnitude diagram** of a resolved stellar system. a CMD is a scatter plot of magnitude vs colour for individual stars in a cluster. its morphology encodes age, metallicity, distance, reddening, IMF, binarity, and multiple populations. the principal evolutionary phases on the CMD are the main sequence (core H burning), the turn-off (H exhaustion), the subgiant branch + red giant branch (shell H burning, degenerate He core), the helium flash + horizontal branch (core He burning), the asymptotic giant branch (double shell burning + thermal pulses + mass loss), and the white-dwarf cooling sequence ($M < 8 M_\odot$). globular clusters were historically considered the best example of simple stellar populations and provide the cleanest age-metallicity-distance constraints. since 2000 it has been clear that GCs are NOT simple: they host multiple populations differing in helium + light elements (Na, O, Al, Mg) but not in iron, identifiable via Milone-style chromosome maps. the age-metallicity relation of Galactic GCs separates an in-situ inner-halo population (rapid enrichment) from an accreted outer-halo population (Sgr, Gaia-Enceladus). ultra-faint dwarf galaxies are extreme low-luminosity dark-matter-dominated halos that fossilise the pre-reionisation chemical state of the universe and contain the best evidence for Pop III nucleosynthesis. white dwarfs cool predictably and provide an independent age clock that agrees with the MSTO; their luminosity function in NGC 6397 yields $11.47 \pm 0.47$ Gyr (Hansen 2007). reddening is a critical correction; the extinction law $R_V = A_V/E(B-V) = 3.1$ in the diffuse ISM and varies in dense regions; differential reddening can mimic multiple populations. blue stragglers, binaries, cataclysmic variables, MSPs, and X-ray sources populate the off-isochrone regions and probe dynamical evolution. the IMF (Salpeter, Kroupa, Chabrier) inferred from cluster LFs constrains stellar formation. eMSTO in young clusters reveals stellar rotation effects on CMDs. the Bulge is old + metal-rich + bar-shaped, and JWST is now opening the high-z stellar-population frontier.
 
 ## see also
+
 
 - [[Observational_Astrophysics_MOC]] — observational pipeline, photometric concepts, distance ladder, and population synthesis.
 - [[Stellar Astrophysics research citations index]] — master list of papers/surveys cited across 19 lectures.
@@ -300,9 +327,11 @@ a 90-second version of the entire course:
 
 ## Master Figure Index
 
+
 Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonino Milone's complete course materials is cataloged below with direct links to its high-resolution render in `07_Images/Stellar_Astrophysics/` and its corresponding pedagogical context:
 
 ### Lecture 01: Reading the CMD I — Morphology, Sequences, and Cluster Taxonomy
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -335,6 +364,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[LAntonino_p01_25.png]]` | Lecture slide / observational figure from P01 covering Lecture 01: Reading the CMD I | Lecture 01: Reading the CMD I |
 
 ### Lecture 02: Reading the CMD II — Isochrone Fitting, Turnoff Age, and Distance Modulus
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -370,6 +400,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 03: Reading the CMD III — Chemical Composition, Metallicity, and Horizontal Branch
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[LAntonino_p03_01.png]]` | Lecture slide / observational figure from P03 covering Lecture 03: Reading the CMD III | Lecture 03: Reading the CMD III |
@@ -403,6 +434,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[Lecture03_p5-05.png]]` | Lecture slide / observational figure from P03 covering Lecture 03: Reading the CMD III | Lecture 03: Reading the CMD III |
 
 ### Lecture 04: Interstellar Reddening, Extinction Laws, and Galactic Assembly
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -441,6 +473,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 05: Ultra-Faint Dwarf Galaxies (UFDGs), Dark Matter Halos, and Pop III Remnants
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[L05_p05_UFDG-05.png]]` | Lecture slide / observational figure from P05 covering Lecture 05: Ultra-Faint Dwarf Galaxies (UFDGs), Dark Matter Halos, and Pop III Remnants | Lecture 05: Ultra-Faint Dwarf Galaxies (UFDGs), Dark Matter Halos, and Pop III Remnants |
@@ -475,6 +508,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[Lecture05pI_p5-05.png]]` | Lecture slide / observational figure from P05 covering Lecture 05: Ultra-Faint Dwarf Galaxies (UFDGs), Dark Matter Halos, and Pop III Remnants | Lecture 05: Ultra-Faint Dwarf Galaxies (UFDGs), Dark Matter Halos, and Pop III Remnants |
 
 ### Lecture 06: White Dwarf Cooling Sequences, Cosmochronology, and CIA Blue Turn
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -519,6 +553,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 07: Stellar Spectroscopy I — Atmospheric Stratification and Radiative Transfer
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[LAntonino_p07_01.png]]` | Lecture slide / observational figure from P07 covering Lecture 07: Stellar Spectroscopy I | Lecture 07: Stellar Spectroscopy I |
@@ -553,6 +588,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 08: Stellar Spectroscopy II — Equivalent Width, Line Broadening, and Curve of Growth
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[LAntonino_p08_01.png]]` | Lecture slide / observational figure from P08 covering Lecture 08: Stellar Spectroscopy II | Lecture 08: Stellar Spectroscopy II |
@@ -586,6 +622,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[Lecture08_p5-05.png]]` | Lecture slide / observational figure from P08 covering Lecture 08: Stellar Spectroscopy II | Lecture 08: Stellar Spectroscopy II |
 
 ### Lecture 09: Atmospheric Parameters (Teff, log g, [Fe/H], v_micro) and Alpha Elements
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -623,6 +660,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 10: Differential Reddening Mapping (Milone 2012 Method) and CMD De-reddening
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[LAntonino_p10_01.png]]` | Lecture slide / observational figure from P10 covering Lecture 10: Differential Reddening Mapping (Milone 2012 Method) and CMD De-reddening | Lecture 10: Differential Reddening Mapping (Milone 2012 Method) and CMD De-reddening |
@@ -656,6 +694,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[Lecture10_p5-05.png]]` | Lecture slide / observational figure from P10 covering Lecture 10: Differential Reddening Mapping (Milone 2012 Method) and CMD De-reddening | Lecture 10: Differential Reddening Mapping (Milone 2012 Method) and CMD De-reddening |
 
 ### Lecture 11: Binary Stars in Clusters, Sequence Elevation, and Mass Ratio Distribution
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -691,6 +730,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 12: Blue Stragglers (BSS), Collisional Channels, and Exotic Compact Binaries
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[LAntonino_p12_01.png]]` | Lecture slide / observational figure from P12 covering Lecture 12: Blue Stragglers (BSS), Collisional Channels, and Exotic Compact Binaries | Lecture 12: Blue Stragglers (BSS), Collisional Channels, and Exotic Compact Binaries |
@@ -724,6 +764,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[Lecture12_p5-05.png]]` | Lecture slide / observational figure from P12 covering Lecture 12: Blue Stragglers (BSS), Collisional Channels, and Exotic Compact Binaries | Lecture 12: Blue Stragglers (BSS), Collisional Channels, and Exotic Compact Binaries |
 
 ### Lecture 14: Population III Stars, Zero-Metallicity Nucleosynthesis, and Critical Metallicity
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -759,6 +800,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[Lecture14_p5-05.png]]` | Lecture slide / observational figure from P14 covering Lecture 14: Population III Stars, Zero-Metallicity Nucleosynthesis, and Critical Metallicity | Lecture 14: Population III Stars, Zero-Metallicity Nucleosynthesis, and Critical Metallicity |
 
 ### Lecture 15: Multiple Populations in Globular Clusters I — Discovery, Na-O and Mg-Al Anticorrelations
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -796,6 +838,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 16: Multiple Populations in Globular Clusters — Helium Enrichment and Polluter Scenarios
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[LAntonino_p16_01.png]]` | Lecture slide / observational figure from P16 covering Lecture 16: Multiple Populations in Globular Clusters | Lecture 16: Multiple Populations in Globular Clusters |
@@ -825,6 +868,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[LAntonino_p16_25.png]]` | Lecture slide / observational figure from P16 covering Lecture 16: Multiple Populations in Globular Clusters | Lecture 16: Multiple Populations in Globular Clusters |
 
 ### Lecture 17: Multiple Populations in Globular Clusters II — The Chromosome Map and Type I/II GCs
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -861,6 +905,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 18: Extended Main Sequence Turnoff (eMSTO), Stellar Rotation, and Split MS
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[L18_p05_eMSTO_phenomenon-05.png]]` | Extended main sequence turnoff diagnostic showing stellar rotation vs age spread | Lecture 18: Extended Main Sequence Turnoff (eMSTO), Stellar Rotation, and Split MS |
@@ -895,6 +940,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[Lecture18_p5-05.png]]` | Lecture slide / observational figure from P18 covering Lecture 18: Extended Main Sequence Turnoff (eMSTO), Stellar Rotation, and Split MS | Lecture 18: Extended Main Sequence Turnoff (eMSTO), Stellar Rotation, and Split MS |
 
 ### Lecture 19: The Galactic Bulge — Structure, Ancient Populations, and Decontamination
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -941,6 +987,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 20: Pre-Main Sequence Evolution, Hayashi/Henyey Tracks, and Young Clusters
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[LAntonino_p20_01.png]]` | Lecture slide / observational figure from P20 covering Lecture 20: Pre-Main Sequence Evolution, Hayashi/Henyey Tracks, and Young Clusters | Lecture 20: Pre-Main Sequence Evolution, Hayashi/Henyey Tracks, and Young Clusters |
@@ -970,6 +1017,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[LAntonino_p20_25.png]]` | Lecture slide / observational figure from P20 covering Lecture 20: Pre-Main Sequence Evolution, Hayashi/Henyey Tracks, and Young Clusters | Lecture 20: Pre-Main Sequence Evolution, Hayashi/Henyey Tracks, and Young Clusters |
 
 ### Lecture 21: Extragalactic Stellar Populations, Resolved Systems, and JWST Frontiers
+
 
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
@@ -1001,6 +1049,7 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 
 ### Lecture 22: Course Synthesis, Open Problems in Multiple Populations, and Oral Exam Framework
 
+
 | Image Asset | Description & Diagnostic Utility | Primary Zettel Note |
 |---|---|---|
 | `![[LAntonino_p22_01.png]]` | Lecture slide / observational figure from P22 covering Lecture 22: Course Synthesis, Open Problems in Multiple Populations, and Oral Exam Framework | Lecture 22: Course Synthesis, Open Problems in Multiple Populations, and Oral Exam Framework |
@@ -1012,19 +1061,23 @@ Every single figure, CMD diagram, and lecture slide extracted from Prof. Antonin
 | `![[LAntonino_p22_08.png]]` | Lecture slide / observational figure from P22 covering Lecture 22: Course Synthesis, Open Problems in Multiple Populations, and Oral Exam Framework | Lecture 22: Course Synthesis, Open Problems in Multiple Populations, and Oral Exam Framework |
 | `![[LAntonino_p22_09.png]]` | Lecture slide / observational figure from P22 covering Lecture 22: Course Synthesis, Open Problems in Multiple Populations, and Oral Exam Framework | Lecture 22: Course Synthesis, Open Problems in Multiple Populations, and Oral Exam Framework |
 
-
-
 ---
 
 ## Prof. Antonino Milone Oral Exam Defense Preparation Matrix
 
+
 This matrix contains the signature questions, blackboard derivations, and trap points commonly probed by Prof. Antonino Milone during the oral exam:
 
 ### Question 1: Construction and Physics of the Chromosome Map
+
+
 - **Blackboard Prompt**: *Draw a chromosome map for a typical globular cluster (e.g. NGC 2808 or NGC 6752). Explain the definition of both pseudo-color axes, what stellar atmosphere chemistry they trace, and how they separate 1G from 2G stars.*
 - **Starting Equation**: 
+
   $$\Delta_{C\,F275W,F336W,F438W} = C_{\rm F275W,F336W,F438W} - C_{\rm fiducial}, \quad C = (m_{\rm F275W} - m_{\rm F336W}) - (m_{\rm F336W} - m_{\rm F438W})$$
+
   $$\Delta_{F275W,F814W} = (m_{\rm F275W} - m_{\rm F814W}) - (m_{\rm F275W} - m_{\rm F814W})_{\rm fiducial}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. Explain that on the Red Giant Branch (RGB), effective temperature $T_{\rm eff}$ is primarily governed by envelope opacity.
   2. F275W covers the OH molecular band (sensitive to Oxygen), F336W covers the NH molecular band (sensitive to Nitrogen), and F438W covers the CN and CH bands (sensitive to Carbon & Nitrogen).
@@ -1035,6 +1088,8 @@ This matrix contains the signature questions, blackboard derivations, and trap p
   - *Trap*: Confusing Type I and Type II GCs. Type I GCs show a single 1G cluster and an extended 2G tail (e.g. NGC 6752). Type II GCs (e.g. $\omega$ Cen, M22, NGC 1851) show a split chromosome map with two distinct parallel sequences, indicating an intrinsic spread in $[\text{Fe}/\text{H}]$ and $s$-process elements in addition to light-element variations!
 
 ### Question 2: The Milone et al. (2012) Differential Reddening Correction Method
+
+
 - **Blackboard Prompt**: *A globular cluster close to the Galactic plane exhibits an artificially broadened main sequence and RGB. How do you distinguish differential reddening from multiple populations or metallicity spreads? Outline your step-by-step procedure to correct it.*
 - **Derivation & Blackboard Walkthrough**:
   1. Define the reddening vector in the CMD plane $(V, B-V)$ or $(m_1, m_1 - m_2)$. The slope is $\frac{A_{m_1}}{E(m_1 - m_2)} = \frac{R_{m_1}}{R_{m_1} - R_{m_2}}$, which is determined strictly by the interstellar extinction law (e.g., Cardelli et al. 1989).
@@ -1042,12 +1097,14 @@ This matrix contains the signature questions, blackboard derivations, and trap p
   3. Construct a high signal-to-noise fiducial ridge line of the cluster sequence using stars in the least reddened subregion or cluster-wide medians.
   4. For every target star $i$ at position $(x_i, y_i)$, select its $N \sim 30-100$ nearest spatial neighbors within an angular radius $r_{\rm max}$.
   5. For each neighbor star, measure its offset from the fiducial ridge line along the reddening vector direction: $\Delta X = \vec{r}_{\rm star} \cdot \hat{u}_{\rm reddening}$.
-  6. Compute the median offset of the neighbors: $\overline{\Delta X}_i = {\rm median}(\{\Delta X_j\}_{j=1}^N)$.
+  6. Compute the median offset of the neighbors: $\overline{\Delta X}_i = {\rm median}(\\{\Delta X_j\\}_{j=1}^N)$.
   7. Correct the photometry of star $i$ by shifting it back along the reddening vector by $\overline{\Delta X}_i$.
 - **Professor Trap Points**:
   - *Trap*: Multiple populations shift stars *differently* in different colors (e.g., UV vs optical), whereas interstellar reddening shifts stars strictly along the universal dust extinction vector. Demonstrating that sequence broadening disappears in de-reddened optical CMDs but persists in UV pseudo-color CMDs proves the presence of intrinsic multiple populations.
 
 ### Question 3: Helium Enhancement and Horizontal Branch Morphology
+
+
 - **Blackboard Prompt**: *Why does helium enhancement shift the Main Sequence to the blue, and how does it explain the extreme blue horizontal branch tails observed in massive clusters like NGC 2808?*
 - **Derivation & Blackboard Walkthrough**:
   1. Mean molecular weight: $\mu^{-1} = 2X + \frac{3}{4}Y + \frac{1}{2}Z$. Increasing $Y$ at fixed $Z$ decreases the hydrogen mass fraction $X = 1 - Y - Z$, which increases $\mu$.
@@ -1059,19 +1116,27 @@ This matrix contains the signature questions, blackboard derivations, and trap p
   - *Trap*: Claiming that higher helium makes stars redder. He is a primary fuel for later stages, but during the MS, the $\mu$-increase drives higher core temperatures and hotter surfaces, making the star **bluer**!
 
 ### Question 4: Photometric Binary Fractions in Cluster CMDs
+
+
 - **Blackboard Prompt**: *Derive the magnitude displacement of an unresolved binary system on the CMD as a function of mass ratio $q = M_2/M_1$. How do you measure the cluster binary fraction?*
 - **Derivation & Blackboard Walkthrough**:
   1. Let star 1 have mass $M_1$ and luminosity $L_1$; star 2 have mass $M_2 \le M_1$ and luminosity $L_2$. Total luminosity is $L_{\rm bin} = L_1 + L_2 = L_1 (1 + L_2/L_1)$.
   2. Using the mass-luminosity relation $L \propto M^\alpha$ (where $\alpha \sim 3.5-4.0$ for MS stars), the luminosity ratio is $L_2/L_1 \approx (M_2/M_1)^\alpha = q^\alpha$.
   3. The combined magnitude is: 
+
      $$m_{\rm bin} = -2.5\log_{10}(L_{\rm bin}) + C = m_1 - 2.5\log_{10}(1 + q^\alpha)$$
+
   4. For an equal-mass binary ($q = 1$):
+
      $$\Delta m = -2.5\log_{10}(1 + 1) = -2.5\log_{10}(2) \approx -0.753\,{\rm mag}$$
+
   5. The binary sequence forms a parallel ridge shifted by exactly $0.753$ mag above the single-star main sequence in all passbands (since color $(m_1 - m_2)$ is unchanged for $q=1$).
   6. For $q < 1$, the binary shifts both in magnitude and slightly in color, filling the area between the single MS and the equal-mass binary sequence.
   7. The binary fraction $f_{\rm bin}$ is determined by defining a CMD box enclosing the binary locus ($q > 0.5$) and correcting for background field contamination and photometric error scattering.
 
 ### Question 5: White Dwarf Cosmochronology and the Mestel Cooling Law
+
+
 - **Blackboard Prompt**: *Derive Mestel's cooling law for degenerate white dwarfs: $\tau_{\rm cool} \propto L^{-5/7}$. Why does the observed WD cooling sequence terminate and turn blueward at faint magnitudes?*
 - **Derivation & Blackboard Walkthrough**:
   1. A white dwarf consists of a degenerate, isothermal carbon-oxygen core of mass $M$ and temperature $T_c$, surrounded by a thin non-degenerate radiative envelope.
@@ -1080,12 +1145,18 @@ This matrix contains the signature questions, blackboard derivations, and trap p
   4. Inverting for core temperature: $T_c \propto (L/M)^{2/7}$.
   5. Energy conservation requires $L = -\frac{dU}{dt} \propto -M \frac{dT_c}{dt}$.
   6. Substitute $T_c$: 
+
      $$L \propto -M \frac{d}{dt}\left[(L/M)^{2/7}\right] \propto -M^{5/7} L^{-5/7} \frac{dL}{dt} \implies L^{5/7} dt \propto -M^{5/7} dL$$
+
   7. Integrate from $t=0$ ($L \to \infty$) to cooling time $\tau$:
+
      $$\tau_{\rm cool} \propto M^{5/7} L^{-5/7}$$
+
   8. **Blue Turn (CIA)**: At $T_{\rm eff} < 5000$ K, dense molecular hydrogen ($H_2$) in pure-H (DA) atmospheres undergoes collision-induced absorption ($H_2 - H_2$ and $H_2 - He$ dipole moments induced by collisions). CIA absorbs strongly in the infrared and red optical, forcing flux out through the blue optical window, causing the WD cooling track to hook sharply blueward on CMDs.
 
 ### Question 6: The Extended Main Sequence Turnoff (eMSTO) Debate
+
+
 - **Blackboard Prompt**: *Intermediate-age star clusters (1-2 Gyr) in the Magellanic Clouds exhibit broadened or split main sequence turnoffs. Compare the age spread hypothesis with the stellar rotation hypothesis. Which one is supported by observations?*
 - **Derivation & Blackboard Walkthrough**:
   1. If interpreted as an age spread, the observed turnoff width corresponds to $\Delta t \sim 200-500$ Myr, requiring prolonged star formation in clusters that have modest masses ($10^4 - 10^5 M_\odot$).
@@ -1096,10 +1167,10 @@ This matrix contains the signature questions, blackboard derivations, and trap p
   6. Furthermore, rotational mixing brings fresh hydrogen into the core, extending the main sequence lifetime and shifting the turnoff point to higher luminosities.
   7. Decisive evidence: High-resolution spectroscopy (e.g. Bastian et al., Milone et al.) demonstrates that stars on the red side of the split MS are rapid rotators ($v\sin i > 150-200$ km/s), while stars on the blue side are slow rotators ($v\sin i < 80$ km/s), decisively confirming the stellar rotation paradigm!
 
-
 ---
 
 ## Essential Stellar Astrophysics Formulas Quick Sheet
+
 
 | Quantity / Law | Mathematical Expression | Key Physical Variables & Constants |
 |---|---|---|

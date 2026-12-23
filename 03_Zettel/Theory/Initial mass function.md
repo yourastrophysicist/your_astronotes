@@ -7,29 +7,40 @@ the **initial mass function (IMF)**, denoted $\xi(M)$, is the empirical or theor
 ## formal mathematical definition
 
 the linear mass function is defined such that:
+
 $$dN = \xi(M)\,dM$$
+
 represents the number of stars formed with masses in the interval $[M, M + dM]$. the total stellar mass formed in the population is:
+
 $$M_{\rm tot} = \int_{M_{\rm low}}^{M_{\rm high}} M\,\xi(M)\,dM$$
+
 where standard integration bounds span $M_{\rm low} \approx 0.08\,M_\odot$ (the hydrogen-burning limit) to $M_{\rm high} \approx 100\text{--}150\,M_\odot$ (the Eddington radiation-pressure stability limit).
 
 in logarithmic mass coordinates:
+
 $$dN = \xi_L(\log_{10} M)\,d\log_{10} M \implies \xi_L(\log_{10} M) = \ln(10)\,M\,\xi(M)$$
+
 a single power-law $\xi(M) \propto M^{-\alpha}$ corresponds to $\xi_L(\log_{10} M) \propto M^{-\Gamma}$ with index $\Gamma = \alpha - 1$.
 
 ## canonical analytical forms
 
 ### 1. Salpeter (1955) single power-law
 the empirical benchmark, derived from local solar-neighborhood field stars ($0.4 \le M/M_\odot \le 10$):
+
 $$\xi(M) = A\,M^{-\alpha} \quad \text{with} \quad \alpha = 2.35 \quad (\Gamma = 1.35)$$
+
 - **limitation**: extrapolating $\alpha = 2.35$ down to $0.08\,M_\odot$ severely overpredicts the count of low-mass M-dwarfs, inflating the mass-to-light ratio $\Upsilon$ by roughly a factor of two relative to modern constraints.
 
 ### 2. Kroupa (2001) broken power-law
 corrects the low-mass overprediction by introducing three distinct mass regimes across Galactic open clusters and field populations:
+
 $$\xi(M) \propto \begin{cases} M^{-0.3} & 0.01 \le M/M_\odot < 0.08 \quad (\text{substellar / brown dwarf regime}) \\ M^{-1.3} & 0.08 \le M/M_\odot < 0.5 \quad (\text{low-mass flattening}) \\ M^{-2.3} & M/M_\odot \ge 0.5 \quad (\text{Salpeter-like high-mass slope}) \end{cases}$$
 
 ### 3. Chabrier (2003) log-normal + power-law
 combines a log-normal distribution at the sub-solar peak with a Salpeter power-law tail for massive stars. currently the universal standard in cosmological simulations and SED-fitting pipelines (FAST, Prospector, BAGPIPES, CIGALE):
+
 $$\xi_L(\log_{10} M) \propto \begin{cases} \exp\!\left[-\frac{(\log_{10} M - \log_{10} M_c)^2}{2\,\sigma^2}\right] & M \le 1.0\,M_\odot \\ M^{-1.3} & M > 1.0\,M_\odot \end{cases}$$
+
 with characteristic mass $M_c \approx 0.08\,M_\odot$ (or $0.20\,M_\odot$ for single stars) and dispersion $\sigma \approx 0.55\text{--}0.69$.
 
 ## IMF vs PDMF distinction
@@ -46,15 +57,21 @@ for a stellar system of age $t$:
 
 1. **stellar mass estimates ($M_\ast$)**:
    because low-mass stars contribute virtually all the mass but almost none of the light, the assumed low-mass turnover dictates the stellar mass-to-light ratio:
+
    $$\Upsilon_{\rm Salpeter} \approx 1.6\text{--}1.8\,\Upsilon_{\rm Chabrier} \implies \log_{10} M_{*,{\rm Salpeter}} \approx \log_{10} M_{*,{\rm Chabrier}} + 0.24\,\text{dex}$$
+
    every published galaxy stellar mass is strictly conditional on the assumed IMF.
 2. **star formation rate calibrations**:
    the ionizing photon production rate ($h\nu > 13.6$ eV) is generated almost exclusively by O-stars ($M \gtrsim 20\,M_\odot$). for a Salpeter IMF ($0.1\text{--}100\,M_\odot$):
+
    $$Q(\mathrm{H\,I}) \approx 9 \times 10^{46}\,\text{photons/s per } M_\odot/\text{yr}$$
+
    switching to a Chabrier IMF increases the number of O stars per solar mass formed, lowering the inferred SFR for a given observed $\mathrm{H}\alpha$ flux: $\mathrm{SFR}_{\rm Chabrier} \approx 0.63\,\mathrm{SFR}_{\rm Salpeter}$.
 3. **chemical enrichment & supernova rates**:
    the high-mass slope sets the number of core-collapse supernovae per solar mass formed:
+
    $$k_{\rm CC} = \frac{\int_{8}^{100} \xi(M)\,dM}{\int_{0.1}^{100} M \xi(M)\,dM} \approx 0.007\text{--}0.010\,\mathrm{SNe}/M_\odot$$
+
    controlling cosmic metal enrichment rates.
 
 ## universality vs environmental variation

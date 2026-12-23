@@ -9,9 +9,11 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 17-31) (inc
 ## the Planck law
 
 the spectral radiance of a blackbody at temperature $T$:
+
 $$B_\nu(T) = \frac{2h\nu^3}{c^2}\,\frac{1}{e^{h\nu/k_BT} - 1}$$
 
 or equivalently in wavelength:
+
 $$B_\lambda(T) = \frac{2hc^2}{\lambda^5}\,\frac{1}{e^{hc/\lambda k_BT} - 1}$$
 
 (use Jacobian $\lvert d\nu/d\lambda\rvert = c/\lambda^2$ to convert.)
@@ -30,6 +32,7 @@ these were the original 19th-century formulae, each correct in its limit but fai
 ## Wien's displacement law
 
 the peak of $B_\nu(T)$ at frequency $\nu_{\rm max}$ satisfies $\nu_{\rm max}/T =$ const, and similarly for $\lambda_{\rm max}$:
+
 $$\boxed{\, \lambda_{\rm max} T = b = 2.898 \times 10^{-3}\,\text{m K}\,}$$
 
 so increasing $T$ shifts the peak to **shorter wavelengths**. examples:
@@ -43,12 +46,15 @@ the peak in $\nu$ vs in $\lambda$ corresponds to slightly different temperatures
 ## Stefan-Boltzmann
 
 integrating $B_\nu(T)$ over all frequencies and over a hemisphere of solid angle (factor of $\pi$ for a Lambertian emitter):
+
 $$F_{\rm tot} = \int_0^\infty\!\int B_\nu(T) \cos\theta\, d\Omega\, d\nu = \pi\int B_\nu(T)\, d\nu = \sigma_{SB}\, T^4$$
 
 with the Stefan-Boltzmann constant
+
 $$\sigma_{SB} = \frac{2\pi^5 k_B^4}{15 h^3 c^2} = 5.67 \times 10^{-8}\,\text{W m}^{-2}\,\text{K}^{-4}$$
 
 so the **flux per unit surface** of a blackbody scales as $T^4$. for a star of radius $R$:
+
 $$L = 4\pi R^2 \sigma_{SB}\, T_{\rm eff}^4$$
 
 with $T_{\rm eff}$ defined by this relation (the "effective temperature"). this is the workhorse formula linking observables (luminosity, radius, temperature) for stars.
@@ -56,7 +62,9 @@ with $T_{\rm eff}$ defined by this relation (the "effective temperature"). this 
 ## why hot massive stars dominate luminosity
 
 the Stefan-Boltzmann scaling $L \propto R^2 T^4$ is much steeper in $T$ than in $R$. on the main sequence, $R$ scales weakly with mass while $T$ scales strongly:
+
 $$L \propto M^{3.5}$$
+
 (approximately, for $M > M_\odot$).
 
 so even though massive stars are rare ([[Initial mass function]]), their per-star luminosity is enormous. integrated over an SSP, the bolometric light is dominated by the most massive stars currently alive.

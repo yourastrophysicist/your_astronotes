@@ -22,11 +22,15 @@ tags:
 
 ## The convolution (slides 33 to 36)
 CNNs are networks for data on a grid, 1D for time series, 2D for images. In at least one layer the matrix product is replaced by a convolution. With an image $I$ and a kernel $K$ of size $k \times k$, the operation used in practice (no kernel flipping, so strictly a cross-correlation, slide 34) is
+
 $$S(i, j) = \sum_{m=0}^{k-1}\sum_{n=0}^{k-1} I(i+m,\, j+n)\, K(m, n)$$
+
 - Element-wise product of the kernel with the patch under it, then the sum. Slide the kernel by one (the **stride**) and repeat.
 - **"Valid" output size** for an $N \times N$ input, $(N - k)/s + 1$ per side.
 - **Worked example (slide 35, checked).** Input rows $(0,1,2), (3,4,5), (6,7,8)$, kernel rows $(0,1), (2,3)$.
-$$0\cdot0 + 1\cdot1 + 3\cdot2 + 4\cdot3 = 19, \quad 1\cdot0 + 2\cdot1 + 4\cdot2 + 5\cdot3 = 25, \quad 37, \quad 43$$
+
+  $$0\cdot0 + 1\cdot1 + 3\cdot2 + 4\cdot3 = 19, \quad 1\cdot0 + 2\cdot1 + 4\cdot2 + 5\cdot3 = 25, \quad 37, \quad 43$$
+
 - For RGB images the kernel has one slice per channel and the products are summed over channels (slide 36).
 - In the network the kernel entries are **weights learned in training**. The same kernel is used at every position (weight sharing), so a convolution layer has far fewer parameters than a fully connected one.
 

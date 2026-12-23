@@ -22,17 +22,22 @@ Schechter proposes a simple three-parameter analytic function that accurately fi
 **Fundamental postulate**: motivated by the approximately self-similar, hierarchical character of galaxy formation, the number density of galaxies per unit luminosity interval is proposed to follow a power law modulated by an exponential cutoff at a characteristic luminosity scale $L^\ast$.
 
 **Schechter luminosity function**:
+
 $$\Phi(L)\,dL = \Phi^*\left(\frac{L}{L^*}\right)^{\alpha}\exp\left(-\frac{L}{L^*}\right)\frac{dL}{L^*}$$
+
 where:
 - $\Phi^\ast$ is the overall normalization (number density per unit volume, at $L\sim L^\ast$)
 - $L^\ast$ is the characteristic luminosity marking the transition from power-law to exponential decline
 - $\alpha$ is the faint-end power-law slope (typically $\alpha\sim-1$ to $-1.5$ for field galaxies, steeper/more negative for cluster dwarf populations)
 
 **Equivalent magnitude-space form**, since $L/L^\ast = 10^{-0.4(M-M^\ast)}$:
+
 $$\Phi(M)\,dM = 0.4\ln(10)\,\Phi^*\,10^{0.4(\alpha+1)(M^*-M)}\exp\left[-10^{0.4(M^*-M)}\right]\,dM$$
 
 **Total number and luminosity density**, obtained by integrating $\Phi(L)$ over the full luminosity range, expressible in closed form via the incomplete Gamma function:
+
 $$n_{\mathrm{tot}} = \int_0^\infty \Phi(L)\,dL = \Phi^*\,\Gamma(\alpha+1), \qquad \rho_L = \int_0^\infty L\,\Phi(L)\,dL = \Phi^* L^*\,\Gamma(\alpha+2)$$
+
 where $\Gamma(x)$ is the Gamma function — the total number density integral converges only for $\alpha>-1$, while the luminosity density integral converges for $\alpha>-2$, so a sufficiently steep faint-end slope ($\alpha\le-1$) implies a formally divergent total galaxy number count, requiring an observationally or physically motivated low-luminosity truncation.
 
 **Asymptotic regimes**:

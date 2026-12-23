@@ -15,6 +15,7 @@ these methods consistently give a total matter density several times the baryon 
 ## the answer
 
 from Planck 2018:
+
 $$\boxed{\,\Omega_m = 0.315 \pm 0.007, \quad \Omega_{dm} h^2 = 0.120 \pm 0.001\,}$$
 
 so the matter density is about **five times the baryon density**. *most of the matter in the universe is not baryons.* dark matter is some new particle species (or species).
@@ -26,9 +27,11 @@ so the matter density is about **five times the baryon density**. *most of the m
 ## evidence on galactic scales - rotation curves
 
 textbook argument. for a circular orbit at radius $r$ inside a spherical mass distribution $M(r)$:
+
 $$V^2(r) = \frac{GM(r)}{r}$$
 
 if all the mass is luminous and concentrated in a stellar disk, then beyond the disk edge $r_\ast$ the enclosed mass is constant and the velocity drops:
+
 $$V(r) \propto \frac{1}{r^{1/2}} \qquad \text{(Keplerian fall-off)}$$
 
 ![intro-18](../../assets/images/intro-18.png)
@@ -38,6 +41,7 @@ what we *observe* is completely different. neutral hydrogen (21-cm) observations
 ### measuring rotation curves
 
 a galaxy is parametrized by its center, systemic velocity $V_{sys}$, circular velocity $V(R)$, inclination $i$, azimuth $\theta$:
+
 $$V_{obs}(\xi, \eta) = V_{sys} + V(R)\cos\theta\sin i$$
 
 ![intro-19](../../assets/images/intro-19.png)

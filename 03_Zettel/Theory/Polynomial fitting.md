@@ -11,6 +11,7 @@ a special case of [[General linear least squares\|general linear LSQ]] with $\ph
 $$y(x) = \theta_0 + \theta_1 x + \theta_2 x^2 + \cdots + \theta_M x^M$$
 
 design matrix is the **Vandermonde matrix**:
+
 $$A_{ik} = x_i^k, \quad A = \begin{pmatrix} 1 & x_0 & x_0^2 & \cdots & x_0^M \\ 1 & x_1 & x_1^2 & \cdots & x_1^M \\ \vdots & & & & \vdots \\ 1 & x_{N-1} & x_{N-1}^2 & \cdots & x_{N-1}^M \end{pmatrix}$$
 
 solve $A^T A \boldsymbol\theta = A^T \mathbf{y}$ as usual.
@@ -88,6 +89,7 @@ for M in range(1, 10):
 penalize model complexity:
 
 $$\text{AIC} = 2M - 2\ln L_{\max}$$
+
 $$\text{BIC} = M \ln N - 2\ln L_{\max}$$
 
 minimum-AIC or minimum-BIC over $M$ picks a sensible degree.

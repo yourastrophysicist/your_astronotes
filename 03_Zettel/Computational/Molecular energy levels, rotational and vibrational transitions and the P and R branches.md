@@ -17,17 +17,23 @@ tags:
 
 ## Bohr model (slides 31 to 33)
 Stationary states radiate nothing. A transition from $E_k$ to $E_j < E_k$ emits $E_k - E_j = h\tilde\nu$. With $L = n h/2\pi$,
+
 $$E_n = -\frac{me^4}{8\epsilon_0^2h^2n^2} = -\frac{R_H hc}{n^2}, \qquad \nu = R_H\left(\frac{1}{j^2} - \frac{1}{k^2}\right),$$
+
 $R_H = 1.097\times10^5\ {\rm cm^{-1}}$. Slide 33 shows the Lyman, Balmer and Paschen series.
 
 ## Rotation (slide 34)
 Rigid rotor, $L = (h/2\pi)\sqrt{J(J+1)}$, so
+
 $$E_J = BhcJ(J+1), \qquad B = \frac{h}{8\pi^2 Ic},$$
+
 selection rule $\Delta J = \pm1$.
 
 ## Vibration and the bands (slides 35 to 36)
 Harmonic levels $E_\upsilon = h\tilde\nu_k(\upsilon_k + 1/2)$, and together $E_{\upsilon,J} = BhcJ(J+1) + h\tilde\nu_k(\upsilon_k+1/2)$. A vibrational jump comes with $\Delta J = \pm1$ with about equal probability,
+
 $$\nu = \nu_k + 2BJ', \ \ J' = 1,2,\dots \ (\Delta J = +1, \text{R branch}), \qquad \nu = \nu_k - 2B(J'+1), \ \ J' = 0,1,\dots \ (\Delta J = -1, \text{P branch}).$$
+
 So lines are spaced by about $2B$ on both sides of a gap at the band centre $\nu_k$, where the Q branch ($\Delta J = 0$) is missing for a simple diatomic.
 
 **Why it matters for atmospheres (mine).** Molecules like H$_2$O, CO$_2$, CH$_4$ and CO are identified in exoplanet spectra by these infrared bands, and line lists (ExoMol, HITRAN) are tables of exactly these transitions with their strengths $S$.

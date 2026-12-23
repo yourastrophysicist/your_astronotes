@@ -16,6 +16,7 @@ Total mechanical energy $E = T + V$:
 - Potential Energy $V = -G \sum_{i < j} \frac{m_i m_j}{\lvert \mathbf{r}_i - \mathbf{r}_j\rvert}$
 
 The relative energy variation between steps is defined as:
+
 $$\frac{\Delta E}{E(t)} = \frac{E(t+h) - E(t)}{E(t)}$$
 
 For a non-symplectic integrator like RK2 Midpoint, $\frac{\Delta E}{E}$ oscillates with time and exhibits a slow secular energy drift.

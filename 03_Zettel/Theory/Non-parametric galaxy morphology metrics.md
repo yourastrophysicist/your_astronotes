@@ -8,15 +8,21 @@ traditional visual morphological classification (Hubble tuning fork) is subjecti
 
 1. **Concentration ($C$)**:
    ratio of radii enclosing $80\%$ and $20\%$ of the total Petrosian flux:
+
    $$C = 5 \log_{10}\left( \frac{r_{80}}{r_{20}} \right)$$
+
    early-type ellipticals have $C > 4$; late-type spirals have $C < 3$.
 2. **Asymmetry ($A$)**:
    normalized difference between the original galaxy image $I$ and the image rotated by $180^\circ$ ($I_{180}$):
+
    $$A = \frac{\sum \lvert I - I_{180}\rvert - B_{180}}{2 \sum \lvert I\rvert}$$
+
    where $B_{180}$ is the background noise correction. high values ($A > 0.35$) identify ongoing mergers and gravitational interactions.
 3. **Smoothness / Clumpiness ($S$)**:
    difference between the original image and a smoothed version with filter width $\sigma = 0.2 r_{\text{petro}}$:
+
    $$S = 10 \frac{\sum (I - I_s) - B_s}{\sum \lvert I\rvert}$$
+
    measures star-forming clumps and H II regions; zero for smooth ellipticals.
 
 ## the gini coefficient and m20 system (lotz et al. 2004)

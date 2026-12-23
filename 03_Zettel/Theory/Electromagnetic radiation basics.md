@@ -14,13 +14,18 @@ almost all astrophysical information gathered from the cosmos arrives carried by
 
 electromagnetic radiation exhibits fundamental wave-particle duality:
 1. **as a classical wave**: an oscillating electric field $\vec{E}$ and magnetic field $\vec{B}$ propagating perpendicularly to each other and to the direction of propagation with the speed of light in vacuum $c \approx 2.99792 \times 10^8$ m/s:
+
    $$c = \lambda \nu$$
+
    where $\lambda$ is the wavelength and $\nu$ is the frequency.
 2. **as quantized particles (photons)**: discrete packets of energy $E$ and momentum $p$:
+
    $$\boxed{\, E = h\nu = \frac{hc}{\lambda}, \qquad p = \frac{E}{c} = \frac{h}{\lambda} \,}$$
+
    where $h \approx 6.626 \times 10^{-34}$ J s $\approx 4.136 \times 10^{-15}$ eV s is Planck's constant.
 
 useful rule of thumb for photon energy:
+
 $$E(\text{eV}) \approx \frac{1239.8}{\lambda(\text{nm})} \approx \frac{1.24}{\lambda(\mu\text{m})}$$
 
 ![radiative-03](../../assets/images/radiative-03.png)

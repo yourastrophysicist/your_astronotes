@@ -43,7 +43,7 @@ $$\mathbf{y} = A \boldsymbol\theta + \boldsymbol\epsilon$$
 
 with $\boldsymbol\epsilon$ the noise.
 
-minimize $\chi^2 = \\lvert \mathbf{y} - A\boldsymbol\theta\\rvert^2$. setting the gradient to zero:
+minimize $\chi^2 = \\\\lvert \mathbf{y} - A\boldsymbol\theta\\\\rvert^2$. setting the gradient to zero:
 
 $$A^T A \boldsymbol\theta = A^T \mathbf{y}$$
 
@@ -103,7 +103,7 @@ solve, recover the amplitudes and phases of each harmonic.
 three reasons:
 
 1. **physically motivated**: the data should be a sum of known physical components (multiple gaussian emission lines, multi-component blackbody)
-2. **better-conditioned**: orthogonal polynomials give a better-conditioned matrix than $\{1, x, x^2, x^3, \ldots\}$, especially for high-degree fits
+2. **better-conditioned**: orthogonal polynomials give a better-conditioned matrix than $\\{1, x, x^2, x^3, \ldots\\}$, especially for high-degree fits
 3. **easier interpretation**: each $\theta_k$ has a meaningful identity (line strength of feature $k$, harmonic amplitude $k$)
 
 ## numerical conditioning

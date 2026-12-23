@@ -28,17 +28,29 @@ Virgo is not a single virialized potential well, but rather an ongoing hierarchi
 ### Virial Mass Calculation
 Although Virgo is dynamically un-relaxed on cluster-wide scales, the core of Cluster A around M87 can be approximated in virial equilibrium.
 The line-of-sight velocity dispersion of galaxies within the central $1.5$ Mpc of M87 is
+
 $$\sigma_r \approx 760 \pm 40 \text{ km s}^{-1} = 7.6 \times 10^7 \text{ cm s}^{-1}$$
+
 The gravitational harmonic mean radius of the galaxy distribution is
+
 $$R_v \approx 1.5 \text{ Mpc} \approx 4.63 \times 10^{24} \text{ cm}$$
+
 Applying the Virial Theorem mass estimator
+
 $$M_{\rm vir} = \frac{3 \sigma_r^2 R_v}{G}$$
+
 Substituting numerical values
+
 $$M_{\rm vir} = \frac{3 \times (7.6 \times 10^7 \text{ cm s}^{-1})^2 \times (4.63 \times 10^{24} \text{ cm})}{6.674 \times 10^{-8} \text{ cm}^3 \text{ g}^{-1} \text{ s}^{-2}} \approx 1.2 \times 10^{48} \text{ g} \approx 6.0 \times 10^{14} M_\odot$$
+
 Independent determinations from X-ray hydrostatic equilibrium of the $2.5$ keV gas halo yield total enclosed masses of
+
 $$M(< 1.5 \text{ Mpc}) = (4.2 - 6.5) \times 10^{14} M_\odot$$
+
 The total optical luminosity is $L_B \approx 1.2 \times 10^{12} L_\odot$, giving an overall mass-to-light ratio of
+
 $$\left(\frac{M}{L}\right)_B \approx 350 - 500 M_\odot / L_\odot$$
+
 This confirms that like Coma, Virgo is heavily dominated by dark matter ($> 85\%$).
 
 ---
@@ -49,18 +61,25 @@ Because Virgo is dense enough to sustain an intracluster medium ($\rho_{\rm ICM}
 
 ### The Gunn & Gott (1972) Stripping Condition
 As a spiral galaxy of stellar surface mass density $\Sigma_\ast$ and cold gas surface density $\Sigma_g$ orbits through the ICM with velocity $v_{\rm rel}$, it experiences an aerodynamic ram pressure
+
 $$P_{\rm ram} = \rho_{\rm ICM} v_{\rm rel}^2$$
+
 The restoring gravitational force per unit area exerted by the galaxy's disk trying to retain the gas is
+
 $$F_{\rm grav} = 2 \pi G \Sigma_*(r) \Sigma_g(r)$$
+
 Stripping occurs at all radii $r$ where ram pressure exceeds the gravitational restoring force
+
 $$P_{\rm ram} > 2 \pi G \Sigma_*(r) \Sigma_g(r)$$
 
 ### Observable Signatures of Stripping in Virgo Spirals
 1. Truncated H I Disks - In field spirals, neutral atomic gas ($H\text{ I}$) extends to $1.5 - 2.0$ times the optical stellar radius ($R_{\rm HI} > R_{25}$). In Virgo cluster spirals, $H\text{ I}$ is heavily stripped from the outer disk inward, producing sharply truncated gas disks where $R_{\rm HI} < 0.3 - 0.5 R_{25}$ while the stellar disk remains completely undisturbed (e.g. NGC 4522, NGC 4402).
 2. Asymmetric Gas Tails and Bow Shocks - Very Large Array (VLA) VIVA survey (Virgo Cluster Survey of Emission-line Stars) images reveal long, one-sided tails of stripped neutral hydrogen gas stretching tens of kiloparsecs behind infalling galaxies, pointing away from the cluster center M87.
 3. H I Deficiency - The H I deficiency parameter is defined as
-$$\text{Def}_{\rm HI} \equiv \log_{10}[M_{\rm HI, exp}(D_{25}, T)] - \log_{10}[M_{\rm HI, obs}]$$
-where $M_{\rm HI, exp}$ is the expected gas mass for an isolated field galaxy of identical optical diameter and morphological type. Spirals in the core of Virgo exhibit $\text{Def}_{\rm HI} \approx 0.5 - 1.2$, indicating that up to $90\%$ of their initial gas reservoirs have been stripped.
+
+   $$\text{Def}_{\rm HI} \equiv \log_{10}[M_{\rm HI, exp}(D_{25}, T)] - \log_{10}[M_{\rm HI, obs}]$$
+
+   where $M_{\rm HI, exp}$ is the expected gas mass for an isolated field galaxy of identical optical diameter and morphological type. Spirals in the core of Virgo exhibit $\text{Def}_{\rm HI} \approx 0.5 - 1.2$, indicating that up to $90\%$ of their initial gas reservoirs have been stripped.
 4. Quenching and the Spiral-to-S0 Transformation - Once cold interstellar gas is stripped by ram pressure, star formation halts on a rapid timescale ($\tau < 0.5$ Gyr). As the disk fades and its spiral arms dissolve, the galaxy transforms morphologically into an anemic spiral or a lenticular (S0) galaxy.
 
 ---

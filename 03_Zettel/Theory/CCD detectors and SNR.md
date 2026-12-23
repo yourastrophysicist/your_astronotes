@@ -15,6 +15,7 @@ a CCD pixel is a **MOS capacitor**: a silicon substrate with an insulating SiO$_
 a photon with energy $E_\gamma > E_{\rm gap}^{\rm Si} = 1.12$ eV (i.e. $\lambda < 1100$ nm) has a chance of producing an electron-hole pair. the electron drifts into the well, the hole is swept away. each detected photon gives **one electron** in the well. CCD silicon is not good at counting visible photons twice.
 
 the probability that a photon produces an electron and that the electron survives to be counted is the **quantum efficiency** $\eta(\lambda)$:
+
 $$\eta(\lambda) \equiv \frac{N_{\rm electrons}}{N_{\rm photons}}$$
 
 modern back-illuminated thinned scientific CCDs have $\eta > 0.9$ across most of the visible. front-illuminated CCDs lose photons to the polysilicon gate, especially in the blue. the QE curve has hard cutoffs: at the blue end from the gate absorption (or from glass in the optics), at the red end from silicon transparency past $\sim 1100$ nm.
@@ -50,7 +51,9 @@ an exposure produces a count $N$ on a pixel. four independent sources contribute
 4. **read noise**, $\sigma_{\rm RN}^2$ per pixel per readout. independent of exposure time.
 
 each source is independent of the others (good approximation), so variances add:
+
 $$\sigma_{\rm total}^2 = N_* + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)$$
+
 where $n_{\rm pix}$ is the number of pixels in the source aperture. (the source noise term $N_\ast$ already integrates over the aperture. the per-pixel terms get multiplied by $n_{\rm pix}$.)
 
 ---
@@ -74,21 +77,29 @@ the CCD equation has three asymptotic regimes, each with a different scaling of 
 ### source-limited (bright objects)
 
 $N_\ast \gg n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)$. the source itself dominates the noise.
+
 $${\rm SNR} \approx \sqrt{N_*} = \sqrt{R_* t}$$
+
 to double SNR, quadruple exposure time. typical for bright stars, photometric standards.
 
 ### sky-limited (most science)
 
 $N_\ast \ll n_{\rm pix} N_{\rm sky}$, which is the case for most extragalactic and faint-star science.
+
 $${\rm SNR} \approx \frac{N_*}{\sqrt{n_{\rm pix} N_{\rm sky}}} = \frac{R_* t}{\sqrt{n_{\rm pix} R_{\rm sky} t}} \propto \sqrt{t}$$
+
 SNR still grows as $\sqrt{t}$, but with a worse prefactor than source-limited. you can also improve by reducing $n_{\rm pix}$ (smaller aperture, but then you lose source flux too) or going to a darker site.
 
 ### read-noise-limited (short exposures, IR, photon-counting)
 
 $\sigma_{\rm RN}^2 \gg N_{\rm sky} + N_d$, typical when sky is very low (NIR with cold instrument, narrow-band imaging) or the exposure is short (high-speed photometry).
+
 $${\rm SNR} \approx \frac{N_*}{\sqrt{n_{\rm pix}}\,\sigma_{\rm RN}} \propto t$$
+
 SNR scales **linearly** with $t$ here, not $\sqrt{t}$. so if you take $K$ short exposures of total time $t$, you accumulate $K$ independent reads of read noise:
+
 $${\rm SNR}_K \approx \frac{R_* t}{\sqrt{K n_{\rm pix}}\,\sigma_{\rm RN}}$$
+
 which is $\sqrt{K}$ worse than one long exposure of duration $t$. **this is why you take long exposures**: in the read-noise-limited regime, fewer reads = more SNR for the same shutter-open time.
 
 ---
@@ -102,7 +113,7 @@ target: a galaxy with rate $R_\ast = 5$ e$^-$/s in your aperture, sky $R_{\rm sk
 - $N_d = 0.01 \cdot 600 = 6$ e$^-$/pixel (negligible)
 - $\sigma_{\rm RN}^2 = 25$ e$^-$/pixel (negligible)
 
-$${\rm SNR} = \frac{3000}{\sqrt{3000 + 20(6000 + 6 + 25)}} = \frac{3000}{\sqrt{3000 + 120620}} = \frac{3000}{\sqrt{123620}} \approx \frac{3000}{352} \approx 8.5$$
+  $${\rm SNR} = \frac{3000}{\sqrt{3000 + 20(6000 + 6 + 25)}} = \frac{3000}{\sqrt{3000 + 120620}} = \frac{3000}{\sqrt{123620}} \approx \frac{3000}{352} \approx 8.5$$
 
 interpretation: this is sky-limited (sky $\gg$ source). to double SNR I would need $4\times$ the integration time, or a darker site, or a smaller aperture (tighter PSF).
 

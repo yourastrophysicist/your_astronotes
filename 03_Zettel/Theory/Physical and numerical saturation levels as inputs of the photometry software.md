@@ -25,6 +25,7 @@ tags:
 - **Numerical saturation.** A 16 bit converter writes at most $2^{16} = 65\,536$. A signal that would be $2^{18}$ is recorded as $2^{16}$. The counts are capped, and a cut through the star along one row shows a flat top near 65 000 ADU.
 
 In ADU the usable ceiling is the lower of the two,
+
 $$N_{\rm sat} = \min\!\left(\frac{N_{\rm FW}}{g},\ 2^{n}\right).$$
 
 ## Why the software needs them

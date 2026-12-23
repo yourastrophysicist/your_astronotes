@@ -18,12 +18,15 @@ The histogram of the accepted $x$ follows $f$.
 ## Acceptance rate
 
 The fraction of accepted trials is the area under $f$ divided by the area under the envelope,
+
 $$\eta = \frac{\int f(x)\,dx}{\int M g(x)\,dx}.$$
+
 To get $N_{\rm acc}$ useful points you need $N_{\rm acc}/\eta$ trials. With $\eta = 0.5$, 10,000 points cost 20,000 draws. With $\eta = 0.1$, 100,000.
 
 ## In $d$ dimensions
 
 The ratio becomes a volume under $f$ over the volume of the enclosing hyperbox, and it falls exponentially with $d$. His picture is a circle in a square, then a sphere in a cube, and so on. For a ball of radius $r$ inside the cube of side $2r$,
+
 $$\frac{V_{\rm ball}}{V_{\rm cube}} = \frac{\pi^{d/2}}{2^d\,\Gamma\!\left(\frac d2 + 1\right)}.$$
 
 | $d$ | $V_{\rm ball}/V_{\rm cube}$ |

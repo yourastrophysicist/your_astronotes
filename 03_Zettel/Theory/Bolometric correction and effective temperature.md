@@ -9,7 +9,9 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 73-78) (bol
 ## bolometric magnitude
 
 defined from the total radiative output:
+
 $$M_{\rm bol} = -2.5 \log_{10}(L/L_0)$$
+
 with $L_0 = 3.0128 \times 10^{28}$ W (IAU 2015) so that $M_{\rm bol,\odot} = +4.74$.
 
 bolometric magnitudes are **directly comparable to total power**, unlike single-band magnitudes which depend on filter and SED.
@@ -17,6 +19,7 @@ bolometric magnitudes are **directly comparable to total power**, unlike single-
 ## bolometric correction
 
 definition:
+
 $$\boxed{\, BC_X \equiv M_{\rm bol} - M_X \,}$$
 
 so $BC_V$ converts $M_V$ to $M_{\rm bol}$. by convention, $BC$ is **negative** for stars whose energy output peaks outside the V-band (e.g. very hot stars peak in UV, very cold stars in IR. in both cases $M_{\rm bol}$ is *more negative* than $M_V$, hence $BC < 0$).
@@ -36,6 +39,7 @@ bolometric corrections are tabulated as a function of $T_{\rm eff}$ and surface 
 ## effective temperature
 
 defined by the Stefan-Boltzmann formula:
+
 $$\boxed{\, L = 4\pi R^2 \sigma_{SB}\, T_{\rm eff}^4 \,}$$
 
 so $T_{\rm eff}$ is the temperature of a blackbody that would produce the **same bolometric flux per unit surface area** as the actual star. it is **not** the surface temperature in any literal thermodynamic sense. the photosphere has a $T(\tau)$ profile and $T_{\rm eff}$ is just the integral.

@@ -22,7 +22,8 @@ tags:
 ## The detector does not see colour
 - The response of a CCD **depends** on wavelength through $\mathrm{QE}(\lambda)$, but the output is one number per pixel. Two photons at 450 nm and 700 nm give two identical electrons.
 - Without a filter the image is grey. The count in a pixel is the integral over everything the detector accepts,
-$$N_e = t_{\rm exp}\,A \int \frac{F_\lambda}{hc/\lambda}\,\mathrm{QE}(\lambda)\,d\lambda .$$
+
+  $$N_e = t_{\rm exp}\,A \int \frac{F_\lambda}{hc/\lambda}\,\mathrm{QE}(\lambda)\,d\lambda .$$
 
 ## Two ways to get colour
 | | astronomical camera | phone or commercial camera |

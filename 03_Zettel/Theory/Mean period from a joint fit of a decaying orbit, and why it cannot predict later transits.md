@@ -22,9 +22,13 @@ tags:
 
 ## Derivation
 Let the period change by a constant amount per orbit, $P' \equiv \mathrm{d}P/\mathrm{d}E$. The transit times are
+
 $$T(E) = T_0 + P_0E + \tfrac12P'E^2 .$$
+
 A model with a constant period fitted to two groups of transits at epochs $E_1$ and $E_2$ has only one slope that passes through both,
+
 $$\bar P = \frac{T(E_2)-T(E_1)}{E_2-E_1} = P_0 + \tfrac12P'(E_1+E_2),$$
+
 which is the instantaneous period at the midpoint $(E_1+E_2)/2$.
 
 ## Our numbers

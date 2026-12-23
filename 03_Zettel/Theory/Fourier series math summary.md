@@ -38,15 +38,18 @@ note the symmetric $2\pi$ in the exponents. some conventions put $2\pi$ only on 
 $\widehat{\alpha f + \beta g} = \alpha \hat f + \beta \hat g$.
 
 ### Parseval (energy conservation)
+
 $$\int \lvert f(x)\rvert^2 dx = \int \lvert \hat f(k)\rvert^2 dk$$
 
 physically: total signal energy in time domain equals total energy in frequency domain.
 
 ### convolution theorem
 the convolution
+
 $$(f * g)(x) = \int f(y) g(x - y) dy$$
 
 becomes pointwise multiplication in Fourier space:
+
 $$\widehat{f * g}(k) = \hat f(k) \cdot \hat g(k)$$
 
 this is *the* most consequential theorem of signal processing. it turns expensive convolutions into cheap multiplications via FFT.

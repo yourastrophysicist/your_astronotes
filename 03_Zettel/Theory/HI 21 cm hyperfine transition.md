@@ -17,6 +17,7 @@ $$\Delta E_{\text{hf}} = \frac{8}{3} g_I \frac{m_e}{m_p} \alpha^4 m_e c^2 \appro
 frequency and wavelength:
 
 $$\nu_0 = \frac{\Delta E_{\text{hf}}}{h} = 1420.405751768\text{ MHz}$$
+
 $$\lambda_0 = \frac{c}{\nu_0} = 21.106114054\text{ cm}$$
 
 equivalent excitation temperature:

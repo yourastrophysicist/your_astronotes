@@ -23,7 +23,9 @@ tags:
 ## The argument of the lecture
 - Many molecules are already identified in exoplanet atmospheres (water, $\mathrm{CO_2}$, CO and others), and people look for those related to life.
 - **Ozone** is the classic case. $\mathrm{O_3}$ is unstable, yet the atmosphere of the Earth is rich in it because biology produces $\mathrm{O_2}$, which keeps replenishing the ozone.
-$$\mathrm{O_2} + h\nu \to 2\,\mathrm{O}, \qquad \mathrm{O} + \mathrm{O_2} + M \to \mathrm{O_3} + M$$
+
+  $$\mathrm{O_2} + h\nu \to 2\,\mathrm{O}, \qquad \mathrm{O} + \mathrm{O_2} + M \to \mathrm{O_3} + M$$
+
 - Chlorophyll would be a nice target but is much harder to identify.
 - **Caution.** There have been many claims of molecules related to life, and most were withdrawn because the statistical significance was not high.
 - Most of these molecules can also be made by **natural processes with no life**. So the useful question is how many such molecules are present together, and at what temperature and pressure and in what kind of atmosphere.
@@ -37,8 +39,10 @@ $$\mathrm{O_2} + h\nu \to 2\,\mathrm{O}, \qquad \mathrm{O} + \mathrm{O_2} + M \t
 - Life on Earth uses almost only one handedness, with left-handed amino acids at the level of 95% or more. Nobody knows why.
 - So finding complex organic molecules is not enough. Finding that most of them have **one orientation** could be a much stronger hint of a biological process.
 - Enantiomeric excess of a mixture with fractions $f_L$ and $f_R$
-$$ee = \frac{f_L - f_R}{f_L + f_R},$$
-with $ee = 0$ for a racemic mixture and $ee \to 1$ for terrestrial biology.
+
+  $$ee = \frac{f_L - f_R}{f_L + f_R},$$
+
+  with $ee = 0$ for a racemic mixture and $ee \to 1$ for terrestrial biology.
 
 ## Take-home
 We can now identify many molecules that are associated with life, but deciding whether they have a natural origin or a biological one is the hard part.

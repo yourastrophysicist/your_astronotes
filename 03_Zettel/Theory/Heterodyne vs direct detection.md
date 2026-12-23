@@ -28,7 +28,9 @@ $$V_{\rm IF}(t) = V_{\text{IF}} \cos(2\pi \nu_{\rm IF} t + \Delta\phi), \quad \t
 **Key Physical Result**: Downconversion reduces the signal frequency from GHz to MHz/GHz range while **100% preserving the sky phase $\phi_{\text{sky}}$ and amplitude $V_0$**.
 
 - **Electronic Correlation**: Each antenna independently digitizes $V_{\rm IF}(t)$. The digital data streams are shipped (or transmitted over fiber) to a central digital correlator, which computes:
+
   $$\mathcal{V}_{ij} = \langle V_i(t) V_j^*(t) \rangle$$
+
 - **Baseline Freedom**: Because signals are digitized with atomic clocks (e.g. hydrogen masers), antennas can be separated by continental baselines (VLBI, EHT) without physical beam tunnels.
 
 ---
@@ -40,7 +42,9 @@ at optical/IR wavelengths ($\nu \sim 10^{14}-10^{15}\text{ Hz}$), no electronic 
 optical interferometers must therefore combine the *actual light waves* before detection:
 - Light from each telescope travels down real optical delay lines (evacuated tubes, precision mirrors) to a central beam combiner.
 - The light waves physically overlap at a beam splitter or fiber coupler, producing spatial or temporal interference fringes:
+
   $$I_{\text{detected}} = I_1 + I_2 + 2\sqrt{I_1 I_2} \lvert V\rvert \cos(\phi_{\text{optical}})$$
+
 - Detectors (CCDs, avalanche photodiodes) measure photon count intensities $I_{\text{detected}}$.
 
 ---

@@ -12,9 +12,12 @@ given the ODE $\dot{\mathbf{y}} = \mathbf{f}(\mathbf{y}, t)$, integrate from $\m
 
 1. **Euler half-step** to start: $\mathbf{y}_1 = \mathbf{y}_0 + h \mathbf{f}(\mathbf{y}_0, t)$
 2. **midpoint loop** for $i = 1, 2, \ldots, n - 1$:
-$$\mathbf{y}_{i+1} = \mathbf{y}_{i-1} + 2h \mathbf{f}(\mathbf{y}_i, t + ih)$$
+
+   $$\mathbf{y}_{i+1} = \mathbf{y}_{i-1} + 2h \mathbf{f}(\mathbf{y}_i, t + ih)$$
+
 3. **smoothing step** at the end:
-$$\mathbf{y}(t + H) \approx \tfrac12 [\mathbf{y}_n + \mathbf{y}_{n-1} + h \mathbf{f}(\mathbf{y}_n, t + H)]$$
+
+   $$\mathbf{y}(t + H) \approx \tfrac12 [\mathbf{y}_n + \mathbf{y}_{n-1} + h \mathbf{f}(\mathbf{y}_n, t + H)]$$
 
 the smoothing step is the "modified" part. without it, the bare midpoint rule has both even and odd powers of $h$ in its error; with it, only even powers remain. this allows Richardson extrapolation in $h^2$ rather than $h$, doubling the convergence rate of each extrapolation level.
 

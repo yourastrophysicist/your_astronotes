@@ -15,9 +15,11 @@ the professor's framing (course notes, Section 2.5.3, pp. 2.31-2.36): "the proba
 $$P(z) = \tau(z) = \int_0^z n(z')\,\sigma(z')\,dr_{\rm prop}(z') \qquad [2.41]$$
 
 point-lens cross-section (Einstein ring):
+
 $$\sigma = \pi(D_D\theta_E)^2 = \frac{4\pi GM}{c^2}\frac{D_D D_{DS}}{D_S} \qquad [2.42]$$
 
 with amplification above $\mu$:
+
 $$\sigma(>\mu) = \frac{8\pi GMD}{c^2}\,\frac{\mu - \sqrt{\mu^2-1}}{\sqrt{\mu^2-1}} \;\xrightarrow{\mu\gg1}\; \frac{\pi(D_D\theta_E)^2}{\mu^2} \qquad [2.47]$$
 
 isothermal sphere (Peacock 1999, notes [2.48]): $\sigma(>\mu) \propto \sigma_v^4\,D^2\,4\pi/\mu^2$ for $\mu > 2$. in all cases $P(>\mu) \propto \mu^{-2}$ at high $\mu$.
@@ -28,7 +30,9 @@ isothermal sphere (Peacock 1999, notes [2.48]): $\sigma(>\mu) \propto \sigma_v^4
 2. **where lenses work best**: $\sigma \propto D = D_D D_{DS}/D_S \approx D_D(1 - D_D/D_S)$ (Euclidean approximation) vanishes at $D_D \to 0$ and $D_D \to D_S$ and peaks for $D_D \approx D_{DS}$: the lens is most effective halfway (p. 2.32). in practice lenses at $z \approx 0.3$-1 and sources at $z \gtrsim 1$-2.
 3. **population**: point lenses of mass $M$ with constant comoving density $n_0$, $n(z) = n_0(1+z)^3$, contributing $\Omega_D$; then $n\sigma \propto n M \propto \rho_D$ and the mass cancels: $\tau$ depends only on how much mass is in lenses.
 4. **integrate** with $dr_{\rm prop} = c\,dz/[H_0(1+z)\sqrt{1+\Omega z}]$ (Einstein-de Sitter-like, $\Lambda = 0$):
-$$\tau(z) \simeq \frac{3\Omega_D}{2}\int_0^{z_s}\frac{d_D d_{DS}}{d_S}\frac{1+z}{\sqrt{1+\Omega z}}\,dz, \qquad d \equiv H_0D/c \qquad [2.44]$$
+
+   $$\tau(z) \simeq \frac{3\Omega_D}{2}\int_0^{z_s}\frac{d_D d_{DS}}{d_S}\frac{1+z}{\sqrt{1+\Omega z}}\,dz, \qquad d \equiv H_0D/c \qquad [2.44]$$
+
 5. **number**: for $\Omega = 1$, $z_s = 3$, $d_Dd_{DS}/d_S \sim 1$: $\tau(z_s=3) \approx 0.5\,\Omega_D$ ([2.45]).
 6. **amplification-dependent cross-section**: invert [2.46] for $x = \beta/\theta_E$: $\beta^2(\mu) = 2\theta_E^2(\mu - \sqrt{\mu^2-1})/\sqrt{\mu^2-1}$, so $\sigma(>\mu) = \pi D_D^2\beta^2(\mu)$, which is [2.47].
 
@@ -44,7 +48,8 @@ at fixed $z_s$, a larger $\Omega_\Lambda$ (flat models) means a larger proper di
 
 - visible galaxy cores: $\Omega_D \approx 10^{-1}\Omega_{\rm gal} \approx 10^{-3}$ (with $\Omega_{\rm gal} \approx 0.01$), so $\tau \approx 5\times10^{-4}$: roughly one high-$z$ quasar in $10^3$-$10^4$ is strongly lensed (p. 2.32). Zwicky (1937) had estimated "of order of one per cent for a source at reasonably large redshift" (p. 2.4); the lower course estimate counts only the visible galaxy cores as lenses.
 - CLASS (Cosmic Lens All-Sky Survey, VLA + VLBA + MERLIN): a statistical sample of 8958 flat-spectrum radio sources, 13 lensed, a point-source lensing rate of 1 in $690 \pm 190$ (Browne et al. 2003; Mitchell et al. 2005 quoted in the notes). for flat models this gives
-$$\Omega_\Lambda = 0.69^{+0.31}_{-0.24} \quad (68\%) \qquad [2.50]$$
+
+  $$\Omega_\Lambda = 0.69^{+0.31}_{-0.24} \quad (68\%) \qquad [2.50]$$
 
 ## figures
 

@@ -53,12 +53,16 @@ $$\mathbb{V}[\ln\hat{\mathcal{Z}}] \sim \mathbb{V}[\ln\hat{X}_H] \sim \big(\sigm
 
 ## Single-run strand bootstrapping & posterior KLD stopping (slides 100 to 105, 148 to 153)
 
-Because one nested sampling run with $K$ live points is statistically equivalent to $K$ independent 1-live-point runs ("strands"), $\{\mathcal{L}_{(i)}^{(\cdot)}\} = \{\mathcal{L}_{(i)}^{(1)}\}, \{\mathcal{L}_{(i)}^{(2)}\}, \dots, \{\mathcal{L}_{(i)}^{(K)}\}$, we can simulate the sampling distribution $P(\{\mathcal{L}_{(i)}\}, \dots)$ without running the full sampler again:
-1. Resample $K$ strands with replacement from the single run to form a bootstrap run $\{\tilde{\mathcal{L}}_{(i)}^{(\cdot)}\}'$.
+Because one nested sampling run with $K$ live points is statistically equivalent to $K$ independent 1-live-point runs ("strands"), $\\{\mathcal{L}_{(i)}^{(\cdot)}\\} = \\{\mathcal{L}_{(i)}^{(1)}\\}, \\{\mathcal{L}_{(i)}^{(2)}\\}, \dots, \\{\mathcal{L}_{(i)}^{(K)}\\}$, we can simulate the sampling distribution $P(\\{\mathcal{L}_{(i)}\\}, \dots)$ without running the full sampler again:
+1. Resample $K$ strands with replacement from the single run to form a bootstrap run $\\{\tilde{\mathcal{L}}_{(i)}^{(\cdot)}\\}'$.
 2. Recompute bootstrap evidence and posterior weights:
+
    $$\tilde{\hat{\mathcal{Z}}}' = \sum_{i=1}^{N'} \tilde{\hat{w}}_i', \qquad \tilde{\hat{p}}_i' = \frac{\tilde{\hat{w}}_i'}{\tilde{\hat{z}}'}.$$
+
 3. To decide **"how many samples is enough"** for posterior density accuracy (SL148–SL153), compute the KL divergence between the estimated posterior $\hat{p}$ and bootstrap draws $\tilde{\hat{p}}'$ over the sample points:
+
    $$H(\hat{p} \mid \tilde{\hat{p}}') \equiv \sum_{i=1}^N \tilde{\hat{p}}_i' \ln\frac{\tilde{\hat{p}}_i'}{\hat{p}_i},$$
+
    and stop when the fractional (%) variation in $H(\hat{p} \mid \tilde{\hat{p}}')$ falls below a target threshold (e.g., 2% on SL166).
 
 ---

@@ -22,11 +22,15 @@ Following the first resolved image of Sgr A*, the EHT collaboration tests whethe
 **Fundamental postulate**: for a Kerr black hole, the boundary between photon orbits that escape to infinity and those that are captured by the horizon — the **black-hole shadow** — has a size and shape determined purely by the black-hole mass, spin, and observer inclination, essentially independent of the detailed astrophysical emission structure around it (the shadow is a property of the spacetime geometry, not of the accretion flow), making it a comparatively "clean" strong-field GR observable.
 
 **Photon-ring / shadow angular size**, for a Schwarzschild black hole ($a=0$) viewed from distance $D$, the critical impact parameter for photon capture is $b_{\rm crit}=3\sqrt3\,r_g$ (with $r_g=GM/c^2$), giving an angular shadow diameter
+
 $$\theta_{\rm shadow} \approx \frac{2b_{\rm crit}}{D} = \frac{6\sqrt3\,GM}{c^2D}$$
+
 with only a weak ($\lesssim7\%$), spin- and inclination-dependent correction for a spinning Kerr black hole across the full range of spin and viewing angle — this near-universality is what makes the shadow size a robust, comparatively model-independent test of the underlying metric.
 
 **Parametrized non-Kerr metric comparison**: rather than testing Kerr against a single alternative, the analysis compares the observed shadow size against a library of GRMHD-simulated images generated both for Kerr and for metrics with a parametrized deviation $\delta$ from the Kerr quadrupole/multipole structure (e.g. the Johannsen-Psaltis or similar parametrized metric frameworks):
+
 $$g_{\mu\nu} = g_{\mu\nu}^{\rm Kerr} + \delta\,g_{\mu\nu}^{\rm deviation}(a,\theta,\phi)$$
+
 constraining $\delta$ to be consistent with zero (pure Kerr) within the observational uncertainty, given the independently measured Sgr A* mass-to-distance ratio $GM/(c^2D)$ from stellar orbital dynamics (S2 and related S-star orbits).
 
 **Cross-mass-scale consistency test**: combining this Sgr A* result ($M\sim4\times10^6\,M_\odot$) with the M87* shadow measurement ($M\sim6.5\times10^9\,M_\odot$) and the LIGO/Virgo binary-black-hole-inferred remnant properties ($M\sim10$–$100\,M_\odot$, see [[Abbott_2016_LIGO_GW150914_Detection]]) tests whether the same Kerr-metric relationship between mass and horizon-scale observables holds across nearly six orders of magnitude in black-hole mass — a test that no single alternative-gravity or exotic-compact-object model has yet been shown to violate in a way consistent with all three mass scales simultaneously.

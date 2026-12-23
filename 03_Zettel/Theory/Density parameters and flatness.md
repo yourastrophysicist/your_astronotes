@@ -9,9 +9,11 @@ density parameters $\Omega_i$ are the dimensionless way to express the energy bu
 ## the critical density
 
 from the Friedmann equation (see Friedmann equations with Λ) with $\Lambda$ absorbed and $k = 0$:
+
 $$\rho_{\rm crit} = \frac{3 H^2}{8\pi G}$$
 
 at the present epoch:
+
 $$\rho_{0,\rm crit} = \frac{3 H_0^2}{8\pi G} \approx 1.88\,h^2 \times 10^{-29}~\text{g/cm}^3 \simeq 8.1 \times 10^{-11}\,h^2~\text{eV}^4$$
 
 (in natural units.) this is the density a flat universe must have at any given $H$.
@@ -39,12 +41,15 @@ evaluated today (with subscript $0$ on $\Omega$ when ambiguous):
 ## the flatness condition
 
 the Friedmann equation in dimensionless form:
+
 $$1 = \Omega_m + \Omega_\gamma + \Omega_\Lambda + \Omega_K$$
 
 defining
+
 $$\Omega_K \equiv -\frac{k c^2}{H^2 a^2}$$
 
 so:
+
 $$\boxed{\,\Omega_K = 1 - \Omega_0 = 1 - (\Omega_m + \Omega_\gamma + \Omega_\Lambda)\,}$$
 
 the universe is:
@@ -57,6 +62,7 @@ the universe is:
 ## what we measure
 
 from Planck 2018 + lensing + BAO:
+
 $$\boxed{\,\Omega_K = 0.001 \pm 0.002 \quad (68\%~\text{CL})\,}$$
 
 the universe is **flat to a fraction of a percent**.
@@ -68,12 +74,15 @@ so in practice I always use $\Omega_K = 0$ in cosmological calculations. the $\O
 ## the curvature-dynamics relation
 
 from the Friedmann equation:
+
 $$\frac{kc^2}{a^2} = H^2(\Omega_0 - 1)$$
 
 at the present epoch:
+
 $$\frac{kc^2}{a_0^2} = H_0^2(\Omega_0 - 1)$$
 
 so the curvature *scale* is set by the deviation from $\Omega_0 = 1$, normalized by $H_0$. for $\Omega_K \approx 10^{-3}$ and $H_0^{-1} \approx 14$ Gpc, the curvature radius is at least
+
 $$a_0/\sqrt{\lvert k\rvert} \gtrsim H_0^{-1}/\sqrt{\lvert \Omega_K\rvert} \sim 14/\sqrt{0.003} \approx 250~\text{Gpc}$$
 
 far larger than the observable universe. so even if the universe is technically curved, we cannot detect it.

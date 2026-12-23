@@ -27,8 +27,10 @@ tags:
 2. **Chromospheric emission.** Magnetic heating makes the chromosphere emit in the cores of strong resonance lines, mainly **Ca II H and K** (3968 and 3934 Å), also Na I D and H$\alpha$. An active star shows an emission core inside the absorption line. The $S$ index (and $\log R'_{HK}$) measures it.
 3. **Photometry and colour.** Spots are cooler than the photosphere, so a spotted rotating star changes brightness and colour $(b-y)$ with the rotation period. A planet does not change the stellar light outside transits.
 4. **Line bisectors.** Join the midpoints of the line at several depths. A planet shifts the whole line rigidly and the bisector stays the same. Spots, pulsations and convection change the shape. Define the span
-$$\text{BIS} = \bar v_{\rm top} - \bar v_{\rm bottom}.$$
-A dark spot on the approaching limb removes blueshifted light, shifts the centroid to the red and tilts the bisector. As the spot crosses, centroid and span move in opposite directions, so spots give an **anti-correlation** between BIS and $v_r$.
+
+   $$\text{BIS} = \bar v_{\rm top} - \bar v_{\rm bottom}.$$
+
+   A dark spot on the approaching limb removes blueshifted light, shifts the centroid to the red and tilts the bisector. As the spot crosses, centroid and span move in opposite directions, so spots give an **anti-correlation** between BIS and $v_r$.
 
 ## The verdict
 - In HD 166435 the $S$ index, the $y$ brightness and the $(b-y)$ colour vary with the radial velocity period, and the bisector span is strongly anti-correlated with $v_r$. Not a planet.

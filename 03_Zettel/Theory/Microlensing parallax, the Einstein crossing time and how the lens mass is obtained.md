@@ -22,11 +22,17 @@ tags:
 
 ## Mass and distance from $\theta_E$ and $\pi_E$ (my derivation)
 Start from the Einstein radius and write $D_{LS}/(D_L D_S) = 1/D_L - 1/D_S$,
+
 $$\theta_E^2 = \frac{4GM_L}{c^2}\left(\frac{1}{D_L} - \frac{1}{D_S}\right) = \kappa\, M_L\, \pi_{\rm rel}, \qquad \pi_{\rm rel} = {\rm AU}\left(\frac{1}{D_L} - \frac{1}{D_S}\right)$$
+
 with
+
 $$\kappa = \frac{4G}{c^2\,{\rm AU}} \approx 8.14\ \frac{\rm mas}{M_\odot}$$
+
 ($4GM_\odot/(c^2\,{\rm AU}) = 3.95 \times 10^{-8}$ rad $= 8.14$ mas.) The **microlensing parallax** is the relative parallax in units of the Einstein radius, $\pi_E = \pi_{\rm rel}/\theta_E$. Then
+
 $$M_L = \frac{\theta_E}{\kappa\, \pi_E}, \qquad \pi_{\rm rel} = \theta_E\, \pi_E$$
+
 and with the source distance (in the bulge, about 8 kpc) $D_L$ follows. This is the "very simple relation with a constant" on the slide. Check: $M_L = 0.3\,M_\odot$, $D_L = 4$ kpc, $D_S = 8$ kpc give $\pi_{\rm rel} = 0.125$ mas and $\theta_E = \sqrt{8.14 \times 0.3 \times 0.125} = 0.55$ mas, as in [[Gravitational microlensing of planetary systems]].
 
 - $\theta_E$ is usually measured from **finite-source effects**. When the source crosses a caustic the curve gives $\rho = \theta_\star/\theta_E$, and $\theta_\star$ comes from the colour and brightness of the source (my addition, not said in class).

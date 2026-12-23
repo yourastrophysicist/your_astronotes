@@ -34,6 +34,7 @@ intrinsically much fainter (typically $1\%$ of $\lambda 5007$) but its **tempera
 ## the temperature diagnostic
 
 at low $n_e$, the line ratio is:
+
 $$\frac{F(\lambda 4363)}{F(\lambda 4959 + \lambda 5007)} \propto \frac{A(\lambda 4363)\,e^{-E_S/k_BT_e}}{A(\lambda 4959+5007)\,e^{-E_D/k_BT_e}} = \text{const}\cdot e^{-(E_S - E_D)/k_BT_e}$$
 
 with $E_S - E_D \approx 2.9$ eV. so:
@@ -54,6 +55,7 @@ modern abundance work (gas-phase metallicity in extragalactic HII regions) heavi
 ## scaling with metallicity
 
 $[OIII]$ abundance traces gas-phase oxygen. ratio of $[OIII]\,\lambda 5007$ to H$\beta$ is:
+
 $$\frac{F(5007)}{F(H\beta)} \sim \frac{n(O^{2+})}{n_e}\cdot\frac{q_{O,1D \to ^3P}}{\alpha^{\rm eff}_{H\beta}}\cdot e^{-E/k_BT_e}$$
 
 at low metallicity, $n(O^{2+})/n_e$ small (less O total), and $T_e$ is high (less metal cooling), so the ratio depends on metallicity in a non-monotonic way. the famous "double-valued" R23 diagnostic ($R_{23} = ([OII] + [OIII])/H\beta$) reflects this.

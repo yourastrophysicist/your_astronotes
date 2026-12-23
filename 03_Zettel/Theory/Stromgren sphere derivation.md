@@ -15,6 +15,7 @@ a step-by-step derivation of the Strömgren radius. a frequent oral question.
 ## the photon budget
 
 ionising photon rate from the star:
+
 $$Q_{\rm H,\,ion} = \int_{\nu_{\rm H}}^\infty L_\nu/(h\nu)\,d\nu$$
 
 with $\nu_{\rm H} = 13.6\,\text{eV}/h$. typical:
@@ -27,6 +28,7 @@ with $\nu_{\rm H} = 13.6\,\text{eV}/h$. typical:
 ## the recombination total in the sphere
 
 inside the sphere, recombinations happen at rate per unit volume $n_e n_p \alpha_B(T_e)$. integrate over the sphere of radius $R_S$:
+
 $$\dot N_{\rm rec} = \int_0^{R_S} n_e n_p \alpha_B \cdot 4\pi r^2\,dr = (4/3)\pi R_S^3 \cdot n_H^2 \alpha_B$$
 
 (using uniform density; $\alpha_B$ also assumed constant since $T_e$ is roughly uniform.)
@@ -34,15 +36,19 @@ $$\dot N_{\rm rec} = \int_0^{R_S} n_e n_p \alpha_B \cdot 4\pi r^2\,dr = (4/3)\pi
 ## balance: Strömgren equation
 
 equating photon arrival to recombinations:
+
 $$Q_{\rm H,\,ion} = (4/3)\pi R_S^3\,n_H^2 \alpha_B$$
 
 solve for $R_S$:
+
 $$\boxed{\, R_S = \left(\frac{3 Q_{\rm H,\,ion}}{4\pi n_H^2 \alpha_B}\right)^{1/3} \,}$$
 
 ## numerical evaluation
 
 at $T_e = 10^4$ K, $\alpha_B = 2.6 \times 10^{-13}$ cm$^3$ s$^{-1}$. for an O5 star ($Q = 10^{49}$ s$^{-1}$) in a cloud at $n_H = 100$ cm$^{-3}$:
+
 $$R_S = \left(\frac{3 \cdot 10^{49}}{4\pi \cdot 10^4 \cdot 2.6 \times 10^{-13}}\right)^{1/3}$$
+
 $= (9.2 \times 10^{55})^{1/3}\,\text{cm}$
 $\approx 4.5 \times 10^{18}\,\text{cm}$
 $\approx 1.5\,\text{pc}$.

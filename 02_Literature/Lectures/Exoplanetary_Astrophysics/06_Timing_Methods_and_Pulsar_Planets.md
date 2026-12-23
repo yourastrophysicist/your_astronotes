@@ -4,12 +4,14 @@ title: "06_Timing_Methods_and_Pulsar_Planets"
 ---
 # Lesson 06 – Timing Methods and Pulsar Planets
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 27/10/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
 ---
 
 ## Foundations of Pulsar Timing
+
 
 The first confirmed extrasolar planets were discovered not around a main-sequence star, but around a rapidly rotating neutron star: **PSR B1257+12** (Wolszczan & Frail 1992, Nature 355, 145).
 
@@ -21,6 +23,8 @@ $$\Delta t_{\text{Roemer}} = \frac{\mathbf{r}_\star \cdot \hat{\mathbf{n}}}{c} =
 *Detecting pulsar companions. The orbit of the pulsar changes the time of arrival of the pulses by $\Delta t = r_{ps}\sin i/c$. Source: lecture_EP_27_10_2025.pdf, p. 5.*
 
 ### Physical Sensitivity Limit
+
+
 With modern digital pulsar backends, timing residuals can be determined to:
 
 $$\sigma_{\text{TOA}} \lesssim 100\text{ ns} \quad (10^{-7}\text{ s})$$
@@ -35,6 +39,7 @@ A 30-meter positional wobble allows astronomers to detect objects with masses do
 
 ## The PSR B1257+12 Planetary System
 
+
 The millisecond pulsar PSR B1257+12 ($P_{\text{spin}} = 6.2\text{ ms}$, distance $d \approx 710\text{ pc}$) hosts three confirmed planets:
 
 | Planet | Designation | Orbital Period $P$ | Semi-major Axis $a$ | Minimum Mass ($M_p \sin i$) | Physical Analog |
@@ -44,6 +49,8 @@ The millisecond pulsar PSR B1257+12 ($P_{\text{spin}} = 6.2\text{ ms}$, distance
 | **C** | PSR B1257+12 d | $98.21\text{ days}$ | $0.46\text{ AU}$ | $3.9 M_\oplus$ | Super-Earth |
 
 ### Resonant Dynamics and True Mass Determination
+
+
 Planets B and C orbit in a near **$3:2$ mean motion resonance**:
 
 $$\frac{P_C}{P_B} = \frac{98.21}{66.54} \approx 1.476 \approx \frac{3}{2}$$
@@ -56,6 +63,7 @@ Because they are locked close to resonance, mutual gravitational interactions in
 
 ## Formation Scenarios for Pulsar Planets
 
+
 Given that the progenitor of a neutron star undergoes a catastrophic core-collapse supernova (ejecting $\sim 5-10 M_\odot$ with kinetic energy $E \sim 10^{44}\text{ J}$), primordial planets formed in the progenitor's circumstellar disk cannot survive without being unbinded or vaporized. Consequently, pulsar planets must represent **second-generation** bodies formed in a post-supernova circumstellar disk:
 
 **Pulsar planet formation hypotheses**
@@ -67,6 +75,8 @@ Given that the progenitor of a neutron star undergoes a catastrophic core-collap
 | 3. White dwarf merger disk | In a close binary, a C/O white dwarf is tidally disrupted by the neutron star and forms a very dense disk (Margalit 2017). |
 
 ### The Paucity Paradox
+
+
 Despite sub-microsecond sensitivity across hundreds of monitored pulsars, fewer than $1\%$ host planetary companions. The extreme rarity implies that the conditions required to retain or form a post-supernova protoplanetary disk are met only in rare supernova topologies or unusual binary dynamical channels.
 
 The upcoming **Square Kilometre Array (SKA)** will monitor $>20,000$ radio pulsars (including $>1,000$ MSPs), establishing definitive empirical constraints on the Galactic pulsar planet population.
@@ -75,37 +85,45 @@ The upcoming **Square Kilometre Array (SKA)** will monitor $>20,000$ radio pulsa
 
 ## Light-Travel-Time Effect (LTTE) in Pulsating Stars
 
+
 Beyond radio pulsars, the periodic timing method extends to optical pulsating variable stars via the **Light-Travel-Time Effect (LTTE)**:
 
 ### $\delta$ Scuti Pulsators
+
+
 - $\delta$ Scuti variables are intermediate-mass pulsating stars ($1.5 - 2.5 M_\odot$, spectral types A2–F8, classes V–IV) crossing the classical instability strip.
 - Radial and non-radial p-mode pulsations possess periods $P_{\text{puls}} \approx 0.03 - 0.3\text{ days}$ ($45\text{ min} - 7\text{ hours}$) with photometric amplitudes from mmag to tenths of a magnitude.
 
 ### Governing Equation
+
+
 If an unseen companion (planet or brown dwarf) orbits a $\delta$ Scuti star, the star's distance to Earth varies periodically. The observed pulsation times of maximum light $O$ deviate from a linear ephemeris $C = T_0 + E P_{\text{puls}}$ according to the $(O-C)$ timing residual:
 
 $$(O - C)_{\text{LTTE}} = \frac{a_\star \sin i}{c} \left[ \frac{1 - e^2}{1 + e \cos \nu} \sin(\nu + \omega) + e \cos \omega \right]$$
 
 where:
 - $\frac{a_\star \sin i}{c}$ is the projected light-travel amplitude:
+
   $$\frac{a_\star \sin i}{c} = \frac{1}{c} \left( \frac{G}{4\pi^2} \right)^{1/3} \frac{M_p \sin i}{(M_\star + M_p)^{2/3}} P_{\text{orb}}^{2/3}$$
+
 - For a Jovian planet ($M_p \approx 1 M_J$) on a 2-year orbit around a $2 M_\odot$ star:
+
   $$(O - C)_{\text{amp}} \approx 1.5 - 3\text{ seconds}$$
+
 - UniPD work (**Vaulato et al. 2022, A&A 668, A110**) demonstrated that space-based photometry (Kepler/TESS) enables detection of substellar companions around early-type stars where dense spectral line blending and rapid rotational velocity ($v \sin i > 100\text{ km s}^{-1}$) render standard Doppler spectroscopy ineffective.
 
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[05_Gravitational_Microlensing_Principles_and_Light_Curves]]
 - Next Lecture: [[07_Direct_Imaging_Physics_and_High_Contrast_Techniques]]
 - Related Notes: Planetary system dynamics and resonance | Exoplanet detection techniques
 
-
-
 ## Linked References
+
 
 - [[Millisecond pulsar timing and planetary companions]]
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

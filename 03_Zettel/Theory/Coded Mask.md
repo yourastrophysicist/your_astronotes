@@ -27,13 +27,16 @@ Therefore, in order to restore the real image it is necessary to apply the **dec
 If $D$ is the shadowgram projected by the mask onto the detector,
 - $B$ is the background signal,
 	- $M$ is the array describing the mask (1 for open pixels, 0 for closed pixels), and $S$ is the observed region of the sky:
-$$D = S \otimes M + B$$
+
+  $$D = S \otimes M + B$$
 
 Deconvolving means searching for a decoding array $G$ such that:
+
 $$M \otimes G = \delta$$
 
 where $\delta$ is the Dirac function.
 The reconstructed image of the sky is:
+
 $$S' = D \otimes G = S \otimes M \otimes G + B \otimes G = S \otimes \delta + B \otimes G = S + B \otimes G$$
 
 where $B \otimes G$ is the background to be subtracted

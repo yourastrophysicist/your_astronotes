@@ -26,7 +26,9 @@ tags:
 
 ## Mathematical law
 With $\mu=\cos\theta$, where $\theta$ is the angle between the surface normal and the line of sight, the intensity is expanded in a series. A common four-coefficient (nonlinear) law is
+
 $$\frac{I(\mu)}{I(1)}=1-\sum_{n=1}^{4}c_n\left(1-\mu^{n/2}\right),$$
+
 and a simpler quadratic law is $1-u_1(1-\mu)-u_2(1-\mu)^2$. The lecturer called the Taylor-series form a good compromise between accuracy and computing cost and cited Claret (2000) for the coefficient tables, which depend on the effective temperature, gravity and metallicity of the star.
 
 ## Why it matters
@@ -39,6 +41,7 @@ The Mandel and Agol model computes the flux from overlap functions $\lambda(p,z)
 
 ## Csizmadia (2018) limb darkening laws and quadratic flux drop (Exoplanets, 2026-12-01)
 From 1 Dec p. 15 (citing Csizmadia 2018 and Kallrath & Milone 2009), the five common laws in $\mu = \cos\gamma = \sqrt{1 - (d/R_s)^2}$ are linear ($1 - u(1-\mu)$), quadratic ($1 - u_a(1-\mu) - u_b(1-\mu)^2$), square-root ($1 - u_c(1-\mu) - u_d(1-\sqrt{\mu})$), four-parameter nonlinear, and exponential. For the quadratic law, the relative flux drop during transit is
+
 $$\frac{\Delta F}{F} = \left(\frac{R_p}{R_s}\right)^2 \frac{1 - u_a(1-\mu) - u_b(1-\mu)^2}{1 - \frac{u_a}{3} - \frac{u_b}{6}}.$$
 
 ---

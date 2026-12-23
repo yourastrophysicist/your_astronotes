@@ -27,8 +27,10 @@ tags:
 ## Three jobs
 1. **Better radii.** The larger aperture gives a higher signal to noise than TESS, so a better $R_p/R_\star$ and, with an RV mass, a better density of Neptunes and super-Earths.
 2. **Ephemeris upkeep.** The predicted transit time drifts as
-$$\sigma_{T_n} = \sqrt{\sigma_{T_0}^2 + n^2\sigma_P^2}.$$
-A planet found by TESS in 2018 and wanted around 2030 by the ELT or in the early 2030s by Ariel may be lost after more than a decade, and expensive time would be spent on a star with no planet in front of it. CHEOPS re-measures $T_0$ and $P$ so the transit is where it is expected. This is a timing error, not a TTV. See [[Mid-transit time precision and ephemeris drift, why follow-up can miss a transit]].
+
+   $$\sigma_{T_n} = \sqrt{\sigma_{T_0}^2 + n^2\sigma_P^2}.$$
+
+   A planet found by TESS in 2018 and wanted around 2030 by the ELT or in the early 2030s by Ariel may be lost after more than a decade, and expensive time would be spent on a star with no planet in front of it. CHEOPS re-measures $T_0$ and $P$ so the transit is where it is expected. This is a timing error, not a TTV. See [[Mid-transit time precision and ephemeris drift, why follow-up can miss a transit]].
 3. **Target selection.** It sorts the best targets for JWST, Ariel and the ELT, see [[Atmosphere facilities JWST, LBT, ELT and Ariel and the target chain from TESS and PLATO]].
 
 ## How a follow-up mission discovers planets

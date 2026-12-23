@@ -7,9 +7,11 @@ the **Schwarzschild effective potential** $V_{\rm eff}(r)$ reduces the 4D geodes
 ## the timelike case
 
 for a massive particle in the equatorial plane, with conserved $E = (1 - 2GM/r)\dot t$ and $L = r^2\dot\phi$:
+
 $$\dot r^2 = E^2 - V_{\rm eff}(r), \quad V_{\rm eff}(r) = \left(1 - \frac{2GM}{r}\right)\!\left(1 + \frac{L^2}{r^2}\right)$$
 
 expanding:
+
 $$V_{\rm eff} = 1 - \frac{2GM}{r} + \frac{L^2}{r^2} - \frac{2GM L^2}{r^3}$$
 
 four terms:
@@ -23,12 +25,14 @@ the GR term is **attractive**, dominant at small $r$, and is what makes orbits i
 ## extrema (circular orbits)
 
 setting $V'_{\rm eff} = 0$:
+
 $$r_\pm = \frac{L^2 \pm \sqrt{L^4 - 12 G^2 M^2 L^2}}{2GM}$$
 
 - **outer** $r_+$: stable circular orbit (minimum of $V_{\rm eff}$).
 - **inner** $r_-$: unstable circular orbit (maximum).
 
 extrema merge when $L^2 = 12 G^2 M^2$, i.e. $L = \sqrt{12}\,GM$. at this $L$, only one circular orbit exists, at:
+
 $$r_{\rm ISCO} = 6 GM$$
 
 the **innermost stable circular orbit**. inside ISCO, no stable circular orbit. accretion disks have inner edge at ISCO.
@@ -36,6 +40,7 @@ the **innermost stable circular orbit**. inside ISCO, no stable circular orbit. 
 ## the null case (photons)
 
 for photons (null geodesics), no rest-mass term:
+
 $$\dot r^2 = E^2 - V_{\rm eff}^{\rm null}(r), \quad V_{\rm eff}^{\rm null}(r) = \left(1 - \frac{2GM}{r}\right)\frac{L^2}{r^2}$$
 
 extremum at $r = 3GM$: the **photon sphere**. unstable circular photon orbit. see [[Photon sphere]].

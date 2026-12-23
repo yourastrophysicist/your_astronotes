@@ -13,9 +13,11 @@ macroturbulence acts on scales **larger** than the line-forming layer; different
 ## the convolution
 
 macroturbulence is modelled as a Gaussian (or radial-tangential) velocity profile:
+
 $$\phi_{\rm macro}(v) \propto e^{-v^2/v_{\rm macro}^2}$$
 
 the disk-integrated line shape is then:
+
 $$\Phi(\lambda) = \phi_{\rm intrinsic}(\lambda) * \phi_{\rm macro}(\lambda)$$
 
 since convolution **conserves the integral**, $W$ is unchanged. only the line shape (broader, shallower) differs.

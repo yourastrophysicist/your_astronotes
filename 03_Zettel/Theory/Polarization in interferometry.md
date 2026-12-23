@@ -21,13 +21,19 @@ An interferometer can cross-correlate these feeds against each other across base
 ## key derivation & equations
 
 For antennas equipped with Right (R) and Left (L) circular polarization feeds, the four Stokes parameters are constructed from the cross-correlations
+
 $$I = \frac{1}{2}(RR + LL)$$
+
 $$V = \frac{1}{2}(RR - LL)$$
+
 $$Q = \frac{1}{2}(RL + LR)$$
+
 $$U = \frac{i}{2}(RL - LR)$$
 
 Linear polarization is characterized by $Q$ and $U$. As this linearly polarized light travels through a magnetized plasma, the plane of polarization rotates due to the Faraday effect. The observed polarization angle $\chi$ depends on the wavelength $\lambda$
+
 $$\chi = \chi_0 + RM \cdot \lambda^2$$
+
 where $RM$ is the rotation measure, proportional to the integral of the magnetic field along the line of sight.
 
 ---

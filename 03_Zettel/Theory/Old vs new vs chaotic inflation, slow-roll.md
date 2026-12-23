@@ -63,6 +63,7 @@ modern inflation models generally fit into this framework. examples:
 ## what observations say in 2025
 
 CMB measurements give:
+
 $$n_s = 0.965 \pm 0.004, \qquad r < 0.06$$
 
 these values are consistent with slow-roll inflation, *and they are very picky*:

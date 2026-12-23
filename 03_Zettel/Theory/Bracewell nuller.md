@@ -28,6 +28,7 @@ so the nuller acts as a *band-pass filter* on the sky: rejects on-axis sources, 
 
 
 for the simplest two-element Bracewell:
+
 $$T(\theta) = \sin^2(\pi B \theta/\lambda)$$
 
 null at $\theta = 0$. peaks at $\theta = \lambda/(2B), 3\lambda/(2B), ...$, at multiples of half the natural fringe spacing.

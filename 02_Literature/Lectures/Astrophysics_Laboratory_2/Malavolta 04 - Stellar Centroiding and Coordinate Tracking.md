@@ -4,6 +4,7 @@ title: "Malavolta 04 - Stellar Centroiding and Coordinate Tracking"
 ---
 # Malavolta 04 — Stellar Centroiding and Coordinate Tracking
 
+
 > **Prof source**: lecture04_centroid_measurement.pdf (22 pp.)
 
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
@@ -12,6 +13,7 @@ title: "Malavolta 04 - Stellar Centroiding and Coordinate Tracking"
 ---
 
 ## Target and Reference Star Identification
+
 
 Before measuring stellar flux, the target star and candidate reference stars must be identified on calibrated scientific frames:
 1. Query astronomical databases (SIMBAD, VizieR, Aladin) using catalog coordinates (RA, Dec).
@@ -26,25 +28,40 @@ Before measuring stellar flux, the target star and candidate reference stars mus
 
 ## Centroid Algorithms
 
+
 Because stars move across the detector during an observing sequence due to imperfect telescope tracking, flexure, and atmospheric refraction, stellar positions $(x_c, y_c)$ must be measured dynamically on every frame to sub-pixel accuracy.
 
 ### 1. Center of Mass (First Moment)
+
+
 Calculated within a square bounding box of size $2R + 1$ centered on an initial pixel guess:
+
 $$x_c = \frac{\sum_{i, j} x_i \, [I(x_i, y_j) - B]}{\sum_{i, j} [I(x_i, y_j) - B]}, \quad y_c = \frac{\sum_{i, j} y_j \, [I(x_i, y_j) - B]}{\sum_{i, j} [I(x_i, y_j) - B]}$$
+
 - Simple and non-iterative.
 - Highly sensitive to background noise and nearby faint companion stars.
 
 ### 2. Marginal 1D Gaussian Fitting
+
+
 Sums pixel values along rows and columns to collapse the 2D cutout into two independent 1D marginal distributions:
+
 $$M_x(x) = \sum_y [I(x, y) - B], \quad M_y(y) = \sum_x [I(x, y) - B]$$
+
 Each marginal profile is fitted with a 1D Gaussian model:
+
 $$M(u) = A \exp\left( -\frac{(u - u_c)^2}{2\sigma_u^2} \right) + C$$
+
 - Fast, robust against isolated bad pixels.
 - Assumes the Point Spread Function is separable along Cartesian axes.
 
 ### 3. Non-Linear 2D Gaussian Profile Fitting
+
+
 Fits an analytical circular or elliptical 2D Gaussian profile via Levenberg-Marquardt least-squares optimization:
+
 $$I(x, y) = B + A \exp\left( - \left[ \frac{(x - x_c)^2}{2\sigma_x^2} + \frac{(y - y_c)^2}{2\sigma_y^2} \right] \right)$$
+
 Parameters determined:
 - Centroid coordinates: $(x_c, y_c)$ to an accuracy of $\,\sim 0.01?0.05$ pixels.
 - Full Width at Half Maximum: $\text{FWHM} = 2\sqrt{2 \ln 2} \, \sigma \approx 2.355 \, \sigma$.
@@ -69,6 +86,7 @@ def fit_centroid(cutout, x_grid, y_grid, initial_guess):
 
 ## Coordinate Tracking Across Observing Sequences
 
+
 Tracking stellar centroids across hundreds of sequential frames reveals telescope guiding performance:
 - Systematic tracking drift: steady linear motion from polar misalignment.
 - Periodic tracking errors: periodic oscillations caused by worm gear imperfections in telescope drives.
@@ -79,15 +97,14 @@ Tracking trajectories $(x_c(t), y_c(t))$ are preserved to evaluate whether photo
 ---
 
 ## Related Notes
+
+
 - [[Star Centroiding via Marginal Profiles and 2D Gaussian Fitting]]
 - [[Malavolta 05 - Local Background Subtraction and Aperture Photometry]]
 - [[Laboratory Exercise - Star Centroiding and Aperture Photometry Pipeline]]
 
-
-
 ## Linked References
+
 
 - [[Star Centroiding via Marginal Profiles and 2D Gaussian Fitting]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

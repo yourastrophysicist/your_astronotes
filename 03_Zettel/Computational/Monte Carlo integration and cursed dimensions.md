@@ -9,6 +9,7 @@ Numerical integration of high-dimensional probability densities is the computati
 ## The Curse of Dimensionality in Numerical Quadrature
 
 Consider evaluating an integral over a $D$-dimensional hypercube $[0, 1]^D$:
+
 $$I = \int_{[0, 1]^D} f(x) \, d^D x$$
 
 Using a deterministic 1D grid rule (such as Simpson's or Gauss-Legendre quadrature) with $n$ points per coordinate axis requires $N = n^D$ total evaluations:
@@ -17,6 +18,7 @@ Using a deterministic 1D grid rule (such as Simpson's or Gauss-Legendre quadratu
 - In $D = 20$ (systematics, nuisance parameters, dark energy): $n = 10 \implies N = 10^{20}$ points (uncomputable).
 
 The deterministic error scaling in $D$ dimensions for an integration rule of order $r$ decays as:
+
 $$\text{Error}_{\rm Det} \propto N^{-r/D}$$
 
 As dimension $D$ increases, convergence grinds to a complete halt.
@@ -24,14 +26,18 @@ As dimension $D$ increases, convergence grinds to a complete halt.
 ## Monte Carlo Integration
 
 Monte Carlo integration replaces deterministic grids with independent and identically distributed random samples drawn from a sampling density $p(x)$:
+
 $$I = \int f(x) \, dx = \int \frac{f(x)}{p(x)} p(x) \, dx = \mathbb{E}_p\left[ \frac{f(X)}{p(X)} \right]$$
 
 The Monte Carlo estimator $\hat{I}_N$ from $N$ samples $x_1, \dots, x_N \sim p(x)$ is:
+
 $$\hat{I}_N = \frac{1}{N} \sum_{i=1}^N \frac{f(x_i)}{p(x_i)}$$
 
 ### Error Convergence and Dimensional Immunity
 By the Central Limit Theorem:
+
 $$\hat{I}_N \xrightarrow{d} \mathcal{N}\left( I, \frac{\sigma_f^2}{N} \right)$$
+
 $$\text{Error}_{\rm MC} = \frac{\sigma_f}{\sqrt{N}} \propto N^{-1/2}$$
 
 Crucially, the convergence rate $N^{-1/2}$ is completely independent of the dimension $D$.
@@ -39,6 +45,7 @@ Crucially, the convergence rate $N^{-1/2}$ is completely independent of the dime
 ## Importance Sampling and Variance Reduction
 
 The sample variance $\sigma_f^2 = \text{Var}_p[f(X)/p(X)]$ determines the precision. The optimal sampling density $p^\ast(x)$ that minimizes variance to zero is:
+
 $$p^*(x) = \frac{\lvert f(x)\rvert}{\int \lvert f(x')\rvert \, dx'}$$
 
 Importance sampling chooses an analytical proposal $q(x)$ that closely matches the shape and tails of $\lvert f(x)\rvert$, concentrating samples where the integrand has support and dramatically reducing the variance of cosmological observables.

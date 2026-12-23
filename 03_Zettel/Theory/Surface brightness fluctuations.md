@@ -7,21 +7,29 @@ title: "Surface brightness fluctuations"
 ## the physics
 
 an elliptical galaxy has $N$ stars per pixel, with a typical stellar luminosity dominated by red giants ($\bar L \sim 10^4\,L_\odot$ in I-band). the mean flux per pixel is $\bar F = N \bar L / (4\pi d^2)$. but the variance is
+
 $$\sigma_F^2 = N \langle L^2\rangle / (4\pi d^2)^2$$
 
 so the **fractional fluctuation** has a fixed relation to distance:
+
 $$\frac{\sigma_F^2}{\bar F} = \frac{\langle L^2\rangle}{\bar L} \cdot \frac{1}{4\pi d^2}$$
 
 ## the standard candle
 
 define the **fluctuation luminosity**:
+
 $$\bar L \equiv \frac{\langle L^2\rangle}{\langle L\rangle}$$
+
 weighted by the second moment of the luminosity function (so dominated by the brightest stars: red giants). for old populations, $\bar M_I^{\rm SBF} \approx -1.7$ to $-1.5$, with a color-dependent calibration:
+
 $$\bar M_I = a + b\,(V - I)$$
+
 typical $b \approx 4$ to $6$ depending on calibration.
 
 so by measuring $\sigma_F^2/\bar F$ and using the calibrated $\bar M$:
+
 $$d^2 \propto \bar L/(\sigma_F^2/\bar F)$$
+
 giving the distance.
 
 ## the observational procedure

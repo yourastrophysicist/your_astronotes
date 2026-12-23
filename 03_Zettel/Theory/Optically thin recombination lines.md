@@ -15,7 +15,9 @@ step 3: each emitted photon escapes (or doesn't) depending on local optical dept
 ## emissivity from a single line
 
 for a transition $u \to l$:
+
 $$j_\nu = n_e n_{i+1}\,\alpha^{\rm eff}_{ul}(T_e)\,h\nu_{ul}$$
+
 where $\alpha^{\rm eff}_{ul}$ is the **effective recombination coefficient** for the line: probability per recombination that the cascade passes through this specific transition.
 
 units: cm$^3$ s$^{-1}$ (similar to recombination coefficient).
@@ -25,6 +27,7 @@ $\alpha^{\rm eff}$ has weak temperature dependence, $\propto T_e^{-1}$ approxima
 ## H$\alpha$ emissivity
 
 at $T_e = 10^4$ K, $\alpha^{\rm eff}_{H\alpha} = 1.17 \times 10^{-13}$ cm$^3$ s$^{-1}$ (Case B, see below).
+
 $$j(H\alpha) = n_e n_p\,\alpha^{\rm eff}_{H\alpha}\,h\nu_{H\alpha}$$
 
 so for an HII region with $n_e \sim n_p \sim 100$ cm$^{-3}$:
@@ -39,18 +42,23 @@ ionising recombinations to ground (Lyman continuum and Lyman lines) can re-ionis
 - **Case B**: **optically thick to Lyman lines**, but optically thin to Balmer and higher series. Lyman photons get re-absorbed and downgraded to higher series. **standard for HII regions**.
 
 case B is the practical standard because real HII regions are usually optically thick to Lyman alpha. Case-B recombination coefficients (excluding direct recombinations to ground, which lead back to ionisation):
+
 $$\alpha_B \sim 2.6 \times 10^{-13}\,\text{cm}^3\,\text{s}^{-1}\,\text{at } T_e = 10^4\,\text{K}$$
 
 ## Balmer line ratios in Case B
 
 at $T_e = 10^4$ K, Case B:
+
 $$\frac{F(H\alpha)}{F(H\beta)} = 2.86$$
+
 $$\frac{F(H\gamma)}{F(H\beta)} = 0.466$$
+
 $$\frac{F(H\delta)}{F(H\beta)} = 0.256$$
 
 these are essentially **temperature-independent** (only $T_e^{-0.07}$ scaling), so they are very robust prediction for Balmer line ratios in HII regions.
 
 deviations from these ratios are interpreted as **dust extinction**: the Balmer decrement gives $A_V$ via
+
 $$E(B - V) \approx 2.0\,\log_{10}\left[\frac{F(H\alpha)/F(H\beta)|_{\rm obs}}{2.86}\right]$$
 
 see [[Balmer decrement]].

@@ -7,10 +7,13 @@ the **look-back time** to a source at redshift $z$ is the difference between the
 ## definition
 
 Wikipedia ([Distance measure, light-travel distance](https://en.wikipedia.org/wiki/Distance_measure)) gives the light-travel distance, "also known as lookback time or lookback distance", as
+
 $$d_T(z) = d_H\int_0^z \frac{dz'}{(1+z')E(z')}$$
+
 i.e. $c$ times the look-back time.
 
 the professor (notes Section 0, p. 0.21; Rodighiero slides, Chapter 0, slide 33): "The cosmic look-back time is instead the complementary quantity" of the cosmic time $t(z)$ since the Big Bang:
+
 $$t_{\rm look-back}(z) = \int_0^z \frac{dz}{(1+z)^2\,\dot a(t)}$$
 
 ![obscos notes s0 p022a](../../assets/images/obscos_notes_s0_p022a.png)
@@ -19,6 +22,7 @@ $$t_{\rm look-back}(z) = \int_0^z \frac{dz}{(1+z)^2\,\dot a(t)}$$
 ## the formula
 
 with $(1+z)^2\dot a = H_0(1+z)E(z)$ (see [[Time-redshift relation]]):
+
 $$t_{\rm lb}(z) = t_0 - t(z) = \frac{1}{H_0}\int_0^z \frac{dz'}{(1+z')E(z')}, \qquad E(z) = \sqrt{\Omega_r(1+z)^4 + \Omega_m(1+z)^3 + \Omega_K(1+z)^2 + \Omega_\Lambda}$$
 
 the notes' route: $dt$ from (0.15), integrated from 0 to $z$; extended with radiation in (0.22b).

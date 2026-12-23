@@ -68,6 +68,7 @@ backward Euler: $\mathbf{y}_{n+1} = \mathbf{y}_n + h\mathbf{f}(\mathbf{y}_{n+1},
 for Hamiltonian systems with separable Hamiltonian $H = T(\mathbf{p}) + V(\mathbf{q})$:
 
 $$\mathbf{p}_{n+1} = \mathbf{p}_n - h\nabla V(\mathbf{q}_n)$$
+
 $$\mathbf{q}_{n+1} = \mathbf{q}_n + h\nabla T(\mathbf{p}_{n+1})$$
 
 note the order: $\mathbf{p}$ first (using current $\mathbf{q}$), then $\mathbf{q}$ (using *new* $\mathbf{p}$). this is symplectic. it conserves a slightly modified Hamiltonian and so the energy oscillates around the true value rather than drifting. for the harmonic oscillator, energy stays bounded.

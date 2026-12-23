@@ -4,6 +4,7 @@ title: "Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling
 ---
 # Malavolta 13 — Bayesian Statistics and Markov Chain Monte Carlo Sampling
 
+
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
 *Index: [[Astrophysics_Laboratory_2_MOC]]*
 
@@ -12,6 +13,7 @@ title: "Malavolta 13 - Bayesian Statistics and Markov Chain Monte Carlo Sampling
 ---
 
 ## Frequentist vs Bayesian Inference
+
 
 In observational astrophysics, physical parameters are inferred from noisy, incomplete data:
 
@@ -26,28 +28,35 @@ In observational astrophysics, physical parameters are inferred from noisy, inco
 	- Parameters $\boldsymbol{\theta}$ are random variables described by probability density functions.
 	- Directly yields the **posterior probability distribution** $p(\boldsymbol{\theta} \mid \boldsymbol{D})$:
 
-$$p(\boldsymbol{\theta} \mid \boldsymbol{D}) = \frac{\mathcal{L}(\boldsymbol{D} \mid \boldsymbol{\theta}) \, \pi(\boldsymbol{\theta})}{\mathcal{Z}}$$
-where:
+  $$p(\boldsymbol{\theta} \mid \boldsymbol{D}) = \frac{\mathcal{L}(\boldsymbol{D} \mid \boldsymbol{\theta}) \, \pi(\boldsymbol{\theta})}{\mathcal{Z}}$$
+
+  where:
 - $\mathcal{L}(\boldsymbol{D} \mid \boldsymbol{\theta})$ is the likelihood function.
 - $\pi(\boldsymbol{\theta})$ is the prior probability distribution.
 - $\mathcal{Z} = \int \mathcal{L}(\boldsymbol{D} \mid \boldsymbol{\theta}) \, \pi(\boldsymbol{\theta}) \, d\boldsymbol{\theta}$ is the marginal likelihood (Bayesian evidence), acting as a normalization constant.
 
 In log-space:
+
 $$\ln p(\boldsymbol{\theta} \mid \boldsymbol{D}) = \ln \mathcal{L}(\boldsymbol{D} \mid \boldsymbol{\theta}) + \ln \pi(\boldsymbol{\theta}) + \text{const}$$
 
 ---
 
 ## Formulation of Prior Probability Distributions
 
+
 Priors encapsulate physical constraints and information from external observations (e.g., stellar spectroscopy, Gaia astrometry):
 
 1. **Uniform Prior (Bounded Flat)**:
-$$\pi(\theta) = \frac{1}{\theta_{\text{max}} - \theta_{\text{min}}} \quad \text{for } \theta \in [\theta_{\text{min}}, \theta_{\text{max}}]$$
-Applied when no preference exists within a physical domain (e.g., $r_p \in [0, 0.2]$, $i \in [70^\circ, 90^\circ]$).
+
+   $$\pi(\theta) = \frac{1}{\theta_{\text{max}} - \theta_{\text{min}}} \quad \text{for } \theta \in [\theta_{\text{min}}, \theta_{\text{max}}]$$
+
+   Applied when no preference exists within a physical domain (e.g., $r_p \in [0, 0.2]$, $i \in [70^\circ, 90^\circ]$).
 
 2. **Gaussian Informative Prior**:
-$$\ln \pi(\theta) = -\frac{1}{2} \left( \frac{\theta - \mu}{\sigma} \right)^2$$
-Applied when high-resolution spectroscopy or synthetic stellar models provide prior estimates (e.g., limb darkening coefficients $u_1, u_2$ from `ldtk`).
+
+   $$\ln \pi(\theta) = -\frac{1}{2} \left( \frac{\theta - \mu}{\sigma} \right)^2$$
+
+   Applied when high-resolution spectroscopy or synthetic stellar models provide prior estimates (e.g., limb darkening coefficients $u_1, u_2$ from `ldtk`).
 
 ```python
 # Index order as in the lab notebook (see Malavolta 12): 5,6 = TESS LD, 7,8 = TASTE (Sloan r) LD
@@ -63,11 +72,14 @@ def log_prior(theta):
 
 ## The Affine-Invariant Ensemble Sampler (`emcee`)
 
+
 Standard Metropolis-Hastings algorithms struggle when parameters are highly correlated, requiring fine-tuning of proposal covariances. The Goodman & Weare (2010) affine-invariant ensemble sampler (`emcee`; Foreman-Mackey et al. 2013) resolves this:
 - Deploys an ensemble of $K$ "walkers" ($K \ge 2 \times N_{\text{parameters}}$).
 - **Stretch Move**: walker $k$ updates its position along the vector pointing toward another randomly chosen walker $j$:
-$$\boldsymbol{\theta}_k' = \boldsymbol{\theta}_j + Z \, (\boldsymbol{\theta}_k - \boldsymbol{\theta}_j)$$
-where $Z$ is drawn from $g(z) \propto 1/\sqrt{z}$ on $[1/a, a]$, with $a = 2$ by default.
+
+  $$\boldsymbol{\theta}_k' = \boldsymbol{\theta}_j + Z \, (\boldsymbol{\theta}_k - \boldsymbol{\theta}_j)$$
+
+  where $Z$ is drawn from $g(z) \propto 1/\sqrt{z}$ on $[1/a, a]$, with $a = 2$ by default.
 - Invariant under affine coordinate transformations: performs equally well on isotropic and highly elongated, degenerate parameter spaces.
 
 ```python
@@ -92,11 +104,16 @@ with Pool() as pool:
 
 ## Convergence Diagnostics
 
+
 A Markov chain must reach its stationary equilibrium distribution before samples can be treated as representative of the posterior:
 
 ### 1. Integrated Autocorrelation Time $\tau$
+
+
 Estimates the number of steps required for the chain to produce an independent sample:
+
 $$\tau = 1 + 2 \sum_{t=1}^\infty \rho(t)$$
+
 - **Convergence Criterion**: total steps $N_{\text{steps}} > 50 \, \tau$.
 - **Burn-In Discard**: initial non-equilibrium steps (a few $\tau$) are stripped before computing posteriors.
 
@@ -105,16 +122,19 @@ $$\tau = 1 + 2 \sum_{t=1}^\infty \rho(t)$$
 flat_samples = sampler.get_chain(discard=2500, thin=100, flat=True)
 mcmc = np.percentile(flat_samples[:, i], [15.865, 50, 84.135])   # median and 1-sigma interval
 # The emcee docs instead base discard and thin on sampler.get_autocorr_time()
+
 ```
 
 ---
 
 ## Posterior Parameter Extraction and Corner Plots
 
+
 The flattened, post-burn-in Markov chains represent the multidimensional posterior probability density:
 - **Best-Fit Parameter**: 50th percentile (median).
 - **Uncertainties**: 16th and 84th percentiles ($1\sigma$ credible interval):
-$$\theta = \theta_{50}\,{}_{-(\theta_{50} - \theta_{16})}^{+(\theta_{84} - \theta_{50})}$$
+
+  $$\theta = \theta_{50}\,{}_{-(\theta_{50} - \theta_{16})}^{+(\theta_{84} - \theta_{50})}$$
 
 Corner plots (`corner.py` or `pygtc`) project the joint posterior distribution into 1D histograms and 2D correlation contours:
 ```python
@@ -127,6 +147,8 @@ fig = corner.corner(flat_samples[:, :3], labels=labels, quantiles=[0.16, 0.5, 0.
 ---
 
 ## Related Notes
+
+
 - [[Bayesian Inference and Bayes Theorem in Astronomy]]
 - [[Metropolis-Hastings Algorithm]]
 - [[Goodman-Weare Affine Invariant Ensemble Sampler]]
@@ -134,8 +156,8 @@ fig = corner.corner(flat_samples[:, :3], labels=labels, quantiles=[0.16, 0.5, 0.
 - [[MCMC Convergence Diagnostics and Autocorrelation Analysis]]
 - [[Marginalized Posterior Distributions and Corner Plots]]
 
-
 ## Laboratory Visuals & MCMC Posterior Exploration
+
 
 ![lab2 mcmc p02](../../../assets/images/lab2_mcmc_p02.png)
 *Some terminology. $N$ observations $y$ with errors $\sigma$, a model $m(t, \boldsymbol\theta)$ with $M$ parameters, and the definition of $\chi^2$. Source: Lesson 10 - MCMC.pdf, p. 2.*
@@ -146,14 +168,11 @@ fig = corner.corner(flat_samples[:, :3], labels=labels, quantiles=[0.16, 0.5, 0.
 ![lab2 mcmc p08](../../../assets/images/lab2_mcmc_p08.png)
 *Computation of the likelihood (2). With uncorrelated white noise the likelihood is the product of the Gaussian likelihoods of each point. Source: Lesson 10 - MCMC.pdf, p. 8.*
 
-
-
 ## Linked References
+
 
 - [[Bayesian Inference and Bayes Theorem in Astronomy]]
 - [[Goodman-Weare Affine Invariant Ensemble Sampler]]
 - [[Metropolis-Hastings Algorithm]]
 - [[Prior Probability Distributions in Exoplanet Fitting]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

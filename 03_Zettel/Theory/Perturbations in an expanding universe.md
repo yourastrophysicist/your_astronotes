@@ -9,7 +9,9 @@ density perturbations in an expanding FLRW universe experience Hubble drag ($2H\
 Wikipedia ([Cosmological perturbation theory](https://en.wikipedia.org/wiki/Cosmological_perturbation_theory)): cosmological perturbation theory tracks how metric and matter fluctuations evolve on an expanding background, separating into scalar (density), vector (vorticity), and tensor (gravitational wave) modes that decouple at linear order.
 
 the professor (course notes, Section 3, pp. 3.1-3.28; Cassata slides, Topic 1): the master linear equation for sub-horizon adiabatic perturbations is
+
 $$\ddot\Delta_k + 2H\dot\Delta_k + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho\right)\Delta_k = 0$$
+
 whose solutions depend on both the Jeans length $\lambda_J$ and the cosmological Hubble radius $c/H$.
 
 ## super-horizon vs sub-horizon regimes

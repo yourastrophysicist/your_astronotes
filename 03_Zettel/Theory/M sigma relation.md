@@ -87,11 +87,14 @@ An unambiguous dynamical measurement of $M_\bullet$ requires resolving the **gra
 $$\Phi_\bullet(r) = \frac{G M_\bullet}{r} \ge \sigma^2 \implies \boxed{r_{\rm infl} = \frac{G M_\bullet}{\sigma^2}}$$
 
 In terms of angular size on the sky.
+
 $$\theta_{\rm infl} = \frac{r_{\rm infl}}{d} = \frac{G M_\bullet}{d\,\sigma^2}$$
 
 ### The Observational Resolution Gate
 - For the telescope to measure a genuine black hole mass, the spatial resolution (PSF FWHM or slit width $\theta_{\rm res}$) must satisfy.
+
   $$\theta_{\rm res} \le \theta_{\rm infl}$$
+
 - If $\theta_{\rm res} \gg \theta_{\rm infl}$, the kinematic data cannot distinguish a central point mass from a distributed stellar core or dark cluster, leading to severe systematic errors.
 - Examples.
   - Milky Way Sgr A* - $M_\bullet = 4.15 \times 10^6 M_\odot, \sigma \approx 105\,\mathrm{km\,s^{-1}}, d = 8.2\,\mathrm{kpc} \implies r_{\rm infl} \approx 1.6\,\mathrm{pc} \implies \theta_{\rm infl} \approx 40''$. Highly resolved by AO!

@@ -15,6 +15,7 @@ key property: light is **specularly reflected** off the groove face, with reflec
 at the blaze condition, the single-slit envelope (set by the facet width) is centred on the order $m$ at wavelength $\lambda_B$. the diffraction efficiency peaks at $\lambda_B$ in that order.
 
 for normal incidence (Littrow configuration, where $i = \theta = \theta_B$):
+
 $$\lambda_B = \frac{2\sin\theta_B}{\rho m}$$
 
 example: a $300$ lines/mm grating blazed for $\lambda_B = 5000$ Å in $m = 1$ has $\theta_B = \arcsin(\rho m \lambda_B/2) = \arcsin(0.075) \approx 4.3°$.

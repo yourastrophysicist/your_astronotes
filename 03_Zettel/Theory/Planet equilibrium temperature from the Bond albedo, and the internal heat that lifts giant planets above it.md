@@ -18,11 +18,17 @@ tags:
 
 ## Derivation
 Absorbed power, from a star of luminosity $L_\star$ at distance $a$:
+
 $$P_{\rm in} = (1-A_B)\,\frac{L_\star}{4\pi a^2}\,\pi R_p^2 .$$
+
 Emitted power, as a blackbody over the whole sphere (full heat redistribution):
+
 $$P_{\rm out} = 4\pi R_p^2\,\sigma T_{\rm eq}^4 .$$
+
 Set equal and use $L_\star = 4\pi R_\star^2\sigma T_\star^4$:
+
 $$T_{\rm eq} = T_\star\left(\frac{R_\star}{2a}\right)^{1/2}(1-A_B)^{1/4}.$$
+
 $R_p$ cancels. Earth, $A_B = 0.306$, gives about 254 K (my check), against a mean surface of about 288 K because of the greenhouse effect.
 
 ## Equilibrium against effective temperature
@@ -38,10 +44,14 @@ A direct image gives the reflected flux, the star gives the incident flux, so $A
 
 ## As written on the slides (2026-11-03 deck)
 - **With heat redistribution** (p. 23). For an irradiated planet with no intrinsic heat
-$$T_{\rm eq} = \left[\frac{(1-A_B)\,L_\star}{16\pi\sigma a^2 f}\right]^{1/4},$$
-with $f = 1$ when the whole surface emits (fast rotation, efficient redistribution) and $f = 0.5$ when only the day hemisphere emits (synchronous rotation).
+
+  $$T_{\rm eq} = \left[\frac{(1-A_B)\,L_\star}{16\pi\sigma a^2 f}\right]^{1/4},$$
+
+  with $f = 1$ when the whole surface emits (fast rotation, efficient redistribution) and $f = 0.5$ when only the day hemisphere emits (synchronous rotation).
 - **A slip on the slide (my check).** The slide then writes this as $T_\star(R_\star/2a)^{1/2}[f(1-A_B)]^{1/4}$, with $f$ in the numerator. The first form has $f$ in the denominator. The two agree only for $f = 1$. The first one is right: a day side that alone re-emits the same power must be hotter, by $2^{1/4} \simeq 1.19$ for $f = 0.5$, so
-$$T_{\rm eq} = T_\star\left(\frac{R_\star}{2a}\right)^{1/2}\left(\frac{1-A_B}{f}\right)^{1/4}.$$
+
+  $$T_{\rm eq} = T_\star\left(\frac{R_\star}{2a}\right)^{1/2}\left(\frac{1-A_B}{f}\right)^{1/4}.$$
+
 - **Solar System table** (p. 24), $a$ in AU, $T_{\rm eq}$ and $T_{\rm eff}$ in K. Mercury 0.387, 433 and 433. Venus 0.723, 231 and 231. Earth 1.000, 254 and 254. Moon 1.000, 269 and 269. Mars 1.524, 210 and 210. Jupiter 5.203, 110 and 124.4. Saturn 9.543, 81 and 95.0. Uranus 19.19, 58 and 59.1. Neptune 30.07, 46 and 59.3.
 - The slide says $T_{\rm eff}$ differs from $T_{\rm eq}$ only when the planet has an internal source of heating. From the table, emitted over absorbed power $(T_{\rm eff}/T_{\rm eq})^4$ is 1.64 for Jupiter, 1.89 for Saturn, 1.08 for Uranus and 2.76 for Neptune (my check), the same pattern as the Voyager values above. The table settles the point heard in class: Uranus has almost no excess, Neptune the largest.
 

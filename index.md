@@ -5,11 +5,21 @@ title: "Master's Curriculum in Astrophysics & Cosmology"
 
 <div class="welcome-hero">
   <pre class="sky" aria-hidden="true"></pre>
-  <p class="hero-sub">M.Sc. astrophysics and cosmology · semesters 1 and 2 · Università degli Studi di Padova</p>
+  <p class="hero-sub">M.Sc. astrophysics and cosmology · semesters 1 to 3 · Università degli Studi di Padova</p>
   <h1>Your AstroNotes</h1>
   <p class="hero-tag">
     In my first year in Padova I wrote down everything, and the notes grew into an open garden of lecture notes, derivations, maps of content and figures. They are here for anyone who needs them, from your BRAT astrophysicist.
   </p>
+  <ul class="hero-creds" aria-label="What is inside">
+    <li>Lecture notes</li>
+    <li>Derivations</li>
+    <li>Maps of content</li>
+    <li>Figures</li>
+  </ul>
+  <div class="hero-btns">
+    <a class="hero-btn hero-btn-grey" href="#semester-1">Browse the courses</a>
+    <a class="hero-btn" href="https://www.yourastro.space/">Main site</a>
+  </div>
 </div>
 
 ## The courses

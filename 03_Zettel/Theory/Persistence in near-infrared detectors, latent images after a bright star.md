@@ -31,7 +31,9 @@ From the NIRCam documentation shown on the slide, the amount of persistence grow
 - the **dwell time**, how long the bright source stayed on the pixel.
 
 A simple description is a sum of decaying terms for the extra rate,
+
 $$R_{\rm pers}(t) \simeq \sum_i A_i\,e^{-t/\tau_i}, \qquad R_{\rm pers} \to 0 \ \text{so that the rate returns to the dark current},$$
+
 with amplitudes $A_i$ that scale with the earlier illumination.
 
 ## Why it matters for photometry

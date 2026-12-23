@@ -29,11 +29,13 @@ Each interface reflects a small fraction of the incident X-ray beam, when the re
 ## Bragg's law and the modified form
 
 The condition for constructive interference between reflections from adjacent layer pairs (period $d_M$) is:
+
 $$m\lambda = 2d_M \sin\theta$$
 
 This is the **standard Bragg law** (analogous to crystal diffraction)
 
 However, within each layer, the photons propagate with refractive index $n = 1 - \delta$, this changes the wavelength inside the material, the **modified Bragg equation** corrects for refraction:
+
 $$\boxed{m\lambda = 2d_M \sin\theta \sqrt{1 - \frac{2\delta}{\sin^2\theta}}}$$
 
 where

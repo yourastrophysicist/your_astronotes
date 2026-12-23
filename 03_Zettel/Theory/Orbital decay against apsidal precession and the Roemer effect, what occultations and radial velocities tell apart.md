@@ -25,10 +25,13 @@ tags:
 **Orbital decay.** The orbit shrinks. Transits and occultations both arrive early, by the same amount.
 
 **Apsidal precession.** A slightly eccentric orbit rotates in its plane,
+
 $$t_{\rm tra} = t_0 + P_sE - \frac{eP_a}{\pi}\cos\omega, \qquad t_{\rm occ} = t_0 + \frac{P_a}{2} + P_sE + \frac{eP_a}{\pi}\cos\omega, \qquad P_s = P_a\left(1 - \frac{1}{2\pi}\frac{\mathrm{d}\omega}{\mathrm{d}E}\right).$$
+
 The signs are opposite, so transits and occultations deviate in opposite directions. The deviation is a sinusoid, and a short piece of a sinusoid looks like a parabola. That is why precession survived until 2020.
 
 **Roemer effect.** A distant companion accelerates the system along the line of sight, and the changing light-travel time imitates a changing period,
+
 $$\dot P = \frac{\dot v_r}{c}P .$$
 
 ## The numbers for WASP-12

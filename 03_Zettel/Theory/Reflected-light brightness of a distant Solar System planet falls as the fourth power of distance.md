@@ -20,7 +20,9 @@ tags:
 
 ## From the exoplanet contrast to a magnitude
 The exoplanet formula of [[Reflected light from a planet, phase angle, geometric and Bond albedo]], $F_p/F_\star = A_g (R_p/a)^2 \Phi(\alpha)$, is the flux ratio seen from far away. Seen from the Earth, inside the system, the observer distance $\Delta$ enters as well.
+
 $$m = m_\odot - 2.5\log_{10}\!\left[\frac{A_g\,R_p^2\,\Phi(\alpha)}{r^2\,\Delta^2}\right], \qquad R_p,\ r,\ \Delta \text{ in AU}$$
+
 with $m_\odot = -26.74$ in V. At opposition $\Phi = 1$ and $\Delta = r - 1$. At $r$ of hundreds of AU, $\alpha < 0.2$ deg always, so the phase never matters.
 
 ## The table (my calculation, 10 Nov 2026)

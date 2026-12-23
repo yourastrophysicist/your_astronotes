@@ -9,8 +9,11 @@ Near its maximum a smooth, narrow posterior is well described by a Gaussian. Thi
 ## One parameter
 
 Let $L(x) = \ln p(x \mid D, I)$ with maximum at $x_0$ (the MAP estimate). Taylor expand to second order,
+
 $$L(x) \simeq L(x_0) + \underbrace{L'(x_0)}_{=\,0}(x - x_0) + \frac{1}{2} L''(x_0)(x - x_0)^2.$$
+
 The linear term vanishes because $x_0$ is a maximum. Exponentiating,
+
 $$p(x \mid D, I) \simeq p(x_0 \mid D, I)\, \exp\left[-\frac{(x - x_0)^2}{2\sigma^2}\right], \qquad \boxed{\sigma^2 = -\frac{1}{L''(x_0)}}$$
 
 The curvature reads correctly. A large $\lvert L''\rvert$ means a sharp peak and a small error bar, a small $\lvert L''\rvert$ means a flat posterior and a large error bar.
@@ -22,7 +25,9 @@ Within the Gaussian approximation the 68% credible interval is $x_0 \pm \sigma$ 
 ## Multivariate case
 
 For $\boldsymbol{\theta} \in \mathbb{R}^M$ the second derivative becomes the Hessian matrix,
+
 $$H_{jk} = \left.\frac{\partial^2 \ln p}{\partial \theta_j \partial \theta_k}\right|_{\hat{\boldsymbol\theta}}, \qquad \boxed{\boldsymbol{C} = (-\mathbf{H})^{-1}}$$
+
 The diagonal of $\boldsymbol{C}$ gives the parameter variances, the off diagonal terms give the correlations, and the contours of constant posterior are ellipses, the quadratic form being $(\boldsymbol\theta - \hat{\boldsymbol\theta})^T \boldsymbol{C}^{-1} (\boldsymbol\theta - \hat{\boldsymbol\theta})$. Taking the expectation of $-\mathbf{H}$ over data leads to the Fisher matrix ([[Fisher information matrix and Cramer-Rao bound]]).
 
 ## When it works

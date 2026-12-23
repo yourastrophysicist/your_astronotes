@@ -17,9 +17,11 @@ The root of all classical electromagnetic radiation is the **Larmor formula**:
 	any **accelerating charged particle** emits radiation
 
 Non-relativistic (Larmor):
+
 $$P = \frac{2q^2}{3c^3}\lvert \ddot{\vec{r}}\rvert^2 = \frac{2q^2}{3c^3}a^2$$
 
 Relativistic generalization:
+
 $$P = \frac{2q^2\gamma^4}{3c^4}\left(a_\perp^2 + \gamma^2 a_\parallel^2\right)$$
 
 where $a_\perp$ and $a_\parallel$ are acceleration components perpendicular and parallel to the velocity
@@ -35,14 +37,17 @@ Free electrons decelerated in the electric field of ions in a **hot plasma**
 	dominant mechanism in: **galaxy clusters**, hot stellar coronae, supernova remnants at low energies
 
 Key observable: the cutoff energy gives the plasma temperature directly
+
 $$h\nu_{cutoff} \approx k_B T_e$$
 
 ### 2. Synchrotron radiation → [[Synchroton]]
 Relativistic electrons ($\gamma \gg 1$) spiraling in a **magnetic field** $B$
 	each electron emits a peaked spectrum at the critical frequency:
+
 $$\nu_c \propto \gamma^2 \frac{qB}{m_ec}$$
 
 For a power-law electron distribution $N(\gamma) \propto \gamma^{-s}$, the synchrotron spectrum is a power law:
+
 $$f_\nu \propto \nu^{-\alpha} \qquad \alpha = \frac{s-1}{2}$$
 
 Dominant mechanism in: **supernova remnants, pulsar wind nebulae, AGN jets, radio galaxies**
@@ -59,6 +64,7 @@ Dominant mechanism in: **AGN coronae** (hard X-ray power law), **galaxy clusters
 ## Particle distributions
 
 Most of the above mechanisms involve a **power-law distribution** of particle energies:
+
 $$N(\mathcal{E}) \propto \mathcal{E}^{-s} \qquad \text{(or } N(\gamma) \propto \gamma^{-s}\text{)}$$
 
 This is not a coincidence:

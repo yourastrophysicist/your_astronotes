@@ -13,7 +13,9 @@ start with the **dirty image** $I_{\rm dirty}$ and the **dirty beam** $B_{\rm di
 1. find the **peak** in the residual image $R_i$ (initially $R_0 = I_{\rm dirty}$)
 2. record a **clean component** at the peak position with intensity $\gamma I_{\rm peak}$ where $\gamma$ is the **gain** (typically 0.1)
 3. **subtract** $\gamma I_{\rm peak} B_{\rm dirty}(\mathbf l - \mathbf l_{\rm peak})$ from the residual:
-$$R_{i+1}(\mathbf l) = R_i(\mathbf l) - \gamma I_{\rm peak} B_{\rm dirty}(\mathbf l - \mathbf l_{\rm peak})$$
+
+   $$R_{i+1}(\mathbf l) = R_i(\mathbf l) - \gamma I_{\rm peak} B_{\rm dirty}(\mathbf l - \mathbf l_{\rm peak})$$
+
 4. iterate until residuals are at noise level, or until N iterations completed
 
 after convergence:
@@ -29,12 +31,15 @@ where $G$ is the clean beam.
 ## why it works
 
 the dirty image is the true source convolved with the dirty beam:
+
 $$I_{\rm dirty} = I_{\rm true} * B_{\rm dirty}$$
 
 if the source is approximately a sum of point sources, then:
+
 $$I_{\rm true} = \sum_i \delta(\mathbf l - \mathbf l_i) \cdot S_i$$
 
 and:
+
 $$I_{\rm dirty}(\mathbf l) = \sum_i S_i \, B_{\rm dirty}(\mathbf l - \mathbf l_i)$$
 
 CLEAN's iteration *unwinds* this by identifying point sources one at a time and subtracting each one's dirty-beam contribution. the residual decreases until only noise (or unmodeled extended emission) remains.

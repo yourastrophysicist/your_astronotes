@@ -10,6 +10,7 @@ a **connection** on a manifold tells you how to differentiate vectors at differe
 2. **torsion-free**: $\Gamma^\rho{}_{\mu\nu} = \Gamma^\rho{}_{\nu\mu}$. equivalently: applying $\nabla$ to a function then antisymmetrising is zero, $\nabla_\mu\nabla_\nu f - \nabla_\nu\nabla_\mu f = 0$.
 
 these two conditions **uniquely determine** the Christoffel symbols in terms of the metric:
+
 $$\Gamma^\rho{}_{\mu\nu} = \frac{1}{2}g^{\rho\sigma}\!\left(\partial_\mu g_{\sigma\nu} + \partial_\nu g_{\sigma\mu} - \partial_\sigma g_{\mu\nu}\right)$$
 
 this is the **fundamental theorem of (pseudo-)Riemannian geometry**.
@@ -34,12 +35,17 @@ these are alternative theories of gravity, sometimes invoked in beyond-standard-
 ## explicit derivation of the Christoffel formula
 
 assume metric compatibility:
+
 $$\partial_\rho g_{\mu\nu} = \nabla_\rho g_{\mu\nu} + \Gamma^\sigma{}_{\rho\mu}g_{\sigma\nu} + \Gamma^\sigma{}_{\rho\nu}g_{\mu\sigma} = \Gamma^\sigma{}_{\rho\mu}g_{\sigma\nu} + \Gamma^\sigma{}_{\rho\nu}g_{\mu\sigma}$$
+
 (since $\nabla g = 0$).
 
 write three permutations:
+
 $$\partial_\rho g_{\mu\nu} = \Gamma^\sigma{}_{\rho\mu}g_{\sigma\nu} + \Gamma^\sigma{}_{\rho\nu}g_{\mu\sigma}$$
+
 $$\partial_\mu g_{\nu\rho} = \Gamma^\sigma{}_{\mu\nu}g_{\sigma\rho} + \Gamma^\sigma{}_{\mu\rho}g_{\nu\sigma}$$
+
 $$\partial_\nu g_{\rho\mu} = \Gamma^\sigma{}_{\nu\rho}g_{\sigma\mu} + \Gamma^\sigma{}_{\nu\mu}g_{\rho\sigma}$$
 
 add the second + third minus the first, use symmetry of $\Gamma$ in lower indices, and the result is the Christoffel formula.
@@ -47,6 +53,7 @@ add the second + third minus the first, use symmetry of $\Gamma$ in lower indice
 ## the geodesic equation as a consequence
 
 free particles follow geodesics. the geodesic equation $\dot x^\mu \nabla_\mu \dot x^\nu = 0$ becomes, with Levi-Civita Christoffels:
+
 $$\ddot x^\nu + \Gamma^\nu{}_{\alpha\beta}\dot x^\alpha\dot x^\beta = 0$$
 
 and this is exactly **the equation that extremises the proper time** for timelike geodesics, **the equation that extremises the action $S = -m\int d\tau$**, the equation of motion of free test particles. the Levi-Civita connection makes "geodesic = autoparallel = extremal proper-time path" all one and the same.

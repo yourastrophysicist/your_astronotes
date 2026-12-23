@@ -19,12 +19,15 @@ tags:
 ## The clean form
 
 The redshift is measured independently of the light curve (host spectroscopy), so it factorises out of the SALT2 error term. Its contribution to the posterior is
+
 $$p(\hat z_i \mid z_i)\,\pi(z_i).$$
+
 With a Gaussian error, $p(\hat z \mid z) = \mathcal N(\hat z \mid z, \sigma_z^2)$, which as a function of $z$ is the same expression as $\mathcal N(z \mid \hat z, \sigma_z^2)$, because the Gaussian depends only on $(\hat z - z)^2$.
 
 ## When the swap holds
 
 $$p(\hat z \mid z)\,\pi(z) \propto \mathcal N(z \mid \hat z, \sigma_z^2) \quad\Longleftrightarrow\quad \pi(z) = \text{const and the error is symmetric in } \hat z - z.$$
+
 Slide 180 and the paper use the right-hand form directly, which hides the flat prior.
 
 ## When it fails

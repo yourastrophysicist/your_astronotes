@@ -23,17 +23,25 @@ tags:
 
 ## Transmission (slide 19)
 Optical depth of molecule $m$ along the limb at impact height $z$,
+
 $$\tau_{\lambda,m}(z) = 2\int_0^{l(z)}\varsigma_m(\lambda)\,\chi_m(z)\,\rho_N(z)\,dl, \qquad I_\lambda(z) = I_\lambda(0)\,e^{-\tau_\lambda(z)},$$
+
 with cross section $\varsigma_m$, mixing ratio $\chi_m$ and number density $\rho_N$. The 2 counts both halves of the chord (my check). Equivalent atmospheric depth and transit depth,
+
 $$\alpha_\lambda = 2\int_0^{z_{\max}}(R_p+z)\left(1-e^{-\tau_\lambda(z)}\right)dz, \qquad \delta_\lambda = \frac{R_p^2+\alpha_\lambda}{R_*^2}.$$
+
 $\alpha_\lambda$ is the area of the annulus $2\pi(R_p+z)\,dz$ weighted by its absorptivity, with the $\pi$ dropped from both terms (my check).
 
 ## Emission (slide 19)
+
 $$\mu\frac{dI_\lambda}{d\tau} = I_\lambda - B_\lambda(T), \qquad I_\lambda(0) = B_\lambda(T_s)e^{-\tau_s} + \int_{\tau_s}^0 B_\lambda(\tau)\frac{\partial\mathcal T_\lambda}{\partial\tau}d\tau, \qquad \frac{F_P}{F_*} = \frac{I_\lambda(0,\mu=1)}{I_*}\left(\frac{R_P}{R_*}\right)^2 .$$
+
 $\mathcal T_\lambda = e^{-\tau}$ is the transmittance, so the integral is $\int_0^{\tau_s}B_\lambda e^{-\tau}d\tau$, the Schwarzschild solution (my check, [[Beer-Bouguer-Lambert law and Schwarzschild's equation, extinction and thermal emission along a path]]).
 
 Mean global temperature profile, internal heat plus stellar irradiation,
+
 $$T^4(\tau) = \frac{3T_{\rm int}^4}{4}\left(\frac23+\tau\right) + \frac{3T_{\rm irr}^4}{4}\,\xi_{\gamma_1}(\tau),$$
+
 the Guillot (2010) profile (my attribution).
 
 ## Why it matters for computing (mine)

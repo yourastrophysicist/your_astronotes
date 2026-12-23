@@ -4,6 +4,7 @@ title: "08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx"
 ---
 # Lesson 08 – Exoplanet Atmospheric Retrieval Frameworks and TauREx
 
+
 *Computational Astrophysics, Prof. Tiziano Zingales*  
 *Index: [[Computational_Astrophysics_MOC]]*
 
@@ -13,6 +14,7 @@ title: "08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx"
 
 ## Exoplanet Spectroscopy and Atmospheric Probing
 
+
 When an exoplanet orbits its host star, space- and ground-based spectrographs probe the chemical composition and thermal structure of its atmosphere through time-series spectrophotometry:
 
 Space observatories—including the Hubble Space Telescope (WFC3, STIS), Spitzer Space Telescope (IRAC, IRS), the James Webb Space Telescope (JWST NIRSpec, NIRCam, MIRI), and the upcoming ESA Ariel mission—deliver transmission and emission spectra spanning $0.2 - 28\text{ }\mu\text{m}$.
@@ -20,6 +22,7 @@ Space observatories—including the Hubble Space Telescope (WFC3, STIS), Spitzer
 ---
 
 ## Data Detrending and Systematic Removal
+
 
 Observational exoplanet spectroscopy operates at the photon-noise limit, where instrumental systematics often dwarf the subtle atmospheric absorption signature ($\Delta F / F \sim 10^{-4} - 10^{-5}$):
 - **HST/WFC3 Spatial Scanning Mode**: The telescope scans the stellar spectrum across the detector during exposure, introducing geometric distortions that require spatial deconvolution pipelines (Tsiaras et al. 2016).
@@ -29,16 +32,20 @@ Observational exoplanet spectroscopy operates at the photon-noise limit, where i
 
 ## Forward Modeling vs. Inverse Retrieval
 
+
 The characterization of an exoplanet atmosphere represents an **inverse problem**:
 
 1. **Forward Model $\mathcal{F}(\mathbf{x})$**: Takes a physical parameter vector $\mathbf{x}$ and integrates the differential equations of hydrostatic balance and radiative transfer to synthesize an emergent spectrum $\mathbf{y}(\mathbf{x})$.
-2. **Inverse Retrieval**: Given observed spectral points $\mathbf{D} = \{y_{\text{obs}, k}, \sigma_k\}_{k=1}^K$, inverts the non-linear operator $\mathcal{F}$ to infer the posterior probability distribution $P(\mathbf{x} \mid \mathbf{D})$ of atmospheric parameters.
+2. **Inverse Retrieval**: Given observed spectral points $\mathbf{D} = \\{y_{\text{obs}, k}, \sigma_k\\}_{k=1}^K$, inverts the non-linear operator $\mathcal{F}$ to infer the posterior probability distribution $P(\mathbf{x} \mid \mathbf{D})$ of atmospheric parameters.
 
 ---
 
 ## Radiative Transfer Formalism in Forward Models
 
+
 ### 1. Transmission Geometry (Primary Transit)
+
+
 During primary transit, stellar rays graze the planetary limb at impact altitude $z$. The monochromatic slant optical depth $\tau_\lambda(z)$ integrated along the grazing path $dl$ is:
 
 $$\tau_\lambda(z) = 2 \int_0^{l_{\max}(z)} \sum_m \sigma_m(\lambda, P(z'), T(z')) \, \chi_m(z') \, \rho_N(z') \, dl$$
@@ -58,6 +65,8 @@ The total wavelength-dependent transit depth observed is:
 $$\delta_\lambda = \frac{R_{p,\text{eff}}^2(\lambda)}{R_*^2} = \frac{R_p^2 + \Delta A_\lambda}{R_*^2}$$
 
 ### 2. Emission Geometry (Secondary Eclipse)
+
+
 During secondary eclipse, the dayside thermal emission from the planet is occulted by the host star. Solving the plane-parallel RTE for thermal emission in LTE ($S_\lambda = B_\lambda(T)$):
 
 $$I_\lambda(\tau = 0, \mu) = B_\lambda(T_{\text{surf}}) e^{-\tau_{\text{surf}} / \mu} + \int_0^{\tau_{\text{surf}}} B_\lambda(T(\tau)) e^{-\tau / \mu} \frac{d\tau}{\mu}$$
@@ -67,15 +76,20 @@ The planetary-to-stellar flux contrast is:
 $$\frac{F_p(\lambda)}{F_*(\lambda)} = \left(\frac{R_p}{R_*}\right)^2 \frac{\int_0^1 I_\lambda(0, \mu) \mu \, d\mu}{I_*(\lambda)}$$
 
 ### 3. Temperature-Pressure ($T(P)$) Profile Parameterizations
+
+
 - **Isothermal Profile**: Constant temperature $T(P) = T_0$ throughout all vertical layers.
 - **Guillot (2010) Radiative Equilibrium Profile**: An analytical two-band (visible and thermal) approximation balancing incoming stellar irradiation against outgoing thermal infrared flux, with $f$ the redistribution factor:
+
   $$T^4(\tau) = \frac{3 T_{\text{int}}^4}{4} \left( \frac{2}{3} + \tau \right) + \frac{3 T_{\text{irr}}^4}{4} f \left[ \frac{2}{3} + \frac{1}{\gamma \sqrt{3}} + \left( \frac{\gamma}{\sqrt{3}} - \frac{1}{\gamma \sqrt{3}} \right) e^{-\gamma \tau \sqrt{3}} \right]$$
+
   where $\gamma \equiv \frac{\kappa_{\text{vis}}}{\kappa_{\text{IR}}}$ governs thermal inversions (stratospheres).
 - **Point-wise / Spline Profiles**: Free temperature nodes distributed evenly in $\log_{10} P$ space.
 
 ---
 
 ## The TauREx 3 Retrieval Architecture
+
 
 **TauREx 3** (Tau Retrieval for Exoplanets; Al-Refaie et al. 2021, Waldmann et al. 2015) is a high-performance, modular Python framework for forward modeling and Bayesian atmospheric retrieval.
 
@@ -90,14 +104,19 @@ $$\frac{F_p(\lambda)}{F_*(\lambda)} = \left(\frac{R_p}{R_*}\right)^2 \frac{\int_
 | Inverse optimiser | Bayesian samplers | MultiNest, PolyChord | posterior and evidence |
 
 ### 1. Opacity Sources
+
+
 - **ExoMol Project** (Tennyson et al.): Molecular line lists containing billions of transitions computed via quantum mechanical variational methods, required for hot atmospheres ($T > 1000\text{ K}$).
 - **HITRAN / HITEMP**: Standard terrestrial and high-temperature molecular databases.
 - **Collision-Induced Absorption (CIA)**: In dense hydrogen-dominated gas giant envelopes, transient dipoles formed during molecular collisions ($\text{H}_2-\text{H}_2$, $\text{H}_2-\text{He}$) produce continuous absorption backgrounds across the infrared.
 
 ### 2. Configuration via Parameter Files (`.par`)
+
+
 TauREx runs from a `.par` configuration file. The lab slides (POD_CA25_Laboratory_TauREx.pdf, pp. 4 to 17) build it section by section: paths to the cross sections and CIA, the chemistry (H$_2$/He ratio 0.25 for a giant planet, water as the only active gas), the PT profile, the planet model, the star model, and the model that assembles them. For a retrieval they add the path to the observed spectrum, the optimiser (Nestle in the lab) and the fitting parameters. The exact keywords are in the slides and the official guide, https://taurex3.readthedocs.io. The example file that was here was removed on 2026-10-27, because its keywords were not taken from either source.
 
 Observed spectra for the lab come from the NASA Exoplanet Archive atmospheres catalogue. TauREx expects three columns: wavelength in micron, $(R_p/R_s)^2$, and its error (lab slide p. 23).
+
 ### 3. Execution Commands
 ```bash
 # Run forward model and display interactive plot
@@ -114,6 +133,7 @@ taurex -i retrieval.par --retrieval
 
 ## Machine Learning Acceleration in Atmospheric Retrieval
 
+
 Standard Bayesian retrieval requires evaluating $10^5 - 10^7$ forward model iterations per spectrum, demanding days of CPU cluster time.
 
 Machine learning enhances the retrieval workflow:
@@ -126,6 +146,8 @@ Machine learning enhances the retrieval workflow:
 ---
 
 ## Related Notes
+
+
 - [[04_Exoplanet_Demographics_Orbital_Mechanics_and_Transits]]
 - [[06_Deep_Learning_Architectures_and_Optimization]]
 - [[07_Atmospheric_Radiative_Transfer_and_Line_Profiles]]
@@ -133,6 +155,7 @@ Machine learning enhances the retrieval workflow:
 - [[10_Nested_Sampling_and_Evidence_Computation]]
 
 ## Computational Visuals & TauREx Inverse Retrieval
+
 
 ![comp retrieval p05](../../../assets/images/comp_retrieval_p05.png)
 *Timeline of exoplanet missions, Hubble and Spitzer to Webb, PLATO, Ariel and Roman. Source: POD_CA25_Lecture5_Retrieval_frameworks.pdf, p. 5.*
@@ -145,6 +168,6 @@ Machine learning enhances the retrieval workflow:
 
 ## Linked References
 
+
 - [[Exoplanet atmospheric retrieval and TauREx framework]]
 - [[Computational_Astrophysics_MOC]]
-

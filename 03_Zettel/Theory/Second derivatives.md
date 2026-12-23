@@ -13,13 +13,17 @@ three function evaluations, $O(h^2)$ accuracy. the workhorse for everything from
 ## why this works
 
 Taylor-expand:
+
 $$f(x + h) = f(x) + h f'(x) + \tfrac{h^2}{2} f''(x) + \tfrac{h^3}{6} f'''(x) + \tfrac{h^4}{24} f^{(4)}(x) + \cdots$$
+
 $$f(x - h) = f(x) - h f'(x) + \tfrac{h^2}{2} f''(x) - \tfrac{h^3}{6} f'''(x) + \tfrac{h^4}{24} f^{(4)}(x) - \cdots$$
 
 add the two:
+
 $$f(x + h) + f(x - h) = 2f(x) + h^2 f''(x) + \tfrac{h^4}{12} f^{(4)}(x) + O(h^6)$$
 
 solve for $f''$:
+
 $$f''(x) = \frac{f(x + h) - 2f(x) + f(x - h)}{h^2} - \tfrac{h^2}{12} f^{(4)}(x) + O(h^4)$$
 
 so the error is $-\tfrac{h^2}{12} f^{(4)}(\xi)$, $O(h^2)$ accuracy.
@@ -33,6 +37,7 @@ balancing truncation $h^2\lvert f^{(4)}\rvert/12$ against roundoff $\epsilon\lve
 $$h_{\rm opt} \sim \epsilon^{1/4} \approx 10^{-4}$$
 
 minimum error:
+
 $$E_{\min} \sim \sqrt{\epsilon\lvert f\rvert\lvert f^{(4)}\rvert} \approx 10^{-8}$$
 
 so the **best achievable accuracy of a second derivative by finite differences is only $\sim 10^{-8}$**, even with double precision. for higher accuracy, use complex-step differentiation or symbolic/automatic differentiation.
@@ -40,6 +45,7 @@ so the **best achievable accuracy of a second derivative by finite differences i
 ## higher-order stencils
 
 5-point central:
+
 $$f''(x) \approx \frac{-f(x+2h) + 16f(x+h) - 30f(x) + 16f(x-h) - f(x-2h)}{12 h^2}$$
 
 $O(h^4)$ accuracy. five function evaluations, optimal $h_{\rm opt} \sim \epsilon^{1/6} \sim 10^{-3}$, achievable error $\sim 10^{-10}$.

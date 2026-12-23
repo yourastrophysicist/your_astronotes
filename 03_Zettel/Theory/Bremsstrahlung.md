@@ -19,6 +19,7 @@ If the electron moves within a **magnetic field** we have
 ## Power formula
 
 The power per unit volume and unit frequency of the thermal Bremsstrahlung, in the **non-relativistic case** is:
+
 $$P_{br}(\nu) = 6.8 \times 10^{-38}~Z_i^2~n_e~n_i~\sqrt{T_e}~e^{-\frac{h\nu}{k_B T_e}}~f_G$$
 
 where
@@ -30,6 +31,7 @@ where
 - units are $\text{erg s}^{-1}~\text{cm}^{-3}~\text{Hz}^{-1}$
 
 In case of **relativistic electrons**, the power is:
+
 $$P_{Br,rel}(\nu) = \rho(\nu)\left(1 + \frac{T_e}{2.3 \times 10^9~\text{K}}\right)$$
 
 where the temperature at the denominator corresponds to an energy of about $200~\text{keV}$

@@ -23,17 +23,22 @@ interstellar dust constitutes only $\sim 1\%$ of the interstellar medium mass (t
 ## extinction $A_\lambda$ and modified distance modulus
 
 when light travels through a dusty medium of optical depth $\tau_\lambda = \int \kappa_\lambda \rho \, ds$, the observed flux is reduced by $e^{-\tau_\lambda}$:
+
 $$F_\lambda = F_{\lambda,0} \, e^{-\tau_\lambda}$$
 
 in terms of magnitudes:
+
 $$m_\lambda - m_{\lambda,0} = -2.5 \log_{10}\left(e^{-\tau_\lambda}\right) = 2.5 \, \tau_\lambda \log_{10}(e) \approx 1.086 \, \tau_\lambda \equiv A_\lambda$$
+
 where $A_\lambda \ge 0$ is the **extinction in magnitudes** at wavelength $\lambda$.
 
 ![radiative-59](../../assets/images/radiative-59.png)
 
 ### the extinction-corrected distance modulus
 including extinction in the distance equation:
+
 $$m_\lambda = M_\lambda + 5 \log_{10} d - 5 + A_\lambda$$
+
 $$\boxed{\, \mu_{\text{true}} = m_\lambda - M_\lambda - A_\lambda = 5\log_{10} d - 5 \,}$$
 
 **danger for distance measurements**: if extinction is ignored ($A_\lambda = 0$), the inferred distance $d_{\text{inferred}} = 10^{(m - M + 5)/5}$ will be systematically **larger** than the true distance by a factor of $10^{A_\lambda / 5}$. for example, in the Galactic Center where $A_V \approx 30$ mag, optical starlight is dimmed by a factor of $10^{12}$!
@@ -45,6 +50,7 @@ $$\boxed{\, \mu_{\text{true}} = m_\lambda - M_\lambda - A_\lambda = 5\log_{10} d
 ## interstellar reddening and color excess $E(B-V)$
 
 because dust grain sizes ($a \sim 0.1\,\mu$m) are comparable to optical wavelengths, scattering obeys **Mie scattering**: shorter (bluer) wavelengths are scattered and absorbed much more strongly than longer (redder) wavelengths:
+
 $$A_B > A_V > A_R > A_I > A_K$$
 
 consequence: light transmitted through dust appears **reddened**, exactly analogous to the reddening of the setting Sun through Earth's atmosphere.
@@ -52,7 +58,9 @@ consequence: light transmitted through dust appears **reddened**, exactly analog
 ![radiative-61](../../assets/images/radiative-61.png)
 
 the **color excess** (reddening) $E(B-V)$ is defined as the difference between the observed color index and the intrinsic unreddened color index:
+
 $$\boxed{\, E(B-V) \equiv (B - V)_{\text{observed}} - (B - V)_0 = A_B - A_V \,}$$
+
 similarly for other bandpasses: $E(U-B) = (U-B)_{\text{obs}} - (U-B)_0 = A_U - A_B$.
 
 ![radiative-62](../../assets/images/radiative-62.png)
@@ -73,13 +81,17 @@ the wavelength dependence of extinction is characterized by the **normalized ext
 
 ### the total-to-selective extinction ratio $R_V$
 astronomers relate the visual extinction $A_V$ to the color excess $E(B-V)$ by the ratio $R_V$:
+
 $$\boxed{\, R_V \equiv \frac{A_V}{E(B-V)} = \frac{A_V}{A_B - A_V} \,}$$
 
 for the diffuse, average interstellar medium of the Milky Way:
+
 $$\boxed{\, R_V \approx 3.1 \,}$$
+
 (in dense, cold molecular clouds where dust grains coagulate and grow larger mantles, $R_V$ increases to $4-5.5$, and in low-density sightlines it drops to $\approx 2.5$).
 
 consequence: measuring the color excess $E(B-V)$ immediately gives the visual extinction:
+
 $$A_V = 3.1 \times E(B-V)$$
 
 ![radiative-65](../../assets/images/radiative-65.png)
@@ -89,7 +101,9 @@ $$A_V = 3.1 \times E(B-V)$$
 ## infrared transparency
 
 extinction falls dramatically with increasing wavelength:
+
 $$A_J \approx 0.28 \, A_V, \quad A_H \approx 0.18 \, A_V, \quad A_K \approx 0.11 \, A_V$$
+
 in the K-band ($2.2\,\mu$m), extinction is only **one-tenth** of its visual value! this is why infrared observations (2MASS, VLT/NACO, Keck, JWST) can penetrate the dense dust clouds concealing the Galactic Center and young star-forming regions.
 
 ![radiative-66](../../assets/images/radiative-66.png)
@@ -99,6 +113,7 @@ in the K-band ($2.2\,\mu$m), extinction is only **one-tenth** of its visual valu
 ## color-color diagrams and the reddening vector
 
 on a two-color diagram (e.g. $U-B$ vs $B-V$), interstellar reddening shifts a star's coordinates along a straight trajectory called the **reddening vector**:
+
 $$\frac{E(U-B)}{E(B-V)} \approx 0.72 + 0.05 \, E(B-V)$$
 
 because the main sequence has a distinctive non-linear curve on the $(U-B)$ vs $(B-V)$ plane, translating an observed star back along the reddening slope allows astronomers to simultaneously determine both its **intrinsic spectral type** and its **extinction $A_V$** without needing prior spectra (**the Q-method**).

@@ -9,9 +9,13 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 106-125) (p
 ## logarithmic bracket notation
 
 abundances are universally reported relative to the solar photosphere in logarithmic "bracket" notation:
+
 $$[\mathrm{A}/\mathrm{B}] \equiv \log_{10}\!\left(\frac{N_{\rm A}}{N_{\rm B}}\right)_\star - \log_{10}\!\left(\frac{N_{\rm A}}{N_{\rm B}}\right)_\odot$$
+
 for iron relative to hydrogen:
+
 $$[\mathrm{Fe}/\mathrm{H}] \equiv \log_{10}\!\left(\frac{N_{\rm Fe}}{N_{\rm H}}\right)_\star - \log_{10}\!\left(\frac{N_{\rm Fe}}{N_{\rm H}}\right)_\odot$$
+
 - $[\mathrm{Fe}/\mathrm{H}] = 0.0$: solar metallicity ($\sim 1.4\text{--}2.0\%$ metals by mass).
 - $[\mathrm{Fe}/\mathrm{H}] = -1.0$: one-tenth solar (typical of the Galactic thick disk and young globular clusters).
 - $[\mathrm{Fe}/\mathrm{H}] = -2.0$: one-hundredth solar (classical metal-poor halo globular clusters).
@@ -45,17 +49,26 @@ consider an isolated gas reservoir with initial gas mass $M_{\rm gas}(0) = M_0$ 
 - the mass of new heavy elements synthesized and ejected per unit net mass of stars formed is the **yield** $y_Z \equiv \frac{p_Z}{1 - R}$.
 
 conservation of gas mass and metal mass:
+
 $$dM_{\rm gas} = -dM_{*,{\rm net}}$$
+
 $$d(Z M_{\rm gas}) = -Z dM_{*,{\rm net}} + y_Z dM_{*,{\rm net}} = (y_Z - Z) dM_{*,{\rm net}}$$
+
 expanding $d(Z M_{\rm gas}) = Z dM_{\rm gas} + M_{\rm gas} dZ$ and substituting $dM_{\ast,{\rm net}} = -dM_{\rm gas}$:
+
 $$M_{\rm gas} dZ = -y_Z dM_{\rm gas} \implies dZ = -y_Z \frac{dM_{\rm gas}}{M_{\rm gas}}$$
+
 integrating from $Z(0) = 0$ and $M_{\rm gas}(0) = M_0$:
+
 $$Z(t) = y_Z \ln\!\left(\frac{M_0}{M_{\rm gas}(t)}\right) = y_Z \ln\!\left(\frac{1}{\mu_{\rm gas}}\right)$$
+
 where $\mu_{\rm gas} \equiv M_{\rm gas} / M_{\rm tot}$ is the gas fraction.
 
 ### the G-dwarf problem & gas infall
 the simple closed-box model predicts the cumulative distribution of stellar metallicity:
+
 $$M_*(< Z) = M_{\rm tot} \left[1 - \exp(-Z / y_Z)\right]$$
+
 applied to the solar neighborhood, it predicts that $\sim 50\%$ of local G-type dwarf stars should have $Z < 0.25\,Z_\odot$ ($[\mathrm{Fe}/\mathrm{H}] < -0.6$). observations (van den Bergh 1962, Schmidt 1963) show that **only $\sim 2\text{--}5\%$ of local G dwarfs are this metal-poor**—the classic **G-dwarf problem**.
 
 **resolution**: the Milky Way did not evolve as a closed box. it experienced continuous **infall of pristine or low-metallicity gas** from the cosmic web, maintaining a high gas mass while diluting the ISM and enabling more stars to form near the equilibrium metallicity $Z \approx y_Z$.
@@ -63,7 +76,9 @@ applied to the solar neighborhood, it predicts that $\sim 50\%$ of local G-type 
 ## the mass-metallicity relation (MZR)
 
 across external galaxies, gas-phase and stellar metallicity correlate strongly with galaxy stellar mass (Tremonti et al. 2004, Gallazzi et al. 2005):
+
 $$Z_{\rm gas} \propto M_*^{0.3} \quad (10^8 \lesssim M_*/M_\odot \lesssim 10^{11})$$
+
 physical origin:
 1. **galactic winds**: shallow gravitational potential wells in low-mass galaxies allow supernova energy to eject metal-enriched gas efficiently ($v_{\rm wind} > v_{\rm esc}$).
 2. **star formation efficiency**: massive galaxies convert gas into stars faster, achieving lower gas fractions $\mu_{\rm gas}$ and higher asymptotic $Z$.
@@ -82,7 +97,9 @@ reported as $12 + \log_{10}(\mathrm{O}/\mathrm{H})$ (solar $8.69$, primordial $\
    - (i) dust-correct the spectrum via Balmer decrement ($\mathrm{H}\alpha/\mathrm{H}\beta = 2.86$).
    - (ii) derive $T_e$ from auroral-to-nebular ratios (e.g. $[\mathrm{O\,III}]\lambda 4363/\lambda 5007$) and $n_e$ from density-sensitive doublets ($[\mathrm{S\,II}]\lambda 6716/\lambda 6731$ or $[\mathrm{O\,II}]\lambda 3729/\lambda 3726$, or assume $n_e \simeq 100\text{ cm}^{-3}$).
    - (iii) compute ionic abundances from emissivity ratios:
+
      $$\frac{I(5007)}{I(\mathrm{H}\beta)} = \frac{n(\mathrm{O}^{++})}{n(\mathrm{H}^+)}\frac{\varepsilon_{5007}(T_e, n_e)}{\varepsilon_{\mathrm{H}\beta}(T_e, n_e)}, \qquad \frac{I(3727)}{I(\mathrm{H}\beta)} = \frac{n(\mathrm{O}^+)}{n(\mathrm{H}^+)}\frac{\varepsilon_{3727}(T_e, n_e)}{\varepsilon_{\mathrm{H}\beta}(T_e, n_e)}$$
+
    - (iv) sum $\mathrm{O}/\mathrm{H} \simeq \mathrm{O}^+/\mathrm{H}^+ + \mathrm{O}^{++}/\mathrm{H}^+$. first-principles and most accurate, but auroral lines become very weak at high metallicity.
 2. **strong-line method (slides 124-125)**: uses bright nebular line ratios ($[\mathrm{O\,II}]$, $[\mathrm{O\,III}]$, $[\mathrm{N\,II}]$, $[\mathrm{S\,II}]$, $\mathrm{H}\alpha$, $\mathrm{H}\beta$) calibrated against direct-$T_e$ H II regions (Curti+20).
 

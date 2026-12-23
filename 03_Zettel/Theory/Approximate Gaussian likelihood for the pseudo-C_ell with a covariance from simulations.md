@@ -18,7 +18,9 @@ tags:
 ---
 
 ## The form (slide 157)
+
 $$\chi^2 = \sum_{\ell\ell'}\big(\hat Z_\ell - Z_\ell(\theta)\big)\,{\rm Cov}^{-1}_{\ell\ell'}\,\big(\hat Z_{\ell'} - Z_{\ell'}(\theta)\big) + \text{const}$$
+
 - $\hat Z$ is a function of the measured (mask corrected) pseudo-$C_\ell$, $Z(\theta)$ the same function of the theory $C_\ell$. The function is chosen by expanding the true likelihood. For Planck, $Z = C_\ell$ itself was enough, a plain Gaussian approximation. A better approximation means a nonlinear $Z$.
 - ${\rm Cov}$ is the covariance of $\hat Z$, not of the $a_{\ell m}$.
 

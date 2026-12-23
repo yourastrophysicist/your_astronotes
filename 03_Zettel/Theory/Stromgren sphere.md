@@ -9,6 +9,7 @@ an **HII region** around a single ionising source has a **sharp boundary**: insi
 a hot star emits $Q_{\rm H,\,ion}$ ionising photons per second ($h\nu > 13.6$ eV). these stream into a uniform-density H gas (number density $n_H$, $T_e$). the ionising photons are absorbed in the gas, ionising H. the ionised gas recombines back, but as long as $\Gamma >$ recombination rate, gas stays ionised.
 
 the **Strömgren sphere** is the volume in which all ionising photons are consumed by recombinations:
+
 $$Q_{\rm H,\,ion} = \int n_e n_p \alpha_B\,dV \approx (4\pi R_S^3/3)\,n_H^2 \alpha_B$$
 
 (approximating $n_e \approx n_p \approx n_H$ in the fully ionised interior; using Case-B since ionisation cascades repopulate ground state without producing extra ionising photons).
@@ -20,6 +21,7 @@ $$\boxed{\, R_S = \left(\frac{3 Q_{\rm H,\,ion}}{4\pi\,n_H^2\,\alpha_B}\right)^{
 scaling: $R_S \propto Q^{1/3} n_H^{-2/3}$.
 
 example: O5 V star, $Q = 10^{49}$ s$^{-1}$, $n_H = 100$ cm$^{-3}$, $\alpha_B = 2.6 \times 10^{-13}$ cm$^3$ s$^{-1}$:
+
 $$R_S = \left(\frac{3 \cdot 10^{49}}{4\pi \cdot 10^4 \cdot 2.6 \times 10^{-13}}\right)^{1/3}\,\text{cm} \approx 3 \times 10^{18}\,\text{cm} \approx 1\,\text{pc}$$
 
 so a typical HII region around an O5 star is $\sim 1$ pc in radius. Orion Nebula (O7) is similar scale.
@@ -42,7 +44,9 @@ so the structure has nested ionisation regions, with stratification by $U$ ([[Io
 ## time-dependent expansion
 
 initially, when the star turns on, the Strömgren sphere expands until reaching $R_S$. the expansion timescale is:
+
 $$t_{\rm S} \sim 1/(\alpha_B n_H) \sim 10^4\,\text{yr}$$
+
 for typical density. fast compared to stellar lifetime; HII regions are essentially in steady state.
 
 after reaching $R_S$, the over-pressured ionised gas (factor $\sim 200\times$ pressure of the surrounding cold ISM, since $T$ jumps from $100$ K to $10^4$ K) drives an expansion shock outward, ploughing up neutral gas. eventually the HII region merges with the diffuse ionised gas of the galaxy.

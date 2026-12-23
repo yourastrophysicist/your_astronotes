@@ -3,6 +3,7 @@ layout: "default"
 title: "Hubble law exact form"
 ---
 the Hubble law $v = H_0 d$ is only valid for $z \ll 1$. at higher redshifts the linear form fails and we need the full **luminosity-distance form**:
+
 $$d_L(z) = (1 + z)\int_0^z \frac{c\, dz'}{H(z')}$$
 
 (in a flat universe.) this is the form actually used to fit SN Ia Hubble diagrams and discover dark energy in 1998.
@@ -12,9 +13,11 @@ $$d_L(z) = (1 + z)\int_0^z \frac{c\, dz'}{H(z')}$$
 ## the small-z expansion
 
 expanding $d_L(z)$ in powers of $z$:
+
 $$\boxed{\,d_L(z) = \frac{c}{H_0}\left[z + \tfrac12(1 - q_0) z^2 + \cdots\right]\,}$$
 
 with the deceleration parameter
+
 $$q_0 = -\frac{\ddot a(t_0) a_0}{\dot a(t_0)^2}$$
 
 so:
@@ -36,6 +39,7 @@ at $z \sim 0.5$ to $1$, the second-order term is large enough to break the degen
 ## the full $d_L$ for ΛCDM
 
 with $\Omega_K \approx 0$, $\Omega_\gamma$ negligible:
+
 $$d_L(z) = \frac{c(1+z)}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}$$
 
 for nonzero curvature you also need a $\sin/\sinh$ factor on the comoving distance (see 03_Zettel/Theory/Cosmological distances).

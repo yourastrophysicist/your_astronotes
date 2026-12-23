@@ -40,10 +40,12 @@ $$\bar B = \frac{1}{N_{\rm pix}}\sum_{i} B_i, \qquad \sigma_{\rm RON}[\mathrm{AD
 
 ## A cleaner estimate
 If the bias has structure across the chip (a gradient, a pattern in the columns), the standard deviation of one frame is larger than the true noise. The difference of two bias frames removes the fixed structure,
+
 $$\sigma_{\rm RON}[\mathrm{ADU}] = \frac{\sigma(B_1 - B_2)}{\sqrt{2}}.$$
 
 ## Master bias
 The mean of $N$ bias frames has a smaller error on each pixel,
+
 $$\sigma_{\rm master\ bias} = \frac{\sigma_{\rm RON}}{\sqrt{N}}, \qquad N = 30 \ \Rightarrow\ \sigma_{\rm master\ bias} = 0.18\,\sigma_{\rm RON}.$$
 
 ## When it matters

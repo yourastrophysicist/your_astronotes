@@ -24,9 +24,11 @@ without metric compatibility, parallel-transported vectors could change length. 
 ## the proof of the Christoffel formula
 
 starting from $\nabla_\rho g_{\mu\nu} = 0$:
+
 $$\partial_\rho g_{\mu\nu} - \Gamma^\sigma{}_{\rho\mu}g_{\sigma\nu} - \Gamma^\sigma{}_{\rho\nu}g_{\mu\sigma} = 0$$
 
 permute indices, add and subtract appropriately. with **torsion-free** assumed ($\Gamma$ symmetric in lower), the result is the Christoffel formula:
+
 $$\Gamma^\rho{}_{\mu\nu} = \frac{1}{2}g^{\rho\sigma}\!\left(\partial_\mu g_{\sigma\nu} + \partial_\nu g_{\sigma\mu} - \partial_\sigma g_{\mu\nu}\right)$$
 
 so the Levi-Civita connection is **uniquely determined** by metric compatibility + torsion-free. (this is the **fundamental theorem of (pseudo-)Riemannian geometry**.)

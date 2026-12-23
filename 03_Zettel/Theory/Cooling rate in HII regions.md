@@ -7,6 +7,7 @@ in a photoionised gas, **cooling** is dominated by **collisionally excited forbi
 ## the formula
 
 for collisional excitation of a forbidden line followed by escape:
+
 $$L \approx n_e n_X\,q_{lu}(T_e)\,h\nu_{ul}$$
 
 per unit volume, summed over all relevant species. units: erg cm$^{-3}$ s$^{-1}$.

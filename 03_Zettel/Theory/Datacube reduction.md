@@ -18,7 +18,9 @@ Integral Field Units (IFUs) record a three-dimensional dataset $I(x, y, \lambda)
    - *fiber / slice flat*: corrects for throughput variations across individual image slicers or lenslets.
 3. **wavelength calibration**: arc lamps (ThAr, Ne, He) map detector pixels to absolute vacuum wavelengths $\lambda$, establishing the dispersion solution.
 4. **differential atmospheric refraction (DAR) correction**: atmospheric dispersion shifts the centroid of a source as a function of $\lambda$:
+
    $$\Delta r(\lambda) \propto \tan z \left[ n(\lambda) - n(\lambda_0) \right]$$
+
    DAR correction aligns the spatial centroids across all wavelength slices.
 5. **sky background subtraction**: subtraction of telluric absorption and bright night-sky emission lines (especially OH airglow lines in the red/NIR), using dedicated offset sky exposures or PCA sky modeling (e.g., ZAP code).
 6. **flux calibration**: observation of spectrophotometric standard stars converts counts into physical flux units ($\text{erg s}^{-1} \text{cm}^{-2} \text{Å}^{-1}$).

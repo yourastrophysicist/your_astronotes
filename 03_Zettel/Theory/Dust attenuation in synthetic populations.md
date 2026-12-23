@@ -39,12 +39,19 @@ where $R_V \equiv A_V / E(B-V) = 4.05 \pm 0.80$.
 #### 2. Charlot & Fall (2000) two-component birth-cloud model
 a physically realistic prescription accounting for stellar birth environments and stellar migration:
 - **young stars ($\tau < 10$ Myr)**: reside inside dense, natal giant molecular birth clouds. Their light is attenuated by both the birth cloud and the ambient diffuse ISM:
+
   $$\tau_{\rm young}(\lambda) = \tau_{\rm BC}(\lambda) + \tau_{\rm ISM}(\lambda)$$
+
 - **older stars ($\tau > 10$ Myr)**: have dispersed or migrated out of their birth clouds and are attenuated only by the diffuse interstellar medium:
+
   $$\tau_{\rm old}(\lambda) = \tau_{\rm ISM}(\lambda)$$
+
 - **effective optical depth power law**:
+
   $$\tau(\lambda) = \tau_V \left( \frac{\lambda}{5500\text{ Å}} \right)^{-0.7}$$
+
 - **differential nebular-to-stellar extinction**: because hydrogen recombination lines ($\mathrm{H}\alpha, \mathrm{H}\beta$) originate inside H II regions within young birth clouds, nebular lines suffer roughly twice the optical attenuation of the older stellar continuum:
+
   $$A_V^{\rm neb} \approx 2\,A_V^{\rm stars} \iff E(B-V)_{\rm stars} \approx 0.44\,E(B-V)_{\rm neb}$$
 
 #### 3. Small Magellanic Cloud (SMC) bar extinction

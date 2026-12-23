@@ -9,11 +9,13 @@ every higher-order ODE is equivalent to a first-order *system*. and every system
 ## the conversion: higher-order → first-order system
 
 given a single second-order ODE
+
 $$\ddot y = f(y, \dot y, t)$$
 
 introduce $v = \dot y$ as a new variable. then I have a 2D system:
 
 $$\dot y = v$$
+
 $$\dot v = f(y, v, t)$$
 
 state vector: $\mathbf{Y} = (y, v)^T$. the right-hand side function for an integrator:
@@ -35,7 +37,9 @@ a $k$-th order ODE in $n$ variables becomes a $kn$-D first-order system.
 $\ddot x + \omega^2 x = 0$ (a unit-mass harmonic oscillator).
 
 state: $(x, v)$ with $v = \dot x$. system:
+
 $$\dot x = v$$
+
 $$\dot v = -\omega^2 x$$
 
 python:
@@ -54,11 +58,13 @@ for i in range(N):
 ## N-body system
 
 for $N$ particles in 3D, each with position $\mathbf{r}_i$ and velocity $\mathbf{v}_i$, the second-order ODEs are
+
 $$\ddot{\mathbf{r}}_i = \mathbf{a}_i(\mathbf{r}_1, \ldots, \mathbf{r}_N)$$
 
 state: $(\mathbf{r}_1, \ldots, \mathbf{r}_N, \mathbf{v}_1, \ldots, \mathbf{v}_N)$, total dimension $6N$. system:
 
 $$\dot{\mathbf{r}}_i = \mathbf{v}_i$$
+
 $$\dot{\mathbf{v}}_i = \mathbf{a}_i$$
 
 python (flat state vector for `scipy.integrate.solve_ivp`):

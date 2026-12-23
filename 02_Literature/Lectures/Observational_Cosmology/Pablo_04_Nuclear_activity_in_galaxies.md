@@ -4,17 +4,20 @@ title: "Pablo_04_Nuclear_activity_in_galaxies"
 ---
 # Pablo lecture 2 — nuclear activity in galaxies
 
+
 up: [[Observational_Cosmology_MOC]]
 date: 2026-04-16
 lecturer: Pablo Pérez-González (visiting)
 
 ## the question of the lecture
 
+
 the previous lectures built up the galaxy population: bimodality, luminosity function, stellar mass function, star formation rates and tracers. but some galaxies have a monster at their centre that outshines everything else — and that monster turns out to be entangled with the galaxy's entire life history. **what are active galactic nuclei, how do we recognise them observationally, what powers them, and what does the unified model actually unify?**
 
 the whole lecture is structured as a zoom-in: first the observational signatures (spectra, SED, variability, polarization), then the classification zoo, then the physical engine (SMBH, accretion, Eddington), then the structure from inside out (disk, torus, BLR, NLR, jets), then the unified model that tries to collapse the zoo into one object seen from different angles, and finally the cosmological context — how AGN and their host galaxies co-evolve.
 
 ## what is an AGN?
+
 
 most galaxy emission comes from stars (optical), dust (MIR/FIR), and gas (radio). but some galaxies show **nuclear emission** at all wavelengths that can be as bright as or brighter than the entire host. these host an **active galactic nucleus (AGN)**. see Active galactic nuclei.
 
@@ -24,12 +27,15 @@ AGN are detected using different methods at different wavelengths, which is why 
 
 ## observational characteristics — the spectral evidence
 
+
 ### what normal galaxies look like, for contrast
+
 
 - **evolved stellar populations**: absorption-dominated, smooth continuum, Ca K, G-band, Mg b. from Jorgensen et al. (2005).
 - **young stellar populations**: emission lines from HII regions — Hα, Hβ, Hγ, [OII], [OIII], [NII], [SII]. narrow, low-velocity. this is what we used [[H-alpha SFR tracer]] and [[OII SFR tracer]] for in the previous lecture.
 
 ### AGN spectra — why they're immediately different
+
 
 AGN spectra are the sum of stellar population + gas + dust + the AGN itself. what makes them stand out:
 
@@ -45,6 +51,7 @@ line decomposition (Schulze et al. 2009): the Hβ and Hα regions decompose into
 
 ### line broadening — what it means physically
 
+
 $$\frac{\Delta\lambda}{\lambda} \approx \frac{\Delta v}{c}, \qquad \Delta v = \left(\frac{2kT}{m}\right)^{1/2}$$
 
 normal galaxies: emission lines → 100–300 km/s (e.g. a $10^{12}$ M galaxy at 50 kpc radius → ~300 km/s virial velocity).
@@ -53,6 +60,7 @@ AGN: **at least 400 km/s, up to several thousand km/s**. the gas is moving much 
 
 ### the two line-emitting regions
 
+
 1. **narrow line region (NLR)**: v = 400–500 km/s. forbidden lines — [NII] λ6548,6584, [OIII] λ4959,5007, [OII] λ3727. forbidden lines need low-density gas (metastable upper states with long half-lives that would be collisionally depopulated at high density). also high-ionization lines. see Narrow line region.
 
 2. **broad line region (BLR)**: v = 1,000–10,000 km/s. allowed lines only — Balmer series, HeI, HeII. no forbidden lines because the gas is too dense. see Broad line region.
@@ -60,6 +68,7 @@ AGN: **at least 400 km/s, up to several thousand km/s**. the gas is moving much 
 3. the combined spectrum can also show **star formation lines** coexisting with AGN features — disentangling AGN from SF in the same galaxy is a persistent headache (connects directly to [[Pablo_03_Star_formation_in_galaxies]]).
 
 ### the SED across the entire electromagnetic spectrum
+
 
 **power-law continuum**: the most powerful AGN have $F_\nu \sim \nu^{-\alpha}$, α ~ 0.5–2.0, with no stellar absorption lines or breaks. this is **synchrotron radiation** from relativistic electrons in strong magnetic fields. self-absorption turns it over as $\nu^{2.5}$ at low frequencies. see Synchrotron radiation.
 
@@ -86,6 +95,7 @@ compare to the SEDs from [[Pablo_02_Statistical_properties_of_galaxies]]: an ell
 
 ### the X-ray spectrum — a diagnostic goldmine
 
+
 the X-ray spectrum (Risaliti & Elvis 2004) contains:
 
 - **soft excess** at ~0.1–1 keV
@@ -101,6 +111,7 @@ high-resolution X-ray spectroscopy resolves individual lines: O VII Heα, O VIII
 
 ### variability
 
+
 AGN emission at all wavelengths is **highly variable**. see AGN variability:
 
 - continuum and broad-line emission: factors of 2 over months, weeks, or days
@@ -113,13 +124,16 @@ variability → size constraint: $R \leq c\Delta t$. for MCG-6-30-15, $\Delta t 
 
 ### polarization
 
+
 - visible AGN emission: typically ≤3% polarization
 - **radio lobes**: linear polarization up to **60%** — synchrotron in strong B-fields
 - some Sy 2s show **broad lines in polarized light** — light from the hidden BLR scattered by material above the torus. this was one of the strongest early proofs of the unified model. see AGN polarization.
 
 ## the classification zoo
 
+
 ### seyfert galaxies (Seyfert 1943)
+
 
 ~10–20% of all galaxies. mostly spirals (Sb, SBb). many show companions or interaction signs.
 
@@ -130,6 +144,7 @@ variability → size constraint: $R \leq c\Delta t$. for MCG-6-30-15, $\Delta t 
 
 ### quasars (QSOs)
 
+
 discovered 1963. point-like with broad emission lines + power-law continuum. like Sy 1 but the narrow component is insignificant and there's more emission from highly ionized atoms. observed up to $z \sim 8$ (13 Gyr lookback). see Quasars.
 
 - IR excess compared to normal galaxies.
@@ -139,6 +154,7 @@ discovered 1963. point-like with broad emission lines + power-law continuum. lik
 - prototype: 3C 273 — visible optical jet.
 
 ### radio galaxies
+
 
 discovered through radio. emission in nucleus, lobes, and jets extending up to 100 kpc into the IGM. jets produce synchrotron as they slow down. nucleus shows Sy 1–2 / QSO features. strong X-ray. see Radio galaxies.
 
@@ -153,6 +169,7 @@ discovered through radio. emission in nucleus, lobes, and jets extending up to 1
 
 ### blazars
 
+
 like QSOs but **very** variable with intense, **polarized** radio emission. see Blazars.
 
 - **BL Lac objects**: virtually no emission lines. low redshifts. vary by factors 1.3–100 in hours–days. power-law SEDs, linear polarization 30–40%. 90% in ellipticals.
@@ -161,17 +178,20 @@ like QSOs but **very** variable with intense, **polarized** radio emission. see 
 
 ### LINERs (low ionization nuclear emission-line regions)
 
+
 dim cores but intense **low-ionization** forbidden lines: [OI], [OII], [NII]. may be excited or shock-ionized material. related to AGN and/or star formation. almost all spirals have LINER spectra in their cores. some HII regions show them too. see LINERs.
 
 example: NGC 1052 — strong Na I λ5890,5896, [S II] λ6716,6731, Ca II H&K, G band, Mg I b, weak Hβ (Ho et al. 1993).
 
 ### ULIRGs and the starburst-AGN connection
 
+
 starburst galaxies aren't AGN, but intense star formation and nuclear activity often coexist — possibly sharing a common origin. connects directly to [[LIRGs ULIRGs HyLIRGs]] from the previous lecture.
 
 ULIRGs show very intense AGN that could explain much of their IR luminosity, but also have extreme star formation. as IR luminosity increases (Sanders & Mirabel 1996): the Sy 1 + Sy 2 fraction grows dramatically while the HII-region fraction drops.
 
 ### BPT diagram — the diagnostic tool
+
 
 Baldwin, Phillips & Terlevich (BPT) diagram. this is how you actually separate AGN from star-forming galaxies in practice. see [[BPT diagram]].
 
@@ -181,6 +201,7 @@ Baldwin, Phillips & Terlevich (BPT) diagram. this is how you actually separate A
 separates: **HII regions** (lower left — photoionized by stars), **Seyferts** (upper right — high [OIII]/Hβ), **LINERs** (right — moderate [OIII]/Hβ), **transition objects** (between).
 
 ### the summary table (Carroll & Ostlie 2007)
+
 
 | class | sub-class | description |
 |-------|-----------|-------------|
@@ -197,7 +218,9 @@ separates: **HII regions** (lower left — photoionized by stars), **Seyferts** 
 
 ## physical properties of the central engine
 
+
 ### size
+
 
 AGN appear point-like even at HST resolution (0.05″) and radio interferometry (0.001″). nearest AGN: NGC 4395 at 4.3 Mpc → size < 1 pc (< 0.05 pc at 0.001″).
 
@@ -205,17 +228,20 @@ variability argument: $R \leq c\Delta t$. MCG-6-30-15: $\Delta t \sim 10^4$ s �
 
 ### luminosity
 
+
 QSO bolometric luminosity: $L > 10^{38}$ W ($2.6 \times 10^{11}$ L), up to $10^{41}$ W ($2.6 \times 10^{14}$ L). typical: $L \sim 5 \times 10^{39}$ W ($1.3 \times 10^{13}$ L).
 
 that's up to **100,000 times brighter than an entire galaxy** — from a region smaller than the solar system.
 
 ### the schwarzschild radius
 
+
 $$r_S = \frac{2GM_{BH}}{c^2}$$
 
 for $10^8$ M: $r_S \sim 2$ AU $\sim 10^{-5}$ pc. matches the variability-derived engine size. see Schwarzschild radius.
 
 ### the eddington luminosity
+
 
 the maximum luminosity before radiation pressure blows away the accreting material (assumes ionized H, spherical symmetry — "not OK" for a disk, Pablo notes, but a useful order-of-magnitude ceiling):
 
@@ -227,6 +253,7 @@ for typical AGN luminosity $5 \times 10^{39}$ W → $M_{BH} \sim 3.8 \times 10^8
 
 ### accretion efficiency and rate
 
+
 accretion onto a SMBH radiates ~10% of the rest-mass energy — much better than nuclear fusion (0.7%). for rotating (Kerr) SMBHs, efficiency can reach ~50% because frame-dragging allows stable orbits closer to the horizon.
 
 $$L = \eta \dot{M} c^2, \qquad 0.057 < \eta < 0.42$$
@@ -237,11 +264,14 @@ for a typical AGN ($L = 5 \times 10^{39}$ W, $\eta = 0.1$): $\dot{M} \sim 8.8$ M
 
 ## AGN structure — from the inside out
 
+
 ### the standard model
+
 
 the AGN phenomenon is explained by a **SMBH** at the centre, surrounded by an **accretion disk**, enclosed in a **dust/gas torus**. the **orientation** of this system relative to the observer determines which "type" we observe. everything else — jets, BLR, NLR — follows from this geometry.
 
 ### the accretion disk
+
 
 **formation**: gas clouds orbit the SMBH, lose energy through cloud-cloud collisions (viscosity), settle into roughly circular orbits. rotation direction set by the initial angular momentum of the infalling material (or the direction of the cannibalized galaxy in a merger). see Accretion disk.
 
@@ -255,6 +285,7 @@ the AGN phenomenon is explained by a **SMBH** at the centre, surrounded by an **
 
 ### magnetic fields and jets
 
+
 the hot disk material generates intense B-fields (~1 T). SMBH rotation amplifies them. these fields accelerate charged particles (e⁻, e⁺) to relativistic speeds along the rotation axis → **synchrotron-emitting jets**. see AGN jets.
 
 jets:
@@ -266,6 +297,7 @@ jets:
 
 ### superluminal motion
 
+
 jet velocities are measured from structures "traveling" along jets in time-series radio maps. 3C 120 (Gómez et al. 2000): $v_{app} = 4.4 h_{65}^{-1} c$. 3C 273: $v_{app}/c \sim 8$, explained by a true velocity $v/c = 0.992$ at a small angle to the line of sight.
 
 $$v_{app} = \frac{v \sin\theta}{1 - (v/c)\cos\theta}$$
@@ -273,6 +305,7 @@ $$v_{app} = \frac{v \sin\theta}{1 - (v/c)\cos\theta}$$
 this is a **projection effect**, not a violation of special relativity. $v_{app}$ peaks when $\cos\theta = v/c$. see Superluminal motion.
 
 ### the dust torus
+
 
 surrounding the SMBH + accretion disk: a **torus of gas and dust** with high column density. see AGN dust torus.
 
@@ -285,6 +318,7 @@ surrounding the SMBH + accretion disk: a **torus of gas and dust** with high col
 - example: NGC 4261 — HST image shows a ~400 light-year gas+dust disk.
 
 ### the broad and narrow line regions — where the spectral lines actually come from
+
 
 **BLR** (inside the torus):
 - dense clouds ($\sim 10^{8-10}$ cm⁻³), heated to > $10^4$ K. close to the SMBH → thousands of km/s.
@@ -300,6 +334,7 @@ surrounding the SMBH + accretion disk: a **torus of gas and dust** with high col
 
 ### X-ray emission mechanisms
 
+
 multiple origins:
 - synchrotron from the jet
 - tail of the blue bump / UV continuum → soft X-rays
@@ -308,6 +343,7 @@ multiple origins:
 - γ-rays: IC scattering, nuclear reactions near event horizon, SNe near SMBH
 
 ### scale of AGN components (Martin Elvis 2007 diagram)
+
 
 from centre outward, the component scales for $10^7$ / $10^9$ M:
 
@@ -328,6 +364,7 @@ see also the Zier & Biermann (2002) diagram which shows the same structure in $\
 
 ## the unified model
 
+
 the unified model says: **all AGN are fundamentally the same object.** the zoo collapses to three parameters. see AGN unified model:
 
 1. **SMBH mass**
@@ -336,6 +373,7 @@ the unified model says: **all AGN are fundamentally the same object.** the zoo c
 
 ### viewing angle → classification
 
+
 - **face-on / through the jet**: **blazar** (BL Lac or OVV). jet continuum dominates, lines washed out. strong polarization. rapid variability from relativistic beaming.
 - **intermediate angle** (above torus, BLR visible): **Sy 1** or **QSO** (radio-quiet) or **BLRG** (radio-loud). broad + narrow lines visible.
 - **edge-on** (torus blocks BLR): **Sy 2** or **NLRG**. narrow lines only. but some Sy 2s show BLs in polarized (scattered) light → the BLR is there, just hidden.
@@ -343,15 +381,18 @@ the unified model says: **all AGN are fundamentally the same object.** the zoo c
 
 ### Sy 1 vs Sy 2
 
+
 - **Sy 1**: massive SMBH, high accretion rate, viewed from above the torus → BLR + NLR both visible.
 - **Sy 2**: could be less massive SMBH with less accreting material, and/or the BLR is obscured by the torus.
 - note from Pablo: if the amount of dust and emission are equal in Sy 1 and Sy 2, the IR emission should be equal. is it? it doesn't seem so — a challenge.
 
 ### QSOs in the model
 
+
 radio-quiet QSOs = very luminous Sy 1s (larger SMBHs and/or higher accretion rate). if the central engine produces jets → radio emission, but how we see it depends again on orientation.
 
 ### problems and open questions
+
 
 the model isn't perfect. Pablo lists:
 - **radio-loud vs radio-quiet**: some AGN genuinely lack jets — not an orientation effect. SMBH spin from mergers?
@@ -364,13 +405,16 @@ the model isn't perfect. Pablo lists:
 
 ### the evolutionary lifecycle (UCL diagram)
 
+
 new BH in star-forming clouds → BH grows, stars form → energy output blasts away gas clouds (quenching SF) → BH accretes remaining gas unobscured → QSO luminosity fades → **dormant black hole**, fuel used up.
 
 this connects the AGN to the host galaxy's star formation history — exactly what [[Pablo_03_Star_formation_in_galaxies]] was building toward.
 
 ## AGN and galaxy evolution — the cosmological significance
 
+
 ### the $M_{BH}$–$\sigma$ relation
+
 
 tight correlation (Tremaine et al. 2002):
 
@@ -379,6 +423,7 @@ $$M_{BH} \propto \sigma^{4-5}$$
 across ellipticals, lenticulars, spirals, measured via stellar dynamics, ionized gas, masers. the SMBH and its host galaxy **know about each other** — they co-evolve. see MBH-sigma relation.
 
 ### cosmic downsizing
+
 
 AGN number density and emissivity vs redshift (Hasinger et al. 2006):
 - most luminous AGN ($\log L > 46$) peaked earliest ($z \sim 2$–3), now very rare.
@@ -389,6 +434,7 @@ best described by **luminosity-dependent density evolution (LDDE)**, not pure lu
 
 ### the merger-driven evolutionary sequence
 
+
 Hopkins et al. (2008), also Sanders et al. (1988). the full lifecycle:
 
 **(a) isolated disk** → **(b) small group** (halo accretes companions, dynamical friction merges subhalos) → **(c) interaction/merger** (SFR rises, stellar winds dominate feedback) → **(d) coalescence/(U)LIRG** (violent relaxation, gas inflows, starburst + buried X-ray AGN) → **(e) "blowout"** (BH grows rapidly, dominates luminosity, remaining dust/gas expelled, reddened Type II QSO, near-Eddington) → **(f) quasar** (dust removed, "traditional" QSO, tidal features fade, characteristically blue/young spheroid) → **(g) decay/K+A** (QSO fades, remnant reddens, hot halo from feedback, quasi-static cooling) → **(h) "dead" elliptical** (SF terminated, large BH/spheroid, efficient feedback, growth only by dry mergers).
@@ -397,9 +443,11 @@ this is the master narrative of extragalactic astrophysics right now: galaxies, 
 
 ### EHT — the direct image
 
+
 Event Horizon Telescope imaged the SMBH shadow in M87 ($\sim 6.5 \times 10^9$ M) and Sgr A* ($\sim 4 \times 10^6$ M). bright asymmetric ring matching GR predictions. direct visual confirmation of the SMBH + accretion flow picture.
 
 ## equations to remember
+
 
 | quantity | equation |
 |----------|----------|
@@ -412,6 +460,7 @@ Event Horizon Telescope imaged the SMBH shadow in M87 ($\sim 6.5 \times 10^9$ M)
 | superluminal apparent velocity | $v_{app} = v\sin\theta / [1 - (v/c)\cos\theta]$ |
 
 ## landmark numbers
+
 
 | what | value |
 |------|-------|
@@ -435,6 +484,7 @@ Event Horizon Telescope imaged the SMBH shadow in M87 ($\sim 6.5 \times 10^9$ M)
 
 ## what the student should take away
 
+
 - an AGN is a SMBH accreting material. everything we observe — the emission lines, the SED, the variability, the jets — traces back to accretion onto a compact object smaller than the solar system.
 - the classification zoo (Seyferts, quasars, radio galaxies, blazars, LINERs) is at least partly an orientation effect. the unified model collapses most of it into three parameters: SMBH mass, accretion rate, and viewing angle.
 - the BPT diagram is the practical tool that separates AGN from star-forming galaxies in spectroscopic surveys.
@@ -444,6 +494,7 @@ Event Horizon Telescope imaged the SMBH shadow in M87 ($\sim 6.5 \times 10^9$ M)
 
 ## connections
 
+
 - previous lecture: [[Pablo_03_Star_formation_in_galaxies]]
 - accretion physics from the instrumentation side: [[Lab_High-Energy_MOC]]
 - mergers and ULIRGs: [[LIRGs ULIRGs HyLIRGs]]
@@ -452,6 +503,7 @@ Event Horizon Telescope imaged the SMBH shadow in M87 ($\sim 6.5 \times 10^9$ M)
 - MOC: [[Observational_Cosmology_MOC]]
 
 ## key references
+
 
 - Elvis et al. 1994 ApJS 95, 1 (the AGN SED template)
 - Francis et al. 2001 (QSO composite spectrum)
@@ -467,12 +519,9 @@ Event Horizon Telescope imaged the SMBH shadow in M87 ($\sim 6.5 \times 10^9$ M)
 - Carroll & Ostlie 2007, chapter 28
 - Sparke & Gallagher 2008, chapter 9
 
-
-
 ## Linked References
+
 
 - [[AGN taxonomy unified model and feedback]]
 - [[BPT emission line diagnostic diagram]]
 - [[Observational_Cosmology_MOC]]
-
-

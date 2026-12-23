@@ -23,7 +23,7 @@ no field equation is used anywhere in this file. the result is pure geometry, an
 | $R_0$ | curvature radius of the spatial section today | length |
 | $d\Omega^2$ | $d\theta^2 + \sin^2\theta\, d\phi^2$ | dimensionless |
 
-a warning about two conventions that textbooks mix. in the first one $a$ is dimensionless with $a_0 = 1$ and $k$ carries units of length$^{-2}$, which is what I use in these derivations. in the second one $k \in \{-1, 0, +1\}$ is a pure sign and $a$ carries units of length, with $a_0 = R_0$. the two are related by the rescaling $r \to r/R_0$, $a \to a R_0$. I cannot have both $a_0 = 1$ and $k = \pm 1$ unless $R_0$ happens to be the unit of length.
+a warning about two conventions that textbooks mix. in the first one $a$ is dimensionless with $a_0 = 1$ and $k$ carries units of length$^{-2}$, which is what I use in these derivations. in the second one $k \in \\{-1, 0, +1\\}$ is a pure sign and $a$ carries units of length, with $a_0 = R_0$. the two are related by the rescaling $r \to r/R_0$, $a \to a R_0$. I cannot have both $a_0 = 1$ and $k = \pm 1$ unless $R_0$ happens to be the unit of length.
 
 ## assumptions
 

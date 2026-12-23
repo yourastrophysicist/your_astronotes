@@ -14,9 +14,13 @@ because our solar system is embedded inside the Milky Way disk, the band of the 
 
 1. **Galactic plane (Galactic equator)**: the plane passing through the Sun parallel to the mean plane of the Milky Way disk ($b = 0^\circ$).
 2. **Galactic Center ($l = 0^\circ, b = 0^\circ$)**: located in the constellation Sagittarius, in the precise direction of the compact radio source and supermassive black hole **Sgr A***. equatorial coordinates (J2000.0):
+
    $$\alpha_{GC} = 17^{\rm h} 45.6^{\rm m}, \quad \delta_{GC} = -28^\circ 56'$$
+
 3. **North Galactic Pole (NGP, $b = +90^\circ$)**: located in Coma Berenices. equatorial coordinates (J2000.0):
+
    $$\alpha_P = 12^{\rm h} 51.4^{\rm m}, \quad \delta_P = +27^\circ 08'$$
+
 4. **South Galactic Pole (SGP, $b = -90^\circ$)**: located in Sculptor.
 
 the inclination of the Galactic plane to the celestial equator is $i \approx 62.87^\circ$.
@@ -45,9 +49,13 @@ Source 2026: not covered in [[2026_Spherical_astronomy_notes]] (Spherical notes 
 from spherical trigonometry on the triangle (NCP - NGP - Star):
 
 ### equatorial $(\alpha, \delta) \to$ galactic $(l, b)$
+
 $$\sin b = \sin\delta_P \sin\delta + \cos\delta_P \cos\delta \cos(\alpha - \alpha_P)$$
+
 $$\cos b \sin(l_{CP} - l) = \cos\delta \sin(\alpha - \alpha_P)$$
+
 $$\cos b \cos(l_{CP} - l) = \cos\delta_P \sin\delta - \sin\delta_P \cos\delta \cos(\alpha - \alpha_P)$$
+
 where $\alpha_P = 192.86^\circ$ ($12^{\rm h}51.4^{\rm m}$), $\delta_P = +27.13^\circ$, and $l_{CP} = 122.93^\circ$ is the Galactic longitude of the North Celestial Pole.
 
 ---

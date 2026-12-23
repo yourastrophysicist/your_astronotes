@@ -21,11 +21,15 @@ tags:
 - If orbital orientations are random on the sky, the orbit normals are uniform on a sphere, so the probability of an inclination between $i$ and $i + di$ is $\sin i\,di$ ($i$ measured from the plane of the sky, $i = 90°$ edge-on).
 - Piotto's two calculations, both useful when the ~1,200 RV planets are used statistically.
 - **Mean of $\sin i$.**
-$$\langle\sin i\rangle = \int_0^{\pi/2}\sin i\cdot\sin i\,di = \frac{\pi}{4} \simeq 0.79,$$
-so on average the minimum mass is about 80% of the true mass, as for an orbit at $i = \arcsin(\pi/4) = 51.8°$.
+
+  $$\langle\sin i\rangle = \int_0^{\pi/2}\sin i\cdot\sin i\,di = \frac{\pi}{4} \simeq 0.79,$$
+
+  so on average the minimum mass is about 80% of the true mass, as for an orbit at $i = \arcsin(\pi/4) = 51.8°$.
 - **Chance of a nearly face-on orbit.**
-$$P(i < i_0) = \int_0^{i_0}\sin i\,di = 1 - \cos i_0, \qquad P(i < 10°) = 0.015.$$
-Only 1.5% of orbits are within 10° of face-on, where $M_p\sin i$ would underestimate the mass by more than a factor 5.7.
+
+  $$P(i < i_0) = \int_0^{i_0}\sin i\,di = 1 - \cos i_0, \qquad P(i < 10°) = 0.015.$$
+
+  Only 1.5% of orbits are within 10° of face-on, where $M_p\sin i$ would underestimate the mass by more than a factor 5.7.
 - **Deck check (2026 deck, pp. 20 to 22).** The slide says it outright, "mean inclination is 52 degrees and you measure 80% of the true mass". For $\theta < 10°$ it prints $P = 0.03$ ($\sin i = 0.17$), but its own formula $P(i< \theta) = 1 - \cos\theta$ gives 0.015. Keep 1.5%. The 0.03 is twice that, as if both face-on senses ($i < 10°$ and $i > 170°$) were counted without renormalising over $0$ to $\pi$.
 
 ![exo 2026-11-16 p21 mean inclination](../../assets/images/exo_2026-11-16_p21_mean_inclination.png)

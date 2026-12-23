@@ -4,6 +4,7 @@ title: "Malavolta 09 - TESS Light Curve Processing and Systematic Correction"
 ---
 # Malavolta 09 — TESS Light Curve Processing and Systematic Correction
 
+
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
 *Index: [[Astrophysics_Laboratory_2_MOC]]*
 
@@ -12,6 +13,7 @@ title: "Malavolta 09 - TESS Light Curve Processing and Systematic Correction"
 ---
 
 ## TESS Light Curve Files (LCFs)
+
 
 The Science Processing Operations Center (SPOC; Jenkins et al. 2016) pipeline generates standardized Light Curve Files (LCFs) from the Target Pixel Files.
 
@@ -27,16 +29,21 @@ An LCF contains two primary photometric flux columns:
 
 ## Cotrending Basis Vectors (CBVs)
 
+
 Instrumental trends in space telescopes are strongly correlated across adjacent stars located on the same CCD detector. The SPOC pipeline extracts orthogonal trend components across hundreds of quiet reference stars using Principal Component Analysis (the lecture's wording):
+
 $$\text{CBV}_k(t), \quad k = 1, \dots, K$$
 
 The corrected stellar flux is modeled as:
+
 $$F_{\text{PDC}}(t) = F_{\text{SAP}}(t) - \sum_{k=1}^K a_k \, \text{CBV}_k(t)$$
+
 where the coefficients $a_k$ are determined via penalized maximum likelihood to prevent over-fitting astrophysical stellar variability.
 
 ---
 
 ## Spacecraft Quality Bitmask Flags
+
 
 Every cadence has an associated integer bitmask (`QUALITY`) recording spacecraft and instrument status. Corrupted cadences must be filtered out prior to analysis.
 
@@ -57,30 +64,32 @@ For orientation, the first flags are attitude tweak (1), safe mode (2), coarse p
 ---
 ## Multi-Sector Analysis and Normalization
 
+
 When a star is observed across multiple TESS sectors (e.g., GJ 3470 observed in Sectors 44, 45, 46):
 1. Each sector must be processed independently because changes in spacecraft roll angle and aperture mask produce distinct baseline flux levels.
 2. Each sector flux is normalized by its robust out-of-transit median:
-$$F_{\text{norm, sector}}(t) = \frac{F_{\text{PDC}}(t)}{\text{median}(F_{\text{PDC, out}})}$$
+
+   $$F_{\text{norm, sector}}(t) = \frac{F_{\text{PDC}}(t)}{\text{median}(F_{\text{PDC, out}})}$$
+
 3. Sectors are stitched into a continuous multi-year time-series for joint planetary transit modeling.
 
 ---
 
 ## Related Notes
+
+
 - [[TESS SAP vs PDCSAP Flux and Cotrending Basis Vectors]]
 - [[Malavolta 08 - TESS Mission Architecture and Target Pixel Files]]
 - [[Malavolta 10 - Light Curve Filtering and Detrending Techniques]]
 
-
 ## Laboratory Visuals & TESS Light Curve Processing
+
 
 ![lab2 lightcurve p02](../../../assets/images/lab2_lightcurve_p02.png)
 *Transit geometry. Duration $T$, depth $\delta$, ingress and egress $\tau$, impact parameter $b$, and how a long exposure time smears the light curve (Kipping 2010). Source: Light curve modelling.pdf, p. 2.*
 
-
-
 ## Linked References
+
 
 - [[TESS SAP vs PDCSAP Flux and Cotrending Basis Vectors]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

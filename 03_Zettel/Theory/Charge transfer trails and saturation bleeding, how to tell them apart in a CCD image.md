@@ -37,7 +37,9 @@ tags:
 
 ## The size of a trail
 After $N$ shifts the charge that reaches the output is $\mathrm{CTE}^{N}$ of the original, so the charge left in the trail of a star $N$ rows from the register is
+
 $$\Delta Q \simeq Q\,(1 - \mathrm{CTE}^{N}) \simeq Q\,N\,(1-\mathrm{CTE}).$$
+
 The trail is longer and brighter for brighter stars and for stars far from the register. In relative terms the difference between bright and faint stars is smaller, but it is there.
 
 ## Why it gets worse

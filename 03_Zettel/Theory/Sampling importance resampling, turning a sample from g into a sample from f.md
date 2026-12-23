@@ -19,7 +19,9 @@ tags:
 ## From importance sampling to resampling
 
 To compute $\langle h\rangle_f = \int h\,f\,dx$ when $f$ cannot be sampled, pick an auxiliary $g$ that can ("Gaussian or whatever", Liguori) and write
+
 $$\langle h\rangle_f = \int h\,\frac{f}{g}\,g\,dx \simeq \frac1N\sum_{i=1}^N w(x_i)\,h(x_i), \qquad w = \frac fg, \quad x_i \sim g \text{ independent}.$$
+
 This gives mean values only. Resampling asks for points distributed as $f$.
 
 ## Recipe
@@ -27,7 +29,7 @@ This gives mean values only. Resampling asks for points distributed as $f$.
 1. Draw $x_1, \dots, x_N$ from $g$.
 2. Compute $w_i = f(x_i)/g(x_i)$.
 3. Normalise, $p_k = w_k/\sum_j w_j$.
-4. Draw $x_1^\ast, \dots, x_N^\ast$ from $\{x_k\}$ with replacement, $P(x_i^\ast = x_k) = p_k$. Liguori's fisherman throws every fish back into the lake, so the same point can be caught many times.
+4. Draw $x_1^\ast, \dots, x_N^\ast$ from $\\{x_k\\}$ with replacement, $P(x_i^\ast = x_k) = p_k$. Liguori's fisherman throws every fish back into the lake, so the same point can be caught many times.
 
 ## Why it works
 

@@ -4,6 +4,7 @@ title: "09_Astrometric_Detection_and_Gaia_Capabilities"
 ---
 # Lesson 09 – Astrometric Detection and Gaia Capabilities
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 04/11/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
@@ -11,12 +12,15 @@ title: "09_Astrometric_Detection_and_Gaia_Capabilities"
 
 ## Astrometric Principles and Celestial Mechanics
 
+
 Astrometry measures the precise two-dimensional angular displacement of a star on the celestial plane. While radial velocity measures the line-of-sight velocity component ($z$-axis), astrometry measures the orbital wobble in the plane of the sky ($(x, y)$-plane) around the system barycenter:
 
 ![exo 2025-11-04 p04 barycentre](../../../assets/images/exo_2025-11-04_p04_barycentre.png)
 *Motion of the Solar System barycentre, the reflex motion of the Sun caused by the planets. Source: lecture_EP_04_11_2025.pdf, p. 4.*
 
 ### Governing Mathematical Equations
+
+
 The semi-major axis of the star's orbit around the center of mass is given by:
 
 $$a_\star = a \frac{M_p}{M_\star + M_p} \approx a \frac{M_p}{M_\star}$$
@@ -38,6 +42,8 @@ $$\alpha \approx 0.30\ \mu\text{as} \left( \frac{M_p}{M_\oplus} \right) \left( \
 $$\alpha \approx 500\ \mu\text{as} \left( \frac{M_p}{M_J} \right) \left( \frac{a}{5.2\text{ AU}} \right) \left( \frac{M_\star}{M_\odot} \right)^{-1} \left( \frac{d}{10\text{ pc}} \right)^{-1}$$
 
 ### Fundamental Sensitivity Scaling
+
+
 Astrometry possesses a unique scaling relation compared to other detection techniques:
 - **Radial Velocity**: $K \propto a^{-1/2} \propto P^{-1/3}$ (favors short-period, close-in planets).
 - **Transit Photometry**: Geometric probability $\mathcal{P}_{\text{tr}} \propto a^{-1} \propto P^{-2/3}$ (favors close-in planets).
@@ -48,6 +54,7 @@ Astrometry is most sensitive to massive planets at wide separations ($1 - 10\tex
 ---
 
 ## Decomposition of Stellar Motion on the Celestial Sphere
+
 
 The apparent position of a star $\mathbf{\theta}(t)$ on the sky is a linear superposition of five distinct physical effects:
 
@@ -70,6 +77,7 @@ $$\text{SNR}_{\text{astrometry}} = \frac{\alpha}{\sigma_{\text{epoch}}} \sqrt{N_
 
 ## Historical Pitfalls: The Barnard's Star False Alarm
 
+
 Astrometry was historically susceptible to instrumental systematic errors:
 - **Peter van de Kamp (1963)**: Announced the discovery of two Jupiter-mass companions ($M_p \approx 0.8 M_J$ and $0.4 M_J$ on 12-year and 26-year orbits) around **Barnard's Star** ($d \approx 1.83\text{ pc}$, M4V) using 25 years of photographic plates from the 24-inch Sproul refractor.
 - **Resolution (Gatewood & Eichhorn 1973, Hershey 1973)**: Independent measurements using the Allegheny Observatory 30-inch refractor and Van Vleck Observatory refractor refuted the signal. The "planetary wobble" was tracked to systematic errors introduced during maintenance, dismounting, and realigning of the Sproul objective lens in 1949 and 1957.
@@ -78,22 +86,28 @@ Astrometry was historically susceptible to instrumental systematic errors:
 
 ## Space Astrometry: Hipparcos to Gaia
 
+
 ![exo 2025-11-04 p12 precision eras](../../../assets/images/exo_2025-11-04_p12_precision_eras.png)
 *Astrometric precision from Hipparchus to Gaia, for positions and parallaxes. Source: lecture_EP_04_11_2025.pdf, p. 12.*
 
 ### The Gaia Mission (ESA)
+
+
 Gaia operates from a Lissajous orbit around the Sun-Earth Lagrange point $L_2$:
 - **Optical Design**: Dual three-mirror anastigmatic telescopes with apertures of $1.45 \times 0.50\text{ m}$ separated by a fixed basic angle of $\gamma = 106.5^\circ$.
 - **Focal Plane Array**: 106 large-format CCD detectors ($\approx 10^9$ pixels total) operating in Time-Delay Integration (TDI) mode.
 - **Scanning Law**: Continuous spinning ($P_{\text{spin}} = 6\text{ h}$) with a spin axis precessing every $63.12\text{ days}$ at a solar aspect angle of $45^\circ$, scanning each patch of the sky $70 - 100$ times over a 10-year mission.
 
 ### Astrometric Precision Performance
+
+
 - For bright stars ($G \le 12-13\text{ mag}$): Single-transit along-scan precision is $\sigma_{\text{AL}} \approx 20 - 30\ \mu\text{as}$.
 - End-of-mission 5-parameter astrometric parallax precision: $\sigma_\varpi \approx 7 - 10\ \mu\text{as}$.
 
 ---
 
 ## Astrometric Orbital Solutions and the Gaia Revolution
+
 
 Unlike radial velocity, which measures only $M_p \sin i$ and projected orbital arguments, astrometric astrometry fits the full Thiele-Innes orbital elements:
 
@@ -112,14 +126,19 @@ $$F = a_\star (-\sin \omega \cos \Omega - \cos \omega \sin \Omega \cos i)$$
 $$G = a_\star (-\sin \omega \sin \Omega + \cos \omega \cos \Omega \cos i)$$
 
 ### Unlocking the True Planet Mass
+
+
 Fitting these four constants yields the full 3D orbital geometry:
 1. Orbital inclination $i$ (breaking the $\sin i$ degeneracy).
 2. Longitude of the ascending node $\Omega$.
 3. Argument of periastron $\omega$.
 4. True physical semi-major axis $a_\star$, directly yielding the **true planetary mass $M_p$**:
+
    $$M_p = M_\star \frac{a_\star}{a - a_\star}$$
 
 ### Predicted Harvest in Gaia DR4
+
+
 - **Gaia DR3 (2022)** published non-single star solutions, validating hundreds of known orbits.
 - **Gaia DR4 (forthcoming)** will release epoch-by-epoch 1D astrometric time-series over a 10-year baseline.
 - Population synthesis models predict Gaia will detect **$10,000 - 20,000$ new giant exoplanets** ($M_p > 0.5 M_J$) on orbits between $1$ and $5\text{ AU}$ within $500\text{ pc}$, providing an unprecedented catalog of cold giant planet architectures and coplanar multi-planet inclinations.
@@ -128,16 +147,15 @@ Fitting these four constants yields the full 3D orbital geometry:
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[08_Direct_Imaging_Instrumentation_and_Astrometric_Synergies]]
 - Next Lecture: [[10_Radial_Velocity_Foundations_and_Keplerian_Orbits]]
 - Related Notes: [[Binary star orbits]] | Exoplanet detection techniques
 
-
-
 ## Linked References
+
 
 - [[Astrometric exoplanet detection and Gaia astrometry]]
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

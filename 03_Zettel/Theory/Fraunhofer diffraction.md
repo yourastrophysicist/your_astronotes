@@ -39,6 +39,7 @@ $$\psi(u, v) \propto \int\int A(\xi, \eta) \, e^{-2\pi i (u \xi + v \eta)} \, d\
 ## intensity
 
 since $\psi \propto \tilde A$,
+
 $$I(u, v) \propto \lvert \tilde A(u, v)\rvert^2$$
 
 intensity is the *squared modulus* of the Fourier transform. this is the **diffraction pattern**.

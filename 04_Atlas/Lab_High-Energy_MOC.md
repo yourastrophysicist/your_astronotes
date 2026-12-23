@@ -4,10 +4,12 @@ title: "Lab_High-Energy_MOC"
 ---
 # High Energy Astrophysics Laboratory - Map of Content
 
+
 The central thread of this course is a single question:
 - **how do we detect, measure, and interpret radiation from the most violent objects in the universe?**
 
 Every topic connects to this chain:
+
 $$\text{violent source} \to \text{photons} \to \text{atmosphere blocks them} \to \text{space telescope} \to \text{detector} \to \text{counts} \to \text{spectrum} \to \text{physics}$$
 
 All notes are linked below. The detailed derivations, equations, and figures live in each individual note.
@@ -15,6 +17,7 @@ All notes are linked below. The detailed derivations, equations, and figures liv
 ---
 
 ## Block 1 - Introduction and Observational Basics
+
 
 Why X-ray astronomy must be done from space, and what "measuring" a source actually means.
 
@@ -32,6 +35,7 @@ Why X-ray astronomy must be done from space, and what "measuring" a source actua
 
 ## Block 2 - X-ray Focusing Telescopes
 
+
 How we build telescopes that reflect X-rays.
 
 - [[Grazing incidence]] - refractive index $n = 1-\delta+i\beta$, critical angle $\theta_c \approx \sqrt{2\delta} \propto \sqrt{\rho}/E$, high-Z coatings
@@ -43,6 +47,7 @@ How we build telescopes that reflect X-rays.
 ---
 
 ## Block 3 - Alternative Instruments (Hard X-ray and Gamma-ray)
+
 
 What to use when you cannot focus.
 
@@ -57,6 +62,7 @@ What to use when you cannot focus.
 
 ## Block 4 - Detectors - CCDs
 
+
 How X-ray photons become electrons and counts.
 
 - [[Charge-Coupled Device]] - semiconductors, energy bands, doping, n-type and p-type silicon
@@ -69,6 +75,7 @@ How X-ray photons become electrons and counts.
 
 ## Block 5 - X-ray Gratings
 
+
 High-resolution spectroscopy with dispersive elements.
 
 - [[X-ray diffraction grating]] - transmission: $d(\sin\theta - \sin i) = m\lambda$, reflection: $d(\cos\theta - \cos i) = m\lambda$, Rowland circle, Chandra HETGS, XMM-Newton RGS
@@ -77,6 +84,7 @@ High-resolution spectroscopy with dispersive elements.
 ---
 
 ## Block 6 - Astrostatistics
+
 
 How to go from counts to meaningful physics.
 
@@ -90,6 +98,7 @@ How to go from counts to meaningful physics.
 
 ## Block 7 - Radiative Processes
 
+
 The physics of what produces X-ray and gamma-ray emission.
 
 - [[Radiative Processes]] - Larmor formula, three mechanisms overview, particle distributions
@@ -100,6 +109,7 @@ The physics of what produces X-ray and gamma-ray emission.
 ---
 
 ## Block 8 - Accretion onto Compact Objects
+
 
 The extreme sources we observe.
 
@@ -113,6 +123,7 @@ The extreme sources we observe.
 
 ## Literature & Primary Sources
 
+
 Canonical and modern arXiv astro-ph.HE benchmark papers underlying the accretion, jet, and reverberation physics above.
 
 - [[Shakura_Sunyaev_1973_Thin_Accretion_Disk_Theory\|Shakura & Sunyaev (1973) - Black Holes in Binary Systems]] - $\alpha$-disk theory, $T(r)\propto r^{-3/4}$ derivation
@@ -123,6 +134,7 @@ Canonical and modern arXiv astro-ph.HE benchmark papers underlying the accretion
 ---
 
 ## Appendices (background material)
+
 
 - [[Appendix A - Optical telescopes]] - aperture ratio, plate scale, conic sections
 - [[Appendix B - Aberrations]] - Seidel theory, spherical aberration, coma
@@ -135,9 +147,11 @@ Canonical and modern arXiv astro-ph.HE benchmark papers underlying the accretion
 
 # Oral Exam Questions and Answers
 
+
 ---
 
 ### Block 1 - Introduction and Observational Basics
+
 
 **Q1. Why is it impossible to do X-ray astronomy from the ground? What is the physical process responsible?**
 
@@ -151,6 +165,7 @@ X-ray photons with energies above $\sim 0.1~\text{keV}$ are absorbed by the Eart
 **Flux** $F$ is the power received per unit collecting area at the detector.
 
 For an isotropic point source at luminosity distance $d_L$:
+
 $$F = \frac{L}{4\pi d_L^2}$$
 
 Assumptions: (1) isotropic emission. (2) transparent medium (no absorption). (3) unresolved source. (4) for cosmological distances, $d_L = (1+z)d_C$ and the K-correction $K(z) = (1+z)^{2-\Gamma}$ must be applied for the observed vs rest-frame band.
@@ -168,22 +183,28 @@ The photon flux $\mathcal{F}(E) = F_E/E$ [ph/s/cm²/keV] counts photons per unit
 The Rayleigh criterion states two point sources are just resolved when the central maximum of one's Airy disk coincides with the first minimum of the other's: $\theta_{min} = 1.22\lambda/D$.
 
 For X-ray telescopes, diffraction is completely irrelevant, at 1 keV with a 1-m aperture, $\theta_{diff} \approx 0.0003''$. The actual resolution is characterized by HPD and is dominated by:
+
 $$\sigma_{blur}^2 = \sigma_{diff}^2 + \sigma_{geom}^2 + \sigma_{rough}^2 + \sigma_{align}^2$$
+
 where mirror figure errors, surface roughness, and alignment errors all contribute. Chandra has HPD $\approx 0.5''$. XMM-Newton has HPD $\approx 14''$.
 
 ---
 
 ### Block 2 - X-ray Telescopes
 
+
 **Q5. Derive the critical angle for total external reflection of X-rays. Why does it depend on energy?**
 
 The refractive index of the mirror material is $n = 1 - \delta + i\beta$ with $\delta > 0$, so $n < 1$. Applying Snell's law for grazing angle $\theta_c$ (measured from the surface):
+
 $$\cos\theta_c = n \approx 1 - \delta$$
 
 Using the small-angle approximation $\cos\theta_c \approx 1 - \theta_c^2/2$:
+
 $$\theta_c \approx \sqrt{2\delta}$$
 
 Since $\delta \propto \rho f_1 \lambda^2/W_m \propto \rho/E^2$ (at high energies):
+
 $$\theta_c \propto \frac{\sqrt{\rho}}{E}$$
 
 The critical angle decreases with energy → higher-energy photons require shallower grazing angles → above the cutoff energy for a given angle, the mirror stops reflecting → sharp drop in $A_{eff}(E)$.
@@ -195,6 +216,7 @@ The critical angle decreases with energy → higher-energy photons require shall
 A Wolter I telescope uses a **paraboloid** mirror followed by a **hyperboloid** mirror, both confocal, both at grazing incidence.
 
 Two reflections are needed to satisfy the **Abbe sine condition**:
+
 $$\frac{h}{\sin\theta} = R = \text{const}$$
 
 A single paraboloid perfectly focuses on-axis sources but produces severe **coma** for off-axis sources, the useful field of view is negligibly small. The second reflection in the Wolter geometry ensures the same optical path for all rays, eliminating coma and producing a usable field of view. The factor $R^2(E)$ in $A_{eff}$ comes from two successive reflections with reflectivity $R(E)$ each.
@@ -218,9 +240,11 @@ $$A_{eff}(E) = A_{geo} \times R_{mirrors}(E) \times QE(E) \times T_{filter}(E)$$
 **Q8. Explain the coded mask principle. Write the deconvolution equation and explain the background residual.**
 
 A coded mask has open and closed pixels in a pseudo-random pattern. X-ray sources cast the mask shadow onto the detector, the shadowgram $D$ is a convolution:
+
 $$D = S \otimes M + B$$
 
 To recover the sky $S$, find a decoding array $G$ such that $M \otimes G = \delta$:
+
 $$S' = D \otimes G = S + B \otimes G$$
 
 The term $B \otimes G$ is the background convolved with the decoding function. It must be estimated and subtracted. Non-uniform or variable background introduces systematic residuals in the reconstructed image. Angular resolution: $\theta \sim d_{pixel}/D_{det}$ (mask pixel size / detector-mask distance).
@@ -228,6 +252,7 @@ The term $B \otimes G$ is the background convolved with the decoding function. I
 ---
 
 ### Block 3 - Detectors (CCDs)
+
 
 **Q9. How does a CCD detect an X-ray photon? How does this differ from optical detection?**
 
@@ -253,9 +278,11 @@ Pile-up probability: $p \approx 1 - e^{-f \cdot t_{frame}}$. Mitigation: smaller
 **Q11. Derive the energy resolution formula. What is the Fano factor?**
 
 If $N_e = E_{ph}/w$ electrons are created on average, naively $\sigma^2 = N_e$ (Poisson). But ionization events are **correlated**, energy is shared among all created pairs (energy conservation). This reduces fluctuations by the **Fano factor** $F = 0.115$ for silicon:
+
 $$\sigma^2(N_e) = F \cdot N_e = F \cdot E_{ph}/w$$
 
 Adding readout noise $\sigma_{RON}$ in quadrature and converting to energy (1 $e^-$ = $w$ eV):
+
 $$\text{FWHM} = 2.35 \cdot w \cdot \sqrt{\sigma_{RON}^2 + F \cdot E_{ph}/w}$$
 
 For Fe K$\alpha$ at 6.4 keV with $\sigma_{RON} = 5$ $e^-$: FWHM $\approx 150$ eV, so $R = E/\Delta E \approx 43$.
@@ -263,6 +290,7 @@ For Fe K$\alpha$ at 6.4 keV with $\sigma_{RON} = 5$ $e^-$: FWHM $\approx 150$ eV
 ---
 
 ### Block 4 - Astrostatistics
+
 
 **Q12. Why does Poisson statistics apply in X-ray astronomy? Derive the mean and variance.**
 
@@ -279,6 +307,7 @@ Both equal $\lambda$: noise $\sigma = \sqrt{\lambda}$, relative noise $= 1/\sqrt
 **Q13. Derive the SNR formula. When does it not grow as $\sqrt{t}$?**
 
 Source counts $N_{src} = st$, background counts $N_{bg} = bt$. Total detected counts $(s+b)t$ with Poisson noise $\sqrt{(s+b)t}$. The source signal over noise:
+
 $$SNR = \frac{st}{\sqrt{(s+b)t}} = \frac{s\sqrt{t}}{\sqrt{s+b}}$$
 
 $SNR \propto \sqrt{t}$ in both limiting regimes (source- and background-dominated). It **stops growing as $\sqrt{t}$** when systematics dominate: imperfect background subtraction, calibration uncertainty, confusion with nearby sources. these create irreducible floors that more exposure cannot overcome.
@@ -290,6 +319,7 @@ $SNR \propto \sqrt{t}$ in both limiting regimes (source- and background-dominate
 $\chi^2$ requires Gaussian errors. The Gaussian approximation to Poisson holds when $D_i \gtrsim 20$ to $30$ counts per bin. For faint sources or fine spectral bins with few counts, the distribution is genuinely Poisson and $\chi^2$ gives biased parameter estimates and incorrect error bars.
 
 C-statistics (Cash 1979, Kaastra 2017):
+
 $$Cstat = 2\sum_i\left[M_i - D_i + D_i\ln\left(\frac{D_i}{M_i}\right)\right]$$
 
 Derived from the Poisson log-likelihood. Minimizing $Cstat$ = maximizing Poisson likelihood. Valid for any count level, including $D_i = 0$.
@@ -298,9 +328,11 @@ Derived from the Poisson log-likelihood. Minimizing $Cstat$ = maximizing Poisson
 
 ### Block 5 - Radiative Processes
 
+
 **Q15. Describe the spectrum of thermal Bremsstrahlung. How do you measure plasma temperature?**
 
 Thermal Bremsstrahlung arises from electron-ion collisions in hot plasma. The spectral power:
+
 $$P_{br}(\nu) \propto Z_i^2 n_e n_i T_e^{-1/2} e^{-h\nu/k_BT_e} g_f$$
 
 The spectrum is **flat** ($\nu^0$) below the exponential cutoff at $h\nu \sim k_BT_e$, and falls exponentially above it.
@@ -314,9 +346,11 @@ To measure $T$: fit the **spectral shape**, the exponential cutoff energy direct
 Each electron of Lorentz factor $\gamma$ emits near $\nu_c \propto \gamma^2 qB/m_ec$, so $\gamma \propto (\nu/\nu_0)^{1/2}$.
 
 For electron distribution $N(\gamma) \propto \gamma^{-s}$:
+
 $$j(\nu) \propto N(\gamma) \cdot P_{syn}(\gamma) \cdot \lvert d\gamma/d\nu\rvert$$
 
 $P_{syn} \propto \gamma^2$, $\lvert d\gamma/d\nu\rvert \propto \gamma^{-1} \propto \nu^{-1/2}$, $N(\gamma) \propto \gamma^{-s} \propto \nu^{-s/2}$:
+
 $$j(\nu) \propto \nu^{-s/2} \cdot \nu \cdot \nu^{-1/2} = \nu^{(1-s)/2}$$
 
 So $f_\nu \propto \nu^{-\alpha}$ with $\alpha = (s-1)/2$. Steeper electron spectrum → steeper synchrotron spectrum. The cooling break: high-$\gamma$ electrons cool faster ($t_c \propto 1/\gamma$), steepening the electron spectrum by 1 above the break → synchrotron spectrum steepens by $\Delta\alpha = 0.5$.
@@ -339,17 +373,21 @@ Physical significance: measuring both the synchrotron and IC emission from an AG
 
 ### Block 6 - Accretion
 
+
 **Q18. Derive the Eddington luminosity. What happens when $L > L_{Edd}$?**
 
 For a proton-electron pair in a radiation field of luminosity $L$ at distance $r$:
 
 Radiation pressure on the electron (cross-section $\sigma_T$):
+
 $$F_{rad} = \frac{\sigma_T L}{4\pi r^2 c}$$
 
 Gravity on the proton:
+
 $$F_{grav} = \frac{GM m_p}{r^2}$$
 
 Setting $F_{rad} = F_{grav}$ and solving:
+
 $$L_{Edd} = \frac{4\pi GM m_p c}{\sigma_T} \approx 1.3\times10^{38}\left(\frac{M}{M_\odot}\right)~\text{erg s}^{-1}$$
 
 For $L > L_{Edd}$: radiation pressure exceeds gravity, blowing away infalling material and halting accretion. This sets an upper limit on steady-state accretion rate. Super-Eddington accretion can occur if emission is geometrically beamed (e.g. ULX pulsars).
@@ -371,6 +409,7 @@ Observing tools: CCD spectroscopy (Chandra, XMM-Newton) for the soft band. Grati
 ---
 
 ## Master Figure Index (26 Total Images)
+
 
 Every single X-ray telescope diagram, detector schematic, XSPEC spectral fit, Swift XRT M87 analysis figure, and Quasar J0529-4351 plot in `07_Images/Lab_High_Energy/` is cataloged below with direct links and pedagogical context:
 
@@ -403,20 +442,26 @@ Every single X-ray telescope diagram, detector schematic, XSPEC spectral fit, Sw
 | `![[xray_detector_p4_img3.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
 | `![[xray_detector_p5_page.png]]` | X-ray CCD / Wolter Type-I optics: grazing reflection, split-event grades, pile-up, or quantum efficiency curve | [[CCDs for X-rays]] |
 
-
 ---
 
 ## High Energy Astrophysics Laboratory Oral Exam Defense Preparation Matrix
 
+
 ### Question 1 - Grazing Incidence Reflection & The Wolter Type-I Telescope
+
+
 - **Blackboard Prompt**: *Why cannot conventional normal-incidence mirrors reflect X-rays? Derive the critical angle for total external reflection in the X-ray regime, and explain why two reflections (paraboloid + hyperboloid) are required in Wolter telescopes.*
 - **Starting Equation**: 
+
   $$n = 1 - \delta + i\beta, \quad \delta = \frac{n_e r_e \lambda^2}{2\pi} = \frac{\rho N_A r_e \lambda^2}{2\pi}\frac{Z}{A}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. In the X-ray regime ($E > 0.1$ keV), photon frequencies $\omega \gg \omega_{\rm plasma}$ exceed the binding energy of atomic electrons. Electrons respond as free damped oscillators with Drude refractive index $n < 1$.
  2. Because $n < 1$, light traveling from vacuum ($n_1 = 1$) into the mirror material ($n_2 = 1 - \delta < 1$) encounters a medium of *lower* optical density.
   3. By Snell's law: $\cos\alpha = n\cos\alpha'$, where $\alpha$ is the **grazing angle** measured from the mirror surface. Setting refracted angle $\alpha' = 0$ gives the critical grazing angle:
+
      $$\cos\alpha_c = 1 - \delta \implies 1 - \frac{\alpha_c^2}{2} \approx 1 - \delta \implies \alpha_c = \sqrt{2\delta}$$
+
   4. In practical units: $\alpha_c \approx 10' \frac{\sqrt{\rho\,[{\rm g/cm}^3]}}{E\,[{\rm keV}]}$. For gold/iridium ($\rho \sim 19-22$ g/cm$^3$), $\alpha_c \sim 1^\circ$ at 1 keV, and decreases inversely with photon energy $\alpha_c \propto 1/E$.
   5. A single paraboloid reflection focuses on-axis rays perfectly, but suffers severe off-axis **coma aberration**, violating the Abbe sine condition: $\frac{\sin\alpha_{\rm in}}{\sin\alpha_{\rm out}} \ne {\rm const}$.
   6. Hans Wolter (1952) proved that adding a second confocal **hyperboloid** reflection cancels primary coma, producing a wide, sharp field of view. Nested coaxial mirror shells maximize geometric collecting area $A_{\rm geo}$.
@@ -424,16 +469,22 @@ Every single X-ray telescope diagram, detector schematic, XSPEC spectral fit, Sw
   - *Trap*: Measuring angles from the normal. In X-ray optics, $\alpha$ is ALWAYS measured from the **surface plane** (grazing angle), so total external reflection occurs when $\alpha < \alpha_c$!
 
 ### Question 2 - X-ray CCD Physics, Energy Resolution, and Pile-Up
+
+
 - **Blackboard Prompt**: *How does an X-ray CCD measure the energy of an incoming photon directly without a dispersive grating? Derive the theoretical energy resolution and explain the physical origin and consequences of photon pile-up.*
 - **Starting Equation**: 
+
   $$N_e = \frac{E_{\rm ph}}{w}, \quad w = 3.68\,{\rm eV} \text{ (silicon)}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. In optical CCDs, each photon creates a single electron ($N_e = 1$). In X-rays, a photon (e.g. 1 keV) undergoes photoelectric absorption, producing a high-energy photoelectron that creates an ionization cascade of thousands of electron-hole pairs.
   2. In silicon, the average energy required to create an electron-hole pair is $w = 3.68$ eV (higher than bandgap 1.12 eV because energy is lost to phonons/lattice vibrations).
   3. The number of created electrons is proportional to photon energy: $N_e = E_{\rm ph}/w$. A 1 keV photon produces $N_e \approx 272$ electrons, a 6.4 keV Fe K$\alpha$ photon produces $N_e \approx 1739$ electrons.
   4. The statistical variance in $N_e$ is sub-Poissonian, quantified by the **Fano factor** $F \approx 0.115$ in silicon: $\sigma_{N_e}^2 = F \langle N_e \rangle = F \frac{E_{\rm ph}}{w}$.
   5. Total energy resolution FWHM accounting for readout noise $\sigma_{\rm RON}$:
+
      $$\Delta E_{\rm FWHM} = 2.355 w \sqrt{\sigma_{N_e}^2 + \sigma_{\rm RON}^2} = 2.355 \sqrt{F w E_{\rm ph} + (w\sigma_{\rm RON})^2}$$
+
      At 5.9 keV ($^{55}{\rm Fe}$ calibration source), $\Delta E_{\rm FWHM} \approx 120-130$ eV ($R = E/\Delta E \sim 45-50$).
   6. **Photon Pile-Up**: Occurs when two or more X-ray photons strike the same pixel (or neighboring pixels) within a single CCD readout frame time $\tau_{\rm frame}$ (e.g. 2.5 s in Swift PC mode).
   7. Consequences of pile-up:
@@ -442,9 +493,13 @@ Every single X-ray telescope diagram, detector schematic, XSPEC spectral fit, Sw
   8. Diagnostics: A "hole" or depression in the central core of the PSF count map. Mitigation: Extract photons in an annular region excluding the piled-up core, or switch to Windowed Timing (WT) mode (1.7 ms frame time).
 
 ### Question 3 - The Forward Folding Problem & Instrumental Calibration (ARF and RMF)
+
+
 - **Blackboard Prompt**: *Why is it mathematically impossible to directly invert an observed X-ray pulse-height spectrum to recover the sky spectrum? Explain the forward-folding process in XSPEC, defining the ARF and RMF matrices.*
 - **Starting Equation**: 
+
   $$C(I) = t_{\rm exp} \int_0^\infty R(I, E) A(E) F(E) dE + B(I)$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. The detector registers discrete instrumental pulse-height channels $I$ (Pulse Invariant PI channels), not continuous physical energy $E$.
   2. Inverting $F(E) = [R A]^{-1} C(I)$ is an ill-conditioned, unstable Fredholm integral equation of the first kind. Small noise spikes in $C(I)$ produce catastrophic high-frequency oscillations in $F(E)$.
@@ -453,10 +508,10 @@ Every single X-ray telescope diagram, detector schematic, XSPEC spectral fit, Sw
   5. **Redistribution Matrix File (RMF)**, $R(I, E)$ [dimensionless]: The probability that a photon of true energy $E$ is detected in instrumental channel $I$. Encodes detector gain, energy resolution, escape peaks, and fluorescent sub-threshold losses.
   6. **Fit Statistics**: For high counts ($C_I \ge 20$), use Pearson $\chi^2$: $\chi^2 = \sum_I \frac{(C_I - M_I)^2}{\sigma_I^2}$. For low counts ($C_I < 20$), Poisson statistics govern, use the **Cash statistic** (C-stat): $C = 2 \sum_I (M_I - C_I \ln M_I)$, which avoids bias from artificial data binning.
 
-
 ---
 
 ## Essential High Energy Laboratory Formulas Quick Sheet
+
 
 | Quantity / Concept | Formula | Physical Meaning & Units |
 |---|---|---|

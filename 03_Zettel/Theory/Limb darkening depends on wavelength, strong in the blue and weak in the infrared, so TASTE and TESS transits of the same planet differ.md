@@ -25,7 +25,7 @@ Centre and limb show layers at different temperatures (slide p. 5 uses $T_{\rm h
 
 $$\frac{B_\lambda(T_{\rm hi})}{B_\lambda(T_{\rm lo})} = \frac{e^{hc/\lambda k T_{\rm lo}} - 1}{e^{hc/\lambda k T_{\rm hi}} - 1}.$$
 
-- Wien side ($hc/\lambda kT \gg 1$), the ratio $\simeq \exp\!\left[\frac{hc}{\lambda k}\left(\frac{1}{T_{\rm lo}} - \frac{1}{T_{\rm hi}}\right)\right]$ grows exponentially.
+- Wien side ($hc/\lambda kT \gg 1$), the ratio $\simeq \exp\\!\left[\frac{hc}{\lambda k}\left(\frac{1}{T_{\rm lo}} - \frac{1}{T_{\rm hi}}\right)\right]$ grows exponentially.
 - Rayleigh-Jeans side, the ratio tends to $T_{\rm hi}/T_{\rm lo}$, only linear.
 
 With $hc/k = 1.4388\times10^{-2}$ m K

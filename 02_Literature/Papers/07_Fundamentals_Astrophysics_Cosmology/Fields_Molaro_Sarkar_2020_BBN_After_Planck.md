@@ -21,15 +21,21 @@ This Particle Data Group review assesses standard Big Bang Nucleosynthesis (BBN)
 **Fundamental postulate**: light-element synthesis proceeds via a coupled nuclear reaction network operating in a radiation-dominated, adiabatically expanding, homogeneous universe, with the reaction rates and the Hubble expansion rate together fixing a "freeze-out" abundance for each species once its production/destruction rate falls below $H(t)$.
 
 **Neutron-to-proton freeze-out**, setting the initial conditions for BBN, governed by the competition between the weak-interaction rate $\Gamma_{n\leftrightarrow p}$ and $H(t)$:
+
 $$\frac{n_n}{n_p}\bigg|_{\mathrm{freeze\text{-}out}} = e^{-Q/k_BT_f}, \qquad Q = (m_n-m_p)c^2 = 1.293\,\mathrm{MeV}$$
+
 with the freeze-out temperature $T_f\sim0.8\,\mathrm{MeV}$ set by $\Gamma_{n\leftrightarrow p}(T_f) \sim H(T_f)$.
 
 **Deuterium bottleneck**: BBN cannot proceed efficiently until the deuterium photodissociation rate drops below the deuterium production rate, occurring once
+
 $$\frac{n_\gamma}{n_b}\,e^{-B_D/k_BT} \sim 1, \qquad B_D = 2.22\,\mathrm{MeV}$$
+
 ($B_D$ the deuterium binding energy) — because the photon-to-baryon ratio $n_\gamma/n_b\sim10^9$ is enormous, this "deuterium bottleneck" delays the onset of nucleosynthesis to $T\sim0.07$–$0.09\,\mathrm{MeV}$ ($t\sim180\,\mathrm{s}$), well below the naive binding-energy temperature scale $k_BT\sim B_D$.
 
 **Baryon-to-photon ratio** as the single controlling parameter of standard BBN:
+
 $$\eta \equiv \frac{n_b}{n_\gamma} \quad\Longleftrightarrow\quad \Omega_b h^2 = 273.9\,\eta_{10}, \qquad \eta_{10}\equiv10^{10}\eta$$
+
 Planck's CMB-derived $\Omega_bh^2 = 0.02237\pm0.00015$ (see [[Planck_Collaboration_2020_Cosmological_Parameters]]) fixes $\eta$ to $\sim0.6\%$ precision, leaving the light-element abundance *predictions* $Y_p(\mathrm{^4He})$, $\mathrm{D/H}$, $\mathrm{^7Li/H}$ as parameter-free outputs of the reaction network, testable against observation with no remaining free parameter in the standard model.
 
 **Asymptotic checks**: for $\eta\to0$ (baryon-poor limit), essentially no deuterium bottleneck delay occurs but nuclear reaction rates (which scale with baryon density squared) vanish, freezing out almost all synthesis at deuterium — predicting a universe with high D/H and low $^4$He, contrary to observation; for $\eta$ at the observed value, the bottleneck delay is calibrated precisely enough that essentially all available neutrons are burned into $^4$He (the most tightly bound light nucleus) by the time nucleosynthesis ends, explaining why $Y_p$ is comparatively insensitive to $\eta$ while D/H is highly sensitive — the physical basis for using deuterium as the most precise baryometer among the light elements.

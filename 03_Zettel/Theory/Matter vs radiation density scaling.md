@@ -15,12 +15,18 @@ the professor gets the same result without the Friedmann equations, from the fir
 assumptions: cosmological principle (any large enough volume is representative); $\Lambda$ left out because a constant density does no work; pressure only from photons, $p = \rho_\gamma c^2/3$, matter pressureless ("dusty universe", i.e. peculiar velocities $\ll c$) [5.4].
 
 1. **first law for an adiabatic expansion.** $dE = -p\,dV$ [5.1], with $E = (\rho_m + \rho_\gamma)c^2 V$ [5.2] and $V \propto a^3$:
-$$\frac{d}{dt}(\rho a^3) + \frac{p}{c^2}\frac{d a^3}{dt} = 0 \qquad [5.3]$$
+
+   $$\frac{d}{dt}(\rho a^3) + \frac{p}{c^2}\frac{d a^3}{dt} = 0 \qquad [5.3]$$
+
 2. **insert the two components.** with $p = \rho_\gamma c^2/3$:
-$$\frac{d}{dt}(\rho_m a^3) + \frac{d}{dt}(\rho_\gamma a^3) + \frac{\rho_\gamma}{3}\frac{d a^3}{dt} = 0 \qquad [5.5]$$
+
+   $$\frac{d}{dt}(\rho_m a^3) + \frac{d}{dt}(\rho_\gamma a^3) + \frac{\rho_\gamma}{3}\frac{d a^3}{dt} = 0 \qquad [5.5]$$
+
 3. **combine the last two terms.** multiply and divide by $a$: $a^3\dot\rho_\gamma + 4\rho_\gamma a^2\dot a = \frac{1}{a}\frac{d}{dt}(\rho_\gamma a^4)$.
 4. **result, the general condition of adiabatic expansion:**
-$$\frac{d}{dt}(\rho_m a^3) + \frac{1}{a}\frac{d}{dt}(\rho_\gamma a^4) = 0 \qquad [5.6]$$
+
+   $$\frac{d}{dt}(\rho_m a^3) + \frac{1}{a}\frac{d}{dt}(\rho_\gamma a^4) = 0 \qquad [5.6]$$
+
 5. **separate the components.** if matter and radiation do not convert into each other, each term vanishes on its own: $\rho_m = \rho_{m0}\,a^{-3}$ [5.7], $\rho_\gamma = \rho_{\gamma 0}\,a^{-4}$ [5.8].
 
 check: the same equation follows from the relativistic field equations (the continuity equation $\dot\rho + 3H(\rho + p/c^2) = 0$), as the notes remark.
@@ -33,6 +39,7 @@ the notes' physical reading: number densities of particles and photons both go a
 ## the scalings
 
 from the continuity equation $\dot\rho + 3H(\rho + p) = 0$ with $p = w\rho$ (constant equation of state):
+
 $$\rho \propto a^{-3(1+w)}$$
 
 three canonical species:
@@ -53,9 +60,11 @@ equivalently: $\rho_\gamma \propto T^4$ + $T \propto 1/a$ (entropy conservation)
 ## matter-radiation equality
 
 setting $\rho_m(a_{\rm eq}) = \rho_r(a_{\rm eq})$:
+
 $$\rho_{m,0}\,a_{\rm eq}^{-3} = \rho_{r,0}\,a_{\rm eq}^{-4} \quad\Rightarrow\quad a_{\rm eq} = \rho_{r,0}/\rho_{m,0} = \Omega_r/\Omega_m$$
 
 with current values $\Omega_r \approx 9.2 \times 10^{-5}$, $\Omega_m \approx 0.315$:
+
 $$a_{\rm eq} \approx 1/3400, \quad z_{\rm eq} \approx 3400$$
 
 ## the cosmic eras

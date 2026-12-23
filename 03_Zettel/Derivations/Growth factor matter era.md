@@ -22,10 +22,13 @@ the growing mode is $\delta \propto a$.
 ## inputs
 
 1. the [[Linear perturbation master equation]] with the pressure term dropped ($c_s = 0$ for cold dark matter, or $k \ll k_J$),
-$$\ddot\delta + 2H\dot\delta - 4\pi G\bar\rho\,\delta = 0$$
-it no longer depends on $k$, so every mode grows at the same rate and the shape of the perturbation in comoving coordinates is preserved.
+
+   $$\ddot\delta + 2H\dot\delta - 4\pi G\bar\rho\,\delta = 0$$
+
+   it no longer depends on $k$, so every mode grows at the same rate and the shape of the perturbation in comoving coordinates is preserved.
 2. the Einstein-de Sitter background. from [[Friedmann equation Newtonian shell]] with $k = 0$ and $\bar\rho \propto a^{-3}$, $a \propto t^{2/3}$, so
-$$H = \frac{\dot a}{a} = \frac{2}{3t}, \qquad H^2 = \frac{8\pi G}{3}\bar\rho$$
+
+   $$H = \frac{\dot a}{a} = \frac{2}{3t}, \qquad H^2 = \frac{8\pi G}{3}\bar\rho$$
 
 ## derivation
 

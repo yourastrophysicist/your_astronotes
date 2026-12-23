@@ -9,6 +9,7 @@ the **curve of growth** plots equivalent width $W$ vs column density $N$ for a s
 ### 1. linear regime ($\tau_0 \ll 1$)
 
 the line is optically thin everywhere. each photon at the line frequency has a small chance of being absorbed. the absorption depth is proportional to the column density.
+
 $$W \approx \frac{\pi e^2}{m_e c}\,N\,f_{lu}\,\lambda_0/c$$
 
 so $W \propto N$. doubling absorbers doubles equivalent width. linear in $\log W$ vs $\log N$ with slope $1$.
@@ -18,7 +19,9 @@ useful for **abundance work** when you can find weak unsaturated lines.
 ### 2. saturation / Doppler regime ($\tau_0 \gtrsim 1$)
 
 the line core absorbs essentially all the flux at line center. additional $N$ doesn't deepen the centre (it's already at the floor) but only modestly broadens the line. width grows logarithmically:
+
 $$W \approx \Delta\lambda_D \cdot 2\sqrt{\ln(\tau_0)}$$
+
 or equivalently $W \propto \sqrt{\ln N}$, very slow growth in $N$.
 
 slope on log-log plot: shallow, $\sim 1/(2\ln N) \approx 0$.
@@ -28,7 +31,9 @@ this is where curve-of-growth analysis becomes hardest: small $W$ changes corres
 ### 3. damping wing regime ($\tau_0 \gg 1$)
 
 at very high column density, the **Lorentzian wings** of the line profile become important. far from line center, the wings have $\phi \propto 1/(\nu-\nu_0)^2$. the wings continue absorbing as $N$ grows:
+
 $$W \propto \sqrt{N\,\Gamma\,f}$$
+
 where $\Gamma$ is the damping constant.
 
 slope on log-log: $1/2$. specific to the Lorentzian damping wings.

@@ -19,7 +19,9 @@ equivalently: in TT gauge, $h_{\mu\nu}$ has only **spatial** components ($h_{0\m
 
 ### vacuum wave equation
 in vacuum, $\Box h_{\mu\nu}^{TT} = 0$. plane-wave solutions:
+
 $$h_{\mu\nu}^{TT}(x) = A_{\mu\nu}\,e^{ik\cdot x}$$
+
 with $k^\mu k_\mu = 0$ (light-cone propagation) and $A_{\mu\nu}$ the polarisation tensor.
 
 for a wave propagating in the $z$-direction, $k^\mu = (\omega, 0, 0, \omega)$. the only non-zero components are $h_{xx}^{TT}, h_{yy}^{TT}, h_{xy}^{TT}, h_{yx}^{TT}$ with constraints:
@@ -29,6 +31,7 @@ for a wave propagating in the $z$-direction, $k^\mu = (\omega, 0, 0, \omega)$. t
 ## the two physical polarisations
 
 writing in matrix form:
+
 $$h_{ij}^{TT} = \begin{pmatrix} h_+ & h_\times & 0 \\ h_\times & -h_+ & 0 \\ 0 & 0 & 0 \end{pmatrix}$$
 
 so two independent functions:

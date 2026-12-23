@@ -19,6 +19,7 @@ tags:
 
 ## Statement (slide 144)
 On the full sky,
+
 $$\mathcal L(a_{\ell m}\mid C_\ell) \propto \prod_{\ell m}\frac{1}{\sqrt{2\pi C_\ell}}\exp\left[-\frac12\frac{|a_{\ell m}|^2}{C_\ell}\right].$$
 
 ## Why it factorises
@@ -30,7 +31,9 @@ Step 2 needs the integral over the **whole** sphere, where the $Y_{\ell m}$ are 
 
 ## Counting real degrees of freedom
 The map is real, so $a_{\ell,-m} = (-1)^m a^\ast_{\ell m}$. Per $\ell$ the independent real numbers are $a_{\ell0}$ (variance $C_\ell$) and $\mathrm{Re}\,a_{\ell m}$, $\mathrm{Im}\,a_{\ell m}$ for $m = 1,\dots,\ell$ (variance $C_\ell/2$ each), $2\ell+1$ in total. Then
+
 $$-2\ln\mathcal L_\ell = \ln C_\ell + \frac{a_{\ell0}^2}{C_\ell} + \sum_{m=1}^{\ell}\left[2\ln C_\ell + \frac{2|a_{\ell m}|^2}{C_\ell}\right] + \text{const} = (2\ell+1)\left[\ln C_\ell + \frac{\hat C_\ell}{C_\ell}\right] + \text{const},$$
+
 with $\hat C_\ell = \frac{1}{2\ell+1}\sum_{m=-\ell}^{\ell}\lvert a_{\ell m}\rvert^2$. The slide's product over all $m$ gives the same expression, so it is right up to a constant.
 
 ## Maximum

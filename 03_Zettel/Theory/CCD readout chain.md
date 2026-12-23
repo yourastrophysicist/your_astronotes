@@ -16,12 +16,15 @@ Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 2, 5 to 9, 18 to 19). Worked pr
 ## gain
 
 defined as the conversion factor:
+
 $$g = \frac{\text{electrons}}{\text{ADU}}$$
 
 a $g = 1.5$ e$^-$/ADU CCD records $1500$ electrons as $1000$ ADU. set by the on-chip amplifier and ADC scaling.
 
 crucially, **ADUs do not follow Poisson statistics** ([[2026_CCD_and_SNR]] slides 18 to 19):
+
 $$\mu_{\rm ADU} = \frac{\mu_e}{g}, \qquad \sigma_{\rm ADU} = \frac{\sigma_e}{g} = \frac{\sqrt{\mu_e}}{g} \implies \sigma_{\rm ADU}^2 = \frac{\mu_{\rm ADU}}{g}$$
+
 while $\mathrm{S/N} = \mu_{\rm ADU}/\sigma_{\rm ADU} = \sqrt{\mu_e}$ is independent of $g$. always convert ADU rates to photoelectrons before computing Poisson variances.
 
 practical implications:

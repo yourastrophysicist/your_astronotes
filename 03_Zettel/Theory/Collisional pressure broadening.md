@@ -11,6 +11,7 @@ an atom in an excited state radiates over a finite time $\sim 1/A_{ul}$. during 
 if collisions are frequent compared to the radiative timescale, each "burst" of radiation is shorter, by the energy-time uncertainty relation. shorter bursts $\to$ broader line.
 
 mathematically: the perturbation truncates the radiation phase, giving a line profile:
+
 $$\phi_{\rm coll}(\nu) = \frac{1}{\pi}\,\frac{\gamma_{\rm coll}/2}{(\nu - \nu_0)^2 + (\gamma_{\rm coll}/2)^2}$$
 
 a Lorentzian, with the **collisional damping constant** $\gamma_{\rm coll}$.
@@ -20,7 +21,9 @@ a Lorentzian, with the **collisional damping constant** $\gamma_{\rm coll}$.
 $\gamma_{\rm coll} \propto n$, the perturber density. so collisional broadening grows with pressure.
 
 quantitatively, for an atom interacting with neutral perturbers via van der Waals forces:
+
 $$\gamma_{\rm vdW} = C_6^{2/5} v^{3/5} n$$
+
 with $C_6$ the van der Waals coefficient and $v$ the relative speed.
 
 for ionic perturbers (Stark broadening of H), see [[Stark broadening]].

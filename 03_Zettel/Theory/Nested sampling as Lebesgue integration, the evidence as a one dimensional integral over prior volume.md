@@ -19,7 +19,9 @@ tags:
 ## Prior volume of a contour
 
 The prior is positive and normalised, so $\pi(\theta)\,d\theta$ is a measure on parameter space. For a level $\mathcal L^\ast$ define
+
 $$X(\mathcal L^*) = \int d\theta\,\pi(\theta)\,\mathbb 1\big(\mathcal L(\theta) > \mathcal L^*\big),$$
+
 the prior mass inside the iso-likelihood contour $\mathcal L = \mathcal L^\ast$. The indicator selects the region above the level.
 
 - $X(0) = 1$, every point has $\mathcal L > 0$, so the whole prior.
@@ -33,11 +35,15 @@ Riemann slices the domain and sums height times width. Lebesgue slices the **cod
 ## The identity
 
 Write $\mathcal L(\theta) = \int_0^\infty d\lambda\,\mathbb 1(\mathcal L(\theta) > \lambda)$ and swap the order of integration,
+
 $$\mathcal Z = \int d\theta\,\mathcal L(\theta)\,\pi(\theta) = \int_0^\infty X(\lambda)\,d\lambda = \int_0^1 \mathcal L(X)\,dX,$$
+
 the last step because the area under $X(\lambda)$ is the area under its inverse. The $D$ dimensional integral is now an integral in one variable, exactly.
 
 Discretised with levels $\mathcal L_1^\ast < \dots < \mathcal L_n^\ast$ and volumes $1 = X_0 > X_1 > \dots > X_n$,
+
 $$\mathcal Z \approx \sum_{i=1}^n \mathcal L_i^*\,(X_{i-1} - X_i),$$
+
 a lower sum, since inside each shell $\mathcal L \ge \mathcal L_i^\ast$. A trapezoid rule uses $\frac12(\mathcal L_{i-1}^\ast + \mathcal L_i^\ast)$ instead.
 
 ## Where the difficulty went
@@ -47,7 +53,9 @@ Each $X_i$ is still an integral over an irregular region of a high dimensional s
 ## Class derivation (2026-12-09)
 
 Liguori derived the identity by change of variables instead of the layer cake argument. With $p(l)\,dl = \pi(\theta)\,d\theta$ for $l = \mathcal L(\theta)$,
+
 $$\mathcal Z = \int d\theta\,\mathcal L\,\pi = \int_0^\infty l\,p(l)\,dl = -\int_{X=1}^{X=0} \mathcal L\,dX = \int_0^1 \mathcal L(X)\,dX ,$$
+
 using $p(X)\,dX = -p(l)\,dl$, with $X = 0 \to X = 1$ and $X = \infty \to X = 0$. "That's why the minus was important." He also read $\mathcal Z$ as the expectation of the likelihood under the prior, $\langle\mathcal L\rangle_\pi$. See 9 Dec note, section 3.
 
 ## Context I added (not said in class)

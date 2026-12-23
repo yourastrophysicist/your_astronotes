@@ -37,6 +37,7 @@ three reasons:
 the whole course is one extended answer to "how do I get from a sky brightness to a measured visibility and back":
 
 $$\text{plane wave} \to \text{coherence} \to \text{visibility} \to \text{Fourier component}$$
+
 $$\to \text{(u,v) sample} \to \text{dirty image} \to \text{deconvolved image}$$
 
 each step is one block of [[Astronomical_Interferometry_MOC]]:

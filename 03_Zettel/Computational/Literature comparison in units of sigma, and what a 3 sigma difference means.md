@@ -19,7 +19,9 @@ tags:
 ---
 
 ## Definition
+
 $$s = \frac{x_2-x_1}{\sqrt{\sigma_1^2+\sigma_2^2}}$$
+
 This is the rule in the report instructions (slide 8), with a limit of $3\sigma$. For asymmetric errors use the one that points towards the other value.
 
 ## Our table, $x_1$ from the literature and $x_2$ ours

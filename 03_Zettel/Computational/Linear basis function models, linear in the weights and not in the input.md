@@ -19,12 +19,15 @@ tags:
 ## From the line to the general model
 
 The simplest model for an input $\mathbf{x} \in \mathbb{R}^D$ is linear in both the weights and the input.
+
 $$y(\mathbf{x}, \mathbf{w}) = w_0 + w_1 x_1 + \dots + w_D x_D$$
 
 This is too restrictive. Replace the components of $\mathbf{x}$ with $M$ fixed functions of $\mathbf{x}$, the **basis functions**.
+
 $$y(\mathbf{x}, \mathbf{w}) = w_0 + \sum_{j=1}^{M-1} w_j\, \phi_j(\mathbf{x})$$
 
 With the convention $\phi_0(\mathbf{x}) = 1$ the bias $w_0$ enters the sum.
+
 $$y(\mathbf{x}, \mathbf{w}) = \sum_{j=0}^{M-1} w_j\, \phi_j(\mathbf{x}) = \mathbf{w}^T \boldsymbol{\phi}(\mathbf{x})$$
 
 - $\mathbf{w} = (w_0, \dots, w_{M-1})^T$ is the weight vector and $\boldsymbol{\phi} = (\phi_0, \dots, \phi_{M-1})^T$.
@@ -43,8 +46,8 @@ $$y(\mathbf{x}, \mathbf{w}) = \sum_{j=0}^{M-1} w_j\, \phi_j(\mathbf{x}) = \mathb
 | basis | form | use |
 | :--- | :--- | :--- |
 | polynomial | $\phi_j(x) = x^j$ | smooth global trends |
-| Gaussian | $\phi_j(x) = \exp\!\left[-\dfrac{(x-\mu_j)^2}{2s^2}\right]$ | local features |
-| sigmoidal | $\phi_j(x) = \sigma\!\left(\dfrac{x-\mu_j}{s}\right)$, $\ \sigma(a) = \dfrac{1}{1+e^{-a}}$ | steps, and later the activation for binary problems |
+| Gaussian | $\phi_j(x) = \exp\\!\left[-\dfrac{(x-\mu_j)^2}{2s^2}\right]$ | local features |
+| sigmoidal | $\phi_j(x) = \sigma\\!\left(\dfrac{x-\mu_j}{s}\right)$, $\ \sigma(a) = \dfrac{1}{1+e^{-a}}$ | steps, and later the activation for binary problems |
 | hyperbolic tangent | $\tanh(a) = 2\sigma(2a) - 1$ | same family as the sigmoid |
 | Fourier | sines and cosines | periodic signals |
 | wavelets | functions localised in time and in frequency | signals whose frequency content changes |

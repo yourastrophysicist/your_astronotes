@@ -20,17 +20,23 @@ to quantitatively describe the age distribution of a composite stellar populatio
 
 1. **luminosity-weighted age ($\langle \tau \rangle_L$)**:
    the average age of the stars weighted by their monochromatic or bandpass luminosity:
+
    $$\langle \tau \rangle_L(\lambda) \equiv \frac{\int_0^t \tau\,\psi(t - \tau)\,L_\lambda^{\rm SSP}(\tau, Z(\tau))\,d\tau}{\int_0^t \psi(t - \tau)\,L_\lambda^{\rm SSP}(\tau, Z(\tau))\,d\tau}$$
+
    $\langle \tau \rangle_L$ is strongly wavelength-dependent: UV-optical observations are heavily biased toward the youngest active generation.
 
 2. **mass-weighted age ($\langle \tau \rangle_M$)**:
    the true chronological average age of all surviving stellar mass in the galaxy:
+
    $$\langle \tau \rangle_M \equiv \frac{\int_0^t \tau\,\psi(t - \tau)\,[1 - R(\tau)]\,d\tau}{\int_0^t \psi(t - \tau)\,[1 - R(\tau)]\,d\tau}$$
+
    where $R(\tau)$ is the returned mass fraction from supernovae and stellar winds. In star-forming or "frosting" systems, $\langle \tau \rangle_M$ can exceed $\langle \tau \rangle_L$ by several gigayears.
 
 3. **lookback formation epoch ($t_{50}$)**:
    the lookback time at which $50\%$ of the galaxy's current surviving stellar mass had assembled:
+
    $$\int_0^{t_{50}} \psi(t')\,[1 - R(t_{\rm obs} - t')]\,dt' = 0.50\,M_*$$
+
    $t_{50}$ is less sensitive to recent minor bursts and represents the most robust metric for cosmic formation times.
 
 ---

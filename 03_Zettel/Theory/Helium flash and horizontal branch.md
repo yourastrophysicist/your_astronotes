@@ -3,7 +3,9 @@ layout: "default"
 title: "Helium flash and horizontal branch"
 ---
 at the **RGB tip** the helium core has grown to $M_c \approx 0.475 \, M_\odot$ and the central temperature has climbed to $T_c \sim 10^8$ K, sufficient to ignite helium burning via the **triple-alpha** reaction
+
 $$ 3\,{}^4\mathrm{He} \rightarrow {}^{12}\mathrm{C} + 2\gamma $$
+
 with rate $\epsilon_{3\alpha} \propto \rho^2 T^{40}$ near $T \sim 10^8$ K. the core is *electron-degenerate*: pressure is set by $P_e(\rho)$ and is essentially independent of $T$. this decoupling makes ignition unstable.
 
 **the helium flash.** in a non-degenerate core, a small temperature increase from energy release would expand and cool the core, switching the burning off (the standard self-regulating thermostat). in a degenerate core, $P$ does not respond to $T$ rising, so the core does *not* expand. instead, the temperature rises, $\epsilon_{3\alpha}$ rises with the steep $T^{40}$ scaling, more energy is released, $T$ rises further: a **thermal runaway**. peak nuclear luminosity in the off-centre flash zone reaches $L_\mathrm{flash} \sim 10^{10} \, L_\odot$ for a few seconds, comparable to the luminosity of an entire small galaxy. essentially none of this energy escapes to the surface: it is absorbed by lifting the core's degeneracy. once $T$ exceeds the local fermi temperature, $P$ becomes thermal again, the core expands, density drops, $\epsilon_{3\alpha}$ drops, and the runaway shuts off. the entire event is *non-violent at the surface* (no observable photometric signature in real time) because the ignition point is off-centre and the flash energy goes into core restructuring, not envelope ejection. multiple sub-flashes occur over $\sim 10^6$ yr as the burning front works inward to the centre.

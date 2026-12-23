@@ -16,9 +16,11 @@ BBN predictions depend on three things:
 the relevant cross-sections are known with great precision in laboratory experiments. some uncertainty remains in the rates that produce and destroy $^7$Li.
 
 importantly, the final abundances depend on the **weak interaction rates** that regulate the n/p ratio. these are the same rates that determine the **neutron half-life**:
+
 $$\tau_{1/2}(n) = 610.11 \pm 1\,\text{s}$$
 
 dimensionally:
+
 $$\Gamma \propto G_F^2 T^5, \qquad \tau_{1/2}(n) \propto (G_F^2 m_n^5)^{-1} \quad \Rightarrow \quad \Gamma \propto T^5/\tau_{1/2}(n)$$
 
 an **increase** in $\tau_{1/2}(n)$ (longer-lived neutron) decreases all weak interaction rates, leading to **earlier freeze-out** of n/p (because $\Gamma_w \sim H$ is satisfied at higher $T$), and thus a **larger frozen n/p ratio** and consequently **more $^4$He**.
@@ -34,7 +36,9 @@ since the universe is radiation-dominated during BBN, $H \propto g_\ast^{1/2} T^
 > *this is how BBN constrains the number of light particle species in the universe.* extra (sterile) neutrino species, or primordial gravitational waves, would all increase $g_\ast$.
 
 the various cross-sections also depend on $T$, and the number densities of nuclear species are
+
 $$n_A = (X_A/A)(\eta n_\gamma)$$
+
 so the corresponding interaction rates $\Gamma = n_A \sigma v = \Gamma(\eta, T)$.
 
 note: $\eta = (n_N/n_\gamma) = 2.68 \times 10^{-8}\, (\Omega_{0b} h^2)$, see [[BBN_baryon_to_photon_ratio]].

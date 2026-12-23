@@ -13,7 +13,9 @@ the professor (course notes, Section 9, Sections 9.1-9.2, pp. 9.3-9.16): reionis
 ## the Gunn-Peterson optical depth (notes pp. 9.8-9.11)
 
 a photon emitted blueward of rest-frame Ly$\alpha$ ($\lambda_\alpha = 1215.67\,\text{Å}$) redshifts into resonance along the line of sight. In the narrow-resonance approximation ($\sigma_\alpha(\nu) = \frac{\pi e^2}{m_e c} f_{12}\,\delta(\nu - \nu_\alpha)$, $f_{12} = 0.4162$) with $dl = c\,dt = c\,dz/[(1+z)H(z)]$ and $d\nu/\nu = dz/(1+z)$:
+
 $$\tau_{\rm GP}(z) = \frac{\pi e^2 f_{12}\lambda_\alpha}{m_e c}\,\frac{n_{\rm HI}(z)}{H(z)} \approx 4.9\times 10^5\,x_{\rm HI}\left(\frac{\Omega_b h^2}{0.022}\right)\left(\frac{\Omega_m h^2}{0.14}\right)^{-1/2}\left(\frac{1+z}{7}\right)^{3/2}$$
+
 because the prefactor is $\sim 5\times 10^5$, even a tiny neutral fraction $x_{\rm HI} \sim 10^{-4}$ yields $\tau_{\rm GP} \approx 50$ and complete flux blackout ($e^{-\tau} \approx 0$). Conversely, transmitted flux at $z < 5.5$ proves $x_{\rm HI} < 10^{-5}$.
 
 ![becker GP trough](../../assets/images/becker_GP_trough.png)
@@ -26,7 +28,9 @@ because the prefactor is $\sim 5\times 10^5$, even a tiny neutral fraction $x_{\
 
 - **CMB Thomson optical depth:** $\tau = \int n_e \sigma_T c\,dt$. Planck 2018 measures $\tau = 0.054 \pm 0.007$ (from the low-$\ell$ EE bump), corresponding to an instantaneous reionisation midpoint at $z_{\rm reion} = 7.7 \pm 0.7$.
 - **21 cm hyperfine line ($\lambda = 21.1$ cm, $\nu = 1420.4$ MHz, notes Section 9.1, pp. 9.3-9.6):** differential brightness temperature against the CMB is
+
   $$\delta T_b(z) \approx 27\,x_{\rm HI}(1 + \delta_b)\left(1 - \frac{T_\gamma}{T_S}\right)\left(\frac{1+z}{10}\right)^{1/2}\,\text{mK}$$
+
   where spin temperature $T_S$ is coupled to gas kinetic temperature $T_K$ via collisions ($x_c$, Dark Ages $z \sim 30-200$) and resonant Ly$\alpha$ scattering ($x_\alpha$, Wouthuysen-Field effect at Cosmic Dawn $z \sim 15-25$), before X-ray heating drives $\delta T_b > 0$ (emission) and UV reionisation drives $x_{\rm HI} \to 0$.
 - **sources and He II reionisation:** faint, young star-forming galaxies at $z = 6-15$ provide the bulk of H I ionising photons (requiring escape fraction $f_{\rm esc} \sim 10\%-20\%$); harder quasar UV later drives He II reionisation ($\text{He}^+ \to \text{He}^{2+}$) around $z \sim 3$.
 

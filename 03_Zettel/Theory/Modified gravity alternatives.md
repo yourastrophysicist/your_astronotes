@@ -13,15 +13,21 @@ Proposed by Mordehai Milgrom in 1983 as an alternative to dark matter. MOND posi
 $$a_0 \approx 1.2 \times 10^{-10} \text{ m s}^{-2} \approx \frac{c H_0}{2\pi}$$
 
 The modified equation of motion is:
+
 $$\mu\left(\frac{a}{a_0}\right) a = g_N$$
+
 where $g_N = G M / r^2$ is standard Newtonian gravitational acceleration, and $\mu(x)$ is an interpolation function:
+
 $$\mu(x) \approx \begin{cases} 1 & x \gg 1 \text{ (Newtonian regime)} \\ x & x \ll 1 \text{ (Deep MOND regime)} \end{cases}$$
 
 ## deep mond regime consequences
 
 When $a \ll a_0$:
+
 $$\frac{a^2}{a_0} = \frac{G M}{r^2} \implies a = \frac{\sqrt{G M a_0}}{r}$$
+
 For circular motion $a = v^2/r$:
+
 $$\frac{v^4}{r^2} = \frac{G M a_0}{r^2} \implies v_{\rm flat} = (G M a_0)^{1/4}$$
 
 - **flat rotation curves**: $v_{\rm flat}$ is completely independent of radius $r$.

@@ -4,12 +4,14 @@ title: "12_AI_and_Machine_Learning_in_Exoplanet_Science"
 ---
 # Lesson 12 – AI and Machine Learning in Exoplanet Science
 
+
 *Exoplanetary Astrophysics, Prof. Tiziano Zingales (Guest Lecture 18/11/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
 ---
 
 ## Astronomical Big Data and the Computational Bottleneck
+
 
 Modern astronomy operates in the Petabyte regime. Surveys and facilities such as Gaia ($>1.8\times 10^9$ sources), the Vera C. Rubin Observatory (LSST; $\sim 20\text{ TB night}^{-1}$), the Square Kilometre Array (SKA), and space transit missions (Kepler, TESS, PLATO) produce data volumes where manual human inspection and classical brute-force grid evaluations are mathematically intractable.
 
@@ -22,6 +24,7 @@ In exoplanetary science, machine learning (ML) addresses three specific computat
 
 ## Neural Network Architectures in Exoplanet Science
 
+
 **Machine learning architectures in exoplanet science**
 
 | Architecture | Mathematical mechanism | Main exoplanet task |
@@ -31,6 +34,8 @@ In exoplanetary science, machine learning (ML) addresses three specific computat
 | Transformer and attention (e.g. Exoformer) | Multi-head self-attention, Q, K, V matrices | Prior generation for rapid atmospheric retrieval |
 
 ### 1. Convolutional Neural Networks (CNNs) for Transit Vetting
+
+
 Classical Box-fitting Least Squares (BLS) algorithms produce tens of thousands of threshold crossing events (TCEs), the majority of which are instrumental artifacts, asteroid crossings, or eclipsing binaries.
 - **Shallue & Vandenburg (2018)** trained a 1D deep CNN on validated Kepler light curves. The model takes two inputs:
   1. A global phase-folded view (sampling out-of-transit stellar baseline and secondary eclipses).
@@ -40,6 +45,7 @@ Classical Box-fitting Least Squares (BLS) algorithms produce tens of thousands o
 ---
 
 ## The Atmospheric Retrieval Problem
+
 
 In transmission spectroscopy, stellar light filters through the planetary limb during transit. The effective transit radius $R_p(\lambda)$ varies with wavelength due to atomic and molecular absorption cross-sections $\sigma_i(\lambda)$:
 
@@ -56,7 +62,10 @@ When scaling to the atmospheric survey of **Ariel (ESA; $\sim 1000$ exoplanet at
 
 ## Machine Learning Acceleration: GANs and Transformers
 
+
 ### 1. Generative Adversarial Networks (GANs) for Spectral Inpainting
+
+
 A GAN framework consists of a **Generator ($G$)** and a **Discriminator ($D$)** engaged in a two-player minimax game:
 
 $$\min_G \max_D V(D, G) = \mathbb{E}_{\mathbf{x} \sim p_{\text{data}}} [\log D(\mathbf{x})] + \mathbb{E}_{\mathbf{z} \sim p_{\mathbf{z}}} [\log(1 - D(G(\mathbf{z})))]$$
@@ -65,6 +74,8 @@ $$\min_G \max_D V(D, G) = \mathbb{E}_{\mathbf{x} \sim p_{\text{data}}} [\log D(\
 - **Application**: The generator is fed incomplete or band-limited observations (e.g., HST WFC3 data covering only $1.1 - 1.7\ \mu\text{m}$). The network acts as a non-linear spectral reconstructor, recovering the unobserved optical and thermal infrared continuum ($0.5 - 10\ \mu\text{m}$) and predicting bulk parameters without running iterative forward models.
 
 ### 2. Transformers for Atmospheric Inference (Exoformer)
+
+
 Transformers replace recurrence with the **multi-head self-attention mechanism** (Vaswani et al. 2017):
 
 $$\text{Attention}(Q, K, V) = \text{softmax}\left( \frac{QK^T}{\sqrt{d_k}} \right) V$$
@@ -77,6 +88,7 @@ $$\text{Attention}(Q, K, V) = \text{softmax}\left( \frac{QK^T}{\sqrt{d_k}} \righ
 
 ## Methodological Verification and Pitfalls
 
+
 While neural networks provide immense acceleration, physical interpretation demands rigorous validation:
 1. **Out-of-Distribution (OOD) Vulnerability**: A model trained on equilibrium chemistry and solar C/O ratios will fail or produce unphysical posteriors when evaluating exotic chemistries (e.g., high-metallicity steam atmospheres, photochemical tholin hazes).
 2. **Posterior Calibration**: Machine learning models often produce overconfident, under-dispersed posterior distributions. Validation against full numerical forward-model MCMC runs is necessary before claiming chemical detections.
@@ -84,15 +96,14 @@ While neural networks provide immense acceleration, physical interpretation dema
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[11_High_Precision_Spectrographs_and_Doppler_Measurement]]
 - Next Lecture: [[13_RV_Wavelength_Calibration_and_Error_Budgets]]
 - Related Notes: [[08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx]] | Exoplanetary atmospheres and transmission spectroscopy
 
-
-
 ## Linked References
 
+
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

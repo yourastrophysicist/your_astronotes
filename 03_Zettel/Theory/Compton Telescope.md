@@ -28,11 +28,13 @@ The total photon energy is reconstructed: $E_{ph} = E_1 + E_2$
 ## Source cone and angular reconstruction
 
 From the Compton scattering formula:
+
 $$E'_{ph} = \frac{E_{ph}}{1 + \frac{E_{ph}}{m_ec^2}(1-\cos\psi)}$$
 
 where $\psi$ is the **scatter angle**
 
 Solving for $\psi$:
+
 $$\cos\psi = 1 - m_ec^2\left(\frac{1}{E'_{ph}} - \frac{1}{E_{ph}}\right) = 1 - m_ec^2\left(\frac{1}{E_2} - \frac{1}{E_1+E_2}\right)$$
 
 The scatter angle $\psi$ defines a **cone of possible source directions**, the axis of the cone is the line connecting the two interaction points. The opening half-angle of the cone is $\psi$
@@ -44,6 +46,7 @@ Many events from the same source produce many cones, they all intersect at the s
 ## Time-of-flight rejection
 
 The scattered photon travels from the scatterer to the absorber in a time:
+
 $$\Delta t = \frac{d}{c} \approx 3.3~\text{ns per meter}$$
 
 measuring $\Delta t$ rejects:

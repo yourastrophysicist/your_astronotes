@@ -9,7 +9,9 @@ the historical and conceptual bridge between optics and interferometric astronom
 ## Young's original setup
 
 a coherent plane wave (sunlight through a pinhole, or a laser today) illuminates two narrow slits separated by $d$. behind the slits, on a screen at distance $L$:
+
 $$\Delta y = \frac{\lambda L}{d}$$
+
 fringe spacing.
 
 at angles $\theta_n = n \lambda/d$, the path difference is $n\lambda$ → constructive interference. at $\theta_n = (n + 1/2)\lambda/d$, destructive interference. bright/dark stripes.
@@ -19,6 +21,7 @@ at angles $\theta_n = n \lambda/d$, the path difference is $n\lambda$ → constr
 reverse the geometry. shine *starlight* on the slits. the slits are now **sub-apertures** of a larger optical system, the screen is replaced by a CCD or eyepiece, and the fringe pattern becomes the data.
 
 the angular resolution of the system (the angular distance over which the fringe phase changes by $\pi$):
+
 $$\theta_{\rm res} = \frac{\lambda}{2d}$$
 
 so doubling the slit separation halves the resolved angle. for $\lambda = 500$ nm and $d = 1$ m: $\theta = 0.05''$. for $d = 100$ m: $\theta = 0.5$ mas.
@@ -28,6 +31,7 @@ so doubling the slit separation halves the resolved angle. for $\lambda = 500$ n
 a *point source* at infinity produces fringes with visibility $V = 1$ (perfect contrast).
 
 an *extended uniform disk* of angular diameter $\theta_d$ produces fringes with reduced visibility:
+
 $$V(d) = \left\lvert\frac{2 J_1(\pi \theta_d d/\lambda)}{\pi \theta_d d/\lambda}\right\rvert$$
 
 the fringe pattern is the *incoherent sum* of fringe patterns from each point on the disk; nearby points produce slightly shifted fringes that wash each other out.
@@ -41,7 +45,9 @@ this is **Michelson's method for stellar diameters**. it is also the engine behi
 **Édouard Stéphan** (1870s) covered the Marseille telescope's primary mirror with an opaque mask leaving only two small openings, then measured fringes from bright stars. result: *no fringes* with the (small) baselines available — implying stars are unresolved at that resolution. an upper bound on stellar angular diameters was the first scientific result of optical interferometry.
 
 **Albert Michelson** (1920) built a beam-extension on the Mt Wilson 100-inch, with movable mirrors at separations up to 6.1 m. observing **Betelgeuse**, he measured the visibility's first null and reported the diameter:
+
 $$\theta_{\rm Betelgeuse} \approx 0.047''$$
+
 the first direct measurement of any stellar diameter. translates to $R \approx 600 R_\odot$ for a distance of 200 pc — a red supergiant.
 
 ## why Young's experiment is "the prototype"

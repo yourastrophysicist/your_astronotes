@@ -9,6 +9,7 @@ a derivation-and-context companion to [[Cosmic_inventory_photons]] and [[Photon 
 ## the question this note is trying to answer
 
 the CMB measured by FIRAS is the most perfect blackbody we have ever observed:
+
 $$\frac{\Delta I_\nu}{I_\nu} < 10^{-4}\quad(95\%~\text{CL})$$
 
 so what would it even mean for it to *not* be a blackbody, and why do we expect tiny departures at the $10^{-8}$ level even within plain $\Lambda$CDM?
@@ -24,7 +25,9 @@ the *kind* of fingerprint depends on *which* interactions had already failed, wh
 ## the starting point, why the CMB is a blackbody at all
 
 photons in thermal equilibrium have a phase-space distribution
+
 $$f(\nu) = \frac{1}{e^{h\nu/k_BT} - 1}$$
+
 (Baumann §3.2.1, [[Number density and energy density at thermal equilibrium]], [[Thermal equilibrium in the early universe]]).
 
 this is a **one-parameter** distribution: knowing $T$ tells you everything. for it to be a perfect Planck, the photon gas needs to be free to adjust both its **total energy** and its **total number** in response to perturbations. two interaction families do this in the early universe:
@@ -59,6 +62,7 @@ the existence of these three regimes is exactly what makes spectral distortions 
 ## the $\mu$-distortion, derivation
 
 in the $\mu$-era, photon number is fixed but energies still equilibrate via Compton scattering. equilibrium statistical mechanics with both an energy constraint and a particle-number constraint gives a Bose-Einstein distribution with a non-zero chemical potential (Baumann §3.2.1, eqns 3.2.4 and 3.2.6 in the Bose-Einstein case):
+
 $$\boxed{\, f(\nu) = \frac{1}{e^{(h\nu - \mu)/k_BT} - 1}\,}$$
 
 the chemical potential $\mu$ is the Lagrange multiplier enforcing fixed $n_\gamma$ while energy is added. this is exactly the formula I quoted in [[Cosmic_inventory_photons]] under "spectral distortions."
@@ -66,12 +70,15 @@ the chemical potential $\mu$ is the Lagrange multiplier enforcing fixed $n_\gamm
 ### relating $\mu$ to fractional energy injection
 
 the photon energy and number densities for a pure blackbody are (see [[Cosmic_inventory_photons_derivation]] for the integrals):
+
 $$\rho_\gamma = \frac{\pi^2}{15}T^4, \qquad n_\gamma = \frac{2\zeta(3)}{\pi^2}T^3$$
 
 so the dimensionless ratio $\rho_\gamma/n_\gamma^{4/3}$ is a constant for a Planck spectrum. injecting energy without changing $n_\gamma$ raises the numerator only, and the spectrum *cannot* relax back to Planck. it relaxes to the closest BE form, which has $\mu \neq 0$.
 
 the standard linearised Sunyaev-Zeldovich (1970) result, reproduced in Kolb & Turner *The Early Universe* §3.5 (one of Baumann's recommended further-reading texts in [[Baumann_reference]]), is
+
 $$\frac{\mu}{k_BT} \approx 1.4 \,\frac{\Delta\rho_\gamma}{\rho_\gamma}$$
+
 in the small-$\mu$ regime. so a measurement of $\mu/T$ is a direct meter for fractional energy injection during the $\mu$-era.
 
 ### the standard-model floor at $\mu/T \sim 1.9 \times 10^{-8}$
@@ -82,7 +89,9 @@ even with no exotic physics, $\Lambda$CDM predicts a small but unavoidable $\mu$
 2. **adiabatic cooling of baryons**. baryons (massive, non-relativistic) want to cool as $T_b \propto a^{-2}$, faster than photons ($T_\gamma \propto a^{-1}$). Compton scattering keeps them locked together and pulls energy *out* of the photon bath into the electrons. this contributes a slightly negative $\mu$.
 
 for the measured primordial power spectrum the net guaranteed signal is
+
 $$\mu/T \sim 2 \times 10^{-8}$$
+
 the FIRAS upper bound is $\mu/T < 9 \times 10^{-5}$, three orders of magnitude weaker. closing that gap with a future spectrometer (PIXIE, Voyage 2050) is the main scientific goal of the field.
 
 ---
@@ -94,8 +103,11 @@ below $z_K \approx 5 \times 10^4$, Compton scattering is too slow to thermalise 
 ### the Kompaneets equation
 
 the rigorous treatment writes a Boltzmann equation (Baumann §3.3.1 sets up the formalism in cosmological language) for the photon occupation number $f$, with the collision term coming from non-relativistic Compton scattering off thermal electrons. expanding to leading order in the energy transfer per scattering, the result is the Kompaneets equation:
+
 $$\frac{\partial f}{\partial y} = \frac{1}{x^2}\frac{\partial}{\partial x}\left[x^4\left(\frac{\partial f}{\partial x} + f + f^2\right)\right]$$
+
 with $x = h\nu/k_BT_\gamma$ and the **Compton $y$-parameter**
+
 $$y = \int \frac{k_B(T_e - T_\gamma)}{m_ec^2}\, n_e \sigma_T c\, dt$$
 
 physically, $y$ is the optical-depth-weighted measure of how much energy hot electrons can dump into the photon bath via repeated scattering. (it appears as an integrated quantity along the line of sight when the SZ effect is observed through galaxy clusters. this is the same parameter, evaluated cosmologically rather than for a single cluster.)
@@ -103,6 +115,7 @@ physically, $y$ is the optical-depth-weighted measure of how much energy hot ele
 ### shape of the spectrum
 
 linearising the Kompaneets equation around a Planck spectrum at $T_\gamma$, the small-$y$ distortion is
+
 $$\frac{\Delta I_\nu}{I_\nu} = y\,\frac{x e^x}{e^x - 1}\!\left[\,x\coth(x/2) - 4\,\right]$$
 
 the bracket is negative at low $\nu$, positive at high $\nu$, and crosses zero at $x \approx 3.83$ (about $217$ GHz). so a $y$-distortion looks like a **deficit on the Rayleigh-Jeans side and an excess on the Wien side**: hot electrons up-scatter low-frequency photons into the high-frequency tail. the spectrum is no longer described by any single temperature.
@@ -110,9 +123,13 @@ the bracket is negative at low $\nu$, positive at high $\nu$, and crosses zero a
 ### where the energy comes from
 
 same logic as $\mu$. the relation between $y$ and fractional energy injection during the $y$-era is
+
 $$y \approx \frac{1}{4}\frac{\Delta\rho_\gamma}{\rho_\gamma}$$
+
 the standard-model expectation from late-time effects (reionisation heating, the warm-hot intergalactic medium, integrated SZ from cluster electrons across the sky, see [[Reionization]] and [[Cosmic_inventory_overview]]) is
+
 $$y \sim 10^{-6}$$
+
 again well below the FIRAS limit $y < 1.5 \times 10^{-5}$.
 
 ---

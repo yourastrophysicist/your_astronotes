@@ -9,10 +9,13 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 43-48), 55-
 ## what a filter does
 
 the integrated flux measured through filter $T(\lambda)$ from a source with flux density $F_\lambda$:
+
 $$F_T = \frac{\int F_\lambda T(\lambda)\, d\lambda}{\int T(\lambda)\, d\lambda}$$
 
 (or with photon-weighting in the AB system, see below). the magnitude is
+
 $$m_T = -2.5 \log_{10}(F_T) + Z_T$$
+
 with $Z_T$ a system-dependent zeropoint.
 
 ## key filter properties
@@ -87,7 +90,9 @@ three magnitude conventions:
 ## photometric system conversions
 
 magnitudes in two filter systems do not differ by a constant offset. they differ by a **color term** that depends on the source SED:
+
 $$m_1 \approx m_2 + a + b(c_1 - c_2)$$
+
 where $(c_1 - c_2)$ is a color in either system. this is `obs6.pdf`'s key point: a 6000 K star and a 3000 K star feel a different shift between SDSS-i and Cousins-I, because they have different SED shapes through the (slightly different) i and I bandpasses. see [[Photometric system conversion and color terms]].
 
 ## worked example

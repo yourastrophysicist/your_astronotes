@@ -16,7 +16,9 @@ Therefore the useful field of view of the optics would be too small to produce a
 The solution has been already found in 1952 by **Hans Wolter** who was working on X-ray microscopy.
 	He proposed to use an **even number** of reflections from confocal conic-like optics.
 		This combination of mirrors must fulfill the so-called Abbe sine condition to avoid Coma Aberration by ensuring the same optical path for all incident X-ray photons:
+
 $$\frac{h}{\sin\theta}=R$$
+
 (read more: Abbe sine condition - Wikipedia and Coma (optics) - Wikipedia)
 
 ![Screenshot 2026-04-06 at 21.44.39](../../assets/images/Screenshot%202026-04-06%20at%2021.44.39.png)

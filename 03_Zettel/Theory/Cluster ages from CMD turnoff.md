@@ -25,6 +25,7 @@ the highest, hottest, most luminous point still remaining on the main sequence i
 
 ### determining cluster age
 measuring the luminosity $L_{\text{TO}}$ or mass $M_{\text{TO}}$ of stars at the turnoff gives the cluster age directly:
+
 $$\boxed{\, t_{\text{cluster}} \approx 10^{10} \left(\frac{M_{\text{TO}}}{M_\odot}\right)^{-2.5} \text{ yr} \approx 10^{10} \left(\frac{L_{\text{TO}}}{L_\odot}\right)^{-2.5/3.5} \text{ yr} \,}$$
 
 ### benchmark ages

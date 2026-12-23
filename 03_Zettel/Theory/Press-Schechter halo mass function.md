@@ -11,11 +11,13 @@ it is the bridge between the **matter power spectrum** $P_m(k)$ and the **abunda
 ## the setup
 
 start from the linear matter power spectrum at some reference time (today, say). smooth it with a top-hat filter of comoving radius $R$ to get the variance:
+
 $$\sigma^2(R) = \int \frac{dk}{2\pi^2}\, k^2\, P_m(k)\, \lvert W(kR)\rvert^2$$
 
 with $\lvert W(kR)\rvert^2 = (3/(kR)^3)^2 [\sin(kR) - kR\cos(kR)]^2$ the Fourier transform of a top hat.
 
 associate $R$ with a mass scale via the mean matter density:
+
 $$M(R) = \frac{4\pi}{3}\bar\rho_m R^3$$
 
 so $\sigma(M)$ is the rms fluctuation of $\delta$ on the mass scale $M$. for ΛCDM:
@@ -31,11 +33,13 @@ assume:
 2. a region of mass $M$ has collapsed if its smoothed linear $\delta$ exceeds the spherical-collapse threshold $\delta_c \approx 1.686$ (see [[Spherical collapse]])
 
 the fraction of mass in regions with $\delta > \delta_c$ is:
+
 $$F(>M) = \frac{1}{\sqrt{2\pi}\sigma}\int_{\delta_c}^\infty e^{-\delta^2/(2\sigma^2)}\,d\delta = \frac{1}{2}\,\text{erfc}\left(\frac{\delta_c}{\sqrt 2\sigma}\right)$$
 
 the **fudge factor of 2** comes from the "cloud-in-cloud" problem (a region with $\delta < \delta_c$ might be part of a larger collapsed region). Press and Schechter put this in by hand; the **excursion-set theory** of Bond, Cole, Efstathiou, Kaiser (1991) derives it rigorously.
 
 differentiating gives the **mass function**:
+
 $$\boxed{\,\frac{dn}{dM} = \sqrt{\frac{2}{\pi}}\, \frac{\bar\rho_m}{M^2}\, \frac{\delta_c}{\sigma(M)}\, \left\lvert\frac{d\ln\sigma}{d\ln M}\right\rvert\, e^{-\delta_c^2/(2\sigma^2)}\,}$$
 
 ---
@@ -53,6 +57,7 @@ so the universe has many small halos and few big ones — exactly what we observ
 ## the Sheth-Tormen improvement
 
 Sheth & Tormen (1999) noted that PS overpredicts the small-mass and underpredicts the large-mass end. they generalized to **ellipsoidal collapse**, giving:
+
 $$f_{ST}(\nu) = A\sqrt{\frac{2 a}{\pi}}\,\nu\,(1 + (a\nu^2)^{-p})\, e^{-a\nu^2/2}$$
 
 with $\nu = \delta_c/\sigma$, fitting parameters $A = 0.322$, $a = 0.707$, $p = 0.3$. matches N-body simulations much better.

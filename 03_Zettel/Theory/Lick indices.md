@@ -17,9 +17,11 @@ $$F_B = \frac{1}{\lambda_{B2} - \lambda_{B1}} \int_{\lambda_{B1}}^{\lambda_{B2}}
 indices are expressed in two distinct units depending on whether they measure atomic lines or broad molecular absorption:
 
 1. **atomic absorption lines (equivalent width in Å)**:
+
    $$\mathrm{EW} = \int_{\lambda_1}^{\lambda_2} \left( 1 - \frac{F_{\rm obs}(\lambda)}{F_{\rm cont}(\lambda)} \right) d\lambda$$
 
 2. **molecular bands (magnitudes)**:
+
    $$\mathrm{Index} = -2.5 \log_{10} \left[ \frac{1}{\lambda_2 - \lambda_1} \int_{\lambda_1}^{\lambda_2} \frac{F_{\rm obs}(\lambda)}{F_{\rm cont}(\lambda)} \, d\lambda \right]$$
 
 ---

@@ -121,7 +121,9 @@ The Faber-Jackson relation provides the physical bridge connecting the $M_\bulle
 1. Faber-Jackson establishes $M_{\rm bulge} \propto \sigma^4$ (assuming slowly varying $M/L$).
 2. The momentum-driven feedback limit establishes $M_\bullet \propto \sigma^4$.
 3. Combining the two immediately yields the linear Magorrian co-evolution.
+
    $$M_\bullet \propto M_{\rm bulge} \sim 10^{-3} M_{\rm bulge}$$
+
 This demonstrates that black hole growth and galaxy bulge assembly are coupled through the same gravitational and feedback physics.
 
 ---

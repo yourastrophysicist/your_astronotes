@@ -9,10 +9,13 @@ The same problem as [[Posterior of a Gaussian mean with known noise and the samp
 ## Model and prior
 
 $N$ independent data $d_i = \mu + n_i$ with $n_i \sim \mathcal{N}(0, \sigma^2)$, both $\mu$ and $\sigma$ unknown. The likelihood factorises ([[Factorised likelihood for independent measurements]]),
+
 $$\mathcal{L}(\{d_i\} \mid \mu, \sigma) = \prod_{i=1}^{N}\mathcal{L}(d_i \mid \mu, \sigma) = \frac{1}{(2\pi)^{N/2}\sigma^N}\exp\left[-\frac{\sum_i (d_i - \mu)^2}{2\sigma^2}\right].$$
+
 On the page the $\sigma$ in the exponent is circled with the remark that it stays, since it is now a parameter and the factor $\sigma^{-N}$ in front can no longer be dropped as a constant.
 
 Prior, flat in both,
+
 $$\text{prob}(\mu, \sigma) = \text{const} \quad (\sigma > 0), \qquad \text{prob}(\mu, \sigma) = 0 \quad \text{otherwise}.$$
 
 > [!warning] A flat prior on $\sigma$ is not really uninformative
@@ -23,29 +26,45 @@ Even this simple problem is already nonlinear in the parameters, with $\sigma$ i
 ## Marginalising $\sigma$
 
 Write $V(\mu) = \sum_{i=1}^{N}(d_i - \mu)^2$. With the flat prior the posterior is proportional to the likelihood, and
+
 $$P(\mu \mid \boldsymbol{d}) = \int_0^\infty d\sigma\, P(\mu, \sigma \mid \boldsymbol{d}) \propto \int_0^\infty \frac{d\sigma}{\sigma^N}\exp\left[-\frac{V(\mu)}{2\sigma^2}\right].$$
+
 Change variable to $t = 1/\sigma$, so $d\sigma = -dt/t^2$ and the limits swap,
+
 $$\int_0^\infty t^{N-2}\exp\left[-\frac{V t^2}{2}\right]dt.$$
+
 Then $u = t\sqrt{V}$ takes all the $\mu$ dependence out of the integral,
+
 $$\int_0^\infty t^{N-2}e^{-Vt^2/2}\,dt = V^{-(N-1)/2}\int_0^\infty u^{N-2}e^{-u^2/2}\,du,$$
+
 and the last integral is a finite number for $N \geq 2$. So
+
 $$\boxed{P(\mu \mid \boldsymbol{d}) \propto \left[\sum_{i=1}^{N}(d_i - \mu)^2\right]^{-(N-1)/2}}$$
+
 the same expression as slide 63 (uniform priors on both parameters).
 
 ## Best estimate
 
 Take $L = \ln P = -\frac{N-1}{2}\ln V(\mu) + \text{const}$. Since $V' = -2\sum_i (d_i - \mu)$,
+
 $$\frac{dL}{d\mu} = (N-1)\frac{\sum_i (d_i - \mu)}{V(\mu)} = 0 \implies \hat\mu = \frac{1}{N}\sum_{i=1}^{N} d_i.$$
+
 Still the sample mean.
 
 ## Error bar
 
 Differentiate again. The term proportional to $\sum_i (d_i - \mu)$ vanishes at $\hat\mu$, which leaves
+
 $$\left.\frac{d^2 L}{d\mu^2}\right|_{\hat\mu} = -\frac{N(N-1)}{\sum_i (d_i - \hat\mu)^2}.$$
+
 With the Laplace recipe ([[Laplace quadratic approximation of the posterior]])
+
 $$\sigma_{\hat\mu} = \left(-\left.\frac{d^2L}{d\mu^2}\right|_{\hat\mu}\right)^{-1/2} = \frac{1}{\sqrt{N}}\left[\frac{\sum_i (d_i - \hat\mu)^2}{N-1}\right]^{1/2} = \frac{S}{\sqrt N}, \qquad S^2 = \frac{\sum_{i=1}^{N}(d_i - \hat\mu)^2}{N-1}.$$
+
 The result is
+
 $$\mu = \frac{\sum_i d_i}{N} \pm \frac{S}{\sqrt N}.$$
+
 The known $\sigma$ of the previous example is simply replaced by its estimate $S$ from the scatter of the data.
 
 ## Estimators and Bessel's correction
@@ -54,13 +73,17 @@ The known $\sigma$ of the previous example is simply replaced by its estimate $S
 - $S^2$ divides by $N-1$, not $N$. The version with $1/N$ is a **biased** estimator of $\sigma^2$, because $\hat\mu$ was fitted to the same data and sits closer to them than the true $\mu$, $\left\langle \sum_i (d_i - \hat\mu)^2 \right\rangle = (N-1)\sigma^2$. Dividing by $N-1$ removes the bias. This is Bessel's correction, and here it comes out of the Bayesian marginalisation by itself.
 - **Unbiased** means that as the number of data grows the estimator converges to the true value. Without the $-1$ the estimator of the variance converges to something slightly offset.
 - The frequentist check by hand, as suggested in class. Write $d_i - \hat\mu = (d_i - \mu) - (\hat\mu - \mu)$, square, sum and average. Using $\sum_i (d_i - \mu) = N(\hat\mu - \mu)$ and $\langle(\hat\mu - \mu)^2\rangle = \sigma^2/N$,
-$$\left\langle \sum_i (d_i - \hat\mu)^2 \right\rangle = N\sigma^2 - 2N\frac{\sigma^2}{N} + N\frac{\sigma^2}{N} = (N-1)\sigma^2 .$$
+
+  $$\left\langle \sum_i (d_i - \hat\mu)^2 \right\rangle = N\sigma^2 - 2N\frac{\sigma^2}{N} + N\frac{\sigma^2}{N} = (N-1)\sigma^2 .$$
+
 - The correction matters for small samples (5 or 10 data) and becomes negligible for large $N$.
 
 ## Student's t
 
 Completing the square, $V(\mu) = N(\mu - \hat\mu)^2 + V_0$ with $V_0 = \sum_i (d_i - \hat\mu)^2$, so
+
 $$P(\mu \mid \boldsymbol{d}) \propto \left[1 + \frac{N(\mu - \hat\mu)^2}{V_0}\right]^{-(N-1)/2},$$
+
 the shape of a Student's t distribution. It has heavier tails than a Gaussian, because $\sigma$ itself is uncertain, and it tends to the Gaussian for large $N$. The frequentist uses the same distribution for $(\hat\mu - \mu)/(S/\sqrt N)$ with $N-1$ degrees of freedom (slide 61).
 
 ## Wikipedia definitions

@@ -18,7 +18,9 @@ The ultraviolet $\text{NUV} - r$ color is particularly sensitive to star formati
 
 ### Transit Timescale
 The small number density of galaxies in the green valley relative to the red sequence and blue cloud requires a short transit timescale -
+
 $$\tau_{\mathrm{transit}} \approx 1.0 - 1.5 \text{ Gyr}$$
+
 If the transition were slow ($\tau > 5$ Gyr), galaxies would accumulate in the green valley, eliminating the observed bimodal color distribution.
 
 ---
@@ -42,11 +44,17 @@ The slow quenching channel operates on gas exhaustion timescales ($\tau_{\mathrm
 
 ### Physical Mechanisms
 1. **Gas Starvation (Strangulation)** - As a galaxy falls into a massive dark matter halo or galaxy cluster, the diffuse hot circumgalactic gas reservoir is stripped by tidal forces and intracluster medium (ICM) hydrodynamic pressure. Deprived of new fuel replenishment from cosmological cold streams, the galaxy continues forming stars only until its existing cold interstellar gas is consumed via the Kennicutt-Schmidt star formation law -
+
    $$\tau_{\mathrm{exhaust}} = \frac{M_{\mathrm{HI}} + M_{\rm H_2}}{\text{SFR}} \sim 2 - 3 \text{ Gyr}$$
+
 2. **Ram-Pressure Stripping (Gunn and Gott 1972)** - In dense cluster environments, the hydrodynamic drag of the hot ICM removes cold gas directly from the disk when the ram pressure exceeds the galactic gravitational restoring force -
+
    $$\rho_{\mathrm{ICM}} v_{\mathrm{rel}}^2 > 2\pi G \Sigma_* \Sigma_{\mathrm{gas}}$$
+
 3. **Morphological Quenching (Martig et al. 2009)** - The secular growth of a massive central stellar bulge increases the radial epicyclic frequency $\kappa(R)$. By raising the Toomre stability parameter -
+
    $$Q = \frac{\kappa \, \sigma_{\mathrm{gas}}}{\pi G \Sigma_{\mathrm{gas}}} > 1$$
+
    the disk gas becomes dynamically stable against gravitational fragmentation and star formation without requiring physical gas expulsion.
 
 ---
@@ -56,7 +64,9 @@ The slow quenching channel operates on gas exhaustion timescales ($\tau_{\mathrm
 Cosmological hydrodynamic simulations (Dekel and Birnboim 2006) demonstrate that halo mass represents the fundamental master variable governing galaxy quenching.
 - **Low-Mass Halos ($M_{\mathrm{halo}} < 10^{12} M_\odot$)** - The gas cooling timescale is shorter than the gravitational dynamical compression timescale ($t_{\mathrm{cool}} < t_{\mathrm{dyn}}$). Gas flows down onto the galaxy in un-shocked cold filaments, maintaining continuous star formation.
 - **Massive Halos ($M_{\mathrm{halo}} \ge 10^{12} M_\odot$)** - Infalling gas undergoes a virial shock at the halo virial radius ($R_{\mathrm{vir}}$), heating the circumgalactic medium to the virial temperature -
+
    $$T_{\mathrm{vir}} = \frac{\mu m_p G M_{\mathrm{halo}}}{2 k_B R_{\mathrm{vir}}} \sim 10^6 - 10^7 \text{ K}$$
+
    In this hot halo regime, radio-mode (maintenance-mode) AGN feedback periodically injects mechanical energy via radio plasma bubbles into the ICM, balancing radiative cooling losses and preventing gas from cooling to form new stars.
 
 ---

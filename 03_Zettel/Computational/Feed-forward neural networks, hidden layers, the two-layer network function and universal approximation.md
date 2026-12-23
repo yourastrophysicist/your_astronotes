@@ -23,12 +23,19 @@ tags:
 
 ## The two-layer network (slides 13 to 17, Bishop's notation)
 First layer, $M$ linear combinations of the $D$ inputs, the **activations**
+
 $$a_j = \sum_{i=1}^{D} w^{(1)}_{ji}\, x_i + w^{(1)}_{j0}, \qquad j = 1, \dots, M$$
+
 Each passes through a differentiable non-linear function $h$, giving the **hidden units**
+
 $$z_j = h(a_j)$$
+
 Second layer, $K$ output activations, then the output function $\sigma$
+
 $$a_k = \sum_{j=1}^{M} w^{(2)}_{kj}\, z_j + w^{(2)}_{k0}, \qquad y_k = \sigma(a_k)$$
+
 Together, with the biases absorbed by setting $x_0 = z_0 = 1$,
+
 $$y_k(\mathbf{x}, \mathbf{w}) = \sigma\!\left(\sum_{j=0}^{M} w^{(2)}_{kj}\; h\!\left(\sum_{i=0}^{D} w^{(1)}_{ji}\, x_i\right)\right)$$
 
 - The superscript is the layer. $w^{(1)}_{ji}$ goes from input $i$ to hidden unit $j$.

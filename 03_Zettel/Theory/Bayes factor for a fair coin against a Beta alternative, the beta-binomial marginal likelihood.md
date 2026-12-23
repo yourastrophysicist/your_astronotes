@@ -18,11 +18,15 @@ tags:
 
 ## Marginal likelihood (slide 37)
 Integrate $p$ out against the Beta prior,
+
 $$P(D\mid\alpha,\beta) = \int_0^1\binom nk p^k(1-p)^{n-k}\,{\rm Beta}(p\mid\alpha,\beta)\,dp = \binom nk\frac{B(k+\alpha,\ n-k+\beta)}{B(\alpha,\beta)},$$
+
 the beta-binomial distribution. The null model has no free parameter, so its evidence is the binomial itself at $\theta_{\rm null} = 0.5$.
 
 ## Bayes factor (slides 38, 40, 41)
+
 $$B = \frac{P(n,k\mid M_{\rm alt})}{P(n,k\mid M_{\rm null})} = \frac{B(k+\alpha_{\rm alt},\ n-k+\beta_{\rm alt})/B(\alpha_{\rm alt},\beta_{\rm alt})}{\theta_{\rm null}^k(1-\theta_{\rm null})^{n-k}}$$
+
 The binomial coefficient cancels.
 
 | alternative prior | $B$ for $n=200$, $k=80$ |

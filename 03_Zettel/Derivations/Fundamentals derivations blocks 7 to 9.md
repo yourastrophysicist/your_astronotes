@@ -18,7 +18,7 @@ the cosmological principle says space is homogeneous and isotropic on large scal
 
 $$ds^2 = -c^2 dt^2 + a^2(t) \left[\frac{dr^2}{1 - k r^2} + r^2 (d\theta^2 + \sin^2\theta\, d\phi^2)\right]$$
 
-with $k \in \{-1, 0, +1\}$ for open, flat, closed. equivalently, with $\chi$ as a comoving radial coordinate:
+with $k \in \\{-1, 0, +1\\}$ for open, flat, closed. equivalently, with $\chi$ as a comoving radial coordinate:
 
 $$ds^2 = -c^2 dt^2 + a^2(t)\left[d\chi^2 + S_k^2(\chi)\, d\Omega^2\right]$$
 
@@ -182,9 +182,11 @@ $$n = \frac{g}{(2\pi)^3} \int d^3 p\, f(p), \qquad \rho = \frac{g}{(2\pi)^3} \in
 for $T \gg m$ and $\mu \to 0$, doing the integrals (use $\int_0^\infty x^{n-1}/(e^x \pm 1) dx$):
 
 bosons:
+
 $$n_b = \frac{\zeta(3)}{\pi^2} g\, T^3, \qquad \rho_b = \frac{\pi^2}{30} g\, T^4$$
 
 fermions:
+
 $$n_f = \frac{3}{4}\frac{\zeta(3)}{\pi^2} g\, T^3, \qquad \rho_f = \frac{7}{8}\frac{\pi^2}{30} g\, T^4$$
 
 total relativistic energy density:

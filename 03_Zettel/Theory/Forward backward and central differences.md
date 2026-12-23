@@ -9,12 +9,15 @@ three ways to estimate $f'(x)$ from samples of $f$. they differ in which neighbo
 ## the three formulas
 
 **forward difference**:
+
 $$f'(x) \approx \frac{f(x + h) - f(x)}{h}$$
 
 **backward difference**:
+
 $$f'(x) \approx \frac{f(x) - f(x - h)}{h}$$
 
 **central difference**:
+
 $$f'(x) \approx \frac{f(x + h) - f(x - h)}{2h}$$
 
 forward uses $x$ and $x + h$. backward uses $x - h$ and $x$. central uses $x - h$ and $x + h$ but *not* $x$ itself.
@@ -24,6 +27,7 @@ forward uses $x$ and $x + h$. backward uses $x - h$ and $x$. central uses $x - h
 Taylor expansions:
 
 $$f(x + h) = f(x) + h f'(x) + \tfrac{h^2}{2} f''(x) + \tfrac{h^3}{6} f'''(x) + \cdots$$
+
 $$f(x - h) = f(x) - h f'(x) + \tfrac{h^2}{2} f''(x) - \tfrac{h^3}{6} f'''(x) + \cdots$$
 
 forward: $[f(x+h) - f(x)]/h = f'(x) + \tfrac{h}{2} f''(x) + O(h^2)$ → **first-order**, $O(h)$.

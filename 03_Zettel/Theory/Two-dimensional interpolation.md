@@ -19,6 +19,7 @@ linear in each direction. given a query point $(x, y)$:
 3. interpolate linearly in $y$ between those two
 
 formula:
+
 $$f(x, y) = (1 - s)(1 - t) f_{i,j} + s(1-t) f_{i+1,j} + (1-s)t f_{i,j+1} + st f_{i+1,j+1}$$
 
 with $s = (x - x_i)/(x_{i+1} - x_i)$, $t = (y - y_j)/(y_{j+1} - y_j)$.
@@ -72,7 +73,7 @@ zi = griddata((x, y), z, (xi, yi), method='cubic')        # 'nearest', 'linear',
 
 ### radial basis function (RBF)
 
-express $f$ as a weighted sum of radial functions $\phi(\\lvert r - r_i\\rvert)$ centered at each data point:
+express $f$ as a weighted sum of radial functions $\phi(\\\\lvert r - r_i\\\\rvert)$ centered at each data point:
 
 $$f(x, y) = \sum_i w_i \phi(\\lvert (x, y) - (x_i, y_i)\\rvert)$$
 

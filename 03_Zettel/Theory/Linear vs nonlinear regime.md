@@ -9,7 +9,9 @@ cosmological structure formation splits at $\lvert\delta\rvert \sim 1$ into the 
 Wikipedia ([Structure formation](https://en.wikipedia.org/wiki/Structure_formation)): linear perturbation theory remains accurate while the dimensionless density contrast satisfies $\lvert\delta\rvert \ll 1$; once fluctuations approach unity, nonlinear gravitational collapse decouples overdense regions from the Hubble flow.
 
 the professor (course notes, Section 8; Cassata Topic 3, slides 34-36): the dimensionless variance per logarithmic wavenumber interval is
+
 $$\Delta^2(k, z) \equiv \frac{k^3 P(k, z)}{2\pi^2}$$
+
 the **nonlinear scale** $k_{\rm nl}(z)$ is defined where $\Delta^2(k_{\rm nl}, z) \approx 1$. Today ($z = 0$), $k_{\rm nl} \approx 0.2\,h\,\text{Mpc}^{-1}$ (scales $\lesssim 8\,h^{-1}$ Mpc, where $\sigma_8 \approx 0.81$). At higher $z$, $D(z)$ is smaller, so $k_{\rm nl}(z)$ shifts to smaller scales (higher $k$), meaning more of the universe is still linear.
 
 ## comparison of regimes

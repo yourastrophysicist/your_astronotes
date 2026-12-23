@@ -21,12 +21,16 @@ Springel introduces AREPO, a cosmological hydrodynamics code built on an unstruc
 ## Key Equations & Theoretical Framework
 **Fundamental postulate**: the fluid domain is discretized by construction of a **Voronoi tessellation** around a set of mesh-generating points; each Voronoi cell is treated as a finite-volume control volume over which the Euler equations are integrated via a standard (Godunov-type, Riemann-solver-based) finite-volume scheme, but — unlike fixed-grid AMR — the mesh-generating points are advected with the local fluid velocity, so the mesh itself moves and deforms with the flow.
 
-**Voronoi cell construction**: for a set of mesh-generating points $\{\vec{r}_i\}$, the Voronoi cell $\mathcal{V}_i$ associated with point $i$ is the region of space closer to $\vec{r}_i$ than to any other point:
+**Voronoi cell construction**: for a set of mesh-generating points $\\{\vec{r}_i\\}$, the Voronoi cell $\mathcal{V}_i$ associated with point $i$ is the region of space closer to $\vec{r}_i$ than to any other point:
+
 $$\mathcal{V}_i = \left\{\vec{x} : |\vec{x}-\vec{r}_i| < |\vec{x}-\vec{r}_j|\ \forall j\ne i\right\}$$
+
 recomputed at every timestep as the points move, using efficient incremental Delaunay-triangulation algorithms.
 
 **Finite-volume update**, integrating the Euler equations in conservation-law form over each moving cell, with fluxes computed at each cell face via an exact or approximate (e.g. HLLC) Riemann solver evaluated in the frame comoving with that face's local velocity (set by the average velocity of the two mesh-generating points sharing it):
+
 $$\frac{d}{dt}\int_{\mathcal{V}_i(t)}\vec{U}\,dV = -\oint_{\partial\mathcal{V}_i(t)}\vec{F}(\vec{U})\cdot\hat{n}\,dA$$
+
 where $\vec{U}=(\rho,\rho\vec v,E)^T$ is the conserved-variable vector and $\vec{F}$ the corresponding flux — because the mesh faces themselves move with the flow, this formulation, unlike fixed-grid finite-volume methods, automatically satisfies Galilean invariance: the solution in a boosted reference frame is related to the unboosted solution by the same Galilean transformation applied to the mesh-generating points, exactly as required by the underlying physics.
 
 **Hybrid Lagrangian-Eulerian character**: setting the mesh-generating point velocities exactly equal to the local fluid velocity (pure Lagrangian limit) recovers SPH-like adaptivity (resolution automatically follows density); setting them to zero recovers a standard fixed-grid Eulerian finite-volume scheme; AREPO's default configuration uses the former, but the framework allows a continuous interpolation between the two limits.

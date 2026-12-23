@@ -7,9 +7,11 @@ the **Ricci tensor** $R_{\mu\nu}$ is a contraction of Riemann that captures the 
 ## the definitions
 
 **Ricci tensor**: trace over the first and third indices of Riemann:
+
 $$\boxed{\, R_{\mu\nu} \equiv R^\rho{}_{\mu\rho\nu} = g^{\rho\sigma}R_{\rho\mu\sigma\nu} \,}$$
 
 **Ricci scalar**: trace of Ricci:
+
 $$\boxed{\, R \equiv g^{\mu\nu}R_{\mu\nu} \,}$$
 
 ## key properties
@@ -21,7 +23,9 @@ $$\boxed{\, R \equiv g^{\mu\nu}R_{\mu\nu} \,}$$
 ## the geometric meaning
 
 $R_{\mu\nu}u^\mu u^\nu$ for a unit timelike $u^\mu$ measures the **convergence rate of nearby geodesics**. specifically, the rate of change of a small volume of test particles co-moving with $u^\mu$:
+
 $$\frac{1}{V}\frac{d^2 V}{d\tau^2} \approx -R_{\mu\nu}u^\mu u^\nu$$
+
 (approximate; full Raychaudhuri equation has extra terms).
 
 so positive $R_{\mu\nu}u^\mu u^\nu$ means converging geodesics, attractive gravity. in vacuum ($R_{\mu\nu} = 0$), nearby geodesics neither converge nor diverge **on average**, but Weyl-type tidal forces still operate (the GW polarisations).
@@ -29,7 +33,9 @@ so positive $R_{\mu\nu}u^\mu u^\nu$ means converging geodesics, attractive gravi
 ## what Ricci does NOT capture
 
 in 4D, Ricci has 10 components but Riemann has 20. the **Weyl tensor**:
+
 $$C_{\rho\sigma\mu\nu} = R_{\rho\sigma\mu\nu} - \text{(Ricci traces)}$$
+
 carries the other 10 components. Weyl is trace-free; it carries pure tidal effects + gravitational waves; Ricci is what couples to matter.
 
 so a vacuum spacetime can have $R_{\mu\nu} = 0$ but non-zero $C$ (gravitational waves, vacuum tidal forces). example: Schwarzschild's exterior has $R_{\mu\nu} = 0$ but $C \ne 0$ (the tidal force is real).
@@ -37,9 +43,11 @@ so a vacuum spacetime can have $R_{\mu\nu} = 0$ but non-zero $C$ (gravitational 
 ## the trace-reversed Ricci
 
 useful combination:
+
 $$R - \frac{1}{2}g^{\mu\nu} g_{\mu\nu} R = R - 2R = -R\quad?\quad\text{wait}$$
 
 let me redo: actually the **Einstein tensor** $G_{\mu\nu}$ is the relevant trace-reversed object:
+
 $$G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R$$
 
 with the property $\nabla^\mu G_{\mu\nu} = 0$ identically (from Bianchi). Einstein's equation $G_{\mu\nu} = 8\pi G T_{\mu\nu}$ then automatically conserves $T$.

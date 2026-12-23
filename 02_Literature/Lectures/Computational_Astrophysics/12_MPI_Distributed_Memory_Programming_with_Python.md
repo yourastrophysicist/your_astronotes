@@ -4,6 +4,7 @@ title: "12_MPI_Distributed_Memory_Programming_with_Python"
 ---
 # Lesson 12 – MPI Distributed Memory Programming with Python
 
+
 *Computational Astrophysics, Prof. Tiziano Zingales*  
 *Index: [[Computational_Astrophysics_MOC]]*
 
@@ -12,6 +13,7 @@ title: "12_MPI_Distributed_Memory_Programming_with_Python"
 ---
 
 ## The Message Passing Interface (MPI) Standard
+
 
 The **Message Passing Interface (MPI)** is the portable, standardized message-passing system defined by the MPI Forum (MPI-1 1994, MPI-2 1997, MPI-3 2012). Unlike shared-memory threading (where variables reside in a common address space), MPI operates under the **Single Program, Multiple Data (SPMD)** distributed-memory paradigm:
 - The same executable program runs simultaneously across $N$ distinct processes.
@@ -24,12 +26,14 @@ In Python, the standard high-performance bindings are provided by **`mpi4py`**, 
 
 ## MPI Process Execution and Communicators
 
+
 When launching an MPI job from the terminal:
 
 ```bash
 # Launch 4 parallel worker instances
 mpirun -n 4 python mpi_script.py
 # (Alternative syntax on Slurm clusters: srun -n 4 python mpi_script.py)
+
 ```
 
 The runtime boots 4 independent copies of the Python interpreter. To establish their identity and coordinate tasks, processes query the default communicator:
@@ -57,6 +61,7 @@ print(f"Process rank {rank} out of {size} active workers.", file=sys.stderr)
 ---
 
 ## Object Serialization vs. Direct Buffer Communication
+
 
 A crucial performance distinction in `mpi4py` is the separation between Python-level object pickling and raw C-level memory buffer passing:
 
@@ -95,7 +100,10 @@ elif rank == 1:
 
 ## Point-to-Point Communication: Blocking vs. Non-Blocking
 
+
 ### 1. Blocking Communication and Deadlock Hazards
+
+
 `comm.send()` and `comm.recv()` are **blocking calls**:
 - `comm.send()` blocks until the sending memory buffer can be safely overwritten.
 - `comm.recv()` blocks until the expected data has arrived from the source rank.
@@ -113,6 +121,8 @@ elif rank == 1:
 *Resolution*: Interleave send and receive order, use `Sendrecv()`, or switch to non-blocking operations.
 
 ### 2. Non-Blocking Communication (`Isend` / `Irecv`)
+
+
 Non-blocking calls return immediately, returning an `MPI.Request` handle. This allows the CPU to interleave heavy physical computation while the network interface transfers data in the background (latency hiding):
 
 ```python
@@ -132,15 +142,20 @@ if rank == 0:
 
 ## Collective Communication Operations
 
+
 Collective operations involve all processes in the communicator simultaneously. They are implemented using optimized logarithmic tree communication patterns.
 
 ### 1. Synchronization: `Barrier()`
+
+
 Blocks every process until all processes in the communicator reach the barrier call:
 ```python
 comm.Barrier()
 ```
 
 ### 2. Broadcast: `Bcast()`
+
+
 Copies identical data from root rank to all other ranks:
 ```python
 # Broadcast a 1000-point wavelength grid to all workers
@@ -153,6 +168,8 @@ comm.Bcast([wavelengths, MPI.DOUBLE], root=0)
 ```
 
 ### 3. Scatter: `Scatter()`
+
+
 Partitions a large array on the root process into equal contiguous segments, sending one slice to each rank:
 ```python
 # Divide 400 light curves across 4 worker ranks (100 each)
@@ -166,6 +183,8 @@ print(f"Rank {rank} received chunk starting at {recvbuf[0]}")
 ```
 
 ### 4. Gather: `Gather()`
+
+
 Collects slices from each rank and reconstructs the ordered array on root:
 ```python
 # Each rank computes local results and sends back to root
@@ -178,6 +197,8 @@ comm.Gather(local_results, gathered_results, root=0)
 ```
 
 ### 5. Global Reduction: `Reduce()` and `Allreduce()`
+
+
 Combines partial results from all ranks using an associative mathematical reduction operator (`MPI.SUM`, `MPI.MAX`, `MPI.MIN`, `MPI.PROD`):
 
 ```python
@@ -195,25 +216,33 @@ global_chi2 = comm.allreduce(local_chi2, op=MPI.SUM)
 
 ## Parallel Algorithmic Design Patterns
 
+
 ### 1. Embarrassingly Parallel Manager-Worker Queue
+
+
 When computing transit likelihoods or MCMC walker updates where tasks have unequal runtimes:
 - **Rank 0 (Manager)** maintains a queue of parameter vectors.
 - **Ranks $1 \dots N-1$ (Workers)** request a task, execute forward radiative transfer, return the likelihood, and request the next task until the queue is exhausted.
 - Completely prevents idle worker starvation (load balancing).
 
 ### 2. Domain Decomposition and Halo Exchanges
+
+
 In 3D hydrodynamic simulations (e.g., planet-disk interaction or stellar convection), the spatial volume is subdivided into spatial blocks assigned to separate ranks.
 - At domain boundaries, ranks execute **Halo Exchanges** (passing 1–2 layers of boundary "ghost cells" to spatial neighbors using non-blocking `Isend` and `Irecv`).
 
 ---
 
 ## Related Notes
+
+
 - [[11_Parallel_Computing_Architectures_and_HPC_Scaling]]
 - [[08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx]]
 - [[10_Nested_Sampling_and_Evidence_Computation]]
 - [[13_CloudVeneto_HPC_Infrastructure_and_OpenStack_Deployment]]
 
 ## Computational Visuals & MPI Parallel Scaling
+
 
 ![comp mpi p05](../../../assets/images/comp_mpi_p05.png)
 *What is parallel computing. Split a problem into sub-tasks executed at the same time on several processors, against sequential execution. Source: POD_CA25_Lecture8_Parallelization_and_MPI.pdf, p. 5.*
@@ -223,6 +252,6 @@ In 3D hydrodynamic simulations (e.g., planet-disk interaction or stellar convect
 
 ## Linked References
 
+
 - [[MPI distributed memory programming with mpi4py]]
 - [[Computational_Astrophysics_MOC]]
-

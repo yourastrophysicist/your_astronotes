@@ -19,7 +19,9 @@ tags:
 ## Two ways to generalise
 
 For a parameter vector $\vec\theta$ the natural extension is the square root of the determinant of the Fisher matrix,
+
 $$J(\vec\theta) \propto \sqrt{\det F(\vec\theta)},$$
+
 because a prior density is a volume element and $\det F$ transforms with the squared Jacobian, which keeps the rule reparametrisation invariant ([[Transformation group invariance and Jeffreys prior]]).
 
 If only one parameter is of interest, a second route is to marginalise over the others first and then apply the one-parameter rule. Liguori stressed that the two routes do not agree in general (2026-11-18), partly because of the curse of dimensionality. The Jeffreys prior therefore "does not scale well" to many dimensions.
@@ -27,7 +29,9 @@ If only one parameter is of interest, a second route is to marginalise over the 
 ## Example, Gaussian with $\mu$ and $\sigma$ both free
 
 Not done in class, added as the standard illustration. For one datum,
+
 $$F = \begin{pmatrix} 1/\sigma^2 & 0 \\ 0 & 2/\sigma^2 \end{pmatrix}, \qquad \sqrt{\det F} \propto \frac{1}{\sigma^2},$$
+
 while the one-parameter priors give $1 \times 1/\sigma$ ([[Jeffreys prior for the mean and the standard deviation of a Gaussian]]). The joint rule leads to a posterior for $\mu$ with one more effective degree of freedom than the $1/\sigma$ choice, and Jeffreys himself preferred $\pi(\mu, \sigma) \propto 1/\sigma$, treating location and scale separately.
 
 ## Beyond Jeffreys

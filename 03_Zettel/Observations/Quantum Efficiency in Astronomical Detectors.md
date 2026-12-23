@@ -5,6 +5,7 @@ title: "Quantum Efficiency in Astronomical Detectors"
 # Quantum Efficiency in Astronomical Detectors
 
 Quantum Efficiency ($QE(\lambda)$) is the fraction of incident photons at wavelength $\lambda$ converted into collected electrons stored in the potential well:
+
 $$QE(\lambda) = \frac{N_{e^-}(\lambda)}{N_{\text{photons}}(\lambda)}$$
 
 ## Governing Physical Factors

@@ -32,7 +32,7 @@ Gas at intermediate temperatures ($300 \text{ K} < T < 5000 \text{ K}$) is therm
 
 ## 2. Quantum Mechanical Origin of the 21 cm Hyperfine Transition
 
-The 21 cm transition arises from the magnetic hyperfine interaction between the intrinsic magnetic dipole moment of the proton and that of the orbiting electron in the ground state of neutral hydrogen ($1s \, ^2S_{1/2}$).
+The 21 cm transition arises from the magnetic hyperfine interaction between the intrinsic magnetic dipole moment of the proton and that of the orbiting electron in the ground state of neutral hydrogen ($1s \,{}^2S_{1/2}$).
 
 ### Hyperfine Energy Splitting
 
@@ -45,24 +45,31 @@ According to quantum angular momentum addition rules, the total quantum number $
 - Lower state ($F = 0$) - Electron and proton magnetic dipole moments are parallel (spins are antiparallel). Degeneracy $g_0 = 2F + 1 = 1$ (singlet state).
 
 The magnetic dipole-dipole Hamiltonian produces an energy splitting
+
 $$\Delta E_{\text{hf}} = 5.8743 \times 10^{-6} \text{ eV} = 9.4117 \times 10^{-25} \text{ J}$$
 
 The corresponding transition frequency is known to extraordinary precision
+
 $$\nu_{21} = \frac{\Delta E_{\text{hf}}}{h} = 1420.4057517667 \text{ MHz}$$
 
 The vacuum rest wavelength is
+
 $$\lambda_{21} = \frac{c}{\nu_{21}} = 21.106114 \text{ cm}$$
 
 The equivalent excitation temperature is
+
 $$T_* \equiv \frac{h \nu_{21}}{k_B} \approx 0.06816 \text{ K}$$
 
 Because $T_\ast \ll T_k$ across all astrophysical ISM phases ($T \ge 50 \text{ K}$), the hyperfine levels are readily populated and thermalized. The relative population defines the spin temperature $T_s$ via the Boltzmann distribution
+
 $$\frac{n_1}{n_0} = \frac{g_1}{g_0} \exp\left(-\frac{h \nu_{21}}{k_B T_s}\right) = 3 \exp\left(-\frac{T_*}{T_s}\right)$$
 
 Expanding to first order in $T_\ast / T_s \ll 1$
+
 $$\frac{n_1}{n_0} \approx 3 \left(1 - \frac{T_*}{T_s}\right) \approx 3$$
 
 Therefore, exactly three-quarters of all neutral hydrogen atoms reside in the upper $F=1$ hyperfine level
+
 $$\frac{n_1}{n_{\text{H I}}} = \frac{n_1}{n_0 + n_1} = \frac{3}{1 + 3} = \frac{3}{4} \implies n_1 \approx 0.75 \, n_{\text{H I}}$$
 
 ### The Einstein Spontaneous Transition Coefficient
@@ -70,9 +77,11 @@ $$\frac{n_1}{n_{\text{H I}}} = \frac{n_1}{n_0 + n_1} = \frac{3}{1 + 3} = \frac{3
 Because the transition violates electric dipole parity selection rules, it occurs strictly via magnetic dipole radiation ($M1$).
 
 The Einstein $A_{10}$ coefficient for magnetic dipole spontaneous decay is
+
 $$A_{10} = \frac{64 \pi^4 \nu_{21}^3}{3 h c^3} |\mu_{10}|^2 = 2.85 \times 10^{-15} \text{ s}^{-1}$$
 
 The spontaneous radiative lifetime of an isolated hydrogen atom in the excited $F=1$ state is
+
 $$\tau_{\text{rad}} = \frac{1}{A_{10}} \approx 3.5 \times 10^{14} \text{ s} \approx 1.1 \times 10^7 \text{ yr}$$
 
 Although an individual atom takes eleven million years to decay radiatively, the astronomical column density of hydrogen along galactic sightlines ($N_{\text{H I}} \sim 10^{20} - 10^{22} \text{ cm}^{-2}$) contains such large numbers of atoms that the 21 cm line produces readily detectable radio emission.
@@ -84,36 +93,47 @@ We now derive the exact equations connecting observed 21 cm radio flux to the co
 ### Unbroken Derivation of Column Density in the Optically Thin Limit
 
 The linear absorption coefficient $\kappa_\nu$ corrected for stimulated emission is
+
 $$\kappa_\nu = \frac{h \nu_{21}}{4\pi} \left[ n_0 B_{01} - n_1 B_{10} \right] \phi(\nu)$$
+
 where $\phi(\nu)$ is the normalized Doppler line profile ($\int \phi(\nu) d\nu = 1$).
 
 Invoking the Einstein relations $g_0 B_{01} = g_1 B_{10}$ and $A_{10} = \frac{2 h \nu_{21}^3}{c^2} B_{10}$
+
 $$\kappa_\nu = \frac{c^2}{8\pi \nu_{21}^2} A_{10} n_1 \left[ \exp\left(\frac{h\nu_{21}}{k_B T_s}\right) - 1 \right] \phi(\nu)$$
 
 Expanding the exponential for $h\nu_{21} / k_B T_s \ll 1$
+
 $$\exp\left(\frac{h\nu_{21}}{k_B T_s}\right) - 1 \approx \frac{h \nu_{21}}{k_B T_s}$$
 
 Substituting $n_1 \approx \frac{3}{4} n_{\text{H I}}$
+
 $$\kappa_\nu \approx \frac{3 c^2 h}{32\pi \nu_{21} k_B T_s} A_{10} n_{\text{H I}} \phi(\nu)$$
 
 The optical depth across path length $s$ is $\tau_\nu = \int \kappa_\nu ds$. Expressing frequency in terms of radial Doppler velocity $v = -c (\nu - \nu_{21}) / \nu_{21}$, so that $dv = -(c / \nu_{21}) d\nu$, the velocity-integrated optical depth is
+
 $$\int \tau(v) dv = \frac{c}{\nu_{21}} \int \tau_\nu d\nu = \frac{c}{\nu_{21}} \int ds \int \kappa_\nu d\nu = \frac{3 c^3 h A_{10}}{32\pi \nu_{21}^2 k_B T_s} \int n_{\text{H I}} ds = \frac{3 c^3 h A_{10}}{32\pi \nu_{21}^2 k_B T_s} N_{\text{H I}}$$
 
 In the optically thin limit ($\tau(v) \ll 1$), the emergent brightness temperature is $T_b(v) = T_s [1 - e^{-\tau(v)}] \approx T_s \tau(v)$.
 
 Multiplying the integrated optical depth by $T_s$
+
 $$\int T_b(v) dv = T_s \int \tau(v) dv = \frac{3 c^3 h A_{10}}{32\pi \nu_{21}^2 k_B} N_{\text{H I}}$$
 
 Remarkable cancellation - The unknown spin temperature $T_s$ cancels out completely.
 
 Solving for the column density $N_{\text{H I}}$
+
 $$N_{\text{H I}} = \left[ \frac{32\pi \nu_{21}^2 k_B}{3 c^3 h A_{10}} \right] \int T_b(v) dv$$
 
 Evaluating the bracketed constant with fundamental physical constants
+
 $$\frac{32\pi (1.4204 \times 10^9 \text{ s}^{-1})^2 (1.3806 \times 10^{-23} \text{ J K}^{-1})}{3 (2.9979 \times 10^8 \text{ m s}^{-1})^3 (6.6261 \times 10^{-34} \text{ J s}) (2.85 \times 10^{-15} \text{ s}^{-1})} = 1.8224 \times 10^{18} \text{ cm}^{-2} (\text{K km s}^{-1})^{-1}$$
 
 Thus, the fundamental column density equation is
+
 $$N_{\text{H I}} = 1.8224 \times 10^{18} \int T_b(v) dv \quad [\text{cm}^{-2}]$$
+
 where $T_b$ is in Kelvin and $v$ is in $\text{km s}^{-1}$.
 
 ### Unbroken Derivation of Total Extragalactic H I Mass
@@ -121,21 +141,27 @@ where $T_b$ is in Kelvin and $v$ is in $\text{km s}^{-1}$.
 For an unresolved or fully mapped extragalactic source at distance $D$, radio telescopes measure flux density $S(v)$ in Janskys ($1 \text{ Jy} = 10^{-26} \text{ W m}^{-2} \text{ Hz}^{-1}$) rather than brightness temperature.
 
 By the Rayleigh-Jeans relation, flux density relates to brightness temperature integrated over the source solid angle $\Omega$
+
 $$S_\nu = \frac{2 k_B \nu_{21}^2}{c^2} \int T_b d\Omega$$
 
 Integrating over the line profile
+
 $$\int S(v) dv = \frac{2 k_B \nu_{21}^2}{c^2} \iint T_b d\Omega dv$$
 
 The total number of neutral hydrogen atoms in the galaxy is the integral of column density over the physical cross-sectional area $dA = D^2 d\Omega$
+
 $$\mathcal{N}_{\text{H}} = \int N_{\text{H I}} dA = D^2 \int N_{\text{H I}} d\Omega = D^2 \left[ \frac{32\pi \nu_{21}^2 k_B}{3 c^3 h A_{10}} \right] \iint T_b dv d\Omega$$
 
 Substituting $\iint T_b dv d\Omega = \frac{c^2}{2 k_B \nu_{21}^2} \int S(v) dv$
+
 $$\mathcal{N}_{\text{H}} = D^2 \left[ \frac{32\pi \nu_{21}^2 k_B}{3 c^3 h A_{10}} \right] \left[ \frac{c^2}{2 k_B \nu_{21}^2} \right] \int S(v) dv = \left[ \frac{16\pi}{3 h c A_{10}} \right] D^2 \int S(v) dv$$
 
 The total mass of neutral atomic hydrogen is $M_{\text{H I}} = m_{\text{H}} \mathcal{N}_{\text{H}}$
+
 $$M_{\text{H I}} = \left[ \frac{16\pi m_{\text{H}}}{3 h c A_{10}} \right] D^2 \int S(v) dv$$
 
 Evaluating the physical prefactor in astronomical units ($D$ in $\text{Mpc}$, integrated flux $\int S dv$ in $\text{Jy km s}^{-1}$, mass in solar masses $M_\odot$)
+
 $$M_{\text{H I}} = 2.356 \times 10^5 \, M_\odot \left(\frac{D}{\text{Mpc}}\right)^2 \left(\frac{\int S(v) dv}{\text{Jy km s}^{-1}}\right)$$
 
 This formula enables the direct calculation of total neutral hydrogen mass from a single integrated 21 cm spectrum and a known distance.
@@ -147,6 +173,7 @@ When an inclined spiral galaxy is observed with a single-dish radio telescope (s
 ### The Double-Horned Profile
 
 For an axisymmetric rotating thin disk with a flat rotation curve ($v_c(r) = v_{\text{flat}} \approx \text{const}$ for $r > R_{\text{turn}}$), the line-of-sight velocity is
+
 $$v_{\text{LOS}}(r, \theta) = v_{\text{sys}} + v_{\text{flat}} \sin i \cos \theta$$
 
 The amount of gas contributing to an observed velocity channel between $v$ and $v + dv$ is proportional to the area between iso-velocity contours $dA / dv \propto 1 / \lvert\nabla v_{\text{LOS}}\rvert$.
@@ -161,6 +188,7 @@ This creates two sharp intensity peaks at the approaching and receding edges of 
 - Full width at $20\%$ peak intensity ($W_{20}$) - Measured at $20\%$ of peak flux, accounting for turbulent wing broadening.
 
 Correcting for disk inclination $i$ gives the maximum circular rotation speed
+
 $$v_{\text{max}} \approx \frac{W_{50}}{2 \sin i}$$
 
 This kinematic measurement forms the primary empirical backbone of the [[Tully-Fisher relation]].
@@ -170,7 +198,9 @@ This kinematic measurement forms the primary empirical backbone of the [[Tully-F
 In rich clusters (such as Virgo and Coma), infalling spiral galaxies undergo ram-pressure stripping by the hot intracluster medium.
 
 The neutral gas deficiency parameter is defined as (Haynes and Giovanelli 1984)
+
 $$\text{Def}_{\text{H I}} \equiv \log_{10}\left[ M_{\text{H I,expected}}(D_{\text{opt}}, \text{type}) \right] - \log_{10}\left[ M_{\text{H I,observed}} \right]$$
+
 where $M_{\text{H I,expected}}$ is the mean H I mass of isolated field galaxies of matching optical diameter and morphological type.
 
 Galaxies in the core of the Virgo cluster regularly exhibit $\text{Def}_{\text{H I}} > 0.5 - 1.0 \text{ dex}$, proving that more than $70\% - 90\%$ of their neutral gas has been stripped away.

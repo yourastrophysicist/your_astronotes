@@ -13,9 +13,11 @@ In X-ray telescopes, mirrors are **cylinders** inclined at grazing angles, the c
 ## Geometric effective area
 
 For an optical circular mirror:
+
 $$A_{geo,opt} = \pi\frac{\phi^2}{4}$$
 
 For a single **X-ray annular mirror** (inner diameter $\phi_2$, outer diameter $\phi_1$):
+
 $$A_{geo,X} = \pi\frac{(\phi_1^2 - \phi_2^2)}{4}$$
 
 This is much smaller than the optical case, a 1-m diameter annulus with 1 cm width collects $\pi \times 1 \times 0.01 \approx 0.03~\text{m}^2$ compared to $0.78~\text{m}^2$ for a full optical mirror
@@ -25,6 +27,7 @@ This is much smaller than the optical case, a 1-m diameter annulus with 1 cm wid
 ## Full effective area formula
 
 The total effective area of an X-ray telescope includes all efficiency factors:
+
 $$\boxed{A_{eff}(E) = A_{geo} \times R_{mirrors}(E) \times QE(E) \times T_{filter}(E)}$$
 
 where
@@ -38,11 +41,13 @@ where
 ## Wolter I telescope - analytic formula
 
 For a single [[Wolter Telescope\|Wolter I]] shell with focal length $f$, mirror length $L$, grazing angle $\theta$, reflectivity $R(E)$:
+
 $$A_{eff}(E) = 8\pi f L \theta^2(E) \cdot R^2(E)$$
 
 where the factor $R^2$ accounts for **two reflections** (paraboloid + hyperboloid), each with reflectivity $R$, and the factor $\theta^2$ comes from the annular geometry in terms of grazing angle
 
 The reflectivity $R(E)$ falls sharply above the cutoff energy $E_c$ where $\theta_c(E) < \theta_{graze}$:
+
 $$E_c = \frac{\sqrt{2\delta_0}}{E_{cutoff}} \propto \frac{\sqrt{\rho}}{E_{cutoff}}$$
 
 Above $E_c$: total external reflection fails → $R \to 0$ → $A_{eff}(E)$ drops to near zero
@@ -54,7 +59,8 @@ Above $E_c$: total external reflection fails → $R \to 0$ → $A_{eff}(E)$ drop
 To increase $A_{eff}$, multiple **confocal shells** are nested together:
 - each shell contributes its own annular area
 - the total effective area is the **sum** over all shells:
-$$A_{eff,total}(E) = \sum_{n=1}^{N} A_{eff,n}(E)$$
+
+  $$A_{eff,total}(E) = \sum_{n=1}^{N} A_{eff,n}(E)$$
 
 Additional advantage: different shells have different grazing angles, so they have different energy cutoffs → **broader energy response**
 
@@ -91,6 +97,7 @@ The effective area curve $A_{eff}(E)$ has a characteristic shape:
 ## Connection to count rate
 
 The effective area enters directly into the count rate measured by the detector:
+
 $$C = \int_{E_1}^{E_2} \mathcal{F}(E) \cdot A_{eff}(E) \, dE$$
 
 where $\mathcal{F}(E) = F_E/E$ is the photon spectral flux, to recover $F$ from $C$, the full response including the redistribution matrix $R(I,E)$ must be inverted via spectral fitting. see [[Luminosity and Flux for -Instrumentations]] for the complete chain

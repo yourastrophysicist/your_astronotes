@@ -38,7 +38,9 @@ tags:
 - **Resolution.** Narrower resolution elements centre each line better.
 
 Together, for photon noise alone,
+
 $$\sigma_{RV} \propto \frac{1}{S/N}\,R^{-3/2}\,B^{-1/2}$$
+
 with $B$ the wavelength coverage in Å. The 2026 deck (p. 33) writes $\sigma = C\,(S/N)^{-1}R^{-3/2}(\Delta\lambda)^{-1/2}$ m/s with **$C \approx 2.4\times10^{11}$**, and for $R = 110\,000$, $S/N = 150$ and **$\Delta\lambda = 2000$ Å** gives 2 m/s ("100 Å" in class was misheard). The numbers give 0.98 m/s (my check), so read it as 1 to 2 m/s.
 - **Exposure cost.** The deck (p. 32) writes "$S/N \propto t^2$", which should read $t_{\rm exp} \propto (S/N)^2$, consistent with $S/N = \sqrt{I}$ on p. 31.
 - **Stellar terms (p. 38).** $\sigma \approx C\,(S/N)^{-1}R^{-3/2}(\Delta\lambda)^{-1/2}(v\sin i/2)^{-1}f(T_{\rm eff})$ as printed, $v\sin i$ in km/s, $f \approx 1$ for solar type, 3 for A type, 0.5 for M type (line density). The error has to grow with $v\sin i$, so the printed exponent $-1$ is probably $+1$. Ask before using it.

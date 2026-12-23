@@ -7,8 +7,8 @@ title: "Calcium and CaII H+K"
 ## the H + K lines
 
 Ca II ($4s^1$ ground, hydrogenic on Ca$^+$ core) has its first excited state at $4p$, split by spin-orbit:
-- **Ca II K**: $4\,^2P_{3/2}^o \to 4\,^2S_{1/2}^e$, $\lambda = 3933.66$ Å.
-- **Ca II H**: $4\,^2P_{1/2}^o \to 4\,^2S_{1/2}^e$, $\lambda = 3968.47$ Å.
+- **Ca II K**: $4\,{}^2P_{3/2}^o \to 4\,{}^2S_{1/2}^e$, $\lambda = 3933.66$ Å.
+- **Ca II H**: $4\,{}^2P_{1/2}^o \to 4\,{}^2S_{1/2}^e$, $\lambda = 3968.47$ Å.
 
 separation $\sim 35$ Å. K is stronger than H by a factor of 2 (statistical-weight ratio $g_{3/2}/g_{1/2} = 4/2$).
 
@@ -23,10 +23,10 @@ so in solar-type and cooler stars, Ca II H + K are extraordinarily strong, often
 
 ## the Ca II IR triplet
 
-Ca II also has a strong **infrared triplet** at $8498, 8542, 8662$ Å from $3\,^2D \to 4\,^2P^o$:
-- $\lambda 8498$: $3\,^2D_{3/2} \leftrightarrow 4\,^2P_{3/2}^o$.
-- $\lambda 8542$: $3\,^2D_{5/2} \leftrightarrow 4\,^2P_{3/2}^o$ (strongest).
-- $\lambda 8662$: $3\,^2D_{3/2} \leftrightarrow 4\,^2P_{1/2}^o$.
+Ca II also has a strong **infrared triplet** at $8498, 8542, 8662$ Å from $3\,{}^2D \to 4\,{}^2P^o$:
+- $\lambda 8498$: $3\,{}^2D_{3/2} \leftrightarrow 4\,{}^2P_{3/2}^o$.
+- $\lambda 8542$: $3\,{}^2D_{5/2} \leftrightarrow 4\,{}^2P_{3/2}^o$ (strongest).
+- $\lambda 8662$: $3\,{}^2D_{3/2} \leftrightarrow 4\,{}^2P_{1/2}^o$.
 
 (in absorption the electron goes up from $3d$ to $4p$. the $J$ labels of λ8498 and λ8662 were swapped in an older version of this note.)
 
@@ -35,6 +35,7 @@ these are **near-IR** equivalents of the H + K lines but coming from the metasta
 ## the $4000$ Å break
 
 just blueward of Ca II H + K lies a **smooth blanket of Fe and CN absorption lines** that depresses the continuum. combined with the H + K saturation, this produces a sharp **discontinuity** in galaxy spectra at $\sim 4000$ Å rest-frame:
+
 $$D_n4000 = \frac{\int_{4000-4100\,\text{Å}} F_\lambda d\lambda}{\int_{3850-3950\,\text{Å}} F_\lambda d\lambda}$$
 
 this is an **age-sensitive index** for stellar populations:
@@ -55,7 +56,7 @@ at moderate redshift, Ca II H + K shifts to redder optical wavelengths ($\sim 58
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ciroi lists Ca II K as $4\,^2S_{1/2} \to 4\,^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66 Å, and H as $4\,^2S_{1/2} \to 4\,^2P_{1/2}$, 3968.47 Å (notes p. 32). Fig. 2.17 compares a G and an A star around the Ca triplet (CaT), where the Paschen lines of the A star fall right next to the Ca II lines, see [[Calcium population vs T]].
+Ciroi lists Ca II K as $4\,{}^2S_{1/2} \to 4\,{}^2P_{3/2}$, $E_m = 3.15$ eV, 3933.66 Å, and H as $4\,{}^2S_{1/2} \to 4\,{}^2P_{1/2}$, 3968.47 Å (notes p. 32). Fig. 2.17 compares a G and an A star around the Ca triplet (CaT), where the Paschen lines of the A star fall right next to the Ca II lines, see [[Calcium population vs T]].
 <!-- /ciroi-sync -->
 
 ## oral exam notes (2026-12-17)

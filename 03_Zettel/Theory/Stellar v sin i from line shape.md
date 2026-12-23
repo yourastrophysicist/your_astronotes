@@ -7,6 +7,7 @@ a star rotating at equatorial speed $V$ presents its near limb moving toward the
 ## the rotational profile
 
 the disk-integrated line profile, including limb darkening:
+
 $$\phi_{\rm rot}(v) = \frac{2}{\pi v\sin i}\left[(1 - \beta)\sqrt{1 - (v/v\sin i)^2} + \beta(1 - (v/v\sin i)^2)\right]$$
 
 with $\beta$ the limb-darkening parameter. dominant feature: **sharp edges at $\pm v\sin i$**, with a cusp profile in between.

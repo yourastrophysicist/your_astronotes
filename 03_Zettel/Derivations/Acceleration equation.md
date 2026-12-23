@@ -20,7 +20,9 @@ the second-order equation for the scale factor. it shows that pressure gravitate
 ## inputs
 
 1. the Friedmann equation with $\Lambda$, from [[Friedmann equation Newtonian shell]] or [[Friedmann equation General Relativity FLRW]],
-$$\dot a^2 = \frac{8\pi G}{3}\rho\, a^2 - k c^2 + \frac{\Lambda c^2}{3}a^2$$
+
+   $$\dot a^2 = \frac{8\pi G}{3}\rho\, a^2 - k c^2 + \frac{\Lambda c^2}{3}a^2$$
+
 2. the [[Continuity equation cosmology]], $\dot\rho = -3H\left(\rho + p/c^2\right)$.
 
 the only extra assumption is $\dot a \neq 0$, since I divide by it.

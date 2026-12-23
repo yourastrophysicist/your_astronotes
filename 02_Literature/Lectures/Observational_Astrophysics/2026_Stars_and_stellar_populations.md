@@ -6,6 +6,7 @@ source: "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTRO
 ---
 # Stars and Stellar Evolution (Topic 6, 2026/27)
 
+
 Direct PDF: 6. Stars and stellar populations.pdf
 
 Lecture 6 of Observational Astrophysics (University of Padova, Prof. Paolo Cassata, A.Y. 2026/27), **109 slides** (deck title: *Stars and stellar evolution, Topic 6*; primary textbook: Karttunen, Oja, Poutanen, Donner, *Fundamental Astronomy*, Chaps. 9, 11, 12, 15, plus slides courtesy Prof. Ortolani on pre-MS/young star indicators).
@@ -15,6 +16,7 @@ Index: [[Observational_Astrophysics_MOC]] (Block 6)
 ---
 
 ## What changed vs 2025 deck
+
 
 The 2026/27 Topic 6 PDF has **109 slides** (compared with 106 slides `obs_stars-001..106` indexed in the 2025/26 MOC) and substantially reorganizes the second half of the deck:
 
@@ -28,6 +30,7 @@ The 2026/27 Topic 6 PDF has **109 slides** (compared with 106 slides `obs_stars-
 
 ## 1. Spectral Classification and the HR Diagram (Slides 1 to 10)
 
+
 - **Stars as blackbody approximations (slides 2 to 6)**: Harvard spectral sequence OBAFGKM (Cannon: 250,000 stars, 10 types OBAFGKMRNS in 1922) reflects photospheric temperature $T_{\rm eff}$, not chemical composition: O ($\ge 33\,000\text{ K}$, $\ge 16\,M_\odot$), B ($10\,000\text{--}33\,000\text{ K}$), A ($7500\text{--}10\,000\text{ K}$, peak H I Balmer), F ($6000\text{--}7500\text{ K}$), G ($5200\text{--}6000\text{ K}$), K ($3700\text{--}5200\text{ K}$), M ($\le 3700\text{ K}$, broad TiO molecular bands).
 - **Stefan-Boltzmann & color-color diagram (slides 7 to 8)**: $L = 4\pi R^2 \sigma T_{\rm eff}^4 \implies \sigma T_{\rm eff}^4 \equiv L/(4\pi R^2)$. On the $(U-B)$ vs $(B-V)$ diagram, stars form a curved main sequence differing from the blackbody and gray-body loci (especially near A0/Vega due to the Balmer jump).
 - **HR diagram (slides 9 to 10)**: $(B-V)$ proxies color temperature $T_c$; absolute magnitude $M_V$ fixes luminosity (and radius). First-order reddening shift: $A_V = R_V E(B-V)$ with $R_V = 3.1$ in the diffuse Milky Way.
@@ -38,15 +41,21 @@ Zettels: [[Stellar spectra and spectral classification]], [[HR diagram]], [[Colo
 
 ## 2. Second-Order Interstellar Reddening Effects (Slides 11 to 25)
 
+
 - **Why $R_V$ is not strictly constant in broadband photometry (slides 11 to 16)**: $A_V = R_V E(B-V)$ ignores the stellar SED slope inside broad filters ($B, V$, HST F435W/F555W). Blue stars (e.g. A0V) have more flux at the blue edge of a filter where dust extinction is stronger, while red stars (M0V) have more flux at the red edge. Thus **the same dust column produces different $A_V$ and $E(B-V)$ for stars of different temperatures**.
 - **Empirical second-order relations (slides 17 to 18; Schmidt-Kaler 1961; Fitzpatrick 1999; Casagrande & VandenBerg 2014)**:
+
   $$R_V = 3.0 + 0.14(B-V)_0 + 0.025 A_V$$
+
   Implies a $\sim 5\%$ shift in $R_V$ at fixed $A_V$: from $R_V \simeq 3$ for hot stars with $(B-V)_0 \simeq 0$ to $R_V \simeq 3.2$ for cool stars with $(B-V)_0 \simeq 1.5$.
   Alternative operational form (slide 18):
+
   $$R_V = 3.0 + 0.2(B-V)_0 + R_1 \cdot E(B-V), \qquad R_1 = 0.026 - 0.007(B-V)_0$$
+
   Procedure: derive $(B-V)_0$, measure $E(B-V)$ against models, compute $R_V$ (from $R_V \approx 2.94$ for O stars to $3.32$ for M stars), then obtain $A_V = R_V E(B-V)$.
 - **Effect on the HR diagram / CMD (slides 19 to 23)**: instead of a rigid translation (first order), broadband reddening causes **roto-translation-stretching** of the cluster sequence (illustrated with Bressan & Ortolani isochrone/CMD tracks).
 - **Four stellar groups and constant-radius lines (slides 24 to 25)**: Main Sequence, Supergiants, Giants, White Dwarfs; from $L = 4\pi R^2 \sigma T^4$:
+
   $$\log R = \frac{\log L}{2} - 2\log T - c$$
 
 ![obs26 stars-17](../../../assets/images/obs26_stars-17.png)
@@ -64,11 +73,14 @@ Zettels: [[Second-order interstellar reddening on the HR diagram]], [[Interstell
 
 ## 3. Measuring Stellar Masses on the HR Diagram (Slides 26 to 36)
 
+
 - **Spectroscopic mass via surface gravity (slides 28 to 32)**:
   - Hydrostatic equilibrium links gravity $g = GM/R^2$ to atmospheric pressure, which produces Lorentzian pressure broadening in line wings while thermal Doppler broadening gives a Gaussian core, yielding a **Voigt profile** $V(x;\sigma,\gamma) = \int_{-\infty}^{+\infty} G(x';\sigma) L(x-x';\gamma)\,dx'$.
   - Fitting observed spectra against Kurucz/ATLAS, MARCS, and PHOENIX atmospheric grids yields $T_{\rm eff}$, $\log g$, and $[\text{Fe/H}]$.
   - Combining $g = GM/R^2$ with $L = 4\pi R^2 \sigma T_{\rm eff}^4$ gives:
+
     $$M = \frac{L\,g}{4\pi G \sigma T_{\rm eff}^4}, \qquad \frac{\sigma_M}{M} = \sqrt{\left(\frac{\sigma_g}{g}\right)^2 + \left(\frac{\sigma_L}{L}\right)^2 + \left(4\frac{\sigma_T}{T}\right)^2}$$
+
     Large uncertainties on $\log g$ ($0.1\text{--}0.3\text{ dex}$) and $T_{\rm eff}^4$ limit spectroscopic masses to **20 to 40% precision**.
 - **Binaries and Mass-Luminosity relation (slides 33 to 36)**:
   - Close/eclipsing binaries (Svechnikov & Bessonova 1998; Eker+18) establish the empirical relation $L/L_\odot \approx (M/M_\odot)^{3.5}$.
@@ -87,9 +99,12 @@ Zettels: [[Stellar mass determination methods]], [[Mass-luminosity relation]], [
 
 ## 4. Main-Sequence Lifetimes and Solar Age (Slides 37 to 42)
 
+
 - **Age of the Sun (slide 38)**: Pb-isotope dating of Ca-Al-rich inclusions (CAIs) in primitive carbonaceous chondrites gives **$4.567\text{ Gyr}$** (Connelley et al. 2012).
 - **Main-sequence lifetime (slides 39 to 42)**: burning $10\%$ of stellar mass at hydrogen-to-helium efficiency $\eta = 0.007$ releases $E_{\rm MS} = 0.1\,M c^2 \times 0.007$, giving:
+
   $$t_{\rm MS} = \frac{E_{\rm MS}}{L} \approx 8 \times 10^9 \frac{M/M_\odot}{L/L_\odot}\text{ yr} \approx 8 \times 10^9 \left(\frac{M}{M_\odot}\right)^{-2.5}\text{ yr}$$
+
   (Order-of-magnitude table on slide 42 uses $\tau_{\rm MS} \approx 10^{10} (M/M_\odot)^{-2.5}\text{ yr}$: O5 $25\,M_\odot \to 7\text{ Myr}$, B0 $15\,M_\odot \to 22\text{ Myr}$, A0 $3\,M_\odot \to 1.9\text{ Gyr}$, G0 $1.1\,M_\odot \to 8.7\text{ Gyr}$, M0 $0.5\,M_\odot \to 56\text{ Gyr}$, M8 $0.1\,M_\odot \to 1780\text{ Gyr}$. Every star with $M < 0.7\,M_\odot$ has $\tau_{\rm MS} > 13.5\text{ Gyr}$ and is still on the MS.)
 
 Zettels: [[Stellar evolution timescales]], [[Stellar scaling relations]].
@@ -97,6 +112,7 @@ Zettels: [[Stellar evolution timescales]], [[Stellar scaling relations]].
 ---
 
 ## 5. Stellar Structure Equations, Transport, and Fusion (Slides 43 to 54)
+
 
 - **The four differential equations (slides 43 to 47)**:
   1. **Hydrostatic equilibrium**: $\frac{dp}{dr} = -\frac{G M_r \rho}{r^2}$
@@ -121,6 +137,7 @@ Zettels: [[Stellar structure equations]], [[Main sequence, giants, supergiants, 
 
 ## 6. Evolutionary Timescales and Post-MS Evolution (Slides 55 to 68)
 
+
 - **Three timescales (slides 56 to 57)**:
   - Dynamical: $t_d = \frac{2\pi}{2}\sqrt{\frac{(R/2)^3}{GM}} \approx \sqrt{\frac{R^3}{GM}}$ (variability/hydrostatic response; $5.05\times 10^{-5}\text{ yr}$ for the Sun).
   - Thermal (Kelvin-Helmholtz): $t_t \approx \frac{0.5\,GM^2/R}{L}$ (pre-MS contraction; $3.14\times 10^7\text{ yr}$ for the Sun).
@@ -139,6 +156,7 @@ Zettels: [[Stellar evolution timescales]], [[Solar evolution and final stages]],
 
 ## 7. Ages for Old Stellar Populations (Slides 69 to 73)
 
+
 - **Isochrones and MS Turnoff (slides 70 to 73)**: a coeval cluster CMD (such as M5) traces an **isochrone** constructed by connecting equal-age points across stellar evolutionary tracks of different masses. The **MS turnoff** (MSTO) yields cluster age directly (e.g. NGC 2362, h+$\chi$ Persei, Pleiades, Hyades, M67).
 - **Multiple populations & metallicity caveat (slide 73)**: globular clusters such as $\omega$ Centauri (Bellini+10) and NGC 2808 (Piotto+07) host multiple populations with varying $[\text{Fe/H}]$ and helium $Y$, so $[\text{Fe/H}]$ degeneracy must be controlled when fitting turnoff ages.
 
@@ -147,6 +165,7 @@ Zettels: [[Color-magnitude diagrams of clusters]], [[Cluster ages from CMD turno
 ---
 
 ## 8. Pre-Main Sequence Evolution and Hayashi/Henyey Tracks (Slides 74 to 81)
+
 
 - **Protostellar contraction (slides 75 to 80)**: an optically thick collapsing cloud reaches hydrostatic equilibrium as a fully convective star on the **Hayashi line** (constant-temperature vertical descent; Hayashi forbidden zone to the right). As central temperature rises and opacity drops, a radiative core forms and stars with $M \gtrsim 0.5\,M_\odot$ turn horizontally onto the **Henyey track** toward the ZAMS (Sippel 2014). Pre-MS contraction times range from $\sim 60\,000\text{ yr}$ (massive stars) to $\sim 50\text{ Myr}$ ($1\,M_\odot$) and $\sim 10^8\text{ yr}$ ($0.1\,M_\odot$).
 - **Vogt-Russell theorem and why pre-MS violates it (slide 81)**: for stars in hydrostatic *and* thermal equilibrium (MS), mass and chemical composition uniquely determine stellar structure and HR position. Pre-MS stars are **not** in thermal equilibrium (they contract under gravity and radiate Kelvin-Helmholtz energy without nuclear equilibrium), so their HR position depends on age as well as mass and composition.
@@ -160,12 +179,15 @@ Zettels: [[Pre-main sequence evolution and protostars]].
 
 ## 9. Age Indicators for Young Stellar Populations (Slides 82 to 109)
 
+
 Seven methods listed in the summary (slides 82 and 109):
 
 1. **Pre-MS isochrones and NIR JHK two-color diagram (slides 83 to 92)**:
    - Young stars live in dusty star-forming regions, so **near-IR $(J-H)$ vs $(H-K)$** and $K$ vs $(J-K)$ diagrams are preferred over optical CMDs.
    - Fitzpatrick (1999) NIR extinction ratios give the reddening vector slope:
+
      $$E(J-H) = (0.88 - 0.53)E(B-V), \quad E(H-K) = (0.53 - 0.36)E(B-V) \implies \frac{E(J-H)}{E(H-K)} = \frac{0.33}{0.17} \simeq 1.94$$
+
    - Separates the **forbidden region**, **permitted reddening band** (reddened MS/giants), and **IR-excess / disks region** (Classical T Tauri stars, Herbig Ae/Be stars). Also compares L and T brown dwarf spectra ($\text{H}_2\text{O}$, $\text{CH}_4$, CO bands, slide 91) and Taurus-Auriga Kenyon-Hartmann photometry (slide 92).
 2. **Circumstellar disk fraction (slides 93 to 100)**:
    - Multi-wavelength disk anatomy (slide 93): magnetospheric accretion ($0.03\text{ AU}$), dust inner rim ($0.1\text{--}1\text{ AU}$, NIR excess), planet-forming region ($10\text{ AU}$, mid-IR), outer disk ($100\text{ AU}$, sub-mm/ALMA).
@@ -200,6 +222,7 @@ Zettels: [[Young star age indicators]], [[Asteroseismology for stellar mass, rad
 ---
 
 ## Linked References
+
 
 - [[Observational_Astrophysics_MOC]]
 - [[HR diagram]]

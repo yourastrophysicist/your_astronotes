@@ -15,15 +15,19 @@ The full treatment — spectral luminosity, band luminosity, bolometric luminosi
 ## Quick reference
 
 **Bolometric luminosity** (total power across all frequencies):
+
 $$L_{bol} = \int_0^\infty L_\nu \, d\nu$$
 
 **Band luminosity** (over an observed energy range $[E_1, E_2]$):
+
 $$L_{E_1-E_2} = \int_{E_1}^{E_2} L_E \, dE$$
 
 **Flux–luminosity relation** (isotropic source, cosmological distance $d_L$):
+
 $$F = \frac{L}{4\pi d_L^2}$$
 
 **Eddington luminosity** (maximum sustainable luminosity by radiation pressure):
+
 $$L_{Edd} \approx 1.3 \times 10^{38} \left(\frac{M}{M_\odot}\right) \text{ erg s}^{-1}$$
 
 ---

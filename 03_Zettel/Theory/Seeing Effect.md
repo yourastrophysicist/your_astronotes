@@ -20,6 +20,7 @@ The Earth's atmosphere is not uniform
 		each eddy acts like a weak lens with a slightly different refractive index
 
 The **Kolmogorov turbulence model** describes how the variance of the refractive index scales with separation $r$:
+
 $$D_n(r) = C_n^2 r^{2/3}$$
 
 where $C_n^2$ is the **refractive index structure constant** — a measure of turbulence strength
@@ -31,6 +32,7 @@ where $C_n^2$ is the **refractive index structure constant** — a measure of tu
 
 The key parameter is the **Fried parameter** $r_0$:
 	the telescope aperture diameter over which the atmosphere introduces **one radian** of rms wavefront error
+
 $$r_0 = 0.185 \lambda^{6/5} \left(\cos z \int C_n^2(h) \, dh\right)^{-3/5}$$
 
 where
@@ -44,6 +46,7 @@ Typical values:
 
 **Key implication**: if the telescope aperture $D > r_0$, the angular resolution is **not** the diffraction limit $\theta = 1.22\lambda/D$
 	instead it is limited by the seeing disk:
+
 $$\theta_{seeing} \approx \frac{\lambda}{r_0} \approx 0.5'' - 2''$$
 
 ---
@@ -53,6 +56,7 @@ $$\theta_{seeing} \approx \frac{\lambda}{r_0} \approx 0.5'' - 2''$$
 When the atmosphere scrambles the wavefront,
 	the image of a point source is spread into a **seeing disk** (or "seeing blob")
 		with a roughly Gaussian profile and FWHM:
+
 $$\text{FWHM}_{seeing} \approx 0.98 \frac{\lambda}{r_0}$$
 
 The seeing disk is **much larger** than the diffraction limit for large telescopes:
@@ -123,6 +127,7 @@ Turbulence also causes rapid fluctuations in the **brightness** of a star — **
 		acting as a lens that alternately focuses and defocuses starlight
 
 The scintillation index (relative variance in intensity) scales as:
+
 $$\sigma_I^2 / I^2 \propto D^{-4/3} (\cos z)^{-3} \int C_n^2(h) h^2 \, dh$$
 
 Scintillation is worse for:

@@ -9,9 +9,11 @@ the discrete version of the Fourier transform. given $N$ samples $x_n$ of a sign
 ## the formula
 
 forward DFT:
+
 $$X_k = \sum_{n=0}^{N-1} x_n \, e^{-2\pi i k n / N}, \qquad k = 0, 1, \ldots, N-1$$
 
 inverse DFT:
+
 $$x_n = \frac{1}{N} \sum_{k=0}^{N-1} X_k \, e^{+2\pi i k n / N}$$
 
 (the placement of the $1/N$ varies by convention, numpy puts it on the inverse, matching this formula).

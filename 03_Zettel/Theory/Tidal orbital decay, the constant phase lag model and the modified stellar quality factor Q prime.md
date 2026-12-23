@@ -26,13 +26,18 @@ If the star rotates slower than the planet orbits, friction makes the tidal bulg
 
 ## Constant phase lag model
 Goldreich and Soter (1966), written for the period,
+
 $$\frac{\mathrm{d}P}{\mathrm{d}t} = -\frac{27\pi}{2Q'_\star}\frac{M_p}{M_\star}\left(\frac{R_\star}{a}\right)^5, \qquad Q'_\star = \frac{3Q_\star}{2k_2}.$$
+
 $Q_\star$ is the energy stored in the tide over the energy lost per cycle, and $k_2$ is the Love number of the star. A **small** $Q'_\star$ means strong dissipation and fast decay. With Kepler's third law, $\dot P/P = \tfrac32\,\dot a/a$, the same equation reads
+
 $$\frac{\dot a}{a} = -\frac92\frac{n}{Q'_\star}\frac{M_p}{M_\star}\left(\frac{R_\star}{a}\right)^5, \qquad n = \frac{2\pi}{P}.$$
 
 ## Timescales
 $\tau = P/\lvert\dot P\rvert = 3.27^{+0.45}_{-0.35}$ Myr is the present value divided by the present rate. The decay speeds up as $a$ falls, because $\dot a \propto a^{-11/2}$. Integrating at constant $Q'_\star$ gives a remaining time
+
 $$t_{\rm left} = \frac{2}{13}\frac{a}{\lvert\dot a\rvert} = \frac{3}{13}\,\tau \simeq 0.75\ \mathrm{Myr}$$
+
 (*computed*, not in the report). For comparison the star is $3.05\pm0.32$ Gyr old.
 
 ## WASP-12

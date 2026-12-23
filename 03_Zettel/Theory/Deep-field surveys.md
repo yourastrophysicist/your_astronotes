@@ -35,10 +35,14 @@ The Lyman-break selection technique (Steidel et al. 1996, 1999) isolates star-fo
 1. The Lyman Limit Break ($\lambda_{\rm rest} = 912$ Å)
    Hydrogen atoms in stellar atmospheres and surrounding interstellar gas absorb all continuum photons with energy exceeding the ground-state ionization potential ($h\nu \ge 13.6$ eV, corresponding to $\lambda \le 912$ Å).
    Because the optical depth of neutral gas in galaxies at the Lyman limit is massive ($\tau_{\rm LL} \gg 1$), the emergent flux drops essentially to zero
+
    $$F_\nu(\lambda \le 912 \text{ Å}) \approx 0$$
+
 2. The Lyman-$\alpha$ Forest Attenuation ($\lambda_{\rm rest} = 912 - 1216$ Å)
    Photons emitted between $912$ Å\ and $1216$ Å\ redshift into the resonance absorption cross section of intervening neutral hydrogen clouds in the intergalactic medium (the Lyman-$\alpha$ forest). The effective continuum attenuation is described by the Gunn-Peterson optical depth $\tau_{\rm eff}(z)$, which increases steeply with redshift ($\tau_{\rm eff} \propto (1+z)^{4.5}$)
+
    $$F_{\rm obs}(\lambda) = F_{\rm em}(\lambda) e^{-\tau_{\rm eff}(z)}$$
+
    At $z > 3$, the flux between $912$ Å\ and $1216$ Å\ is depressed by $30\%$ to $70\%$.
 3. Flat Far-UV Continuum ($\lambda_{\rm rest} > 1216$ Å)
    Above $1216$ Å, star-forming galaxies exhibit an un-attenuated, nearly flat continuum in flux density $F_\nu \propto \nu^\beta$ (with UV spectral slope $\beta \approx -2.0$).
@@ -46,9 +50,13 @@ The Lyman-break selection technique (Steidel et al. 1996, 1999) isolates star-fo
 ### Mathematical Selection Criteria ($U_n, G, {\cal R}$ Filters at $z \sim 3$)
 Steidel et al. designed specialized filter sets where the Lyman limit at $z \approx 3$ ($912 \text{ Å} \times (1+3) = 3648$ Å) falls directly into the blue $U_n$ filter, while the un-attenuated continuum falls into the green $G$ ($\lambda_{\rm eff} \approx 4700$ Å) and red ${\cal R}$ ($\lambda_{\rm eff} \approx 6800$ Å) filters.
 The formal mathematical selection criteria in the two-color plane $(U_n - G)$ versus $(G - {\cal R})$ are
+
 $$(U_n - G) \ge 1.0 + (G - {\cal R})$$
+
 $$(U_n - G) \ge 1.5$$
+
 $$-0.1 \le (G - {\cal R}) \le 1.2$$
+
 These inequalities define an exclusive polygonal locus in color space. Foreground stars, lower-redshift elliptical galaxies, and normal disk galaxies are cleanly separated from high-redshift Lyman-Break Galaxies (LBGs).
 
 ### The Redshift Dropout Ladder
@@ -67,16 +75,24 @@ By shifting the filter combinations progressively red-ward into the near-infrare
 While the dropout technique isolates specific redshift slices, multi-band photometric redshift algorithms estimate the probability distribution function $P(z)$ for all galaxies simultaneously using broadband fluxes spanning ultraviolet to mid-infrared passbands.
 
 ### Bayesian SED Template Fitting Mathematics
-Let $F_{\mathrm{obs}, i}$ be the observed flux of a galaxy in filter $i \in \{1, \dots, N_{\rm bands}\}$ with photometric uncertainty $\sigma_i$.
+Let $F_{\mathrm{obs}, i}$ be the observed flux of a galaxy in filter $i \in \\{1, \dots, N_{\rm bands}\\}$ with photometric uncertainty $\sigma_i$.
 Synthetic spectral energy distributions $T(\lambda)$ are generated from stellar population synthesis libraries (Bruzual & Charlot 2003) for various star formation histories, ages, metallicities, and dust extinction $A_V$.
 The model flux in filter transmission profile $R_i(\lambda)$ at redshift $z$ is
+
 $$F_{\mathrm{model}, i}(z, T, A_V) = \int_0^\infty T\left(\frac{\lambda}{1+z}\right) e^{-\tau_{\rm IGM}(\lambda, z)} 10^{-0.4 A_V k(\lambda / (1+z))} R_i(\lambda) \frac{d\lambda}{hc}$$
+
 The best-fit redshift and template are obtained by minimizing the chi-squared statistic
+
 $$\chi^2(z, T, A_V, s) = \sum_{i=1}^{N_{\rm bands}} \frac{\left[ F_{\mathrm{obs}, i} - s F_{\mathrm{model}, i}(z, T, A_V) \right]^2}{\sigma_i^2}$$
+
 where $s$ is the analytical flux normalization factor determined by setting $\frac{\partial \chi^2}{\partial s} = 0$
+
 $$s = \frac{\sum_{i=1}^{N_{\rm bands}} \frac{F_{\mathrm{obs}, i} F_{\mathrm{model}, i}}{\sigma_i^2}}{\sum_{i=1}^{N_{\rm bands}} \frac{F_{\mathrm{model}, i}^2}{\sigma_i^2}}$$
+
 The posterior probability density function of redshift is
+
 $$P(z | F_{\rm obs}) \propto \exp\left[ -\frac{1}{2} \chi_{\rm min}^2(z) \right] p(z | m_r)$$
+
 where $p(z \vert m_r)$ is a Bayesian prior on the apparent magnitude distribution preventing unphysical high-redshift solutions for bright galaxies.
 Accuracy achieved in modern deep surveys is $\sigma_{\Delta z / (1+z)} \approx 0.02 - 0.04$ with catastrophic outlier fractions $< 3\%$.
 
@@ -88,9 +104,13 @@ Because galaxies are gravitationally clustered along the cosmic web rather than 
 
 ### Mathematical Formulation of Survey Variance
 The total variance in the counted number of galaxies $N$ within a survey volume $V$ is the sum of Poisson shot noise and cosmic variance
+
 $$\sigma_{\rm tot}^2 = \sigma_{\rm Poisson}^2 + \sigma_{\rm cosmic}^2 = \bar{N} + \bar{N}^2 \sigma_v^2$$
+
 The fractional cosmic variance $\sigma_v^2$ is related to the two-point spatial galaxy correlation function $\xi(r)$ integrated over the survey geometry
+
 $$\sigma_v^2 = \frac{1}{V^2} \int_V \int_V \xi(|\mathbf{r}_1 - \mathbf{r}_2|) d^3r_1 d^3r_2 = b^2 \sigma_{\rm DM}^2(V)$$
+
 where $b$ is the galaxy bias factor and $\sigma_{\rm DM}^2(V)$ is the root-mean-square fluctuation of the underlying dark matter density field in volume $V$.
 For high-redshift galaxies ($z > 4$) in a narrow pencil-beam pointing like the HUDF ($\Omega \approx 11 \text{ arcmin}^2$), the galaxy bias is high ($b \sim 3 - 5$), causing the cosmic variance to reach $\sigma_v \approx 30\% - 40\%$.
 Conclusion - To derive robust cosmological luminosity functions and volume densities, multiple widely separated lines of sight (e.g. GOODS-North and GOODS-South, COSMOS, and UDS) must be observed and averaged.

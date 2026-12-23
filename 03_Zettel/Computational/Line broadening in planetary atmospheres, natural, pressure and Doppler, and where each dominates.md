@@ -24,13 +24,18 @@ tags:
 On Earth, collisions dominate below about 20 km, Doppler matters above, and both together set the shape between about 20 and 50 km (slides 37 and 46).
 
 ## Pressure broadening, Lorentz profile (slides 38 to 42)
+
 $$k_\nu = \frac{S}{\pi}\frac{\alpha}{(\nu-\nu_0)^2+\alpha^2}, \qquad \int k_\nu\,d\nu = S .$$
+
 Derivation: a molecule emits a harmonic wave train, a collision destroys its phase, the times between collisions follow a Poisson law, and averaging the power spectrum of truncated wave trains over the collision times gives the Lorentzian with $1/t_0 = 2\pi\alpha c$. The probability density of the free time is $(1/t_0)e^{-t/t_0}$, the slide prints $e^{t/t_0}$ (my check). Pressure and temperature dependence,
+
 $$\alpha = \alpha_0\,\frac{p}{p_0}\left(\frac{T_0}{T}\right)^n, \qquad p_0 = 1013\ {\rm mb},\ T_0 = 273\ {\rm K},\ n = \tfrac12 \text{ to } 1 .$$
 
 ## Doppler broadening (slides 43 to 44)
 $\nu = \nu_0(1 \pm v/c)$ with a Maxwell-Boltzmann distribution gives
+
 $$k_\nu = \frac{S}{\alpha_D\sqrt\pi}\exp\!\left[-\left(\frac{\nu-\nu_0}{\alpha_D}\right)^2\right], \qquad \alpha_D = \nu_0\left(\frac{2KT}{mc^2}\right)^{1/2},$$
+
 half-width at half maximum $\alpha_D\sqrt{\ln2}$, proportional to $\sqrt T$. The square in the exponent is missing on slide 44 (my check).
 
 ## Voigt (slides 46 to 47)

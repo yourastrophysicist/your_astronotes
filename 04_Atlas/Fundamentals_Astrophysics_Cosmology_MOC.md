@@ -4,16 +4,13 @@ title: "Fundamentals_Astrophysics_Cosmology_MOC"
 ---
 # Fundamentals of Astrophysics and Cosmology - Map of Content
 
-My own writing for this course: Fundamentals of Astrophysics and Cosmology, in my words | 00 Start Here
-
-
-
 
 A.Y. 2025/2026 - **Prof. Nicola Bartolo** (cosmology block) and **Prof. Giulia Rodighiero** (astrophysics / observations block), with tutor Dr. Ripalta Amoruso. University of Padova.
 
 This is the first-semester foundation course. It sits underneath everything else: it teaches the *language* in which the rest of my degree is written. spherical astronomy gives me the coordinates to point at the sky. radiative mechanisms give me the photons. stellar evolution and the Milky Way give me the actors. external galaxies and the distance scale give me the stage. and then cosmology comes in and asks the dangerous question, *what is the stage made of, and why is it expanding?*
 
 The central thread is a chain that I keep coming back to:
+
 $$\text{coordinates} \to \text{distances} \to \text{flux and magnitudes} \to \text{spectra} \to \text{HR diagram} \to \text{galaxies} \to \text{Hubble law} \to \text{Friedmann} \to \text{thermal history} \to \text{BBN, recombination, CMB} \to \text{perturbations and structures}$$
 
 Every later course (Observational Cosmology, High Energy Instrumentation, GR) is some specialized refinement of one piece of this chain. So this MOC is the **trunk**, and the other MOCs ([[Observational_Cosmology_MOC]], [[Lab_High-Energy_MOC]], [[General_Relativity_MOC]]) are the **branches**.
@@ -21,6 +18,7 @@ Every later course (Observational Cosmology, High Energy Instrumentation, GR) is
 ---
 
 ## Reference texts and course materials
+
 
 - **Karttunen, Oja, Poutanen, Donner**, *Fundamental Astronomy* - the spherical astronomy, radiative processes, and stellar evolution backbone (Chapters 2, 4, 5, 9, 11, 12, 15).
 - **Bennett, Donahue, Schneider, Voit**, *The Cosmic Perspective* - accessible companion for celestial mechanics, Milky Way, distance scale, and external galaxies (Chapters 2, S1, 19, 20).
@@ -35,6 +33,7 @@ Every later course (Observational Cosmology, High Energy Instrumentation, GR) is
 
 ## Block 0 - Course frame
 
+
 - [[Fundamentals_course_intro]] - what this course is, who teaches it, complete syllabus breakdown, e-learning materials, and how the program connects to the later MOCs (contains `sphereastro-01` to `05`, `sphereastro2-01`, `intro-01`, `05`).
 - [[Spectroscopy_course_intro]] - course frame of a branch that builds on Block 2 and links back here (see [[Astronomical_Spectroscopy_MOC]]).
 
@@ -42,9 +41,12 @@ Every later course (Observational Cosmology, High Energy Instrumentation, GR) is
 
 ## Block 1 - Spherical astronomy and celestial mechanics
 
+
 Before any astrophysics, just *how do we point at the sky*. this block is geometry, coordinate transformations, and reference frames. every observation in every later course assumes knowledge of the coordinate frame and astrometric corrections.
 
 ### Part 1 - Spherical geometry and systems (Slides `sphereastro-01` to `32`)
+
+
 - [[Celestial sphere and great circles]] - celestial sphere as a directional sphere, great vs small circles, spherical triangle, spherical excess $E = A+B+C - 180^\circ$, spherical area $= E r^2$ (`sphereastro-06` to `11`).
 - [[Spherical trigonometry]] - coordinate rotation by $\chi$, working equations $\cos\psi'\cos\theta' = \cos\psi\cos\theta$, $\sin\psi'\cos\theta' = \sin\psi\cos\theta\cos\chi + \sin\theta\sin\chi$, $\sin\theta' = \sin\theta\cos\chi - \sin\chi\sin\psi\cos\theta$, spherical sine and cosine rules (`sphereastro-12` to `16`).
 - [[Earth coordinates]] - geographic latitude $\phi$, longitude $\lambda$, parallels and meridians, great-circle geodesic distances between two locations on Earth (`sphereastro-17` to `19`).
@@ -56,6 +58,8 @@ Before any astrophysics, just *how do we point at the sky*. this block is geomet
 - [[Spherical_astronomy_complete]] - the whole of Part 1 as one continuous walk-through: celestial sphere, spherical triangles, coordinate rotation, Earth, horizontal and equatorial systems, sidereal time, alt-azimuth ↔ equatorial transformations, culmination, rise and set, with worked examples (Helsinki to La Palma, Padova) (`sphereastro-06` to `32`).
 
 ### Part 2 - Ecliptic, Galactic frames, and astrometric corrections (Slides `sphereastro2-01` to `27`)
+
+
 - [[Ecliptic system]] - Earth's orbital plane, obliquity $\varepsilon \approx 23^\circ 27'$, ecliptic longitude $\lambda$, ecliptic latitude $\beta$, equinoxes, solstices, annual solar motion, zodiacal light (`sphereastro2-02` to `04`).
 - [[Galactic coordinate system]] - symmetry plane of the Milky Way, Galactic longitude $l \in [0^\circ, 360^\circ)$, latitude $b \in [-90^\circ, +90^\circ]$, Galactic Center at $(0^\circ, 0^\circ)$ in Sagittarius (Sgr A*), North Galactic Pole in Coma Berenices, Zone of Avoidance ($\lvert b\rvert < 10^\circ$) vs extragalactic windows ($\lvert b\rvert > 30^\circ$) (`sphereastro2-05` to `07`).
 - [[Precession and nutation]] - luni-solar gravitational torque on Earth's equatorial bulge, 25,770-year precession cone around NEP, drift of the North Celestial Pole (Polaris $\to$ Vega), catalog epochs (B1950 $\to$ J2000.0), 18.6-year lunar nodal nutation ellipse ($9.2'' \times 17.2''$) (`sphereastro2-08` to `13`).
@@ -69,6 +73,7 @@ Before any astrophysics, just *how do we point at the sky*. this block is geomet
 
 ## Block 2 - Radiative mechanisms and magnitudes
 
+
 How photons are generated, transported, classified, and measured through astronomical telescopes (Slides `radiative-01` to `68`).
 
 - [[Electromagnetic radiation basics]] - nature of light, wave-particle duality, photon energy $E = h\nu = hc/\lambda$, full cosmic EM spectrum from gamma rays to radio, atmospheric opacity windows (optical, radio, infrared) and need for space observatories (`radiative-01` to `06`).
@@ -81,6 +86,7 @@ How photons are generated, transported, classified, and measured through astrono
 ---
 
 ## Block 3 - Stellar evolution
+
 
 From gravitational collapse in molecular clouds to main-sequence hydrogen burning, post-main-sequence giant phases, and compact corpses (Slides `stellar-01` to `87`).
 
@@ -100,6 +106,7 @@ From gravitational collapse in molecular clouds to main-sequence hydrogen burnin
 
 ## Block 4 - The Milky Way and the interstellar medium
 
+
 Our Galaxy as an astrophysical laboratory, its multi-phase interstellar medium, spiral arm kinematics, and dark matter halo (Slides `milkyway-01` to `41`).
 
 - [[Milky Way structure]] - NGC 4565 (edge-on) and NGC 1232 (face-on) analogs, five primary structural components: Thin Disk ($h_z \approx 300$ pc), Thick Disk ($h_z \approx 1$ kpc), Central Bulge ($R \sim 2-3$ kpc), Stellar Halo ($R \sim 50$ kpc), Dark Matter Halo ($R > 100-200$ kpc), Sun's location at $R_0 = 8.2$ kpc in the Orion spur, orbital velocity $V_0 \approx 220$ km/s, Galactic year $\sim 230$ Myr (`milkyway-01` to `07`).
@@ -112,6 +119,7 @@ Our Galaxy as an astrophysical laboratory, its multi-phase interstellar medium, 
 ---
 
 ## Block 5 - External galaxies
+
 
 Taxonomy of external galaxies, physical correlations across morphology, multi-wavelength emission, and Stellar Population Synthesis (Slides `galaxies-01` to `64`).
 
@@ -126,6 +134,7 @@ Taxonomy of external galaxies, physical correlations across morphology, multi-wa
 
 ## Block 6 - From local universe to cosmological distances
 
+
 Constructing the Cosmic Distance Ladder, standard candles, and the discovery of cosmic expansion (Slides `distancescale-01` to `23`).
 
 - [[Parallax and standard candles]] - the architecture of the Cosmic Distance Ladder (radar ranging $\to$ parallax $\to$ MS fitting $\to$ Cepheids $\to$ Type Ia supernovae $\to$ Hubble flow), standard candle concept $d = \sqrt{L / 4\pi F}$, distance modulus $\mu = m - M = 5\log_{10} d - 5$ (`distancescale-01` to `07`).
@@ -137,6 +146,7 @@ Constructing the Cosmic Distance Ladder, standard candles, and the discovery of 
 ---
 
 ## Block 7 - Fundamental concepts of cosmology
+
 
 The homogeneous, isotropic universe, cosmic inventory, and the geometry and dynamics of expanding spacetime (Slides `intro-01` to `41`, Tissino et al. Ch 1-2, Baumann Ch 1).
 
@@ -159,8 +169,11 @@ The homogeneous, isotropic universe, cosmic inventory, and the geometry and dyna
 - [[Time-redshift relation]] - $dt = -\frac{dz}{H_0 (1+z) E(z)}$ from $a = (1+z)^{-1}$, lookback time, age of the universe: $t_0 = \frac{2}{3H_0}$ in Einstein-de Sitter, $t_0 = \frac{2}{3 H_0 \sqrt{\Omega_\Lambda}}\,\text{arcsinh}\sqrt{\Omega_\Lambda/\Omega_m} \approx 13.8$ Gyr in flat $\Lambda$CDM.
 - [[Newtonian Friedmann derivation]] - expanding spherical mass shell argument, total energy conservation, kinetic energy vs gravitational potential energy, deriving $\dot{a}^2 = \frac{8\pi G\rho_0}{3} a^{-1} - k c^2$.
 - [[Friedmann equations with Lambda\|Friedmann equations with Λ]] - full relativistic Einstein field equations with cosmological constant $G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$ applied to perfect fluid $T^\mu_\nu = \text{diag}(\rho c^2, -P, -P, -P)$:
+
   $$\boxed{\, H^2 = \left(\frac{\dot{a}}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{k c^2}{a^2} + \frac{\Lambda c^2}{3} \,}$$
+
   $$\boxed{\, \frac{\ddot{a}}{a} = -\frac{4\pi G}{3}\left(\rho + \frac{3P}{c^2}\right) + \frac{\Lambda c^2}{3} \,}$$
+
 - [[Friedmann models]] - fluid continuity equation $\dot\rho + 3H(\rho + P/c^2) = 0$, scaling laws: radiation $\rho_r \propto a^{-4}$, matter $\rho_m \propto a^{-3}$, vacuum energy $\rho_\Lambda = \text{const}$, analytic solutions (Einstein-de Sitter, radiation-dominated, de Sitter exponential expansion).
 - [[Density parameters and flatness]] - $\Omega_m(t)$, $\Omega_r(t)$, $\Omega_\Lambda(t)$, $\Omega_k \equiv -\frac{kc^2}{a^2 H^2}$, condition $\Omega_m + \Omega_r + \Omega_\Lambda + \Omega_k = 1$, Planck observational measurement $\Omega_k = 0.001 \pm 0.002$ establishing spatial flatness ($k=0$).
 - [[Hubble law derivation low-z]] - $\dot d_{\rm phys} = \dot a\, r = H d_{\rm phys} \implies v = H_0 d$ for comoving observers, $z \simeq v/c$ from expanding $a(t_e)$ to first order, why the linear form only holds for $z \ll 1$, measuring $H_0$ at low $z$ (`intro-30`, `32`).
@@ -169,6 +182,7 @@ The homogeneous, isotropic universe, cosmic inventory, and the geometry and dyna
 ---
 
 ## Block 8 - Thermal history and the early universe
+
 
 Thermodynamics of expanding plasma, decoupling, Big Bang Nucleosynthesis, and recombination (Slides `bbn-01` to `50`, Tissino et al. Ch 3-4, Baumann Ch 2, Kolb & Turner).
 
@@ -201,6 +215,7 @@ Thermodynamics of expanding plasma, decoupling, Big Bang Nucleosynthesis, and re
 
 ## Block 9 - Formation of cosmic structure
 
+
 From primordial quantum fluctuations to linear perturbation growth, gravitational collapse, and dark matter halo mass functions (Tissino et al. Ch 5, Baumann Ch 3, Coles & Lucchin).
 
 - [[Linear evolution of perturbations in expanding universe]] - perturbed FRW metric, Newtonian limit on sub-horizon scales, density contrast $\delta(\vec{x}, t) \equiv \frac{\rho(\vec{x}, t) - \bar\rho(t)}{\bar\rho(t)}$, linearized continuity, Euler, and Poisson equations in comoving coordinates, the master perturbation equation $\ddot\delta + 2H\dot\delta - 4\pi G \bar\rho_m \delta = 0$.
@@ -213,17 +228,22 @@ From primordial quantum fluctuations to linear perturbation growth, gravitationa
 
 ## Derivation deck
 
+
 One derivation per file, rewritten for rigor on 2026-10-08. Every file has the same build: target equation, conventions and symbols, numbered assumptions, numbered derivation steps, checks, questions I should be ready for, and a 60-second board summary. The deck lives in `05_Projects/Exam/First Year/Fundamentals Exam 2026/derivations/` and covers Blocks 7, 8 and 9.
 
 - 00 index - the spine in board order, the units used, and the chains of dependence between files.
 
 ### Geometry and kinematics (Block 7)
+
+
 1. Robertson-Walker metric (derivation) - the line element of a homogeneous, isotropic spacetime by embedding, pure geometry with no field equation. Zettel: [[Robertson-Walker metric]].
 2. [[Cosmological redshift derivation]] - $1 + z = \lambda_o/\lambda_e = a(t_o)/a(t_e)$ from a null geodesic with two crests. Zettel: [[Hubble's law and cosmological redshift]].
 3. [[Hubble law derivation]] - the three statements called Hubble's law kept apart: exact $v_p = H d_p$, the low-redshift law $cz \approx H_0 d$, and $d_L$ to second order. Zettels: [[Hubble law derivation low-z]], [[Hubble law exact form]].
 4. Cosmological distances (derivation) - $d_C$, $d_M = S_k(d_C)$, $d_A = d_M/(1+z)$, $d_L = (1+z)\,d_M$ and the two factors of $(1+z)$. Zettel: [[Cosmological distances]].
 
 ### Dynamics (Block 7)
+
+
 5. [[Friedmann equation Newtonian shell]] - $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$ from energy conservation of a shell. This is the September exam question, with the three rigor points marked. Zettel: [[Newtonian Friedmann derivation]].
 6. [[Friedmann equation General Relativity FLRW]] - both Friedmann equations and continuity from the Einstein equations. Zettel: [[Friedmann equations with Lambda\|Friedmann equations with Λ]].
 7. [[Continuity equation cosmology]] - $\dot\rho + 3H(\rho + p/c^2) = 0$ and $\rho \propto a^{-3(1+w)}$. Zettel: [[Friedmann models]].
@@ -231,12 +251,16 @@ One derivation per file, rewritten for rigor on 2026-10-08. Every file has the s
 9. [[Critical density and density parameters]] - $\rho_c = 3H^2/8\pi G$, the $\Omega_i$, the sum rule and $H(z)$. Zettel: [[Density parameters and flatness]].
 
 ### Thermal equilibrium (Block 8)
+
+
 10. [[Equilibrium distributions]] - Bose-Einstein, Fermi-Dirac and the Maxwell-Boltzmann limit. Zettel: [[Thermal equilibrium in the early universe]].
 11. [[Relativistic number and energy density]] - $n$ and $\rho$ for $T \gg m$, the $3/4$ and $7/8$ fermion factors, $g_\ast$. Zettel: [[Number density and energy density at thermal equilibrium]].
 12. [[Entropy conservation cosmology]] - $s = (\rho + P)/T$, $s a^3 =$ const, $T \propto g_{\ast s}^{-1/3}/a$. Zettel: [[Conservation of entropy in a comoving volume]].
 13. [[Temperature time relation]] - $H = 1.66\sqrt{g_\ast}\,T^2/M_{\rm Pl}$ and $t \approx 2.42\,g_\ast^{-1/2}\,(1\,\text{MeV}/T)^2$ s. Zettel: [[Temperature-time relation]].
 
 ### Decoupling and the early universe (Block 8)
+
+
 14. [[Decoupling Gamma vs H]] - the criterion $\Gamma \gtrsim H$, neutrino decoupling at $T_d \sim 1$ MeV, photon decoupling. Zettel: [[Decoupling and freeze-out]].
 15. [[Neutrino temperature ratio]] - $T_\nu/T_\gamma = (4/11)^{1/3}$, so $T_{\nu,0} = 1.945$ K. Zettel: [[Cosmic_inventory_neutrinos]].
 16. [[Saha equation derivation]] - $X_e^2/(1 - X_e)$ and recombination at $T_{\rm rec} \approx 0.32$ eV. Zettel: [[Saha equation and recombination]].
@@ -245,6 +269,8 @@ One derivation per file, rewritten for rigor on 2026-10-08. Every file has the s
 19. [[Slow roll inflation]] - $\rho_\phi$, $p_\phi$, the equation of motion, the slow-roll parameters and the number of e-folds. Zettels: [[Inflaton scalar field dynamics]], [[Old vs new vs chaotic inflation, slow-roll]].
 
 ### Structure formation (Block 9)
+
+
 20. [[Linear perturbation master equation]] - $\ddot\delta_k + 2H\dot\delta_k + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho\right)\delta_k = 0$. Zettel: [[Linear evolution of perturbations in expanding universe]].
 21. [[Jeans length derivation]] - $\lambda_J = c_s\sqrt{\pi/G\bar\rho}$, the scale dividing collapse from oscillation. Zettel: [[Jeans analysis in expanding universe]].
 22. [[Growth factor matter era]] - $\delta \propto a$ in Einstein-de Sitter, with the decaying mode $a^{-3/2}$. Zettel: [[Growth factor D(z)]].
@@ -253,6 +279,8 @@ One derivation per file, rewritten for rigor on 2026-10-08. Every file has the s
 25. [[Press Schechter mass function]] - the halo abundance from a Gaussian field, with the factor of 2. Zettel: [[Press-Schechter halo mass function]].
 
 ### Around the deck
+
+
 - derivations blocks 7 8 9 - the original combined file, kept for one-glance review.
 - practice_questions - practice questions for the oral.
 - Study plan freeform - the study plan I follow on Freeform.
@@ -262,6 +290,7 @@ One derivation per file, rewritten for rigor on 2026-10-08. Every file has the s
 ---
 
 ## Literature & Primary Sources
+
 
 Canonical and modern arXiv astro-ph.CO benchmark papers underlying the thermal-history and distance-ladder physics above.
 
@@ -273,6 +302,7 @@ Canonical and modern arXiv astro-ph.CO benchmark papers underlying the thermal-h
 ---
 
 ## Appendix - Master Figure Index (100% Slide Integration)
+
 
 all **433 lecture slide figures** from the 9 official course PDFs live in `07_Images/Fundamentals_Astro_Cosmology/` and are embedded across the Zettel notes:
 
@@ -292,7 +322,9 @@ all **433 lecture slide figures** from the 9 official course PDFs live in `07_Im
 ---
 
 <!-- moc-sources:wiki-arxiv -->
+
 ## Wikipedia and arXiv sources
+
 
 Every zettel in this map ends with a short sourced section: a definition quoted from Wikipedia (107 zettels) or from the abstract of an arXiv review (41 zettels), and, where a free figure exists, the credited lead figure of the Wikipedia article (Wikimedia Commons) or a figure from an openly licensed arXiv paper. The lecture-slide figures above are unchanged.
 
@@ -410,9 +442,12 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 
 ## Oral Exam Defense Preparation Matrix
 
+
 tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodighiero**:
 
 ### Prof. Giulia Rodighiero's favorite blackboard topics (Astrophysics & Observations)
+
+
 1. **Coordinate Rotations**: Write down the matrix/spherical trig transformation from Alt-Az to Equatorial and Equatorial to Ecliptic. Explain sidereal time $\Theta = h + \alpha$.
 2. **Atmospheric Refraction & Aberration**: Derive $R \approx 1'\tan z$. Explain why setting Sun is squashed vertically. Distinguish aberration (velocity, $20.5''$) from parallax (position, $1/d$).
 3. **Jeans Gravitational Instability**: Write continuity, Euler, and Poisson equations. Linearize, perform the Jeans swindle, derive $\omega^2 = k^2 c_s^2 - 4\pi G \rho_0$, define Jeans length $\lambda_J$ and mass $M_J$. Contrast with Virial theorem energetic derivation.
@@ -423,6 +458,8 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 8. **Stellar Population Synthesis**: Explain how an SSP is synthesized from an IMF (Salpeter/Chabrier) and isochrones. Explain multi-band SED fitting for $M_\ast$, SFR, and $A_V$.
 
 ### Prof. Nicola Bartolo's favorite blackboard topics (Cosmology)
+
+
 1. **Cosmic Inventory**: State the current $\Lambda$CDM budget ($\Omega_b h^2 = 0.0224$, $\Omega_{dm} h^2 = 0.120$, $\Omega_\Lambda = 0.685$, $\Omega_k \approx 0$, $H_0 = 67.4$). List the 4 ways to weigh baryons and the missing baryon resolution (WHIM). Deck: [[Critical density and density parameters]], [[Baryon to photon ratio]].
 2. **Newtonian & Relativistic Friedmann Equations**: Derive the 1st Friedmann equation from a Newtonian expanding sphere. Write both Friedmann equations with $\Lambda$. Show density scaling: $\rho_r \propto a^{-4}$, $\rho_m \propto a^{-3}$, $\rho_\Lambda = \text{const}$. Deck: [[Friedmann equation Newtonian shell]], [[Friedmann equation General Relativity FLRW]], [[Continuity equation cosmology]], [[Acceleration equation]].
 3. **Cosmological Redshift & Distances**: Prove $1+z = a_0/a(t)$. Derive the relationship between luminosity distance $d_L$ and angular diameter distance $d_A = d_L / (1+z)^2$. Deck: [[Cosmological redshift derivation]], [[Hubble law derivation]], Cosmological distances (derivation).
@@ -441,6 +478,7 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 ---
 
 ## Essential Formulas Quick Sheet
+
 
 | physical relation | formula | key applications |
 |---|---|---|
@@ -476,6 +514,7 @@ tailored for the oral exam with **Prof. Nicola Bartolo** & **Prof. Giulia Rodigh
 ---
 
 ## Dynamic Zettel Index (Dataview)
+
 
 ```dataview
 LIST

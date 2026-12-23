@@ -16,7 +16,9 @@ the professor (Protocluster Lecture 1, `O.C. Protocluster - lecture 1.pdf`, slid
 ## relating galaxy overdensity to descendant mass
 
 from a measured galaxy overdensity $\delta_g = (\rho_g - \bar\rho_g)/\bar\rho_g$ in a comoving volume $V$ using tracers of linear bias $b$, the estimated $z = 0$ cluster mass is
+
 $$M_{z=0} = \bar\rho_{m,0}\,V\left(1 + \frac{\delta_g}{b}\right)$$
+
 with $\bar\rho_{m,0} \approx 4.0\times 10^{10}\,M_\odot\,\text{Mpc}^{-3}$ (Planck18, my check), a $(15\,\text{Mpc})^3$ volume with $\delta_m = \delta_g/b \approx 1$ collapses to $M_{z=0} \approx 2.7\times 10^{14}\,M_\odot$ (my check). Simulations (Chiang et al. 2013; Muldrew et al. 2015; Lovell et al. 2018) calibrate $M_{z=0}$ against $\delta_g$ across $z = 2-5$, showing a trade-off: higher $\delta_g$ thresholds give lower contamination (higher purity) at the cost of higher incompleteness.
 
 ![obscos deck ch7b s06](../../assets/images/obscos_deck_ch7b_s06.png)

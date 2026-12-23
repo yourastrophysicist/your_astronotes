@@ -13,12 +13,15 @@ once $\delta \gtrsim 1$, linear theory breaks down and we have to go nonlinear (
 starting from the standard fluid equations on the expanding FRW background, perturbing density $\rho = \bar\rho + \delta\rho$, velocity $\vec v = H \vec x + \vec u$ (Hubble flow + peculiar velocity), and pressure, gravitational potential to first order in the perturbations:
 
 **continuity:**
+
 $$\dot\delta + \frac{1}{a}\nabla\cdot\vec u = 0$$
 
 **Euler:**
+
 $$\dot{\vec u} + H \vec u + \frac{1}{a}\nabla\Phi = -\frac{1}{a\bar\rho}\nabla\delta p$$
 
 **Poisson:**
+
 $$\nabla^2 \Phi = 4\pi G a^2 \bar\rho\, \delta$$
 
 (here $\nabla$ is with respect to comoving $\vec x$, $a$ is the scale factor.)
@@ -28,6 +31,7 @@ $$\nabla^2 \Phi = 4\pi G a^2 \bar\rho\, \delta$$
 ## combining: the master perturbation equation
 
 eliminate $\vec u$ between continuity and Euler. for a pressureless fluid ($\delta p = 0$), the result is:
+
 $$\boxed{\,\ddot\delta + 2H\dot\delta - 4\pi G\bar\rho_m\, \delta = 0\,}$$
 
 (also sometimes called the **growth equation**.)
@@ -38,6 +42,7 @@ three terms:
 - $-4\pi G\bar\rho_m\,\delta$: gravitational instability driving growth
 
 with pressure included:
+
 $$\ddot\delta + 2H\dot\delta + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho_m\right)\delta = 0$$
 
 where $c_s$ is the sound speed and $k$ is the comoving wavenumber. the second bracketed term is positive when the pressure gradient dominates (oscillation), negative when gravity dominates (growth) — see the **Jeans criterion** in [[Jeans analysis in expanding universe]].
@@ -47,10 +52,13 @@ where $c_s$ is the sound speed and $k$ is the comoving wavenumber. the second br
 ## solution in the matter-dominated era
 
 in matter domination, $H = 2/(3t)$ and $\bar\rho_m \propto a^{-3}$. the growth equation has two power-law solutions:
+
 $$\delta_+ \propto t^{2/3} \propto a$$
+
 $$\delta_- \propto t^{-1}$$
 
 the **growing mode** $\delta_+$ grows linearly with the scale factor. the **decaying mode** $\delta_-$ falls off and is irrelevant after a Hubble time. so:
+
 $$\boxed{\,\delta(a) \propto a \quad \text{(matter domination)}\,}$$
 
 ---
@@ -58,6 +66,7 @@ $$\boxed{\,\delta(a) \propto a \quad \text{(matter domination)}\,}$$
 ## solution in the radiation-dominated era
 
 in radiation domination, things are different. dark matter perturbations on sub-horizon scales experience the radiation-dominated $H \propto t^{-1}$, but the source term $\bar\rho_m$ is small compared to $\bar\rho_\gamma$. the result is **Meszaros suppression**:
+
 $$\delta_m \propto \log(a)$$
 
 i.e. nearly constant, only logarithmic growth.
@@ -69,11 +78,13 @@ so dark matter perturbations grow strongly only after matter-radiation equality 
 ## solution in the Λ-dominated era
 
 in Λ domination, the growth equation has:
+
 $$\ddot\delta + 2H\dot\delta - 0 \cdot \delta = 0$$
 
 (no source, since $\bar\rho_m \to 0$ at late times.) the growing mode **freezes out** — no further growth. perturbations stop growing once Λ takes over at $z \sim 0.7$.
 
 so the **growth factor** $D(a)$ — the amplitude of $\delta(a)$ relative to today — is:
+
 $$D(a) \approx \begin{cases} \log(a)\quad (\text{rad. dominated, sub-horizon}) \\ a \quad (\text{matter dominated}) \\ \text{constant}\quad (\text{Λ dominated}) \end{cases}$$
 
 → see [[Growth factor D(z)]] for the full analytic form.

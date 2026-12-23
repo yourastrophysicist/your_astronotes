@@ -28,7 +28,9 @@ tags:
 
 ## What it shows
 - Over one year the radial velocities span about $-1$ to $4$ m/s (lecture plot), while the Earth's reflex motion is
-$$K_\oplus = \left(\frac{2\pi G}{P_\oplus}\right)^{1/3}\frac{M_\oplus}{M_\odot^{2/3}} \approx 0.09\ \text{m/s}.$$
+
+  $$K_\oplus = \left(\frac{2\pi G}{P_\oplus}\right)^{1/3}\frac{M_\oplus}{M_\odot^{2/3}} \approx 0.09\ \text{m/s}.$$
+
 - Last year's slide (p. 4 of lecture_EP_25_11_2025.pdf) has several m/s even at solar minimum, a daily m/s variability from supergranulation, and granulation and oscillations not fully averaged out.
 - The signal is **correlated noise**, not white noise. It has periodicities from rotation (about 27 d), the evolution of active regions, and the cycle. Averaging $N$ spectra lowers the white part as $N^{-1/2}$ but leaves the correlated part.
 - Over many years the mean velocity moves with the cycle, from the end of **cycle 24** through minimum to the rise of **cycle 25**.

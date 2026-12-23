@@ -19,13 +19,17 @@ tags:
 ## From the posterior of a model to the Bayes factor
 
 For two models $M_1$ (parameters $\theta$, $N_1$ of them) and $M_2$ (parameters $\phi$, $N_2$ of them),
+
 $$\frac{P(M_1 \mid D)}{P(M_2 \mid D)} = \frac{P(D \mid M_1)}{P(D \mid M_2)}\,\frac{P(M_1)}{P(M_2)}, \qquad P(D \mid M) = \int d\theta\,P(D \mid \theta, M)\,P(\theta \mid M).$$
+
 $P(D)$ cancels. With the non-committal choice $P(M_1) = P(M_2)$, the posterior odds equal the **Bayes factor** $B_{12} = P(D \mid M_1)/P(D \mid M_2)$.
 
 ## Uniform priors
 
 Each parameter flat and normalised on its range, $P(\theta \mid M_1) = (\Delta\theta_1\cdots\Delta\theta_{N_1})^{-1}$ inside the box, zero outside. The prior is constant, so it leaves the integral,
+
 $$\boxed{B_{12} = \underbrace{\frac{\int d\theta\,P(D \mid \theta, M_1)}{\int d\phi\,P(D \mid \phi, M_2)}}_{\text{average likelihood ratio}}\;\underbrace{\frac{\Delta\phi_1\cdots\Delta\phi_{N_2}}{\Delta\theta_1\cdots\Delta\theta_{N_1}}}_{\text{prior volume ratio}}}$$
+
 (integrals over the prior boxes).
 
 - **Average likelihood ratio.** The Bayesian version of the frequentist likelihood ratio test. Instead of comparing the likelihoods at their maxima it compares them averaged over the parameters. Between nested models it always favours the one with more parameters, which can always fit at least as well.
@@ -34,7 +38,9 @@ $$\boxed{B_{12} = \underbrace{\frac{\int d\theta\,P(D \mid \theta, M_1)}{\int d\
 ## Nested models and the Ockham factor
 
 $M_2$ contains the $N_1$ parameters of $M_1$ plus $p$ extra ones ($\Lambda$CDM plus $\Omega_k$, a line plus a quadratic term). The common ranges cancel,
+
 $$\frac{\Delta\phi_1\cdots\Delta\phi_{N_2}}{\Delta\theta_1\cdots\Delta\theta_{N_1}} = \Delta\theta_{N_1+1}\cdots\Delta\theta_{N_1+p},$$
+
 and this product multiplies $B_{12}$ in favour of the simple model. More extra parameters, or wider ranges for them, means a heavier penalty. The complex model is preferred only if its gain in average likelihood is larger than this **Ockham factor**. Adding parameters always improves the fit, the question is whether it improves it enough.
 
 ## Caveats

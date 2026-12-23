@@ -51,11 +51,17 @@ $$\boxed{\Phi(M)\, dM = 0.4 \ln(10)\, \Phi^*\, 10^{0.4(\alpha+1)(M^* - M)} \exp\
 - **Faint End ($M \gg M^\ast$, $L \ll L^\ast$) -**
   The exponential term approaches 1 - $\exp[-10^{0.4(M^\ast - M)}] \to 1$.
   Therefore.
+
   $$\Phi(M) \approx 0.4 \ln(10)\, \Phi^*\, 10^{0.4(\alpha+1)(M^* - M)}$$
+
   Taking $\log_{10}$ of both sides.
+
   $$\log_{10}\Phi(M) = \text{const} + 0.4(\alpha+1)(M^* - M) = \text{const} - 0.4(\alpha+1) M$$
+
   The logarithmic slope on a plot of $\log_{10}\Phi(M)$ versus $M$ is.
+
   $$\frac{d\log_{10}\Phi(M)}{dM} = -0.4(\alpha+1)$$
+
   For a typical slope $\alpha = -1.2$, the slope is $-0.4(-0.2) = +0.08$ (count increases towards fainter magnitudes).
 - **Bright End ($M \ll M^\ast$, $L \gg L^\ast$) -**
   The double-exponential term dominates - $\exp[-10^{0.4(M^\ast - M)}]$ plunges sharply to zero, creating an exponential cutoff.
@@ -66,7 +72,9 @@ $$\boxed{\Phi(M)\, dM = 0.4 \ln(10)\, \Phi^*\, 10^{0.4(\alpha+1)(M^* - M)} \exp\
 
 The Schechter function emerges naturally from the convolution of.
 1. The **halo mass function** $dn/dM_h$ (Press-Schechter 1974; Sheth-Tormen 2001), which exhibits a power law at low halo masses and an exponential cutoff at the high-mass end.
+
    $$\frac{dn}{dM_h} \propto M_h^{-(1 + \gamma)} \exp\left[-\left(\frac{M_h}{M_*}\right)^\delta\right]$$
+
 2. The **stellar-to-halo mass relation** $M_\ast(M_h)$, which peaks at $M_h \approx 10^{12} M_\odot$ with efficiency $\sim 20\%$ and drops sharply at both lower masses (supernova feedback) and higher masses (virial shock heating and AGN radio-mode feedback).
 
 ---

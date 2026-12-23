@@ -18,9 +18,11 @@ even though we cannot detect the CνB directly, neutrinos leave specific imprint
 ## decoupling
 
 at very early times, neutrinos were in thermal equilibrium with the rest of the plasma through weak interactions:
+
 $$\nu + e^- \leftrightarrow \nu + e^-, \quad \nu + \bar\nu \leftrightarrow e^+ + e^-, \quad \dots$$
 
 the weak interaction rate scales as $\Gamma_w \propto T^5$, while the Hubble expansion rate scales as $H \propto T^2$ in the radiation era. so the ratio:
+
 $$\frac{\Gamma_w}{H} \sim \left(\frac{T}{1\,\text{MeV}}\right)^3$$
 
 this falls below 1 at $T \sim 1$ MeV: neutrinos **decouple** at this temperature. after that they free-stream, no longer in thermal contact with the rest of the plasma.
@@ -32,9 +34,11 @@ this falls below 1 at $T \sim 1$ MeV: neutrinos **decouple** at this temperature
 shortly after neutrino decoupling, at $T \sim m_e/3$, electrons and positrons annihilate. their entropy is dumped into photons but **not** into neutrinos (which are already decoupled). this raises the photon temperature relative to the neutrino temperature:
 
 conservation of entropy in a comoving volume gives
+
 $$T_\nu = \left(\frac{4}{11}\right)^{1/3} T_\gamma$$
 
 so today, with $T_\gamma = 2.725$ K, we expect
+
 $$T_\nu \approx 1.95~\text{K}$$
 
 (see [[Conservation of entropy in a comoving volume]] for the derivation.)
@@ -51,6 +55,7 @@ neutrinos that are non-relativistic today contribute to the matter budget. their
 so combining CMB anisotropies + lensing + BAO constrains $\sum m_\nu$:
 
 $$\boxed{\,\sum m_\nu < 0.12\,\text{eV} \quad (95\%\,\text{CL})\,}$$
+
 $$\boxed{\,\Omega_\nu h^2 < 0.0012\,(95\%\,\text{CL})\,}$$
 
 (Planck 2018 + lensing + BAO.)

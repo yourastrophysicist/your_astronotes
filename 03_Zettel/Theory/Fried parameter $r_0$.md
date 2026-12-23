@@ -25,6 +25,7 @@ $$r_0 = \left[0.423 \, k^2 \int_{\rm path} C_n^2(z) \, dz\right]^{-3/5}$$
 with $k = 2\pi/\lambda$. the integral is over the line of sight through the atmosphere.
 
 at zenith for a "good" site:
+
 $$r_0(\lambda) = 0.185 \, \lambda^{6/5} \left[\int C_n^2 \, dz\right]^{-3/5} \, \text{(SI units)}$$
 
 ## typical values
@@ -42,6 +43,7 @@ the wavelength scaling $r_0 \propto \lambda^{6/5}$ means **K-band is $\sim 6\tim
 ## the seeing connection
 
 the atmospheric seeing FWHM:
+
 $$\theta_{\rm seeing} \approx \frac{\lambda}{r_0}$$
 
 (more precisely, 0.98 $\lambda/r_0$ for Kolmogorov).

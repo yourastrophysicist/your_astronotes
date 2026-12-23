@@ -25,7 +25,9 @@ these five operations are distinct even when they use the same reference star:
 an **equatorial mount** aligns its primary **polar axis** (hour or right ascension axis) parallel to Earth's rotation axis, tilted at altitude $\lvert\phi\rvert$ above the visible pole horizon. the perpendicular second axis sets the declination $\delta$. (it is the polar axis, not the optical tube, that points at the celestial pole.)
 
 for a star with constant $(\alpha, \delta)$ during an exposure, $h(t) = \Theta(t) - \alpha$ increases uniformly. ideal tracking requires driving only the polar axis at constant angular speed:
+
 $$\frac{dh}{dt} = \omega_{\rm sid} = \frac{2\pi}{T_{\rm sid}}, \qquad T_{\rm sid} \approx 23^{\rm h}56^{\rm m}4^{\rm s}$$
+
 which equals $15^\circ$ per sidereal hour, or $\approx 15.04^\circ$ per mean solar hour.
 
 - **advantages**: single-axis constant-speed tracking; field orientation on a rigidly mounted detector stays fixed automatically (no field rotation).
@@ -39,7 +41,9 @@ real equatorial observations still require guiding for imperfect polar alignment
 ## altitude-azimuth mount
 
 an **alt-azimuth mount** has a vertical azimuth axis and a horizontal altitude axis, directly matching the horizontal coordinates $(A, a)$. at each instant, the control system computes:
+
 $$h(t) = \Theta(t) - \alpha \longrightarrow A(t),\, a(t)$$
+
 using the equatorial-to-horizontal transformation ([[Alt-azimuth ↔ equatorial transformations]]).
 
 - **advantages**: compact, symmetric, mechanically balanced for large 4 m to 39 m class telescopes. a **Nasmyth focus** redirects the beam along the horizontal altitude axis onto an instrument platform that follows the azimuth rotation, so heavy spectrographs do not tilt with the tube.

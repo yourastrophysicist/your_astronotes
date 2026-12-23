@@ -19,6 +19,7 @@ tags:
 ## Recipe
 
 From [[Savage-Dickey density ratio for nested model comparison]],
+
 $$B_{12} = \frac{p(\psi_* \mid D)}{\pi_2(\psi_*)}, \qquad p(\psi_* \mid D) = \int d\phi\,p(\phi, \psi_* \mid D).$$
 
 1. Run the usual MCMC (or Hamiltonian Monte Carlo) on the **complex** model, the one with $\psi$ free.
@@ -31,8 +32,11 @@ Liguori's point (30 Nov). Any run gives the Savage-Dickey ratio of "the model yo
 ## Gaussian marginal, flat prior
 
 Marginal $\mathcal N(\hat\psi, \sigma^2)$, $\psi_\ast$ at $n = \lvert\psi_\ast - \hat\psi\rvert/\sigma$, flat prior of width $\Delta$,
+
 $$B_{12} = \frac{\Delta}{\sqrt{2\pi}\,\sigma}\,e^{-n^2/2}.$$
+
 So the test is how far into the tail of the marginal the null value sits, weighed against how much the data shrank the prior. The complex model wins only if
+
 $$n^2 > 2\ln\frac{\Delta}{\sqrt{2\pi}\,\sigma}.$$
 
 | prior width | penalty $\Delta/(\sqrt{2\pi}\sigma)$ | complex model needs |

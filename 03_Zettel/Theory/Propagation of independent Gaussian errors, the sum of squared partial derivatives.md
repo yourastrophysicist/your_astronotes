@@ -19,7 +19,9 @@ tags:
 
 ## The rule
 A derived quantity $f(x_1, \dots, x_n)$ is computed from measurements $x_i \pm \sigma_i$.
+
 $$\sigma_f^2 = \sum_{i=1}^{n}\left(\frac{\partial f}{\partial x_i}\right)^2\sigma_i^2$$
+
 Take the first partial derivative with respect to each variable, square it, multiply by the squared error of that variable, and sum.
 
 ## The assumptions (the exam question)

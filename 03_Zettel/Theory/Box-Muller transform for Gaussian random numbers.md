@@ -11,6 +11,7 @@ a trick: convert two uniform random numbers into two independent standard normal
 let $u_1, u_2 \sim U(0, 1)$ be independent uniforms. define
 
 $$z_1 = \sqrt{-2 \ln u_1}\, \cos(2\pi u_2)$$
+
 $$z_2 = \sqrt{-2 \ln u_1}\, \sin(2\pi u_2)$$
 
 then $z_1, z_2 \sim \mathcal{N}(0, 1)$ independently.

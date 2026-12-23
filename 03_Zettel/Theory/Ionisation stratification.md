@@ -49,6 +49,7 @@ these differences underlie the BPT diagram for galaxy classification ([[BPT diag
 ## ionisation correction factors (ICFs)
 
 to measure abundances, you need to add up **all** ionisation stages of an element. but you observe only a few. the **ionisation correction factor**:
+
 $$\mathrm{ICF}(X) = \frac{n(X)_{\rm tot}}{n(X)_{\rm observed\,stages}}$$
 
 uses the ionisation potentials of observed and unobserved species to estimate the missing fraction. typical ICFs are $\sim 1$ to $\sim 3$. for sulphur, where only S II and S III are usually accessible, ICF can be $\sim 1.2$.

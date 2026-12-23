@@ -66,9 +66,11 @@ so to image fine details, I need long baselines. to fill in low frequencies (smo
 source: a uniform disk of angular diameter $\theta_d$, brightness $I_0$ inside, 0 outside.
 
 Fourier transform of the disk:
+
 $$\tilde I(u) = \pi (\theta_d/2)^2 I_0 \cdot \frac{2 J_1(\pi \theta_d u)}{\pi \theta_d u}$$
 
 normalized:
+
 $$\gamma_{12}(u) = \frac{2 J_1(\pi \theta_d u)}{\pi \theta_d u}$$
 
 this is the classic *uniform disk visibility* curve. first null at $u_1 = 1.22/\theta_d$, i.e. baseline $B_1 = 1.22 \lambda/\theta_d$.
@@ -78,15 +80,19 @@ measure the visibility at several baselines, find where it nulls, infer the diam
 ## a concrete example: binary star
 
 source: two unresolved point sources at positions $\mathbf l_1, \mathbf l_2$ with intensities $I_1, I_2$. brightness:
+
 $$I(\mathbf l) = I_1 \delta(\mathbf l - \mathbf l_1) + I_2 \delta(\mathbf l - \mathbf l_2)$$
 
 Fourier transform:
+
 $$\tilde I(\mathbf u) = I_1 e^{-2\pi i \mathbf u \cdot \mathbf l_1} + I_2 e^{-2\pi i \mathbf u \cdot \mathbf l_2}$$
 
 normalized:
+
 $$\gamma_{12}(\mathbf u) = \frac{I_1 e^{-2\pi i \mathbf u \cdot \boldsymbol\rho/2} + I_2 e^{+2\pi i \mathbf u \cdot \boldsymbol\rho/2}}{I_1 + I_2}$$
 
 (taking origin at the midpoint, with separation $\boldsymbol\rho$). magnitude:
+
 $$\lvert \gamma_{12}\rvert^2 = \frac{I_1^2 + I_2^2 + 2 I_1 I_2 \cos(2\pi \mathbf u \cdot \boldsymbol\rho)}{(I_1 + I_2)^2}$$
 
 oscillates with baseline projection along $\boldsymbol\rho$. period in baseline = $\lambda/\lvert \boldsymbol\rho\rvert$.
@@ -96,6 +102,7 @@ so a "fringe in the visibility" reveals the binary nature.
 ## the inverse: from visibility to image
 
 if I have *complete* (u, v) coverage:
+
 $$I(\mathbf l) = \int \mathcal V(\mathbf u) e^{+2\pi i \mathbf u \cdot \mathbf l} d^2\mathbf u$$
 
 inverse FT.
@@ -109,6 +116,7 @@ named after Pieter van Cittert (1934) and Frits Zernike (1938) who derived it in
 ## the radio version
 
 in radio astronomy, the same formula appears in slightly different notation. the **complex visibility**:
+
 $$V(\mathbf u, \mathbf v) = \int\int I(l, m) e^{-2\pi i (u l + v m)} dl \, dm$$
 
 with $(u, v)$ the projected baseline in wavelengths and $(l, m)$ direction cosines. measured visibilities go in the $(u, v)$ plane; FT gives the dirty image.

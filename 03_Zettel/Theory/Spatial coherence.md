@@ -34,6 +34,7 @@ the visibility *is* the spatial coherence. measure one, and you have the other.
 the angular size of the source. a point source produces fully coherent light everywhere ($\lvert \gamma\rvert = 1$ for any baseline). an extended source produces partially coherent light: each point on the source emits independently, and contributions from different points have different phase relationships at the two telescopes. they partially cancel.
 
 quantitatively, the **Van Cittert-Zernike theorem** says
+
 $$\gamma_{12}(\mathbf B) \propto \int I(\mathbf l) e^{-2\pi i \mathbf B \cdot \mathbf l/\lambda} \, d^2\mathbf l$$
 
 where $\mathbf B = \mathbf r_2 - \mathbf r_1$ and $I(\mathbf l)$ is the source brightness distribution.

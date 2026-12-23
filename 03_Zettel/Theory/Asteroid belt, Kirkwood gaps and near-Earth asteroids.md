@@ -33,6 +33,7 @@ tags:
 
 ## Kirkwood gaps from Kepler's third law
 An asteroid in a $p{:}q$ mean motion resonance completes $p$ orbits while Jupiter completes $q$, so $P = (q/p)\,P_J$ and
+
 $$a = a_J\left(\frac{q}{p}\right)^{2/3}, \qquad a_J = 5.20\ \text{AU}.$$
 
 | Resonance | $a$ (AU) |

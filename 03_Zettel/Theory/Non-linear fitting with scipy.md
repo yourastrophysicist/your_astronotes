@@ -9,6 +9,7 @@ when the model has parameters appearing *nonlinearly*, linear LSQ does not apply
 ## the problem
 
 minimize
+
 $$\chi^2(\boldsymbol\theta) = \sum_{i=1}^N \frac{(y_i - f(x_i; \boldsymbol\theta))^2}{\sigma_i^2}$$
 
 over the parameters $\boldsymbol\theta$ when $f$ depends nonlinearly on $\boldsymbol\theta$. examples:
@@ -56,7 +57,7 @@ key arguments:
 
 ## scipy.optimize.least_squares
 
-a more flexible alternative. takes a *residual function* $\mathbf{r}(\boldsymbol\theta) = \mathbf{y} - \mathbf{f}(\boldsymbol\theta)$ and minimizes $\\lvert \mathbf{r}\\rvert^2$:
+a more flexible alternative. takes a *residual function* $\mathbf{r}(\boldsymbol\theta) = \mathbf{y} - \mathbf{f}(\boldsymbol\theta)$ and minimizes $\\\\lvert \mathbf{r}\\\\rvert^2$:
 
 ```python
 from scipy.optimize import least_squares

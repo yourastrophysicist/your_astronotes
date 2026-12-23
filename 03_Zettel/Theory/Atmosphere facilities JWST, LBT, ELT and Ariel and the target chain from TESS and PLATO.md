@@ -31,7 +31,9 @@ tags:
 | **Ariel** (ESA) | a satellite built only to take spectra of exoplanet atmospheres during transit | approved, in preparation |
 
 ## The chain
+
 $$\text{TESS, PLATO, ground surveys} \;\to\; \text{radius} \;\to\; \text{radial velocity mass} \;\to\; \text{density} \;\to\; \text{target list for JWST, Ariel, ELT}$$
+
 - Ariel collects transit spectra, so somebody has to **give it the targets**. PLATO and TESS supply them.
 - So the purpose of the surveys is threefold. Find planets, measure radius and mass, and prepare a good target list for atmospheric work.
 - This is the reason why the money and the people invested in PLATO are justified beyond the search for Earth analogues. PLATO also fills the mass versus semi-major axis diagram out to the orbit of the Earth, see [[PLATO mission strategy, input catalogue and ground-based follow-up]].

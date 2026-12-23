@@ -7,11 +7,13 @@ the steady-state ionisation fraction of an element in a photoionised gas is set 
 ## the equilibrium
 
 for a single species $X$ with photoionisation rate $\Gamma$, recombination coefficient $\alpha$, and (often negligible) collisional ionisation rate $C$:
+
 $$n_X^i\,\Gamma_i + n_X^i\,n_e\,C_i = n_X^{i+1}\,n_e\,\alpha_i$$
 
 (rate of leaving stage $i$ = rate of entering stage $i$ from $i+1$).
 
 ignoring $C$ (typical for HII regions at $T_e = 10^4$ K, far below the ionisation temperature):
+
 $$\boxed{\, \frac{n_X^{i+1}}{n_X^i} = \frac{\Gamma_i}{n_e\,\alpha_i(T_e)} \,}$$
 
 ## qualitative features
@@ -21,7 +23,9 @@ $$\boxed{\, \frac{n_X^{i+1}}{n_X^i} = \frac{\Gamma_i}{n_e\,\alpha_i(T_e)} \,}$$
 - **high $T_e$**: $\alpha$ decreases (slower electrons recombine more efficiently inverse), so ratio shifts toward higher ionisation.
 
 so a **hotter, lower-density, well-illuminated** gas has higher ionisation. specifically:
+
 $$\frac{n_X^{i+1}}{n_X^i} \propto \frac{\Gamma_i}{n_e}$$
+
 the **ionisation parameter** $U \propto \Gamma/n_e$ controls the balance.
 
 ## the canonical HII region
@@ -35,6 +39,7 @@ so $\Gamma / (n_e \alpha) \sim 10^9$, hugely in favour of ionisation. **only abo
 ## ionisation fronts
 
 at the **boundary** of the Strömgren sphere, $\Gamma$ drops as the photon flux is consumed by recombinations interior. quantitatively, $\Gamma$ falls to zero at $r = R_S$ (Strömgren radius). the ionisation transitions from $\sim 100\%$ to $\sim 0\%$ over a thin shell:
+
 $$\Delta r/R_S \sim 1/(n_H \sigma_{\rm bound-free} R_S)$$
 
 very narrow ($\sim 10^{-3} R_S$), giving the **sharp Strömgren boundary**.

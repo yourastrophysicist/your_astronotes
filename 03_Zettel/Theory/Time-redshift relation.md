@@ -17,18 +17,29 @@ the professor (notes Section 0, pp. 0.18-0.19, 0.21; Rodighiero slides, Chapter 
 assumptions: matter + $\Lambda$ + curvature, with $k$ eliminated through (0.7); $a = (1+z)^{-1}$.
 
 1. **Friedmann with $k$ removed**, (0.11):
-$$\left(\frac{\dot a}{a}\right)^2 = H^2(t) = H_0^2\left[\frac{\Omega_m}{a^3} - \frac{\Omega_m + \Omega_\Lambda - 1}{a^2} + \Omega_\Lambda\right]$$
+
+   $$\left(\frac{\dot a}{a}\right)^2 = H^2(t) = H_0^2\left[\frac{\Omega_m}{a^3} - \frac{\Omega_m + \Omega_\Lambda - 1}{a^2} + \Omega_\Lambda\right]$$
+
 2. **pass to redshift**, (0.12):
-$$\dot a^2 = \frac{H_0^2}{(1+z)^2}\left[(1+z)^2(\Omega_m z + 1) - z\,\Omega_\Lambda(z+2)\right]$$
+
+   $$\dot a^2 = \frac{H_0^2}{(1+z)^2}\left[(1+z)^2(\Omega_m z + 1) - z\,\Omega_\Lambda(z+2)\right]$$
+
 3. **differentiate $a = (1+z)^{-1}$**, (0.13)-(0.14):
-$$\frac{da}{dt} = -\frac{1}{(1+z)^2}\frac{dz}{dt} \quad\Rightarrow\quad \frac{dz}{dt} = -\dot a\,(1+z)^2 = -H_0(1+z)\left[(1+z)^2(\Omega_m z+1) - z\Omega_\Lambda(2+z)\right]^{1/2}$$
+
+   $$\frac{da}{dt} = -\frac{1}{(1+z)^2}\frac{dz}{dt} \quad\Rightarrow\quad \frac{dz}{dt} = -\dot a\,(1+z)^2 = -H_0(1+z)\left[(1+z)^2(\Omega_m z+1) - z\Omega_\Lambda(2+z)\right]^{1/2}$$
+
 4. **invert**, (0.15):
-$$\boxed{\,dt = -\frac{dz}{(1+z)^2\,\dot a(t)} = -\frac{dz}{H_0(1+z)}\left[(1+z)^2(\Omega_m z+1) - z\Omega_\Lambda(2+z)\right]^{-1/2}\,}$$
+
+   $$\boxed{\,dt = -\frac{dz}{(1+z)^2\,\dot a(t)} = -\frac{dz}{H_0(1+z)}\left[(1+z)^2(\Omega_m z+1) - z\Omega_\Lambda(2+z)\right]^{-1/2}\,}$$
 
 **check: the bracket is just $E^2(z)$.** expanding,
+
 $$(1+z)^2(1 + \Omega_m z) - z(2+z)\Omega_\Lambda = \Omega_m(1+z)^3 + (1 - \Omega_m - \Omega_\Lambda)(1+z)^2 + \Omega_\Lambda$$
+
 (my check; the notes do the flat case in footnote 2, p. 0.20). so (0.15) is the familiar
+
 $$dt = -\frac{dz}{H_0(1+z)E(z)}, \qquad E(z) = \frac{H(z)}{H_0} = \sqrt{\Omega_r(1+z)^4 + \Omega_m(1+z)^3 + \Omega_K(1+z)^2 + \Omega_\Lambda}$$
+
 with radiation added as in (0.20)-(0.22).
 
 ## age at redshift $z$ and look-back time
@@ -37,15 +48,19 @@ with radiation added as in (0.20)-(0.22).
 *Eq. (0.22b) for the cosmic time at redshift $z$ (time since the Big Bang) and the look-back time as its complement (course notes, Section 0, p. 0.21).*
 
 $$t(z) = \int_z^\infty \frac{dz'}{(1+z')^2\,\dot a} = \int_z^\infty \frac{dz'}{H_0(1+z')}\left[(1+z')^3\Omega_m + (1+z')^4\Omega_\gamma + (1+z')^2\Omega_K + \Omega_\Lambda\right]^{-1/2} \quad (0.22b)$$
+
 "a relation easy to solve numerically". the look-back time is the complementary integral from 0 to $z$ (see [[Cosmic look-back time]]).
 
 ## analytic cases
 
 Einstein-de Sitter ($\Omega_m = 1$):
+
 $$t(z) = \frac{2}{3 H_0 (1+z)^{3/2}}, \qquad t_0 = \frac{2}{3 H_0} = 9.3\ \text{Gyr for}\ H_0 = 70\ \text{(my check)}$$
 
 flat $\Lambda$CDM, matter + $\Lambda$:
+
 $$t(z) = \frac{2}{3H_0\sqrt{\Omega_\Lambda}}\,\sinh^{-1}\!\left[\sqrt{\frac{\Omega_\Lambda}{\Omega_m}}\,(1+z)^{-3/2}\right]$$
+
 today: $13.8$ Gyr for $\Omega_m = 0.315$, $H_0 = 67.4$; $13.5$ Gyr for the course values $0.3$, $0.7$, $70$ (my check). the notes quote $t_0 = 13.7$ Gyr (p. 0.22).
 
 ## what the professor stresses

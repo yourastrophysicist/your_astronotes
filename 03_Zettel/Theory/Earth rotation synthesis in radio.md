@@ -69,7 +69,9 @@ a single radio observation can image many sources in a wide field simultaneously
 the basic equations are the same as for any aperture synthesis:
 
 at hour angle $H$ and declination $\delta$:
+
 $$u = (B_x \sin H + B_y \cos H)/\lambda$$
+
 $$v = (-B_x \sin\delta \cos H + B_y \sin\delta \sin H + B_z \cos\delta)/\lambda$$
 
 at radio, $\lambda$ is large so $(u, v)$ values are small in absolute terms. but baselines $B$ can be enormous. for VLA-A at 21 cm: $B/\lambda \sim 10^5$, so $(u, v) \sim 10^5$ at the longest baselines.

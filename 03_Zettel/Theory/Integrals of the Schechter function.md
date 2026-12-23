@@ -24,9 +24,11 @@ $$\Gamma(s, x) = \int_x^\infty t^{s-1} e^{-t}\, dt \qquad (\text{upper incomplet
 
 ### Substitution Setup
 We introduce the dimensionless luminosity variable.
+
 $$t \equiv \frac{L}{L^*} \implies L = L^* t \implies dL = L^* dt$$
 
 Substitute $L$ and $dL$ into the differential number element.
+
 $$\Phi(L)\, dL = \frac{\Phi^*}{L^*} t^\alpha e^{-t} (L^* dt) = \Phi^* t^\alpha e^{-t} dt$$
 
 ---
@@ -34,35 +36,46 @@ $$\Phi(L)\, dL = \frac{\Phi^*}{L^*} t^\alpha e^{-t} (L^* dt) = \Phi^* t^\alpha e
 ### Derivation 1 - Total Number Density and Divergence Mechanics
 
 The cumulative number density of galaxies brighter than a threshold luminosity $L_{\min}$ is.
+
 $$n(>L_{\min}) = \int_{L_{\min}}^\infty \Phi(L)\, dL = \Phi^* \int_{L_{\min}/L^*}^\infty t^\alpha e^{-t}\, dt$$
 
 To express this in standard Gamma function form, match the power of $t$.
+
 $$t^\alpha = t^{(\alpha + 1) - 1} \implies s = \alpha + 1$$
 
 Therefore.
+
 $$\boxed{n(>L_{\min}) = \Phi^* \Gamma\left(\alpha + 1, \frac{L_{\min}}{L^*}\right)}$$
 
 #### Mathematical Proof of Faint-End Divergence
 Consider the total number density over all luminosities by taking the limit $L_{\min} \to 0$.
+
 $$n_{\rm tot} = \lim_{L_{\min} \to 0} n(>L_{\min}) = \Phi^* \int_0^\infty t^\alpha e^{-t}\, dt = \Phi^* \Gamma(\alpha + 1)$$
 
 Near the lower limit $t \to 0$, we perform a Taylor expansion of the exponential term.
+
 $$e^{-t} = 1 - t + \frac{t^2}{2!} - \cdots$$
 
 The integral near $t = 0$ behaves as.
+
 $$\int_\epsilon^1 t^\alpha e^{-t}\, dt \approx \int_\epsilon^1 t^\alpha (1 - t)\, dt \approx \int_\epsilon^1 t^\alpha dt$$
 
 Evaluating this elementary integral for $\alpha \neq -1$.
+
 $$\int_\epsilon^1 t^\alpha dt = \left[ \frac{t^{\alpha + 1}}{\alpha + 1} \right]_\epsilon^1 = \frac{1 - \epsilon^{\alpha + 1}}{\alpha + 1}$$
 
 - **Case $\alpha > -1$ ($\alpha + 1 > 0$) -**
   As $\epsilon \to 0$, $\epsilon^{\alpha + 1} \to 0$. The integral converges to $\frac{1}{\alpha + 1}$.
 - **Case $\alpha < -1$ ($\alpha + 1 < 0$) -**
   Let $p = -(\alpha + 1) > 0$. Then.
+
   $$\epsilon^{\alpha + 1} = \frac{1}{\epsilon^p} \xrightarrow{\epsilon \to 0} +\infty$$
+
   The integral strictly **diverges to $+\infty$**.
 - **Case $\alpha = -1$ -**
+
   $$\int_\epsilon^1 \frac{1}{t}\, dt = [\ln t]_\epsilon^1 = -\ln \epsilon \xrightarrow{\epsilon \to 0} +\infty$$
+
   The integral **logarithmically diverges to $+\infty$**.
 
 **Physical Conclusion on the Blackboard -**
@@ -73,33 +86,43 @@ Since the observed faint-end slope in optical bands is $\alpha \approx -1.1$ to 
 ### Derivation 2 - Total Luminosity Density and Convergence Proof
 
 The cosmic luminosity density $j$ is the first luminosity moment of the luminosity function.
+
 $$j = \int_0^\infty L\, \Phi(L)\, dL$$
 
 Substitute $L = L^\ast t$ and $\Phi(L) dL = \Phi^\ast t^\alpha e^{-t} dt$.
+
 $$j = \int_0^\infty (L^* t) \left( \Phi^* t^\alpha e^{-t} dt \right) = \Phi^* L^* \int_0^\infty t^{\alpha + 1} e^{-t}\, dt$$
 
 Match the power of $t$ to the Euler Gamma function definition.
+
 $$t^{\alpha + 1} = t^{(\alpha + 2) - 1} \implies s = \alpha + 2$$
 
 Therefore.
+
 $$\boxed{j_{\rm tot} = \Phi^* L^* \Gamma(\alpha + 2)}$$
 
 #### Mathematical Proof of Convergence
 Near $t = 0$, $e^{-t} \approx 1$, so.
+
 $$\int_0^1 t^{\alpha + 1} e^{-t}\, dt \approx \int_0^1 t^{\alpha + 1} dt = \left[ \frac{t^{\alpha + 2}}{\alpha + 2} \right]_0^1$$
 
 This converges if and only if.
+
 $$\alpha + 2 > 0 \iff \alpha > -2$$
 
 At the upper limit $t \to \infty$, the exponential cutoff $e^{-t}$ suppresses any power-law growth, ensuring convergence for all finite $\alpha$.
 
 Since all observed faint-end slopes satisfy $\alpha \approx -1.2 > -2$.
+
 $$\boxed{\text{Total Luminosity Density } j_{\rm tot} \text{ ALWAYS CONVERGES!}}$$
 
 #### Numerical Example (Canonical Optical Values)
 For $\alpha = -1.25$.
+
 $$\alpha + 2 = 0.75 \implies \Gamma(0.75) \approx 1.2254$$
+
 $$j_{\rm tot} = 1.2254\, \Phi^* L^*$$
+
 Galaxies near the knee $L \sim L^\ast$ dominate the cosmic luminosity budget!
 
 ---
@@ -107,13 +130,17 @@ Galaxies near the knee $L \sim L^\ast$ dominate the cosmic luminosity budget!
 ### Derivation 3 - Luminosity Fraction Above $L^\ast$
 
 The luminosity emitted exclusively by bright galaxies ($L > L^\ast$, $t > 1$) is.
+
 $$j(>L^*) = \Phi^* L^* \int_1^\infty t^{\alpha + 1} e^{-t}\, dt = \Phi^* L^* \Gamma(\alpha + 2, 1)$$
 
 The fraction of total light emitted by galaxies with $L > L^\ast$ is.
+
 $$\frac{j(>L^*)}{j_{\rm tot}} = \frac{\Gamma(\alpha + 2, 1)}{\Gamma(\alpha + 2)}$$
 
 For $\alpha = -1.25$.
+
 $$\Gamma(0.75, 1) \approx 0.3953 \implies \frac{0.3953}{1.2254} \approx 0.3226 \quad (32.3\%)$$
+
 Thus, approximately one-third of the entire starlight in the universe is produced by galaxies brighter than $L^\ast$.
 
 ---

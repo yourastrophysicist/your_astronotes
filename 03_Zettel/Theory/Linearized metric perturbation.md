@@ -7,6 +7,7 @@ title: "Linearized metric perturbation"
 ## the setup
 
 write the full metric as:
+
 $$g_{\mu\nu} = \eta_{\mu\nu} + h_{\mu\nu}, \quad \lvert h_{\mu\nu}\rvert \ll 1$$
 
 with $\eta_{\mu\nu} = {\rm diag}(-1, +1, +1, +1)$ the Minkowski metric. $h_{\mu\nu}$ is the **perturbation**, a small symmetric tensor.
@@ -16,6 +17,7 @@ in the linearized theory, **only first-order** terms in $h$ are kept. all $h \cd
 ## the inverse metric
 
 to leading order:
+
 $$g^{\mu\nu} \approx \eta^{\mu\nu} - h^{\mu\nu}$$
 
 (with $h^{\mu\nu} = \eta^{\mu\rho}\eta^{\nu\sigma}h_{\rho\sigma}$, so indices are raised + lowered with $\eta$ in the linear theory).
@@ -23,6 +25,7 @@ $$g^{\mu\nu} \approx \eta^{\mu\nu} - h^{\mu\nu}$$
 ## the linearized Christoffels
 
 $\Gamma$ is first-order in $h$:
+
 $$\Gamma^\rho{}_{\mu\nu} = \tfrac{1}{2}\eta^{\rho\sigma}(\partial_\mu h_{\sigma\nu} + \partial_\nu h_{\sigma\mu} - \partial_\sigma h_{\mu\nu})$$
 
 quadratic terms ($\Gamma\Gamma$ in Riemann) drop out.
@@ -30,9 +33,11 @@ quadratic terms ($\Gamma\Gamma$ in Riemann) drop out.
 ## the linearized Riemann
 
 dropping $\Gamma\Gamma$:
+
 $$R^\rho{}_{\sigma\mu\nu} = \partial_\mu \Gamma^\rho{}_{\nu\sigma} - \partial_\nu \Gamma^\rho{}_{\mu\sigma}$$
 
 with the lowered version:
+
 $$R_{\rho\sigma\mu\nu} = \tfrac{1}{2}(\partial_\mu\partial_\sigma h_{\rho\nu} - \partial_\mu\partial_\rho h_{\sigma\nu} - \partial_\nu\partial_\sigma h_{\rho\mu} + \partial_\nu\partial_\rho h_{\sigma\mu})$$
 
 ## the linearized Ricci
@@ -44,11 +49,13 @@ with $h = \eta^{\mu\nu}h_{\mu\nu}$, the trace, and $\Box = \partial^\mu\partial_
 ## the linearized Einstein tensor
 
 $G_{\mu\nu} = R_{\mu\nu} - \tfrac{1}{2}\eta_{\mu\nu}R$. messy. but rewriting in the **trace-reversed perturbation** $\bar h_{\mu\nu} = h_{\mu\nu} - \tfrac{1}{2}\eta_{\mu\nu}h$:
+
 $$G_{\mu\nu} = -\tfrac{1}{2}\Box\bar h_{\mu\nu} + \partial^\rho \partial_{(\mu}\bar h_{\nu)\rho} - \tfrac{1}{2}\eta_{\mu\nu}\partial^\rho\partial^\sigma \bar h_{\rho\sigma}$$
 
 ## linearized Einstein equation
 
 $G_{\mu\nu} = 8\pi G T_{\mu\nu}$. in **Lorenz gauge** $\partial^\mu \bar h_{\mu\nu} = 0$, this reduces to:
+
 $$\boxed{\, \Box \bar h_{\mu\nu} = -16\pi G\, T_{\mu\nu} \,}$$
 
 a **wave equation** with source. like Maxwell's $\Box A_\mu = -j_\mu/c^2$ in EM. the gravitational counterpart of EM.

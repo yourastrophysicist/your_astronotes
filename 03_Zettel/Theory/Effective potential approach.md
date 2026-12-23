@@ -21,12 +21,15 @@ Killing vectors:
 - $\partial_\phi$: conserved angular momentum $L = r^2 \dot\phi$ (equatorial plane).
 
 normalisation for **timelike geodesic**:
+
 $$-1 = -(1 - 2GM/r)\dot t^2 + (1 - 2GM/r)^{-1}\dot r^2 + r^2\dot\phi^2$$
 
 substitute $\dot t = E/(1 - 2GM/r)$ and $\dot\phi = L/r^2$:
+
 $$\dot r^2 = E^2 - (1 - 2GM/r)\!\left(1 + L^2/r^2\right)$$
 
 so:
+
 $$\boxed{\, V_{\rm eff}^{\rm timelike}(r) = \left(1 - \frac{2GM}{r}\right)\!\left(1 + \frac{L^2}{r^2}\right) \,}$$
 
 ## Schwarzschild $V_{\rm eff}$ structure
@@ -38,6 +41,7 @@ three terms:
 - $-2GM L^2/r^3$ (the new GR term, attractive, dominant at small $r$).
 
 extrema (circular orbits) at:
+
 $$r_\pm = \frac{L^2 \pm \sqrt{L^4 - 12 G^2 M^2 L^2}}{2GM}$$
 
 - $r_+$: outer extremum, **stable** circular orbit.
@@ -48,6 +52,7 @@ merging happens at $L = \sqrt{12}\,GM$, giving the **innermost stable circular o
 ## photon sphere
 
 for **null geodesics** in Schwarzschild, the analogous calculation gives:
+
 $$V_{\rm eff}^{\rm null}(r) = \left(1 - \frac{2GM}{r}\right)\frac{L^2}{r^2}$$
 
 (no rest-mass term because photons are null.) extremum at $r = 3GM$, the **photon sphere**: an unstable circular photon orbit. the bright ring in EHT images of black holes.

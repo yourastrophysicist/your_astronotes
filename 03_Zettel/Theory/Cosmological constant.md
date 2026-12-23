@@ -9,14 +9,17 @@ the **cosmological constant** $\Lambda$ is the only other tensor combination con
 $$G_{\mu\nu} + \Lambda g_{\mu\nu} = 8\pi G T_{\mu\nu}$$
 
 equivalently, moving $\Lambda$ to the right side as a stress-energy contribution:
+
 $$G_{\mu\nu} = 8\pi G(T_{\mu\nu} + T^\Lambda_{\mu\nu})$$
 
 with:
+
 $$T^\Lambda_{\mu\nu} = -\frac{\Lambda}{8\pi G}g_{\mu\nu}$$
 
 ## as vacuum energy
 
 interpret $\Lambda$ as a fluid:
+
 $$\rho_\Lambda = \frac{\Lambda}{8\pi G}, \qquad p_\Lambda = -\rho_\Lambda$$
 
 properties:
@@ -29,6 +32,7 @@ properties:
 the cosmological constant is the only **conserved tensor** built from $g_{\mu\nu}$ (without derivatives) that can sit on the LHS of Einstein's equation. it has $\nabla^\mu(\Lambda g_{\mu\nu}) = \Lambda\nabla^\mu g_{\mu\nu} = 0$ trivially.
 
 so any consistent generalisation of Einstein's equation has at most:
+
 $$\alpha R_{\mu\nu} + \beta g_{\mu\nu} R + \gamma g_{\mu\nu} = \kappa T_{\mu\nu}$$
 
 with the constraint that the LHS be conserved. Bianchi forces $\alpha = -2\beta$, leaving one combination ($G_{\mu\nu}$) plus the $\Lambda$ piece. **two free parameters**: $G$ and $\Lambda$.
@@ -44,6 +48,7 @@ with the constraint that the LHS be conserved. Bianchi forces $\alpha = -2\beta$
 ## the value
 
 $$\Omega_\Lambda \approx 0.685, \qquad \rho_\Lambda \approx 6 \times 10^{-30}\,\text{g/cm}^3$$
+
 $$\Lambda \approx 1.1 \times 10^{-52}\,\text{m}^{-2}$$
 
 a **tiny** number compared to natural Planck-scale quantities. the **cosmological constant problem** is to explain why $\Lambda$ is $\sim 10^{120}$ times smaller than naive QFT estimates (Planck-energy quantum vacuum energy).

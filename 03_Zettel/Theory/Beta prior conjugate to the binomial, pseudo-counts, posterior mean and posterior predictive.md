@@ -19,8 +19,10 @@ tags:
 - Likelihood of $k$ heads in $n$ flips, $f(k\mid p,n) = \binom nk p^k(1-p)^{n-k}$.
 - Beta prior on $[0,1]$, $f(p\mid\alpha,\beta) = \dfrac{\Gamma(\alpha+\beta)}{\Gamma(\alpha)\Gamma(\beta)}\,p^{\alpha-1}(1-p)^{\beta-1}$. Slide 26 prints $(1-x^{\beta-1})$, the power belongs on $(1-x)$ (my check).
 - Multiply and read off the exponents, $p^{\alpha+k-1}(1-p)^{\beta+n-k-1}$, so
-$$P(p\mid k,n,\alpha,\beta) = {\rm Beta}(p\mid\alpha+k,\ \beta+n-k).$$
-Slide 33 writes "$a+k$" for $\alpha+k$ (my check).
+
+  $$P(p\mid k,n,\alpha,\beta) = {\rm Beta}(p\mid\alpha+k,\ \beta+n-k).$$
+
+  Slide 33 writes "$a+k$" for $\alpha+k$ (my check).
 - **Conjugate** means the posterior is in the same family as the prior. For $\alpha,\beta\ge1$ read them as pseudo-counts, $\alpha-1$ heads and $\beta-1$ tails already seen.
 
 ## Shapes worth knowing (slides 27 to 32, 42)
@@ -38,7 +40,9 @@ Slide 33 writes "$a+k$" for $\alpha+k$ (my check).
 
 ## Posterior predictive (slide 45)
 Probability of $j$ heads in $m$ future flips, averaging over the posterior,
+
 $$P(j\mid m,k,n,\alpha,\beta) = \binom mj\frac{B(k+j+\alpha,\ n-k+m-j+\beta)}{B(\alpha+k,\ \beta+n-k)}.$$
+
 Two heads in the next two flips, $P(2\mid2,80,200,1,1) = 0.162$ (my check 0.1620), against the plug-in MLE $(80/200)^2 = 0.16$. The Bayesian value is a little larger because it carries the spread of $p$ ($E[p^2] = E[p]^2 + {\rm Var}\,p$).
 
 ## Data against prior (slide 34)

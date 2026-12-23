@@ -15,6 +15,7 @@ GR's spacetime: **4D Lorentzian manifold**. 4D because three space + one time. L
 ## the metric
 
 a **metric tensor** $g_{\mu\nu}$ at each point of the manifold defines an inner product on the tangent space. it lets me compute lengths of vectors, angles between vectors, and the line element:
+
 $$ds^2 = g_{\mu\nu}\,dx^\mu dx^\nu$$
 
 this $ds^2$ is the **invariant proper interval** between nearby events. in flat spacetime (Minkowski), $g_{\mu\nu} = \eta_{\mu\nu} = {\rm diag}(-1, +1, +1, +1)$. in curved spacetime it's something else.

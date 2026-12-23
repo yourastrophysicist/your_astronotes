@@ -23,8 +23,11 @@ In many cosmological analyses (non-Gaussian fields, galaxy distributions with co
 ## The ABC posterior
 
 Treat the simulated data set $s$ as an extra variable,
+
 $$\pi_\epsilon(\theta, s \mid d) \propto \rho_\epsilon(d, s)\,\pi(s \mid \theta)\,\pi(\theta), \qquad \rho_\epsilon(d, s) = \mathbb 1\big[\Delta(d, s) \le \epsilon\big],$$
+
 with $\Delta$ a distance, for example Euclidean. Marginalising the simulations,
+
 $$\pi_\epsilon(\theta \mid d) = \int ds\,\pi_\epsilon(\theta, s \mid d) \propto \pi(\theta)\,P\big(\Delta(d, s) \le \epsilon \mid \theta\big).$$
 
 ## The two limits

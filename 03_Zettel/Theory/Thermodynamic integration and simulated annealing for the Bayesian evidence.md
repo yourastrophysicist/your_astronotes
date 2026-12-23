@@ -9,17 +9,25 @@ When the likelihood is not Gaussian and the models are not nested with one extra
 ## The annealed evidence
 
 Define, for a likelihood $\mathcal{L}(\vec\theta) \equiv p(\vec x \mid \vec\theta)$ and a normalised prior $\pi(\vec\theta)$,
+
 $$E(\lambda) = \int d\vec\theta\, \left[\mathcal{L}(\vec\theta)\right]^{\lambda} \pi(\vec\theta), \qquad 0 \leq \lambda \leq 1.$$
+
 The two ends are known.
+
 $$E(0) = \int d\vec\theta\, \pi(\vec\theta) = 1, \qquad E(1) = \int d\vec\theta\, \mathcal{L}(\vec\theta)\, \pi(\vec\theta) = \text{Bayesian evidence}.$$
 
 ## The identity
 
 Integrating the derivative of $\ln E$ between the two ends gives
+
 $$\int_0^1 \frac{d \ln E(\lambda)}{d\lambda}\, d\lambda = \ln E(1) - \ln E(0) = \ln(\text{evidence}).$$
+
 The derivative is computed with $d\mathcal{L}^{\lambda}/d\lambda = \ln\mathcal{L}\ \mathcal{L}^{\lambda}$.
+
 $$\frac{d \ln E}{d\lambda} = \frac{1}{E(\lambda)} \int d\vec\theta\, \ln\mathcal{L}\ \mathcal{L}^{\lambda} \pi = \frac{\int d\vec\theta\, \ln\mathcal{L}\ \mathcal{L}^{\lambda}\pi}{\int d\vec\theta\, \mathcal{L}^{\lambda}\pi} \equiv \langle \ln\mathcal{L} \rangle_{\lambda}$$
+
 This is the expectation of $\ln\mathcal{L}$ under the posterior with annealing parameter $\lambda$, the density proportional to $\mathcal{L}^{\lambda}\pi$. Therefore
+
 $$\boxed{\ln(\text{evidence}) = \int_0^1 \langle \ln\mathcal{L} \rangle_{\lambda}\, d\lambda}$$
 
 ## The algorithm

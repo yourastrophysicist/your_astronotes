@@ -16,6 +16,7 @@ an electron in a hydrogenic atom is labelled by:
 related: total angular momentum quantum number for one electron, $j = \ell + s$ (with $-j \le m_j \le j$).
 
 magnitudes:
+
 $$\lvert \vec L\rvert = \sqrt{\ell(\ell+1)}\,\hbar, \quad \lvert \vec S\rvert = \sqrt{s(s+1)}\,\hbar, \quad \lvert \vec J\rvert = \sqrt{j(j+1)}\,\hbar$$
 
 ## Pauli exclusion
@@ -25,7 +26,9 @@ no two electrons in the same atom can have the same set $(n, \ell, m_\ell, s)$. 
 ## electron configurations
 
 write down the occupied shells, e.g. for Na ($Z = 11$):
+
 $$1s^2\,2s^2\,2p^6\,3s^1$$
+
 the **core** ($1s^2 2s^2 2p^6$) has all closed shells; the **valence electron** ($3s^1$) controls the spectrum.
 
 ## multi-electron coupling: LS vs jj
@@ -34,7 +37,9 @@ once you have multiple valence electrons, their angular momenta can couple in tw
 
 ### Russell-Saunders (LS coupling)
 spin-spin and orbit-orbit couplings dominate over spin-orbit:
+
 $$\vec L = \sum_i \vec\ell_i, \quad \vec S = \sum_i \vec s_i, \quad \vec J = \vec L + \vec S$$
+
 appropriate for **light atoms** ($Z \lesssim 30$). this is what 99% of stellar spectroscopy uses.
 
 ### jj coupling
@@ -45,14 +50,16 @@ most astronomical spectra use LS notation; jj is reserved for the heaviest eleme
 ## the result: term states and term symbols
 
 in LS coupling, the state of an atom with multiple electrons is fully described by $L, S, J$. each $(L, S)$ pair is called a **term**, and is split into $J$-sublevels by spin-orbit coupling. notation:
+
 $$n^{(2S+1)}L_J^{p}$$
+
 read as "principal $n$, multiplicity $2S+1$, term letter $L$, sublevel $J$, parity $p$" (see [[Atomic term symbols]]).
 
 ## examples
 
-- **H ground**: $1s^1$, $L = 0$, $S = 1/2$, $J = 1/2$ $\to$ $1\,^2S_{1/2}^e$.
-- **Na ground**: valence electron $3s^1$, same as H above $\to$ $3\,^2S_{1/2}^e$.
-- **He ground**: $1s^2$, $L = 0$, $S = 0$, $J = 0$ $\to$ $1\,^1S_0^e$.
+- **H ground**: $1s^1$, $L = 0$, $S = 1/2$, $J = 1/2$ $\to$ $1\,{}^2S_{1/2}^e$.
+- **Na ground**: valence electron $3s^1$, same as H above $\to$ $3\,{}^2S_{1/2}^e$.
+- **He ground**: $1s^2$, $L = 0$, $S = 0$, $J = 0$ $\to$ $1\,{}^1S_0^e$.
 - **C ground**: $2p^2$, $^3P_0$ via Hund's rules.
 
 <!-- spec-figures -->

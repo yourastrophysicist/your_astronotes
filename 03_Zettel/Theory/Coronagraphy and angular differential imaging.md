@@ -20,7 +20,9 @@ residual optical aberrations on the telescope mirrors create coherent interferen
 
 1. **Angular Differential Imaging (ADI)**:
    the telescope rotator is disabled in alt-azimuth mount mode ("pupil tracking"). the instrumental speckle pattern remains fixed with respect to the detector, while the field of view (and any true companion) rotates with the parallactic angle $\theta(t)$:
+
    $$I_i(\mathbf{x}) = S(\mathbf{x}) + P(\mathcal{R}_{\theta_i}(\mathbf{x}))$$
+
    constructing a reference PSF via median filtering or Principal Component Analysis (PCA / KLIP algorithm) and subtracting it reveals the companion.
 2. **Spectral Differential Imaging (SDI)**:
    bifurcates light across a molecular absorption edge (e.g. the $1.6\text{ }\mu\text{m}$ methane $\text{CH}_4$ bandhead). the planet appears in one filter and disappears in the adjacent filter, while speckle radial scaling follows $\lambda$.

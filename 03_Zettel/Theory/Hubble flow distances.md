@@ -7,6 +7,7 @@ at $z \gtrsim 0.01$, peculiar velocities are small compared to cosmic recession,
 ## the redshift definition
 
 observed wavelength shift of a known emission/absorption line:
+
 $$\boxed{\, z = \frac{\lambda_{\rm obs} - \lambda_{\rm rest}}{\lambda_{\rm rest}} \,}$$
 
 from special relativity (Cassata slide 46), $1 + z = \sqrt{\frac{1 + v/c}{1 - v/c}}$, reducing to $v \approx cz$ for $v/c \ll 1$ ($z \ll 1$). example: $H\alpha$ rest at $656.3$ nm observed at $721.9$ nm gives $z = 0.10$, $v \approx 30\,000$ km/s.
@@ -16,6 +17,7 @@ from special relativity (Cassata slide 46), $1 + z = \sqrt{\frac{1 + v/c}{1 - v/
 $$v = H_0\, d \quad\Rightarrow\quad d[\text{Mpc}] \approx \frac{cz}{H_0}$$
 
 in terms of distance modulus (Cassata slide 55, fixed in 2026 for $d$ in Mpc):
+
 $$DM = 5\log_{10}(d[\text{pc}]) - 5 = 5\log_{10}\!\left(\frac{cz}{H_0}\right) + 25$$
 
 ![obs26 dist-55](../../assets/images/obs26_dist-55.png)
@@ -24,11 +26,13 @@ $$DM = 5\log_{10}(d[\text{pc}]) - 5 = 5\log_{10}\!\left(\frac{cz}{H_0}\right) + 
 with current values $H_0 \approx 67.5$ to $73$ km/s/Mpc (Cassata slide 56; a 10% error on $H_0$ produces a 10% error on $d$ and a 20% error on $L$ via $\Delta L/L = 2\Delta d/d$). Hubble's 1929 estimate was $H_0 = 500$ km/s/Mpc due to underestimated distances (slide 51).
 
 worked example: $z = 0.10$, $H_0 = 70$ km/s/Mpc:
+
 $$d \approx \frac{(3 \times 10^5)(0.10)}{70} = 429\,\text{Mpc}$$
 
 ## age of the Universe from $H_0$ (Cassata slide 62)
 
 order of magnitude (constant expansion rate): $t_H = 1/H_0 \approx 14.0$ Gyr for $H_0 = 70$ km/s/Mpc (or $9.78 \times 10^9\,h^{-1}$ yr, slide 65). exact age in FLRW cosmology:
+
 $$t_0 = \frac{1}{H_0}\int_0^\infty \frac{dz}{(1+z)E(z)}$$
 
 ## the Hubble diagram
@@ -51,6 +55,7 @@ historical: Hubble's original 1929 plot reached $\sim 2$ Mpc with very large sca
 
 ### high $z$ ($z \gtrsim 0.1$)
 **cosmology matters**. the simple Doppler $v = cz$ breaks. proper relation:
+
 $$d_L(z) = (1+z)\,\frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}\quad\text{(flat $\Lambda$CDM)}$$
 
 so $d_L$ now depends on $\Omega_m, \Omega_\Lambda, w$, the very things we want to measure. SN Ia at $z \sim 1$ provide the cosmological constraints.
@@ -66,6 +71,7 @@ at $z = 1$, naive $v = cz = c$ would suggest the source is moving at the speed o
 ## peculiar velocities and the Hubble flow frame
 
 the **Hubble flow** is the smooth expansion-only velocity field. observed velocities deviate by the **peculiar velocity**:
+
 $$v_{\rm obs} = H_0 d + v_{\rm pec}$$
 
 peculiar velocities reflect the gravitational potential of the local universe (large-scale structure pulling galaxies). the Local Group, in particular, falls toward the Virgo cluster (and the Great Attractor) at $\sim 600$ km/s.

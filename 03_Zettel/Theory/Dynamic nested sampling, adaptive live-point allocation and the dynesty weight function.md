@@ -29,7 +29,7 @@ In static nested sampling with constant $K$, the logarithmic prior-volume step i
 
 Dynamic Nested Sampling (Higson et al. 2017, arXiv:1704.03459) starts with a baseline run and iteratively adds new strands inside specific likelihood intervals $[\mathcal{L}_{\min}^{(m)}, \mathcal{L}_{\max}^{(m)}]$, changing the active live-point count $K_i$ over prior volume ($\Delta\ln X_i \approx 1/K_i$):
 - **Constant or increasing $K$** ($K_{i+1} \ge K_i$): prior shrinkage follows $T_{i+1} \sim \mathrm{Beta}(K_{i+1}, 1)$, giving $\ln(K_i / (K_i + 1))$.
-- **Decreasing $K$** ($K_{i+j} < K_i$): when leaving a high-$K$ region, the dropped live points shrink uniformly via order statistics $U_{(K_i)}, \dots, U_{(K_i - j + 1)}$ with terms $\ln\!\big((K - j + 1)/(K - j + 2)\big)$ (note SL136 accidentally leaves the label `"Constant/Increasing"` on this decreasing branch; SL138 writes the full sum).
+- **Decreasing $K$** ($K_{i+j} < K_i$): when leaving a high-$K$ region, the dropped live points shrink uniformly via order statistics $U_{(K_i)}, \dots, U_{(K_i - j + 1)}$ with terms $\ln\\!\big((K - j + 1)/(K - j + 2)\big)$ (note SL136 accidentally leaves the label `"Constant/Increasing"` on this decreasing branch; SL138 writes the full sum).
 
 ---
 

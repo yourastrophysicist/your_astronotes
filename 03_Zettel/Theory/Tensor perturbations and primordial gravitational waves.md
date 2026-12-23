@@ -19,20 +19,27 @@ Unlike scalar perturbations, tensor perturbations do not couple to the scalar po
 ## key derivation & equations
 
 The spatial metric perturbation is:
+
 $$g_{ij} = a^2(t)\left[\delta_{ij} + h_{ij}(t, \vec{x})\right]$$
+
 with $\delta^{ij}h_{ij} = 0$ and $\partial^i h_{ij} = 0$.
 
 Expanding in polarization states $h_{ij} = h_+ e_{ij}^+ + h_\times e_{ij}^\times$, each mode obeys:
+
 $$h_k'' + 2\frac{a'}{a} h_k' + k^2 h_k = 0$$
 
 Defining canonically normalized variables $v_k = \frac{a M_{\rm Pl}}{2} h_k$:
+
 $$v_k'' + \left(k^2 - \frac{a''}{a}\right) v_k = 0$$
 
 Quantizing in the Bunch-Davies vacuum yields the tensor power spectrum (summed over both polarizations):
+
 $$\mathcal{P}_T(k) \equiv 2 \times \frac{k^3}{2\pi^2}\lvert h_k\rvert^2 = \frac{2}{\pi^2}\frac{H^2}{M_{\rm Pl}^2}\Bigg\vert_{k=aH} = \frac{2}{3\pi^2}\frac{V}{M_{\rm Pl}^4}\Bigg\vert_{k=aH}$$
 
 ### Tensor spectral index $n_T$
+
 $$\mathcal{P}_T(k) = A_t \left(\frac{k}{k_0}\right)^{n_T}$$
+
 $$n_T \equiv \frac{d\ln\mathcal{P}_T}{d\ln k} = \frac{1}{H}\frac{d\ln H^2}{dt} = 2\frac{\dot{H}}{H^2} = -2\epsilon$$
 
 The tensor spectrum is strictly red-tilted ($n_T < 0$).

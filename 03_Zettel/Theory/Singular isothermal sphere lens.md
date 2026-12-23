@@ -3,6 +3,7 @@ layout: "default"
 title: "Singular isothermal sphere lens"
 ---
 the **singular isothermal sphere (SIS)** is the lens model with $\rho \propto r^{-2}$. its deflection angle does not depend on the impact parameter, so its Einstein radius is fixed by the velocity dispersion alone:
+
 $$\hat\alpha = 4\pi\frac{\sigma_v^2}{c^2}, \qquad \theta_E = 4\pi\frac{\sigma_v^2}{c^2}\frac{D_{DS}}{D_S}$$
 
 ## definition
@@ -23,7 +24,9 @@ the notes' route, [2.35]-[2.39]:
 
 1. **hydrostatic equilibrium**: $dp/dr = -GM\rho/r^2$ with $dM/dr = 4\pi r^2\rho$ ([2.35]). multiply by $r^2/\rho$ and differentiate.
 2. **isothermal equation of state**: $p = \rho kT/\mu$, with $kT/\mu = \sigma_v^2$ (notes: $kT = \mu\langle v_\parallel^2\rangle$). this gives the Lane-Emden form ([2.36])
-$$\frac{d}{dr}\left(r^2\frac{d\ln\rho}{dr}\right) = -\frac{4\pi G}{\sigma_v^2}\,r^2\rho .$$
+
+   $$\frac{d}{dr}\left(r^2\frac{d\ln\rho}{dr}\right) = -\frac{4\pi G}{\sigma_v^2}\,r^2\rho .$$
+
 3. **power-law solution** valid at large $r$ ([2.37]): try $\rho = K_0/r^2$. the left side is $d(-2r)/dr = -2$, the right side $-4\pi G K_0/\sigma_v^2$, so $K_0 = \sigma_v^2/(2\pi G)$ (my check).
 4. **project** along the line of sight with $z = p\tan\vartheta$: $\Sigma(p) = 2\int_0^\infty \rho\,dz = \pi K_0/p = \sigma_v^2/(2Gp)$.
 5. **enclosed mass**: $M(< p) = \int_0^p 2\pi p'\Sigma\,dp' = \pi\sigma_v^2 p/G$. it grows linearly, so $M/p$ is constant.

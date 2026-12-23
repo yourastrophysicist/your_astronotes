@@ -29,9 +29,11 @@ homogeneity and isotropy mean the spatial slices $\Sigma_t$ at fixed cosmic time
 - **negatively curved** ($k = -1$): $H^3$, the hyperboloid embedded in Lorentzian $\mathbb R^{1,3}$
 
 after rescaling and choosing spherical coordinates, all three line elements unify to
+
 $$d\ell^2 = a^2 \left[\frac{dr^2}{1 - kr^2} + r^2 d\Omega^2\right]$$
 
 then the full spacetime metric is just $ds^2 = dt^2 - d\ell^2$ with $a$ allowed to depend on $t$:
+
 $$ds^2 = dt^2 - a^2(t) \gamma_{ij}\, dx^i dx^j$$
 
 (Baumann §1.1.)
@@ -43,14 +45,17 @@ $$ds^2 = dt^2 - a^2(t) \gamma_{ij}\, dx^i dx^j$$
 ## comoving vs physical coordinates
 
 a comoving coordinate $r$ stays fixed for an observer following the Hubble flow. the **physical distance** to that observer is
+
 $$d_{\rm phys}(t) = a(t) \cdot r$$
 
 so as the universe expands, physical distances grow even though comoving distances stay fixed. this is the famous "raisin bread" picture: galaxies are like raisins; the dough is the comoving grid; the dough expanding is $a(t)$ growing.
 
 physical velocity:
+
 $$v^i_{\rm phys} = \frac{d x^i_{\rm phys}}{dt} = a(t)\dot x^i + \dot a x^i = v^i_{\rm pec} + H x^i_{\rm phys}$$
 
 with the **Hubble parameter**
+
 $$\boxed{\,H \equiv \frac{\dot a}{a}\,}$$
 
 so total physical velocity = peculiar velocity (motion through the cosmic substrate) + Hubble flow.
@@ -60,14 +65,17 @@ so total physical velocity = peculiar velocity (motion through the cosmic substr
 ## conformal time
 
 it is useful to redefine time so that the metric becomes conformally flat:
+
 $$d\tau = \frac{dt}{a(t)}$$
 
 then the FRW line element becomes
+
 $$ds^2 = a^2(\tau)\left[d\tau^2 - (d\chi^2 + S_k^2(\chi)\,d\Omega^2)\right]$$
 
 where $\chi$ is a redefined radial coordinate and $S_k(\chi) = \sin\chi$ ($k=+1$), $\chi$ ($k=0$), $\sinh\chi$ ($k=-1$).
 
 this is the **conformal metric**. since light travels along null geodesics ($ds^2 = 0$), and the prefactor $a^2(\tau)$ is conformal, light propagation in FRW is the same as in flat Minkowski if I first transform to conformal time. along a radial null geodesic:
+
 $$\Delta \tau = \Delta \chi$$
 
 useful for horizon arguments (see [[Standard model problems]] and [[Inflation overview]]).
@@ -77,9 +85,11 @@ useful for horizon arguments (see [[Standard model problems]] and [[Inflation ov
 ## the scale factor convention
 
 a convenient convention: set the scale factor to unity *today*:
+
 $$a_0 \equiv a(t_0) \equiv 1$$
 
 then $a(t)$ is dimensionless and $r$ inherits dimensions of length. and the relation to redshift is clean:
+
 $$1 + z = \frac{a_0}{a(t_e)} = \frac{1}{a(t_e)}$$
 
 so the universe was half its present size at $z = 1$, a third its present size at $z = 2$, etc.

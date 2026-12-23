@@ -7,7 +7,9 @@ a **Killing vector** is a vector field $\xi^\mu$ that generates a **symmetry of 
 ## the Killing equation
 
 a vector field $\xi^\mu$ is a Killing vector iff:
+
 $$\boxed{\, \nabla_\mu \xi_\nu + \nabla_\nu \xi_\mu = 0 \,}$$
+
 (the "Killing equation"). equivalently, the Lie derivative of the metric along $\xi$ vanishes: $\mathcal L_\xi g_{\mu\nu} = 0$.
 
 physically: the metric "doesn't change" as you flow along $\xi$. so $\xi$ generates a continuous symmetry of the spacetime.
@@ -15,6 +17,7 @@ physically: the metric "doesn't change" as you flow along $\xi$. so $\xi$ genera
 ## the conservation law
 
 if $\xi^\mu$ is Killing and $\dot x^\mu$ is the tangent to a geodesic, then $\xi_\mu\dot x^\mu$ is **conserved** along the geodesic:
+
 $$\frac{d}{d\lambda}(\xi_\mu \dot x^\mu) = \dot x^\nu \nabla_\nu(\xi_\mu \dot x^\mu) = (\nabla_\nu \xi_\mu)\dot x^\mu \dot x^\nu + \xi_\mu \nabla_\nu \dot x^\mu \dot x^\nu = 0$$
 
 (first term: vanishes by the Killing equation, since $\dot x \dot x$ is symmetric. second term: vanishes by the geodesic equation.)

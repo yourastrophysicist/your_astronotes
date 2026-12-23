@@ -4,6 +4,7 @@ title: "Malavolta 02 - Flat Field Analysis and Sensitivity Mapping"
 ---
 # Malavolta 02 — Flat Field Analysis and Sensitivity Mapping
 
+
 > **Prof source**: lecture02_flat_analysis.pdf (16 pp.)
 
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
@@ -13,6 +14,7 @@ title: "Malavolta 02 - Flat Field Analysis and Sensitivity Mapping"
 
 ## Physical Origin of Flat Field Inhomogeneities
 
+
 In an ideal optical system, a uniformly illuminated entrance pupil produces identical photo-charge in every pixel. In actual telescopes, raw images exhibit significant spatial modulation due to three distinct physical phenomena:
 1. **Pixel-to-Pixel Quantum Efficiency Variations (PRNU)**: microscopic variations in pixel area, dopant concentration, and surface reflectance (1?3% rms).
 2. **Optical Vignetting**: geometric light loss toward the edges of the focal plane caused by finite mirror and baffle apertures, typically scaling as $\cos^4 \theta$.
@@ -21,6 +23,7 @@ In an ideal optical system, a uniformly illuminated entrance pupil produces iden
 ---
 
 ## Flat Field Acquisition Techniques
+
 
 Astronomers obtain flat field calibrations through three primary techniques:
 
@@ -34,18 +37,28 @@ Astronomers obtain flat field calibrations through three primary techniques:
 
 ## Master Flat Construction Algorithm
 
+
 Raw flat field frames contain the additive bias offset, which must be subtracted prior to stacking.
 
 ### 1. Bias Subtraction of Individual Flats
+
+
 For each raw flat frame $F_{i, \text{raw}}$:
+
 $$F_i(x, y) = F_{i, \text{raw}}(x, y) - \text{MasterBias}(x, y)$$
 
 ### 2. Median Stacking
+
+
 To eliminate cosmic rays and transient electronic glitches across $N$ flat frames:
+
 $$F_{\text{stack}}(x, y) = \text{median}\left( \{ F_i(x, y) \}_{i=1}^N \right)$$
 
 ### 3. Normalization
+
+
 The master flat must have a global median of unity so that dividing a science image by the flat preserves its original photometric flux scale:
+
 $$\text{MasterFlat}_{\text{norm}}(x, y) = \frac{F_{\text{stack}}(x, y)}{\text{median}(F_{\text{stack}})}$$
 
 Python implementation:
@@ -66,12 +79,19 @@ master_flat_norm = master_flat / np.median(master_flat)
 
 ## Shutter Shading Effect and Non-Linearity
 
+
 ### The Shutter Shading Effect
+
+
 Mechanical iris and leaf shutters require finite time (typically 10?50 ms) to open and close. For short exposure times ($t_{\text{exp}} < 2?3\text{ s}$), the central region of the CCD is exposed longer than the corners:
+
 $$t_{\text{eff}}(x, y) = t_{\text{nominal}} + \Delta t_{\text{shutter}}(x, y)$$
+
 - **Rule**: flat field exposures must have sufficiently long durations ($t_{\text{exp}} \ge 5?10\text{ s}$) so that shutter travel time accounts for less than $0.1\%$ of the exposure.
 
 ### Linearity Limits
+
+
 Flat fields must be exposed within the strict linear regime of the detector:
 - Too low ($< 5,000\text{ ADU}$): contaminated by bias residual errors.
 - Too high ($> 40,000?50,000\text{ ADU}$): enters the non-linear full-well saturation regime where charges bleed and electrons recombine.
@@ -81,26 +101,29 @@ Flat fields must be exposed within the strict linear regime of the detector:
 
 ## Spatial Diagnostics of the Normalized Flat
 
+
 1. **Radial Vignetting Profile**: plotting pixel value as a function of radial distance from the optical center $r = \sqrt{(x - x_0)^2 + (y - y_0)^2}$.
 2. **Dust Donut Identification**: annular features with central bright spots caused by Fresnel diffraction around dust grains. The radius of the shadow relates to the distance $z$ of the optical surface from the detector:
-$$r_{\text{donut}} \approx \frac{z}{2 \cdot f/\#}$$
+
+   $$r_{\text{donut}} \approx \frac{z}{2 \cdot f/\#}$$
+
 3. **Master Flat Uncertainty**:
-$$\sigma_{\text{MasterFlat}_{\text{norm}}}(x, y) \approx \frac{1.253}{\sqrt{N}} \frac{\sigma(F_{\text{stack}}(x,y))}{\text{median}(F_{\text{stack}})}$$
+
+   $$\sigma_{\text{MasterFlat}_{\text{norm}}}(x, y) \approx \frac{1.253}{\sqrt{N}} \frac{\sigma(F_{\text{stack}}(x,y))}{\text{median}(F_{\text{stack}})}$$
 
 ---
 
 ## Related Notes
+
+
 - [[Flat Field Frame and Pixel Response Non-Uniformity]]
 - [[Full Well Capacity and Charge Saturation]]
 - [[Malavolta 03 - Science Frame Correction and Error Propagation]]
 - [[Laboratory Exercise - Flat Field Processing and PRNU Mapping]]
 
-
-
 ## Linked References
+
 
 - [[Laboratory Exercise - Flat Field Processing and PRNU Mapping]]
 - [[Flat Field Frame and Pixel Response Non-Uniformity]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

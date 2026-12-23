@@ -8,21 +8,21 @@ title: "Sodium and alkalis"
 
 Na ($Z = 11$): configuration $[Ne] 3s^1 = 1s^2 2s^2 2p^6 3s^1$. only the $3s^1$ electron is "active." the spectrum is just the H-like spectrum of a single electron with $Z_{\rm eff} \approx 1.84$ (effective charge after core screening, slightly above 1 because of incomplete screening).
 
-ground state: $3\,^2S_{1/2}^e$.
+ground state: $3\,{}^2S_{1/2}^e$.
 
 low-lying excited states:
 | level | $n^{2S+1}L_J$ | energy (eV) |
 |---|---|---|
-| $3s^1$ ground | $3\,^2S_{1/2}^e$ | 0 |
-| $3p^1$ | $3\,^2P^o_{1/2}$, $3\,^2P^o_{3/2}$ | $2.10$ to $2.10$ (D-doublet) |
-| $4s^1$ | $4\,^2S_{1/2}^e$ | 3.19 |
-| $3d^1$ | $3\,^2D^e_{3/2}$, $3\,^2D^e_{5/2}$ | 3.62 |
+| $3s^1$ ground | $3\,{}^2S_{1/2}^e$ | 0 |
+| $3p^1$ | $3\,{}^2P^o_{1/2}$, $3\,{}^2P^o_{3/2}$ | $2.10$ to $2.10$ (D-doublet) |
+| $4s^1$ | $4\,{}^2S_{1/2}^e$ | 3.19 |
+| $3d^1$ | $3\,{}^2D^e_{3/2}$, $3\,{}^2D^e_{5/2}$ | 3.62 |
 
 ## the famous D-doublet
 
 the $3p \to 3s$ transition is split by spin-orbit into:
-- **D$_2$**: $3\,^2P_{3/2}^o \to 3\,^2S_{1/2}^e$, $\lambda = 5889.95$ Å.
-- **D$_1$**: $3\,^2P_{1/2}^o \to 3\,^2S_{1/2}^e$, $\lambda = 5895.94$ Å.
+- **D$_2$**: $3\,{}^2P_{3/2}^o \to 3\,{}^2S_{1/2}^e$, $\lambda = 5889.95$ Å.
+- **D$_1$**: $3\,{}^2P_{1/2}^o \to 3\,{}^2S_{1/2}^e$, $\lambda = 5895.94$ Å.
 
 separation: $\sim 6$ Å, easily resolved at $R \gtrsim 1000$. seen as **absorption** in solar-type and cooler stars (very strong in K and M because Na not yet ionised), as **emission** in solar prominences, sodium streetlights, and lunar exospheres.
 

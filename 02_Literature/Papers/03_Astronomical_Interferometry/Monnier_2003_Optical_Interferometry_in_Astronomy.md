@@ -20,25 +20,34 @@ Monnier reviews the theoretical foundations and practical implementation of grou
 
 ## Key Equations & Theoretical Framework
 **Van Cittert-Zernike theorem**: the fundamental postulate connecting the complex visibility measured by a two-element interferometer to the sky brightness distribution, valid for a spatially incoherent, quasi-monochromatic source under the Fraunhofer (far-field) approximation:
+
 $$\mathcal{V}(u,v) = \frac{\iint I(l,m)\, e^{-2\pi i(ul+vm)}\, dl\, dm}{\iint I(l,m)\, dl\, dm}$$
+
 where:
 - $I(l,m)$ is the sky brightness distribution in direction cosines $(l,m)$ relative to the phase center
 - $(u,v) = (B_x,B_y)/\lambda$ are the baseline coordinates projected onto the plane perpendicular to the line of sight, in units of wavelength
 - $\mathcal{V}(u,v)$ is the normalized complex visibility (coherence function), $\lvert\mathcal{V}\rvert\le 1$
 
 The **fringe contrast** observed at the interferometer output directly measures $\lvert\mathcal{V}\rvert$:
+
 $$\mathcal{V}_{\mathrm{contrast}} = \frac{I_{\max}-I_{\min}}{I_{\max}+I_{\min}} = |\mathcal{V}(u,v)|$$
 
 **Atmospheric phase corruption**: turbulent, time-variable refractive-index fluctuations along each telescope's line of sight impose a random phase error $\theta_i(t)$ at station $i$; the measured visibility phase on baseline $ij$ is corrupted as
+
 $$\phi_{ij}^{\mathrm{meas}} = \phi_{ij}^{\mathrm{true}} + \theta_i - \theta_j$$
+
 with atmospheric coherence time $\tau_0 \approx 0.314\, r_0/v_{\mathrm{wind}}$ (Fried parameter $r_0$) setting the timescale over which $\theta_i$ decorrelates by $\sim1$ rad.
 
 **Closure phase** (Jennison 1958), constructed by summing the measured phases around a closed triangle of three stations $i,j,k$:
+
 $$\Phi_{ijk} = \phi_{ij}^{\mathrm{meas}} + \phi_{jk}^{\mathrm{meas}} + \phi_{ki}^{\mathrm{meas}} = \phi_{ij}^{\mathrm{true}}+\phi_{jk}^{\mathrm{true}}+\phi_{ki}^{\mathrm{true}}$$
+
 since the station-based terms $(\theta_i-\theta_j)+(\theta_j-\theta_k)+(\theta_k-\theta_i) \equiv 0$ identically — the closure phase is therefore **immune to any station-based (atmospheric or instrumental) phase error**, regardless of its magnitude, and retains only the true source-structure phase information.
 
 **Closure amplitude**, the analogous quantity immune to station-based gain errors $g_i$, formed from four stations:
+
 $$A_{1234} = \frac{|V_{12}|\,|V_{34}|}{|V_{13}|\,|V_{24}|} = \frac{|V_{12}^{\mathrm{true}}|\,|V_{34}^{\mathrm{true}}|}{|V_{13}^{\mathrm{true}}|\,|V_{24}^{\mathrm{true}}|}$$
+
 since each measured $\lvert V_{ij}^{\mathrm{meas}}\rvert = g_i g_j \lvert V_{ij}^{\mathrm{true}}\rvert$ and the $g_i$ factors cancel exactly in the ratio.
 
 **Counting argument**: for $N$ telescopes, there are $N(N-1)/2$ baselines but only $(N-1)(N-2)/2$ independent closure phases and $N(N-3)/2$ independent closure amplitudes — the remaining degrees of freedom are precisely the $N-1$ (phase) and $N$ (amplitude) station-based nuisance parameters removed by closure quantities.

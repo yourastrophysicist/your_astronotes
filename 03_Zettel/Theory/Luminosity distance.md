@@ -3,7 +3,9 @@ layout: "default"
 title: "Luminosity distance"
 ---
 the **luminosity distance** $d_L$ is the distance that makes the inverse-square law hold between the **intrinsic (bolometric) luminosity** $L$ of a source and its **observed (bolometric) flux** $S$:
+
 $$S = \frac{L}{4\pi d_L^2}$$
+
 it is the distance of every standard candle, SN Ia above all.
 
 ## definition
@@ -11,7 +13,9 @@ it is the distance of every standard candle, SN Ia above all.
 Wikipedia ([Luminosity distance](https://en.wikipedia.org/wiki/Luminosity_distance)): "Luminosity distance $D_L$ is defined in terms of the relationship between the absolute magnitude $M$ and apparent magnitude $m$ of an astronomical object."
 
 the professor (notes Section 0, p. 0.23, eq. (0.24); Rodighiero slides, Chapter 0, slides 36, 41-43): "the one relating observed flux and intrinsic luminosity",
+
 $$d_L = \left(\frac{L}{4\pi S}\right)^{1/2} \quad (0.24)$$
+
 with $L$ the source luminosity and $S$ the flux.
 
 ## the formula
@@ -19,6 +23,7 @@ with $L$ the source luminosity and $S$ the flux.
 $$\boxed{\, d_L = r_0(1+z) = d_M(1+z) = d_A(1+z)^2 \,} \quad (0.28)$$
 
 flat case:
+
 $$d_L(z) = (1+z)\frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}$$
 
 ## the derivation (notes pp. 0.25-0.26)
@@ -29,11 +34,15 @@ $$d_L(z) = (1+z)\frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega
 assumptions: put the **source** at the origin and the observer at $r_0$ (the RW metric is homogeneous, so this is allowed); isotropic emission.
 
 1. **collecting area seen from the source.** the telescope area, measured today, is
-$$dA = r_0\,d\theta\cdot r_0\sin\theta\,d\phi = r_0^2\,d\Omega$$
-(with $a(t_0) = 1$, so proper and comoving agree at reception).
+
+   $$dA = r_0\,d\theta\cdot r_0\sin\theta\,d\phi = r_0^2\,d\Omega$$
+
+   (with $a(t_0) = 1$, so proper and comoving agree at reception).
 2. **fraction of the energy.** a unit area, $dA = 1$, collects the fraction $d\Omega/4\pi = 1/(4\pi r_0^2)$ of the emitted power. in a static space that would be the flux.
 3. **two redshift factors.** each photon arrives with energy lowered by $1+z$, and the arrival rate is lowered by $1+z$ (time dilation of $dt_0 = (1+z)dt_e$, from the redshift derivation). so
-$$S = \frac{L}{4\pi d_L^2} = \frac{L}{4\pi r_0^2}\cdot\frac{1}{(1+z)^2}$$
+
+   $$S = \frac{L}{4\pi d_L^2} = \frac{L}{4\pi r_0^2}\cdot\frac{1}{(1+z)^2}$$
+
 4. **read off** $d_L = r_0(1+z)$, (0.28). with $d_A = r_0/(1+z)$ from (0.27), $d_L = d_A(1+z)^2$.
 
 **checks.** low $z$: $d_L \approx cz/H_0$. the ratio $d_L/d_A = (1+z)^2$ is independent of the cosmology (Etherington reciprocity): at $z \approx 1000$ the two differ by $10^6$ (notes p. 0.30).
@@ -43,6 +52,7 @@ slide 42 labels the two factors explicitly: "decrease of the energy of the photo
 ## Taylor expansion
 
 $$d_L = \frac{c}{H_0}\left[z + \frac{1 - q_0}{2}\,z^2 + \dots\right]$$
+
 the $z^2$ term measures the [[Deceleration parameter]]: for $q_0 < 0$ sources are farther, hence fainter, than in a decelerating model.
 
 ## benchmark values
@@ -67,7 +77,9 @@ so a SN Ia at $z = 1$ with $M = -19.3$ has $m \approx 24.9$ (before any K-correc
 ## monochromatic fluxes
 
 (0.24) is bolometric. for a flux density at observed frequency $\nu_0$ the notes write (p. 0.26)
+
 $$S(\nu_0) = \frac{L(\nu_e)(1+z)}{4\pi d_L^2}, \qquad \nu_e = \nu_0(1+z)$$
+
 the extra $(1+z)$ is the compression of the frequency interval, $d\nu_e = (1+z)d\nu_0$. the difference between $L(\nu_e)$ and $L(\nu_0)$ is the [[K-correction]].
 
 ## the SN Ia Hubble diagram

@@ -41,43 +41,71 @@ The Kahn-Woltjer timing argument remains one of the most elegant analytical deri
 
 ### The Equation of Motion
 Let $r(t)$ be the physical separation between the centers of mass of the Milky Way and Andromeda at cosmic time $t$. The relative equation of motion is
+
 $$\frac{d^2 r}{dt^2} = -\frac{G M_{\rm tot}}{r^2}$$
+
 where $M_{\rm tot} \equiv M_{\rm MW} + M_{\rm M31}$.
 
 ### First Integral of Motion (Energy Conservation)
 Multiplying both sides by the relative velocity $\dot{r} = \frac{dr}{dt}$
+
 $$\dot{r} \ddot{r} = -\frac{G M_{\rm tot}}{r^2} \dot{r} \implies \frac{d}{dt}\left[ \frac{1}{2}\dot{r}^2 \right] = \frac{d}{dt}\left[ \frac{G M_{\rm tot}}{r} \right]$$
+
 Integrating with respect to time yields the specific orbital energy $E$
+
 $$\frac{1}{2} \left(\frac{dr}{dt}\right)^2 - \frac{G M_{\rm tot}}{r} = E$$
+
 Because the orbit is gravitationally bound, the total energy is negative ($E < 0$). We define the semi-major axis $a$ by
+
 $$E \equiv -\frac{G M_{\rm tot}}{2a}$$
+
 At maximum separation (turnaround, where $\dot{r} = 0$), $r_{\rm max} = 2a$.
 The energy equation becomes
+
 $$\left(\frac{dr}{dt}\right)^2 = 2 G M_{\rm tot} \left(\frac{1}{r} - \frac{1}{2a}\right) = \frac{G M_{\rm tot}}{a} \left(\frac{2a - r}{r}\right)$$
+
 Taking the square root
+
 $$\frac{dr}{dt} = \pm \sqrt{\frac{G M_{\rm tot}}{a}} \sqrt{\frac{2a - r}{r}}$$
+
 Separating variables
+
 $$\sqrt{\frac{r}{2a - r}} dr = \pm \sqrt{\frac{G M_{\rm tot}}{a}} dt$$
 
 ### Parametric Cycloid Solution
 To integrate the left-hand side without ambiguity, introduce the standard eccentric anomaly substitution
+
 $$r(\eta) = a (1 - \cos\eta)$$
+
 Differentiating with respect to the development angle $\eta$
+
 $$dr = a \sin\eta d\eta$$
+
 Evaluating the radical term
+
 $$\sqrt{\frac{r}{2a - r}} = \sqrt{\frac{a(1 - \cos\eta)}{2a - a(1 - \cos\eta)}} = \sqrt{\frac{1 - \cos\eta}{1 + \cos\eta}} = \sqrt{\frac{2\sin^2(\eta/2)}{2\cos^2(\eta/2)}} = \tan(\eta/2)$$
+
 Substituting into the separated differential equation
+
 $$\tan(\eta/2) \times (a \sin\eta d\eta) = a \times \frac{\sin(\eta/2)}{\cos(\eta/2)} \times [2\sin(\eta/2)\cos(\eta/2)] d\eta = 2a \sin^2(\eta/2) d\eta$$
+
 Using the half-angle identity $2\sin^2(\eta/2) = 1 - \cos\eta$
+
 $$a (1 - \cos\eta) d\eta = \sqrt{\frac{G M_{\rm tot}}{a}} dt$$
+
 Integrating both sides from the Big Bang ($t = 0, \eta = 0$) to time $t$
+
 $$a \int_0^\eta (1 - \cos\eta') d\eta' = \sqrt{\frac{G M_{\rm tot}}{a}} \int_0^t dt'$$
+
 $$a [\eta - \sin\eta] = \sqrt{\frac{G M_{\rm tot}}{a}} t$$
+
 Solving for time $t(\eta)$
+
 $$t(\eta) = \sqrt{\frac{a^3}{G M_{\rm tot}}} (\eta - \sin\eta)$$
 
 #### Velocity Formulation
 The relative radial velocity $v(t) = \frac{dr}{dt}$ is expressed using the chain rule
+
 $$v(\eta) = \frac{dr/d\eta}{dt/d\eta} = \frac{a \sin\eta}{\sqrt{\frac{a^3}{G M_{\rm tot}}} (1 - \cos\eta)} = \sqrt{\frac{G M_{\rm tot}}{a}} \frac{\sin\eta}{1 - \cos\eta}$$
 
 ---
@@ -86,51 +114,81 @@ $$v(\eta) = \frac{dr/d\eta}{dt/d\eta} = \frac{a \sin\eta}{\sqrt{\frac{a^3}{G M_{
 
 ### The Dimensionless Timing Equation
 Combining the expressions for separation $r(\eta)$, velocity $v(\eta)$, and cosmic time $t(\eta)$
+
 $$\frac{v t}{r} = \frac{\left[\sqrt{\frac{G M_{\rm tot}}{a}} \frac{\sin\eta}{1 - \cos\eta}\right] \times \left[\sqrt{\frac{a^3}{G M_{\rm tot}}} (\eta - \sin\eta)\right]}{a (1 - \cos\eta)} = \frac{\sin\eta (\eta - \sin\eta)}{(1 - \cos\eta)^2}$$
+
 Notice that this remarkable dimensionless ratio depends purely on the development angle $\eta$, independent of $a$, $G$, or $M_{\rm tot}$!
 
 ### Observational Input Parameters
 From modern space astrometry and radial velocity spectroscopy (van der Marel et al. 2012, 2019)
 - Physical separation at the present day ($t_0$)
+
   $$r = 780 \text{ kpc} = 2.407 \times 10^{24} \text{ cm}$$
+
 - Relative radial velocity of approach
+
   $$v = -123 \text{ km s}^{-1} = -1.23 \times 10^7 \text{ cm s}^{-1}$$
+
 - Cosmic age of the universe from Planck $\Lambda\text{CDM}$ cosmology
+
   $$t_0 = 13.79 \text{ Gyr} = 4.352 \times 10^{17} \text{ s}$$
 
 ### Numerical Calculation
 Evaluating the left-hand side of the timing equation
+
 $$\frac{v t_0}{r} = \frac{(-1.23 \times 10^7 \text{ cm s}^{-1}) \times (4.352 \times 10^{17} \text{ s})}{2.407 \times 10^{24} \text{ cm}} \approx -2.224$$
+
 Because the Milky Way and Andromeda have passed maximum turnaround separation ($r_{\rm max}$ occurs at $\eta = \pi$, where $v = 0$) and are now falling toward each other ($v < 0$), the development angle must lie in the second half of the cycloid
+
 $$\pi < \eta < 2\pi$$
+
 Solving the transcendental equation
+
 $$\frac{\sin\eta (\eta - \sin\eta)}{(1 - \cos\eta)^2} = -2.224$$
+
 We solve by Newton-Raphson iteration
 - At $\eta = 4.2$ rad - $\sin(4.2) = -0.8716$, $\cos(4.2) = -0.4903$, ratio $\approx -2.04$
 - At $\eta = 4.3$ rad - $\sin(4.3) = -0.9162$, $\cos(4.3) = -0.4008$, ratio $\approx -2.23$
 The exact numerical root is
-$$\eta \approx 4.298 \text{ radians} \approx 246.3^\circ$$
+
+  $$\eta \approx 4.298 \text{ radians} \approx 246.3^\circ$$
 
 #### Derivation of Semi-Major Axis $a$
+
 $$a = \frac{r}{1 - \cos\eta} = \frac{780 \text{ kpc}}{1 - \cos(4.298)} = \frac{780 \text{ kpc}}{1 - (-0.402)} = \frac{780}{1.402} \approx 556.3 \text{ kpc}$$
+
 The maximum turnaround separation was
+
 $$r_{\rm max} = 2a \approx 1113 \text{ kpc} \approx 1.11 \text{ Mpc}$$
+
 The turnaround occurred at cosmic time
+
 $$t_{\rm turn} = t(\pi) = \pi \sqrt{\frac{a^3}{G M_{\rm tot}}} = \frac{\pi}{\eta - \sin\eta} t_0 = \frac{\pi}{4.298 - (-0.916)} \times 13.8 \text{ Gyr} \approx 8.3 \text{ Gyr}$$
 
 #### Derivation of Total Mass $M_{\rm tot}$
 From the time equation $t_0 = \sqrt{\frac{a^3}{G M_{\rm tot}}} (\eta - \sin\eta)$, squaring both sides and solving for $M_{\rm tot}$
+
 $$M_{\rm tot} = \frac{a^3}{G t_0^2} (\eta - \sin\eta)^2$$
+
 Evaluating the term $(\eta - \sin\eta) = 4.298 - (-0.9162) = 5.2142 \implies (\eta - \sin\eta)^2 \approx 27.188$
 Substituting $a = 556.3 \text{ kpc} = 1.717 \times 10^{24} \text{ cm}$, $t_0 = 4.352 \times 10^{17} \text{ s}$, and $G = 6.674 \times 10^{-8} \text{ cm}^3 \text{ g}^{-1} \text{ s}^{-2}$
+
 $$a^3 = (1.717 \times 10^{24})^3 \approx 5.062 \times 10^{72} \text{ cm}^3$$
+
 $$t_0^2 = (4.352 \times 10^{17})^2 \approx 1.894 \times 10^{35} \text{ s}^2$$
+
 $$G t_0^2 = (6.674 \times 10^{-8}) \times (1.894 \times 10^{35}) \approx 1.264 \times 10^{28} \text{ cm}^3 \text{ g}^{-1}$$
+
 Dividing $a^3$ by $G t_0^2$
+
 $$\frac{a^3}{G t_0^2} = \frac{5.062 \times 10^{72}}{1.264 \times 10^{28}} \approx 4.005 \times 10^{44} \text{ g}$$
+
 Multiplying by $(\eta - \sin\eta)^2 \approx 27.188$
+
 $$M_{\rm tot} \approx 4.005 \times 10^{44} \times 27.188 \approx 1.089 \times 10^{46} \text{ g}$$
+
 Converting to solar masses ($M_\odot = 1.989 \times 10^{33}$ g)
+
 $$M_{\rm tot} = \frac{1.089 \times 10^{46} \text{ g}}{1.989 \times 10^{33} \text{ g } M_\odot^{-1}} \approx 5.48 \times 10^{12} M_\odot$$
 
 ---
@@ -143,6 +201,7 @@ Modern analyses incorporate two physical corrections to Kahn and Woltjer's class
 2. Cosmological Constant ($\Lambda$) - Repulsive dark energy accelerates the expansion on megaparsec scales via the effective outward force $\ddot{r}_\Lambda = \Omega_\Lambda H_0^2 r$. To overcome this cosmological repulsion and achieve turnaround, the required total gravitational mass increases by $\sim 10 - 15\%$.
 
 The consensus dynamical mass of the Local Group from modern Bayesian timing models is
+
 $$M_{\rm tot} = (3.5 - 5.0) \times 10^{12} M_\odot$$
 
 ### The Unavoidable Dark Matter Conclusion
@@ -153,7 +212,9 @@ Compare this dynamical mass to the total baryonic inventory
 - Total luminous baryonic mass - $M_{\rm bar} \approx 1.75 \times 10^{11} M_\odot$
 
 The ratio of total dynamical mass to luminous baryonic mass is
+
 $$\frac{M_{\rm tot}}{M_{\rm bar}} \approx \frac{4.5 \times 10^{12} M_\odot}{1.75 \times 10^{11} M_\odot} \approx 26$$
+
 This requires that $96\%$ of the total mass of the Local Group consists of non-luminous dark matter halos. The virial radii of the Milky Way ($R_{\rm vir} \approx 250$ kpc) and Andromeda ($R_{\rm vir} \approx 300$ kpc) indicate that the outer dark matter halos of both galaxies are already in physical contact.
 
 ---

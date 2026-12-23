@@ -15,11 +15,15 @@ the professor (course notes, Section 4, pp. 4.1-4.18; Cassata slides, Topic 2 `P
 decompose the peculiar velocity field into a rotational (vorticity) component and an irrotational (potential) component:
 1. **rotational motions** ($\nabla\times\vec v_{\rm pec} \neq 0$): not sourced by gravity; angular momentum conservation makes vorticity decay with expansion as $v_{\rm rot} \propto a^{-1}$, so primordial rotational modes vanish.
 2. **potential motions** ($\vec v_{\rm pec} = -\nabla\phi_v$): driven by gravitational potential gradients. From linear continuity $\dot\Delta + a^{-1}\nabla\cdot\vec v_{\rm pec} = 0$ and $\dot\Delta = H f(\Omega_m)\Delta$, integrating against the Green's function of the Laplacian gives (notes eqs. 4.24-4.25; Cassata slides 12-13, 19):
+
    $$\vec v_{\rm pec}(\vec r) = \frac{H_0 f(\Omega_m)}{4\pi}\int \frac{\Delta(\vec r')\,(\vec r' - \vec r)}{|\vec r' - \vec r|^3}\,d^3r', \qquad f(\Omega_m) \approx \Omega_m^{0.6}$$
+
    where the professor notes that $\vec v_{\rm pec}$ is proportional to the gravitational acceleration $\vec g$: $\vec v_{\rm pec} = \frac{2 f(\Omega_m)}{3 H_0 \Omega_m}\vec g$.
 
 for a spherical overdensity of mean contrast $\Delta$ (Virgo infall model, Cassata slide 16):
+
 $$\frac{v_{\rm pec}}{v_{\rm Hubble}} = \frac{f(\Omega_m)}{3}\Delta \simeq \frac{\Omega_m^{0.6}}{3}\Delta$$
+
 the fractional deviation from the Hubble flow depends linearly on $\Omega_m^{0.6}$ and $\Delta$, and **does not depend on scale**.
 
 ![obscos deck ch4 s16](../../assets/images/obscos_deck_ch4_s16.png)
@@ -29,7 +33,9 @@ the fractional deviation from the Hubble flow depends linearly on $\Omega_m^{0.6
 
 - **Virgo cluster infall:** the Local Group falls toward Virgo at $v_{\rm pec} \approx 200-300$ km/s (at $d \approx 16.5$ Mpc, $v_{\rm Hubble} \approx 1150$ km/s); Virgo is close enough to be mildly nonlinear, motivating larger-scale probes.
 - **CMB dipole and deep galaxy dipoles** (notes Section 4.4.2, pp. 4.13-4.18; Cassata slides 20-21): the CMB dipole ($\Delta T = \pm 3.35$ mK) corresponds to a Solar System speed of $369$ km/s and a Local Group speed of $\sim 600$ km/s toward Hydra-Centaurus / the Great Attractor / Shapley Supercluster. Replacing total mass contrast $\Delta$ by biased galaxy light contrast $\Delta_{\rm light} = b\,\Delta$ gives
+
   $$\vec v_{\rm pec} = \frac{H_0 \beta}{4\pi}\int \frac{\Delta_{\rm light}(\vec r)}{r^2}\hat r\,d^3r, \qquad \beta \equiv \frac{f(\Omega_m)}{b} \approx \frac{\Omega_m^{0.6}}{b}$$
+
   comparing the Local Group's CMB dipole velocity with the flux-weighted galaxy dipole out to $\sim 300-400$ Mpc directly measures $\beta = \Omega_m^{0.6}/b$.
 - **cosmic virial theorem** (Cassata slides 8-9): small-scale pairwise velocity dispersions scale as $v_{\rm pec} \sim 1000\,\text{km/s}\,\Omega_m^{1/2}$ on cluster scales.
 - **redshift-space distortions (RSD):** coherent infall squashes large-scale structures along the line of sight (Kaiser effect), while virialised cluster motions stretch them radially (Fingers of God); see [[Redshift-space distortions]].

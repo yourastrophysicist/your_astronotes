@@ -7,6 +7,7 @@ title: "Microturbulence"
 ## the parameter
 
 an extra Gaussian velocity component $v_{\rm turb}$ that adds to the thermal speed in quadrature:
+
 $$\Delta\nu_D = \frac{\nu_0}{c}\sqrt{\frac{2k_BT}{m} + v_{\rm turb}^2}$$
 
 so the Doppler width is enhanced. for stellar atmospheres, $v_{\rm turb} \sim 1$ to $5$ km/s typically.

@@ -7,9 +7,11 @@ a geodesic is a curve $x^\mu(\lambda)$ that **parallel-transports its own tangen
 ## the definition
 
 a parameter $\lambda$ is **affine** if it gives the standard geodesic equation:
+
 $$\frac{D\dot x^\mu}{d\lambda} = 0\quad\Leftrightarrow\quad \dot x^\mu \nabla_\mu \dot x^\nu = 0$$
 
 other parameterisations $\sigma = f(\lambda)$ give a modified equation:
+
 $$\frac{D\dot x^\mu}{d\sigma} = -\frac{f''}{f'^2}\dot x^\mu$$
 
 unless $f$ is linear ($f(\lambda) = a\lambda + b$), the right side is non-zero.

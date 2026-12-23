@@ -5,9 +5,13 @@ title: "Main sequence turn-off as age indicator"
 the **main-sequence turn-off** is the bluest, brightest point on the cluster's main sequence in the CMD, the locus where stars have just exhausted central hydrogen and start the brief journey across the subgiant branch toward the giant branch. it is the single most precise *resolved* age indicator known.
 
 the underlying logic is the MS lifetime relation
+
 $$ \tau_\mathrm{MS}(M) \approx 10 \, (M/M_\odot)^{-2.5} \, \mathrm{Gyr}. $$
+
 inverting,
+
 $$ M_\mathrm{TO}(t) \approx (t / 10\,\mathrm{Gyr})^{-1/2.5} \, M_\odot $$
+
 so that for a coeval cluster of age $t$, the star currently leaving the MS has mass $M_\mathrm{TO}(t)$. plugging in:
 
 - $t = 1$ Gyr $\rightarrow M_\mathrm{TO} \approx 2.5 \, M_\odot$ (early A on the TO)

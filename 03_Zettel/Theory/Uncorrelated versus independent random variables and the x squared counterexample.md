@@ -9,6 +9,7 @@ Two random variables are uncorrelated when their covariance is zero and independ
 ## Definitions
 
 $$\text{uncorrelated} \iff \mathrm{cov}(x, y) = \langle (x - \langle x \rangle)(y - \langle y \rangle) \rangle = \langle xy \rangle - \langle x \rangle\langle y \rangle = 0,$$
+
 $$\text{independent} \iff p(x, y) = p(x)\, p(y).$$
 
 ## Independent implies uncorrelated
@@ -18,7 +19,9 @@ If the density factorises, $\langle xy \rangle = \int x\, p(x)\, dx \int y\, p(y
 ## Counterexample
 
 Take $x \sim \mathcal{N}(0, \sigma_x^2)$ and $y = x^2$. Then
+
 $$\mathrm{cov}(x, y) = \langle x \cdot x^2 \rangle - \langle x \rangle \langle x^2 \rangle = \langle x^3 \rangle - 0 = 0,$$
+
 because every odd moment of a zero mean Gaussian vanishes by symmetry. The variables are uncorrelated. They are as dependent as two variables can be, since $y$ is a deterministic function of $x$. Prof. Liguori's words, knowing $x$ gives the exact value of $y$, not even a statistical prediction.
 
 Here $y$ is not Gaussian. $y/\sigma_x^2$ follows a chi-square distribution with one degree of freedom. The pair $(x, y)$ is therefore not jointly Gaussian.
@@ -30,7 +33,9 @@ The covariance measures only the linear part of a dependence. The best straight 
 ## When uncorrelated does imply independent
 
 If $x$ and $y$ are **jointly Gaussian** and $\mathrm{cov}(x, y) = 0$, the covariance matrix is diagonal, its inverse is diagonal, the exponent is a sum and the density is a product,
+
 $$\mathcal{N}(x, y \mid \boldsymbol\mu, C) = \mathcal{N}(x \mid \mu_x, \sigma_x^2)\, \mathcal{N}(y \mid \mu_y, \sigma_y^2).$$
+
 The whole dependence structure of a multivariate Gaussian is contained in its covariance matrix, so removing the covariance removes the dependence.
 
 ## Jointly Gaussian is more than individually Gaussian

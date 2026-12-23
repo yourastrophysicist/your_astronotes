@@ -11,13 +11,17 @@ a second-order, **symplectic** integrator for Hamiltonian systems. positions and
 for the standard Hamiltonian system $\dot{\mathbf{r}} = \mathbf{v}$, $\dot{\mathbf{v}} = \mathbf{a}(\mathbf{r})$ (force depends only on position), the **drift-kick-drift** form is:
 
 $$\mathbf{r}_{n+1/2} = \mathbf{r}_n + \tfrac{h}{2} \mathbf{v}_n$$
+
 $$\mathbf{v}_{n+1} = \mathbf{v}_n + h\, \mathbf{a}(\mathbf{r}_{n+1/2})$$
+
 $$\mathbf{r}_{n+1} = \mathbf{r}_{n+1/2} + \tfrac{h}{2} \mathbf{v}_{n+1}$$
 
 three operations per step. the equivalent **kick-drift-kick** form swaps the order:
 
 $$\mathbf{v}_{n+1/2} = \mathbf{v}_n + \tfrac{h}{2}\mathbf{a}(\mathbf{r}_n)$$
+
 $$\mathbf{r}_{n+1} = \mathbf{r}_n + h\,\mathbf{v}_{n+1/2}$$
+
 $$\mathbf{v}_{n+1} = \mathbf{v}_{n+1/2} + \tfrac{h}{2}\mathbf{a}(\mathbf{r}_{n+1})$$
 
 both forms are mathematically equivalent and second-order accurate.
@@ -27,9 +31,10 @@ both forms are mathematically equivalent and second-order accurate.
 if I track *only the half-step quantities*, the formulas become:
 
 $$\mathbf{r}_{n+1} = \mathbf{r}_n + h \mathbf{v}_{n+1/2}$$
+
 $$\mathbf{v}_{n+3/2} = \mathbf{v}_{n+1/2} + h \mathbf{a}(\mathbf{r}_{n+1})$$
 
-so $\mathbf{r}$ lives on integer time steps $\{0, 1, 2, \ldots\}$ and $\mathbf{v}$ on half-integer steps $\{1/2, 3/2, 5/2, \ldots\}$. they leap over each other in time. this staggered structure is what makes leapfrog symplectic.
+so $\mathbf{r}$ lives on integer time steps $\\{0, 1, 2, \ldots\\}$ and $\mathbf{v}$ on half-integer steps $\\{1/2, 3/2, 5/2, \ldots\\}$. they leap over each other in time. this staggered structure is what makes leapfrog symplectic.
 
 ## what symplectic means in practice
 

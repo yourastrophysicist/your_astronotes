@@ -16,12 +16,19 @@ The conversion between monochromatic UV luminosity $L_\nu$ (evaluated at $\lambd
 
 #### Kennicutt & Madau Calibration
 For a Salpeter (1955) IMF with mass limits $0.1 M_\odot \le M \le 100 M_\odot$ and solar metallicity, the conversion factor is (Kennicutt 1998, Madau & Dickinson 2014)
+
 $$\text{SFR} = \mathcal{K}_{\rm UV} \times L_{\nu, {\rm UV}}$$
+
 $$\mathcal{K}_{\rm UV} = 1.15 \times 10^{-28} M_\odot \text{ yr}^{-1} / (\text{erg s}^{-1} \text{ Hz}^{-1})$$
+
 If expressed in terms of a Chabrier (2003) or Kroupa (2001) IMF, which accounts for the flattening of the mass distribution below $0.5 M_\odot$, the required SFR is reduced by a factor of 1.58 (0.2 dex)
+
 $$\mathcal{K}_{\rm UV, Chabrier} = 0.72 \times 10^{-28} M_\odot \text{ yr}^{-1} / (\text{erg s}^{-1} \text{ Hz}^{-1})$$
+
 In terms of bolometric integrated UV luminosity $L_{\rm UV} \equiv \nu L_\nu$ at $\lambda = 1500$ Å ($\nu = 2.0 \times 10^{15}$ Hz)
+
 $$\text{SFR} [M_\odot \text{ yr}^{-1}] \approx 2.5 \times 10^{-44} L_{\rm UV} [\text{erg s}^{-1}]$$
+
 Therefore, integrating the UV luminosity function across all galaxies directly yields the cosmic star formation rate density $\rho_{\rm SFR}(z)$.
 
 ---
@@ -32,12 +39,18 @@ The rest-frame UV luminosity function is universally parameterized by the Schech
 
 ### Conversion from Luminosity to Absolute AB Magnitudes
 The AB magnitude system is defined by Pogson's relation relative to a constant spectral flux density zero point of 3631 Jy ($3.631 \times 10^{-20} \text{ erg s}^{-1} \text{ cm}^{-2} \text{ Hz}^{-1}$)
+
 $$M_{\rm UV} = -2.5 \log_{10}\left(\frac{L_\nu}{4\pi (10 \text{ pc})^2 \times 3631 \text{ Jy}}\right) = -2.5 \log_{10} L_\nu + 51.60$$
+
 where $L_\nu$ is in units of $\text{erg s}^{-1} \text{ Hz}^{-1}$.
 The luminosity ratio satisfies
+
 $$\frac{L}{L^*} = 10^{-0.4(M_{\rm UV} - M^*)}$$
+
 Applying the Jacobian transformation $dL / dM = -0.4 \ln(10) L$, the differential Schechter function in magnitudes is
+
 $$\Phi(M) dM = 0.4 \ln(10) \Phi^* 10^{0.4(\alpha+1)(M^* - M)} \exp\left[-10^{0.4(M^* - M)}\right] dM$$
+
 The three fundamental free parameters are
 1. Characteristic magnitude $M^\ast$ - The absolute magnitude marking the transition between the faint-end power law and the bright-end exponential cutoff.
 2. Normalization $\Phi^\ast$ - The characteristic volume number density of galaxies at $M^\ast$, in units of $\text{Mpc}^{-3} \text{ mag}^{-1}$.
@@ -73,30 +86,45 @@ Extensive compilations from HST deep fields (Bouwens et al. 2015, 2021; Finkelst
 
 ### Unbroken Integration for Total Cosmic Luminosity Density
 The total ultraviolet luminosity density $\rho_{\rm UV}$ per comoving cubic megaparsec is obtained by integrating the product of luminosity and number density from a faint integration limit $L_{\rm lim}$ to infinity
+
 $$\rho_{\rm UV} = \int_{L_{\rm lim}}^\infty L \Phi(L) dL$$
+
 Substituting the Schechter function $\Phi(L) dL = \frac{\Phi^\ast}{L^\ast} \left(\frac{L}{L^\ast}\right)^\alpha e^{-L/L^\ast} dL$
+
 $$\rho_{\rm UV} = \frac{\Phi^*}{L^*} \int_{L_{\rm lim}}^\infty L \left(\frac{L}{L^*}\right)^\alpha e^{-L/L^*} dL$$
+
 Introducing the dimensionless variable substitution
+
 $$x \equiv \frac{L}{L^*} \implies L = L^* x \implies dL = L^* dx$$
+
 The lower integration limit transforms to $x_{\rm lim} = L_{\rm lim} / L^\ast$, while the upper limit remains $\infty$. Substituting into the integral
+
 $$\rho_{\rm UV} = \frac{\Phi^*}{L^*} \int_{x_{\rm lim}}^\infty (L^* x) x^\alpha e^{-x} (L^* dx) = \Phi^* L^* \int_{x_{\rm lim}}^\infty x^{\alpha + 1} e^{-x} dx$$
+
 Recall the definition of the upper incomplete Gamma function
+
 $$\Gamma(s, x_{\rm lim}) \equiv \int_{x_{\rm lim}}^\infty t^{s - 1} e^{-t} dt$$
+
 Identifying $s - 1 = \alpha + 1 \implies s = \alpha + 2$
+
 $$\rho_{\rm UV} = \Phi^* L^* \Gamma(\alpha + 2, x_{\rm lim})$$
 
 ### The Faint-End Divergence Threshold at $\alpha \le -2$
 Examiners specifically probe the asymptotic behavior of this integral as the faint integration cutoff approaches zero ($L_{\rm lim} \to 0$, or $M_{\rm lim} \to +\infty$).
 Near $x \to 0$, the exponential term approaches unity ($e^{-x} \approx 1$). The integral behaves as
+
 $$\int_{x_{\rm lim}}^1 x^{\alpha + 1} dx = \left[ \frac{x^{\alpha + 2}}{\alpha + 2} \right]_{x_{\rm lim}}^1 = \frac{1 - x_{\rm lim}^{\alpha + 2}}{\alpha + 2}$$
 
 Three distinct mathematical and physical cases emerge
 1. Shallow slope ($\alpha > -2$) - The exponent $\alpha + 2 > 0$. As $x_{\rm lim} \to 0$, $x_{\rm lim}^{\alpha + 2} \to 0$. The integral converges cleanly to the complete Gamma function $\Gamma(\alpha + 2)$. The cosmic luminosity budget is dominated by galaxies around $L^\ast$ (characteristic galaxies). Faint dwarfs contribute negligible total light.
 2. Critical logarithmic divergence ($\alpha = -2.0$) - The integral becomes
-$$\int_{x_{\rm lim}}^1 x^{-1} dx = \ln\left(\frac{1}{x_{\rm lim}}\right) = 0.4 \ln(10) (M_{\rm lim} - M^*)$$
-The total luminosity diverges logarithmically as $M_{\rm lim} \to \infty$. Every decade of lower galaxy luminosity contributes an identical amount of UV photons to the universe!
+
+   $$\int_{x_{\rm lim}}^1 x^{-1} dx = \ln\left(\frac{1}{x_{\rm lim}}\right) = 0.4 \ln(10) (M_{\rm lim} - M^*)$$
+
+   The total luminosity diverges logarithmically as $M_{\rm lim} \to \infty$. Every decade of lower galaxy luminosity contributes an identical amount of UV photons to the universe!
 3. Steep power-law divergence ($\alpha < -2.0$) - The exponent $\alpha + 2 < 0$. The term $x_{\rm lim}^{\alpha + 2} = x_{\rm lim}^{-\lvert\alpha + 2\rvert} \to \infty$ as $x_{\rm lim} \to 0$. The total luminosity diverges as a power law of the faint cutoff limit
-$$\rho_{\rm UV} \propto L_{\rm lim}^{\alpha + 2} = 10^{0.4|\alpha + 2|(M_{\rm lim} - M^*)}$$
+
+   $$\rho_{\rm UV} \propto L_{\rm lim}^{\alpha + 2} = 10^{0.4|\alpha + 2|(M_{\rm lim} - M^*)}$$
 
 #### Physical Meaning for the Early Universe ($z \ge 7$)
 Because observational measurements at $z \approx 7 - 8$ find $\alpha \approx -2.02 \pm 0.10$, the early universe resides directly at and beyond the divergence threshold.
@@ -107,12 +135,17 @@ This means that the total ionizing emissivity of the cosmos is strictly governed
 ## 5. Application to the Cosmic Reionization Photon Budget
 
 During the Epoch of Reionization ($z \sim 6 - 10$), hydrogen in the intergalactic medium (IGM) was ionized from neutral atoms to protons. The required emission rate of Lyman continuum ionizing photons ($h\nu \ge 13.6$ eV) per unit volume to maintain the IGM in an ionized state against recombinations is given by (Madau, Haardt & Rees 1999)
+
 $$\dot{N}_{\rm ion}(z) \ge \frac{\bar{n}_H}{\bar{t}_{\rm rec}} = \frac{\bar{n}_H(0) (1+z)^3 C_{\rm HII}}{\alpha_B(T_e) \bar{n}_e(0) (1+z)^3} = \frac{\bar{n}_H(0) C_{\rm HII}}{\alpha_B(T_e)}$$
+
 Evaluating with the mean cosmic baryon density and clumping factor $C_{\rm HII} \equiv \langle n_H^2 \rangle / \bar{n}_H^2 \approx 3$
+
 $$\dot{N}_{\rm ion}(z) \approx 1.0 \times 10^{50} \left(\frac{C_{\rm HII}}{3}\right) \left(\frac{1+z}{7}\right)^3 \text{ photons s}^{-1} \text{ Mpc}^{-3}$$
 
 The available ionizing photon production rate from star-forming galaxies is computed directly from the UV luminosity function
+
 $$\dot{N}_{\rm ion, produced}(z) = f_{\rm esc} \times \xi_{\rm ion} \times \rho_{\rm UV}(z)$$
+
 where
 - $\xi_{\rm ion}$ is the ionizing photon production efficiency per unit UV luminosity, typically $\log_{10}(\xi_{\rm ion} / [\text{Hz erg}^{-1}]) \approx 25.3 - 25.5$ for young, low-metallicity stellar populations.
 - $f_{\rm esc}$ is the ionizing photon escape fraction into the IGM, estimated from Lyman continuum observations to be $f_{\rm esc} \approx 0.10 - 0.20$.

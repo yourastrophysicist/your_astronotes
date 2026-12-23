@@ -33,7 +33,9 @@ Prof. Malavolta lists six core sections as a suggestion (additional sections or 
 ## Parameter Correlations and Literature Comparison (2026 Deck, Slides 7 to 8)
 - **Posterior correlations**: Pearson's and Spearman's correlation coefficients quantify linear and monotonic relationships between parameters. Because correlations between transit fit parameters are expected, you do not need to compute them for all posteriors; if you include them, compute them automatically across combinations or only for the most evident pairs.
 - **Consistency with literature ($\sigma$ tension)**: express the distance between your measurement $x_2 \pm \sigma_2$ and a literature value $x_1 \pm \sigma_1$ in multiples of the combined uncertainty,
+
   $$s = \frac{x_2 - x_1}{\sqrt{\sigma_2^2 + \sigma_1^2}}.$$
+
   Within $\pm 1\sigma$ lies $68.27\%$ of a Gaussian ($0.3173$ outside), $\pm 2\sigma$ covers $95.45\%$, and $\pm 3\sigma$ covers $99.73\%$ (note: slide 8 prints $1 - 0.9933 = 0.0067$ for the tail outside $\pm 3\sigma$, whereas the standard normal tail is $0.0027$). Above $\pm 3\sigma$, two values are no longer consistent.
 
 ## Manuscript Structure Breakdown

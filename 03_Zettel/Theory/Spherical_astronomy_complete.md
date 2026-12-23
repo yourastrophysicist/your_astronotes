@@ -32,6 +32,7 @@ a **great circle** (massimo cerchio) is the intersection of the sphere with a pl
 a **spherical triangle** is bounded by three arcs of great circles.
 
 the side $\lvert AB\rvert$ of the spherical triangle and the central angle $c$ subtending it are tied by
+
 $$\lvert AB\rvert = r c, \qquad [c] = \text{rad}$$
 
 so on a unit-radius sphere the angles *are* the side lengths. this is convenient: on the celestial sphere we never need the radius — it cancels out of every angular relation.
@@ -41,12 +42,15 @@ so on a unit-radius sphere the angles *are* the side lengths. this is convenient
 ### spherical excess
 
 unlike planar triangles, a spherical triangle has internal angles that sum to *more* than $180°$:
+
 $$A + B + C > 180°$$
 
 the excess $E$ is itself geometric:
+
 $$E = A + B + C - 180°$$
 
 and the area of the triangle is exactly
+
 $$\text{Area}(ABC) = E r^2 \qquad [E] = \text{rad}$$
 
 so an octant of a unit sphere ($A = B = C = 90°$) has $E = 90° = \pi/2$ and area $\pi/2$, which checks out ($1/8$ of $4\pi$).
@@ -62,6 +66,7 @@ a point $P$ on a sphere can be written in two ways:
 - **two angles**: $(\psi, \theta)$, with $\theta$ the elevation from the $xy$-plane and $\psi$ counter-clockwise from the positive $x$-axis
 
 so on a unit sphere
+
 $$x = \cos\psi\cos\theta, \quad y = \sin\psi\cos\theta, \quad z = \sin\theta$$
 
 now consider a second system $(x', y', z')$ obtained by rotating around the $x$-axis by an angle $\chi$:
@@ -69,12 +74,15 @@ now consider a second system $(x', y', z')$ obtained by rotating around the $x$-
 ![sphereastro-11](../../assets/images/sphereastro-11.png)
 
 the cartesian rotation is just
+
 $$x' = x, \qquad y' = y\cos\chi + z\sin\chi, \qquad z' = z\cos\chi - y\sin\chi$$
 
 substituting the angular form into the cartesian rotation gives the **three master equations of spherical trigonometry**:
 
 $$\cos\psi'\cos\theta' = \cos\psi\cos\theta$$
+
 $$\sin\psi'\cos\theta' = \sin\psi\cos\theta\cos\chi + \sin\theta\sin\chi$$
+
 $$\sin\theta' = \sin\theta\cos\chi - \sin\chi\sin\psi\cos\theta$$
 
 these are the *only* trig identities I need for the rest of spherical astronomy. every coordinate transformation, every rise-set calculation, every altitude formula is a special case of these.
@@ -86,7 +94,9 @@ these are the *only* trig identities I need for the rest of spherical astronomy.
 now think of the same setup as a spherical triangle on the celestial sphere, with $z$ pointing at vertex $A$ and $z'$ pointing at vertex $B$. the angles of the triangle are $A, B, C$, and the sides (arcs opposite each vertex) are $a, b, c$.
 
 reading the diagram:
+
 $$\psi = A - 90°, \qquad \theta = 90° - b, \qquad \chi = c$$
+
 $$\psi' = 90° - B, \qquad \theta' = 90° - a$$
 
 ![sphereastro-13](../../assets/images/sphereastro-13.png)
@@ -94,20 +104,27 @@ $$\psi' = 90° - B, \qquad \theta' = 90° - a$$
 substituting in the master equations and using $\cos(90° - x) = \sin x$, $\sin(90° - x) = \cos x$:
 
 $$\cos(90° - B)\cos(90° - a) = \cos(A - 90°)\cos(90° - b)$$
+
 $$\sin(90° - B)\cos(90° - a) = \sin(A - 90°)\cos(90° - b)\cos c + \sin(90° - b)\sin c$$
+
 $$\sin(90° - a) = -\sin(A - 90°)\cos(90° - b)\sin c + \sin(90° - b)\cos c$$
 
 ![sphereastro-14](../../assets/images/sphereastro-14.png)
 
 cleaning up:
+
 $$\sin B \sin a = \sin A \sin b$$
+
 $$\cos B \sin a = -\cos A \sin b \cos c + \cos b \sin c$$
+
 $$\cos a = \cos A \sin b \sin c + \cos b \cos c$$
 
 permuting indices on the first one:
+
 $$\sin C \sin b = \sin B \sin c, \qquad \sin A \sin c = \sin C \sin a$$
 
 stitching them together gives the **sine rule on the sphere**:
+
 $$\boxed{\,\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}\,}$$
 
 useful for distances between points on the sphere.
@@ -140,6 +157,7 @@ with $\phi_1 = 60°, \lambda_1 = 25°$ (Helsinki) and $\phi_2 = 28.7°, \lambda_
 apply $\cos a = \cos A \sin b \sin c + \cos b \cos c$ with $A = \lambda_1 - \lambda_2 = 42.5°$, $b = 90° - \phi_1$, $c = 90° - \phi_2$.
 
 substituting numbers (page from the slides): $\cos a = 0.732 \cdot 0.5 \cdot 0.877 + 0.866 \cdot 0.48 = 0.32 + 0.416 = 0.72$, so $a = 42.5° = 0.74$ rad. with Earth radius $R = 6400$ km:
+
 $$d = a \cdot R = 4748~\text{km}$$
 
 ![sphereastro-18](../../assets/images/sphereastro-18.png)
@@ -214,6 +232,7 @@ extreme cases give a clean intuition:
 declination $\delta$ tells me which **circle of declination** an object travels on. but the $\gamma$ point itself moves across the sky during the night because of Earth's rotation, so I cannot simply use $\alpha$ to find a body in real time. I need a *local* coordinate that pairs with $\alpha$.
 
 define the **hour angle** $h$: the angle measured along the celestial equator clockwise from the south meridian to the body's hour circle. then the **sidereal time** $\Theta$ (or LST, local sidereal time) is the hour angle of the $\gamma$ point itself, and:
+
 $$\boxed{\,\Theta = h + \alpha\,}$$
 
 practical use: I point at a star with known $(\alpha, \delta)$ and read $h$ off the hour wheel of the telescope. that gives me the local sidereal time.
@@ -228,6 +247,7 @@ both $\Theta$ and $h$ change at the same rate. it is convenient to express RA an
 - **solar day**: time for the Sun to return to the same position in the sky
 
 these are *different*. solar time and sidereal time differ by the orbital motion of the Earth around the Sun:
+
 $$\text{solar day} - \text{sidereal day} \approx 3\,\text{m}\,56\,\text{s}$$
 
 so sidereal time runs $\sim 4$ minutes faster per day than solar time. one full year offset = $24$ h.
@@ -239,7 +259,9 @@ so sidereal time runs $\sim 4$ minutes faster per day than solar time. one full 
 ## transformations between alt-azimuth and equatorial
 
 specialize the master spherical-trig equations to:
+
 $$\psi = 90° - A, \qquad \theta = a, \qquad \chi = 90° - \phi$$
+
 $$\psi' = 90° - h, \qquad \theta' = \delta$$
 
 (reading off the spherical triangle with zenith Z, celestial pole P, and the star.)
@@ -247,14 +269,19 @@ $$\psi' = 90° - h, \qquad \theta' = \delta$$
 ![sphereastro-26](../../assets/images/sphereastro-26.png)
 
 substituting in the master equations gives the alt-az → equatorial transformation:
+
 $$\sin h \cos\delta = \sin A \cos a$$
+
 $$\cos h \cos\delta = \cos A \cos a \sin\phi + \sin a \cos\phi$$
+
 $$\sin\delta = -\cos A \cos a \cos\phi + \sin a \sin\phi$$
 
 and the inverse (equatorial → alt-az), with $\chi \to -(90° - \phi)$:
 
 $$\sin A \cos a = \sin h \cos\delta$$
+
 $$\cos A \cos a = \cos h \cos\delta\sin\phi - \sin\delta\cos\phi$$
+
 $$\sin a = \cos h \cos\delta\cos\phi + \sin\delta\sin\phi$$
 
 ![sphereastro-27](../../assets/images/sphereastro-27.png)
@@ -262,10 +289,13 @@ $$\sin a = \cos h \cos\delta\cos\phi + \sin\delta\sin\phi$$
 ### upper culmination ($h = 0$)
 
 the star is on the meridian. setting $h = 0$ in the third equation:
+
 $$\sin a = \cos\delta\cos\phi + \sin\delta\sin\phi = \cos(\phi - \delta) = \sin(90° - \phi + \delta)$$
+
 or equivalently $= \cos(\delta - \phi) = \sin(90° - \delta + \phi)$
 
 so the maximum height is
+
 $$a_{\max} = \begin{cases} 90° - \phi + \delta & \text{star culminates south of zenith} \\ 90° + \phi - \delta & \text{star culminates north of zenith} \end{cases}$$
 
 $a_{\max} > 0$ iff $\delta > \phi - 90°$. otherwise the star is **never visible** from this latitude.
@@ -275,9 +305,11 @@ $a_{\max} > 0$ iff $\delta > \phi - 90°$. otherwise the star is **never visible
 ### lower culmination ($h = 12$ h)
 
 $$\sin a = -\cos\delta\cos\phi + \sin\delta\sin\phi = -\cos(\phi + \delta) = \sin(\phi + \delta - 90°)$$
+
 or $= -\cos(-\phi - \delta) = \sin(-\phi - \delta - 90°)$
 
 so the minimum height is
+
 $$a_{\min} = \begin{cases} \phi + \delta - 90° & \text{anti-culminates north of zenith} \\ -\phi - \delta - 90° & \text{anti-culminates south of zenith} \end{cases}$$
 
 $a_{\min} > 0$ iff $\delta + \phi > 90°$. these stars are **circumpolar**.
@@ -287,10 +319,13 @@ $a_{\min} > 0$ iff $\delta + \phi > 90°$. these stars are **circumpolar**.
 ### determining $\alpha$ and $\delta$ from observations
 
 for a circumpolar star culminating *north* of the zenith:
+
 $$a_{\min} = \phi + \delta - 90°, \qquad a_{\max} = 90° + \phi - \delta$$
+
 $$\Rightarrow \delta = \tfrac12(a_{\min} - a_{\max}) + 90°$$
 
 for a circumpolar star culminating *south* of the zenith:
+
 $$\delta = \tfrac12(a_{\min} + a_{\max})$$
 
 at the same time, the position of the celestial pole is fixed, so I can get $\delta$ for any other body just from its angular distance to the pole. the position of the celestial equator follows. and as the **zero point of right ascension** I take the point where the Sun crosses the equator from south to north — that defines $\gamma$.
@@ -302,7 +337,9 @@ at the same time, the position of the celestial pole is fixed, so I can get $\de
 ## rise and set
 
 the star is on the horizon iff $a = 0$. plug into the third equation of equatorial → alt-az:
+
 $$0 = \cos h \cos\delta\cos\phi + \sin\delta\sin\phi$$
+
 $$\Rightarrow \boxed{\,\cos h_{s,t} = -\tan\delta\tan\phi\,}$$
 
 then $\Theta_{s,t} = h_{s,t} + \alpha$ gives the sidereal time of rise and set.

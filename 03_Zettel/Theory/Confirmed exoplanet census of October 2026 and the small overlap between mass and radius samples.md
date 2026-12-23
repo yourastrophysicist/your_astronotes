@@ -50,7 +50,9 @@ tags:
 ## The overlap problem
 - The set of planets with a mass and the set with a radius overlap only in a small part.
 - The interesting quantity needs both.
-$$\rho = \rho_\oplus\,\frac{M/M_\oplus}{(R/R_\oplus)^3}$$
+
+  $$\rho = \rho_\oplus\,\frac{M/M_\oplus}{(R/R_\oplus)^3}$$
+
 - Without the density the kind of planet (rocky, water rich, gas rich) stays open ([[Exoplanet mass-radius and mass-density diagrams and planetary diversity]]).
 - Reason (my addition). Kepler observed faint stars, so most of its planets are out of reach for radial velocities, and most radial velocity planets do not transit because the transit probability is $R_\star/a$.
 - PLATO was conceived to reduce this dichotomy, with bright targets and a planned radial velocity follow-up ([[PLATO mission strategy, input catalogue and ground-based follow-up]]).

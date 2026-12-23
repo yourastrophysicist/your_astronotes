@@ -11,6 +11,7 @@ at the exact dynamical center of the Milky Way, at a distance of $R_0 \approx 8.
 ## overcoming the optical dust barrier
 
 in the direction of the Galactic Center ($l = 0^\circ, b = 0^\circ$), the line of sight traverses the entire dusty plane of the Milky Way. visual extinction reaches:
+
 $$A_V \approx 30 \text{ magnitudes}$$
 
 optical light is dimmed by a factor of $10^{A_V / 2.5} = 10^{12}$, only **one out of every trillion optical photons** reaches Earth!
@@ -45,18 +46,24 @@ the star **S2** (a B0V dwarf star) completed a full closed orbit in 2002 and aga
 
 ### determining the black hole mass via Kepler's third law
 Newton's generalization of Kepler's third law yields:
+
 $$M_\bullet + M_* = \frac{4\pi^2 a^3}{G P^2}$$
 
 substituting the orbital parameters:
+
 $$\boxed{\, M_\bullet = (4.15 \pm 0.13) \times 10^6 M_\odot \,}$$
 
 ### the conclusive proof of a black hole
 confining $4.15$ million solar masses within a radius of $r_p \approx 120$ AU yields a minimum central mass density exceeding:
+
 $$\rho_c > 10^{18} \text{ M}_\odot / \text{pc}^3$$
+
 any hypothetical cluster of dark astrophysical objects (e.g. neutron stars, white dwarfs, or dark matter particles) at this density would collapse into a black hole in less than a few thousand years. Sgr A* is therefore definitively a **supermassive black hole**.
 
 the **Schwarzschild radius** of Sgr A* is:
+
 $$R_s = \frac{2 G M_\bullet}{c^2} \approx 1.23 \times 10^{10} \text{ m} \approx 0.082 \text{ AU} \approx 17.7 R_\odot$$
+
 subtending an angular diameter on the sky of $\sim 50\,\mu$as (directly imaged by the Event Horizon Telescope in 2022).
 
 for this landmark experimental proof, **Reinhard Genzel and Andrea Ghez were awarded the 2020 Nobel Prize in Physics** (shared with Roger Penrose).

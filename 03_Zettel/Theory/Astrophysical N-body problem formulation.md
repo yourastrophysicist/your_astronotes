@@ -15,6 +15,7 @@ $$\ddot{\mathbf{r}}_i = -G \sum_{j \neq i} m_j \frac{\mathbf{r}_i - \mathbf{r}_j
 equivalent first-order form for an integrator:
 
 $$\dot{\mathbf{r}}_i = \mathbf{v}_i$$
+
 $$\dot{\mathbf{v}}_i = \mathbf{a}_i = -G \sum_{j \neq i} m_j \frac{\mathbf{r}_i - \mathbf{r}_j}{\lvert \mathbf{r}_i - \mathbf{r}_j\rvert^3}$$
 
 the state vector is $(\mathbf{r}_i, \mathbf{v}_i)$ for $i = 1, \ldots, N$, total dimension $6N$.

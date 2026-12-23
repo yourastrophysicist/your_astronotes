@@ -7,6 +7,7 @@ an empirical spectroscopic distance indicator for cool late-type stars (spectral
 ## the relation
 
 in cool stars, the width $W_0$ (in km/s) of the Ca II K emission reversal inside the broad absorption line scales with absolute visual magnitude:
+
 $$\boxed{\, M_V = 33.2 - 18.0\,\log_{10}(W_0) \,}$$
 
 broader emission cores correspond to more luminous stars (giants and supergiants have much wider Ca II cores than dwarfs of the same effective temperature). once $M_V$ is inferred from $W_0$, the distance follows from the [[Distance modulus]] $m_V - M_V = 5\log_{10}(d/\text{pc}) - 5 + A_V$.

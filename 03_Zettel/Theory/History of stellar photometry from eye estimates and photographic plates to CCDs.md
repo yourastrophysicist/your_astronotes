@@ -35,8 +35,10 @@ tags:
 
 ## Why plates were hard
 - The response of the emulsion is not linear. The photographic density follows the characteristic curve
-$$D = \gamma \log_{10} E + \text{const}, \qquad E = I\,t,$$
-only over a narrow range of exposure $E$, and it fails at low flux (reciprocity failure) and at high flux (saturation).
+
+  $$D = \gamma \log_{10} E + \text{const}, \qquad E = I\,t,$$
+
+  only over a narrow range of exposure $E$, and it fails at low flux (reciprocity failure) and at high flux (saturation).
 - The quantum efficiency of a plate is of order 1%, against more than 90% for a modern CCD (standard numbers, not from the lecture).
 - So a plate needs calibration stars at every brightness, which is what the eye comparison did.
 

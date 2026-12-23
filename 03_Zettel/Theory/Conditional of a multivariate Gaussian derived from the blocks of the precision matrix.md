@@ -13,10 +13,13 @@ An $N$ dimensional multivariate Gaussian. The last $M < N$ variables are fixed. 
 ## Derivation
 
 The square completion done for the marginal ([[Marginal of a multivariate Gaussian derived from the blocks of the precision matrix]]) already splits the joint density into two factors,
+
 $$\mathcal{N}(\boldsymbol{x} \mid \boldsymbol\mu, C) \propto \exp\left\{-\frac{1}{2}\left[\boldsymbol\delta_b + V_{bb}^{-1}V_{ba}\boldsymbol\delta_a\right]^T V_{bb}\left[\boldsymbol\delta_b + V_{bb}^{-1}V_{ba}\boldsymbol\delta_a\right]\right\} \times \exp\left\{-\frac{1}{2}\boldsymbol\delta_a^T\left[V_{aa} - V_{ab}V_{bb}^{-1}V_{ba}\right]\boldsymbol\delta_a\right\},$$
+
 with $\boldsymbol\delta_a = \boldsymbol{x}_a - \boldsymbol\mu_a$ and $\boldsymbol\delta_b = \boldsymbol{x}_b - \boldsymbol\mu_b$.
 
 If $\boldsymbol{x}_a$ is known and fixed, the second factor is a constant and is absorbed in the normalisation. What is left is
+
 $$\mathrm{prob}(\boldsymbol{x}_b \mid \boldsymbol{x}_a, \boldsymbol\mu, C) \propto \exp\left\{-\frac{1}{2}\left[\boldsymbol{x}_b - \boldsymbol\mu_{b|a}\right]^T V_{bb}\left[\boldsymbol{x}_b - \boldsymbol\mu_{b|a}\right]\right\}.$$
 
 ## Result
@@ -29,12 +32,15 @@ $$\boxed{\,\boldsymbol\mu_{b|a} = \boldsymbol\mu_b - V_{bb}^{-1}V_{ba}(\boldsymb
 ## Same result in covariance blocks
 
 From the block inverse ([[Block matrix inversion and the Schur complement]]), $-V_{bb}^{-1}V_{ba} = C_{ba}C_{aa}^{-1}$ and $V_{bb}^{-1} = C_{bb} - C_{ba}C_{aa}^{-1}C_{ab}$, so
+
 $$\boldsymbol\mu_{b|a} = \boldsymbol\mu_b + C_{ba}C_{aa}^{-1}(\boldsymbol{x}_a - \boldsymbol\mu_a), \qquad C_{b|a} = C_{bb} - C_{ba}C_{aa}^{-1}C_{ab}.$$
+
 This is the form used in [[Multivariate Gaussian conditioning and marginalization]].
 
 ## Application to error bars
 
 Take the posterior for $N$ parameters in the Gaussian approximation around the peak, with precision matrix $-H$ ($H$ is the Hessian of the log posterior). Fix $N - 1$ parameters. The remaining block of the precision matrix is the single entry $-H_{mm}$, so
+
 $$\sigma_m^{\text{cond}} = \sqrt{\left(-H_{mm}\right)^{-1}}.$$
 
 ## Marginalised against conditional error

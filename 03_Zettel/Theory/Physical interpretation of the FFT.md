@@ -49,6 +49,7 @@ for a real signal, $X_k = X_{N-k}^\ast$, so amplitudes are mirror-symmetric arou
 input: $x_n = A \cos(2\pi f_0 t_n)$, with $f_0 = m/(N\Delta t)$ for some integer $m$ (so the frequency falls exactly on a bin).
 
 DFT output:
+
 $$X_m = \frac{NA}{2}, \quad X_{N-m} = \frac{NA}{2}, \quad \text{others} = 0$$
 
 each pure sinusoid contributes $NA/2$ to *two* bins (positive and negative frequencies). to get the physical amplitude $A$ from the FFT:

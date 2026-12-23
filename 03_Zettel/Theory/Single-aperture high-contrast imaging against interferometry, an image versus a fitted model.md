@@ -18,12 +18,16 @@ tags:
 
 ## Single aperture
 Adaptive optics corrects the wavefront down to the diffraction limit, a coronagraph blocks the starlight. Resolution
+
 $$\theta \simeq 1.22\,\frac{\lambda}{D}.$$
+
 You get an image of the field and can look at it. Examples named in class: instruments on the VLT, HST, the JWST coronagraphs, and the Roman coronagraph, also a technology demonstrator for future space imaging missions.
 
 ## Interferometry
 Mirrors combined coherently, as on the LBT (two 8.4 m mirrors on one mount, 14.4 m centre to centre, 22.8 m edge to edge, my check). The resolution scales as
+
 $$\theta \sim \frac{\lambda}{B},$$
+
 with $B$ the baseline, not the mirror size. The aperture of size $B$ is only sparsely covered, so there is no image, only samples of it. A model (for example star plus orbiting planet) is fitted to recover the parameters.
 
 ## The trade

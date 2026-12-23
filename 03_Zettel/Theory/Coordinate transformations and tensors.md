@@ -7,12 +7,15 @@ on a manifold, **coordinates are arbitrary labels**. physics has to be the same 
 ## the transformation rule
 
 under a coordinate change $x^\mu \to x'^\mu(x)$, partial derivatives transform by chain rule:
+
 $$\frac{\partial}{\partial x'^\mu} = \frac{\partial x^\nu}{\partial x'^\mu}\,\frac{\partial}{\partial x^\nu}$$
 
 a **vector** $V^\mu$ (contravariant, upper index) transforms as:
+
 $$V'^\mu = \frac{\partial x'^\mu}{\partial x^\nu}\,V^\nu$$
 
 a **covector** (one-form, lower index) $\omega_\mu$ transforms as:
+
 $$\omega'_\mu = \frac{\partial x^\nu}{\partial x'^\mu}\,\omega_\nu$$
 
 note the **inverse** Jacobian for covectors. it's not a typo. it's why upper and lower indices are different.
@@ -20,6 +23,7 @@ note the **inverse** Jacobian for covectors. it's not a typo. it's why upper and
 ## tensors of higher rank
 
 a $(p, q)$-tensor with $p$ upper + $q$ lower indices transforms with $p$ Jacobian factors + $q$ inverse Jacobians. example, the metric $g_{\mu\nu}$ (a $(0, 2)$-tensor):
+
 $$g'_{\mu\nu} = \frac{\partial x^\alpha}{\partial x'^\mu}\,\frac{\partial x^\beta}{\partial x'^\nu}\,g_{\alpha\beta}$$
 
 a tensor equation valid in one frame is valid in **every** frame, since both sides transform identically. this is the technical content of "physics is coordinate-independent."
@@ -27,7 +31,9 @@ a tensor equation valid in one frame is valid in **every** frame, since both sid
 ## index gymnastics
 
 with the metric, you raise and lower indices:
+
 $$V_\mu = g_{\mu\nu} V^\nu, \qquad V^\mu = g^{\mu\nu} V_\nu$$
+
 where $g^{\mu\nu}$ is the inverse metric, $g^{\mu\alpha} g_{\alpha\nu} = \delta^\mu_\nu$.
 
 contracting matched upper-lower indices gives a tensor of rank reduced by 2. example: trace $V^\mu V_\mu = g_{\mu\nu} V^\mu V^\nu$.
@@ -35,6 +41,7 @@ contracting matched upper-lower indices gives a tensor of rank reduced by 2. exa
 ## why partial derivatives are not tensors 
 
 $\partial_\mu V^\nu$ is **not** a tensor, in general. why? because under a coordinate change:
+
 $$\partial'_\mu V'^\nu = \partial'_\mu\!\left(\frac{\partial x'^\nu}{\partial x^\rho}V^\rho\right) = \frac{\partial x'^\nu}{\partial x^\rho}\,\frac{\partial x^\sigma}{\partial x'^\mu}\,\partial_\sigma V^\rho + \underbrace{\frac{\partial^2 x'^\nu}{\partial x^\rho\partial x^\sigma}\,\frac{\partial x^\sigma}{\partial x'^\mu}V^\rho}_{\text{not tensorial}}$$
 
 the second term spoils the transformation law. so the partial derivative of a tensor is **not** a tensor.

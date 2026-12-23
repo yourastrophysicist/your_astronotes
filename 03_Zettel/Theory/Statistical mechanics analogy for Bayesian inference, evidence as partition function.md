@@ -9,9 +9,13 @@ The posterior of a Bayesian problem has the same mathematical form as the Boltzm
 ## Canonical ensemble
 
 The probability of a microstate $\alpha$ with energy $E_\alpha$ is the Boltzmann distribution
+
 $$P_\alpha = \frac{e^{-\beta E_\alpha}}{\sum_\alpha e^{-\beta E_\alpha}}, \qquad \beta = \frac{1}{k_B T},$$
+
 and the denominator is the canonical partition function $Z = \sum_\alpha e^{-\beta E_\alpha}$. For a classical system of $N$ particles
+
 $$\rho(\vec q, \vec p) = \frac{e^{-\beta H(\vec q, \vec p)}}{\int d^{3N}q\, d^{3N}p\ e^{-\beta H(\vec q, \vec p)}}.$$
+
 All thermodynamic observables follow from derivatives of $Z$, through the Helmholtz free energy $F(T, V, N) = -k_B T \ln Z(T)$.
 
 ## The dictionary

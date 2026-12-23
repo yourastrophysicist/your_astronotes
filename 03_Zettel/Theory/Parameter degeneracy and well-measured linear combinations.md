@@ -17,9 +17,13 @@ Starting from $H_{12} = 0$ and increasing $\lvert H_{12}\rvert$, the ellipse rot
 ## Example from the signal and background problem
 
 Take the model of [[Poisson likelihood for a Gaussian peak on a flat background]] and let the width $w$ of the peak become much larger than the region covered by the detectors. The Gaussian is then flat over the data and
+
 $$D_k \to n_0\,(A + B).$$
+
 The data measure only the sum $A + B$. A given level can be produced by a larger signal or by a larger background, including the extremes $A = 0$ or $B = 0$, so neither amplitude can be determined. With $g_k \to 1$ the Hessian of that example becomes
+
 $$-H \to S\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}, \qquad S = n_0^2\sum_k \frac{N_k}{D_k^2}, \qquad \det H = 0.$$
+
 The eigenvector $(1, 1)/\sqrt{2}$ has eigenvalue $2S$, so the combination $A + B$ is well measured. The eigenvector $(1, -1)/\sqrt{2}$ has eigenvalue zero, so $A - B$ is unconstrained and the ellipse is infinite along that direction, at 45 degrees. The matrix form is worked out here, the verbal argument is from the lecture.
 
 ## Linear combinations

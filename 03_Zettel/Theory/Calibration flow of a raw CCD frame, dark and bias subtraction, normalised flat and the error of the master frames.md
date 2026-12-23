@@ -34,7 +34,8 @@ tags:
 2. **Flat minus bias.** The bias is an artificial number and has nothing to do with the response of the pixels.
 3. **Normalise the flat to one.** Divide by its mean after the bias subtraction. If the mean is 60 000, divide by 60 000. In this way the division does not change the real number of photons of the science image.
 4. **Divide.**
-$$S_i^{\rm corr} = \frac{S_i - D_i}{f_i}, \qquad f_i = \frac{F_i - B_i}{\langle F - B\rangle}$$
+
+   $$S_i^{\rm corr} = \frac{S_i - D_i}{f_i}, \qquad f_i = \frac{F_i - B_i}{\langle F - B\rangle}$$
 
 When the dark current is negligible (a detector cooled with liquid nitrogen), $D_i$ is replaced by the master bias. This is the flow on slides 16 and 18 of this year's deck, which have no dark frame at all.
 
@@ -43,10 +44,13 @@ The flat is a true exposure with photon noise. A high level, below saturation, m
 
 ## Error of each step
 General rule for $F(x_1,\dots,x_n)$ with independent errors,
+
 $$\sigma_F^{2} = \sum_{i=1}^{n}\left(\frac{\partial F}{\partial x_i}\,\sigma_i\right)^{2}, \qquad F = x_1 \pm x_2 \Rightarrow \sigma_F^{2} = \sigma_1^{2}+\sigma_2^{2}, \qquad F = \frac{x_1}{x_2} \Rightarrow \frac{\sigma_F^{2}}{F^{2}} = \frac{\sigma_1^{2}}{x_1^{2}}+\frac{\sigma_2^{2}}{x_2^{2}} .$$
 
 Applied to the flow, all in electrons, with $g$ the gain and $N$ frames in each master,
+
 $$\sigma_{\rm mb} = \frac{\sigma_{\rm RON}}{\sqrt{N}}, \qquad \sigma_{\rm flat}^{2} = g\,(F-B) + \sigma_{\rm RON}^{2} + \sigma_{\rm mb}^{2}, \qquad \sigma_{\rm mf} = \frac{\sigma_{\rm flat}}{\sqrt{N}},$$
+
 $$\sigma_{S-B}^{2} = g\,(S-B) + \sigma_{\rm RON}^{2} + \sigma_{\rm mb}^{2}, \qquad \left(\frac{\sigma_{\rm corr}}{S^{\rm corr}}\right)^{2} = \frac{\sigma_{S-B}^{2}}{g^{2}(S-B)^{2}} + \left(\frac{\sigma_{\rm mf}}{g\,(F-B)}\right)^{2}.$$
 
 ## Worked example

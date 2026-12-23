@@ -9,7 +9,9 @@ the **thermal history of the universe** is the sequence of equilibrium states, d
 Wikipedia: "The chronology of the universe describes the history and future of the universe according to the current understanding" of physical cosmology, with a radiation-dominated era lasting from inflation to about 47 000 yr ($z \approx 3600$) ([Chronology of the universe](https://en.wikipedia.org/wiki/Chronology_of_the_universe)).
 
 the professor's framing (course notes, Section 5, p. 5.1; Rodighiero slides, Chapter 5, slides 1-3): the whole thermal history follows from the **first law of thermodynamics applied to a comoving volume**, $dE = -p\,dV$ [5.1], with $E = (\rho_m + \rho_\gamma)c^2 V$ and $V \propto a^3$. this gives one equation [5.3]-[5.6],
+
 $$\frac{d}{dt}(\rho_m a^3) + \frac{1}{a}\frac{d}{dt}(\rho_\gamma a^4) = 0,$$
+
 "the fundamental equation with which we can study the fundamental aspects of the thermal history of the Universe". everything else (equivalence, recombination, nucleosynthesis) is built on it. $\Lambda$ is left out because it does no work.
 
 the redshift cone picture of the same history:

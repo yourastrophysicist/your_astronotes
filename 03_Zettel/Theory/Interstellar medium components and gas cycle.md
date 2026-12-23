@@ -11,8 +11,11 @@ the space between the stars in the Galactic disk is filled with gas and dust kno
 ## the Star-Gas-Star cycle
 
 star formation and stellar death establish a continuous cosmic recycling loop:
+
 $$\text{Cold Molecular Clouds} \;\xrightarrow{\text{collapse}}\; \text{Protostars} \;\xrightarrow{\text{fusion}}\; \text{Main Sequence Stars}$$
+
 $$\downarrow$$
+
 $$\text{Enriched ISM} \;\xleftarrow{\text{SN, planetary nebulae, winds}}\; \text{Evolved Stars (RGB, AGB, SN)}$$
 
 in each cycle, $\sim 70-80\%$ of the gas is locked up in long-lived low-mass stars or compact corpses (white dwarfs, neutron stars, black holes), while $\sim 20-30\%$ is returned to the ISM enriched in metals (C, N, O, Fe).
@@ -43,6 +46,7 @@ the ISM is in rough thermal and mechanical pressure equilibrium ($P/k_B \sim 10^
 
 #### the 21 cm hyperfine spin-flip transition
 in the ground state of neutral atomic hydrogen ($1s$), the electron and proton spins can be either parallel ($F=1$, triplet) or antiparallel ($F=0$, singlet). the energy difference between these states corresponds to a photon of:
+
 $$\Delta E = 5.874 \times 10^{-6} \text{ eV} \implies \nu_0 = 1420.405751 \text{ MHz} \implies \boxed{\, \lambda_0 = 21.106 \text{ cm} \,}$$
 
 the transition probability is extremely small: Einstein $A_{10} \approx 2.85 \times 10^{-15} \text{ s}^{-1}$ (spontaneous decay half-life $t_{1/2} \approx 11$ million years). 

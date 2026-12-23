@@ -21,16 +21,22 @@ tags:
 
 ## The relation
 With random orbit orientations (uniform in $\cos i$) the transit probability is $p_{\rm tra} \simeq R_\star/a$, in full
+
 $$p_{\rm tra} = \frac{R_\star \pm R_p}{a}\,\frac{1+e\sin\omega}{1-e^2},$$
+
 plus to include grazing transits, minus for full transits only. If a fraction $\eta$ of the target stars hosts such a planet, the expected number of transiting systems among $N$ stars is $N\eta\,p_{\rm tra}$, so one detection needs
+
 $$N \approx (\eta\,p_{\rm tra})^{-1}.$$
+
 The deck adds a warning, planet frequencies differ with planet size, so $\eta$ must be the one for the class being searched.
 
 ## Numbers
 - **Earth twin around a Sun-like star.** $p_{\rm tra} = 0.0047$, so even with $\eta = 1$ **$N = 212$ stars** (30 Nov p. 17). With a realistic $\eta_\oplus$ (unknown, see [[Exoplanet occurrence rates, more than one planet per star, and the unknown eta Earth]]) many more.
 - **Hot Jupiters.** $a \approx 0.05$ AU gives $p_{\rm tra} \approx 0.1$, and $\eta \approx 1\%$ (0.5% from Kepler, about 1% from RV). In the lecture (30 Nov p. 11) a toy survey of **10,000 stars** gives
-$$N_{\rm transits} = (10{,}000)(0.1)(0.01)(0.3) = 3,$$
-using 0.1 for the probability of the right orbit inclination, 0.01 for the frequency of hot Jupiters, and 0.3 for the fraction of stars with suitable radii (about 1 in 3,000 stars with full phase coverage). CoRoT watched 10,000 to 12,000 stars per field and found about 3 hot Jupiters on average (similar for Kepler), while ground-based searches find 1 in 30,000 to 50,000 stars.
+
+  $$N_{\rm transits} = (10{,}000)(0.1)(0.01)(0.3) = 3,$$
+
+  using 0.1 for the probability of the right orbit inclination, 0.01 for the frequency of hot Jupiters, and 0.3 for the fraction of stars with suitable radii (about 1 in 3,000 stars with full phase coverage). CoRoT watched 10,000 to 12,000 stars per field and found about 3 hot Jupiters on average (similar for Kepler), while ground-based searches find 1 in 30,000 to 50,000 stars.
 - This is a floor. It counts transiting systems, not detected ones. The photometric precision, the duty cycle and the number of transits in the time series cut it further.
 
 ## Why it shapes every transit survey

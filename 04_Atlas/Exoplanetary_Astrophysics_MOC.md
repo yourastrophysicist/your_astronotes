@@ -4,7 +4,6 @@ title: "Exoplanetary_Astrophysics_MOC"
 ---
 # Exoplanetary Astrophysics — Map of Content
 
-My own writing for this course: Exoplanetary Astrophysics, in my words | 00 Start Here
 
 > **Master Year 2 Semester 1** | **A.Y. 2026/2027**  
 > **Lecturer**: **Prof. Giampaolo Piotto** (Guest Lectures: **Prof. Tiziano Zingales**)  
@@ -12,11 +11,10 @@ My own writing for this course: Exoplanetary Astrophysics, in my words | 00 Star
 > **Classroom**: **Aula A [Edificio Ex Rizzato]**  
 > **Timetable Dashboard**: Master Year 2 Semester 1 Timetable | Exams autumn 2026 sprint
 
-
 ---
 
-
 ## Course Curriculum & Thematic Pillars
+
 
 Exoplanetary Astrophysics covers the detection, physical characterization, orbital dynamics, internal structure, atmospheric spectroscopy, and formation mechanisms of extrasolar planetary systems.
 
@@ -28,6 +26,7 @@ The course topics are detection methods (RV, transit, imaging, microlensing, ast
 ---
 
 ## Live Lecture Notes 2026/2027
+
 
 - 2026-09-28 Lecture 00 - Course introduction. Slides: introduction_lecture_28_09_2026.pdf.
 - 2026-09-29 Lecture 01 - Beta Pictoris disk and pre-discovery evidence. Slides: lecture_29_09_2026.pdf.
@@ -56,19 +55,26 @@ The course topics are detection methods (RV, transit, imaging, microlensing, ast
 
 ## Complete Chronological Lecture Index
 
+
 > [!info] Figures (10 November 2026)
 > The old lecture notes 01 to 22 now show the real slides from the 2025/2026 decks in place of the ASCII sketches, each credited to its deck page, and tables and flowcharts without a slide are written as Markdown tables or lists. Full list in [[#Master Figure Index (Exoplanetary Astrophysics)]].
 
 ### Module 1: Foundations, Solar System Architecture, & Taxonomy
+
+
 - [[00_Introduction_and_Course_Overview\|Lecture 00: Introduction & Course Overview]] — Course syllabus, historical milestones (51 Peg b, TRAPPIST-1), IAU planet definition, exam structure, and detection methods roadmap.
 - [[01_Global_Architecture_of_the_Solar_System\|Lecture 01: Global Architecture of the Solar System]] — Terrestrial vs Jovian planets, ice giants, Asteroid Belt Kirkwood gaps, outer reservoirs (Kuiper Belt, Oort Cloud), and the Solar System as a comparative baseline.
 - [[02_Exoplanet_Discovery_and_Taxonomy\|Lecture 02: Exoplanet Discovery & Taxonomy]] — IAU exoplanet naming conventions, survey designations (KOI, TOI), multi-planet architectures (Kepler-90), radius-based and mass-based taxonomic classifications.
 
 ### Module 2: Demographics, Occurrence Rates, & Small Planets
+
+
 - [[03_Demographics_and_Survey_Completeness\|Lecture 03: Demographics & Survey Completeness]] — Statistical parameter distributions ($M, R, P, e$), $1/V_{\text{max}}$ inverse detection efficiency, selection functions in RV ($P^{1/3}$) and transits ($P^{1/6}, P^{-2/3}$), and giant planet occurrence at the snow line.
 - [[04_Small_Planets_and_Host_Star_Correlations\|Lecture 04: Small Planets & Host Star Correlations]] — Super-Earths vs sub-Neptunes, the Fulton radius valley ($1.75 R_\oplus$), photoevaporation vs core-powered mass loss, the hot Neptune desert, $\eta_\oplus$ estimation, and host star metallicity/mass correlations.
 
 ### Module 3: Wide-Orbit Detection, Timing, & Relativistic Methods
+
+
 - [[05_Gravitational_Microlensing_Principles_and_Light_Curves\|Lecture 05: Gravitational Microlensing Principles & Light Curves]] — Lens equation, angular Einstein radius $\theta_E$, Paczyński magnification, binary lenses, caustics, finite source effects, microlensing parallax $\pi_E$, free-floating planets, and the Roman Space Telescope.
 - [[06_Timing_Methods_and_Pulsar_Planets\|Lecture 06: Timing Methods & Pulsar Planets]] — Millisecond pulsar clock stability, Roemer delays, the benchmark PSR B1257+12 resonant system, post-supernova fallback disk formation scenarios, and light-travel-time effects (LTTE) in $\delta$ Scuti pulsators.
 - [[07_Direct_Imaging_Physics_and_High_Contrast_Techniques\|Lecture 07: Direct Imaging Physics & High-Contrast Techniques]] — Contrast ratio challenge ($10^{-4}$ to $10^{-10}$), young self-luminous gas giants, hot-start vs cold-start cooling tracks, Extreme Adaptive Optics (Ex-AO), coronagraphy (Lyot, APLC), Angular Differential Imaging (ADI), and Spectral Differential Imaging (SDI).
@@ -76,6 +82,8 @@ The course topics are detection methods (RV, transit, imaging, microlensing, ast
 - [[09_Astrometric_Detection_and_Gaia_Capabilities\|Lecture 09: Astrometric Detection & Gaia Capabilities]] — 2D astrometric reflex wobble ($\alpha \propto a/d$), five components of celestial motion, historical false alarms (Barnard's Star), Thiele-Innes constants, true mass determination without $\sin i$, and Gaia DR4 exoplanet yields.
 
 ### Module 4: High-Precision Radial Velocity & Stellar Activity
+
+
 - [[10_Radial_Velocity_Foundations_and_Keplerian_Orbits\|Lecture 10: Radial Velocity Foundations & Keplerian Orbits]] — 3D Keplerian two-body celestial mechanics, line-of-sight velocity equation, semi-amplitude $K$ derivation, planetary mass function, solving Kepler's equation, and the Cross-Correlation Function (CCF).
 - [[11_High_Precision_Spectrographs_and_Doppler_Measurement\|Lecture 11: High-Precision Spectrographs & Doppler Measurement]] — Evolution from ELODIE to ESPRESSO, measuring sub-nanometer detector pixel shifts, environmental stabilization (high-vacuum tanks, $\le 1\text{ mK}$ thermal control), fiber double scrambling, and the VLT 4-UT array.
 - [[12_AI_and_Machine_Learning_in_Exoplanet_Science\|Lecture 12: AI & Machine Learning in Exoplanet Science]] — *Guest Lecture by Prof. Tiziano Zingales*: Astronomical big data, 1D CNNs for transit light curve vetting (Kepler-90 i), GANs for spectral inpainting, and Transformer architectures (Exoformer) for accelerated Bayesian atmospheric retrieval.
@@ -83,6 +91,8 @@ The course topics are detection methods (RV, transit, imaging, microlensing, ast
 - [[14_Stellar_Activity_and_Radial_Velocity_Jitter\|Lecture 14: Stellar Activity & Radial Velocity Jitter]] — Acoustic p-mode oscillations, convective blueshift suppression in faculae/plage, starspot rotational modulation, activity diagnostics ($\log R'_{HK}$, BIS, FWHM), and mitigation algorithms (Multi-dimensional Gaussian Processes, SCALPELS, Line-by-Line analysis).
 
 ### Module 5: Planetary Transits, Dynamics, & Space Missions
+
+
 - [[15_Planetary_Transits_Geometry_and_Rossiter_McLaughlin\|Lecture 15: Planetary Transits Geometry & Rossiter-McLaughlin]] — Impact parameter $b$, transit probability $\mathcal{P}_{\text{tr}} \approx R_\star / a$, transit duration formulas ($T_{\text{tot}}, \tau$), Rossiter-McLaughlin velocity anomaly $\Delta v_{\text{RM}}$, and measuring the sky-projected spin-orbit obliquity $\lambda$.
 - [[16_Transit_Light_Curve_Modeling_and_Limb_Darkening\|Lecture 16: Transit Light Curve Modeling & Limb Darkening]] — Physical mechanism of limb darkening, linear/quadratic/non-linear laws, Mandel & Agol analytical formulation, measuring mean stellar density $\bar{\rho}_\star$ directly from light curves, planetary surface gravity $g_p$, and Box-fitting Least Squares (BLS).
 - [[17_Transit_False_Positives_and_Vetting_Protocols\|Lecture 17: Transit False Positives & Vetting Protocols]] — Blended background eclipsing binaries (BEBs), grazing binaries, white dwarf transits, pixel scales across space observatories (TESS vs Kepler), odd-even depth checks, in/out centroid shifts, multi-color photometry, and probabilistic validation (BLENDER, PASTIS, TRICERATOPS).
@@ -90,6 +100,8 @@ The course topics are detection methods (RV, transit, imaging, microlensing, ast
 - [[19_CHEOPS_and_PLATO_Missions\|Lecture 19: CHEOPS & PLATO Space Missions]] — CHEOPS S1 mission architecture (33 cm telescope, defocused PSF, targeted follow-up, bulk density), and PLATO M3 mission architecture (26-camera segmented array, $>2.1$ Gigapixels, asteroseismology, age determination, habitable Earth-analog detection).
 
 ### Module 6: Atmospheres, Formation, & System Dynamics
+
+
 - [[20_Exoplanet_Atmospheres_and_Transmission_Spectroscopy\|Lecture 20: Exoplanet Atmospheres & Transmission Spectroscopy]] — Primary transit transmission vs secondary eclipse emission, atmospheric scale height $H = k_B T / (\mu g)$, molecular fingerprints ($H_2O, CO_2, CH_4, CO$), clouds and hazes, ground-based High-Resolution Cross-Correlation Spectroscopy (HRCCS), and the Ariel space mission.
 - [[21_Protoplanetary_Disks_and_Planet_Formation_Mechanisms\|Lecture 21: Protoplanetary Disks & Planet Formation Mechanisms]] — Protoplanetary disk evolution, Toomre $Q$ gravitational instability, gas drag and the meter-size drift barrier, streaming instability, planetesimal vs pebble accretion ($M_{\text{iso}}$), Core Accretion three-phase model, Type I/II migration, and dynamical resonance capture.
 - [[22_Case_Study_K2_19_System_and_Atmospheric_Dynamics\|Lecture 22: Case Study - K2-19 System & Atmospheric Dynamics]] — *Seminar Case Study by A.M. Rossi*: K2-19 multi-planet system in a $3:2$ MMR, EVEREST light curve detrending, SED modeling, photodynamical TTV analysis with `juliet` + `batman` + `celerite`, GASTLI interior structure models, and the orbital eccentricity paradox ($e \sim 0.20$).
@@ -98,34 +110,52 @@ The course topics are detection methods (RV, transit, imaging, microlensing, ast
 
 ## Essential Mathematical Equations Reference Sheet
 
+
 ### 1. Radial Velocity Semi-Amplitude
+
+
 $$K = \left( \frac{2\pi G}{P} \right)^{1/3} \frac{M_p \sin i}{(M_\star + M_p)^{2/3}} \frac{1}{\sqrt{1 - e^2}} \approx 28.4\text{ m s}^{-1} \left( \frac{M_p \sin i}{M_J} \right) \left( \frac{M_\star}{M_\odot} \right)^{-2/3} \left( \frac{P}{1\text{ yr}} \right)^{-1/3}$$
 
 ### 2. Transit Geometry & Durations
+
+
 $$\delta = \left( \frac{R_p}{R_\star} \right)^2, \quad b = \frac{a \cos i}{R_\star} \left( \frac{1 - e^2}{1 + e \sin \omega} \right), \quad \mathcal{P}_{\text{tr}} \approx \frac{R_\star}{a}$$
 
 $$T_{\text{tot}} \approx \frac{P R_\star}{\pi a} \sqrt{(1 + k)^2 - b^2}, \quad \tau_{\text{ingress}} \approx \frac{2 P R_p}{\pi a \sqrt{1 - b^2}}$$
 
 ### 3. Mean Stellar Density from Transit Observables
+
+
 $$\bar{\rho}_\star \equiv \frac{3 M_\star}{4\pi R_\star^3} = \frac{3\pi}{G P^2} \left( \frac{a}{R_\star} \right)^3$$
 
 ### 4. Astrometric Signature
+
+
 $$\alpha = \frac{M_p}{M_\star} \frac{a}{d} \approx 0.30\ \mu\text{as} \left( \frac{M_p}{M_\oplus} \right) \left( \frac{a}{1\text{ AU}} \right) \left( \frac{M_\star}{M_\odot} \right)^{-1} \left( \frac{d}{10\text{ pc}} \right)^{-1}$$
 
 ### 5. Gravitational Microlensing
+
+
 $$\theta_E = \sqrt{\frac{4GM_L}{c^2} \frac{D_{LS}}{D_L D_S}}, \quad A(u) = \frac{u^2 + 2}{u \sqrt{u^2 + 4}}, \quad u(t) = \sqrt{u_0^2 + \left( \frac{t - t_0}{t_E} \right)^2}$$
 
 ### 6. Atmospheric Transmission Scale Height
+
+
 $$H = \frac{k_B T_{\text{eq}}}{\mu g_p}, \quad \Delta \delta(\lambda) \approx \frac{2 R_p (N H)}{R_\star^2}$$
 
 ### 7. TTV Super-Period Near Mean Motion Resonance
+
+
 $$P_{\text{TTV}} = \frac{1}{\left\lvert \frac{j}{P_2} - \frac{j - 1}{P_1} \right\rvert} = \frac{P_1}{j \lvert\Delta\rvert}, \quad \Delta = \frac{P_2}{P_1} \left( \frac{j - 1}{j} \right) - 1$$
 
 ---
 
 ## Conceptual Zettelkasten Index (`03_Zettel/Theory/`)
 
+
 ### Radial Velocity & Spectroscopic Detection
+
+
 - [[51 Pegasi b and the Hot Jupiter Paradigm]] — Discovery milestone, extreme Doppler signature ($K \approx 56\text{ m/s}$), tidal circularization, and migration physics.
 - [[Keplerian radial velocity and Doppler semi-amplitude]] — Line-of-sight velocity equation, Keplerian orbital mechanics, and $K$ semi-amplitude scaling.
 - [[Orbital inclination statistics, the mean of sin i and how close a minimum mass is to the true mass]] — $\langle\sin i\rangle = \pi/4$, $P(i< i_0) = 1-\cos i_0$, 87% of minimum masses within a factor 2 (2026-11-16).
@@ -146,6 +176,8 @@ $$P_{\text{TTV}} = \frac{1}{\left\lvert \frac{j}{P_2} - \frac{j - 1}{P_1} \right
 - [[Mid-transit time precision and ephemeris drift, why follow-up can miss a transit]] - $T_n = T_0 + nP$ with error growing as $n\sigma_P$, photon limits 20 s and 500 s for Kepler, why single TESS transits endanger JWST follow-up (2026-12-01).
 
 ### Transit Photometry & Orbital Dynamics
+
+
 - [[TRAPPIST-1 and Compact Resonant Planetary Systems]] — Ultra-cool M dwarf host, 7 transiting terrestrial planets, Laplace resonant chain, and TTV mass characterization.
 - [[Mandel-Agol analytical transit light curve model]] — Quadratic limb darkening, elliptic integrals, transit parameter degeneracies ($k, b, a/R_\star$), and public fitting codes (`PyORBIT`, `batman`, `PyTransit`, updated 2026-12-14).
 - [[Mean stellar density determination from transit observables]] — Seager & Mallén-Ornelas analytical inversion of $\bar{\rho}_\star$ and photo-eccentric diagnostics.
@@ -169,12 +201,16 @@ $$P_{\text{TTV}} = \frac{1}{\left\lvert \frac{j}{P_2} - \frac{j - 1}{P_1} \right
 - [[ESA Exoplanet Roadmap Advisory Team 2010, detection, mass-radius and atmospheres as three ladders]] - The 2010 table that ordered CHEOPS, PLATO and Ariel (2026-12-21).
 
 ### Demographics & Planetary Evolution
+
+
 - [[Exoplanetary Diversity and Solar System Non-Representativeness]] — Empirical non-representativeness of the Solar System, Kepler demographic peak, and Super-Earth ubiquity.
 - [[Exoplanet demographic distributions and survey completeness]] — Selection functions, $1/V_{\text{max}}$ completeness, and giant planet occurrence at the snow line.
 - [[Small exoplanets and the Fulton radius valley]] — Bimodal radius distribution, $1.75 R_\oplus$ gap, atmospheric photoevaporation, and core-powered mass loss.
 - [[The magnitude dichotomy between transit radius and radial velocity mass surveys]] — Faint `Kepler` transit radii ($V \sim 14\text{--}16$) against bright RV masses ($V \lesssim 11$), small-planet joint overlap gap, TTV bridge, and bright-star missions (`TESS`, `CHEOPS`, `PLATO`) (2026-12-15).
 
 ### Relativistic, Timing & Imaging Methods
+
+
 - [[Gravitational microlensing of planetary systems]] — Angular Einstein radius $\theta_E$, Paczyński curves, binary lens caustics, and cold wide-orbit planets.
 - [[Millisecond pulsar timing and planetary companions]] — Rotational clock stability, Roemer delays, and the benchmark PSR B1257+12 fallback disk planets.
 - [[High-contrast direct imaging and extreme adaptive optics]] — Thermal contrast challenge, young cooling tracks (hot vs cold start), and Ex-AO systems.
@@ -185,6 +221,8 @@ $$P_{\text{TTV}} = \frac{1}{\left\lvert \frac{j}{P_2} - \frac{j - 1}{P_1} \right
 - [[Nearest planetary systems within 3 parsecs, Proxima Centauri, Barnard's Star and Lalande 21185]] - The three closest planetary systems within 3 pc (< 10 ly) hosting 8 confirmed M-dwarf planets (Proxima b & d, Barnard d/b/c/e, GJ 411 b & HD 95735 c), plus 37 new DR4 candidates within 20 pc including GJ 65 A b and LP 368-128 (2026-12-13).
 
 ### Planetary Atmospheres & Formation
+
+
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]] — Isothermal scale height $H = k_B T / \mu g$, wavelength transit depth variations, and molecular fingerprints.
 - [[High-resolution spectroscopy of exoplanet atmospheres, Doppler trails and the square root of N lines gain]] - Combining $N_{\mathrm{lines}}$ resolved planetary lines for a $\sqrt{N_{\mathrm{lines}}}$ SNR gain, Doppler separation from stationary stellar and telluric lines, and $V_p = V_{\mathrm{RV}} + V_{\mathrm{sys}} + V_{\mathrm{bary}}$.
 - [[Transiting exoplanets as double-lined spectroscopic eclipsing binaries, model-independent mass ratio and true masses]] - Cancelling $\sin i$ via $K_\star / K_p = M_p / M_\star$, non-transiting $\sin i = K_p / V_{\mathrm{orb}}$, and model-independent masses when the planet also transits.
@@ -194,6 +232,8 @@ $$P_{\text{TTV}} = \frac{1}{\left\lvert \frac{j}{P_2} - \frac{j - 1}{P_1} \right
 - [[Pebble accretion and planetary orbital migration]] — Aerodynamic pebble accretion, pebble isolation mass $M_{\text{iso}}$, and Type I/II disk migration.
 
 ### Historical Context & Observational Lessons
+
+
 - [[Plurality of worlds from Greek atomism to Giordano Bruno]] — Atomist vortices and infinite worlds, Aristotle's single world, Copernicus, Bruno, Descartes, and the anthropocentrism debate.
 - [[Beta Pictoris debris disk and pre-discovery evidence for planetary systems]] — Coronagraphic disk images in the 1980s–2000s as evidence of planet formation before the first exoplanet.
 - [[Otto Struve 1952 exoplanet detection proposal]] — The 1952 proposal of radial-velocity and transit detection of hot Jupiters, 43 years before 51 Peg b.
@@ -278,6 +318,7 @@ $$P_{\text{TTV}} = \frac{1}{\left\lvert \frac{j}{P_2} - \frac{j - 1}{P_1} \right
 
 ## Literature & Primary Sources
 
+
 **Course slides 2026/2027** (primary source beside the recordings), in `02_Literature/Lectures/Exoplanetary_Astrophysics/Slides/`:
 introduction_lecture_28_09_2026.pdf, lecture_29_09_2026.pdf, lecture_05_10_2026.pdf, lecture_06_10_2026.pdf, lecture_12_10_2026.pdf, lecture_19_10_2026.pdf, lecture_20_10_2026.pdf, lecture_EP_26_10_2026.pdf, lecture_EP_27_10_2026.pdf, lecture_EP_02_11_2026.pdf, lecture_EP_03_11_2026.pdf, lecture_EP_09_11_2026.pdf, lecture_EP_10_11_2026.pdf, lecture_EP_16_11_2026.pdf, lecture_EP_17_11_2026.pdf, lecture_EP_23_11_2026.pdf, lecture_EP_24_11_2026.pdf, lecture_EP_30_11_2026.pdf, lecture_EP_01_12_2026.pdf, lecture_EP_07_12_2026.pdf.
 
@@ -294,16 +335,18 @@ Canonical and modern arXiv astro-ph.EP benchmark papers underlying the atmospher
 ---
 
 ## Related Vault MOCs and Curricular Modules
+
+
 - [[Astrophysics_Laboratory_2_MOC\|Astrophysics Laboratory 2 MOC]] — Observational data reduction, CCD calibrations, aperture photometry, and TASTE light curve modeling.
 - [[Computational_Astrophysics_MOC\|Computational Astrophysics MOC]] — High-performance computing, MCMC Bayesian parameter estimation, nested sampling, and radiative transfer.
 - [[Fundamentals_Astrophysics_Cosmology_MOC\|Fundamentals of Astrophysics & Cosmology MOC]] — Stellar structure, equations of state, and nuclear burning regimes.
 - [[Astronomical_Spectroscopy_MOC\|Astronomical Spectroscopy MOC]] — Line formation, stellar atmospheres, and spectral classification.
 - Gaia DR4 MOC - 66-month Gaia DR4 documentation (15 chapters, 48 PV papers), non-single star pipelines, exoplanet candidates, and thesis recipes.
 
-
 ---
 
 ## Master Figure Index (Exoplanetary Astrophysics)
+
 
 > Every figure is a page or crop from the course material (slides, lecture notes, handwritten notes), or from Wikipedia. Nothing is drawn or plotted by us. Slides that were only section titles or off topic were removed on 2026-10-27.
 
@@ -351,6 +394,7 @@ Canonical and modern arXiv astro-ph.EP benchmark papers underlying the atmospher
 
 ## Professor Giampaolo Piotto Oral Exam Defense Preparation Matrix
 
+
 | Exam Question                                                                | Governing Equation(s)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Blackboard Derivation Flow & Strategy                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Professor Trap Points & Pitfalls                                                                                                                                                                                                                                                                                                                                          |
 | :--------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **1. Radial Velocity Precision, Mass Function, and Detection Limits**        | $K = \left(\frac{2\pi G}{P}\right)^{1/3} \frac{M_p \sin i}{(M_\ast + M_p)^{2/3}} \frac{1}{\sqrt{1-e^2}}$<br>$f(m) = \frac{(M_p \sin i)^3}{(M_\ast + M_p)^2} = \frac{P K^3}{2\pi G}$                                                                                                                                                                                                                                                                                                                                 | 1. Write the 2-body Keplerian radial velocity equation $v_r(t) = \gamma + K [\cos(\nu(t) + \omega) + e \cos\omega]$.<br>2. Derive semi-amplitude $K$ from orbital mechanics.<br>3. Express $K$ in practical units: $K \approx 28.4\text{ m/s} (P/1\text{ yr})^{-1/3} (M_p \sin i / M_{\mathrm{Jup}}) (M_\ast/M_\odot)^{-2/3}$.<br>4. Contrast Jovian reflex motion ($12.5\text{ m/s}$) with Earth reflex motion ($9\text{ cm/s}$).<br>5. Discuss instrumental calibration: ThAr lamps, iodine absorption cells, and laser frequency combs.<br>6. Address astrophysical noise limits: stellar p-mode oscillations, granulation, and magnetic activity cycles.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | **Trap**: Forgetting the $\sin i$ inclination ambiguity; failing to distinguish instrumental drift from stellar magnetic activity jitter.                                                                                                                                                                                                                                 |
@@ -360,11 +404,12 @@ Canonical and modern arXiv astro-ph.EP benchmark papers underlying the atmospher
 | **5. Occurrence density, metallicity and eta Earth** (lecture 2026-10-20)    | $\Gamma_{m,P} = \frac{\partial^2 n}{\partial\log m\,\partial\log P} = C m^{\alpha}P^{\beta}$, $\alpha = -0.31 \pm 0.20$, $\beta = 0.26 \pm 0.10$ (Cumming et al. 2008)<br>$n_i \approx N_{ {\rm det},i}/\sum_j p_{ {\rm det},ij}$<br>$\Gamma_{P,z} = C P^{\alpha} z^{\beta}$, $\beta = 3.4 \pm 0.9$ (Petigura et al. 2018), or $10^{2.0[\mathrm{Fe/H}]}$ (Fischer and Valenti 2005)<br>$\eta_\oplus = \iint \frac{\partial^2 n}{\partial\log S\,\partial\log R}$, $\Gamma_\oplus$ at $P = 1$ yr, $R = R_\oplus$ | 1. Why a density per logarithmic interval, the corrected rate per group, and the simulated surveys (SNR 10, thresholds $P^{1/3}$ and $P^{1/6}$).<br>2. Giants ($R > 4\,R_\oplus$ or $M > 20\,M_\oplus$) around 10% of Sun-like stars. The data read two ways, a power law or flat from 2 to 300 d then a factor 4 to 5 up, and the snow line as the motivation.<br>3. Small planets. Half of Sun-like stars have one with $P < 100$ d. $dn/d\log m \propto m^{-0.5}$, $dn/d\log R \propto R^{-2}$. Rise to about 10 days then flat, and the hot Neptune desert.<br>4. Metallicity. Strong for giants, weaker above 4 $M_J$ (Santos et al. 2017) and below Neptune size except at $P < 10$ d. Hot Jupiters 0.5 to 1%. Brown dwarf desert 10 to 80 $M_J$.<br>5. $\eta_\oplus$ in flux and radius, $\Gamma_\oplus$ spread over an order of magnitude (Burke et al. 2015), Bryson et al. 2021 at 0.37 to 0.60 (conservative HZ), and PLATO built to measure it.<br>6. M dwarfs, deeper transits and larger $K$, close habitable zone, but activity noise. Giants 3 to 10 times rarer, small planets 2 to 3 times more common, about two per star. TRAPPIST-1. | **Trap**: dropping the minus sign of Cumming's $\alpha$ (the slide does); presenting the snow line as proven by the occurrence plot; saying the metallicity trend holds for all planets; confusing the density $\Gamma_\oplus$ with the fraction $\eta_\oplus$; giving $\eta_\oplus$ without the radius, flux and stellar-type box; calling M dwarfs only "easy" targets. |
 | **6. Giant planet populations and microlensing** (lecture 2026-10-26)        | $\theta_E = \sqrt{\frac{4GM_L}{c^2}\frac{D_S-D_L}{D_L D_S}}$, $t_E = \theta_E/\mu_{\rm rel}$<br>$A(u) = \frac{u^2+2}{u\sqrt{u^2+4}}$, $q = M_p/M_L$                                                                                                                                                                                                                                                                                                                                                           | 1. Draw mass against semi-major axis for giants. Hot Jupiters inside 0.1 AU, temperate giants beyond about 100 d, the period valley at 0.1 to 1 AU, and why RV bias cannot make it.<br>2. Hot Jupiters lack inner companions, cold giants may have them. Link to migration and the snow line.<br>3. Hot Jupiter rate, RV about 1% against Kepler 0.5%, and the stellar-sample explanation.<br>4. Occurrence with stellar mass (M dwarfs few giants, many small planets) and metallicity, and why early-type stars are hard RV targets.<br>5. Microlensing. Geometry, $\theta_E$ (0.55 mas and 2.2 AU for a typical bulge lens), the Paczynski curve, the planetary perturbation, $q$ and how the lens mass is obtained.<br>6. What only microlensing gives. Cold planets at 1 to 10 AU, Earth masses, free-floating planets, and Roman.                                                                                                                                                                                                                                                                                                                   | **Trap**: calling the 30-year edge of cold giants real; saying hot Jupiters have no companions at all; confusing microlensing with strong lensing; claiming microlensing gives $M_p$ directly; quoting a free-floating planet number without its mass range; dating general relativity to 1950.                                                                           |
 | **7. Microlensing masses, Roman and pulsar timing** (lecture 2026-10-27)     | $\theta_E^2 = \kappa M_L \pi_{\rm rel}$, $\kappa \approx 8.14$ mas $M_\odot^{-1}$<br>$\pi_E = \pi_{\rm rel}/\theta_E$, $M_L = \theta_E/(\kappa\pi_E)$, $M_p = q M_L$<br>$\tau = a_{\rm psr}\sin i/c$                                                                                                                                                                                                                                                                                                          | 1. What the light curve gives directly ($q$, $s$ in Einstein radii, $t_E$) and why the lens is unknown before the event.<br>2. Derive $\theta_E^2 = \kappa M_L \pi_{\rm rel}$ from the Einstein radius. Show that $\theta_E$ (finite source) and $\pi_E$ (parallax) give the mass.<br>3. The parallax options, Earth's orbit for long events, two sites, a satellite at L2 or 1 AU, or imaging years later.<br>4. One example (OGLE-2012-BLG-0026, two planets) and the free-floating result of Sumi et al. 2011 with its later revision.<br>5. Strengths (cold, low-mass, distant population, statistics, existing data) and limits (rare, unpredictable, unrepeatable, faint hosts, no radius).<br>6. Roman (2.4 m, L2, bulge, more than 1,000 microlensing planets, many faint transits, coronagraph for HWO) against PLATO (bright stars, Earth twin).<br>7. Pulsars, the lighthouse along the magnetic axis, timing to microseconds, the light-travel-time delay and PSR B1257+12.                                                                                                                                                                   | **Trap**: claiming microlensing gives $M_p$ without $\theta_E$ and $\pi_E$; calling the caustic an observed image; putting the pulsar beam on the rotation axis; calling the Crab the first pulsar; "five years before 51 Peg b" (three); calling Roman's mirror a Hubble spare; quoting 1.8 free-floaters per star as current.                                           |
-| **8. Gaia DR4 astrometry, confirmation limits, and PLATO synergy** (lectures 2026-11-10, 2026-12-07) | $\alpha = \frac{M_p}{M_\star}\frac{a}{d} \approx 0.30\,\mu{\rm as}\left(\frac{M_p}{M_\oplus}\right)\left(\frac{a}{1\,{\rm AU}}\right)\left(\frac{M_\star}{M_\odot}\right)^{-1}\left(\frac{d}{10\,{\rm pc}}\right)^{-1}$<br>$a_0 = a\|B - \beta\|$, $f(M) = (M_1+M_2)\|B-\beta\|^3$ | 1. Explain $\alpha \propto a$ and why Gaia excels at $1\text{--}5$ AU cold giants down to $\sim 10\,\mu{\rm as}$ ($G \approx 6\text{--}12$, systematic floor $\sim 30\,\mu{\rm as}$).<br>2. Distinguish Gaia DR4 candidates (8,230 `Gaia-ASOI`, ~2,300 high-confidence $< 13\,M_{\rm J}$, ~550 "as good as confirmed") from RV-confirmed planets ($M_p < 13\,M_{\rm J}$).<br>3. Contrast the $13\,M_{\rm J}$ deuterium-burning limit with DR4's $30\,M_{\rm J}$ brown-dwarf-desert cut ($20.2\,M_{\rm J}$ minimum, $23.1\,M_{\rm J}$ metallicity step).<br>4. Explain twin-binary cancellation ($B \approx \beta \implies a_0 \to 0$), HRD excess ($\Delta M_G = -0.753$ mag), and how 3D astrometry + RV breaks $\sin i$ and $\Omega+\pi$ and solves multi-planet systems (e.g. $\epsilon$ Eri b, **HD 82943 b & c** in 2:1 resonance with mutual $i = 8^\circ$, $\beta$ Pic c in `*_supp`, `AstroSpectroSB1`).<br>5. Show how edge-on Gaia outer giants ($i \approx 90^\circ$) flag PLATO targets for coplanar inner transiting Earth-analogues, and why Proxima c remains unconfirmed in DR4. | **Trap**: calling 8,230 or 550 DR4 entries "confirmed planets"; calling $13\text{--}30\,M_{\rm J}$ brown dwarfs planets; assuming the outer Gaia giant itself transits in PLATO ($p_{\rm tr} \lesssim 0.5\%$); claiming DR4 confirmed Proxima c. |
+| **8. Gaia DR4 astrometry, confirmation limits, and PLATO synergy** (lectures 2026-11-10, 2026-12-07) | $\alpha = \frac{M_p}{M_\star}\frac{a}{d} \approx 0.30\,\mu{\rm as}\left(\frac{M_p}{M_\oplus}\right)\left(\frac{a}{1\,{\rm AU}}\right)\left(\frac{M_\star}{M_\odot}\right)^{-1}\left(\frac{d}{10\,{\rm pc}}\right)^{-1}$<br>$a_0 = a\\\|B - \beta\\\|$, $f(M) = (M_1+M_2)\\\|B-\beta\\\|^3$ | 1. Explain $\alpha \propto a$ and why Gaia excels at $1\text{--}5$ AU cold giants down to $\sim 10\,\mu{\rm as}$ ($G \approx 6\text{--}12$, systematic floor $\sim 30\,\mu{\rm as}$).<br>2. Distinguish Gaia DR4 candidates (8,230 `Gaia-ASOI`, ~2,300 high-confidence $< 13\,M_{\rm J}$, ~550 "as good as confirmed") from RV-confirmed planets ($M_p < 13\,M_{\rm J}$).<br>3. Contrast the $13\,M_{\rm J}$ deuterium-burning limit with DR4's $30\,M_{\rm J}$ brown-dwarf-desert cut ($20.2\,M_{\rm J}$ minimum, $23.1\,M_{\rm J}$ metallicity step).<br>4. Explain twin-binary cancellation ($B \approx \beta \implies a_0 \to 0$), HRD excess ($\Delta M_G = -0.753$ mag), and how 3D astrometry + RV breaks $\sin i$ and $\Omega+\pi$ and solves multi-planet systems (e.g. $\epsilon$ Eri b, **HD 82943 b & c** in 2:1 resonance with mutual $i = 8^\circ$, $\beta$ Pic c in `*_supp`, `AstroSpectroSB1`).<br>5. Show how edge-on Gaia outer giants ($i \approx 90^\circ$) flag PLATO targets for coplanar inner transiting Earth-analogues, and why Proxima c remains unconfirmed in DR4. | **Trap**: calling 8,230 or 550 DR4 entries "confirmed planets"; calling $13\text{--}30\,M_{\rm J}$ brown dwarfs planets; assuming the outer Gaia giant itself transits in PLATO ($p_{\rm tr} \lesssim 0.5\%$); claiming DR4 confirmed Proxima c. |
 
 ---
 
 ## Essential Formulas Quick Sheet (Exoplanetary Astrophysics)
+
 
 - **RV Semi-amplitude**: $K = \frac{28.4\text{ m/s}}{\sqrt{1-e^2}} \left(\frac{M_p \sin i}{M_{\mathrm{Jup}}}\right) \left(\frac{M_\ast}{M_\odot}\right)^{-1/2} \left(\frac{a}{1\text{ AU}}\right)^{-1/2}$
 - **Equilibrium Temperature**: $T_{\mathrm{eq}} = T_\ast \left(\frac{R_\ast}{2a}\right)^{1/2} (1 - A_B)^{1/4}$
@@ -376,6 +421,6 @@ Canonical and modern arXiv astro-ph.EP benchmark papers underlying the atmospher
 - **Occurrence Density (power law)**: $\frac{d^2N}{d\ln M\,d\ln P} = C\,M^{\alpha}P^{\beta}$, RV giants $\alpha \approx -0.31$, $\beta \approx 0.26$ (Cumming et al. 2008)
 - **Giant Planet Metallicity Law**: $f_{\rm giant} \propto 10^{2.0\,[\mathrm{Fe/H}]}$ (Fischer and Valenti 2005), or $\Gamma_{P,z} = C P^{\alpha} z^{\beta}$ with $\beta = 3.4 \pm 0.9$ (Petigura et al. 2018)
 - **Small Planet Power Laws**: $dn/d\log m \propto m^{-0.5}$, $dn/d\log R \propto R^{-2}$ (Howard et al. 2010, 2012)
-- **Eta Earth**: $\eta_\oplus = \int\!\!\int \frac{\partial^2 n}{\partial\log S\,\partial\log R}\, d\log S\, d\log R$ over the habitable-zone box; $\Gamma_\oplus$ is the density at $P = 1$ yr, $R = R_\oplus$
+- **Eta Earth**: $\eta_\oplus = \int\\!\\!\int \frac{\partial^2 n}{\partial\log S\,\partial\log R}\, d\log S\, d\log R$ over the habitable-zone box; $\Gamma_\oplus$ is the density at $P = 1$ yr, $R = R_\oplus$
 - **Microlensing Lens Mass**: $\theta_E^2 = \kappa M_L \pi_{\rm rel}$, $\kappa = 4G/(c^2\,{\rm AU}) \approx 8.14$ mas $M_\odot^{-1}$, $\pi_E = \pi_{\rm rel}/\theta_E$, so $M_L = \theta_E/(\kappa\pi_E)$
 - **Pulsar Timing Delay**: $\tau = \frac{a_{\rm psr}\sin i}{c} = \frac{a_p\sin i}{c}\frac{M_p}{M_{\rm psr}}$ (PSR B1257+12 c, about 1.7 ms)

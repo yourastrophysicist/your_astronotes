@@ -35,6 +35,7 @@ the masers:
 - the masers' centripetal acceleration toward the BH is *measurable*
 
 from the rotation curve + acceleration, you get **the geometric distance** without using any distance ladder:
+
 $$d = \frac{v_{\rm cosphasing}^2}{a_{\rm centripetal}} = \text{angular size of orbit}$$
 
 NGC 4258 distance: $7.60 \pm 0.17$ Mpc (Reid et al. 2019). independent of every other distance measurement.

@@ -7,14 +7,18 @@ title: "Aperture Photometry and Optimal Aperture Selection"
 Aperture photometry measures stellar flux by summing calibrated pixel values within a synthetic circular aperture centered on the star and subtracting the estimated local sky background contribution.
 
 ## Mathematical Formulation
+
 $$F_\star = \sum_{i \in \text{aperture}} I(x_i, y_i) - N_{\text{ap}} \, I_{\text{sky}}$$
+
 where:
 - $I(x_i, y_i)$ is the calibrated intensity in pixel $i$.
 - $N_{\text{ap}}$ is the total number of pixels enclosed within aperture radius $R_{\text{ap}}$.
 - $I_{\text{sky}}$ is the local sky background level per pixel.
 
 ## Complete Variance Equation
+
 $$\sigma_{F_\star}^2 = \sum_{i \in \text{ap}} \sigma_I^2(x_i, y_i) + N_{\text{ap}} \, \sigma_{\text{sky}}^2 + \frac{N_{\text{ap}}^2}{N_{\text{sky}}} \, \sigma_{\text{sky}}^2$$
+
 - Term 1: intrinsic photon noise from star and sky plus readout noise inside the aperture.
 - Term 2: spatial variance of the sky background across the aperture.
 - Term 3: statistical uncertainty in the mean sky level estimated from $N_{\text{sky}}$ pixels.

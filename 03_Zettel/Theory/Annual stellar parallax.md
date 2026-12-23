@@ -13,7 +13,9 @@ the second rung of the cosmic distance ladder, calibrated entirely by Euclidean 
 as Earth orbits the Sun, an observer's position shifts by a baseline of $2$ AU over six months. nearby stars therefore appear to shift periodically against the distant, essentially fixed background of distant stars and quasars.
 
 the **annual parallax** $p$ (denoted $\pi$ in Cassata's 2026 notes) is defined as the semi-angle subtended by Earth's mean orbital radius ($1$ AU) as seen from the star:
+
 $$\tan\pi = \frac{1\,\text{AU}}{d} \implies \pi(\text{rad}) \approx \frac{1\,\text{AU}}{d}$$
+
 distinction: **diurnal parallax** uses Earth's radius as the baseline (topocentric vs geocentric direction); it matters for the Moon, planets, and Solar System bodies, and is negligible for stars.
 
 in real astrometry, proper motion (linear drift), annual parallax (periodic ellipse), and annual aberration (periodic, distance-independent) are superposed and must be fitted or removed simultaneously.
@@ -28,9 +30,11 @@ Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 7; 1.2
 
 the parallax angle is so small that astronomers define a dedicated unit of astronomical distance: the **parsec** (parallax-arcsecond, pc). 
 one parsec is defined as the distance at which a baseline of $1$ AU subtends an angle of exactly $1$ arcsecond ($1''$):
+
 $$1\text{ pc} = \frac{1\,\text{AU}}{1''\text{ in radians}} = \frac{1.4959787 \times 10^{11}\text{ m}}{\frac{1}{3600} \times \frac{\pi}{180}} \approx 3.0857 \times 10^{16}\text{ m} \approx 3.26\,\text{light-years}$$
 
 this yields the celebrated relation:
+
 $$\boxed{\, d(\text{pc}) = \frac{1}{p(\text{arcsec})} \,}$$
 
 ### key benchmark distances

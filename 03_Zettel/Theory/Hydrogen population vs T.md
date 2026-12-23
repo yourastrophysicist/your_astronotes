@@ -7,14 +7,19 @@ how the population of H atoms in a given level changes with temperature, illustr
 ## the setup
 
 H total abundance $n_H$. ionisation balance (Saha):
+
 $$\frac{n_p n_e}{n_{HI}} = \Phi(T)\,e^{-13.6/k_BT}$$
+
 sets $f_{HI}(T) = n_{HI}/n_H$.
 
 within neutral H, level populations (Boltzmann):
+
 $$\frac{n_n}{n_{HI}} = \frac{g_n}{Z_{HI}}\,e^{-E_n/k_BT}$$
+
 with $E_n = -13.6/n^2$ eV (Rydberg). $g_n = 2n^2$.
 
 so the fraction of all H in the $n = 2$ level is:
+
 $$f_{n=2}(T) = f_{HI}(T) \cdot \frac{g_2 e^{-E_2/k_BT}}{Z_{HI}}$$
 
 ## the bell curve

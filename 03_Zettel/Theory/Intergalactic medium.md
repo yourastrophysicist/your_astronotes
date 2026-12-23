@@ -13,7 +13,9 @@ the professor (course notes, Section 9, pp. 9.1-9.32): the IGM is tracked across
 ## thermal and ionisation physics (notes Section 9.3)
 
 in the post-reionisation photoionised IGM ($z \sim 2-5$), photoionisation heating by the cosmic UV background balances adiabatic cooling from cosmic expansion, producing a tight **temperature-density relation**:
+
 $$T(\Delta) = T_0\,\Delta^{\gamma - 1}$$
+
 with $T_0 \approx 10^4$ K at mean density ($\Delta = \rho/\bar\rho = 1$) and slope $\gamma - 1 \approx 0.3-0.6$ (steepening after H I and He II reionisation). At low redshift ($z < 2$), gravitational infall onto cosmic-web filaments drives accretion shocks that heat half of the IGM into the $10^5-10^7$ K WHIM (see [[Missing baryons]]).
 
 ## main observational probes

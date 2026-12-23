@@ -45,6 +45,7 @@ implications:
 ## why FTCS for advection is unconditionally unstable
 
 FTCS for $\partial_t u + c \partial_x u = 0$:
+
 $$u_j^{n+1} = u_j^n - \tfrac{\nu}{2}(u_{j+1}^n - u_{j-1}^n)$$
 
 amplification: $\xi = 1 - i\nu \sin(k\Delta x)$. $\lvert \xi\rvert^2 = 1 + \nu^2 \sin^2(k\Delta x) > 1$ for any $\nu > 0$. **every Fourier mode grows**, no $\Delta t$ small enough saves the scheme. this is why we use upwind, Lax-Wendroff, or implicit schemes for hyperbolic problems.

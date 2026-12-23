@@ -29,21 +29,29 @@ tags:
 
 ## Relation for a circular orbit (standard form)
 The planet moves at angular velocity $2\pi/P$, so the angle swept from first contact to mid-transit is $\pi T_{14}/P$. Geometry gives
+
 $$\sin\!\left(\frac{\pi T_{14}}{P}\right)=\frac{R_\star}{a}\,\frac{\sqrt{(1+k)^{2}-b^{2}}}{\sin i},\qquad \sin\!\left(\frac{\pi T_{23}}{P}\right)=\frac{R_\star}{a}\,\frac{\sqrt{(1-k)^{2}-b^{2}}}{\sin i}.$$
+
 For $a\gg R_\star$ these reduce to $T_{14}\simeq\frac{P}{\pi}\frac{R_\star}{a}\sqrt{(1+k)^2-b^2}$.
 
 ## Impact parameter
+
 $$b=\frac{a\cos i}{R_\star}.$$
+
 Edge-on ($i=90^\circ$) gives $b=0$. $b=1$ is the planet grazing the limb, and $0< b< 1$ are the intermediate cases.
 
 ## b and a over R star from depth, duration and ingress (Exoplanets, 2026-11-30)
 For $R_p \ll R_\star \ll a$ and ingress $\tau \ll T$, with $T$ between mid-ingress and mid-egress (Winn 2011, eqs. 21 and 22),
+
 $$b^2 = 1 - \frac{\sqrt{\delta}\,T}{\tau},\qquad \frac{a}{R_\star} = \frac{P}{\pi}\,\frac{\delta^{1/4}}{\sqrt{T\tau}}\,\frac{\sqrt{1-e^2}}{1+e\sin\omega}.$$
+
 $\delta$, $T$, $\tau$ and $P$ come from the light curve, $e$ and $\omega$ from radial velocities. Then $i$ follows from $b = (a\cos i/R_\star)(1-e^2)/(1+e\sin\omega)$. For a trapezoid light curve, 1 Dec p. 9 also gives $(t_{\rm flat}/t_{\rm total})^2 = ([R_\star - R_p]^2 - d^2\cos^2 i)/([R_\star + R_p]^2 - d^2\cos^2 i)$, reducing to $t_{\rm flat}/t_{\rm total} = (R_\star - R_p)/(R_\star + R_p)$ at $i = 90°$. Note that 30 Nov pp. 14 to 15 still print `$T \ll \tau$` by slip instead of `$\tau \ll T$`. Piotto will not ask the derivation in the exam but advises doing it once. Source: 2026-11-30 Exoplanets, lecture_EP_30_11_2026.pdf, pp. 13 to 15, and lecture_EP_01_12_2026.pdf, pp. 6 and 9.
 
 ## Stellar density and mono-transits
 From $P$, $T_{14}$, $T_{23}$ and $\delta$ one solves for $a/R_\star$, $b$ and $k$, and
+
 $$\rho_\star=\frac{3\pi}{GP^{2}}\left(\frac{a}{R_\star}\right)^{3}$$
+
 (with $M_p\ll M_\star$). With a good stellar model the density gives a **period estimate from a single transit**, which is why many people study mono-transits in TESS data, although predicting the next transit has large errors.
 
 ## Real light curves

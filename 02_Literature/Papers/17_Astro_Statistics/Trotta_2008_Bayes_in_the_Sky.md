@@ -20,7 +20,9 @@ Trotta presents a pedagogical review of Bayesian probability theory as applied t
 
 ## Key Equations & Theoretical Framework
 **Fundamental postulate**: Bayes' theorem, derived from the basic axioms of probability applied to conditional probabilities, relates the posterior probability of model parameters $\theta$ given data $D$ to the likelihood and prior:
+
 $$P(\theta|D,\mathcal{M}) = \frac{P(D|\theta,\mathcal{M})\,P(\theta|\mathcal{M})}{P(D|\mathcal{M})}$$
+
 where:
 - $P(\theta\vert D,\mathcal{M})$ is the posterior probability distribution over parameters $\theta$, given model $\mathcal{M}$
 - $P(D\vert\theta,\mathcal{M})$ is the likelihood, the probability of the observed data given specific parameter values
@@ -28,9 +30,13 @@ where:
 - $P(D\vert\mathcal{M})$, the **Bayesian evidence**, is the normalization constant obtained by marginalizing the likelihood over the entire prior parameter volume
 
 **Bayesian evidence and model comparison**: while irrelevant to parameter estimation (a normalization constant, dropped when only the shape of the posterior matters), the evidence
+
 $$\mathcal{Z} \equiv P(D|\mathcal{M}) = \int P(D|\theta,\mathcal{M})\,P(\theta|\mathcal{M})\,d\theta$$
+
 becomes the central quantity when *comparing* two competing models $\mathcal{M}_0,\mathcal{M}_1$, via the **Bayes factor**:
+
 $$\boxed{\, B_{01} \equiv \frac{P(D|\mathcal{M}_0)}{P(D|\mathcal{M}_1)} = \frac{\mathcal{Z}_0}{\mathcal{Z}_1} \,}$$
+
 which, combined with the prior model odds $P(\mathcal{M}_0)/P(\mathcal{M}_1)$, gives the posterior odds ratio between the two models — a principled way to compare models with different numbers of parameters that automatically penalizes unnecessary model complexity (the **Bayesian Occam's razor**): a model with more free parameters can always fit the data at least as well in raw likelihood terms, but its evidence is only boosted if those extra parameters are actually required by the data, since the evidence integral averages the likelihood over the *entire* prior volume, including regions of parameter space that fit poorly.
 
 **Jeffreys' scale**: a widely used (though explicitly heuristic, not derived from first principles) qualitative scale for interpreting the strength of evidence given a Bayes factor, e.g. $\lvert\ln B_{01}\rvert< 1$ "not worth more than a bare mention," $1<\lvert\ln B_{01}\rvert< 2.5$ "significant," $\lvert\ln B_{01}\rvert>5$ "decisive" — used throughout cosmological model-comparison literature (e.g. testing flat vs. curved $\Lambda$CDM, or $\Lambda$CDM vs. dynamical dark energy, cf. [[DESI_2024_BAO_Cosmological_Constraints]]) to communicate the practical significance of a given evidence ratio.

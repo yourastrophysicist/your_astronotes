@@ -7,6 +7,7 @@ a stellar continuum is, to first order, a **modified Planck spectrum**. the modi
 ## the simple Planck approximation
 
 at the photospheric temperature $T_{\rm eff}$:
+
 $$F_\nu^{\rm star} \approx \pi B_\nu(T_{\rm eff})$$
 
 (integrated over the visible hemisphere of a star at distance $d$, divided by $d^2$).
@@ -50,6 +51,7 @@ modern stellar atmosphere codes (PHOENIX, MARCS, ATLAS9) include all these effec
 ## bolometric flux
 
 integrating over all $\nu$ gives the bolometric flux:
+
 $$F_{\rm bol} = \int F_\nu d\nu = \sigma_{SB} T_{\rm eff}^4$$
 
 (Stefan-Boltzmann integrated.) this is the basis of $T_{\rm eff}$ definition: temperature of equivalent blackbody producing the same bolometric flux per unit area.

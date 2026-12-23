@@ -11,6 +11,7 @@ Parent [[Astrophysics_of_Galaxies_MOC]] · [[Stellar nucleosynthesis]] · Early-
 The alpha-to-iron abundance ratio measures the relative abundance of alpha-elements compared to iron-peak elements in stellar photospheres or interstellar gas, normalized to the solar composition.
 
 The standard spectroscopic bracket notation is defined as
+
 $$[\alpha/\text{Fe}] = \log_{10}\left(\frac{N_\alpha}{N_{\text{Fe}}}\right)_* - \log_{10}\left(\frac{N_\alpha}{N_{\text{Fe}}}\right)_\odot$$
 
 Here $N_\alpha$ and $N_{\text{Fe}}$ represent number densities of atoms. The index $\odot$ denotes the solar photospheric abundance. In observational stellar population work, magnesium ($\text{Mg}$) is commonly used as the observational proxy for the alpha-group, so that $[\alpha/\text{Fe}] \approx [\text{Mg}/\text{Fe}]$.
@@ -43,7 +44,7 @@ Type Ia supernovae originate from carbon-oxygen white dwarfs in binary systems t
 To understand how $[\alpha/\text{Fe}]$ quantitatively encodes the starburst duration $\Delta t_{\text{SF}}$, we formulate the differential equations of chemical enrichment in a closed box interstellar medium.
 
 Let $M_g(t)$ be the gas mass in the star-forming reservoir and let $\psi(t)$ denote the star formation rate.
-Let $Z_i(t) = M_i(t) / M_g(t)$ denote the mass fraction of element $i$, where $i \in \{\alpha, \text{Fe}\}$.
+Let $Z_i(t) = M_i(t) / M_g(t)$ denote the mass fraction of element $i$, where $i \in \\{\alpha, \text{Fe}\\}$.
 
 Under the Instantaneous Recycling Approximation (IRA) for massive stars, stars with lifetimes $\tau \ll t$ eject their enriched nucleosynthetic yields instantaneously back into the gas. This approximation is highly valid for core-collapse supernovae whose progenitor lifetimes ($< 30 \text{ Myr}$) are much shorter than galactic dynamical or enrichment times.
 
@@ -52,10 +53,13 @@ The instantaneous recycling yield $y_i^{\text{CCSN}}$ represents the mass of new
 For iron, however, the IRA breaks down because Type Ia supernovae explode with an extended delay time distribution $\Psi(\tau)$. The production rate of iron must account for both channels.
 
 The time evolution of the gaseous mass of alpha-elements is governed by
+
 $$\frac{d M_\alpha}{dt} = - Z_\alpha(t) \psi(t) + y_\alpha^{\text{CCSN}} (1 - R) \psi(t)$$
+
 where $R$ is the stellar return fraction (the fraction of mass formed in stars that is returned to the interstellar medium).
 
 The time evolution of the gaseous mass of iron is governed by
+
 $$\frac{d M_{\text{Fe}}}{dt} = - Z_{\text{Fe}}(t) \psi(t) + y_{\text{Fe}}^{\text{CCSN}} (1 - R) \psi(t) + \int_0^t \psi(t - \tau) y_{\text{Fe}}^{\text{Ia}} \Psi(\tau) d\tau$$
 
 Let us examine two asymptotic regimes.
@@ -63,12 +67,15 @@ Let us examine two asymptotic regimes.
 ### Regime A. Rapid Starburst ($t < \tau_{\text{Ia}} \approx 1 \text{ Gyr}$)
 
 Before the onset of significant Type Ia explosions, the integral over $\Psi(\tau)$ is virtually zero. The ratio of enrichment rates is determined strictly by core-collapse supernovae
+
 $$\frac{d M_\alpha / dt}{d M_{\text{Fe}} / dt} = \frac{y_\alpha^{\text{CCSN}}}{y_{\text{Fe}}^{\text{CCSN}}}$$
 
 Integrating from $t = 0$ with primordial initial conditions $Z_\alpha(0) = Z_{\text{Fe}}(0) = 0$, the mass ratio in the gas is constant
+
 $$\frac{Z_\alpha(t)}{Z_{\text{Fe}}(t)} = \frac{y_\alpha^{\text{CCSN}}}{y_{\text{Fe}}^{\text{CCSN}}} = \text{constant} > \left(\frac{Z_\alpha}{Z_{\text{Fe}}}\right)_\odot$$
 
 Converting this to bracket notation yields the core-collapse plateau
+
 $$[\alpha/\text{Fe}]_{\text{plateau}} \approx +0.35 \text{ to } +0.45 \text{ dex}$$
 
 Stars born during this initial epoch inherit this constant supersolar $[\alpha/\text{Fe}]$.
@@ -76,13 +83,17 @@ Stars born during this initial epoch inherit this constant supersolar $[\alpha/\
 ### Regime B. Extended Star Formation ($t > \tau_{\text{Ia}} \approx 1 \text{ Gyr}$)
 
 When the cosmic time exceeds the Type Ia threshold, thermonuclear supernovae begin detonating in large numbers. The rate of iron injection into the interstellar medium increases sharply
+
 $$\frac{d M_{\text{Fe}}}{dt} = y_{\text{Fe}}^{\text{CCSN}} (1 - R) \psi(t) + \mathcal{R}_{\text{Ia}}(t) y_{\text{Fe}}^{\text{Ia}}$$
+
 where $\mathcal{R}_{\text{Ia}}(t)$ is the Type Ia supernova explosion rate.
 
 Because Type Ia supernovae produce enormous iron mass without matching alpha yields, the ratio of production rates shifts dramatically
+
 $$\frac{d M_\alpha / dt}{d M_{\text{Fe}} / dt} \ll \frac{y_\alpha^{\text{CCSN}}}{y_{\text{Fe}}^{\text{CCSN}}}$$
 
 Consequently, the abundance ratio in the gas begins to decline monotonically
+
 $$\frac{d}{dt} \left(\frac{Z_\alpha}{Z_{\text{Fe}}}\right) < 0 \implies \frac{d [\alpha/\text{Fe}]}{d [\text{Fe}/\text{H}]} < 0$$
 
 This abrupt change in slope generates the classical knee in the $[\alpha/\text{Fe}]$ versus $[\text{Fe}/\text{H}]$ plane. The position of the knee, $[\text{Fe}/\text{H}]_{\text{knee}}$, directly reveals the metallicity reached by the galaxy when Type Ia supernovae began contributing significantly, which occurs precisely at $t \approx \tau_{\text{Ia}} \sim 1 \text{ Gyr}$.
@@ -92,7 +103,9 @@ If the star formation rate $\psi(t)$ was high during the first gigayear, the gal
 ### Quantitative Formulation of Star Formation Duration
 
 Following Thomas, Maraston and Bender (2003, 2005), the mean $[\alpha/\text{Fe}]$ of a composite stellar population formed over a duration $\Delta t_{\text{SF}}$ can be approximated analytically by integrating the yields over the star formation history $\psi(t)$
+
 $$[\alpha/\text{Fe}] \approx [\alpha/\text{Fe}]_{\text{CCSN}} - \log_{10}\left(1 + A \frac{\int_0^{\Delta t_{\text{SF}}} \int_0^t \psi(t - \tau) \Psi(\tau) d\tau dt}{\int_0^{\Delta t_{\text{SF}}} \psi(t) dt}\right)$$
+
 where $A$ is a normalization constant proportional to the ratio of integrated yields $y_{\text{Fe}}^{\text{Ia}} / y_{\text{Fe}}^{\text{CCSN}}$.
 
 For a top-hat star formation history of duration $\Delta t_{\text{SF}}$, this formula yields the following direct physical mapping
@@ -107,15 +120,19 @@ Observational spectroscopy of early-type galaxies (ellipticals and S0s) reveals 
 ### The Thomas et al. (2005) Scaling Law
 
 Using Lick absorption line indices ($\text{Mg}\,b$, $\text{Fe}5270$, $\text{Fe}5335$) calibrated with stellar population synthesis models taking into account variable element abundance ratios, Thomas et al. (2005) established the empirical scaling
+
 $$[\alpha/\text{Fe}] \approx 0.32 \log_{10}\left(\frac{\sigma}{100 \text{ km s}^{-1}}\right) + 0.18$$
 
 For giant elliptical galaxies with central velocity dispersions $\sigma \approx 300 \text{ km s}^{-1}$
+
 $$[\alpha/\text{Fe}] \approx 0.32 \log_{10}(3) + 0.18 \approx 0.32(0.477) + 0.18 \approx +0.33 \text{ dex}$$
 
 For intermediate-mass ellipticals with $\sigma \approx 200 \text{ km s}^{-1}$
+
 $$[\alpha/\text{Fe}] \approx 0.32 \log_{10}(2) + 0.18 \approx 0.32(0.301) + 0.18 \approx +0.28 \text{ dex}$$
 
 For low-mass elliptical and dwarf galaxies with $\sigma \approx 70 \text{ km s}^{-1}$
+
 $$[\alpha/\text{Fe}] \approx 0.32 \log_{10}(0.7) + 0.18 \approx 0.32(-0.155) + 0.18 \approx +0.13 \text{ dex}$$
 
 ### Physical Meaning. The Phenomenon of Downsizing

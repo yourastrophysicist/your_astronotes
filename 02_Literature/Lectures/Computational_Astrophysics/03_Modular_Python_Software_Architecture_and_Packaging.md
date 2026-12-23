@@ -4,6 +4,7 @@ title: "03_Modular_Python_Software_Architecture_and_Packaging"
 ---
 # Lesson 03 – Modular Python Software Architecture and Packaging
 
+
 > **Prof source**: POD_CA25_Laboratory_PyModule.pdf (32 slides)
 
 *Computational Astrophysics, Prof. Tiziano Zingales*  
@@ -12,6 +13,7 @@ title: "03_Modular_Python_Software_Architecture_and_Packaging"
 ---
 
 ## From Ad-Hoc Scripts to Reusable Scientific Libraries
+
 
 A prevalent pathology in computational astrophysics is the "copy-paste script" anti-pattern:
 - A numerical routine (e.g., transit light curve evaluation or stellar limb darkening interpolation) is written inside a standalone script `transit.py`.
@@ -25,11 +27,16 @@ In Python, **modules and packages provide structured namespaces that enable clea
 
 ## Python Modules and Namespace Mechanics
 
+
 ### Definitions
+
+
 - **Module**: A single Python file (`.py`) containing variable assignments, function definitions, classes, and executable statements.
 - **Package**: A filesystem directory containing multiple modules and an initialization file (`__init__.py`), exposing a hierarchical dotted namespace (e.g., `daneel.parameters.parameters`).
 
 ### Namespace Isolation and `__name__`
+
+
 Every module possesses its own distinct symbol table (namespace). Importing a module does not pollute the global namespace of the caller:
 
 ```python
@@ -58,6 +65,8 @@ if __name__ == "__main__":
 ```
 
 ### Module Resolution Order (`sys.path`)
+
+
 When executing `import mymodule`, the Python runtime searches locations in sequential order:
 1. The directory containing the script initiating the import (or current working directory in interactive sessions).
 2. Directories listed in the `PYTHONPATH` environment variable.
@@ -68,6 +77,7 @@ If the module is not located across these search paths, an `ImportError` / `Modu
 ---
 
 ## Package Architecture: The `src/` Layout
+
 
 The course exoplanet modeling library, named **`daneel`** (after Isaac Asimov's robot character R. Daneel Olivaw), follows the modern Python `src` directory layout:
 
@@ -83,6 +93,8 @@ The course exoplanet modeling library, named **`daneel`** (after Isaac Asimov's 
       - `parameters/`, planetary and stellar parameters: `__init__.py`, `parameters.py`
 
 ### The Role of `__init__.py` and Relative Imports
+
+
 The `__init__.py` file demarcates a directory as a Python package. It executes automatically when the package or subpackage is imported, and controls which submodules are exposed at the top namespace level:
 
 ```python
@@ -108,6 +120,7 @@ import batman
 ---
 
 ## Modern Packaging with `pyproject.toml`
+
 
 Following PEP 517 and PEP 621, modern Python packages replace obsolete `setup.py` / `setup.cfg` scripts with a unified, declarative configuration file: `pyproject.toml`.
 
@@ -154,6 +167,8 @@ packages = ["src/daneel"]
 ```
 
 ### Editable Development Installation (`pip install -e .`)
+
+
 During active development, reinstalling the package after every code modification is inefficient. An **editable install** places a live link from the active Python environment directly to your source directory:
 
 ```bash
@@ -169,7 +184,10 @@ Any modification made to `.py` files inside `src/daneel/` is immediately reflect
 
 ## Documentation and Software Testing
 
+
 ### 1. Docstrings and Sphinx Generation
+
+
 Every function in the scientific package must document its mathematical purpose, inputs, return types, and physical units using NumPy or Google docstring format:
 
 ```python
@@ -224,6 +242,7 @@ pytest -v tests/
 
 ## Practical Laboratory: Forward Transit Synthesis with `batman`
 
+
 As part of the course's Module 1 hands-on assignment, students configure their package to model a real exoplanetary system using parameters queried from the [Exoplanet Encyclopaedia](https://exoplanet.eu):
 
 1. **System Query**: Select a known transiting system (e.g., HD 209458 b, WASP-121 b).
@@ -258,6 +277,8 @@ As part of the course's Module 1 hands-on assignment, students configure their p
 ---
 
 ## Related Notes
+
+
 - [[00_Course_Overview_and_Computational_Laboratories]]
 - [[01_Linux_Containers_and_Docker_Architecture]]
 - [[02_Version_Control_with_Git_and_GitLab]]
@@ -266,11 +287,8 @@ As part of the course's Module 1 hands-on assignment, students configure their p
 - [[Transit Modeling with batman]]
 - [[Limb Darkening Computation with ldtk]]
 
-
-
 ## Linked References
+
 
 - [[Modular Python packaging and scientific software architecture]]
 - [[Computational_Astrophysics_MOC]]
-
-

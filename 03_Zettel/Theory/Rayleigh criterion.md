@@ -17,19 +17,23 @@ The criterion states:
 ## Derivation from diffraction theory
 
 For a circular aperture of diameter $D$, the **Fraunhofer diffraction pattern** of a point source is the **Airy pattern**:
+
 $$I(\theta) = I_0 \left[\frac{2 J_1(\pi D \sin\theta / \lambda)}{\pi D \sin\theta / \lambda}\right]^2$$
 
 where $J_1$ is the first-order Bessel function of the first kind
 
 The **first zero** of $J_1(x)$ occurs at $x = 1.22\pi$, giving:
+
 $$\sin\theta_{min} = 1.22 \frac{\lambda}{D}$$
 
 For small angles ($\sin\theta \approx \theta$):
+
 $$\boxed{\theta_{min} = 1.22 \frac{\lambda}{D}}$$
 
 where $\theta_{min}$ is in **radians**
 
 Converting to arcseconds:
+
 $$\theta_{min}~[\text{arcsec}] = 1.22 \times \frac{\lambda~[\text{m}]}{D~[\text{m}]} \times \frac{180 \times 3600}{\pi} \approx \frac{0.25~[\mu\text{m}]}{D~[\text{m}]}$$
 
 ---

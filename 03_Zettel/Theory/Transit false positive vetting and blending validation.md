@@ -8,7 +8,9 @@ in wide-field photometric surveys (Kepler, K2, TESS), astrophysical false positi
 
 1. **eclipsing binary (EB)**: two stars in an edge-on orbit produce eclipses. if grazing ($b > 1 - k$), the eclipse depth is shallow ($\sim 1\%$), mimicking a giant planet.
 2. **blended background eclipsing binary (BEB)**: an unresolved distant EB falls inside the photometric aperture of a bright foreground target. its deep eclipse ($50\%$) is diluted by the target's flux:
+
    $$\delta_{\text{apparent}} = \frac{\Delta F_{\text{EB}}}{F_{\text{target}} + F_{\text{EB}}} \approx \frac{\Delta F_{\text{EB}}}{F_{\text{target}}} \ll 1$$
+
    producing transit-like depths of $0.01 - 1\%$.
 3. **hierarchical triple systems**: a stellar binary orbiting the target star.
 4. **white dwarf or brown dwarf transits**: an object with planetary radius ($R \sim R_\oplus - R_{\text{Jup}}$) but stellar/substellar mass.

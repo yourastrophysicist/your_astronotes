@@ -9,31 +9,39 @@ The three-dimensional galaxy power spectrum $P_g(k)$ is the Fourier-space dual o
 ## The Continuous Density Contrast Field
 
 For a continuous field $\delta(x)$, the Fourier transform is:
+
 $$\delta(k) = \int \delta(x) e^{-i k \cdot x} \, d^3x$$
 
 By statistical homogeneity and isotropy:
+
 $$\mathbb{E}[\delta(k)\delta^*(k')] = (2\pi)^3 P(k) \delta_D(k - k')$$
 
 By the Wiener-Khinchin theorem, $P(k)$ is the Fourier transform of $\xi(r)$:
+
 $$P(k) = \int \xi(r) e^{-i k \cdot r} \, d^3r = 4\pi \int_0^\infty r^2 \xi(r) \frac{\sin(kr)}{kr} \, dr$$
 
 ## Point Process Formalism and Discrete Sampling
 
 Galaxies represent a discrete realization sampled from the continuous underlying matter field. The microscopic galaxy number density is a sum of Dirac delta functions:
+
 $$n_g(x) = \sum_{i=1}^N \delta_D(x - x_i)$$
 
 The discrete density contrast is:
+
 $$\delta_g(x) = \frac{n_g(x) - \bar{n}}{\bar{n}} = \frac{1}{\bar{n}}\sum_{i=1}^N \delta_D(x - x_i) - 1$$
 
 Taking the Fourier transform:
+
 $$\delta_g(k) = \frac{1}{\bar{n}}\sum_{i=1}^N e^{-i k \cdot x_i} - (2\pi)^3 \delta_D(k)$$
 
 ## Exact Derivation of Poisson Shot Noise
 
 Evaluating the expectation value $\mathbb{E}[\lvert \delta_g(k)\rvert^2]$:
+
 $$\mathbb{E}\left[ \lvert \delta_g(k)\rvert^2 \right] = \frac{1}{\bar{n}^2} \sum_{i=1}^N \sum_{j=1}^N \mathbb{E}\left[ e^{-i k \cdot (x_i - x_j)} \right]$$
 
 Splitting the double sum into diagonal ($i = j$) and off-diagonal ($i \ne j$) terms:
+
 $$\sum_{i, j} e^{-i k \cdot (x_i - x_j)} = \sum_{i=j} 1 + \sum_{i \ne j} e^{-i k \cdot (x_i - x_j)} = N + \sum_{i \ne j} e^{-i k \cdot (x_i - x_j)}$$
 
 Taking the expectation value:
@@ -41,8 +49,11 @@ Taking the expectation value:
 - The off-diagonal terms correlate through the true underlying galaxy power spectrum: $V P_{\rm true}(k)$.
 
 Equating the total power:
+
 $$V P_{\rm obs}(k) = V P_{\rm true}(k) + \frac{V}{\bar{n}}$$
+
 $$P_{\rm obs}(k) = b_g^2 P_{\rm matter}(k) + \frac{1}{\bar{n}}$$
+
 where $b_g$ is the linear galaxy bias factor.
 
 ## Physical Implications

@@ -23,13 +23,17 @@ $\pi_0 = \pi$ and $\pi_t(\theta) \propto \pi(\theta)\,\mathbb 1[\rho(T(d), T(s))
 ## Auxiliary distribution
 
 Given $N$ points $\theta_t^{(i)} \sim \pi_t$ and a move kernel $K_{t+1}$ (for example Gaussian),
+
 $$\eta_{t+1}(\theta) = \mathbb 1[\pi(\theta) > 0]\,\mathbb 1[\rho < \epsilon_{t+1}]\int d\theta'\,\pi_t(\theta')\,K_{t+1}(\theta \mid \theta'), \qquad \int d\theta'\,\pi_t\,K_{t+1} \simeq \frac1N\sum_{i=1}^N K_{t+1}\big(\theta \mid \theta_t^{(i)}\big).$$
+
 The first factor keeps points inside the prior support, the second blocks simulations farther than the next tolerance, the third is the previous population moved by the kernel.
 
 ## Weights
 
 With $f = \pi_{t+1}$ and $g = \eta_{t+1}$ in [[Sampling importance resampling, turning a sample from g into a sample from f\|importance resampling]], the indicators cancel and
+
 $$w_{t+1}(\theta) \propto \frac{\pi(\theta)}{\frac1N\sum_{i=1}^N K_{t+1}\big(\theta \mid \theta_t^{(i)}\big)}.$$
+
 Resample with replacement with these weights, and the new set is distributed as $\pi_{t+1}$. Repeat to $\epsilon_T$.
 
 ## Why it is faster, and why it is not enough

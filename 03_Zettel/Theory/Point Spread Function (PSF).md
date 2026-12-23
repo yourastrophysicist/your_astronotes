@@ -7,6 +7,7 @@ The **Point Spread Function (PSF)** is the response of an imaging system to a po
 		in practice, the PSF encodes all sources of blurring: diffraction, aberrations, detector effects
 
 Every extended source image can be written as a **convolution** of the true sky with the PSF:
+
 $$I_{obs}(\vec{r}) = I_{true}(\vec{r}) \otimes \text{PSF}(\vec{r})$$
 
 understanding the PSF is essential for:
@@ -20,6 +21,7 @@ understanding the PSF is essential for:
 ## PSF for a perfect circular aperture: the Airy function
 
 For a circular aperture of diameter $D$ at wavelength $\lambda$, the PSF is the **Airy pattern**:
+
 $$\text{PSF}(\theta) = \left[\frac{2J_1(\pi D\theta/\lambda)}{\pi D\theta/\lambda}\right]^2$$
 
 Properties:
@@ -47,6 +49,7 @@ The angular diameter of the circle that **contains 50% of the total encircled en
 
 ### Encircled Energy Fraction (EEF)
 The fraction of total energy within an angular radius $\theta$:
+
 $$EEF(\theta) = \frac{\int_0^\theta I(\theta') \theta' d\theta'}{\int_0^\infty I(\theta') \theta' d\theta'}$$
 
 HPD is defined by $EEF(\theta_{HPD}/2) = 0.5$
@@ -60,6 +63,7 @@ For [[Wolter Telescope\|Wolter I]] telescopes, the PSF is **not** set by diffrac
 		the PSF is dominated entirely by **geometric and manufacturing imperfections**
 
 The total blur circle:
+
 $$\sigma_{blur}^2 = \sigma_{diff}^2 + \sigma_{geom}^2 + \sigma_{rough}^2 + \sigma_{align}^2$$
 
 Contributions to the PSF:
@@ -79,6 +83,7 @@ The PSF is best **on-axis** and degrades off-axis as coma and field curvature in
 A narrower PSF concentrates the source photons in fewer pixels
 	the background within the PSF circle scales as $\Omega_{PSF} \propto \text{HPD}^2$
 		the signal-to-noise ratio for a point source scales as:
+
 $$SNR \propto \frac{A_{eff}}{\text{HPD}} \cdot \sqrt{t}$$
 
 this is why Chandra (HPD $0.5''$) is ideal for faint sources in crowded fields
@@ -89,6 +94,7 @@ this is why Chandra (HPD $0.5''$) is ideal for faint sources in crowded fields
 ## PSF in gratings and spectroscopy
 
 For [[X-ray diffraction grating\|X-ray gratings]], the PSF of the telescope directly determines the **spectral resolving power**:
+
 $$R = \frac{\lambda}{\Delta\lambda} = \frac{\tan\theta}{\Delta\theta}$$
 
 where $\Delta\theta$ comes from the PSF angular width

@@ -17,7 +17,9 @@ tags:
 
 ## The law (slides 27 to 28)
 In an insulated black-walled enclosure in equilibrium, the walls absorb all radiation and must emit the same amount, or the second law would be violated. Defining emissivity $\epsilon_\lambda$ (emitted intensity over $B_\lambda$) and absorptivity $A_\lambda$ (absorbed over $B_\lambda$),
+
 $$\epsilon_\lambda = A_\lambda .$$
+
 - **Blackbody**, $A_\lambda = \epsilon_\lambda = 1$ at all wavelengths.
 - **Grey body**, $A_\lambda = \epsilon_\lambda < 1$.
 

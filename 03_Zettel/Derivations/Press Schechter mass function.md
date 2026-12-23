@@ -84,9 +84,12 @@ $$\frac{dn}{dM} = \frac{\bar\rho}{M}\left|\frac{dF}{dM}\right|$$
 chain rule, $\dfrac{dF}{dM} = \dfrac{dF}{d\nu}\dfrac{d\nu}{dM}$.
 
 - from $\dfrac{d}{dx}\text{erfc}(x) = -\dfrac{2}{\sqrt\pi}e^{-x^2}$ with $x = \nu/\sqrt2$,
-$$\frac{dF}{d\nu} = -\frac{2}{\sqrt\pi}\cdot\frac{1}{\sqrt2}\,e^{-\nu^2/2} = -\sqrt{\frac{2}{\pi}}\,e^{-\nu^2/2}$$
+
+  $$\frac{dF}{d\nu} = -\frac{2}{\sqrt\pi}\cdot\frac{1}{\sqrt2}\,e^{-\nu^2/2} = -\sqrt{\frac{2}{\pi}}\,e^{-\nu^2/2}$$
+
 - from $\nu = \delta_c/\sigma$ with $\delta_c$ independent of $M$,
-$$\frac{d\nu}{dM} = -\frac{\delta_c}{\sigma^2}\frac{d\sigma}{dM} = -\frac{\nu}{\sigma}\frac{d\sigma}{dM} = -\frac{\nu}{M}\frac{d\ln\sigma}{d\ln M}$$
+
+  $$\frac{d\nu}{dM} = -\frac{\delta_c}{\sigma^2}\frac{d\sigma}{dM} = -\frac{\nu}{\sigma}\frac{d\sigma}{dM} = -\frac{\nu}{M}\frac{d\ln\sigma}{d\ln M}$$
 
 since $d\ln\sigma/d\ln M < 0$, $d\nu/dM > 0$ and $dF/dM < 0$, as expected for a cumulative fraction. taking the absolute value,
 

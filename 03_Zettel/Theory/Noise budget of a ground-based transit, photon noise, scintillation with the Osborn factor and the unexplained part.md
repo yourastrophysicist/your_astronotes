@@ -32,7 +32,9 @@ Per exposure, 7 px aperture, all three references.
 | unexplained | 2200 | $\sqrt{2840^2-1780^2}$ |
 
 ## Scintillation formula
+
 $$\sigma_{\rm scint} = 0.09\,D^{-2/3}X^{1.75}\frac{e^{-h/h_0}}{\sqrt{2\,t_{\rm exp}}}, \qquad D = 182\ \mathrm{cm},\ X = 1.08,\ h = 1366\ \mathrm{m},\ h_0 = 8\ \mathrm{km},\ t_{\rm exp} = 5\ \mathrm{s}.$$
+
 $D$ enters in cm and the time in seconds. The result is $8.5\times10^{-4}$. Osborn et al. compared it with measured turbulence profiles and found that the median scintillation is about 1.5 times larger.
 
 ## Why the references do not remove it

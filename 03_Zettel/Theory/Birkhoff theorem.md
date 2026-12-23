@@ -34,7 +34,9 @@ so an observer inside a hollow spherical star feels no gravitational field, rega
 ## proof sketch
 
 assume metric is spherically symmetric:
+
 $$ds^2 = -A(t, r)\,dt^2 + B(t, r)\,dr^2 + r^2 d\Omega^2$$
+
 (with mixed cross-terms killed by coordinate choice).
 
 vacuum: $R_{\mu\nu} = 0$.

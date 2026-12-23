@@ -37,7 +37,9 @@ For scale, the Moon has a radius of 1738 km and Mercury 2440 km. Radii from the 
 - Io showed active volcanoes in the Voyager images, which was totally unexpected. Galileo later imaged lava flows, and infrared images are bright where the volcanoes are.
 - The cause given in class is the gravitational interaction with Jupiter. The tide raised by the planet flexes the moon, friction inside it produces heat, and the material below the surface is kept molten.
 - Order of magnitude scaling for a synchronous moon on an eccentric orbit (my addition),
+
   $$\dot{E} \propto \frac{k_2}{Q}\, \frac{G M_p^2 R_s^5\, n\, e^2}{a^6}.$$
+
   The heating needs a non-zero eccentricity. For Io, Europa and Ganymede it is maintained by their 1:2:4 orbital resonance (the Laplace resonance), which the lecture did not mention.
 - The same heating acts on Europa. It fractures the ice shell and keeps the rocky interior active.
 

@@ -4,6 +4,7 @@ title: "Mathematical_Numerical_Methods_MOC"
 ---
 # Mathematical and Numerical Methods for Astrophysics — Map of Content
 
+
 A.Y. 2025/2026 — **Prof. Michela Mapelli**, University of Padova. Master's-level first-semester course in the Astrophysics and Cosmology programme. Exam scheduled **24 June 2026** (written, four exercises in Python on a fixed time slot, scripts and plots uploaded).
 
 This is the *toolbox* course. it does not teach me astrophysics — it teaches me how to *do* astrophysics on a computer. every time I will integrate an N-body system, fit a CMB peak, draw mock binaries from a population, deconvolve a spectrum, or solve a Friedmann equation numerically, this is the course that taught me how. it underwrites the python in [[Observational_Cosmology_MOC]], the simulations in [[Lab_High-Energy_MOC]], and the equation-solving I do throughout [[General_Relativity_MOC]] and [[Fundamentals_Astrophysics_Cosmology_MOC]].
@@ -13,6 +14,7 @@ the course has two faces, married together by the title. the *mathematical* face
 ---
 
 ## the question this course is trying to answer
+
 
 > **how do I solve, on a computer, a problem that has no closed-form solution?**
 
@@ -24,6 +26,7 @@ this course is the answer to *given a problem with no analytical solution, what 
 
 ## the chain of objects, what we will build
 
+
 Mapelli's notes follow a deliberate ladder. we start with the simplest possible problem (a linear equation) and climb to the most complex (a partial differential equation), and at each rung we meet a new *class* of algorithm:
 
 $$\text{linear system} \to \text{nonlinear root} \to \text{derivative} \to \text{integral} \to \text{ODE} \to \text{N-body} \to \text{PDE} \to \text{fit and transform}$$
@@ -33,6 +36,7 @@ every later problem reduces, at the algorithm level, to a sequence of earlier on
 ---
 
 ## reference texts
+
 
 - **Mapelli**, *Numerical Methods for Astrophysics* — the official course notes (`numerical_methods_mapelli.pdf`). the spine I follow lecture by lecture
 - **Newman**, *Computational Physics* — the textbook Mapelli's notes are inspired by, deeper treatments of every algorithm
@@ -44,6 +48,7 @@ every later problem reduces, at the algorithm level, to a sequence of earlier on
 ---
 
 ## how to use this map
+
 
 every blue link below drops into a single concept zettel. the structure I recommend to the future me reading this two weeks before the exam:
 
@@ -58,6 +63,7 @@ every zettel follows the same pattern: motivation, math, algorithm in pseudocode
 
 ## block 0 — course frame
 
+
 before any algorithm, just *what is this course, what is the exam, and how do I think about a numerical problem*.
 
 - [[Math Numerical Methods course intro]] — what the course is, who teaches it, how it connects to the other MOCs
@@ -67,6 +73,7 @@ before any algorithm, just *what is this course, what is the exam, and how do I 
 ---
 
 ## block 1 — computing setup, the python toolbox
+
 
 before any algorithm, the *infrastructure*. this is the unglamorous but critical part: a numerical method is only as useful as my ability to run it, debug it, and produce a publication-quality plot at the end. astrophysicists live in a python ecosystem (numpy + scipy + matplotlib + astropy + pandas), and Mapelli's notes spend the first three chapters teaching me to be fluent in it.
 
@@ -82,6 +89,7 @@ before any algorithm, the *infrastructure*. this is the unglamorous but critical
 
 ## block 2 — accuracy and speed, the recurring tradeoff
 
+
 every algorithm in this course has two numbers attached: how accurate is it (error scaling with step size $h$), and how fast is it (operation count scaling with problem size $N$). these are not independent — usually I trade one for the other. this block teaches me to read the tradeoff.
 
 - [[Floating point representation and rounding errors]] — IEEE 754, machine epsilon $\epsilon \sim 2.2\times 10^{-16}$, why $0.1 + 0.2 \neq 0.3$, accumulated rounding $\sim \sqrt{N}\,\epsilon$
@@ -93,6 +101,7 @@ every algorithm in this course has two numbers attached: how accurate is it (err
 ---
 
 ## block 3 — linear systems, $A\mathbf{x} = \mathbf{b}$
+
 
 the foundational problem. given a square matrix $A$ and a known vector $\mathbf{b}$, find the unknown vector $\mathbf{x}$. this is the workhorse of numerical physics: it appears in fitting (least squares is a linear system), in PDE discretization (finite differences become a sparse linear system), in eigenvalue problems (a step in the QR algorithm), and in countless one-off problems.
 
@@ -109,6 +118,7 @@ physical question this block answers: **how do I invert a matrix and solve a lin
 
 ## block 4 — eigenvalues and matrix factorization
 
+
 a special class of problem: find $\lambda, \mathbf{v}$ such that $A\mathbf{v} = \lambda\mathbf{v}$. eigenvalues encode physics (normal modes, principal components, stationary states) and they encode algorithm convergence (a fixed-point iteration converges iff the iteration matrix has spectral radius $< 1$). this block is the *mathematical* core of the course: it goes deepest into linear algebra theory.
 
 physical question this block answers: **how do I find the natural axes of a linear transformation, in a way that is numerically stable?**
@@ -122,6 +132,7 @@ physical question this block answers: **how do I find the natural axes of a line
 ---
 
 ## block 5 — solution of non-linear equations, root finding
+
 
 next rung up: I want $f(x) = 0$ for a function $f$ I cannot solve analytically. equilibria of dynamical systems are roots, intersections are roots, optimization first-order conditions are roots. four classical algorithms with very different tradeoffs.
 
@@ -138,6 +149,7 @@ physical question this block answers: **given a function $f$ that I can evaluate
 
 ## block 6 — numerical derivatives
 
+
 derivatives are easy in calculus and surprisingly subtle on a computer. the natural definition $f'(x) \approx [f(x+h) - f(x)]/h$ has *two* sources of error: truncation (finite $h$) and roundoff (cancellation in the numerator). they fight each other, and the resolution is the U-shaped error curve.
 
 physical question this block answers: **given a function $f$ that I can evaluate at points, how do I estimate $f'(x)$, and how small should $h$ be?**
@@ -151,6 +163,7 @@ physical question this block answers: **given a function $f$ that I can evaluate
 ---
 
 ## block 7 — integration of functions
+
 
 the inverse direction: given $f$, I want $\int_a^b f(x)\,dx$. integration is much *more* numerically stable than differentiation (it averages noise instead of amplifying it), and admits a richer family of algorithms.
 
@@ -168,6 +181,7 @@ physical question this block answers: **given a function $f$, how do I compute i
 
 ## block 8 — random numbers and Monte Carlo
 
+
 every Monte Carlo method is built on a stream of pseudo-random numbers. this block teaches me how that stream is made, why it is *pseudo*, how to draw from arbitrary distributions, and how to verify my draws.
 
 physical question this block answers: **given a uniform pseudo-random stream, how do I draw $N$ samples from an arbitrary distribution $P(x)$?**
@@ -182,6 +196,7 @@ physical question this block answers: **given a uniform pseudo-random stream, ho
 ---
 
 ## block 9 — ordinary differential equations
+
 
 now we get to the heart of numerical astrophysics. an ODE is $\dot{\mathbf{y}} = \mathbf{f}(\mathbf{y}, t)$ with initial condition $\mathbf{y}(t_0) = \mathbf{y}_0$. this is *every* dynamical problem: orbits, stellar structure, accretion disk evolution, expansion of the universe. the algorithms differ in accuracy, speed, and *what they conserve*.
 
@@ -203,6 +218,7 @@ physical question this block answers: **given a system $\dot{\mathbf{y}} = \math
 
 ## block 10 — the astrophysical N-body problem
 
+
 an N-body problem is just a special ODE: $\ddot{\mathbf{r}}_i = -G\sum_{j\neq i} m_j (\mathbf{r}_i - \mathbf{r}_j)/\lvert\mathbf{r}_i - \mathbf{r}_j\rvert^3$. but it is *the* astrophysical ODE — every gravitational simulation, from the solar system to a galaxy cluster, is one. and it has special structure (Hamiltonian, energy-conserving, scale-free) that the integrator should respect.
 
 physical question this block answers: **given $N$ massive particles interacting gravitationally, how do I evolve them for a long time without the energy drifting?**
@@ -218,6 +234,7 @@ physical question this block answers: **given $N$ massive particles interacting 
 
 ## block 11 — partial differential equations
 
+
 the next rung up from ODEs: now the unknown is a function of *several* variables, $u(x, t)$ or $u(x, y, z, t)$. PDE algorithms split by the type of equation (elliptic, parabolic, hyperbolic) and by the boundary conditions (Dirichlet, Neumann, periodic). Mapelli's chapter is short and focused: finite-difference discretization on a grid.
 
 physical question this block answers: **how do I discretize a PDE on a grid, and how do I keep the discrete solution stable?**
@@ -231,6 +248,7 @@ physical question this block answers: **how do I discretize a PDE on a grid, and
 ---
 
 ## block 12 — interpolation and extrapolation
+
 
 between two known points, what is the function value? this is the everyday problem of working with tabulated data — opacity tables, stellar evolution tracks, observed spectra. the answer depends on how smooth I assume the underlying function to be.
 
@@ -248,6 +266,7 @@ physical question this block answers: **given $f$ at $N+1$ points, what is $f$ b
 
 ## block 13 — fitting procedures
 
+
 the data is noisy. the model has parameters. find the parameters that best match the data. this is the central problem of observational physics.
 
 physical question this block answers: **given $N$ noisy measurements $y_i$ at known $x_i$, what model parameters $\theta$ minimize the disagreement?**
@@ -264,6 +283,7 @@ physical question this block answers: **given $N$ noisy measurements $y_i$ at kn
 
 ## block 14 — fourier transforms
 
+
 the most beautiful algorithm in numerical mathematics. the FFT computes a discrete Fourier transform in $O(N\log N)$ instead of the naive $O(N^2)$. it is what makes spectral analysis, signal processing, image filtering, and convolution practical. and it is the gateway to spectral PDE solvers.
 
 physical question this block answers: **given a sampled signal in time, what frequencies is it made of, and how do I compute that fast?**
@@ -279,6 +299,7 @@ physical question this block answers: **given a sampled signal in time, what fre
 
 ## block 15 — sorting and discrete algorithms
 
+
 a small but unavoidable block. sorting is everywhere — finding nearest neighbors, building histograms, ranking, merging catalogs. and it is the canonical example for "complexity of an algorithm."
 
 - [[Sorting algorithms overview]] — bubble ($O(N^2)$), selection ($O(N^2)$), quicksort ($O(N\log N)$ average), mergesort ($O(N\log N)$ guaranteed); when each one wins, why python's `sorted` uses Timsort
@@ -286,6 +307,7 @@ a small but unavoidable block. sorting is everywhere — finding nearest neighbo
 ---
 
 ## block 16 — notions of machine learning in astrophysics
+
 
 a one-chapter sketch, not a full treatment. modern astrophysics is increasingly ML-driven (galaxy classification, transient detection, parameter inference), and Mapelli closes the course with a teaser of decision trees as the gateway algorithm.
 
@@ -297,6 +319,7 @@ a one-chapter sketch, not a full treatment. modern astrophysics is increasingly 
 ---
 
 ## the problem-class taxonomy (for the exam)
+
 
 every Mapelli exam question lives in one of seven boxes. recognising the box on first read is half the battle:
 
@@ -316,6 +339,7 @@ the exam template I have on file (4 exercises) hits exactly these boxes: read-an
 
 ## Literature & Primary Sources
 
+
 Canonical and modern benchmark papers underlying the numerical methods above.
 
 - [[Marquardt_1963_Levenberg_Marquardt_Algorithm\|Marquardt (1963) — Levenberg-Marquardt Nonlinear Least Squares]] — adaptive Gauss-Newton/steepest-descent damping
@@ -324,6 +348,7 @@ Canonical and modern benchmark papers underlying the numerical methods above.
 ---
 
 ## related MOCs and where this work leaks into
+
 
 - [[Fundamentals_Astrophysics_Cosmology_MOC]] — every cosmology calculation that actually returns a number was done with the tools in this MOC: integrating Friedmann, computing $D_L(z)$, drawing mock CMB realizations
 - [[General_Relativity_MOC]] — geodesic integration, effective-potential plots, perihelion-precession ODE solves
@@ -334,6 +359,7 @@ Canonical and modern benchmark papers underlying the numerical methods above.
 ---
 
 ## Master Figure Index (43 Total Images)
+
 
 Every single homework trajectory plot, Jacobi conservation diagnostic, exam paper card, and Mapelli algorithm figure in `07_Images/Mathematical_Numerical_Methods/` is cataloged below with direct links and pedagogical context:
 
@@ -383,19 +409,23 @@ Every single homework trajectory plot, Jacobi conservation diagnostic, exam pape
 | `![[mnm_solution_p3_hermite.png]]` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
 | `![[mnm_solution_p4_nbody.png]]` | Exam Model Answer: Mathematical derivation and Python implementation of Euler, RK4, Leapfrog, and Hermite schemes | [[Leapfrog integrator]] |
 
-
 ---
 
 ## Prof. Michela Mapelli Exam & Coding Defense Preparation Matrix
 
+
 This matrix details the core exam problems, algorithm implementations, and trap points commonly examined by Prof. Michela Mapelli:
 
 ### Topic 1: Symplectic Integrators vs Runge-Kutta in Orbital Mechanics
+
+
 - **Blackboard Prompt**: *Prove why the standard Runge-Kutta 4th order (RK4) method, despite its high accuracy $\mathcal{O}(\Delta t^4)$, is unsuitable for long-term orbital integrations (e.g. planetary orbits or star clusters), whereas the 2nd-order Leapfrog integrator is preferred.*
 - **Starting Equation**: 
+
   $$d\vec{p} \wedge d\vec{q} = {\rm const} \quad \text{(Poincaré symplectic 2-form invariance)}$$
+
 - **Derivation & Blackboard Walkthrough**:
-  1. Hamiltonian systems preserve phase space volume (Liouville's theorem) and satisfy the symplectic condition: $M^T J M = J$, where $M = \frac{\partial(\vec{q}_{n+1}, \vec{p}_{n+1})}{\partial(\vec{q}_n, \vec{p}_n)}$ is the Jacobian of the time-step map and $J = \begin{pmatrix} 0 & I \\ -I & 0 \end{pmatrix}$.
+  1. Hamiltonian systems preserve phase space volume (Liouville's theorem) and satisfy the symplectic condition: $M^T J M = J$, where $M = \frac{\partial(\vec{q}_{n+1}, \vec{p}_{n+1})}{\partial(\vec{q}_n, \vec{p}_n)}$ is the Jacobian of the time-step map and $J = \begin{pmatrix} 0 & I \\\\ -I & 0 \end{pmatrix}$.
   2. RK4 is a general-purpose non-symplectic integrator. Its Jacobian determinant satisfies $\det(M) \ne 1$. As a consequence, it acts as an artificial dissipation or energy pump, causing a secular (linear in time) drift in orbital energy $\Delta E/E \propto t$.
   3. Over thousands of dynamical orbits, an RK4 planet will either spiral into the star or escape the system purely due to non-symplectic numerical truncation.
   4. In contrast, the Leapfrog integrator (Kick-Drift-Kick: $\vec{v}_{n+1/2} = \vec{v}_n + \frac{1}{2}\vec{a}_n \Delta t$, $\vec{x}_{n+1} = \vec{x}_n + \vec{v}_{n+1/2} \Delta t$, $\vec{v}_{n+1} = \vec{v}_{n+1/2} + \frac{1}{2}\vec{a}_{n+1} \Delta t$) is strictly **symplectic and time-reversible**.
@@ -404,51 +434,73 @@ This matrix details the core exam problems, algorithm implementations, and trap 
   - *Trap*: Stating that higher order is always better. Higher order non-symplectic methods have smaller errors per step, but the errors accumulate secularly. Symplectic methods preserve invariants of motion globally.
 
 ### Topic 2: The Restricted Three-Body Problem & Jacobi Integral
+
+
 - **Blackboard Prompt**: *Derive the equations of motion for a test mass in the circular restricted three-body problem (CR3BP) in the corotating frame. Prove that the Jacobi integral $C_J$ is an exact constant of motion.*
 - **Derivation & Blackboard Walkthrough**:
   1. In a coordinate frame rotating with constant angular velocity $\vec{\Omega} = \Omega \hat{z}$, the acceleration of a test particle is:
+
      $$\ddot{\vec{r}} = -\nabla \Phi_{\rm grav} - 2(\vec{\Omega} \times \dot{\vec{r}}) - \vec{\Omega} \times (\vec{\Omega} \times \vec{r})$$
+
   2. Rewrite the centrifugal force as the gradient of a centrifugal potential: $-\vec{\Omega} \times (\vec{\Omega} \times \vec{r}) = \Omega^2(x\hat{x} + y\hat{y}) = -\nabla \Phi_{\rm cent}$, where $\Phi_{\rm cent} = -\frac{1}{2}\Omega^2(x^2 + y^2)$.
   3. Define the effective potential: $\Phi_{\rm eff} = \Phi_{\rm grav} + \Phi_{\rm cent} = -\frac{G M_1}{r_1} - \frac{G M_2}{r_2} - \frac{1}{2}\Omega^2(x^2 + y^2)$.
   4. The equation of motion becomes: $\ddot{\vec{r}} + 2(\vec{\Omega} \times \dot{\vec{r}}) = -\nabla \Phi_{\rm eff}$.
   5. Take the dot product with the velocity vector $\dot{\vec{r}}$: $\dot{\vec{r}} \cdot \ddot{\vec{r}} + 2\dot{\vec{r}} \cdot (\vec{\Omega} \times \dot{\vec{r}}) = -\dot{\vec{r}} \cdot \nabla \Phi_{\rm eff}$.
   6. The Coriolis term vanishes identically: $\dot{\vec{r}} \cdot (\vec{\Omega} \times \dot{\vec{r}}) = 0$.
   7. The remaining terms are exact time derivatives:
+
      $$\frac{d}{dt}\left(\frac{1}{2}v^2\right) = -\frac{d\Phi_{\rm eff}}{dt} \implies \frac{d}{dt}\left(\frac{1}{2}v^2 + \Phi_{\rm eff}\right) = 0$$
+
   8. Multiplying by $-2$, we define the **Jacobi Constant**: $C_J = -2\Phi_{\rm eff} - v^2 = {\rm const}$.
   9. Zero-velocity curves ($v=0 \implies C_J = -2\Phi_{\rm eff}$) delineate forbidden regions where $v^2 < 0$, defining the Roche lobes and Lagrange points $L_1$ to $L_5$.
 
 ### Topic 3: The Fourth-Order Hermite Predictor-Corrector Scheme
+
+
 - **Blackboard Prompt**: *Why does Aarseth's Hermite integrator utilize both acceleration $\vec{a}$ and jerk $\dot{\vec{a}}$? How does it achieve 4th-order accuracy with only one acceleration evaluation per step?*
 - **Derivation & Blackboard Walkthrough**:
   1. In gravitational N-body systems, the jerk $\dot{\vec{a}}_i = \frac{d\vec{a}_i}{dt}$ can be computed analytically at negligible extra cost alongside acceleration:
+
      $$\vec{a}_i = \sum_{j \ne i} \frac{G m_j \vec{r}_{ij}}{r_{ij}^3}, \quad \dot{\vec{a}}_i = \sum_{j \ne i} G m_j \left[\frac{\vec{v}_{ij}}{r_{ij}^3} - \frac{3(\vec{r}_{ij} \cdot \vec{v}_{ij})\vec{r}_{ij}}{r_{ij}^5}\right]$$
+
   2. Having $\vec{a}_n, \dot{\vec{a}}_n$ at $t_n$ and $\vec{a}_{n+1}, \dot{\vec{a}}_{n+1}$ at $t_{n+1}$ provides 4 pieces of information on the derivative, allowing a unique **Hermite cubic interpolation polynomial** for acceleration.
   3. **Predictor Step (Taylor expansion to 3rd order)**:
+
      $$\vec{x}_{n+1}^p = \vec{x}_n + \vec{v}_n \Delta t + \frac{1}{2}\vec{a}_n \Delta t^2 + \frac{1}{6}\dot{\vec{a}}_n \Delta t^3, \quad \vec{v}_{n+1}^p = \vec{v}_n + \vec{a}_n \Delta t + \frac{1}{2}\dot{\vec{a}}_n \Delta t^2$$
+
   4. Evaluate predicted acceleration $\vec{a}_{n+1}^p$ and jerk $\dot{\vec{a}}_{n+1}^p$ at predicted positions and velocities.
   5. **Higher-derivative extraction**:
+
      $$\vec{a}_n^{(2)} = \frac{-6(\vec{a}_n - \vec{a}_{n+1}^p) - \Delta t(4\dot{\vec{a}}_n + 2\dot{\vec{a}}_{n+1}^p)}{\Delta t^2}, \quad \vec{a}_n^{(3)} = \frac{12(\vec{a}_n - \vec{a}_{n+1}^p) + 6\Delta t(\dot{\vec{a}}_n + \dot{\vec{a}}_{n+1}^p)}{\Delta t^3}$$
+
   6. **Corrector Step**:
+
      $$\vec{x}_{n+1} = \vec{x}_{n+1}^p + \frac{1}{24}\vec{a}_n^{(2)}\Delta t^4 + \frac{1}{120}\vec{a}_n^{(3)}\Delta t^5, \quad \vec{v}_{n+1} = \vec{v}_{n+1}^p + \frac{1}{6}\vec{a}_n^{(2)}\Delta t^3 + \frac{1}{24}\vec{a}_n^{(3)}\Delta t^4$$
+
   7. Global error is $\mathcal{O}(\Delta t^4)$, but requires only ONE expensive force evaluation per particle step, compared to 4 evaluations for RK4!
 
 ### Topic 4: The Barnes-Hut Tree-Code & Multipole Expansion
+
+
 - **Blackboard Prompt**: *How does the Barnes-Hut octree algorithm reduce N-body computation from $\mathcal{O}(N^2)$ to $\mathcal{O}(N\log N)$? Explain the multipole acceptance criterion (MAC).*
 - **Derivation & Blackboard Walkthrough**:
   1. Enclose the entire simulation volume in a root cubic cell. Recursively subdivide any cell containing more than 1 particle into 8 octants until each leaf cell contains at most 1 particle. The tree depth is $\mathcal{O}(\log N)$.
   2. For each node in the tree, compute total mass $M_{\rm cell} = \sum_{k} m_k$ and center of mass $\vec{R}_{\rm cm} = \frac{1}{M_{\rm cell}}\sum_k m_k \vec{r}_k$.
   3. When computing force on target particle $i$, traverse tree from root down. At cell $C$ of size $s$ at distance $d = \lvert\vec{r}_i - \vec{R}_{\rm cm}\rvert$, evaluate the **opening angle criterion**:
+
      $$\theta = \frac{s}{d} < \theta_{\rm crit} \approx 0.5-0.7$$
+
   4. If $\theta < \theta_{\rm crit}$, the cell is sufficiently distant: approximate the entire cell as a single monopole gravitational source located at $\vec{R}_{\rm cm}$:
+
      $$\vec{a}_i \approx \frac{G M_{\rm cell}(\vec{R}_{\rm cm} - \vec{r}_i)}{\lvert\vec{R}_{\rm cm} - \vec{r}_i\rvert^3}$$
+
   5. If $\theta \ge \theta_{\rm crit}$, open the cell and recursively inspect its 8 child octants.
   6. Traversal requires traversing $\sim \log N$ tree levels for each of the $N$ particles, reducing computational cost from $\mathcal{O}(N^2)$ to $\mathcal{O}(N\log N)$.
-
 
 ---
 
 ## Essential Mathematical & Numerical Methods Formulas Quick Sheet
+
 
 | Method / Law | Mathematical Expression | Order & Computational Complexity |
 |---|---|---|

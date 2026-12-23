@@ -5,6 +5,7 @@ title: "Dark matter relics - WIMP miracle"
 **WIMPs** = Weakly Interacting Massive Particles, mass $\sim 100$ GeV, annihilation cross-section $\langle\sigma v\rangle \sim 10^{-26}$ cm$^3$/s (the typical scale for weak interactions).
 
 the coincidence: a thermal relic with weak-scale annihilation cross-sections naturally has present abundance
+
 $$\Omega_{dm} h^2 \sim 0.1$$
 
 *exactly* the observed dark matter abundance. this is the **WIMP miracle**.
@@ -25,14 +26,17 @@ while $\Gamma > H$, the abundance tracks the equilibrium value. once $\Gamma \si
 ## the rough estimate
 
 the freeze-out temperature is approximately
+
 $$T_f \approx m_\chi/x_f, \qquad x_f \sim 20\text{ - }25$$
 
 (roughly, $x_f$ is set by the logarithm of the cross-section, weakly dependent on details.)
 
 at freeze-out:
+
 $$n_\chi(T_f) \sim \frac{H(T_f)}{\langle\sigma v\rangle}$$
 
 then $n_\chi$ scales with the universe as $a^{-3}$ (just dilution, no more interactions). today:
+
 $$\Omega_\chi h^2 \approx \frac{3 \times 10^{-27}\,\text{cm}^3/\text{s}}{\langle\sigma v\rangle}$$
 
 (this involves carefully matching to entropy conservation. it is the result you get from solving the Boltzmann equation, see [[Boltzmann equation in cosmology]].)
@@ -42,11 +46,13 @@ $$\Omega_\chi h^2 \approx \frac{3 \times 10^{-27}\,\text{cm}^3/\text{s}}{\langle
 ## the miracle
 
 for a typical weak-scale cross-section:
+
 $$\langle\sigma v\rangle \sim \alpha_w^2/m_W^2 \sim 10^{-26}\,\text{cm}^3/\text{s}$$
 
 (with $\alpha_w \sim 1/30$ the weak fine-structure constant, $m_W \sim 80$ GeV.)
 
 substituting:
+
 $$\Omega_\chi h^2 \approx \frac{3 \times 10^{-27}}{10^{-26}} \sim 0.1$$
 
 **exactly the observed value of $\Omega_{dm} h^2$**.

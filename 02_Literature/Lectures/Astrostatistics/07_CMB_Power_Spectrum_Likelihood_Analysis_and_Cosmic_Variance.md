@@ -4,6 +4,7 @@ title: "07_CMB_Power_Spectrum_Likelihood_Analysis_and_Cosmic_Variance"
 ---
 # CMB Power Spectrum, Likelihood Analysis, and Cosmic Variance
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -12,6 +13,7 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 ---
 
 ## The Physics of Cosmic Microwave Background Anisotropies
+
 
 The Cosmic Microwave Background (CMB) radiation provides our most pristine window into the early universe. Emitted at the epoch of recombination roughly 380,000 years after the Big Bang ($z \approx 1100$), CMB photons traveled across the expanding cosmos largely unimpeded.
 
@@ -26,6 +28,7 @@ Under standard cosmological models supported by cosmic inflation, these temperat
 ---
 
 ## Spherical Harmonic Decomposition
+
 
 Because the sky is a sphere, the natural orthonormal basis for decomposing scalar fields is the set of spherical harmonics $Y_{\ell m}(\hat{n})$, satisfying the orthogonality relation
 
@@ -56,6 +59,7 @@ The multipole index $\ell$ corresponds to fluctuations on characteristic angular
 
 ## Statistical Isotropy and the Angular Power Spectrum $C_\ell$
 
+
 The Cosmological Principle posits that on sufficiently large scales, the background universe is spatially homogeneous and isotropic.
 
 Statistical isotropy implies that the statistical properties of the random field $\frac{\Delta T}{T_0}(\hat{n})$ are invariant under arbitrary three-dimensional spatial rotations of the celestial sphere.
@@ -68,7 +72,7 @@ Rotational invariance places a rigid mathematical constraint on the two-point co
 
 $$\langle a_{\ell m} a_{\ell' m'}^* \rangle = C_\ell \, \delta_{\ell \ell'} \delta_{m m'}$$
 
-The scalar sequence $\{C_\ell\}_{\ell=2}^\infty$ is the CMB angular power spectrum.
+The scalar sequence $\\{C_\ell\\}_{\ell=2}^\infty$ is the CMB angular power spectrum.
 
 Because the primordial inflationary fluctuations are Gaussian, and linear gravitational perturbation theory governs their evolution prior to recombination, all higher-order connected correlation functions vanish. The angular power spectrum $C_\ell$ contains the complete statistical information of the cosmic microwave background.
 
@@ -76,9 +80,11 @@ Because the primordial inflationary fluctuations are Gaussian, and linear gravit
 
 ## Estimating $C_\ell$ and the Cosmic Variance Limit
 
+
 In observational cosmology, we do not have access to an ensemble of universes. We inhabit a single realization of the cosmos. We must estimate the theoretical ensemble variance $C_\ell$ from the specific $a_{\ell m}$ values realized in our observable patch of spacetime.
 
 ### The Unbiased Power Spectrum Estimator
+
 
 For a fixed multipole $\ell$, the celestial sphere provides $2\ell + 1$ distinct $m$-modes ($m = -\ell, -\ell+1, \dots, \ell$). The natural estimator $\hat{C}_\ell$ is the empirical sample variance averaged across all available azimuthal modes
 
@@ -89,6 +95,7 @@ Taking the ensemble expectation value confirms that $\hat{C}_\ell$ is strictly u
 $$\langle \hat{C}_\ell \rangle = \frac{1}{2\ell + 1} \sum_{m=-\ell}^\ell \langle \vert a_{\ell m}\vert ^2 \rangle = \frac{1}{2\ell + 1} \sum_{m=-\ell}^\ell C_\ell = C_\ell$$
 
 ### Cosmic Variance Derivation
+
 
 Because the $a_{\ell m}$ are independent zero-mean Gaussian random variables with variance $C_\ell$, the quantity
 
@@ -127,6 +134,7 @@ At low $\ell$, cosmic variance severely limits our ability to distinguish betwee
 
 ## Sky Masking and the Knox Formula
 
+
 In realistic observations, the full sky is not accessible. Intense diffuse Galactic emissions (interstellar dust thermal radiation, synchrotron emission from cosmic ray electrons, free-free emission from ionized gas) contaminate the Galactic plane. In addition, extragalactic bright radio sources and infrared dusty galaxies must be excised.
 
 Let $W(\hat{n})$ denote the spatial masking window function ($W = 0$ in masked regions, $W = 1$ in clean cosmological sky regions). The effective fraction of usable sky is
@@ -151,9 +159,11 @@ This expression reveals two distinct observational regimes
 
 ## The Exact CMB Likelihood Function
 
+
 To infer cosmological parameters $\boldsymbol{\theta}$ from measured CMB maps, we must construct the likelihood function $\mathcal{L}(\boldsymbol{\theta}) \equiv p(\boldsymbol{d} \mid \boldsymbol{\theta})$.
 
 ### Full-Sky Ideal Likelihood
+
 
 Assume an idealized full-sky observation without noise. Given theoretical spectrum $C_\ell(\boldsymbol{\theta})$, the multipole coefficients $a_{\ell m}$ are independent zero-mean complex Gaussian variables.
 
@@ -173,6 +183,7 @@ This is the exact inverted Wishart / gamma log-likelihood.
 
 ### Asymptotic Gaussianity at High $\ell$
 
+
 Notice that for small $\ell$ (such as $\ell = 2, 3$), the log-likelihood is highly asymmetric and non-Gaussian, displaying an extended tail toward large $C_\ell$. This asymmetry reflects the underlying chi-squared distribution with few degrees of freedom.
 
 However, as $\ell$ increases, $2\ell + 1 \gg 1$. Let $\delta C_\ell \equiv \hat{C}_\ell - C_\ell$. Expanding the logarithm to second order in $\frac{\delta C_\ell}{C_\ell}$
@@ -189,6 +200,7 @@ $$-2 \ln \mathcal{L}(\boldsymbol{\theta}) \approx \sum_{\ell} \frac{[\hat{C}_\el
 
 ### Real Survey Likelihood Architecture
 
+
 In modern cosmological analysis pipelines (such as Planck 2018 or ACT/SPT), computing the likelihood cannot rely on a single simple formula across the entire multipole range. Instead, pipelines implement a hybrid architecture
 1. Low-$\ell$ Likelihood ($\ell < 30$) - because the sky cut and non-Gaussian cosmic variance are severe, the likelihood operates in pixel space or through exact Gibbs sampling / Blackwell-Rao estimators, solving the joint temperature and polarization covariance matrix directly.
 2. High-$\ell$ Likelihood ($\ell \ge 30$) - because $2\ell + 1 \gg 1$, the Central Limit Theorem holds. The likelihood is modeled as a multivariate Gaussian over binned pseudo-$C_\ell$ bandpowers, with a precomputed covariance matrix accounting for mode-coupling, beam errors, and foreground templates.
@@ -197,18 +209,16 @@ In modern cosmological analysis pipelines (such as Planck 2018 or ACT/SPT), comp
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[03_Multivariate_Gaussians_Marginalization_Conditioning_and_Linear_Models]] - Properties of Gaussian random fields and Schur complement partitioning
 - [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]] - MCMC sampling of CMB Boltzmann codes (CAMB/CLASS)
 - [[06_Fisher_Information_Matrix_Cramer_Rao_Bound_and_Survey_Forecasting]] - Fisher matrix forecasting for CMB missions using the Tegmark formula
 - [[08_Galaxy_Clustering_Point_Processes_and_Shot_Noise]] - Analogous 3D power spectrum estimation for galaxy surveys
 
-
-
 ## Linked References
+
 
 - [[CMB angular power spectrum estimator and cosmic variance]]
 - [[Exact CMB Wishart likelihood and Gaussian high-multipole limit]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

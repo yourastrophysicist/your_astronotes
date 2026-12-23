@@ -9,11 +9,15 @@ multiple populations are not a binary on/off feature. their amplitude scales smo
 milone et al. 2017 + 2020 + carretta et al. quantified several mass-dependent trends:
 
 **2G fraction vs cluster mass**:
+
 $$\frac{N_{2G}}{N_\text{tot}} \approx 0.35 + 0.13\, \log_{10}\!\left(\frac{M}{10^4\, M_\odot}\right)$$
+
 approximately, with scatter. the most massive clusters ($M \gtrsim 10^6\, M_\odot$, $\omega$ Cen, M54, NGC 6388) reach $N_{2G}/N_\text{tot} \sim 0.7$-$0.8$. clusters with $M \lesssim 10^4\, M_\odot$ are often pure 1G.
 
 **maximum He spread vs mass**:
+
 $$\Delta Y_\text{max} \sim 0.02 + 0.04\, \log_{10}\!\left(\frac{M}{10^5\, M_\odot}\right)$$
+
 with $\omega$ Cen, NGC 2808, NGC 6388 at the high end ($\Delta Y \sim 0.12$-$0.15$).
 
 **Na-O extension** (the IQR[O/Na] from carretta et al.) scales similarly with mass.

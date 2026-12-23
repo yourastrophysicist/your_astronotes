@@ -19,6 +19,7 @@ without Earth-rotation synthesis, an N-element array gives only N(N-1)/2 (u, v) 
 for a source at declination $\delta$ at hour angle $H$, the (u, v) projection of a baseline $(B_x, B_y, B_z)$ in the equatorial frame is:
 
 $$u = (B_x \sin H + B_y \cos H)/\lambda$$
+
 $$v = (-B_x \sin\delta \cos H + B_y \sin\delta \sin H + B_z \cos\delta)/\lambda$$
 
 as $H$ varies over a night, $(u, v)$ traces an *ellipse* with:

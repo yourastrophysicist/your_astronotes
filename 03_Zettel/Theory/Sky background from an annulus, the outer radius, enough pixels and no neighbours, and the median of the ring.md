@@ -31,7 +31,9 @@ Isolated field: about 25 px works. Crowded field: keep the ring clear, and if ne
 
 ## The value
 The **median** of the ring pixels, $S$, subtracted pixel by pixel inside the aperture:
+
 $$F_\star = \sum_{d_i<r_{\rm in}} (F_i - S) = \sum_{d_i<r_{\rm in}} F_i - N_{\rm ap}\,S$$
+
 The median is the simple choice he made, other estimators are allowed. It resists a few outliers in the ring (a cosmic ray, a hot pixel, a faint star) where the mean would not (my reading).
 
 ```python

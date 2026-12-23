@@ -3,6 +3,7 @@ layout: "default"
 title: "Locally inertial frame"
 ---
 at any point $p$ on a Lorentzian manifold, you can find coordinates in which the metric is **Minkowski to leading order** + corrections at second order:
+
 $$g_{\mu\nu}(x) = \eta_{\mu\nu} + O((x - x_p)^2)$$
 
 these are **locally inertial coordinates** (LIC) at $p$. they are the geometric statement of the **equivalence principle**: a freely-falling observer locally cannot detect gravity.

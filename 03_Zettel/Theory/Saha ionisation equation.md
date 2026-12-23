@@ -35,7 +35,9 @@ the **transition** between the two regimes is sharp around $k_BT \sim \chi/10$ t
 ## numerical example: H ionisation
 
 $\chi_{\rm H} = 13.6$ eV. at $T = 5800$ K (solar), $k_BT = 0.5$ eV:
+
 $$\frac{n_{\rm H II}\,n_e}{n_{\rm H I}} = \frac{2 \cdot 1}{2}\,\left(\frac{m_e \cdot 0.5\,\text{eV}/k_B}{h^2/2\pi}\right)^{3/2}\,e^{-13.6/0.5}$$
+
 the exponential is $e^{-27.2} \approx 1.5 \times 10^{-12}$, tiny. so $n_{\rm HII}/n_{\rm HI} \sim 10^{-4}$ in the Sun's photosphere. mostly neutral H.
 
 at $T = 10\,000$ K (A0 star), $k_BT = 0.86$ eV, exponential is $e^{-15.8} \approx 1.4 \times 10^{-7}$. ratio jumps by orders of magnitude, $\sim 0.1$ to $1$. half-ionised.

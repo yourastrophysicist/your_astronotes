@@ -24,8 +24,10 @@ tags:
 - Simulated histograms of noise in ppm per hour (slide 72, Juan Cabrera / Rauer et al. 2025; `tPIC 2.0.0`), comparing Kepler (orange), TESS (green) and PLATO (cyan). Duty cycle $>93\%$ in-flight (vs Kepler $\sim 88\%$); noise dominated by jitter at the bright end, background/RON at the faint end, and photon shot noise in between. For giant planets TESS dominates by sky coverage; below $\sim 80\text{ ppm h}^{-1/2}$ TESS and PLATO are comparable; for super-Earths and Earths PLATO dominates.
 - Slide value for the core sample: $34\text{ ppm h}^{-1/2}$ for $V < 11$ (P1/P2; `p. 87`), and seismic yield equivalent to Kepler Legacy but **80 times larger** (`Goupil et al. 2024, A&A 683`, `p. 78`).
 - Scale check. An Earth across the Sun has $\delta_\oplus = (R_\oplus/R_\odot)^2 \approx 84$ ppm for about 13 h. In white noise
-$$\mathrm{S/N} \simeq \frac{\delta}{\sigma_{1\,\rm h}}\sqrt{N_{\rm tr}\,T_{\rm dur}/1\,\text{h}} \approx \frac{84}{34}\sqrt{13\,N_{\rm tr}} \approx 8.9\sqrt{N_{\rm tr}},$$
-so about 12.6 after two years and 17.8 after four (my arithmetic). Activity and granulation noise will lower this.
+
+  $$\mathrm{S/N} \simeq \frac{\delta}{\sigma_{1\,\rm h}}\sqrt{N_{\rm tr}\,T_{\rm dur}/1\,\text{h}} \approx \frac{84}{34}\sqrt{13\,N_{\rm tr}} \approx 8.9\sqrt{N_{\rm tr}},$$
+
+  so about 12.6 after two years and 17.8 after four (my arithmetic). Activity and granulation noise will lower this.
 
 ## Periods
 - In two years of simulated continuous observation of the first field, PLATO dominates the number of planets with $P \gtrsim 10$ d for F, G and K hosts. TESS needs two transits within a 27-day sector, see [[TESS observing strategy, 27-day sectors, ecliptic-pole continuous viewing zones and the bright-star design]].

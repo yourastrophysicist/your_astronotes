@@ -22,6 +22,7 @@ tags:
 
 ## Definition
 The charge transfer efficiency is the fraction of the electrons in a pixel that arrives in the next pixel in one shift. After $N$ shifts
+
 $$\frac{Q_{\rm out}}{Q_{\rm in}} = \mathrm{CTE}^{N} \simeq 1 - N\,(1 - \mathrm{CTE}) = 1 - N\,\mathrm{CTI}.$$
 
 ## Worked case, a PLATO CCD

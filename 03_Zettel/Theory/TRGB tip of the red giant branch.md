@@ -9,10 +9,13 @@ at the **tip of the red giant branch** (TRGB), low-mass stars ignite helium in a
 intermediate-mass stars ($0.8-2\,M_\odot$ on Cassata slide 32; up to $\sim 2.3\,M_\odot$ in general) spend $\sim 1-10$ Gyr on the main sequence, then ascend the RGB while burning hydrogen in a shell around an inert helium core. as they evolve up the RGB, the He core grows by shell burning until it reaches a critical mass $0.45\,M_\odot$ (slide 32), at which point degenerate helium ignites in a runaway thermonuclear flash (the **helium flash**). the energy is absorbed by surrounding layers (invisible from outside), the core expands and stabilizes, and the star drops onto the horizontal branch.
 
 since the core mass at flash is universal (set by neutrino cooling and degeneracy pressure), the luminosity at the tip is also universal:
+
 $$M_I^{\rm TRGB} \approx -4.0$$
 
 with a weak metallicity dependence minimized in the $I$-band (interstellar extinction is also minimized in $I$):
+
 $$M_I^{\rm TRGB} = -4.05 + 0.22[Fe/H]$$
+
 (approximate; calibrations vary).
 
 ## the observational signature
@@ -44,7 +47,9 @@ Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 20, 32, 34)
 ## the modern $H_0$ player
 
 the Carnegie-Chicago Hubble Program (Freedman et al.) advocates TRGB as the primary local distance scale, calibrated against parallax-known Galactic globular clusters. their $H_0$ measurement:
+
 $$H_0 \approx 69.8 \pm 1.7\,\text{km/s/Mpc}$$
+
 intermediate between the Cepheid-anchored ($73.0$) and Planck-anchored ($67.4$) values. the disagreement among the three is at the heart of the modern $H_0$ tension.
 
 JWST is now resolving TRGB stars in galaxies hosting SN Ia, providing the cleanest Cepheid-independent local ladder.

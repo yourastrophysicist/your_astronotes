@@ -25,7 +25,9 @@ with $\omega = c \lvert \mathbf k\rvert$ and $\mathbf E \perp \mathbf B \perp \m
 In radio astronomy, radiation interacts with conductive antennas via classical electrodynamics:
 1. The incident wave's electric field $\mathbf{E}(\mathbf{r}, t)$ exerts a **Lorentz force** $\mathbf{F} = q\mathbf{E}$ on free electrons inside the metal antenna/feed.
 2. Under Ohm's law ($\mathbf{J} = \sigma \mathbf{E}$), this forces electrons into coherent, continuous macroscopic oscillation:
+
    $$I(t) = \frac{dq}{dt} \propto E(t)$$
+
 3. The antenna produces an AC electrical voltage $V(t) \propto E(t)$ that preserves both the field amplitude $E_0$ and the sky wave phase $\phi_{\text{sky}}$.
 
 ---
@@ -44,10 +46,13 @@ $$\Phi = \frac{I}{h\nu}$$
 
 ### photon noise (shot noise) limit
 In the optical regime where photons are detected individually, the number $N$ of photons collected in time $\tau$ follows Poisson statistics:
+
 $$\langle N \rangle = \Phi A \tau, \quad \sigma_N = \sqrt{\langle N \rangle}$$
 
 This places a fundamental **photon-noise floor** on optical visibility measurements:
+
 $$\sigma_V \approx \frac{1}{V \sqrt{N}}$$
+
 Faint optical sources with low photon counts yield noisy fringe visibilities regardless of optical quality.
 
 ---

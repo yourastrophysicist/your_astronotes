@@ -13,26 +13,35 @@ Unlike Newtonian gravity, where circular orbits exist and remain stable at any r
 ### 1. Fundamental Postulates & Geometry
 
 For a test particle of mass $m\ll M$ on an equatorial ($\theta=\pi/2$) orbit in the Kerr metric (see [[Kerr Metric Horizon and Ergosphere Geometry]]), the geodesic equations admit two conserved quantities associated with the metric's Killing vectors, specific energy $E$ and specific angular momentum $L$:
+
 $$E = -g_{tt}\dot t - g_{t\phi}\dot\phi, \qquad L = g_{t\phi}\dot t + g_{\phi\phi}\dot\phi$$
+
 where dots denote derivatives with respect to proper time $\tau$. Substituting into the normalization condition $g_{\mu\nu}\dot x^\mu\dot x^\nu=-1$ (timelike geodesic) yields a radial equation of motion of the form
+
 $$\dot r^2 = E^2 - V_{\rm eff}(r;E,L,a)$$
+
 for an effective potential $V_{\rm eff}$ that depends on the orbit's conserved quantities and the black hole spin $a$.
 
 ### 2. Intermediate Steps & Integration
 
 A circular orbit at radius $r$ requires $\dot r=0$ and $\ddot r=0$ simultaneously, i.e. $V_{\rm eff}=E^2$ and $V_{\rm eff}'=0$. This pair of conditions, applied to the (Kerr-specific) effective potential, determines $E(r)$ and $L(r)$ for a circular orbit at any given $r$. **Stability** against small radial perturbations additionally requires the effective potential to be a local minimum rather than a maximum or inflection point:
+
 $$V_{\rm eff}''(r) \ge 0$$
+
 The **marginal stability** condition, $V_{\rm eff}''(r)=0$ evaluated simultaneously with the circular-orbit conditions above, defines the ISCO: it is the smallest radius at which a circular orbit is still (marginally) stable. For $r< r_{\rm ISCO}$, $V_{\rm eff}''< 0$ and any circular orbit there is unstable.
 
 Carrying out this three-condition simultaneous solution for the general Kerr metric (the full algebra is lengthy, see Bardeen, Press & Teukolsky 1972 for the complete derivation) yields the ISCO radius in terms of two auxiliary quantities $Z_1, Z_2$ built from the dimensionless spin $a_\ast \equiv a/M$:
+
 $$Z_1 = 1+(1-a_*^2)^{1/3}\left[(1+a_*)^{1/3}+(1-a_*)^{1/3}\right], \qquad Z_2 = \left(3a_*^2+Z_1^2\right)^{1/2}$$
 
 ### 3. Final Analytic Expression & Asymptotics
 
 $$\boxed{\, r_{\rm ISCO} = M\left\{3+Z_2 \mp \left[(3-Z_1)(3+Z_1+2Z_2)\right]^{1/2}\right\} \,}$$
+
 where the upper ($-$) sign is for a **prograde** orbit (orbital angular momentum aligned with the black hole spin) and the lower ($+$) sign for a **retrograde** orbit.
 
 The corresponding specific energy at the ISCO, whose complement gives the maximum accretion radiative efficiency (see [[Accretion onto compact objects]]), is
+
 $$\eta \equiv 1 - E_{\rm ISCO}/mc^2$$
 
 **Asymptotic checks**:

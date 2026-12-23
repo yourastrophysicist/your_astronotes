@@ -18,7 +18,9 @@ where -
 - $\langle I \rangle_e$ - Mean surface brightness within the effective radius ($L_\odot\,\mathrm{pc}^{-2}$), related to mean surface magnitude by $\langle\mu\rangle_e = -2.5 \log_{10} \langle I \rangle_e + \text{const}$.
 
 In the optical $r$-band (Coma cluster, Jørgensen, Franx & Kjærgaard 1996).
+
 $$\alpha \approx 1.24 \pm 0.07, \quad \beta \approx -0.82 \pm 0.03$$
+
 The intrinsic scatter perpendicular to the plane is exceptionally small - $\sigma_{\perp} \approx 0.05$ to $0.07$ dex in $\log R_e$ ($\sim 12-15\%$ uncertainty in distance).
 
 ---
@@ -39,11 +41,15 @@ $$M \langle v^2 \rangle = \frac{G M^2}{r_g} \implies M = \frac{\langle v^2 \rang
 We connect the unobservable physical quantities ($M, \langle v^2 \rangle, r_g$) to the projected observables ($L, \sigma_0, R_e$) via dimensionless structural form factors $c_1$ and $c_2$.
 
 1. **Dynamical Mass -**
+
    $$M = c_1 \frac{\sigma_0^2 R_e}{G}$$
+
    where $c_1$ depends on the radial density profile $\rho(r)$, Sérsic index $n$, and stellar velocity anisotropy $\beta(r)$.
 
 2. **Total Luminosity -**
+
    $$L = c_2 \langle I \rangle_e R_e^2$$
+
    By definition of mean surface brightness within $R_e$, the enclosed luminosity is $L(< R_e) = \pi R_e^2 \langle I \rangle_e = \frac{1}{2} L$, so $c_2 = 2\pi$.
 
 ### Step 3 - Deriving the Scaling Relation
@@ -65,9 +71,11 @@ $$\boxed{\log_{10} R_e = 2 \log_{10} \sigma_0 - \log_{10} \langle I \rangle_e - 
 
 ### Virial Expectation vs. Observed Slopes
 If elliptical galaxies were strictly **homologous** ($c_1 = \text{const}, c_2 = \text{const}$) with **constant mass-to-light ratio** ($\Upsilon = \text{const}$).
+
 $$\alpha_{\rm virial} = 2.0, \quad \beta_{\rm virial} = -1.0$$
 
 Observed values differ systematically.
+
 $$\alpha_{\rm obs} \approx 1.24, \quad \beta_{\rm obs} \approx -0.82$$
 
 This deviation is called the **tilt of the Fundamental Plane**.
@@ -76,7 +84,9 @@ This deviation is called the **tilt of the Fundamental Plane**.
 The tilt arises because $\Upsilon \equiv M/L$ and structural parameters are NOT constant, but scale systematically with galaxy mass.
 
 1. **Systematic Variation of Stellar Mass-to-Light Ratio -**
+
    $$\Upsilon \propto M^\gamma \propto L^{\frac{\gamma}{1-\gamma}}$$
+
    Fitting the tilt gives $\Upsilon \propto M^{0.17 - 0.20}$ or $\Upsilon \propto L^{0.25}$.
    - **Metallicity Effect -** More massive ellipticals are more metal-rich (deeper potential wells retain supernova ejecta), increasing stellar opacity and $M/L$.
    - **Stellar Age / Downsizing -** Massive ellipticals formed their stars earlier and faster, leaving older stellar populations today.

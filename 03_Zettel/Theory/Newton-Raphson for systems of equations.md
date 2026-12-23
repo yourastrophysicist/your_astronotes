@@ -9,6 +9,7 @@ the multivariate generalization of [[Newton-Raphson method]]. given a vector fun
 ## the algorithm
 
 linearize at the current guess $\mathbf{x}_k$:
+
 $$\mathbf{f}(\mathbf{x}) \approx \mathbf{f}(\mathbf{x}_k) + J(\mathbf{x}_k)(\mathbf{x} - \mathbf{x}_k)$$
 
 where $J$ is the **Jacobian matrix**, $J_{ij} = \partial f_i/\partial x_j$. set the linearization to zero:

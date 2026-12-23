@@ -4,6 +4,7 @@ title: "Lesson 00 - Course Overview and Research Methodology"
 ---
 # Lesson 00 — Course Overview and Research Methodology
 
+
 > **Prof source**: Lesson 00 - Course Introduction.pdf (17 slides)
 
 *Astrophysics Laboratory 2, Master Degree in Astrophysics and Cosmology, Università degli Studi di Padova*  
@@ -14,7 +15,9 @@ title: "Lesson 00 - Course Overview and Research Methodology"
 
 ## Pedagogical Philosophy and Course Objectives
 
+
 The stated goal of Astrophysics Laboratory 2 is to provide a scaled-down authentic research experience. Rather than running canned cookbook experiments, the course follows an observational research project through its complete lifecycle:
+
 $$\text{raw telescope data} \to \text{instrumental calibration} \to \text{photometric extraction} \to \text{time-series modeling} \to \text{A\&A manuscript} \to \text{oral defense}$$
 
 The project centers on characterizing transiting extrasolar planets by combining ground-based high-precision differential photometry from the TASTE project (The Asiago Search for Transit timing variations of Exoplanets, mounted on the 1.82m Copernico Telescope in Cima Ekar) with space-based high-cadence time-series from NASA's TESS (Transiting Exoplanet Survey Satellite).
@@ -22,6 +25,7 @@ The project centers on characterizing transiting extrasolar planets by combining
 ---
 
 ## Course Architecture and Syllabus
+
 
 The course is partitioned into theoretical lectures and intensive computer laboratory sessions in LabP104:
 
@@ -54,6 +58,7 @@ The course is partitioned into theoretical lectures and intensive computer labor
 
 ## Examination Rules and Deliverables
 
+
 The examination consists of two interdependent components:
 
 - **Written Scientific Report**:
@@ -71,15 +76,14 @@ The examination consists of two interdependent components:
 ---
 
 ## Related Notes
+
+
 - [[Lesson 01 - Linux Environment and Scientific Python Setup]]
 - [[Astrophysics Lab 2 Report Specifications and AA Format]]
 - [[Laboratory Report Guidelines and Scientific Writing]]
 
-
-
 ## Linked References
+
 
 - [[Astrophysics Lab 2 Report Specifications and AA Format]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

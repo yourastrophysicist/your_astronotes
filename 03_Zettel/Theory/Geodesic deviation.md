@@ -9,6 +9,7 @@ the **geodesic deviation equation** is the GR formulation of **tidal force**: it
 consider two infinitesimally separated geodesics with the same affine parameter, separated by a vector $\xi^\mu$ (the **deviation vector**). the geodesics' four-velocities are $u^\mu$.
 
 the **second covariant derivative of the deviation along the geodesic** is:
+
 $$\boxed{\, \frac{D^2\xi^\mu}{D\tau^2} = -R^\mu{}_{\nu\rho\sigma}u^\nu u^\rho \xi^\sigma \,}$$
 
 so the relative acceleration of two free-falling test particles is given by Riemann acting on their separation. **curvature = tidal force** in the most direct sense.
@@ -26,7 +27,9 @@ example: a test ring of particles in free fall through a region with a passing g
 ## the Newtonian analog
 
 in Newtonian gravity, the relative acceleration of two nearby falling particles separated by $\xi^i$ is:
+
 $$\ddot \xi^i = -\partial_i \partial_j \Phi\,\xi^j$$
+
 with $\Phi$ the Newtonian potential.
 
 so the **Newtonian tidal tensor** is $\partial_i \partial_j \Phi$. in GR, this generalises to $R^\mu{}_{0\nu 0}$ (in the local rest frame of $u$), which reduces to $\partial_i \partial_j \Phi$ in the weak-field, slow-motion limit.
@@ -42,7 +45,9 @@ this is **not** something coordinate-dependent or subjective. the relative motio
 ## the LIGO effect
 
 gravitational waves passing through a free-falling array of test masses produce time-varying separations:
+
 $$\Delta L/L \sim h_{\rm GW}$$
+
 with $h_{\rm GW}$ the wave amplitude. for typical astrophysical sources, $h \sim 10^{-21}$, requiring laser interferometers with arm lengths of km to detect $\Delta L \sim 10^{-18}$ m.
 
 this is **directly geodesic deviation**: the test masses are in free fall, and the GW imposes oscillating tidal forces via $R_{0i0j}$.

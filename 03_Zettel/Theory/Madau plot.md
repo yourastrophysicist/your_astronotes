@@ -66,13 +66,20 @@ $$\boxed{\rho_*(z) = (1 - R) \int_z^\infty \rho_{\rm SFR}(z') \, \left| \frac{dt
 ### The Components of the Integral
 1. **The Stellar Return Fraction ($R$)** - As stellar populations evolve, massive stars die as supernovae and intermediate-mass stars shed their envelopes as planetary nebulae, returning enriched gas to the ISM.
    For a Chabrier IMF.
+
    $$R \approx 0.41$$
+
    meaning $41\%$ of the formed stellar mass is recycled into gas, while $59\%$ remains locked in long-lived low-mass stars and compact remnants.
 2. **Cosmological Time Derivative ($dt/dz$)** - In a standard flat $\Lambda$CDM universe.
+
    $$H(z) = H_0 \sqrt{\Omega_{m,0}(1+z)^3 + \Omega_{\Lambda,0}}$$
+
    $$dt = -\frac{dz}{(1+z) H(z)}$$
+
 3. **Present-Day Stellar Density** - Integrating from $z = \infty$ down to $z = 0$.
+
    $$\rho_*(z=0) \approx (4.5 \pm 0.5) \times 10^8 \, M_\odot \, \mathrm{Mpc}^{-3}$$
+
    This value matches the directly measured integral of the local SDSS/GAMA stellar mass function, verifying the cosmic consistency between instantaneous star formation and integrated relic mass.
 
 ---
@@ -86,7 +93,9 @@ $$\boxed{\rho_{\rm SFR}(z) = 0.015 \, \frac{(1+z)^{2.7}}{1 + \left( \frac{1+z}{2
 ### Key Physical Regimes
 - **The Cosmic Noon Peak ($z \approx 1.9$)**
   At $z_{\rm peak} \approx 1.9$ (lookback time $\approx 10.3\,\mathrm{Gyr}$), the cosmic star formation rate reaches its maximum.
+
   $$\rho_{\rm SFR}(z \approx 1.9) \approx 0.13 \, M_\odot \, \mathrm{yr}^{-1} \, \mathrm{Mpc}^{-3}$$
+
   This is an order of magnitude higher than the present-day value ($\rho_{\rm SFR}(z=0) \approx 0.015\,M_\odot\,\mathrm{yr}^{-1}\,\mathrm{Mpc}^{-3}$).
 - **The High-Redshift Rise ($z \sim 8 \to 2$)**
   In the early universe, $\rho_{\rm SFR}(z) \propto (1+z)^{-2.9}$.

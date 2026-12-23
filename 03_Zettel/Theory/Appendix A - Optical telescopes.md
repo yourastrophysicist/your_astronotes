@@ -7,11 +7,13 @@ title: "Appendix A - Optical telescopes"
 A telescope is characterized by its **aperture** $D$ and **focal length** $f$
 
 The **aperture ratio** (or f-number) is defined as:
+
 $$\frac{f}{D}$$
 
 A small f-number means a fast (wide-angle) telescope, a large f-number means a slow (narrow-angle, high-magnification) telescope
 
 The **plate scale** (or telescope scale) gives the angular size per unit length at the focal plane:
+
 $$S = \frac{206265}{f} \quad \left[\frac{\text{arcsec}}{\text{mm}}\right]$$
 
 where $f$ is in mm and $206265$ is the number of arcseconds per radian
@@ -21,6 +23,7 @@ where $f$ is in mm and $206265$ is the number of arcseconds per radian
 ## Mirror geometry
 
 A mirror surface can be described as a **conic section** of revolution, the general equation for a conic surface is:
+
 $$(1 + b)z^2 - 2Rz + r^2 = 0$$
 
 where
@@ -40,9 +43,11 @@ The conic constant defines the shape:
 ## Focal length of a conic mirror
 
 Solving the conic equation for small $r$ (paraxial approximation):
+
 $$z \approx \frac{r^2}{2R}$$
 
 The reflected ray from a point at height $r$ crosses the axis at distance $f$ from the vertex, for a **paraboloid** ($b = -1$), all parallel rays focus at the same point:
+
 $$f = \frac{R}{2}$$
 
 This is why paraboloids are used as primary mirrors:

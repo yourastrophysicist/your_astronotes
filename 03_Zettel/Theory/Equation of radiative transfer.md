@@ -7,6 +7,7 @@ the **equation of radiative transfer** (RTE) is the master equation describing h
 ## the equation
 
 along a ray of path length $s$:
+
 $$\boxed{\, \frac{dI_\nu}{ds} = -\kappa_\nu I_\nu + j_\nu \,}$$
 
 where:
@@ -23,10 +24,13 @@ formally $\kappa_\nu$ represents both pure absorption (photon destroyed, energy 
 ## reformulation - optical depth
 
 define the **optical depth** along the line of sight:
+
 $$\tau_\nu(s) = \int_0^s \kappa_\nu(s')\,ds'$$
 
 then the RTE becomes
+
 $$\frac{dI_\nu}{d\tau_\nu} = -I_\nu + S_\nu$$
+
 with the **source function** $S_\nu \equiv j_\nu/\kappa_\nu$.
 
 source function = local emissivity per unit absorption. at LTE it equals $B_\nu(T)$.
@@ -34,7 +38,9 @@ source function = local emissivity per unit absorption. at LTE it equals $B_\nu(
 ## the formal solution
 
 measure $\tau_\nu$ from the observer's side of the cloud ($\tau_\nu = 0$) towards the source ($\tau_\nu = \tau^\ast_\nu$), so $d\tau_\nu = \kappa_\nu\,dr = -\kappa_\nu\,ds$ and the equation reads $dI_\nu/d\tau_\nu = I_\nu - S_\nu$. multiplying by $e^{-\tau_\nu}$ and integrating gives (Ciroi eq. 3.3)
+
 $$I_\nu(0) = \int_0^{\tau^*_\nu} S_\nu(\tau_\nu)\,e^{-\tau_\nu}\,d\tau_\nu + I_{\nu 0}\,e^{-\tau^*_\nu}$$
+
 with $I_{\nu0}$ the intensity of the beam entering on the source side. the main result:
 - **first term**: light from $\tau$ that survives absorption back to the observer.
 - **second term**: emission from each layer along the ray, weighted by transmission to the observer.
@@ -43,12 +49,16 @@ with $I_{\nu0}$ the intensity of the beam entering on the source side. the main 
 
 ### optically thin ($\tau \ll 1$)
 absorption is negligible. emergent intensity is just the integrated emission:
+
 $$I_\nu(0) \approx \int_0^\infty j_\nu\,ds$$
+
 e.g. nebular emission from a thin HII region: each atom radiates and the photon escapes.
 
 ### optically thick ($\tau \gg 1$)
 absorption dominates. emergent intensity is the source function at $\tau = 1$:
+
 $$I_\nu(0) \approx S_\nu(\tau = 1) = B_\nu(T(\tau = 1))\quad\text{(at LTE)}$$
+
 this is the **Eddington-Barbier approximation** (see [[Eddington-Barbier approximation]]). emergent radiation samples one layer's thermal Planck spectrum: the **photosphere**, where light is "born."
 
 ## why both matter

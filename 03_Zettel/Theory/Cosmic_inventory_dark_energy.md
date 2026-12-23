@@ -13,6 +13,7 @@ at present, a $\Lambda$ term fits the most data.
 ## the Hubble diagram
 
 still our most direct evidence that the universe is expanding. at low redshift, the linear Hubble law:
+
 $$v = H_0 d, \qquad z \simeq v/c$$
 
 ![intro-30](../../assets/images/intro-30.png)
@@ -29,6 +30,7 @@ the **Hubble tension** between local and CMB-derived values remains open in 2025
 ## why high-z requires more than Hubble's law
 
 at high $z$ the simple Doppler relation $z = v/c$ breaks down. the full luminosity-distance relation is
+
 $$d_L(z) = (1+z) \int_0^z \frac{c\,dz'}{H(z')}, \qquad H(z) = H_0\sqrt{\Omega_m(1+z)^3 + \Omega_\Lambda + \Omega_K(1+z)^2}$$
 
 so $d_L(z)$ depends on the *content* of the universe. measuring $d_L$ at multiple redshifts and fitting gives $\Omega_m, \Omega_\Lambda$.
@@ -56,11 +58,13 @@ at high z the SN Ia turn out to be **fainter** than they should be in any matter
 ![intro-33](../../assets/images/intro-33.png)
 
 small-z expansion of the luminosity distance:
+
 $$d_L = \frac{c}{H_0}\left[z + \tfrac12(1 - q_0) z^2 + \cdots\right], \qquad q_0 = -\frac{\ddot a(t_0) a_0}{\dot a(t_0)^2}$$
 
 a positive $q_0$ means deceleration. **a negative $q_0$ (acceleration) requires $\Omega_\Lambda > \Omega_m/2$**.
 
 best fit (Choudhury & Padmanabhan A&A 429, 807, 2005, with later updates):
+
 $$\boxed{\,\Omega_\Lambda = 0.6847 \pm 0.0073\,}$$
 
 cosmological constant. consistent across SN Ia, BAO, and CMB.
@@ -72,6 +76,7 @@ cosmological constant. consistent across SN Ia, BAO, and CMB.
 ## independent evidence - the deficit budget
 
 from CMB temperature anisotropies, the total density today is
+
 $$\Omega_K = 1 - \Omega_0 = 0.001 \pm 0.002 \quad (68\%\,\text{CL})$$
 
 so the universe is **flat to a fraction of a percent**, also a generic prediction of inflation.
@@ -91,6 +96,7 @@ a cosmological constant is the limit $p = -\rho$ exactly. dark energy refers to 
 ## the age problem
 
 a clean historical argument. for a *matter-dominated* universe the age would be
+
 $$t_0 = \frac{2}{3 H_0}$$
 
 with $H_0 = 67.4$ km/s/Mpc, $H_0^{-1} = 9.7776\,h^{-1} \times 10^9$ yr, so $t_0 \approx 9.6 \times 10^9$ yr in EdS.

@@ -12,9 +12,13 @@ when a star exhausts all viable thermonuclear fuel, gravity prevails uncontested
 
 massive stars synthesize elements up to iron in an onion-skin core structure. once the iron core reaches the Chandrasekhar limit ($M_{\text{core}} \approx 1.4 M_\odot$), two endothermic catastrophes trigger instantaneous core collapse:
 1. **photodisintegration**: high-energy gamma photons shatter iron nuclei into alpha particles and neutrons, draining thermal pressure:
+
    $${}^{56}\text{Fe} + \gamma \to 13\,{}^4\text{He} + 4n - 124.4 \text{ MeV}$$
+
 2. **electron capture (neutronization)**: ultra-relativistic electrons are squeezed into protons:
+
    $$p + e^- \to n + \nu_e$$
+
    eliminating the electron degeneracy pressure supporting the core!
 
 the core collapses in free fall at $\sim 25\%$ the speed of light ($v \sim 70,000$ km/s) in less than a second, until nuclear saturation density is reached ($\rho_{\text{nuc}} \approx 2.7 \times 10^{14}$ g/cm$^3$). at this point, the strong nuclear force becomes repulsive: the core stiffens, rebounds (**core bounce**), driving a shock wave outward that blows the stellar envelope into space as a **Type II, Ib, or Ic supernova**, releasing $\sim 10^{51}$ erg of kinetic energy and $10^{53}$ erg in a blinding burst of neutrinos!
@@ -42,9 +46,12 @@ astronomers classify supernovae observationally based on spectral features near 
 ### 1. White Dwarfs (Nane Bianche)
 - **progenitor mass**: $M_{\text{ZAMS}} < 8 M_\odot$ (including Sun).
 - **support mechanism**: **non-relativistic electron degeneracy pressure**:
+
   $$P_e = \frac{(3\pi^2)^{2/3} \hbar^2}{5 m_e} n_e^{5/3} \propto \rho^{5/3}$$
+
 - **mass-radius relation**: $R \propto M^{-1/3}$ (more massive white dwarfs are smaller!).
 - **Chandrasekhar Mass Limit (1931)**: as mass increases, electron Fermi velocity approaches $c$. relativistic degeneracy yields $P_e \propto \rho^{4/3}$. the star becomes unstable, yielding the absolute maximum mass for a white dwarf:
+
   $$\boxed{\, M_{\text{Ch}} = \frac{\omega_3^0}{4\pi} \left(\frac{h c}{G}\right)^{3/2} \left(\frac{1}{\mu_e m_H}\right)^2 \approx 1.44 M_\odot \,}$$
 
 ![stellar-84](../../assets/images/stellar-84.png)
@@ -55,6 +62,7 @@ astronomers classify supernovae observationally based on spectral features near 
 - **dimensions**: mass $M \sim 1.4 - 2.1 M_\odot$, radius $R \approx 10 - 12$ km (city-sized!), average density $\rho \sim 10^{14}-10^{15}$ g/cm$^3$ (a teaspoon weighs a billion tons).
 - **observational manifestations**: radio **pulsars** (highly magnetized rotating neutron stars sweeping beams across Earth), magnetars ($B \sim 10^{14}-10^{15}$ G).
 - **Tolman-Oppenheimer-Volkoff (TOV) Limit**: the maximum mass of a stable neutron star:
+
   $$\boxed{\, M_{\text{TOV}} \approx 2.0 - 2.3 M_\odot \,}$$
 
 ![stellar-85](../../assets/images/stellar-85.png)
@@ -63,7 +71,9 @@ astronomers classify supernovae observationally based on spectral features near 
 - **progenitor mass**: $M_{\text{ZAMS}} \gtrsim 25-30 M_\odot$.
 - when the remnant core mass exceeds the TOV limit ($M_{\text{core}} > M_{\text{TOV}}$), no known physical force or degeneracy pressure can halt collapse. gravity crushes the matter into a gravitational singularity enclosed by an **event horizon**.
 - **Schwarzschild radius** (event horizon of a non-rotating black hole):
+
   $$\boxed{\, R_s = \frac{2 G M}{c^2} \approx 3 \left(\frac{M}{M_\odot}\right) \text{ km} \,}$$
+
 - detected via X-ray binaries (e.g. Cygnus X-1), gravitational waves from binary mergers (LIGO/Virgo), and supermassive black holes in galactic nuclei (e.g. Sgr A*, M87* imaged by EHT).
 
 ![stellar-86](../../assets/images/stellar-86.png)

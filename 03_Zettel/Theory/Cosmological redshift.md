@@ -3,6 +3,7 @@ layout: "default"
 title: "Cosmological redshift"
 ---
 photons emitted at a past cosmic time arrive today with longer wavelength. the **cosmological redshift** measures how much the scale factor has grown between emission and reception:
+
 $$1 + z = \frac{a(t_0)}{a(t_e)} = \frac{1}{a(t_e)}$$
 
 ## definition
@@ -23,16 +24,25 @@ assumptions: RW metric (0.1), source $Q$ at comoving $r_e$ emitting at $t_e$, fu
 
 1. **null condition.** $ds^2 = 0$ in (0.1) with only $dt$ and $dr$ gives $c\,dt/a(t) = dr/\sqrt{1-kr^2}$ (sign chosen for an incoming ray).
 2. **integrate source to observer**, eq. (0.01):
-$$\int_0^{r_e}\frac{dr}{c\sqrt{1-kr^2}} = \int_{t_e}^{t_0}\frac{dt}{a(t)}$$
+
+   $$\int_0^{r_e}\frac{dr}{c\sqrt{1-kr^2}} = \int_{t_e}^{t_0}\frac{dt}{a(t)}$$
+
 3. **second wave crest**, emitted at $t_e + dt_e$, received at $t_0 + dt_0$. the left side is the same (comoving coordinates do not change), so
-$$\int_{t_e}^{t_e+dt_e}\frac{c\,dt}{a(t)} = \int_{t_0}^{t_0+dt_0}\frac{c\,dt}{a(t)}$$
-(the common interval $[t_e+dt_e, t_0]$ cancels).
+
+   $$\int_{t_e}^{t_e+dt_e}\frac{c\,dt}{a(t)} = \int_{t_0}^{t_0+dt_0}\frac{c\,dt}{a(t)}$$
+
+   (the common interval $[t_e+dt_e, t_0]$ cancels).
 4. **short intervals**, $dt_e, dt_0 \ll t_0$, so $a$ is constant across each:
-$$\frac{dt_e}{a(t_e)} = \frac{dt_0}{a(t_0)}, \qquad a(t_0) = 1$$
+
+   $$\frac{dt_e}{a(t_e)} = \frac{dt_0}{a(t_0)}, \qquad a(t_0) = 1$$
+
 5. **periods to frequencies.** $dt$ is one period, so
-$$\frac{a(t_e)}{a(t_0)} = \frac{dt_e}{dt_0} = \frac{\nu_0}{\nu_e}, \qquad \nu_0 = \nu_e\, a(t_e)$$
+
+   $$\frac{a(t_e)}{a(t_0)} = \frac{dt_e}{dt_0} = \frac{\nu_0}{\nu_e}, \qquad \nu_0 = \nu_e\, a(t_e)$$
+
 6. **definition of $z$** from the Doppler convention, $z \equiv (\nu_e - \nu_0)/\nu_0 = a(t_e)^{-1} - 1$:
-$$\boxed{(1+z) = a(t_e)^{-1} = \nu_e/\nu_0}$$
+
+   $$\boxed{(1+z) = a(t_e)^{-1} = \nu_e/\nu_0}$$
 
 **checks.** at low $z$ it gives back $v \simeq cz$ (p. 0.10). $k$ dropped out: the redshift depends only on the ratio of scale factors, not on the geometry or the path.
 

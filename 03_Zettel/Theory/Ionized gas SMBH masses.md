@@ -25,22 +25,29 @@ Because gas is collisional, dissipative cooling forces it to settle into a thin 
 Consider a thin gaseous disk rotating in circular orbits in the gravitational potential of the galactic nucleus.
 
 The total mass enclosed within radius $r$ consists of the central black hole point mass $M_{\text{BH}}$ plus the distributed stellar mass $M_\ast(r)$
+
 $$M(r) = M_{\text{BH}} + M_*(r) = M_{\text{BH}} + \left(\frac{M}{L}\right)_* L_*(< r)$$
+
 where $(M/L)_\ast$ is the stellar mass-to-light ratio and $L_\ast(< r)$ is the enclosed stellar luminosity obtained by deprojecting the stellar surface brightness profile.
 
 ### Circular Velocity Equation
 
 Equating the gravitational acceleration in the disk plane to the kinematic centripetal acceleration
+
 $$\frac{v_c^2(r)}{r} = \frac{d\Phi_{\text{tot}}}{dr} = \frac{G M(r)}{r^2} = \frac{G M_{\text{BH}}}{r^2} + \frac{G M_*(r)}{r^2}$$
 
 Multiplying both sides by $r$
+
 $$v_c^2(r) = \frac{G M_{\text{BH}}}{r} + \frac{G M_*(r)}{r}$$
 
 Taking the square root yields the complete circular velocity
+
 $$v_c(r) = \sqrt{\frac{G M_{\text{BH}}}{r} + \left(\frac{M}{L}\right)_* v_*^2(r)}$$
+
 where $v_\ast^2(r) = G L_\ast(< r) / r$ represents the circular velocity contribution from the stars alone for a unit mass-to-light ratio.
 
 In the innermost regions within the sphere of influence $r \ll r_{\text{infl}} = G M_{\text{BH}} / \sigma_\ast^2$, the point mass dominates completely ($M_{\text{BH}} \gg M_\ast(r)$), yielding pure Keplerian rotation
+
 $$v_c(r) \approx \sqrt{\frac{G M_{\text{BH}}}{r}} \propto r^{-1/2}$$
 
 ### Projection onto the Plane of the Sky
@@ -48,22 +55,29 @@ $$v_c(r) \approx \sqrt{\frac{G M_{\text{BH}}}{r}} \propto r^{-1/2}$$
 Let the gaseous disk be inclined by an angle $i$ to the line of sight ($i = 0^\circ$ is face-on, $i = 90^\circ$ is edge-on) with a major-axis position angle $\text{PA}$.
 
 Let $(x', y')$ be Cartesian coordinates on the sky plane centered on the black hole, with the $x'$-axis aligned along the projected disk major axis. The physical coordinates in the disk plane $(r, \theta)$ relate to sky coordinates by
+
 $$x' = r \cos \theta, \quad y' = r \sin \theta \cos i$$
 
 Inverting for the disk radius $r$ and azimuthal angle $\theta$
+
 $$r = \sqrt{x'^2 + \left(\frac{y'}{\cos i}\right)^2}, \quad \cos \theta = \frac{x'}{r}$$
 
 The projected line-of-sight velocity field $v_{\text{LOS}}(x', y')$ is given by
+
 $$v_{\text{LOS}}(x', y') = v_{\text{sys}} + v_c(r) \sin i \cos \theta = v_{\text{sys}} + v_c(r) \sin i \left[\frac{x'}{\sqrt{x'^2 + (y' / \cos i)^2}}\right]$$
+
 where $v_{\text{sys}}$ is the systemic recession velocity of the galaxy.
 
 Along the projected major axis ($y' = 0$, $\theta = 0$), the relation reaches maximum amplitude
+
 $$v_{\text{LOS}}(x') = v_{\text{sys}} \pm v_c(x') \sin i$$
 
 ### Asymmetric Drift Correction for Turbulent Support
 
 If the gas possesses significant random turbulent motion characterized by an intrinsic velocity dispersion $\sigma_g(r)$, the radial pressure gradient supports part of the gas against gravity. The true circular velocity $v_c(r)$ must then be corrected for asymmetric drift
+
 $$v_c^2(r) = v_\phi^2(r) + \sigma_g^2(r) \left[ - \frac{d\ln \Sigma_g}{d\ln r} - \frac{d\ln \sigma_g^2}{d\ln r} \right]$$
+
 where $v_\phi(r)$ is the observed mean azimuthal rotation velocity, and $\Sigma_g(r)$ is the gas surface density.
 
 In cold, well-ordered disks, $\sigma_g \ll v_\phi$, so this correction is modest (typically $< 5\%$).
@@ -78,7 +92,9 @@ To measure $M_{\text{BH}}$, the theoretical line-of-sight velocity field $v_{\te
 2. Formulate disk geometry - Determine the disk inclination $i$ and position angle $\text{PA}$ from dust lane morphology or outer kinematic contours.
 3. Compute the velocity field - Calculate $v_c(r)$ on a fine sub-pixel grid for trial values of $(M_{\text{BH}}, (M/L)_\ast)$.
 4. Convolve with instrumental PSF and slit transmission - Integrate light passing through the spectrograph aperture (e.g., HST/STIS $0.1'' \times 52''$ slit) convolved with the point spread function $\text{PSF}(x, y)$
-$$\bar{I}(x, y, v) = \iint I_g(x', y') \exp\left[ -\frac{(v - v_{\text{LOS}}(x', y'))^2}{2\sigma_g^2} \right] \text{PSF}(x - x', y - y') dx' dy'$$
+
+   $$\bar{I}(x, y, v) = \iint I_g(x', y') \exp\left[ -\frac{(v - v_{\text{LOS}}(x', y'))^2}{2\sigma_g^2} \right] \text{PSF}(x - x', y - y') dx' dy'$$
+
 5. Minimum Chi-squared optimization - Compare modeled emission line profiles directly with observed spectra across all spatial pixels along the slit to determine $M_{\text{BH}}$.
 
 ### The Central Velocity Dispersion Peak (Beam Smearing)
@@ -106,7 +122,8 @@ M87 features a nuclear disk of ionized gas inclined at $i \approx 42^\circ$.
 - HST Gas Kinematics - Harms et al. (1994) with FOS and Macchetto et al. (1997) with FOC measured $M_{\text{BH}} \approx (3.2 \pm 0.9) \times 10^9 M_\odot$. Later STIS observations by Walsh et al. (2013) refined the gas dynamical mass to $(3.5 \pm 0.8) \times 10^9 M_\odot$.
 - Stellar Dynamics - In contrast, Gebhardt et al. (2011) used stellar orbit superposition modeling (accounting for a dark matter halo) to find $M_{\text{BH}} = (6.6 \pm 0.4) \times 10^9 M_\odot$, roughly a factor of two higher than the gas dynamical value.
 - The Event Horizon Telescope (EHT 2019) Resolution - The EHT directly resolved the black hole shadow and photon ring of M87* at $1.3 \text{ mm}$ wavelength. The angular shadow diameter $\theta_{\text{shadow}} = 42 \pm 3 \, \mu\text{as}$ yielded a black hole mass of
-$$M_{\text{BH}} = (6.5 \pm 0.7) \times 10^9 M_\odot$$
+
+  $$M_{\text{BH}} = (6.5 \pm 0.7) \times 10^9 M_\odot$$
 
 This definitive measurement confirmed the stellar dynamical mass and proved that gas dynamical modeling in M87 had suffered from non-Keplerian perturbations (such as jet-driven turbulence or magnetic pressure gradients) that slightly slowed the gas rotation.
 

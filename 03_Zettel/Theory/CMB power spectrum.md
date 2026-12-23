@@ -9,15 +9,21 @@ the **CMB angular power spectrum** $C_\ell$ measures the variance of CMB tempera
 Wikipedia ([Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background)): decomposing the temperature map on the celestial sphere into spherical harmonics yields multipole coefficients $a_{\ell m}$ whose mean squared amplitude $C_\ell$ forms the angular power spectrum.
 
 the professor (course notes, Section 6; Chapter 6-a slides, slides 9-23, 69-79; Chapter 6-b slides, slides 2-28):
+
 $$\frac{\Delta T(\theta, \phi)}{T_0} = \sum_{\ell=0}^{\infty}\sum_{m=-\ell}^{\ell} a_{\ell m}\,Y_{\ell m}(\theta, \phi), \qquad C_\ell = \frac{1}{2\ell + 1}\sum_{m=-\ell}^{\ell} |a_{\ell m}|^2$$
+
 plotted as $\mathcal{D}_\ell \equiv \ell(\ell+1)C_\ell/(2\pi)$ (in $\mu\text{K}^2$) so a scale-invariant Harrison-Zel'dovich spectrum ($n_s = 1$) forms a horizontal Sachs-Wolfe plateau. Because only $2\ell + 1$ modes exist on our single sky, **cosmic variance** sets an irreducible uncertainty $\Delta C_\ell/C_\ell = \sqrt{2/(2\ell + 1)}$.
 
 ## sound horizon and first acoustic peak
 
 before decoupling, photons and baryons form a tightly coupled fluid with sound speed $c_s(z) = c/\sqrt{3(1+R)}$, where $R = 3\bar\rho_b/(4\bar\rho_\gamma)$. The comoving **sound horizon at last scattering** ($z_\ast \approx 1090$) is
+
 $$r_s(z_*) = \int_{z_*}^\infty \frac{c_s(z)}{H(z)}\,dz \approx 144.4 \pm 0.3\,\text{Mpc}$$
+
 projected onto the sky today via the transverse comoving distance $d_M(z_\ast)$ (or proper size $r_s/(1+z_\ast)$ over $d_A(z_\ast)$):
+
 $$\theta_* = \frac{r_s(z_*)}{d_M(z_*)} \approx 0.01041\,\text{rad} \approx 0.60^\circ \quad (100\theta_* = 1.0409 \text{ in Planck 2018})$$
+
 the acoustic spacing is $\ell_A = \pi/\theta_\ast \approx 302$, and phase-shifting by the gravitational potential puts the **first peak** at $\ell_1 \approx 220$ (first maximum compression), the **second peak** at $\ell_2 \approx 540$ (first rarefaction), and the **third peak** at $\ell_3 \approx 800$ (second compression).
 
 ![obscos deck ch6b s27](../../assets/images/obscos_deck_ch6b_s27.png)

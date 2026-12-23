@@ -26,13 +26,17 @@ tags:
 Over the iterations the output vector moves toward the target, as in the sequence of slides 27 to 31, where the probability of the true class grows to 0.9.
 
 ## The update rule
+
 $$\mathbf{w}^{(\tau)} = \mathbf{w}^{(\tau-1)} - \eta\, \frac{\partial E}{\partial \mathbf{w}}\bigg|_{\mathbf{w}^{(\tau-1)}}$$
+
 - $\eta$ is the learning rate. The **minus** sign moves the weights against the gradient, downhill. On the board it was written with a plus, which would climb the loss. The last slide of the deck (Goodfellow et al. 2014 GAN updates) and [[Gradient descent, stochastic gradient descent and the learning rate as a hyperparameter]] have the minus.
 - In practice the gradient is estimated on a mini-batch (stochastic gradient descent), or with an adaptive optimiser such as Adam.
 
 ## What backpropagation computes (my summary)
 For one layer, with $a_j = \sum_i w_{ji} z_i$ and $z_j = h(a_j)$, define the error $\delta_j \equiv \partial E/\partial a_j$. Then
+
 $$\frac{\partial E}{\partial w_{ji}} = \delta_j\, z_i, \qquad \delta_j = h'(a_j) \sum_k w_{kj}\, \delta_k$$
+
 - At the output, for softmax with cross-entropy, $\delta_k = y_k - t_k$ ([[MNIST digits with a feed-forward network, flattening, one-hot labels, softmax and cross-entropy]]).
 - The errors are propagated backwards with the same weights used forwards. The cost of one gradient is of the order of one forward pass, $\mathcal{O}(N_{\rm weights})$, instead of one forward pass per weight for finite differences.
 - Matrix form in [[Deep neural networks and backpropagation for astronomical spectra]].

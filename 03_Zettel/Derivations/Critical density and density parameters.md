@@ -27,7 +27,9 @@ $$E^2(z) \equiv \frac{H^2(z)}{H_0^2} = \Omega_{r,0}(1+z)^4 + \Omega_{m,0}(1+z)^3
 ## inputs
 
 1. Friedmann with $\Lambda$, from [[Friedmann equation Newtonian shell]],
-$$H^2 = \frac{8\pi G}{3}\left(\rho_m + \rho_r\right) - \frac{k c^2}{a^2} + \frac{\Lambda c^2}{3}$$
+
+   $$H^2 = \frac{8\pi G}{3}\left(\rho_m + \rho_r\right) - \frac{k c^2}{a^2} + \frac{\Lambda c^2}{3}$$
+
 2. the scalings from [[Continuity equation cosmology]], valid when the components do not exchange energy. $\rho_m = \rho_{m,0}a^{-3}$, $\rho_r = \rho_{r,0}a^{-4}$, $\rho_\Lambda$ constant.
 3. $1 + z = 1/a$ from [[Cosmological redshift derivation]].
 

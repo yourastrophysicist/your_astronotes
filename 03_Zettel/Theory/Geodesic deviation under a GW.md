@@ -9,6 +9,7 @@ a passing gravitational wave doesn't push individual test particles (they stay a
 two test masses, $A$ and $B$, separated by a small spatial vector $\xi^\mu$. both are in **free fall** (no non-gravitational forces). a GW passes through.
 
 geodesic deviation equation:
+
 $$\frac{D^2\xi^i}{D\tau^2} = -R^i{}_{0j0}\,\xi^j$$
 
 (equatorial slice, only the spatial parts of Riemann matter for slow test masses.)
@@ -16,9 +17,11 @@ $$\frac{D^2\xi^i}{D\tau^2} = -R^i{}_{0j0}\,\xi^j$$
 ## linearised Riemann
 
 in TT gauge, the linearised Riemann components are:
+
 $$R_{i0j0} = -\tfrac{1}{2}\ddot h_{ij}^{TT}$$
 
 so:
+
 $$\boxed{\, \ddot\xi_i = \tfrac{1}{2}\ddot h_{ij}^{TT}\,\xi^j \,}$$
 
 twice-time-derivative of $h^{TT}$ controls the relative acceleration of test masses.
@@ -26,9 +29,11 @@ twice-time-derivative of $h^{TT}$ controls the relative acceleration of test mas
 ## solving
 
 integrate twice:
+
 $$\xi_i(t) = \xi_i^{(0)} + \tfrac{1}{2}h_{ij}^{TT}(t)\,\xi^j_{(0)}$$
 
 so the **separation vector picks up a contribution proportional to $h^{TT}$**. specifically, the proper distance between test masses changes by:
+
 $$\Delta L/L \sim \tfrac{1}{2}h^{TT}$$
 
 this is the **strain**, the observable in GW detectors.
@@ -36,6 +41,7 @@ this is the **strain**, the observable in GW detectors.
 ## the LIGO signal
 
 LIGO has two perpendicular arms of length $L \approx 4$ km. a GW with $h^{TT}$ produces a differential arm-length change:
+
 $$\Delta L_x - \Delta L_y \approx \tfrac{1}{2}(h_{xx}^{TT} - h_{yy}^{TT}) L = h_+(t) \cdot L$$
 
 (for $h_+$ polarisation alone, $h_\times$ would be picked up by arms at $45°$).

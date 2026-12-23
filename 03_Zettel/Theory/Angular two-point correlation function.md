@@ -43,11 +43,16 @@ assumptions: Euclidean space (low $z$), statistically homogeneous clustering, sa
 
 1. **same scale, different angle.** a fixed physical scale $l$ seen at distance $d$ subtends $\theta$; at the reference depth $d_0$ it subtends $\theta' = \theta\,d/d_0$.
 2. **count excess pairs.** the excess number of pairs scales with the volume of the sample, $\propto d^3$, and with the solid-angle element of the pair, $\theta^2$:
-$$d^3\,w(\theta,d)\,d\theta^2 = d_0^3\,w_L(\theta',d_0)\,d\theta'^2$$
+
+   $$d^3\,w(\theta,d)\,d\theta^2 = d_0^3\,w_L(\theta',d_0)\,d\theta'^2$$
+
 3. **substitute** $d\theta'^2 = (d/d_0)^2 d\theta^2$:
-$$w(\theta,d) = \left(\frac{d}{d_0}\right)^2 w_L\!\left(\theta\frac{d}{d_0},d_0\right)\left(\frac{d_0}{d}\right)^3$$
+
+   $$w(\theta,d) = \left(\frac{d}{d_0}\right)^2 w_L\!\left(\theta\frac{d}{d_0},d_0\right)\left(\frac{d_0}{d}\right)^3$$
+
 4. **collect:**
-$$\boxed{\,w(\theta,d) = \frac{d_0}{d}\,w_L\!\left(\theta\,\frac{d}{d_0},\,d_0\right)\,} \qquad [1.7]$$
+
+   $$\boxed{\,w(\theta,d) = \frac{d_0}{d}\,w_L\!\left(\theta\,\frac{d}{d_0},\,d_0\right)\,} \qquad [1.7]$$
 
 check: deeper samples have lower amplitude ($\propto 1/d$) and the curve shifts to smaller angles ($\propto 1/d$). for a power law $w_L = A_0\theta^{-\delta}$, $A(d) = A_0 (d_0/d)^{1+\delta}$ (my check). [1.7] also follows from the [[Limber equation]].
 

@@ -6,6 +6,7 @@ source: "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTRO
 ---
 # Detectors and S/N (Topic 4, 2026/27)
 
+
 Direct PDF: 4. CCD and SNR.pdf
 
 Lecture 4 of Observational Astrophysics (University of Padova, Prof. Paolo Cassata, A.Y. 2026/27), 41 slides. Covers modern optical detectors (CCD vs CMOS), quantum efficiency and linearity, Poisson counting statistics, the electrons-to-ADU conversion, the master CCD signal-to-noise equation including spatial pattern noise (SPN), SPN mitigation strategies, practical S/N measurement, and spectroscopic S/N.
@@ -15,6 +16,7 @@ Index: [[Observational_Astrophysics_MOC]] | Problem sets: [[2026_Detectors_SNR_p
 ---
 
 ## 1. Modern detectors: CCD vs CMOS (slides 1 to 9)
+
 
 - **Architecture (slide 2, 5)**:
   - **CCD (Charge-Coupled Device)**: photons generate photoelectrons in a single piece of silicon; charge is shifted pixel-to-pixel through shift registers to one (or a few) output amplifier(s) and ADC. Single amplifier gives uniform gain $g$ in $\text{e}^-/\text{ADU}$, high linearity, and stability, at the cost of slower serial readout. Typically back-illuminated for science.
@@ -38,6 +40,7 @@ Zettels: [[CCD basics]], [[CCD readout chain]], [[CCD detectors and SNR]], [[Ful
 
 ## 2. CCD efficiency, linearity, and flux losses (slides 10 to 14)
 
+
 - **Quantum efficiency (slide 10)**: CCD thinning pushes peak QE near $90\%$. Silicon becomes transparent at $\lambda > 1\,\mu\text{m}$ ($E_g = 1.12\text{ eV}$).
 - **Linearity and fat pixel effect (slide 11, Mellier et al. 1986)**: full-field linearity is excellent, but single-pixel linearity departs due to charge migration between neighbouring pixels, now called the **fat pixel effect** (brighter-fatter effect).
 - **References (slide 12)**: Mackay (1986), Leach et al. (1980), Gudehus et al. (1985), Mellier et al. (1986), Amelio (1974); calibration: Bessell (1979), Cousins (1980), Beckert et al. (1989), Ortolani (1992).
@@ -50,8 +53,10 @@ Zettels: [[CCD basics]], [[Magnitudes and photometric systems]], [[Filter system
 
 ## 3. Poisson statistics and electrons to ADU (slides 15 to 19, new in 2026)
 
+
 - **Counting setup (slide 15)**: uniform constant illumination with photon rate $s$ per pixel gives photoelectron rate $s_e = \mathrm{QE} \cdot s$. Over $n$ independent exposures of duration $t$, each pixel does not register the same integer count.
 - **Binomial to Poisson limit (slide 16)**: for $\nu$ successes in $n$ trials with probability $p$ ($q = 1-p$), $B_{n,p}(\nu) = \binom{n}{\nu} p^\nu q^{n-\nu}$. As $n \to \infty$ with $\mu = pn$ finite:
+
   $$P_\mu(\nu) = e^{-\mu}\frac{\mu^\nu}{\nu!}, \qquad \mu = s_e t, \qquad \sigma_\nu^2 = \mu$$
 
 ![obs26 ccd-16](../../../assets/images/obs26_ccd-16.png)
@@ -63,9 +68,13 @@ Zettels: [[CCD basics]], [[Magnitudes and photometric systems]], [[Filter system
 *Poisson histograms across four orders of magnitude in exposure time at fixed photoelectron rate (Cassata, Observational Astrophysics 2026, slide 17).*
 
 - **From electrons to ADU (slide 18)**: with gain $g = \text{e}^-/\text{ADU}$:
+
   $$\mu_{\rm ADU} = \frac{\mu_e}{g}, \qquad \sigma_{\rm ADU} = \frac{\sigma_e}{g} = \frac{\sqrt{\mu_e}}{g}, \qquad \frac{S}{N} = \frac{\mu_{\rm ADU}}{\sigma_{\rm ADU}} = \frac{\mu_e/g}{\sqrt{\mu_e}/g} = \sqrt{\mu_e}$$
+
   The S/N is independent of gain. Crucially, the variance in ADU is:
+
   $$\sigma_{\rm ADU}^2 = \frac{\sigma_e^2}{g^2} = \frac{\mu_e}{g^2} = \frac{\mu_{\rm ADU}}{g} \neq \mu_{\rm ADU}$$
+
   Therefore, **the number of ADU does not follow Poisson statistics**.
 - **Worked example (slide 19)**: $\mu_e = 1000\text{ e}^-$ with $g = 2\text{ e}^-/\text{ADU}$ gives $\mu_{\rm ADU} = 500\text{ ADU}$, $\sigma_e = \sqrt{1000} = 31.62\text{ e}^-$, $\sigma_{\rm ADU} = \sqrt{500/2} = 15.81\text{ ADU}$, and $S/N = 31.62$ in both units. Applying $\sqrt{500} = 22.36\text{ ADU}$ is wrong.
 
@@ -78,6 +87,7 @@ Zettels: [[CCD noise sources]], [[CCD readout chain]], [[Poisson error of a CCD 
 
 ## 4. Signal-to-noise ratio and noise sources (slides 20 to 23)
 
+
 - **Four noise sources (slide 20)**:
   1. **Read-out noise (RON)**: constant per pixel per readout (handful of $\text{e}^-$); matters for faint sources, short exposures, or spectroscopy.
   2. **Thermal / dark noise (Dark)**: generated with shutter closed; grows with $t$, suppressed by cooling.
@@ -86,7 +96,9 @@ Zettels: [[CCD noise sources]], [[CCD readout chain]], [[Poisson error of a CCD 
   Convention (slide 20 footnote): examples are in photoelectrons; when ADU are used, $g = 1\text{ e}^-/\text{ADU}$ unless stated otherwise.
 - **Sky background is never zero (slides 21 to 22)**: $V$-band sky surface brightness ranges from $17$ to $19\text{ mag arcsec}^{-2}$ (urban), $21.8$ to $22.0$ (Paranal, Mauna Kea: airglow + zodiacal), $22.0$ to $22.5$ (HST LEO: zodiacal), $22.2$ to $22.6$ (Euclid/JWST L2: zodiacal), to $24$ to $25$ (outer Solar System $>5\text{ AU}$: Galactic + extragalactic).
   With source and sky shot noise added in quadrature, $N = \sqrt{(s + S_{\rm sky})t}$. When $S_{\rm sky} \gg s$:
+
   $$\frac{S}{N} \approx \frac{s t}{\sqrt{S_{\rm sky} t}} = \frac{s}{\sqrt{S_{\rm sky}}}\sqrt{t}$$
+
 - **Shot-noise example (slide 23)**: $1\text{ arcsec}^2$ aperture, $\mu_{V,\text{sky}} = 21.5\text{ mag arcsec}^{-2}$, $m_{V,\text{source}} \approx 24.75$ ($\Delta m = 3.25\text{ mag} \implies$ flux ratio $20$), illustrative rates $s = 5\text{ ADU s}^{-1}$, $S_{\rm sky} = 100\text{ ADU s}^{-1}$ ($g = 1\text{ e}^-/\text{ADU}$), $t = 1000\text{ s}$. Total counts on source $= 105\,000$ ($N_S = \sqrt{105\,000} \approx 324$), sky alone $= 100\,000$ ($N_{\rm sky} \approx 316$), giving $S/N \approx 5000/324 \approx 15.4$ (or $5\sqrt{1000/100} \approx 15.8 \approx 16$).
 
 Zettels: [[CCD noise sources]], [[Sky brightness]], [[The CCD equation]].
@@ -95,10 +107,15 @@ Zettels: [[CCD noise sources]], [[Sky brightness]], [[The CCD equation]].
 
 ## 5. Master CCD equation with SPN and limiting regimes (slides 24 to 30)
 
+
 - **General CCD equation (slides 25 to 26)**: for an aperture containing $N_{\rm pix} \approx \pi (r_{\rm ap}/\text{scale})^2$ pixels, signal $S = s\,t$ and total noise variance:
+
   $$N^2 = N_{\rm pix}\,\mathrm{RON}^2 + N_{\rm pix}\,\mathrm{Dark}\,t + s\,t + N_{\rm pix}\,S_{\rm sky}\,t + \bigl[\mathrm{SPN}\cdot(N_{\rm pix}\,S_{\rm sky} + s)\,t\bigr]^2$$
+
   where the per-pixel sky rate from sky surface brightness $\mu_{\rm sky}$ (in $\text{mag arcsec}^{-2}$) and zero point $\mathrm{ZP}$ is:
+
   $$s_{\rm bkg} = 10^{-0.4(\mu_{\rm sky} - \mathrm{ZP})}\cdot\text{scale}^2, \qquad s = 10^{-0.4(m_* - \mathrm{ZP})}$$
+
   Space vs ground (slide 26): a smaller PSF (HST $0.1$ to $0.2''$, scale $0.05''/\text{pix}$, $\mu_{\rm sky} = 22.5$) allows a smaller physical aperture on the sky than ground ($0.6$ to $1''$, scale $0.2''/\text{pix}$, $\mu_{\rm sky} = 21.5$): for $N_{\rm pix} = 10\text{ pix}$, collected sky flux is $\sim 0.6\text{ e}^-/\text{s}$ in space vs $\sim 25\text{ e}^-/\text{s}$ on the ground.
 
 ![obs26 ccd-25](../../../assets/images/obs26_ccd-25.png)
@@ -108,7 +125,9 @@ Zettels: [[CCD noise sources]], [[Sky brightness]], [[The CCD equation]].
   1. **RON-limited** (short $t$): $\mathrm{S/N} \propto t$.
   2. **Shot-noise-limited** (intermediate $t$, source or sky): $\mathrm{S/N} \propto t^{0.5}$.
   3. **SPN-limited** (large $t \to \infty$):
+
      $$\frac{S}{N} \to \frac{s}{\mathrm{SPN}\cdot(s + N_{\rm pix}\,s_{\rm bkg})} = \text{const}$$
+
      - Bright-source limit ($s \gg N_{\rm pix} s_{\rm bkg}$, slide 27 HST, $m_\ast = 25$, $\mathrm{SPN} = 0.3\%$): $\mathrm{S/N} \to 1/\mathrm{SPN}$ (exact value $267$, slide notes $\sim 250$).
      - Intermediate ground case (slide 28, $m_\ast = 23$, $s = 15.85$, $N_{\rm pix} s_{\rm bkg} = 25.2$): $\mathrm{S/N} \to 129$ (slide notes $\sim 120$).
      - Faint sky-dominated ground case (slide 29, $m_\ast = 26$, $s = 1.0\text{ e}^-/\text{s}$): $\mathrm{S/N} \to s/(\mathrm{SPN}\,N_{\rm pix}\,s_{\rm bkg}) \approx 13$.
@@ -127,6 +146,7 @@ Zettels: [[The CCD equation]], [[Spatial pattern noise and its mitigation]].
 
 ## 6. Reducing SPN and practical imaging S/N (slides 31 to 39)
 
+
 - **Flat-fielding (slides 31 to 33)**: dome flats have a different SED from astronomical sources; sky flats match better but cost observing time and vary in time. Per Leach et al. (1980), flat-fielding alone rarely beats $\mathrm{SPN} \sim 0.1\%$ (and $\sim 1\%$ on large spatial scales).
 - **Drift scanning (slide 34, Hall & Mackay 1984)**: charge is clocked across the CCD at the same rate the sky drifts, so each source accumulates charge across many physical pixels, averaging SPN from $\sim 1\%$ down to $\sim 0.1\%$ (or $0.06\%$ of sky after column removal).
 - **Dithering (slide 35)**: split exposure into shifted sub-exposures and align/average in post-processing so the source falls on different pixels, averaging down SPN. Disadvantages: higher readout overhead and reduced effective survey area. Sub-pixel dithering improves PSF sampling (e.g. HST).
@@ -141,6 +161,7 @@ Zettels: [[Spatial pattern noise and its mitigation]], [[CCD calibration steps]]
 
 ## 7. Signal-to-noise ratio in spectroscopy (slides 40 to 41)
 
+
 - **Dispersion makes RON important (slide 40)**: using the same ground example ($\mu_{\rm sky} = 21.5$, $m_\ast = 23$, $N_{\rm pix} = 10$, $t = 1000\text{ s}$), total electrons are $\sim 25\,000$ (sky) and $\sim 16\,000$ (source). Spreading the light over $\sim 1000$ spectral pixels leaves only $\sim 25\text{ e}^-$ (sky) and $\sim 16\text{ e}^-$ (source) per spectral pixel. With $\mathrm{RON} = 3\text{ e}^-$ ($\mathrm{RON}^2 = 9$ per pixel, $90$ across 10 spatial pixels), read noise becomes comparable to sky and source shot noise.
 - **Emission-line S/N scaling (slide 41)**: in accumulated signal (not flux), doubling exposure time doubles $S_{\rm line}$ ($200 \to 400$), $S_{\rm cont}$ ($80 \to 160$), and $S_{\rm sky}$ ($20 \to 40$). The continuum noise $\sigma_{\rm cont} = \sqrt{S_{\rm cont} + S_{\rm sky}}$ grows by $\sqrt{2}$ ($10 \to \sqrt{200} \approx 14.1$), so $\mathrm{S/N} = S_{\rm line}/\sigma_{\rm cont}$ grows by $\sqrt{2}$ ($20 \to 28.3 \approx 20\sqrt{2}$).
 
@@ -153,6 +174,7 @@ Zettels: [[Spectroscopic signal-to-noise ratio]].
 
 ## What changed vs 2025 deck
 
+
 The 2026 deck expanded from 36 to 41 slides and fixed several quantitative and conceptual issues from 2025:
 
 1. **Five new slides on Poisson statistics and ADU conversion (slides 15 to 19)**: added explicit binomial-to-Poisson derivation, 120-exposure histograms at $\mu = 5, 50, 500, 5000$, and the proof that ADU counts do not follow Poisson statistics ($\sigma_{\rm ADU}^2 = \mu_{\rm ADU}/g$) with the $1000\text{ e}^-$, $g = 2$ worked example.
@@ -164,6 +186,7 @@ The 2026 deck expanded from 36 to 41 slides and fixed several quantitative and c
 ---
 
 ## Linked References
+
 
 - [[Observational_Astrophysics_MOC]]
 - [[2026_Detectors_SNR_problems]]

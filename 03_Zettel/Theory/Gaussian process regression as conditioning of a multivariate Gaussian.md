@@ -13,8 +13,11 @@ The data points along a line are assumed to move up and down around a central cu
 ## The formulas
 
 Training inputs $X$ with observed values $\boldsymbol{y}$, test inputs $X_\ast$. A kernel $k(x, x')$ gives the covariances $K = k(X, X)$, $K_\ast = k(X, X_\ast)$, $K_{\ast\ast} = k(X_\ast, X_\ast)$. With independent Gaussian noise of variance $\sigma_n^2$ on the data and zero mean,
+
 $$\begin{pmatrix}\boldsymbol{y} \\ \boldsymbol{f}_*\end{pmatrix} \sim \mathcal{N}\left(\boldsymbol{0}, \begin{pmatrix} K + \sigma_n^2 \mathbb{1} & K_* \\ K_*^T & K_{**}\end{pmatrix}\right).$$
+
 Conditioning on $\boldsymbol{y}$,
+
 $$\boldsymbol{f}_* \mid \boldsymbol{y} \sim \mathcal{N}\left(K_*^T(K + \sigma_n^2\mathbb{1})^{-1}\boldsymbol{y},\ K_{**} - K_*^T(K + \sigma_n^2\mathbb{1})^{-1}K_*\right).$$
 
 ## Two closure properties at once

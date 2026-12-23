@@ -20,10 +20,14 @@ Because the mean free path of a Lyman continuum photon in neutral hydrogen is ex
 
 ### Ionization-Recombination Equilibrium
 Consider an idealized, static, spherically symmetric nebula of pure hydrogen gas with uniform total hydrogen number density $n_H$. A central ionizing star emits $Q(H^0)$ Lyman continuum photons per second
+
 $$Q(H^0) = \int_{\nu_0}^\infty \frac{L_\nu}{h\nu} d\nu$$
+
 where $\nu_0 = 3.29 \times 10^{15}$ Hz ($h\nu_0 = 13.6$ eV).
 In steady-state equilibrium, the rate of photoionizations throughout the entire nebular volume $V$ must exactly balance the total rate of radiative recombinations of protons and free electrons back into neutral hydrogen atoms
+
 $$Q(H^0) = \int_V n_e n_p \alpha(T_e) dV$$
+
 Here $n_e$ is the electron number density, $n_p$ is the proton number density, and $\alpha(T_e)$ is the total radiative recombination coefficient.
 Inside the ionized volume, hydrogen is virtually completely ionized, so $n_e \approx n_p \approx n_H$.
 
@@ -34,31 +38,51 @@ Radiative recombination can occur directly to the ground state ($n=1$) or to any
 Only recombinations to excited states ($n \ge 2$) result in net recombination, as the subsequent cascade downward emits Balmer, Paschen, or two-photon continuum photons with $h\nu < 13.6$ eV, which escape the nebula without ionizing hydrogen.
 
 The effective Case B recombination coefficient is the sum over all states with principal quantum number $n \ge 2$
+
 $$\alpha_B(T_e) = \sum_{n=2}^\infty \alpha_n(T_e)$$
+
 At the canonical nebular temperature $T_e = 10000$ K, detailed atomic calculations (Osterbrock & Ferland 2006) give
+
 $$\alpha_B(10^4 \text{ K}) = 2.59 \times 10^{-13} \text{ cm}^3 \text{ s}^{-1}$$
+
 Its temperature dependence follows approximately
+
 $$\alpha_B(T_e) \approx 2.59 \times 10^{-13} \left(\frac{T_e}{10^4 \text{ K}}\right)^{-0.8} \text{ cm}^3 \text{ s}^{-1}$$
 
 ### Integration for the Strömgren Radius
 Substituting $n_e = n_p = n_H$ and integrating over a sphere of radius $R_S$
+
 $$Q(H^0) = \int_0^{R_S} 4\pi r^2 n_H^2 \alpha_B(T_e) dr = \frac{4}{3}\pi R_S^3 n_H^2 \alpha_B(T_e)$$
+
 Solving explicitly for the Strömgren radius $R_S$
+
 $$R_S = \left[ \frac{3 Q(H^0)}{4\pi n_H^2 \alpha_B(T_e)} \right]^{1/3}$$
 
 #### Numerical Evaluation for an O7V Main-Sequence Star
 For a standard galactic O7V star with effective temperature $T_{\rm eff} \approx 37000$ K and luminosity $L \approx 10^5 L_\odot$, stellar atmosphere models yield an ionizing photon production rate of
+
 $$Q(H^0) \approx 1.0 \times 10^{49} \text{ photons s}^{-1}$$
+
 Assuming an ambient interstellar gas density of $n_H = 10 \text{ cm}^{-3}$ at $T_e = 10^4$ K
+
 $$R_S = \left[ \frac{3 \times 10^{49}}{4\pi \times (10 \text{ cm}^{-3})^2 \times (2.59 \times 10^{-13} \text{ cm}^3 \text{ s}^{-1})} \right]^{1/3}$$
+
 Evaluating the denominator
+
 $$\text{Denominator} = 4\pi \times 100 \times (2.59 \times 10^{-13}) \approx 12.566 \times 2.59 \times 10^{-11} \approx 3.255 \times 10^{-10} \text{ cm}^{-1} \text{ s}^{-1}$$
+
 Dividing numerator by denominator
+
 $$\frac{3 \times 10^{49}}{3.255 \times 10^{-10}} \approx 9.217 \times 10^{58} \text{ cm}^3$$
+
 Taking the cube root
+
 $$R_S \approx (9.217 \times 10^{58})^{1/3} \approx 4.517 \times 10^{19} \text{ cm}$$
+
 Converting centimeters to parsecs ($1 \text{ pc} = 3.086 \times 10^{18}$ cm)
+
 $$R_S = \frac{4.517 \times 10^{19} \text{ cm}}{3.086 \times 10^{18} \text{ cm pc}^{-1}} \approx 14.6 \text{ pc}$$
+
 If the ambient gas density is higher, e.g. in a dense molecular cloud core with $n_H = 1000 \text{ cm}^{-3}$, the Strömgren sphere shrinks via the $n_H^{-2/3}$ scaling to $R_S \approx 0.68$ pc (an ultracompact H II region).
 
 ---
@@ -70,18 +94,26 @@ In optical spectra of H II regions, the strongest emission lines often belong to
 ### Atomic Transitions and Selection Rules
 Allowed optical transitions (such as hydrogen Balmer lines) occur via electric dipole radiation with transition probabilities $A_{ki} \sim 10^7 - 10^8 \text{ s}^{-1}$, corresponding to radiative lifetimes of nanoseconds.
 Forbidden transitions violate electric dipole selection rules ($\Delta S = 0$, $\Delta L = 0, \pm 1$, parity change required) and proceed only via magnetic dipole (M1) or electric quadrupole (E2) radiation. Their radiative transition probabilities are exceptionally small
+
 $$A_{ki} \sim 10^{-4} - 10^0 \text{ s}^{-1}$$
+
 The upper metastable states have spontaneous radiative lifetimes ranging from seconds to hours. In terrestrial laboratory conditions, where gas densities exceed $n \sim 10^{14} \text{ cm}^{-3}$, collision rates are so frequent that excited atoms are de-excited by collisions long before they can radiate spontaneously, completely quenching the forbidden emission.
 
 ### Critical Density Formulation
 In astrophysical nebulae, the balance between spontaneous radiative decay and collisional de-excitation is governed by the critical density $n_{\rm crit}$.
 For an upper level $k$ decaying to lower level $i$, the rate equation in a two-level approximation is
+
 $$n_k \sum_{i < k} A_{ki} + n_k n_e q_{ki} = n_i n_e q_{ik}$$
+
 where $q_{ki}$ is the collisional de-excitation rate coefficient given by
+
 $$q_{ki} = \frac{8.63 \times 10^{-6}}{\sqrt{T_e}} \frac{\Omega(i, k)}{\omega_k} \quad [\text{cm}^3 \text{ s}^{-1}]$$
+
 where $\Omega(i, k)$ is the dimensionless thermally averaged collision strength, and $\omega_k$ is the statistical weight of level $k$.
 The critical density is defined as the electron density at which the collisional de-excitation rate equals the spontaneous radiative decay rate
+
 $$n_{\rm crit} \equiv \frac{\sum_{i < k} A_{ki}}{q_{ki}}$$
+
 - Low-density regime ($n_e \ll n_{\rm crit}$) - Collisional de-excitation is negligible. Every collision from the ground state that excites an electron to level $k$ results in the emission of a forbidden line photon. The line cooling rate scales linearly with density squared ($\propto n_e n_{\rm ion}$).
 - High-density regime ($n_e \gg n_{\rm crit}$) - Collisional de-excitation dominates. The level populations reach Boltzmann thermal equilibrium ($n_k/n_i \propto e^{-\Delta E / k_B T_e}$), and the line emissivity scales only linearly with density ($\propto n_{\rm ion}$). The line becomes collisionally quenched as a cooling agent.
 
@@ -101,25 +133,33 @@ $$n_{\rm crit} \equiv \frac{\sum_{i < k} A_{ki}}{q_{ki}}$$
 
 ### Electron Temperature Diagnostic via $[\text{O III}]$
 The doubly ionized oxygen ion ($\text{O}^{++}$) exhibits a three-level ground configuration ($2p^2$) - ground state $^3P_{0,1,2}$, intermediate metastable level $^1D_2$ (excitation energy $E_2 / k_B \approx 28900$ K), and upper metastable level $^1S_0$ (excitation energy $E_3 / k_B \approx 61900$ K).
-- Nebular lines - Transitions from $^1D_2 \to\ ^3P_2$ ($\lambda 5007$) and $^1D_2 \to\ ^3P_1$ ($\lambda 4959$).
-- Auroral line - Transition from $^1S_0 \to\ ^1D_2$ ($\lambda 4363$).
+- Nebular lines - Transitions from $^1D_2 \to\ {}^3P_2$ ($\lambda 5007$) and $^1D_2 \to\ {}^3P_1$ ($\lambda 4959$).
+- Auroral line - Transition from $^1S_0 \to\ {}^1D_2$ ($\lambda 4363$).
 
 Because the excitation energy of the $^1S_0$ level is more than double that of the $^1D_2$ level, the relative collisional excitation rate is exponentially sensitive to electron temperature.
 The theoretical flux ratio is given by (Osterbrock & Ferland 2006)
+
 $$\frac{I(\lambda 4959) + I(\lambda 5007)}{I(\lambda 4363)} = \frac{7.9 \exp(3.29 \times 10^4 / T_e)}{1 + 4.5 \times 10^{-4} (n_e / \sqrt{T_e})}$$
+
 In the typical nebular low-density limit ($n_e < 10^4 \text{ cm}^{-3}$), the denominator is approximately unity, yielding a direct analytical relation between the $[\text{O III}]$ line ratio and $T_e$.
 A measured ratio of $\approx 100$ corresponds to $T_e \approx 10000$ K. A ratio of $\approx 30$ indicates a much hotter nebula ($T_e \approx 15000$ K, characteristic of low-metallicity gas where metal line cooling is suppressed).
 
 ### Electron Density Diagnostic via $[\text{S II}]$
 The singly ionized sulfur ion ($\text{S}^+$) has a ground configuration ($3p^3$) with a $^4S_{3/2}$ ground state and two closely spaced excited levels $^2D_{5/2}$ ($\lambda 6716$) and $^2D_{3/2}$ ($\lambda 6731$).
 Because both levels have virtually identical excitation energies ($E/k_B \approx 21400$ K), the ratio of their collisional excitation rates from the ground state depends purely on the ratio of their statistical weights ($\omega = 2J+1$)
+
 $$\frac{q(1 \to 2D_{5/2})}{q(1 \to 2D_{3/2})} = \frac{\omega(2D_{5/2})}{\omega(2D_{3/2})} = \frac{6}{4} = 1.5$$
+
 However, their spontaneous decay rates differ significantly ($A_{6716} = 2.6 \times 10^{-4} \text{ s}^{-1}$ vs $A_{6731} = 8.8 \times 10^{-4} \text{ s}^{-1}$), yielding critical densities of $1.5 \times 10^3 \text{ cm}^{-3}$ and $3.9 \times 10^3 \text{ cm}^{-3}$.
 - Low-density limit ($n_e \to 0$) - Every excitation decays radiatively, so the line flux ratio equals the ratio of excitation rates
-$$\frac{I(\lambda 6716)}{I(\lambda 6731)} = \frac{\omega_1}{\omega_2} = \frac{6}{4} = 1.50 \quad (\text{observed } \approx 1.45)$$
+
+  $$\frac{I(\lambda 6716)}{I(\lambda 6731)} = \frac{\omega_1}{\omega_2} = \frac{6}{4} = 1.50 \quad (\text{observed } \approx 1.45)$$
+
 - High-density limit ($n_e \to \infty$) - Both levels reach thermal equilibrium populations ($n_1/n_2 = \omega_1/\omega_2$). The line flux ratio equals the ratio of transition probabilities times statistical weights
-$$\frac{I(\lambda 6716)}{I(\lambda 6731)} = \frac{\omega_1 A_{6716}}{\omega_2 A_{6731}} = \frac{6 \times (2.6 \times 10^{-4})}{4 \times (8.8 \times 10^{-4})} \approx 0.44$$
-For densities between $10^2 \text{ cm}^{-3}$ and $10^4 \text{ cm}^{-3}$, the $[\text{S II}]$ ratio provides a sensitive direct probe of electron density $n_e$.
+
+  $$\frac{I(\lambda 6716)}{I(\lambda 6731)} = \frac{\omega_1 A_{6716}}{\omega_2 A_{6731}} = \frac{6 \times (2.6 \times 10^{-4})}{4 \times (8.8 \times 10^{-4})} \approx 0.44$$
+
+  For densities between $10^2 \text{ cm}^{-3}$ and $10^4 \text{ cm}^{-3}$, the $[\text{S II}]$ ratio provides a sensitive direct probe of electron density $n_e$.
 
 ---
 
@@ -137,10 +177,13 @@ These specific line pairs are chosen because each pair consists of two lines wit
 Two fundamental demarcation curves divide the BPT plane
 1. Theoretical Maximum Starburst Line (Kewley et al. 2001)
    Derived from extensive photoionization models combining stellar population synthesis (Starburst99) and nebular modeling (MAPPINGS III) under extreme assumptions of continuous starbursts and high ionization parameters
+
    $$y = \frac{0.61}{x - 0.47} + 1.19$$
+
    Galaxies residing above this line cannot be photoionized by normal stellar populations, requiring a harder ionizing radiation field (AGN or fast shocks).
 2. Empirical Star-Forming Boundary (Kauffmann et al. 2003)
    Calibrated using over 100,000 SDSS galaxies to define the upper envelope of pure star-forming galaxies
+
    $$y = \frac{0.61}{x - 0.05} + 1.30$$
 
 ### Physical Classification Zones

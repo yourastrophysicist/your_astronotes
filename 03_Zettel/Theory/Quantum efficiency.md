@@ -3,6 +3,7 @@ layout: "default"
 title: "Quantum efficiency"
 ---
 The **quantum efficiency** (QE) of a CCD is the fraction of incident photons that are successfully **detected and converted to a measurable charge**:
+
 $$QE = \frac{\text{number of detected photons}}{\text{number of incident photons}}$$
 
 It is a function of photon energy (or wavelength) and describes the **fundamental sensitivity** of the detector
@@ -35,6 +36,7 @@ Before reaching the active depletion region, X-ray photons must pass through:
 	field-free silicon layers
 
 The transmission through all dead layers (combined thickness $t$):
+
 $$T(E) = \prod_i e^{-\mu_i(E) t_i}$$
 
 where $\mu_i(E) = \sigma_{ph}(E) \cdot n_i$ is the linear absorption coefficient of material $i$
@@ -44,6 +46,7 @@ At **high energies**: dead layers become transparent → $T \to 1$
 
 ### Absorption in the depletion region
 Once past the dead layers, photons must be absorbed in the **active depletion region** of depth $d$:
+
 $$A(E) = 1 - e^{-\mu_{Si}(E) \cdot d}$$
 
 At **low energies**: $\mu_{Si}$ is large → $A \approx 1$ → most photons are absorbed — good QE
@@ -54,6 +57,7 @@ At **high energies**: $\mu_{Si}$ decreases → $A \to 0$ → photons pass throug
 ## QE formula (X-ray CCDs)
 
 Combining transmission and absorption:
+
 $$QE(E) = T(E) \cdot A(E) = \left(\prod_i e^{-\mu_i t_i}\right) \cdot \left(1 - e^{-\mu_{Si} d}\right)$$
 
 This gives a peaked curve with:

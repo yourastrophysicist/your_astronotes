@@ -8,7 +8,7 @@ Mapelli's notes close with a one-chapter sketch of machine learning. the gateway
 
 ## the algorithm
 
-given training data $\{(\mathbf{x}_i, y_i)\}$ with $\mathbf{x}_i$ a feature vector and $y_i$ a class label:
+given training data $\\{(\mathbf{x}_i, y_i)\\}$ with $\mathbf{x}_i$ a feature vector and $y_i$ a class label:
 
 1. find the feature $j$ and threshold $t$ that best separates the classes (most "informative split")
 2. partition the data into left (where $x_j \leq t$) and right (where $x_j > t$)

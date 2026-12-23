@@ -21,9 +21,13 @@ $$\boxed{C = 5 \log_{10}\left( \frac{r_{80}}{r_{20}} \right)}$$
 
 where $r_{80}$ and $r_{20}$ are the curve-of-growth radii enclosing $80\%$ and $20\%$ of the total galaxy light within a standardized aperture (typically the Petrosian radius $r(\eta = 0.2)$ or $1.5 r_{\rm petro}$).
 - For an exponential disk profile ($I(r) = I_0 e^{-r/h}$), analytical integration gives.
+
   $$C \approx 2.7$$
+
 - For a de Vaucouleurs spheroidal profile ($I(r) = I_e 10^{-3.33[(r/r_e)^{1/4}-1]}$), numerical integration yields.
+
   $$C \approx 5.2$$
+
 - General Sersic profiles show a monotonic rise from $C \approx 2.3$ at $n=0.5$ to $C \approx 5.5$ at $n=6$.
 - Observed galaxy populations.
   - Ellipticals and lenticulars - $C \approx 3.8 - 5.0$
@@ -41,7 +45,9 @@ where.
 - $I_{180}(i,j)$ is the flux at the corresponding pixel in the image rotated by $180^\circ$
 - The factor of $2$ in the denominator accounts for the double counting of residuals between original and rotated pixels
 - $B_{180}$ is the background noise correction evaluated in a blank sky region of equal pixel area.
+
   $$B_{180} = \frac{\sum_{i,j} |B(i,j) - B_{180}(i,j)|}{2 \sum_{i,j} |I(i,j)|}$$
+
   This subtraction ensures that sky background shot noise does not artificially inflate the measured asymmetry.
 
 #### Critical Rule for the Rotation Center
@@ -64,7 +70,9 @@ $$\boxed{S = \frac{\sum_{i,j} |I(i,j) - I_S(i,j)|}{\sum_{i,j} |I(i,j)|} - B_S}$$
 where.
 - $I_S(i,j)$ is the galaxy image smoothed by a 2D Gaussian or boxcar filter with a characteristic scale length $\sigma = 0.2 \, r(\eta = 0.2)$
 - $B_S$ is the background smoothness correction measured in a blank sky patch.
+
   $$B_S = \frac{\sum_{i,j} |B(i,j) - B_S(i,j)|}{\sum_{i,j} |I(i,j)|}$$
+
 - To prevent the steep central light profile of bulges from artificially dominating the residual, pixels within the inner radius $r < \sigma$ are masked out of the summation.
 - Observed galaxy values.
   - Ellipticals and passive galaxies - $S \le 0.02$

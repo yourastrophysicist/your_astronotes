@@ -4,6 +4,7 @@ title: "Malavolta 05 - Local Background Subtraction and Aperture Photometry"
 ---
 # Malavolta 05 — Local Background Subtraction and Aperture Photometry
 
+
 > **Prof source**: lecture05_aperture_photometry.pdf (9 pp.)
 
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
@@ -12,6 +13,7 @@ title: "Malavolta 05 - Local Background Subtraction and Aperture Photometry"
 ---
 
 ## Geometry of Synthetic Apertures
+
 
 Aperture photometry measures the integrated flux of a star by summing pixel intensities within a circular aperture centered on the fitted centroid $(x_c, y_c)$, and subtracting the contribution from the underlying sky background.
 
@@ -36,29 +38,45 @@ sky_annulus_mask = (radial_distances >= r_in) & (radial_distances <= r_out)
 
 ## Robust Sky Background Estimation
 
+
 The sky annulus contains zodiacal light, airglow, faint unresolved background stars, and cosmic ray remnants. To obtain an unbiased sky background level per pixel ($I_{\text{sky}}$), robust statistical estimators are used:
 
 ### 1. Sigma-Clipped Median
+
+
 Iteratively removes pixels that deviate by more than $3\sigma$ from the median until convergence:
+
 $$I_{\text{sky}} = \text{median}(\text{sky\_pixels}_{\text{clipped}})$$
+
 $$\sigma_{\text{sky}} = 1.4826 \times \text{MAD}(\text{sky\_pixels}_{\text{clipped}})$$
+
 where $\text{MAD} = \text{median}(\lvert x - \text{median}(x)\rvert)$ is the Median Absolute Deviation.
 
 ### 2. Mode Estimator
+
+
 For moderately crowded fields where faint stars skew the sky distribution positively:
+
 $$\text{Mode} \approx 3 \times \text{median} - 2 \times \text{mean}$$
 
 ---
 
 ## Net Aperture Flux and Error Propagation
 
+
 The net integrated stellar flux in ADU is:
+
 $$F_\star = \sum_{i \in \text{aperture}} I_{\text{corr}}(x_i, y_i) - N_{\text{ap}} \, I_{\text{sky}}$$
+
 where $N_{\text{ap}}$ is the number of pixels within the aperture.
 
 ### Variance of the Net Flux
+
+
 From multivariate error propagation:
+
 $$\sigma_{F_\star}^2 = \sum_{i \in \text{aperture}} \sigma_{I_{\text{corr}}}^2(x_i, y_i) + N_{\text{ap}} \, \sigma_{\text{sky}}^2 + \frac{N_{\text{ap}}^2}{N_{\text{sky}}} \, \sigma_{\text{sky}}^2$$
+
 - First term: photon noise from the star and sky inside the aperture, plus detector readout noise.
 - Second term: spatial variance of the sky background across the aperture.
 - Third term: statistical uncertainty in the estimated mean sky level determined from $N_{\text{sky}}$ pixels.
@@ -66,6 +84,7 @@ $$\sigma_{F_\star}^2 = \sum_{i \in \text{aperture}} \sigma_{I_{\text{corr}}}^2(x
 ---
 
 ## Curve of Growth and Aperture Optimization
+
 
 To determine the optimal aperture radius $R_{\text{ap}}$, a **Curve of Growth** is constructed by measuring net flux $F_\star(r)$ and $\text{SNR}(r)$ as a function of increasing aperture radius $r$:
 1. At small radii ($r < 1.0 \times \text{FWHM}$): flux increases steeply; high signal-to-noise, but sensitive to small centroid tracking errors.
@@ -75,17 +94,16 @@ To determine the optimal aperture radius $R_{\text{ap}}$, a **Curve of Growth** 
 ---
 
 ## Related Notes
+
+
 - [[Aperture Photometry and Optimal Aperture Selection]]
 - [[Curve of Growth in Stellar Photometry]]
 - [[Malavolta 06 - Python Class Design for Photometry Pipelines]]
 - [[Laboratory Exercise - Star Centroiding and Aperture Photometry Pipeline]]
 
-
-
 ## Linked References
+
 
 - [[Aperture Photometry and Optimal Aperture Selection]]
 - [[Curve of Growth in Stellar Photometry]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

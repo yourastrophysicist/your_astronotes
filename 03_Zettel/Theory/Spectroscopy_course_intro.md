@@ -7,6 +7,7 @@ the second-semester Astronomical Spectroscopy course at U Padova, AY 2025/2026, 
 ## the conceptual chain
 
 every lecture is one stage in this chain:
+
 $$\text{atomic physics} \to \text{level populations (Boltzmann + Saha)} \to \text{radiative transfer} \to \text{absorption / emission lines} \to \text{spectrograph} \to \text{calibrated spectrum} \to \text{plasma diagnostics}$$
 
 it is the *complement* to [[Observational_Astrophysics_MOC]]: where Obs Astro turns photons into magnitudes (one number per source), Spectroscopy resolves photons by wavelength (a vector per source) and asks what the gas was that emitted them.

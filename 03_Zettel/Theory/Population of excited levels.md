@@ -11,6 +11,7 @@ start with element $X$ at total abundance $n_X$. it can sit in any ionisation st
 ### Saha gives ionisation balance
 
 $$\frac{n_X^{i+1} n_e}{n_X^i} = \frac{2 Z_{i+1}}{Z_i}\,\Phi(T)\,e^{-\chi_i/k_BT}$$
+
 with $\Phi(T) = (2\pi m_e k_BT/h^2)^{3/2}$. solve for the **fraction in each ionisation stage** $f_X^i = n_X^i/n_X$ given $T$ and $n_e$.
 
 ### Boltzmann gives level populations within a stage
@@ -18,6 +19,7 @@ with $\Phi(T) = (2\pi m_e k_BT/h^2)^{3/2}$. solve for the **fraction in each ion
 $$\frac{n_X^{i,k}}{n_X^i} = \frac{g_k\,e^{-E_k/k_BT}}{Z_i(T)}$$
 
 so the fraction in level $k$ of stage $i$:
+
 $$f_X^{i,k} = f_X^i \cdot g_k\,e^{-E_k/k_BT}/Z_i(T)$$
 
 product of two factors:

@@ -9,7 +9,9 @@ For amplitudes that cannot be negative the simplest uninformative choice is a co
 ## The prior
 
 For the signal amplitude $A$ and background amplitude $B$ of [[Poisson likelihood for a Gaussian peak on a flat background]],
+
 $$p(A, B \mid I) = \begin{cases} \text{const} & A \geq 0,\ B \geq 0 \\ 0 & \text{otherwise.} \end{cases}$$
+
 Two ingredients enter. The uniform density expresses that nothing is known about the values, and the support encodes the physical constraint that an amplitude is not negative.
 
 ## Why it is improper

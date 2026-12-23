@@ -7,9 +7,11 @@ at very high column density, the **Lorentzian wings** of a Voigt profile dominat
 ## the geometry
 
 far from line center ($\lvert \nu - \nu_0\rvert \gg \Delta\nu_D$), the Voigt profile reduces to the Lorentzian:
+
 $$\phi(\nu) \approx \frac{\Gamma/(4\pi^2)}{(\nu - \nu_0)^2}$$
 
 the optical depth in the wings:
+
 $$\tau_\nu^{\rm wing} = N\,\frac{\pi e^2 f}{m_e c}\,\phi(\nu) \approx N\,\frac{e^2 f \Gamma}{4\pi m_e c}\,\frac{1}{(\nu-\nu_0)^2}$$
 
 so $\tau \propto N \cdot \Gamma / (\nu - \nu_0)^2$. **the wing optical depth scales linearly with $N$**, even when the core is saturated.
@@ -19,6 +21,7 @@ so $\tau \propto N \cdot \Gamma / (\nu - \nu_0)^2$. **the wing optical depth sca
 at $N$ where the core has $\tau_0 \gg 1$ (saturated), increasing $N$ doesn't change the core but **deepens the wings** at increasingly large $\lvert \nu - \nu_0\rvert$. the line "grows outward" symmetrically.
 
 equivalent width contribution from wings:
+
 $$W_{\rm wing} \approx 2\sqrt{N\,\frac{e^2 f \Gamma \lambda_0^2}{m_e c^3}}$$
 
 so $W \propto \sqrt{N}$, the slope $1/2$ of the curve-of-growth damping regime.

@@ -17,24 +17,31 @@ Let a BLR gas cloud be located at spherical coordinates $(r, \theta, \phi)$, whe
 
 1. **Direct Continuum Path -**
    A continuum photon emitted towards the observer at $t = 0$ travels distance $d$ and reaches the observer at.
+
    $$t_{\rm direct} = \frac{d}{c}$$
 
 2. **Reprocessed Emission-Line Path -**
    A continuum photon emitted towards the cloud travels distance $r$, excites the gas instantaneously, and the emitted line photon travels distance $d - z = d - r\cos\theta$ to reach the observer at.
+
    $$t_{\rm line} = \frac{r + (d - r\cos\theta)}{c}$$
 
 3. **Relative Time Delay $\tau$ -**
+
    $$\tau(r, \theta) \equiv t_{\rm line} - t_{\rm direct} = \frac{r + d - r\cos\theta - d}{c}$$
+
    $$\boxed{\tau(r, \theta) = \frac{r}{c}(1 - \cos\theta)}$$
 
 #### Equation of the Iso-Delay Surface
 Transform to Cartesian coordinates ($r = \sqrt{x^2 + y^2 + z^2}$ and $z = r\cos\theta$).
+
 $$c\tau = \sqrt{x^2 + y^2 + z^2} - z \implies c\tau + z = \sqrt{x^2 + y^2 + z^2}$$
 
 Square both sides.
+
 $$(c\tau)^2 + 2(c\tau)z + z^2 = x^2 + y^2 + z^2$$
 
 Cancel $z^2$ and solve explicitly for $z$.
+
 $$2(c\tau)z = x^2 + y^2 - (c\tau)^2 \implies \boxed{z = \frac{x^2 + y^2}{2c\tau} - \frac{c\tau}{2}}$$
 
 **Mathematical & Physical Nature of the Surface -**
@@ -53,9 +60,11 @@ $$L(v, t) = \int_{-\infty}^\infty \Psi(v, \tau)\, C(t - \tau)\, d\tau$$
 where $\Psi(v, \tau)$ is the **velocity-delay map** (2D transfer function).
 
 Integrating over velocity yields the one-dimensional light curve response.
+
 $$L(t) = \int_0^\infty \Psi(\tau)\, C(t - \tau)\, d\tau$$
 
 The mean time delay $\langle\tau\rangle$ is extracted from the centroid of the cross-correlation function $CCF(\tau)$ between $C(t)$ and $L(t)$.
+
 $$\tau_{\rm cent} = \frac{\int \tau\, CCF(\tau)\, d\tau}{\int CCF(\tau)\, d\tau} \implies R_{\rm BLR} = c \langle\tau\rangle$$
 
 ---
@@ -66,9 +75,11 @@ Assuming the BLR clouds are in virialized gravitational motion dominated by the 
 $$\langle v^2 \rangle = \frac{G M_\bullet}{R_{\rm BLR}} \implies M_\bullet = \frac{\langle v^2 \rangle R_{\rm BLR}}{G}$$
 
 Relating the 3D velocity dispersion $\langle v^2 \rangle$ to the line-of-sight velocity width $\Delta V$ (measured as line dispersion $\sigma_v$ or Full Width at Half Maximum $\mathrm{FWHM}$).
+
 $$\langle v^2 \rangle = f \Delta V^2$$
 
 Substituting $R_{\rm BLR} = c\tau$.
+
 $$\boxed{M_\bullet = f \frac{c\tau \Delta V^2}{G}}$$
 
 #### The Virial Factor $f$
@@ -84,13 +95,19 @@ Consider a planar ring of BLR clouds at radius $r$, orbiting a black hole of mas
 
 Parametrize each cloud by azimuthal angle $\phi$ in the ring plane ($\phi = 0$ along the projected major axis).
 - Line-of-sight velocity.
+
   $$v_{\rm LOS}(\phi) = v_K \sin i \cos\phi$$
+
 - Position along line of sight.
+
   $$z(\phi) = -r \sin i \sin\phi$$
+
 - Time delay.
+
   $$\tau(\phi) = \frac{r - z}{c} = \frac{r}{c}(1 + \sin i \sin\phi)$$
 
 Express $\cos\phi$ and $\sin\phi$.
+
 $$\cos\phi = \frac{v_{\rm LOS}}{v_K \sin i}, \qquad \sin\phi = \frac{c\tau - r}{r \sin i}$$
 
 Apply the trigonometric identity $\cos^2\phi + \sin^2\phi = 1$.
@@ -114,13 +131,17 @@ In the $(v, \tau)$ plane, a Keplerian ring traces an **ellipse** centered at $(v
 ## Ionization Stratification - Proof of Virialized Motion
 
 Reverberation campaigns monitoring multiple emission lines in the same AGN (e.g. NGC 5548; Peterson et al. 2002) reveal distinct time lags.
+
 $$\tau(\text{He II }\lambda 4686) < \tau(\text{C IV }\lambda 1549) < \tau(\text{H}\beta) < \tau(\text{H}\alpha)$$
 
 Correspondingly, the line widths scale inversely with lag.
+
 $$\Delta V(\text{He II}) > \Delta V(\text{C IV}) > \Delta V(\text{H}\beta) > \Delta V(\text{H}\alpha)$$
 
 A log-log plot of $\log \Delta V$ versus $\log \tau$ yields a slope of exactly.
+
 $$\frac{d\log \Delta V}{d\log \tau} = -0.5 \iff \Delta V \propto \tau^{-1/2} \propto R^{-1/2}$$
+
 This proves conclusively that the BLR is gravitationally bound and Keplerian ($v \propto r^{-1/2}$), ruling out radiation-pressure-driven outflow as the primary line-broadening mechanism.
 
 ---
@@ -134,6 +155,7 @@ $$\boxed{\log_{10}\left(\frac{R_{\rm BLR}}{1\text{ lt-day}}\right) = (1.527 \pm 
 The slope $\approx 0.5$ matches theoretical expectation from photoionization physics - an invariant ionization parameter $U = \frac{Q(H)}{4\pi R^2 c n_e} \implies R \propto L^{1/2}$.
 
 This enables **single-epoch SMBH mass estimates** for high-redshift quasars from a single optical/NIR spectrum.
+
 $$M_\bullet = A \left[ \lambda L_\lambda(5100\text{ Å}) \right]^{0.533} \left[ \text{FWHM}(\text{H}\beta) \right]^2$$
 
 ---

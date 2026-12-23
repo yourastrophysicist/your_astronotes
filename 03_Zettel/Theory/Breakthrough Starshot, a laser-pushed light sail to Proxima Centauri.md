@@ -22,13 +22,17 @@ tags:
 - Proposal to send "wafer" spacecraft to the nearest star with known planets, Proxima Centauri at 4.24 light years, funded by Yuri Milner (p. 28 of the 2025 deck).
 - Baseline, a laser array on the ground (photon engine) pushing a very light, highly reflective sail carrying a chip-scale probe (p. 27).
 - Target speed **0.2 c**. Travel time and total time to the first data,
-$$t_{\rm trip} = \frac{4.24\ \text{ly}}{0.2\,c} \approx 21\ \text{yr}, \qquad t_{\rm data} \approx 21 + 4.24 \approx 25\ \text{yr}.$$
+
+  $$t_{\rm trip} = \frac{4.24\ \text{ly}}{0.2\,c} \approx 21\ \text{yr}, \qquad t_{\rm data} \approx 21 + 4.24 \approx 25\ \text{yr}.$$
+
 - Light sails were proposed already in the 1970s, then for travel within the Solar System.
 - **Status in this year's deck** (lecture_EP_23_11_2026.pdf p. 36). Presently **on hold**, no launch date, laboratory sail research continues. The open problems listed are power source, navigation and course corrections, imaging during the flyby, and sending the data back.
 
 ## Order of magnitude of the push
 For a perfect reflector at normal incidence the force is $F = 2P/c$. With $P = 100$ GW,
+
 $$F = \frac{2\times 10^{11}\ \text{W}}{3\times 10^8\ \text{m/s}} \approx 670\ \text{N}.$$
+
 On a total mass of a few grams this is an acceleration of order $10^5$ g, and $0.2\,c = 6\times 10^7$ m/s is reached in minutes, matching the 5 to 10 min of acceleration on p. 29. Relativistic corrections at 0.2 c are about 2% ($\gamma \approx 1.02$). This estimate is mine, not from the lecture.
 
 ## Unsolved problems

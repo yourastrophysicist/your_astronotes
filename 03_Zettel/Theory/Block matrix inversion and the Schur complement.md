@@ -9,20 +9,27 @@ The inverse of a matrix written in four blocks can be expressed through the bloc
 ## Formula
 
 For square blocks $A$ and $D$, with $D$ and the two Schur complements invertible,
+
 $$\begin{pmatrix} A & B \\ C & D \end{pmatrix}^{-1} = \begin{pmatrix} (A - BD^{-1}C)^{-1} & -(A - BD^{-1}C)^{-1}BD^{-1} \\ -(D - CA^{-1}B)^{-1}CA^{-1} & (D - CA^{-1}B)^{-1} \end{pmatrix}.$$
 
 ## Check of the upper left block
 
-Write the inverse as $\begin{pmatrix} P & Q \\ R & S \end{pmatrix}$ and impose $\begin{pmatrix} A & B \\ C & D \end{pmatrix}\begin{pmatrix} P & Q \\ R & S \end{pmatrix} = \mathbb{1}$. The first column gives
+Write the inverse as $\begin{pmatrix} P & Q \\\\ R & S \end{pmatrix}$ and impose $\begin{pmatrix} A & B \\\\ C & D \end{pmatrix}\begin{pmatrix} P & Q \\\\ R & S \end{pmatrix} = \mathbb{1}$. The first column gives
+
 $$AP + BR = \mathbb{1}, \qquad CP + DR = 0.$$
+
 From the second equation $R = -D^{-1}CP$. Substituting in the first, $(A - BD^{-1}C)P = \mathbb{1}$, so $P = (A - BD^{-1}C)^{-1}$.
 
 ## Application to the precision matrix
 
 Take the precision matrix $V = C^{-1}$ of a multivariate Gaussian in blocks,
+
 $$V = \begin{pmatrix} V_{aa} & V_{ab} \\ V_{ba} & V_{bb} \end{pmatrix}, \qquad V_{ba} = V_{ab}^T.$$
+
 The upper left block of its inverse is
+
 $$C_{aa} = \left(V^{-1}\right)_{aa} = \left(V_{aa} - V_{ab}V_{bb}^{-1}V_{ba}\right)^{-1}.$$
+
 The right hand side is exactly the covariance obtained by integrating out $\boldsymbol{x}_b$ ([[Marginal of a multivariate Gaussian derived from the blocks of the precision matrix]]). So the covariance of the marginal is the block $C_{aa}$ of the original covariance, with no further algebra.
 
 ## Consequences
@@ -35,7 +42,9 @@ The right hand side is exactly the covariance obtained by integrating out $\bold
 ## A note on the name
 
 The identity usually called the Woodbury matrix identity is
+
 $$(A + UCV)^{-1} = A^{-1} - A^{-1}U\left(C^{-1} + VA^{-1}U\right)^{-1}VA^{-1}.$$
+
 It follows from the block inversion formula by equating the two ways of writing the same block of the inverse. The block formula itself is more often called block matrix inversion or the Schur complement formula.
 
 ## Wikipedia definitions

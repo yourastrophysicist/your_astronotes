@@ -4,6 +4,7 @@ title: "Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling"
 ---
 # Malavolta 11 — Transit Geometry and Analytical Light Curve Modeling
 
+
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
 *Index: [[Astrophysics_Laboratory_2_MOC]]*
 
@@ -13,8 +14,11 @@ title: "Malavolta 11 - Transit Geometry and Analytical Light Curve Modeling"
 
 ## Orbital Geometry and Parameter Vector
 
+
 A planetary transit across a spherical stellar disk is described by the parameter vector:
+
 $$\boldsymbol{\theta} = \{ T_0, P, r_p, a_R, i, e, \omega, u_1, u_2 \}$$
+
 where:
 - $T_0$: reference epoch of inferior conjunction ($BJD_{\text{TDB}}$).
 - $P$: orbital period in days.
@@ -26,10 +30,16 @@ where:
 - $u_1, u_2$: limb darkening coefficients.
 
 ### Impact Parameter $b$
+
+
 The projected sky-plane distance between the center of the planet and the center of the star at mid-transit, in units of stellar radii $R_\star$:
+
 $$b = \frac{a}{R_\star} \cos i \left( \frac{1 - e^2}{1 + e \sin \omega} \right)$$
+
 For circular orbits ($e=0$):
+
 $$b = \frac{a}{R_\star} \cos i$$
+
 - Central transit: $b = 0 \implies i = 90^\circ$.
 - Grazing transit: $1 - r_p < b < 1 + r_p$.
 - No transit occurs if: $b > 1 + r_p$.
@@ -38,27 +48,38 @@ $$b = \frac{a}{R_\star} \cos i$$
 
 ## Transit Observables and Timescales
 
+
 1. **Geometric Transit Depth $\delta$**:
-$$\delta = \left( \frac{R_p}{R_\star} \right)^2 = r_p^2$$
+
+   $$\delta = \left( \frac{R_p}{R_\star} \right)^2 = r_p^2$$
 
 2. **Total Transit Duration $T_{14}$ (First to Fourth Contact)**:
-$$T_{14} = \frac{P}{\pi} \arcsin\left( \frac{R_\star}{a} \frac{\sqrt{(1 + r_p)^2 - b^2}}{\sin i} \right) \approx \frac{P}{\pi} \frac{R_\star}{a} \sqrt{(1 + r_p)^2 - b^2}$$
+
+   $$T_{14} = \frac{P}{\pi} \arcsin\left( \frac{R_\star}{a} \frac{\sqrt{(1 + r_p)^2 - b^2}}{\sin i} \right) \approx \frac{P}{\pi} \frac{R_\star}{a} \sqrt{(1 + r_p)^2 - b^2}$$
 
 3. **Ingress and Egress Duration $T_{12} = T_{34}$ (First to Second Contact)**:
-$$T_{12} \approx \frac{P}{\pi} \frac{R_\star}{a} \frac{r_p}{\sqrt{1 - b^2}}$$
-(Winn 2010, for $r_p \ll 1$ and $b$ not close to 1; corrected on 2026-10-27, the factor 2 was wrong).
+
+   $$T_{12} \approx \frac{P}{\pi} \frac{R_\star}{a} \frac{r_p}{\sqrt{1 - b^2}}$$
+
+   (Winn 2010, for $r_p \ll 1$ and $b$ not close to 1; corrected on 2026-10-27, the factor 2 was wrong).
 
 ---
 
 ## Stellar Limb Darkening
 
+
 A star is not a uniformly illuminating disk; optical depth effects cause the center to appear brighter than the edge (limb).
 
 ### Quadratic Limb Darkening Law
+
+
 The stellar surface brightness profile is described as a function of $\mu = \cos \theta$ (where $\theta$ is the angle between the surface normal and the line of sight):
+
 $$\frac{I(\mu)}{I(1)} = 1 - u_1 (1 - \mu) - u_2 (1 - \mu)^2$$
 
 ### Synthetic Limb Darkening with `ldtk`
+
+
 Limb darkening coefficients depend on the stellar atmospheric parameters ($T_{\text{eff}}, \log g, [\text{Fe}/\text{H}]$) and the photometric filter transmission function. The Python Limb Darkening Toolkit (`ldtk`; Parviainen & Aigrain 2015) evaluates synthetic coefficients using PHOENIX model atmospheres (Husser et al. 2013):
 
 ```python
@@ -86,6 +107,7 @@ qm, qe = ps.coeffs_qd(do_mc=True, n_mc_samples=10000)
 
 ## Analytical Modeling with `batman`
 
+
 The `batman` package (Kreidberg 2015) computes analytical transit light curves following Mandel & Agol (2002):
 
 ```python
@@ -109,6 +131,8 @@ flux_model = m.light_curve(params)
 ```
 
 ### Exposure Time Smearing (Kipping 2010)
+
+
 Finite exposure integration causes transit light curves to flatten near ingress and egress. In `batman`, exposure smearing is numerically integrated using Gaussian quadrature:
 ```python
 m = batman.TransitModel(params, time_array, supersample_factor=7, exp_time=120.0/86400.0)
@@ -117,6 +141,8 @@ m = batman.TransitModel(params, time_array, supersample_factor=7, exp_time=120.0
 ---
 
 ## Related Notes
+
+
 - [[Exoplanet Transit Geometry and Impact Parameter]]
 - [[Transit Depth and Ingress-Egress Timescales]]
 - [[Stellar Limb Darkening Laws]]
@@ -124,8 +150,8 @@ m = batman.TransitModel(params, time_array, supersample_factor=7, exp_time=120.0
 - [[Transit Modeling with batman]]
 - [[Limb Darkening Computation with ldtk]]
 
-
 ## Laboratory Visuals & Mandel-Agol Transit Modeling
+
 
 ![lab2 transit model p01](../../../assets/images/lab2_transit_model_p01.png)
 *Transit model notebook, page 1. Installing batman and loading the TASTE and TESS light curves. Source: analysis01_transit_model.pdf, p. 1.*
@@ -136,9 +162,8 @@ m = batman.TransitModel(params, time_array, supersample_factor=7, exp_time=120.0
 ![lab2 transit model p03](../../../assets/images/lab2_transit_model_p03.png)
 *Transit model notebook, page 3. Parameters from ExoFOP, circular orbit, quadratic limb darkening, and the model compared with the TASTE data. Source: analysis01_transit_model.pdf, p. 3.*
 
-
-
 ## Linked References
+
 
 - [[Barycentric Julian Date and Time System Conversions]]
 - [[Limb Darkening Computation with ldtk]]
@@ -148,5 +173,3 @@ m = batman.TransitModel(params, time_array, supersample_factor=7, exp_time=120.0
 - [[Stellar Limb Darkening Laws]]
 - [[Transit Depth and Ingress-Egress Timescales]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

@@ -19,15 +19,21 @@ Because $H$ decreases as the field rolls down the potential ($\dot{H} < 0$), mod
 ## key derivation & equations
 
 Using $\mathcal{R}_k = v_k / z$ with $z = a\sqrt{2\epsilon} M_{\rm Pl}$ and the super-horizon limit $\lvert v_k\rvert \to \frac{1}{\sqrt{2k^3}\tau}$:
+
 $$\mathcal{P}_\mathcal{R}(k) \equiv \frac{k^3}{2\pi^2}\lvert \mathcal{R}_k\rvert^2 = \frac{k^3}{2\pi^2}\frac{\lvert v_k\rvert^2}{a^2 2\epsilon M_{\rm Pl}^2} = \frac{H^2}{8\pi^2 \epsilon M_{\rm Pl}^2}\Bigg\vert_{k=aH} = \frac{1}{24\pi^2 M_{\rm Pl}^4}\frac{V}{\epsilon_V}\Bigg\vert_{k=aH}$$
 
 ### The scalar spectral index $n_s$
+
 $$\mathcal{P}_\mathcal{R}(k) = A_s \left(\frac{k}{k_0}\right)^{n_s - 1}$$
+
 $$n_s - 1 \equiv \frac{d\ln\mathcal{P}_\mathcal{R}}{d\ln k}$$
 
 Using $d\ln k = d\ln(aH) \approx H dt$:
+
 $$n_s - 1 = \frac{1}{H}\frac{d}{dt}\ln\left(\frac{H^2}{\epsilon}\right) = 2\frac{\dot{H}}{H^2} - \frac{\dot{\epsilon}}{H\epsilon}$$
+
 Using $\dot{H}/H^2 = -\epsilon$ and $\dot{\epsilon}/(H\epsilon) = 2(\epsilon - \eta)$:
+
 $$n_s - 1 = -2\epsilon - 2(\epsilon - \eta) = 2\eta - 4\epsilon \approx 2\eta_V - 6\epsilon_V$$
 
 ---
@@ -35,7 +41,9 @@ $$n_s - 1 = -2\epsilon - 2(\epsilon - \eta) = 2\eta - 4\epsilon \approx 2\eta_V 
 ## astrophysical context
 
 * Measured by Planck 2018:
+
   $$A_s \approx (2.10 \pm 0.03) \times 10^{-9}, \quad n_s = 0.9649 \pm 0.0042$$
+
 * Exact scale invariance ($n_s = 1$, Harrison-Zeldovich spectrum) is ruled out at $> 8\sigma$.
 
 ---

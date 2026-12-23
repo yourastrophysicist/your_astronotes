@@ -4,12 +4,14 @@ title: "01_Linux_Containers_and_Docker_Architecture"
 ---
 # Lesson 01 – Linux Containers and Docker Architecture
 
+
 *Computational Astrophysics, Prof. Tiziano Zingales*  
 *Index: [[Computational_Astrophysics_MOC]]*
 
 ---
 
 ## Reproducibility and the Dependency Problem in Scientific Computing
+
 
 A recurring crisis in computational astrophysics is the non-reproducibility of scientific software. A researcher develops a numerical pipeline over months, fixes compiler errors, tunes physical parameters, and publishes findings. Subsequent attempts by colleagues or external researchers to run the code frequently fail due to:
 - Mismatched shared dynamic library versions (`glibc`, OpenBLAS, LAPACK, HDF5, NetCDF)
@@ -24,6 +26,7 @@ The standard refrain *"it works on my machine"* is fundamentally unacceptable in
 
 ## Virtualization: Hypervisors vs. Containers
 
+
 To understand container architecture, we must distinguish between hardware virtualization (Virtual Machines) and operating system virtualization (Containers).
 
 ![virtual machines vs containers](../../../assets/images/virtual_machines_vs_containers.png)
@@ -31,6 +34,8 @@ To understand container architecture, we must distinguish between hardware virtu
 *Virtual machines run a full guest OS per application on top of a hypervisor. Containers share the host Linux kernel, isolated by cgroups and namespaces, through a container engine.*
 
 ### Hypervisors and Virtual Machines (VMs)
+
+
 A hypervisor (Virtual Machine Monitor) virtualizes the underlying physical hardware, presenting abstract CPU, memory, storage, and peripheral interfaces to guest operating systems:
 - **Type-1 (Bare-Metal) Hypervisors**: Run directly on physical server hardware without an intermediary host OS (e.g., VMware ESXi, Xen, KVM). They deliver high I/O performance and power multi-tenant cloud platforms such as OpenStack / CloudVeneto.
 - **Type-2 (Hosted) Hypervisors**: Run as application software atop a conventional host OS (e.g., VirtualBox, VMware Workstation). Every I/O request passes through the guest OS, the hypervisor software layer, and finally the host OS kernel.
@@ -42,6 +47,8 @@ A hypervisor (Virtual Machine Monitor) virtualizes the underlying physical hardw
 4. **I/O Virtualization Penalty**: Translating hardware access instructions through a hypervisor degrades memory and disk I/O throughput.
 
 ### Containers: Operating System-Level Virtualization
+
+
 Containers do not virtualize hardware; they virtualize the operating system. All containers running on a host share the single underlying **host Linux kernel**. Isolation between containers is enforced directly by native Linux kernel primitives:
 - **Linux Namespaces**: Partition system resources per process group:
   - `pid` namespace: Isolates process ID numbering (PID 1 inside the container is distinct from host PID 1).
@@ -54,6 +61,8 @@ Containers do not virtualize hardware; they virtualize the operating system. All
 Because containers share the host kernel, they start in milliseconds, run at bare-metal CPU execution speeds, and consume minimal memory overhead.
 
 ### Cross-Platform Execution (macOS and Windows)
+
+
 Because container processes execute system calls directly against a Linux kernel:
 - **Linux Hosts**: Docker containers run natively on the host Linux kernel.
 - **macOS & Windows Hosts**: Docker Desktop runs a lightweight, hypervisor-managed Linux virtual machine behind the scenes (WSL2 on Windows, Apple Hypervisor framework / Virtualization.framework on macOS). Docker containers run inside this optimized Linux utility VM.
@@ -61,6 +70,7 @@ Because container processes execute system calls directly against a Linux kernel
 ---
 
 ## Docker Engine Architecture and Core Concepts
+
 
 The Docker ecosystem is structured as a client-server architecture:
 
@@ -76,6 +86,7 @@ The Docker ecosystem is structured as a client-server architecture:
 ---
 
 ## Anatomy of the Course Dockerfile
+
 
 The development environment for this course is defined via an ordered, reproducible `Dockerfile`. Each instruction creates a distinct filesystem layer cached by the Docker build engine.
 
@@ -157,6 +168,8 @@ CMD ["jupyter", "notebook", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--al
 ```
 
 ### Key Dockerfile Directives Explained
+
+
 - `FROM`: Specifies the parent image. Every image must originate from a verified base.
 - `ENV`: Persists environment variables across the build process and inside the running container.
 - `WORKDIR`: Sets the working directory for subsequent `RUN`, `CMD`, and `ENTRYPOINT` instructions.
@@ -168,7 +181,10 @@ CMD ["jupyter", "notebook", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--al
 
 ## Docker CLI Operations and Workflow
 
+
 ### 1. Multi-Architecture Image Building
+
+
 Modern research teams operate on heterogeneous hardware (Intel/AMD x86_64 and Apple Silicon ARM64). Docker Buildx allows targeting specific architectures:
 
 ```bash
@@ -196,6 +212,8 @@ docker pull tizianozingales/unipd_ca:amd64
 ```
 
 ### 3. Container Lifecycle and Execution
+
+
 To run the container in detached background mode with port mapping and directory persistence:
 
 ```bash
@@ -238,6 +256,7 @@ docker image rm tizianozingales/unipd_ca:amd64
 
 ## Data Persistence: Ephemeral Layers vs. Bind Mounts
 
+
 Understanding data persistence is critical when running simulations inside containers:
 1. **Ephemeral Container Layer (Copy-on-Write)**:
    - Any file written inside the container outside a mounted volume is stored in the container's writable layer.
@@ -252,6 +271,7 @@ Understanding data persistence is critical when running simulations inside conta
 
 ## IDE Integration: VS Code Remote Containers
 
+
 To combine the container's isolated software stack with modern code editing tools:
 1. Install **Visual Studio Code** on the host machine.
 2. Install the **Dev Containers** (Remote - Containers) extension.
@@ -262,16 +282,15 @@ To combine the container's isolated software stack with modern code editing tool
 ---
 
 ## Related Notes
+
+
 - [[00_Course_Overview_and_Computational_Laboratories]]
 - [[02_Version_Control_with_Git_and_GitLab]]
 - [[03_Modular_Python_Software_Architecture_and_Packaging]]
 - [[13_CloudVeneto_HPC_Infrastructure_and_OpenStack_Deployment]]
 
-
-
 ## Linked References
+
 
 - [[Linux containers and Docker architecture in astrophysics]]
 - [[Computational_Astrophysics_MOC]]
-
-

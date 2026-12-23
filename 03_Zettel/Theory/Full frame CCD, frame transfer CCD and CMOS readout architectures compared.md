@@ -21,7 +21,9 @@ tags:
 ---
 
 ## Common chain
+
 $$\text{photon} \xrightarrow{\ \text{photoelectric effect, QE}\ } e^- \xrightarrow{\ \text{potential well}\ } \text{stored charge} \xrightarrow{\ \text{output amplifier}\ } \text{voltage} \xrightarrow{\ \text{A/D converter, gain}\ } \text{ADU}$$
+
 The five functions of a CCD are charge generation, charge accumulation, charge transfer, charge reading and conversion of the voltage into digital units.
 
 ## The three designs

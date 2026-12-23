@@ -22,14 +22,18 @@ tags:
 ---
 
 ## The two models
+
 $$T_{\rm lin} = T_0 + PE, \qquad T_{\rm quad} = T_0 + PE + \frac12\frac{\mathrm{d}P}{\mathrm{d}E}E^2, \qquad \frac{\mathrm{d}P}{\mathrm{d}t} = \frac1P\frac{\mathrm{d}P}{\mathrm{d}E}.$$
+
 Both are linear in their parameters, so a weighted least-squares fit solves them exactly. In the quadratic model $P$ is the period at $E=0$, and it changes if the reference epoch moves.
 
 **Unit trap.** $\mathrm{d}P/\mathrm{d}E$ (days per orbit) is *divided* by $P$ to get a rate per unit time. Turner et al. (2021) multiplied, and quoted 32.53 ms/yr where their own $-9.45\times10^{-10}$ d per orbit gives $27.3 \pm 1.4$ (pointed out in a footnote of Wong et al. 2022, *recomputed*).
 
 ## Comparing them
 With Gaussian errors $\chi^2 = \sum(T_i-T_{\rm mod})^2/\sigma_i^2$, and for $n$ parameters and $N$ times
+
 $$\mathrm{BIC} = \chi^2 + n\ln N .$$
+
 The extra parameter costs $\ln N$. The quadratic model wins only if $\chi^2$ falls by more than that.
 
 | | ours + Collins | all times |

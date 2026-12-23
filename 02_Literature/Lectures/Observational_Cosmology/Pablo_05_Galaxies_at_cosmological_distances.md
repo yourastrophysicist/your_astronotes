@@ -4,17 +4,20 @@ title: "Pablo_05_Galaxies_at_cosmological_distances"
 ---
 # Pablo lecture 3 — galaxies at cosmological distances
 
+
 up: [[Observational_Cosmology_MOC]]
 date: 2026-04-15
 lecturer: Pablo Pérez-González (visiting)
 
 ## the question of the lecture
 
+
 the previous lectures gave the statistical properties of galaxies (bimodality, luminosity function, stellar mass function, main sequence) and the tools for measuring star formation rates. this one asks: **how do we actually find, identify, and study galaxies at cosmological distances — and what does their evolution look like when we put it all together?**
 
 the lecture has three big movements. first, the observational machinery: surveys (photometric and spectroscopic), selection techniques for galaxies at $z > 0$, photometric redshifts, and the biases each method carries. second, the theoretical framework: hierarchical structure formation in ΛCDM, the cosmic web, merger trees. third, the results: the cosmic star formation history, the assembly of stellar mass, the evolutionary sequence from mergers to dead ellipticals, downsizing, and the epoch of reionization.
 
 ## cosmological distance table
+
 
 before anything else, Pablo puts up a reference table to anchor intuition. for a flat ΛCDM cosmology with $H_0 = 71$ km/s/Mpc, $\Omega_m = 0.27$, $\Omega_\Lambda = 0.73$:
 
@@ -31,7 +34,9 @@ the angular-diameter distance *peaks* around $z \sim 1.5$–$2$, so an arcsecond
 
 ## galaxy surveys
 
+
 ### photometric surveys
+
 
 the idea: image a patch of sky through many filters, detect sources, measure their fluxes. you trade spectral resolution for depth and area.
 
@@ -44,6 +49,7 @@ landmark surveys:
 morphological classification at high $z$: galaxies look increasingly irregular and clumpy at $z > 1$. the Hubble sequence breaks down — you see chain galaxies, clump clusters, tadpoles. visual classification schemes from the local universe don't transfer cleanly.
 
 ### spectroscopic surveys
+
 
 spectra give secure redshifts, line diagnostics, and kinematics — but at enormous observational cost.
 
@@ -59,11 +65,14 @@ see Galaxy spectroscopic surveys.
 
 ## selection of galaxies at $z > 0$
 
+
 the central problem: as redshift increases, the same filter samples a different rest-frame wavelength. Padmanabhan 2007 shows this beautifully — what you call an "$R$-band galaxy" at $z = 0$ becomes a rest-UV-selected object at $z = 1$. every selection is a *rest-frame wavelength* selection, whether you intend it or not. see Redshift effect on photometry.
 
 ### the zoo of selection techniques
 
+
 #### Lyman break galaxies (LBGs) — the dropout technique
+
 
 the workhorse of high-$z$ galaxy finding. a star-forming galaxy has strong UV continuum, but neutral hydrogen in the ISM and IGM absorbs essentially all flux below the Lyman limit (912 Å) and much of it below Ly$\alpha$ (1216 Å). at high $z$, this break redshifts into observable optical filters.
 
@@ -79,9 +88,11 @@ the colour–colour selection defines regions BM, BX, LBG (Steidel et al. 2004) 
 
 #### distant red galaxies (DRGs)
 
+
 $J - K > 1.3$ (Vega) selects galaxies at $z > 2$ with red rest-optical colours — these can be either dusty star-forming or old and passive. Brammer et al. 2007 showed the population is a mix. see DRG selection.
 
 #### BzK diagram
+
 
 Daddi et al. 2004 defined a two-colour criterion using $B$, $z$, and $K$:
 - **sBzK** (star-forming BzK): $BzK \equiv (z-K) - (B-z) > -0.2$
@@ -91,9 +102,11 @@ this cleanly separates star-forming from passive galaxies at $1.4 < z < 2.5$. th
 
 #### narrow-band Ly$\alpha$ emitters (LAEs)
 
+
 use a narrow-band filter tuned to Ly$\alpha$ at a specific redshift, then compare to a broadband image. objects with excess narrow-band flux are LAE candidates. Hu et al. 2004 at $z \sim 5.7$, Murayama et al. 2007, spectroscopic confirmation by Rhoads et al. 2003. see Lyman alpha emitter selection.
 
 #### sub-mm galaxies (SMGs)
+
 
 the **negative K-correction** is the key insight (Blain et al. 2002): the dust SED peaks at $\sim 100$ μm rest-frame. as you push to higher $z$, the peak redshifts into the sub-mm band, *compensating* for the cosmological dimming. a galaxy at $z = 1$ and $z = 5$ have nearly the same observed 850 μm flux if they have the same $L_{\text{IR}}$.
 
@@ -101,29 +114,36 @@ SCUBA observations (Hughes et al. 1998) revealed a population of luminous dusty 
 
 #### damped Ly$\alpha$ absorbers (DLAs)
 
+
 not selected as emitting sources at all — detected as absorption features in QSO spectra. column densities $N_{\text{HI}} > 2 \times 10^{20}$ cm$^{-2}$, tracing neutral gas reservoirs (the raw material for star formation). Lu et al. 1996. see Damped Lyman alpha absorbers.
 
 #### gravitational lensing
+
 
 galaxy clusters act as cosmic telescopes, magnifying background galaxies. Kneib et al. 2004 identified a $z \sim 7$ galaxy behind Abell 2218. Egami et al. 2005 fitted the SED of lensed high-$z$ galaxies with Spitzer photometry. see Gravitational lensing galaxy selection.
 
 #### GRBs as galaxy tracers
 
+
 gamma-ray bursts are isotropic on the sky (BATSE), occur in star-forming galaxies, and their afterglows allow redshift measurement. the fireball model: relativistic outflow → forward/reverse shocks → multi-wavelength afterglow. the host galaxy is then studied in deep imaging. this is an SFR-weighted selection — GRBs trace massive star death. see GRB host galaxies.
 
 #### X-ray selection
+
 
 deep Chandra surveys (CDF-S, 4 Ms) detect AGN to high $z$. but some X-ray sources have no optical emission lines — **XBONGs** (X-ray bright, optically normal galaxies, Civano et al. 2007). combining X-ray, optical, and IR data is essential. see X-ray galaxy selection.
 
 #### power-law galaxies (PLGs)
 
+
 IRAC-selected: galaxies whose 3.6–8.0 μm SED is a power law, indicating AGN-heated dust. Alonso-Herrero et al. 2006, Donley et al. see Power-law galaxy selection.
 
 ### the zoo, summarised
 
+
 different techniques select *overlapping but distinct* populations: LBGs, DRGs, PEGs, UVLGs, GRBHs, LAEs, EROs, BM/BX, XBONGs, SMGs, PLGs, DOGs, BzKs. the lesson is that **no single selection gives you the full galaxy population at any redshift**. each window reveals a different piece.
 
 ## photometric redshifts
+
 
 when spectra are too expensive for millions of galaxies, broadband photometry across many filters can estimate redshift by fitting spectral energy distribution templates.
 
@@ -140,6 +160,7 @@ see [[Photometric redshifts]].
 
 ## selection biases
 
+
 Pablo stresses these repeatedly:
 
 - **flux-limited surveys** miss faint (low-mass, low-SFR) galaxies at high $z$ (Pérez-González 2005: $L_{\text{TIR}}$ vs $z$ shows the detection floor rising with distance)
@@ -151,13 +172,16 @@ see Selection biases in galaxy surveys.
 
 ## the ΛCDM paradigm — hierarchical structure formation
 
+
 ### cosmic background radiation
+
 
 the CMB from WMAP (2006): $\langle T \rangle = 2.73$ K, $\Delta T / T \sim 10^{-5}$, giving $H_0 = 73.2 \pm 3.2$ km/s/Mpc, $\Omega_m = 0.241 \pm 0.034$, $\Omega_\Lambda = 0.759 \pm 0.034$, age $= 13.7$ Gyr. the CMB power spectrum (Dunkley et al. 2009, Spergel et al. 2004, 2006) encodes the initial conditions for structure formation.
 
 the three cosmic backgrounds (Dole et al. 2006): **COB** (cosmic optical background, 24 nW m$^{-2}$ sr$^{-1}$), **CIB** (cosmic infrared background, 24 nW m$^{-2}$ sr$^{-1}$), **CMB** (960 nW m$^{-2}$ sr$^{-1}$). the COB and CIB are *equal* — this means roughly half of all starlight ever emitted was absorbed and re-emitted by dust. Lagache et al. 2006 measured this 50/50 split. see Cosmic backgrounds.
 
 ### classical vs hierarchical formation
+
 
 Ellis et al. 2000 contrasted two paradigms:
 
@@ -175,6 +199,7 @@ see Hierarchical structure formation, Millennium simulation.
 
 ### merger fraction evolution
 
+
 observations show the merger fraction increases with redshift:
 - van Dokkum et al. 1999, Le Fèvre et al. 2000, Conselice et al. 2003, Bell et al. 2006, Lotz et al. 2008, López-Sanjuan et al.
 - the Spiderweb Galaxy (MRC 1138-262, Miley et al. 2006): a massive proto-cluster at $z \sim 2$ caught in the act of assembly — dozens of smaller galaxies merging into one.
@@ -183,7 +208,9 @@ see Galaxy merger fraction evolution.
 
 ## galaxy evolution — the big picture
 
+
 ### the cosmic star formation rate density (the Madau–Lilly plot)
+
 
 the most famous diagram in observational cosmology. $\rho_{\text{SFR}}(z)$ in $M_\odot$ yr$^{-1}$ Mpc$^{-3}$:
 
@@ -198,17 +225,20 @@ see [[Cosmic star formation history]], Madau-Lilly plot.
 
 ### the IR luminosity density
 
+
 Pérez-González et al. 2005 and Le Floc'h et al. 2005: the contribution of LIRGs and ULIRGs to the total IR luminosity density *increases* with redshift. at $z > 1$, LIRGs dominate the cosmic SFR budget. Reddy et al. 2007 confirmed this with independent UV-selected samples.
 
 SMGs contribute significantly at $z \sim 2$–$3$ (Hopkins & Beacom 2006, Pérez-González et al. 2005, 2008). see IR luminosity density evolution.
 
 ### downsizing
 
+
 Cowie et al. 1996 first noticed this from [OII] equivalent widths vs rest-frame $K$-band magnitude at different redshifts: **the most massive galaxies form their stars first and shut down earliest**. at $z = 0$–$0.2$, the most luminous (massive) galaxies have low [OII] EW (little SF), while at $z > 0.6$ even the most luminous galaxies are still forming stars.
 
 this is "anti-hierarchical" in the sense that in a naïve hierarchical model, massive galaxies should assemble *last* (they need more mergers). the resolution involves feedback — AGN feedback in massive halos quenches star formation early. see Downsizing.
 
 ### stellar mass assembly
+
 
 Pérez-González et al. 2008a produced the definitive plot: the fraction of today's stellar mass density already in place as a function of lookback time, binned by galaxy mass. the result:
 
@@ -220,13 +250,16 @@ this is downsizing measured directly in stellar mass, not just SFR. see Stellar 
 
 ### stellar mass function evolution
 
+
 Marchesini et al. 2009: the galaxy stellar mass function evolves strongly at the low-mass end but the high-mass end is already in place by $z \sim 2$. at $z > 2$, models (WDL08, MO7, S08) disagree significantly with observations at the massive end — **too many massive galaxies observed compared to predictions**. see Stellar mass function evolution.
 
 ### the SFH depends on environment and mass
 
+
 Thomas et al. 2005: in high-density environments, massive galaxies ($\log M_\ast/M_\odot \sim 12$) formed all their stars in a short burst at $z \sim 3$–$5$. in low-density environments, the same mass galaxies formed over a longer period, and lower-mass galaxies formed even later and more gradually. the SFH is a function of *both* mass and environment. see Star formation history and environment.
 
 ### red and dead galaxies at high $z$
+
 
 observational confirmation:
 - Yan et al. 2000, Franx et al. 2003, Daddi et al. 2004: imaging of red galaxies at $z > 1.5$
@@ -237,9 +270,11 @@ see Passive galaxies at high redshift.
 
 ### size evolution
 
+
 Trujillo et al. 2007: at fixed stellar mass, galaxies at $z \sim 1.5$–$2$ are significantly *smaller* (factor of $\sim 3$–$5$ in effective radius) than their local counterparts. massive galaxies at $z \sim 2$ are extremely compact. they must grow in size by $z = 0$, likely through dry (gas-poor) minor mergers that add mass to the outskirts. see Galaxy size evolution.
 
 ### the evolutionary sequence: from disk to dead elliptical
+
 
 Hopkins et al. 2008 (also Sanders et al. 1988) laid out the merger-driven sequence:
 
@@ -256,17 +291,21 @@ see Merger-driven evolutionary sequence.
 
 ### blue cloud → red sequence
 
+
 Faber et al. 2007: the colour-magnitude diagram shows two tracks. galaxies can migrate from the blue cloud to the red sequence via early quenching + dry merging. AGN sit preferentially in the **green valley** (Sánchez et al. 2004, Nandra et al. 2007) — the transition zone between star-forming and passive. see Blue cloud and red sequence, Green valley AGN.
 
 ### AGN feedback and the luminosity function
+
 
 Croton et al. 2006: without AGN feedback, the predicted K-band luminosity function (from the Millennium Simulation + semi-analytic models) massively overproduces bright galaxies. **AGN feedback is required to suppress star formation in massive halos and reproduce the observed exponential cutoff** at the bright end. see AGN feedback.
 
 ### AGN evolution
 
+
 Hasinger et al. 2006: the X-ray luminosity function of AGN evolves in a pattern called **luminosity-dependent density evolution (LDDE)**: the most luminous AGN peak earliest (at $z \sim 2$–$3$), while lower-luminosity AGN peak later (at $z \sim 0.5$–$1$). this is AGN downsizing — the same pattern seen in galaxies. the connection between AGN activity and star formation is not coincidence; it is causal. see AGN luminosity function evolution.
 
 ## the epoch of reionization ($z > 5$)
+
 
 the frontier of the lecture. after recombination ($z \sim 1100$), the universe is neutral and opaque to UV — the Dark Ages. at some point ($z \sim 6$–$15$?), the first stars and galaxies reionize the IGM.
 
@@ -278,6 +317,7 @@ the question "when did reionization complete?" remains open. see Epoch of reioni
 
 ## what the student should take away
 
+
 - there is no single method that finds all galaxies at $z > 0$: each selection (LBG, DRG, BzK, LAE, SMG, X-ray, GRB) opens a window onto a different subset of the population, and every window carries biases in redshift, colour, mass, and luminosity
 - photometric redshifts work because of three spectral features (Lyman break, Balmer break, 1.6 μm bump), and adding MIR data from Spitzer/IRAC dramatically reduces catastrophic outliers
 - the ΛCDM hierarchical paradigm predicts structure grows bottom-up (small halos merge into big ones), and the Millennium Simulation reproduces the observed cosmic web — but the *star formation* in those halos is top-down (downsizing), which requires AGN feedback to explain
@@ -288,6 +328,7 @@ the question "when did reionization complete?" remains open. see Epoch of reioni
 
 ## connections
 
+
 - previous lectures: [[Pablo_03_Star_formation_in_galaxies]], [[Pablo_04_Nuclear_activity_in_galaxies]]
 - the SFR tracers used to build the Madau plot come from: [[SFR tracer comparison]]
 - galaxy populations live on: [[Galaxy main sequence of star formation]]
@@ -297,6 +338,7 @@ the question "when did reionization complete?" remains open. see Epoch of reioni
 - MOC: [[Observational_Cosmology_MOC]]
 
 ## key references
+
 
 - Steidel et al. 1996, 1999, 2004 (LBG selection and spectroscopy)
 - Daddi et al. 2004 (BzK diagram), Daddi et al. 2005 (passive galaxies at $z \sim 2$)
@@ -317,13 +359,10 @@ the question "when did reionization complete?" remains open. see Epoch of reioni
 - Bouwens et al. 2010, Labbé et al. 2010 (z~7 galaxies)
 - Dole et al. 2006, Lagache et al. 2006 (cosmic backgrounds)
 
-
-
 ## Linked References
+
 
 - [[Cosmic dawn and high-redshift galaxies with JWST]]
 - [[High-redshift galaxy selection and Lyman break technique]]
 - [[Non-parametric galaxy morphology metrics]]
 - [[Observational_Cosmology_MOC]]
-
-

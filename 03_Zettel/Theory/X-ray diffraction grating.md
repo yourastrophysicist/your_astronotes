@@ -25,6 +25,7 @@ Typical transmission gratings are made by a periodic nanostructure
 
 If $i$ is the angle of incidence and $\theta$ is the dispersion angle,
 	the grating equation is:
+
 $$d(\sin\theta - \sin i) = m\lambda$$
 
 where
@@ -35,9 +36,11 @@ where
 If $\Delta i$ is the angular resolution of the telescope,
 	the diffracted beam will have an angular spread $\Delta\theta = \Delta i$
 		$\Delta\theta$ is related to the wavelength width $\Delta\lambda$ by:
+
 $$d(\sin\theta - \sin i) = m\Delta\lambda = \frac{d}{m}\cos\theta~\Delta\theta$$
 
 For small angles ($\sin\theta \approx \theta$, $\sin i \approx i$), the resolving power is:
+
 $$R = \frac{\lambda}{\Delta\lambda} = \frac{\tan\theta}{\Delta\theta} \approx \frac{\theta}{\Delta\theta}$$
 
 To increase $R$ it is necessary to:
@@ -56,13 +59,16 @@ Because of the grazing incidence,
 	angles are measured **from the surface** of the grating,
 		not from the normal to the grating
 			therefore the equation is:
+
 $$d(\cos\theta - \cos i) = m\lambda$$
 
 For a given angular resolution $\Delta i$,
 	the wavelength resolution is:
+
 $$\Delta\lambda = \frac{d}{m}\sin i~\Delta i$$
 
 and the resolving power is:
+
 $$R = \frac{\lambda}{\Delta\lambda} = \frac{\cos\theta - \cos i}{\sin i~\Delta i}$$
 
 This formula shows that it is possible to improve the resolving power

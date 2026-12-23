@@ -19,7 +19,9 @@ The Sloan Digital Sky Survey (SDSS) represents the foundational wide-field astro
 ### Time-Delay-and-Integrate (TDI) Drift-Scan Mode
 The imaging survey operated in drift-scanning mode. Instead of tracking the sky with stationary exposures, the telescope remained fixed along a great circle while the charge on the CCDs was shifted synchronously at the sidereal rate along the columns.
 - Integration time per filter -
+
   $$t_{\mathrm{int}} = \frac{N_{\mathrm{pix}} \cdot \theta_{\mathrm{pix}}}{\Omega_{\mathrm{sidereal}} \cos \delta} \approx 53.9 \text{ seconds}$$
+
   where $N_{\mathrm{pix}} = 2048$, pixel scale $\theta_{\mathrm{pix}} = 0.396$ arcsec/pixel, and $\Omega_{\mathrm{sidereal}} = 15.041$ arcsec/s.
 - Each scan produces continuous optical stripes across five filters, yielding contiguous multi-color imaging across thousands of square degrees.
 
@@ -38,7 +40,9 @@ The SDSS filter system was designed to optimize stellar and extragalactic spectr
 
 ### Magnitude System Definition
 SDSS calibrated photometry on the AB magnitude system (Oke and Gunn 1983), where an object with flat spectral energy distribution per unit frequency $f_\nu$ has zero color -
+
 $$m_{\mathrm{AB}} = -2.5 \log_{10}\left( \frac{f_\nu}{3631 \text{ Jy}} \right) = -2.5 \log_{10} f_\nu - 48.60$$
+
 where $1 \text{ Jy} = 10^{-23} \text{ erg s}^{-1} \text{ cm}^{-2} \text{ Hz}^{-1}$.
 
 ---
@@ -53,7 +57,9 @@ SDSS utilized two identical multi-fiber spectrographs fed by optical fibers plug
 
 ### Algorithmic Target Selection Samples
 1. **Main Galaxy Sample (MGS)** - Strictly flux-limited galaxy sample defined by Petrosian $r$-band magnitude -
+
    $$r_{\mathrm{Petro}} \le 17.77 \text{ mag}$$
+
    with mean surface brightness cut $\mu_{r, 50} \le 24.5 \text{ mag arcsec}^{-2}$. Yielded over 700,000 galaxy spectra with median redshift $z \approx 0.104$, achieving completeness greater than 99 percent across the survey area.
 2. **Luminous Red Galaxy (LRG) Sample** - Targeted massive early-type galaxies with prominent 4000 Å\ breaks up to $z \sim 0.5$ using color-magnitude cuts in the $(g-r)$ versus $(r-i)$ diagram to isolate the redshifted break.
 3. **Quasar Survey** - Automated color-color selection in multi-dimensional $u-g, g-r, r-i, i-z$ space to identify point sources with colors deviating from the stellar locus, producing the largest uniform quasar catalog in astronomy ($z = 0.1 - 5.5$).
@@ -63,21 +69,34 @@ SDSS utilized two identical multi-fiber spectrographs fed by optical fibers plug
 ## 4. Mathematical Formulation of the K-Correction
 
 Because galaxies are observed at cosmological redshifts $z > 0$, the light detected in a fixed observer-frame passband $R$ originates from a bluer rest-frame passband $Q$. The conversion between observer-frame apparent magnitude $m_R$ and rest-frame absolute magnitude $M_Q$ is given by -
+
 $$m_R = M_Q + 5 \log_{10}\left( \frac{d_L(z)}{10 \text{ pc}} \right) + K_{QR}(z)$$
+
 where $d_L(z)$ is the luminosity distance.
 
 ### Step-by-Step Calculus Derivation
 1. The energy flux $F_R$ received through filter $R$ with transmission function $T_R(\lambda)$ (in photon units) is -
+
    $$F_R = \frac{\int f_\lambda(\lambda_{\mathrm{obs}}) T_R(\lambda_{\mathrm{obs}}) \lambda_{\mathrm{obs}} \, d\lambda_{\mathrm{obs}}}{\int T_R(\lambda_{\mathrm{obs}}) \lambda_{\mathrm{obs}} \, d\lambda_{\mathrm{obs}}}$$
+
 2. By cosmological redshift, observed wavelength is related to emitted rest-frame wavelength by $\lambda_{\mathrm{obs}} = \lambda_{\mathrm{rest}}(1 + z)$. The received flux density is related to the intrinsic luminosity density by -
+
    $$f_\lambda(\lambda_{\mathrm{obs}}) = \frac{L_\lambda(\lambda_{\mathrm{rest}})}{4\pi d_L^2 (1 + z)}$$
+
 3. Change variable of integration in the numerator from $\lambda_{\mathrm{obs}}$ to $\lambda_{\mathrm{rest}}$ using $d\lambda_{\mathrm{obs}} = (1 + z) \, d\lambda_{\mathrm{rest}}$ -
+
    $$F_R = \frac{\int \frac{L_\lambda(\lambda_{\mathrm{rest}})}{4\pi d_L^2 (1 + z)} T_R(\lambda_{\mathrm{rest}}(1 + z)) \lambda_{\mathrm{rest}} (1 + z)^2 \, d\lambda_{\mathrm{rest}}}{\int T_R(\lambda) \lambda \, d\lambda}$$
+
    $$F_R = \frac{1}{4\pi d_L^2} (1 + z) \frac{\int L_\lambda(\lambda) T_R(\lambda(1 + z)) \lambda \, d\lambda}{\int T_R(\lambda) \lambda \, d\lambda}$$
+
 4. Compare this to the rest-frame emission through filter $Q$ at standard distance $10 \text{ pc}$ -
+
    $$F_Q = \frac{1}{4\pi (10\text{ pc})^2} \frac{\int L_\lambda(\lambda) T_Q(\lambda) \lambda \, d\lambda}{\int T_Q(\lambda) \lambda \, d\lambda}$$
+
 5. Applying the definition of magnitude differences $m_R - M_Q = -2.5 \log_{10}(F_R / F_Q)$ and factoring out the distance modulus $5 \log_{10}(d_L / 10\text{ pc})$, the exact K-correction is -
+
    $$K_{QR}(z) = -2.5 \log_{10}\left[ (1 + z) \frac{\int L_\lambda(\lambda) T_R(\lambda(1 + z)) \lambda \, d\lambda}{\int T_R(\lambda) \lambda \, d\lambda} \cdot \frac{\int T_Q(\lambda) \lambda \, d\lambda}{\int L_\lambda(\lambda) T_Q(\lambda) \lambda \, d\lambda} \right]$$
+
 In SDSS publications, absolute magnitudes are conventionally K-corrected to rest-frame bands at $z = 0.1$ (denoted $^{0.1}r$ or $^{0.1}g$) to minimize model dependency near the median survey redshift.
 
 ---

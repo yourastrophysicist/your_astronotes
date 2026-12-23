@@ -9,7 +9,9 @@ the term "metallicity" usually means [Fe/H] (iron-to-hydrogen ratio relative to 
 ## the general strategy
 
 at any wavelength, the line opacity of a transition $i \to j$ is
+
 $$\kappa_\ell \propto N_i\,f_{ij},$$
+
 where $f_{ij}$ is the oscillator strength. the population $N_i$ depends on the **abundance** $A$ (the total number density of the element relative to hydrogen), the [[Saha ionisation equation]] balance between ionisation stages, and the Boltzmann distribution within a stage. once these are known, the line opacity gives a synthetic line profile (or [[Equivalent width]]) for each candidate abundance, and one picks the abundance that matches the observation.
 
 ## method 1: equivalent widths
@@ -23,6 +25,7 @@ for unblended lines, measure $W_\lambda$ from the spectrum. interpret it via the
 best practice: use only **weak, unsaturated lines** in the linear regime, and average the abundance from many lines of the same species. Fe is the standard because of the dense Fe I and Fe II line forest.
 
 abundance is then expressed on the "[X/H]" or "12-scale":
+
 $$\log\varepsilon(X) = \log_{10}(N_X/N_H) + 12,\qquad [\text{X/H}] = \log\varepsilon_*(X) - \log\varepsilon_\odot(X).$$
 
 ## method 2: spectral synthesis

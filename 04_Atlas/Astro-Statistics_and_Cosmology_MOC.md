@@ -4,7 +4,6 @@ title: "Astro-Statistics_and_Cosmology_MOC"
 ---
 # Astro-Statistics and Cosmology - Map of Content
 
-My own writing for this course: Astro-Statistics and Cosmology, in my words | 00 Start Here
 
 Graduate course in Astro-Statistics and Cosmology  
 Master in Astrophysics and Cosmology, Year 2 Semester 1, A.Y. 2026/2027  
@@ -13,11 +12,10 @@ Schedule Monday 12.30 - 14.30 and Wednesday 12.30 - 14.30
 Classroom Aula P1C, Edificio Ricci Curbastro  
 Timetable Dashboard Master Year 2 Semester 1 Timetable and Exams autumn 2026 sprint  
 
-
 ---
 
-
 ## Course Overview and Methodological Framework
+
 
 Astro-Statistics and Cosmology focuses on modern statistical inference, probability theory, data analysis methodologies, and quantitative information extraction applied to large-scale cosmological surveys. The course spans foundational epistemology, computational algorithms, and concrete cosmological data analysis across the Cosmic Microwave Background, large-scale galaxy distributions, and Type Ia supernovae.
 
@@ -27,21 +25,31 @@ Observational cosmology inhabits a unique statistical regime. Because we observe
 
 ## The Four Thematic Pillars
 
+
 ### Pillar 1. Bayesian Foundations and Mathematical Formulations
+
+
 Probability as plausible reasoning (Cox theorem), deductive logic boundaries, Bayes' theorem, likelihood construction under Gaussian noise, parameter estimation, Maximum A Posteriori (MAP) and Maximum Likelihood (MLE) estimators, asymptotic convergence (Bernstein-von Mises theorem), and credible regions versus frequentist confidence intervals.
 
 ### Pillar 2. High-Dimensional Computation and Sampling
+
+
 Curse of dimensionality in cosmological parameter spaces, Monte Carlo integration, rejection and importance sampling, Markov Chain Monte Carlo (MCMC), Metropolis-Hastings transition kernels, Gibbs sampling, Hamiltonian Monte Carlo, proposal tuning, and convergence diagnostics including autocorrelation length, effective sample size, and Gelman-Rubin statistics.
 
 ### Pillar 3. Information Theory, Priors, and Model Selection
+
+
 The Fisher Information Matrix, score functions, Cramér-Rao inequality bounds, Minimum Variance Unbiased Estimators, conditional versus marginalized forecast errors, survey optimization and Dark Energy Figures of Merit. Construction of objective priors via symmetry transformation groups, Jeffreys invariant prior, and the Principle of Maximum Entropy. Formal model selection, Bayesian evidence, Laplace approximation, Occam factors, and the Savage-Dickey density ratio for nested cosmological models.
 
 ### Pillar 4. Cosmological Applications and Real Surveys
+
+
 Stochastic analysis of cosmic fields. The Cosmic Microwave Background angular power spectrum $C_\ell$, spherical harmonic decomposition, cosmic variance limits, sky masking, and exact inverted Wishart likelihoods. Large scale structure as a point process, 3D galaxy power spectrum $P(k)$, Poisson shot noise $1/\bar{n}$, optimal FKP weighting, and redshift space distortions. Bayesian Hierarchical Models for Type Ia supernovae, resolving selection effects, heteroscedastic covariances, and Malmquist bias via analytical marginalization over latent variables.
 
 ---
 
 ## In-Class Lecture Notes (A.Y. 2026/2027)
+
 
 Notes written from the class recordings, newest first. The 2026-10-05 note is a catch-up from the handwritten notes, since that lecture was not attended. The 2026-10-28 note comes from Jessica's handwritten pages and the slides, without a recording.
 
@@ -61,8 +69,8 @@ Notes written from the class recordings, newest first. The 2026-10-05 note is a 
 - 2026-11-04 - From Jessica's two handwritten pages (no recording), matched to slides 138 to 146. Multipole expansion and $C_\ell$, the CMB likelihood with $C = C_S + C_N$, the signal covariance as a Legendre series (the slide drops $1/4\pi$), the full sky likelihood as a product over $\ell m$ with $\hat C_\ell$ as its maximum, white uniform noise with $N_\ell = C_n\Delta\Omega$ (end written from slide 146). Zettels. [[CMB pixel space likelihood, signal plus noise covariance and the inversion problem]], [[CMB signal covariance as the Legendre transform of the angular power spectrum]], [[Full sky harmonic space likelihood of the CMB, a product over multipoles]], [[White uniform noise power spectrum, N_ell equal to the pixel variance times the pixel area]]. Beam and pseudo-$C_\ell$ next.
 - 2026-11-02 - From the recording, matched to slides 127 to 139 and notes Section 4.4.9. HMC recap and the typical set, CMB and inflation reminder, random fields, Gaussianity, the power spectrum. Zettels. [[The typical set, why probability mass sits away from the maximum in high dimension]], [[Stationary and isotropic random fields, statistical homogeneity of cosmological fluctuations]], [[Why the CMB is a Gaussian random field, linear evolution, and smoothing the galaxy field]], [[Power spectrum as the diagonal covariance in Fourier space, and the two step inference]].
 - 2026-10-28 - Written from the two handwritten pages, checked against slides 112 to 126 and notes Section 4.4.9. Gelman-Rubin from the variance within and between chains, $s^J = \frac{n-1}{n}w^J + \mathrm{var}(\bar\theta^J)$, $\hat V$, $\hat R = \hat V/W \le 1.02$. Autocorrelation, $\tau_f$ and $\mathrm{Var} = \tau_f\sigma_\theta^2/N$ (the "q" on slide 124 is $\theta$, and the prefactor on slide 123 is wrong). Start of Hamiltonian Monte Carlo, momenta, $\pi(\vec p, \vec q) = e^{-H}$, Hamilton's equations, the two step cycle. The integrator and acceptance step are next.
-- 2026-10-26 - Follows slides 105 to 111 and notes Chapter 4. Both halves in one note, from two recordings (Whisper small, first 15 minutes not recorded). Proof that Metropolis-Hastings satisfies detailed balance with the posterior ($\min\{a/b,1\} = \min\{a,b\}/b$), its limits (isotropic moves in high dimension, degeneracies, change variables). Gibbs sampling, sequential and random scans, always the updated values (Gauss-Seidel), no rejections, the staircase problem, motivation for Hamiltonian Monte Carlo. Proposal scale and pilot chains. Using the sample, marginal histograms, Monte Carlo against statistical error, running mean trace plots, burn-in, poor mixing, several chains, $N_{\rm eff}$. **Homework 7 to be delivered before the exam.** Gelman-Rubin next.
-- 2026-10-21 - Follows slides 99 to 104 and notes Chapter 4. Both halves in one note, from two recordings and the handwritten page. Markov chains on a discrete state space, the Markov property, stationary chains and the transition matrix, the frog in the pond. Irreducible, aperiodic, positive recurrent, the stationary distribution $p = Tp$ as a marginalisation fixed point, $p_n = T^n p_0$ and the unique limit. Detailed balance and its proof, burn-in, the three algorithms of the course, and the Metropolis-Hastings rule $\alpha = \min\{\tilde p(y)Q(x \mid y)/[\tilde p(x)Q(y \mid x)], 1\}$. The detailed balance proof for Metropolis-Hastings is next.
+- 2026-10-26 - Follows slides 105 to 111 and notes Chapter 4. Both halves in one note, from two recordings (Whisper small, first 15 minutes not recorded). Proof that Metropolis-Hastings satisfies detailed balance with the posterior ($\min\\{a/b,1\\} = \min\\{a,b\\}/b$), its limits (isotropic moves in high dimension, degeneracies, change variables). Gibbs sampling, sequential and random scans, always the updated values (Gauss-Seidel), no rejections, the staircase problem, motivation for Hamiltonian Monte Carlo. Proposal scale and pilot chains. Using the sample, marginal histograms, Monte Carlo against statistical error, running mean trace plots, burn-in, poor mixing, several chains, $N_{\rm eff}$. **Homework 7 to be delivered before the exam.** Gelman-Rubin next.
+- 2026-10-21 - Follows slides 99 to 104 and notes Chapter 4. Both halves in one note, from two recordings and the handwritten page. Markov chains on a discrete state space, the Markov property, stationary chains and the transition matrix, the frog in the pond. Irreducible, aperiodic, positive recurrent, the stationary distribution $p = Tp$ as a marginalisation fixed point, $p_n = T^n p_0$ and the unique limit. Detailed balance and its proof, burn-in, the three algorithms of the course, and the Metropolis-Hastings rule $\alpha = \min\\{\tilde p(y)Q(x \mid y)/[\tilde p(x)Q(y \mid x)], 1\\}$. The detailed balance proof for Metropolis-Hastings is next.
 - 2026-10-19 - Rejection sampling in slides 92 to 98 and notes Chapter 4. Both halves in one note, from two recordings and the handwritten page. Gaussian with $\mu$ and $\sigma$ unknown, location against scale parameters (why a flat prior on $\sigma$ is not uninformative), marginalising $\sigma$, $\bar d \pm S/\sqrt N$ and Bessel's correction. The Newton-Raphson step $\boldsymbol{x}_0 = \boldsymbol{x}_1 - [\nabla\nabla L]^{-1}\nabla L$, its failure modes and the one-step QML estimator. Then Monte Carlo, posterior averages as sample means with $1/\sqrt N$ error, rejection sampling and the curse of dimensionality, and the idea of a Markov chain.
 - 2026-10-14, part 2 - Second half (after the break), on the board. The general recipe $\nabla L(\boldsymbol{x}_0) = 0$ and why it is hard, the linear gradient case (linear system, constant Hessian, exact Gaussian posterior, $\Sigma = -A^{-1}$, $\mathcal{O}(n^3)$ cost), corner plots, the Gaussian linear model again, the ladder MAP to chi-square to least squares, the beginner chi-square for independent data, and the plan for nonlinear problems (Newton-Raphson, then Monte Carlo). Follows slides 90 to 91 and notes Chapter 3.
 - 2026-10-14, part 1 - First half (before the break). Conditioning a multivariate Gaussian, delete rows and columns of the precision instead of the covariance, the mean shift with the city temperature example, Gaussian inpainting of masked CMB maps, Gaussian processes, then the sum of independent Gaussian vectors with signal plus noise in cosmology. Closes the multivariate Gaussian, follows slides 45 to 51.
@@ -75,6 +83,7 @@ Notes written from the class recordings, newest first. The 2026-10-05 note is a 
 ---
 
 ## Master Lecture Notes
+
 
 1. [[01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations\|Lecture 01: Plausible Reasoning, Cox's Theorem & Bayesian Foundations]]
    Deductive logic limitations, Cox postulates, derivation of product and sum rules, structure of Bayes' theorem, frequentist versus Bayesian paradigms, recursive updating. Source: notes Chapter 1 (pp. 1 to 9) and slides 10 to 25.
@@ -113,9 +122,12 @@ Notes written from the class recordings, newest first. The 2026-10-05 note is a 
 
 ## Conceptual Zettelkasten Index
 
+
 Modular atomic reference notes synthesized across the four thematic pillars:
 
 ### Pillar 1: Bayesian Foundations and Gaussian Inference (`03_Zettel/Theory/`)
+
+
 - [[Cox theorem and probability as extended logic]] - Deductive boundaries, Cox desiderata, functional equations, and derivation of product and sum rules
 - [[Bayes theorem and recursive belief updating]] - Commutativity of conjunction, prior/likelihood/evidence/posterior components, and sequential dataset updating
 - [[Coin toss binomial posterior and MAP estimate]] - Binomial likelihood, flat prior, posterior $\propto h^r(1-h)^{n-r}$, MAP estimate, and error bar
@@ -156,6 +168,8 @@ Modular atomic reference notes synthesized across the four thematic pillars:
 - [[Gaussian mean with unknown noise, marginalising sigma and the Bessel corrected error]] - Flat priors on $\mu$ and $\sigma$, $\sigma = 1/t$, $P(\mu \mid \boldsymbol d) \propto [\sum_i (d_i - \mu)^2]^{-(N-1)/2}$, $\bar d \pm S/\sqrt N$, Bessel's correction, Student's t shape (2026-10-19)
 
 ### Pillar 2: High-Dimensional Computation and Sampling (`03_Zettel/`)
+
+
 - [[Classification of posterior maximisation problems, from linear algebra to Monte Carlo]] - Gaussian linear model solved by linear algebra, nonlinear chi-square, general posteriors, then Newton-Raphson and Monte Carlo (roadmap from 2026-10-14)
 - [[Newton-Raphson maximisation of the log posterior]] - Expansion at a trial point, $\boldsymbol{x}_0 = \boldsymbol{x}_1 - [\nabla\nabla L]^{-1}\nabla L$, iteration, local maxima, flat tails, Hessian cost, quasi maximum likelihood (2026-10-19)
 - [[Posterior averages as Monte Carlo sample means]] - Marginals, means and variances as $\langle g \rangle$, $\hat E = \frac1N\sum_k g(\boldsymbol\theta_k)$, error $1/\sqrt N$, histograms for maxima and marginals (2026-10-19)
@@ -181,6 +195,8 @@ Modular atomic reference notes synthesized across the four thematic pillars:
 - [[Neural density estimation, fitting a smooth density to all simulations instead of rejecting them]] - Smooth likelihood assumption, using all simulations via $D_{\rm KL}$ without rejection (2026-12-16)
 
 ### Pillar 3: Information Theory, Priors, and Model Selection (`03_Zettel/Theory/`)
+
+
 - [[Fisher information matrix and Cramer-Rao bound]] - Score variance, log-likelihood curvature, Schwarz proof, exponential-family saturation, and Tegmark Gaussian formula (updated 2026-11-16; single-parameter bound machine-checked in Lean 4, 2026-11-21)
 - [[Biased estimators, James-Stein shrinkage and the bias-variance trade-off]] - Biased Cramér-Rao numerator $(1+b'(\theta))^2$, James-Stein shrinkage, physics estimation against ML prediction, Ridge and LASSO priors (2026-11-16)
 - [[Multivariate Gaussian Fisher matrix, trace representation and data matrix D]] - Rewriting $-2\ln\mathcal L = \mathrm{const} + \operatorname{Tr}[\ln C + C^{-1}D]$ with $\ln\det C = \operatorname{Tr}[\ln C]$ and $D_{ij} = (x_i-\mu_i)(x_j-\mu_j)$ (2026-11-16)
@@ -207,6 +223,8 @@ Modular atomic reference notes synthesized across the four thematic pillars:
 - [[Forecasting the Bayes factor with the Fisher matrix and a shifted fiducial for the nested model]] - Gaussian likelihood with covariance ^{-1}$, Laplace evidence, conditional mean shift for the nested model, expected $\ln B$ against $\Delta\gamma$ (2026-12-09)
 
 ### Pillar 4: Cosmological Applications and Large-Scale Structure (`03_Zettel/Theory/`)
+
+
 - [[CMB angular power spectrum estimator and cosmic variance]] - Spherical harmonic coefficients $a_{\ell m}$, statistical isotropy, $(2\ell+1)$ degrees of freedom, and cosmic variance limit
 - [[Exact CMB Wishart likelihood and Gaussian high-multipole limit]] - Inverted Wishart distribution at low multipoles, chi-squared transition, and multi-field polarization covariance
 - [[Spatial two-point correlation function and Landy-Szalay estimator]] - Point processes, normalized pair counts $DD, DR, RR$, and first-order variance cancellation
@@ -232,6 +250,7 @@ Modular atomic reference notes synthesized across the four thematic pillars:
 ---
 
 ## Course Exercises and Problem Sets
+
 
 One note per problem for all 12 problems (1 to 7 written 2026-10-26, all 12 rewritten 2026-10-27 and bidirectionally synced on 2026-12-21 with all Sep–Nov 2026 lectures, Master Lecture Notes `01` to `11`, zettels, and 05 Astro-Statistics and Cosmology Checklist), in `02_Literature/Lectures/Astrostatistics/Homework/`, from homework_astrostatistics.pdf. Only problems 1 and 7 need code (`hw01_coin.py`, `hw07_bivariate.py` in `code/`, both verified on 2026-12-21; write-up of Problems 1–3 in `submission/homework_01-03.pdf`). One problem can be asked at random in the oral.
 
@@ -267,7 +286,9 @@ One note per problem for all 12 problems (1 to 7 written 2026-10-26, all 12 rewr
 
 ## Literature & Primary Sources
 
+
 ### Course material from Prof. Liguori (`02_Literature/Book/ASTRO-STATISTICS AND COSMOLOGY/`)
+
 
 - Handwritten notes, 2023 version (178 pages). Pages 1 to 156 are identical to the 2020 version. Pages 158 to 178 are a Model Selection section that the 2020 version does not have (Bayes factor and Ockham factor pp. 158 to 162, Savage-Dickey pp. 162 to 166, simulated annealing pp. 167 to 169, statistical mechanics analogy pp. 169 to 175, nested sampling pp. 175 to 178).
 - Handwritten notes, 2020 version (158 pages). Kept because its p. 157, one step of the Gelman-Rubin exercise, is missing from the 2023 version.
@@ -275,6 +296,7 @@ One note per problem for all 12 problems (1 to 7 written 2026-10-26, all 12 rewr
 - Exam papers and guidelines in [[02_Literature/Papers/17_Astro_Statistics/00_Exam_Paper_List\|Astro-Statistics exam, paper list]].
 
 ### Papers
+
 
 Canonical and modern arXiv astro-ph.IM/stat.ME benchmark papers underlying the Bayesian inference and GP-regression methodology above.
 
@@ -286,15 +308,16 @@ Canonical and modern arXiv astro-ph.IM/stat.ME benchmark papers underlying the B
 
 ## Cross-Course Connections and Synapses
 
+
 - Early universe cosmology - Primordial inflationary perturbation spectrum $P_\mathcal{R}(k)$, scalar spectral index $n_s$, tensor-to-scalar ratio $r$, and primordial non-Gaussianity $f_{\text{NL}}$.
 - [[Observational_Cosmology_MOC\|Observational Cosmology MOC]] - Observational distance ladder, Cepheids, galaxy redshift catalogs, gravitational lensing, and cosmic shear bandpowers.
 - [[Mathematical_Numerical_Methods_MOC\|Mathematical & Numerical Methods MOC]] - Numerical linear algebra, Cholesky decomposition, eigenvalue problems, and optimization algorithms.
 - [[Bayesian Inference and Bayes Theorem in Astronomy]] - Foundational zettel on Bayesian inverse problems in astrophysical settings.
 
-
 ---
 
 ## Master Figure Index (Astro-Statistics and Cosmology)
+
 
 > Every figure is a page or crop from the course material (slides, lecture notes, handwritten notes), Jessica's own class pages, or Wikipedia. Nothing is drawn or plotted by us. Slides that were only section titles or off topic were removed on 2026-10-27.
 
@@ -336,17 +359,18 @@ Canonical and modern arXiv astro-ph.IM/stat.ME benchmark papers underlying the B
 
 ## Professor Michele Liguori Oral Exam Defense Preparation Matrix
 
+
 | Exam Question | Governing Equation(s) | Blackboard Derivation Flow & Strategy | Professor Trap Points & Pitfalls |
 | :--- | :--- | :--- | :--- |
-| **1. Cox Theorem and the Foundation of Bayesian Inference** | $P(A \cap B \| I) = P(A \| B, I) P(B \| I)$<br>$P(A \| I) + P(\neg A \| I) = 1$ | 1. State Jaynes-Cox desiderata: real number representation of plausibility, qualitative correspondence to common sense, and internal consistency.<br>2. Use associativity of boolean conjunction $(A \wedge B) \wedge C = A \wedge (B \wedge C)$ to formulate Abel's functional equation for plausibility function $F(F(x,y), z) = F(x, F(y,z))$.<br>3. Show that any monotonic transformation maps plausibility onto standard probability theory.<br>4. Prove Bayes' theorem as a trivial corollary of commutativity of boolean conjunction. | **Trap**: Confusing degrees of belief with frequentist limiting frequencies; claiming Cox's theorem is a physical law rather than an axiomatic consistency theorem. |
+| **1. Cox Theorem and the Foundation of Bayesian Inference** | $P(A \cap B \\\| I) = P(A \\\| B, I) P(B \\\| I)$<br>$P(A \\\| I) + P(\neg A \\\| I) = 1$ | 1. State Jaynes-Cox desiderata: real number representation of plausibility, qualitative correspondence to common sense, and internal consistency.<br>2. Use associativity of boolean conjunction $(A \wedge B) \wedge C = A \wedge (B \wedge C)$ to formulate Abel's functional equation for plausibility function $F(F(x,y), z) = F(x, F(y,z))$.<br>3. Show that any monotonic transformation maps plausibility onto standard probability theory.<br>4. Prove Bayes' theorem as a trivial corollary of commutativity of boolean conjunction. | **Trap**: Confusing degrees of belief with frequentist limiting frequencies; claiming Cox's theorem is a physical law rather than an axiomatic consistency theorem. |
 | **2. Fisher Information Matrix and Cramér-Rao Bound** | $F_{ij} = -\left\langle \frac{\partial^2 \ln \mathcal{L}}{\partial \theta_i \partial \theta_j} \right\rangle$<br>$\sigma(\theta_i) \ge \sqrt{(F^{-1})_{ii}}$ | 1. Define score function $S_i = \frac{\partial \ln \mathcal{L}}{\partial \theta_i}$ and show $\langle S_i \rangle = 0$.<br>2. Prove equivalence between Hessian of log-likelihood and variance of score: $\langle S_i S_j \rangle = -\langle \partial_i \partial_j \ln \mathcal{L} \rangle = F_{ij}$.<br>3. Apply Cauchy-Schwarz inequality to $\operatorname{Cov}(\hat{\theta}_i, S_j)$ for an unbiased estimator to derive the Cramér-Rao bound.<br>4. Derive Fisher matrix for Gaussian data: $F_{ij} = \frac{1}{2}\operatorname{Tr}[C^{-1} C_{,i} C^{-1} C_{,j}] + \mu_{,i}^T C^{-1} \mu_{,j}$.<br>5. Graph marginal vs conditional ellipses. | **Trap**: Inverting individual diagonal elements $1/\sqrt{F_{ii}}$ instead of inverting the full matrix $(F^{-1})_{ii}$ to obtain marginalized errors. Neglecting parameter degeneracies. |
-| **3. Hierarchical Bayesian Modeling (BHM) for SNe Ia** | $P(\theta, \{\mu_i\}, \sigma_{\mathrm{int}} \| D) \propto$<br>$\prod_i P(m_i \| \mu_i) P(\mu_i \| z_i, \theta) \pi(\theta)$ | 1. Draw the Directed Acyclic Graph (DAG) separating hyperparameters, latent true distances $\mu_i$, and noisy measurements $(m_i, x_{1,i}, c_i)$.<br>2. Formulate the marginal likelihood integrating out individual latent distances analytically under Gaussian assumptions.<br>3. Explain why naive weighted $\chi^2$ minimization suffers from Malmquist bias (flux-limited sample truncation).<br>4. Demonstrate how incorporating intrinsic dispersion $\sigma_{\mathrm{int}}$ as an inferential parameter prevents underestimating cosmological uncertainties on $w$ and $\Omega_m$. | **Trap**: Setting intrinsic dispersion $\sigma_{\mathrm{int}} = 0$ or placing it outside the likelihood normalization, which biases the dark energy equation of state $w$. |
-| **4. Savage-Dickey Density Ratio for Nested Hypotheses** | $B_{01} \equiv \frac{P(D \| M_0)}{P(D \| M_1)} = \frac{P(\omega_0 \| D, M_1)}{\pi(\omega_0 \| M_1)}$ | 1. Define nested models where $M_0$ fixes parameter $\omega = \omega_0$ while $M_1$ allows $\omega$ to vary freely.<br>2. Express marginal likelihood (evidence) under $M_1$: $\mathcal{Z}_1 = \int d\theta d\omega P(D \| \theta, \omega) \pi(\theta, \omega)$.<br>3. Assume separable prior $\pi(\theta, \omega \| M_1) = \pi(\theta \| \omega, M_1) \pi(\omega \| M_1)$ with $\pi(\theta \| \omega_0, M_1) = \pi(\theta \| M_0)$.<br>4. Apply Bayes' theorem to write posterior $P(\omega \| D, M_1)$ and evaluate at $\omega = \omega_0$, yielding the exact density ratio.<br>5. Explain the Occam factor: why an unnecessarily flexible model is penalized if the data do not require it. | **Trap**: Forgetting the prior separability condition; failing to evaluate the posterior at the nested value $\omega_0$; confusing $B_{01}$ with posterior odds (ignoring prior model odds). |
-| **5. Two-Parameter Gaussian Approximation, Covariance and Degeneracy** | $\Sigma = -H^{-1}$<br>$\sigma_x^2 = \frac{-H_{22}}{H_{11}H_{22} - H_{12}^2}$ | 1. Define $L = \ln p(x, y \| D, I)$ and find $(x_0, y_0)$ from $\nabla L = 0$.<br>2. Taylor expand to second order and define the Hessian $H_{ij}$.<br>3. Exponentiate and identify the bivariate Gaussian with $\Sigma = -H^{-1}$.<br>4. Invert the $2 \times 2$ matrix and read $\sigma_x^2$, $\sigma_y^2$, $\sigma_{xy}$ as marginalised quantities.<br>5. Solve $(-H)\boldsymbol{e} = \lambda \boldsymbol{e}$ and draw the ellipse $Q = k$.<br>6. Discuss $H_{12} = 0$ and $\det H \to 0$, with the wide beam example measuring only $A + B$. | **Trap**: Quoting $1/\sqrt{-H_{11}}$ as the error bar when parameters are correlated; dropping the minus sign in $\Sigma = -H^{-1}$; saying that degenerate parameters carry no information instead of naming the well measured linear combination. |
+| **3. Hierarchical Bayesian Modeling (BHM) for SNe Ia** | $P(\theta, \\{\mu_i\\}, \sigma_{\mathrm{int}} \\\| D) \propto$<br>$\prod_i P(m_i \\\| \mu_i) P(\mu_i \\\| z_i, \theta) \pi(\theta)$ | 1. Draw the Directed Acyclic Graph (DAG) separating hyperparameters, latent true distances $\mu_i$, and noisy measurements $(m_i, x_{1,i}, c_i)$.<br>2. Formulate the marginal likelihood integrating out individual latent distances analytically under Gaussian assumptions.<br>3. Explain why naive weighted $\chi^2$ minimization suffers from Malmquist bias (flux-limited sample truncation).<br>4. Demonstrate how incorporating intrinsic dispersion $\sigma_{\mathrm{int}}$ as an inferential parameter prevents underestimating cosmological uncertainties on $w$ and $\Omega_m$. | **Trap**: Setting intrinsic dispersion $\sigma_{\mathrm{int}} = 0$ or placing it outside the likelihood normalization, which biases the dark energy equation of state $w$. |
+| **4. Savage-Dickey Density Ratio for Nested Hypotheses** | $B_{01} \equiv \frac{P(D \\\| M_0)}{P(D \\\| M_1)} = \frac{P(\omega_0 \\\| D, M_1)}{\pi(\omega_0 \\\| M_1)}$ | 1. Define nested models where $M_0$ fixes parameter $\omega = \omega_0$ while $M_1$ allows $\omega$ to vary freely.<br>2. Express marginal likelihood (evidence) under $M_1$: $\mathcal{Z}_1 = \int d\theta d\omega P(D \\\| \theta, \omega) \pi(\theta, \omega)$.<br>3. Assume separable prior $\pi(\theta, \omega \\\| M_1) = \pi(\theta \\\| \omega, M_1) \pi(\omega \\\| M_1)$ with $\pi(\theta \\\| \omega_0, M_1) = \pi(\theta \\\| M_0)$.<br>4. Apply Bayes' theorem to write posterior $P(\omega \\\| D, M_1)$ and evaluate at $\omega = \omega_0$, yielding the exact density ratio.<br>5. Explain the Occam factor: why an unnecessarily flexible model is penalized if the data do not require it. | **Trap**: Forgetting the prior separability condition; failing to evaluate the posterior at the nested value $\omega_0$; confusing $B_{01}$ with posterior odds (ignoring prior model odds). |
+| **5. Two-Parameter Gaussian Approximation, Covariance and Degeneracy** | $\Sigma = -H^{-1}$<br>$\sigma_x^2 = \frac{-H_{22}}{H_{11}H_{22} - H_{12}^2}$ | 1. Define $L = \ln p(x, y \\\| D, I)$ and find $(x_0, y_0)$ from $\nabla L = 0$.<br>2. Taylor expand to second order and define the Hessian $H_{ij}$.<br>3. Exponentiate and identify the bivariate Gaussian with $\Sigma = -H^{-1}$.<br>4. Invert the $2 \times 2$ matrix and read $\sigma_x^2$, $\sigma_y^2$, $\sigma_{xy}$ as marginalised quantities.<br>5. Solve $(-H)\boldsymbol{e} = \lambda \boldsymbol{e}$ and draw the ellipse $Q = k$.<br>6. Discuss $H_{12} = 0$ and $\det H \to 0$, with the wide beam example measuring only $A + B$. | **Trap**: Quoting $1/\sqrt{-H_{11}}$ as the error bar when parameters are correlated; dropping the minus sign in $\Sigma = -H^{-1}$; saying that degenerate parameters carry no information instead of naming the well measured linear combination. |
 | **6. When Is Least Squares the Right Answer?** | $-2\ln P = \chi^2 + \text{const}$<br>$\chi^2 = (\boldsymbol{d} - \boldsymbol\mu(\boldsymbol\theta))^T C^{-1}(\boldsymbol{d} - \boldsymbol\mu(\boldsymbol\theta))$<br>$\nabla L = A\boldsymbol{x} + \boldsymbol{c} \Rightarrow \Sigma = -A^{-1}$ | 1. Recipe, $\nabla L(\boldsymbol{x}_0) = 0$ and negative curvature, and why it is a hard nonlinear system in general.<br>2. Linear gradient, linear system, constant Hessian, exact Gaussian posterior, $\mathcal{O}(n^3)$ cost.<br>3. Conditions, Gaussian likelihood, $C$ independent of the parameters, mean linear, flat prior (the Gaussian linear model).<br>4. Ladder, MAP to $\chi^2$ (Gaussian noise, fixed $C$, flat prior) to least squares (linear mean).<br>5. Independent data give $\chi^2 = \sum_i (d_i - \mu_i)^2/\sigma_i^2$ and the weighted mean.<br>6. Nonlinear case, Newton-Raphson, then Monte Carlo. | **Trap**: Saying Gaussian noise alone gives a Gaussian posterior; saying chi-square minimisation needs a linear model (it needs Gaussian noise and fixed $C$); calling the linear case a Laplace approximation when it is exact. |
 | **7. Unknown Noise, Newton-Raphson, and Why Monte Carlo** | $P(\mu \mid \boldsymbol d) \propto [\sum_i (d_i - \mu)^2]^{-(N-1)/2}$<br>$\boldsymbol{x}_0 = \boldsymbol{x}_1 - [\nabla\nabla L(\boldsymbol{x}_1)]^{-1}\nabla L(\boldsymbol{x}_1)$<br>$\langle g \rangle \simeq \frac1N\sum_k g(\boldsymbol\theta_k)$, $\sigma_{\hat E}/\hat E \sim N^{-1/2}$ | 1. Likelihood with $\sigma^{-N}$, location and scale parameters, marginalise $\sigma$ with $\sigma = 1/t$.<br>2. Maximise, $\hat\mu = \bar d$. Curvature gives $S/\sqrt N$ with $S^2 = \sum_i (d_i - \hat\mu)^2/(N-1)$, explain Bessel's correction.<br>3. Nonlinear $\nabla L$. Expand at a trial point keeping the gradient term, differentiate, solve, iterate.<br>4. Failure modes, local maxima, flat tails, Hessian cost, degeneracies. One step from close by is QML.<br>5. Every posterior output is an average, sample and average, $1/\sqrt N$.<br>6. Rejection acceptance is a volume ratio, collapses with dimension, so build a chain. | **Trap**: Calling a flat prior on $\sigma$ uninformative; dropping $\sigma^{-N}$; dividing by $N$; forgetting the gradient term away from the peak; saying the Monte Carlo cost is dimension free when drawing the samples is the hard part. |
-| **8. Markov Chains, Detailed Balance and Metropolis-Hastings** | $p(y) = \sum_x T(y \mid x)\,p(x)$, $p_n = T^n p_0$<br>$T(x \mid y)\,p(y) = T(y \mid x)\,p(x)$<br>$\alpha = \min\left\{\frac{\tilde p(y)\,Q(x \mid y)}{\tilde p(x)\,Q(y \mid x)}, 1\right\}$ | 1. Why a chain, rejection fails in many dimensions, propose a move from the last point.<br>2. Markov property on a discrete $\Omega$, stationary chain, transition matrix, the frog.<br>3. Irreducible, aperiodic, positive recurrent, each with its reason for the histogram.<br>4. Stationary distribution as a marginalisation fixed point, the theorem (exists, unique, independent of $p_0$), each jump then samples $p$.<br>5. Detailed balance, three line proof, irreducibility still needed, burn-in.<br>6. Metropolis-Hastings, proposal then accept/reject, symmetric case, uphill always, downhill with the ratio, repeat the point on rejection, $Z$ cancels. | **Trap**: Confusing a stationary chain ($T$ fixed in time) with a stationary distribution; calling detailed balance necessary or enough for convergence; keeping burn-in samples; dropping rejected (repeated) points; inverting the $Q$ ratio. |
-| **9. Proving Metropolis-Hastings, Gibbs Sampling, and Checking a Chain** | $T(y \mid x)p(x) = \min\{p(y)Q(x \mid y), p(x)Q(y \mid x)\}$<br>$\theta_i \sim p(\theta_i \mid \boldsymbol\theta_{-i})$ with the newest values<br>$\bar\theta(n) = \frac1n\sum_{k\le n}\theta^{(k)}$, $N_{\rm eff} = N/\tau$ | 1. Detailed balance for Metropolis-Hastings with $\min\{a/b,1\} = \min\{a,b\}/b$, drop the tilde, recognise $T(x \mid y)p(y)$. The stationary distribution is the posterior because $\tilde p$ is in $\alpha$.<br>2. Limits, isotropic moves in many dimensions, degeneracies, change of variables.<br>3. Gibbs, conditionals, sequential or random scan, updated values (Gauss-Seidel), single step is Metropolis-Hastings with $\alpha = 1$.<br>4. Gibbs pros (no rejection, sticky) and cons (conditionals needed, staircase on degenerate ellipses), so Hamiltonian Monte Carlo.<br>5. Proposal scale, pilot chain thrown away, fixed $Q$.<br>6. Marginals by histogram, Monte Carlo error much smaller than statistical error, running mean trace plot, burn-in, poor mixing, several chains, $N_{\rm eff}$. | **Trap**: Forgetting that detailed balance gives neither irreducibility nor aperiodicity; conditioning on old values in Gibbs; saying a sequential Gibbs sweep satisfies detailed balance; tuning the step inside a chain; trusting one flat trace plot; using $N$ instead of $N_{\rm eff}$. |
+| **8. Markov Chains, Detailed Balance and Metropolis-Hastings** | $p(y) = \sum_x T(y \mid x)\,p(x)$, $p_n = T^n p_0$<br>$T(x \mid y)\,p(y) = T(y \mid x)\,p(x)$<br>$\alpha = \min\left\\{\frac{\tilde p(y)\,Q(x \mid y)}{\tilde p(x)\,Q(y \mid x)}, 1\right\\}$ | 1. Why a chain, rejection fails in many dimensions, propose a move from the last point.<br>2. Markov property on a discrete $\Omega$, stationary chain, transition matrix, the frog.<br>3. Irreducible, aperiodic, positive recurrent, each with its reason for the histogram.<br>4. Stationary distribution as a marginalisation fixed point, the theorem (exists, unique, independent of $p_0$), each jump then samples $p$.<br>5. Detailed balance, three line proof, irreducibility still needed, burn-in.<br>6. Metropolis-Hastings, proposal then accept/reject, symmetric case, uphill always, downhill with the ratio, repeat the point on rejection, $Z$ cancels. | **Trap**: Confusing a stationary chain ($T$ fixed in time) with a stationary distribution; calling detailed balance necessary or enough for convergence; keeping burn-in samples; dropping rejected (repeated) points; inverting the $Q$ ratio. |
+| **9. Proving Metropolis-Hastings, Gibbs Sampling, and Checking a Chain** | $T(y \mid x)p(x) = \min\\{p(y)Q(x \mid y), p(x)Q(y \mid x)\\}$<br>$\theta_i \sim p(\theta_i \mid \boldsymbol\theta_{-i})$ with the newest values<br>$\bar\theta(n) = \frac1n\sum_{k\le n}\theta^{(k)}$, $N_{\rm eff} = N/\tau$ | 1. Detailed balance for Metropolis-Hastings with $\min\\{a/b,1\\} = \min\\{a,b\\}/b$, drop the tilde, recognise $T(x \mid y)p(y)$. The stationary distribution is the posterior because $\tilde p$ is in $\alpha$.<br>2. Limits, isotropic moves in many dimensions, degeneracies, change of variables.<br>3. Gibbs, conditionals, sequential or random scan, updated values (Gauss-Seidel), single step is Metropolis-Hastings with $\alpha = 1$.<br>4. Gibbs pros (no rejection, sticky) and cons (conditionals needed, staircase on degenerate ellipses), so Hamiltonian Monte Carlo.<br>5. Proposal scale, pilot chain thrown away, fixed $Q$.<br>6. Marginals by histogram, Monte Carlo error much smaller than statistical error, running mean trace plot, burn-in, poor mixing, several chains, $N_{\rm eff}$. | **Trap**: Forgetting that detailed balance gives neither irreducibility nor aperiodicity; conditioning on old values in Gibbs; saying a sequential Gibbs sweep satisfies detailed balance; tuning the step inside a chain; trusting one flat trace plot; using $N$ instead of $N_{\rm eff}$. |
 
 | **10. Gelman-Rubin, Autocorrelation and Hamiltonian Monte Carlo** | $\hat V = \frac{n-1}{n}W + \frac Bn$, $\hat R = \hat V/W \le 1.02$<br>$\mathrm{Var}(\bar\theta) = \frac{\tau_f}{N}\sigma_\theta^2$, $\tau_f = 1 + 2\sum_{\tau \ge 1}\rho_\theta(\tau)$<br>$\pi(\vec p, \vec q) = e^{-H}$, $H = K + V$, $V = -\log\pi(\vec q)$ | 1. Draw poor and good mixing. A trace plot cannot tell them apart.<br>2. Define $\bar\theta^J$, $s^J$, $w^J$, add and subtract $\mu$ to get $s^J = \frac{n-1}{n}w^J + \mathrm{var}(\bar\theta^J)$.<br>3. Replace the last term by $B/n$, pool to $W$, form $\hat V$ and $\hat R$.<br>4. Derive $\mathrm{Var}(\bar\theta)$ from the double sum over covariances, then $\tau_f$ and $N_{\rm eff}$.<br>5. Typical set, why Metropolis-Hastings and Gibbs struggle. Add momenta, chosen $\pi(\vec p \mid \vec q) = \mathcal N(0, M)$.<br>6. Hamilton's equations conserve $H$, the momentum redraw changes contour, marginalise $\vec p$, accept or reject for numerical error. | **Trap**: Blaming $B$ when the bias is in $W$; chains started close together; treating $\hat R \simeq 1$ as proof (a second mode can be missed); confusing the error on the mean with the posterior width; the slide 123 prefactor, which gives $\rho(0) = 1/n$; forgetting that the momentum redraw is what changes contour; saying exact integration is possible in practice. |
 | **11. The CMB Likelihood in Pixel and Harmonic Space** | $C = C_S + C_N$, $\mathcal L = \frac{e^{-\frac12\Delta^TC^{-1}\Delta}}{(2\pi)^{N/2}\sqrt{\det C}}$<br>$C_S^{ij} = \sum_\ell\frac{2\ell+1}{4\pi}C_\ell P_\ell(\cos\theta_{ij})$<br>$-2\ln\mathcal L_\ell = (2\ell+1)[\ln C_\ell + \hat C_\ell/C_\ell]$, $N_\ell = C_n\Delta\Omega$ | 1. Expand $\Delta T/T$ in $Y_{\ell m}$, $\langle a_{\ell m}a^\ast_{\ell'm'}\rangle = C_\ell\delta\delta$.<br>2. Signal and noise zero mean Gaussians, independent, covariances add, write the pixel likelihood.<br>3. Derive $C_S^{ij}$ with the addition theorem, dense matrix, $\mathcal O(N_{\rm pix}^3)$.<br>4. Full sky, harmonic basis, diagonal, product over $\ell m$, maximum at $\hat C_\ell$.<br>5. White uniform noise, pixelise, Kronecker delta and orthonormality give $N_\ell = C_n\Delta\Omega$, data variance $C_\ell + N_\ell$. | **Trap**: dropping $1/4\pi$ (as slide 144 does); claiming the harmonic covariance is diagonal with a mask; putting $\theta$ in the mean; mixing $\delta^\ast(\vec k_2)$ with $\delta_D(\vec k_1+\vec k_2)$; forgetting $a_{\ell,-m} = (-1)^ma^\ast_{\ell m}$ when counting degrees of freedom. |
@@ -357,6 +381,7 @@ Canonical and modern arXiv astro-ph.IM/stat.ME benchmark papers underlying the B
 ---
 
 ## Essential Formulas Quick Sheet (Astro-Statistics)
+
 
 - **Bayes' Theorem**: $P(\theta \mid D, I) = \frac{\mathcal{L}(D \mid \theta) \pi(\theta)}{\mathcal{Z}}$ where $\mathcal{Z} = \int \mathcal{L}(D \mid \theta) \pi(\theta) d^N\theta$
 - **Fisher Information Matrix**: $F_{ij} = \frac{1}{2} \operatorname{Tr}\left[C^{-1} \frac{\partial C}{\partial \theta_i} C^{-1} \frac{\partial C}{\partial \theta_j}\right] + \frac{\partial \boldsymbol{\mu}^T}{\partial \theta_i} C^{-1} \frac{\partial \boldsymbol{\mu}}{\partial \theta_j}$
@@ -371,7 +396,7 @@ Canonical and modern arXiv astro-ph.IM/stat.ME benchmark papers underlying the B
 - **Newton-Raphson Step**: $\boldsymbol{x}_{k+1} = \boldsymbol{x}_k - [\nabla\nabla L(\boldsymbol{x}_k)]^{-1}\nabla L(\boldsymbol{x}_k)$
 - **Markov Chain Evolution and Stationarity**: $p_{t+1}(y) = \sum_x T(y \mid x)\,p_t(x)$, $p_n = T^n p_0 \to p$, stationary $p = Tp$
 - **Detailed Balance**: $T(x \mid y)\,p(y) = T(y \mid x)\,p(x) \Rightarrow \sum_y T(x \mid y)\,p(y) = p(x)$
-- **Metropolis-Hastings Detailed Balance**: $T(y \mid x)\,p(x) = \min\{p(y)Q(x \mid y),\, p(x)Q(y \mid x)\}$, symmetric in $x \leftrightarrow y$
+- **Metropolis-Hastings Detailed Balance**: $T(y \mid x)\,p(x) = \min\\{p(y)Q(x \mid y),\, p(x)Q(y \mid x)\\}$, symmetric in $x \leftrightarrow y$
 - **Gibbs on a Bivariate Gaussian**: each coordinate is AR(1) with coefficient $\rho^2$, $\tau_{\rm int} = (1+\rho^2)/(1-\rho^2)$
 - **Monte Carlo Average**: $\langle g(\boldsymbol\theta) \rangle \simeq \frac1N\sum_{k=1}^{N} g(\boldsymbol\theta_k)$ with $\boldsymbol\theta_k \sim p(\boldsymbol\theta \mid \boldsymbol d)$, relative error $\sim 1/\sqrt N$
 - **Laplace Approximation in $M$ Parameters**: $\ln p \simeq L_0 + \frac{1}{2}\boldsymbol\delta^T H \boldsymbol\delta$, $\Sigma = -H^{-1}$, and for two parameters $\sigma_x^2 = \frac{-H_{22}}{\det H}$, $\sigma_y^2 = \frac{-H_{11}}{\det H}$, $\sigma_{xy} = \frac{H_{12}}{\det H}$

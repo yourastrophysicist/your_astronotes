@@ -3,6 +3,7 @@ layout: "default"
 title: "Decoupling and freeze-out"
 ---
 a particle species is in thermal equilibrium with the rest of the plasma as long as its interaction rate $\Gamma$ is fast compared to the expansion rate $H$:
+
 $$\Gamma \gg H \quad \Rightarrow \quad \text{equilibrium}$$
 
 once the interaction rate drops below $H$, the particle no longer interacts often enough to track the equilibrium distribution. it **decouples**, and its number density gets frozen at the comoving value it had at decoupling. this is **freeze-out**.
@@ -14,6 +15,7 @@ $$\Gamma \lesssim H \quad \Rightarrow \quad \text{decoupling}$$
 ## the freeze-out criterion
 
 operationally, decoupling happens at the temperature $T_d$ where
+
 $$\Gamma(T_d) = H(T_d)$$
 
 for example:
@@ -41,6 +43,7 @@ example:
 ## the WIMP miracle
 
 for a thermal relic that decouples while non-relativistic, the present abundance is
+
 $$\Omega_{dm} h^2 \approx \frac{3 \times 10^{-27}\,\text{cm}^3/\text{s}}{\langle\sigma v\rangle}$$
 
 weak-scale annihilation cross-sections $\langle\sigma v\rangle \sim 10^{-26}$ cm$^3$/s give exactly $\Omega_{dm} h^2 \sim 0.1$, the observed value. this is the **WIMP miracle**: dark matter at the electroweak scale "naturally" gets the right abundance.
@@ -52,9 +55,11 @@ weak-scale annihilation cross-sections $\langle\sigma v\rangle \sim 10^{-26}$ cm
 ## the n/p freeze-out as a textbook example
 
 in BBN (see [[BBN_overview]]), the neutron-to-proton ratio is regulated by weak interactions:
+
 $$n + \nu \leftrightarrow p + e, \qquad n \to p + e + \bar\nu, \dots$$
 
 while $\Gamma_w \gg H$, $(n/p) = e^{-Q/T}$ tracks equilibrium. when $\Gamma_w \approx H$ at $T_F \sim 0.8$ MeV:
+
 $$\left(\frac{n}{p}\right)_{\rm freeze-out} = e^{-Q/T_F} \approx \frac{1}{6}$$
 
 this frozen ratio determines the primordial $^4$He abundance (about 25%).

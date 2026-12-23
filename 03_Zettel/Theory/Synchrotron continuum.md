@@ -9,12 +9,15 @@ note: the existing [[Synchroton]] note in the vault covers this physics in depth
 ## the spectrum from a power-law electron distribution
 
 a relativistic electron with Lorentz factor $\gamma$ radiates predominantly at the synchrotron frequency:
+
 $$\nu_{\rm sync} \propto \gamma^2 B$$
 
 if the electron energy distribution is a power law $N(E) \propto E^{-p}$, the resulting synchrotron emissivity is also a power law:
+
 $$j_\nu \propto B^{(p+1)/2}\,\nu^{-(p-1)/2}$$
 
 defining the **spectral index** $\alpha = (p-1)/2$:
+
 $$\boxed{\, F_\nu \propto \nu^{-\alpha} \,}$$
 
 typical $p \sim 2$ to $3$, so $\alpha \sim 0.5$ to $1$. radio galaxies have $\alpha \sim 0.7$ on average.

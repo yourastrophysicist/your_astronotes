@@ -22,18 +22,24 @@ Using deep JWST/NIRSpec spectroscopy from the JADES survey, Maiolino et al. iden
 
 ## Key Equations & Theoretical Framework
 **Fundamental postulate**: a broadened permitted emission line (H$\alpha$) in an AGN spectrum originates from gas in the broad-line region (BLR) orbiting close to the central black hole at velocities set by the local gravitational potential, enabling a **single-epoch virial black-hole mass estimate**:
+
 $$M_\bullet = f_\bullet\,\frac{R_{\mathrm{BLR}}\,\mathrm{(FWHM)}^2}{G}$$
+
 where:
 - $R_{\mathrm{BLR}}$ is the BLR radius, estimated via the radius-luminosity relation calibrated from local reverberation mapping (see [[Peterson_2014_SMBH_Reverberation_Mapping]]), $R_{\mathrm{BLR}}\propto L^{0.5}$
 - $\mathrm{FWHM}$ is the full width at half maximum of the broad H$\alpha$ component, tracing the BLR gas orbital velocity
 - $f_\bullet$ is a virial normalization factor (order unity, calibrated against local reverberation-mapped AGN) encoding the unknown BLR geometry/inclination
 
 **Balmer decrement and dust/gas diagnostics**, used to separate genuine AGN broad-line emission from star-formation-driven or outflow-driven line broadening:
+
 $$\frac{F(\mathrm{H}\alpha)}{F(\mathrm{H}\beta)} = 2.86 \times 10^{0.4\,E(B-V)\,[k(\mathrm{H}\beta)-k(\mathrm{H}\alpha)]}$$
+
 where $2.86$ is the intrinsic Case B recombination ratio and $k(\lambda)$ the assumed dust attenuation curve.
 
 **$M_\bullet$–$M_\star$ offset**: comparing the virial $M_\bullet$ estimate to the host stellar mass $M_\star$ (from SED fitting of the underlying continuum, see [[Stellar population synthesis]]) against the local relation
+
 $$\log(M_\bullet/M_\star)_{\mathrm{local}} \approx -2.5 \;\; (\text{Kormendy \& Ho 2013 normalization})$$
+
 several JADES sources show $M_\bullet/M_\star$ ratios $1$–$2$ orders of magnitude above this local value.
 
 **Asymptotic checks**: in the limit that the observed broad component is entirely due to star-formation-driven outflows rather than a virialized BLR (an alternative interpretation the paper explicitly tests against), the inferred "$M_\bullet$" would carry no physical black-hole-mass meaning — the paper's diagnostic use of line ratios, line widths, and the absence of extended spatial structure in the broad component is designed to disfavor this alternative for the reported AGN candidates.

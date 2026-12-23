@@ -3,6 +3,7 @@ layout: "default"
 title: "Baryogenesis"
 ---
 why is the universe made of matter and not antimatter? observationally, baryon-to-photon ratio
+
 $$\eta_B \equiv \frac{n_B - n_{\bar B}}{n_\gamma} \approx 6 \times 10^{-10}$$
 
 i.e. one extra baryon per billion photons. antimatter is essentially absent (no detectable antimatter galaxies, antimatter cosmic rays are at the level expected from secondary production in cosmic ray collisions).

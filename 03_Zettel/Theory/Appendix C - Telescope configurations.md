@@ -29,6 +29,7 @@ The **Cassegrain** configuration uses:
 - a **hyperbolic secondary mirror** (convex) that reflects light back through the hole
 
 The effective focal length $f$ is much larger than the primary focal length $f_1$:
+
 $$f > f_1$$
 
 This is because the convex hyperbolic secondary acts as a **focal length multiplier**, the Cassegrain focus is behind the primary mirror, making the instrument compact despite a long effective focal length

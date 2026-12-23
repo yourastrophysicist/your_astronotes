@@ -7,6 +7,7 @@ the rate at which free electrons recombine with ions to form neutral atoms is th
 ## the formula
 
 per ion, the recombination rate is:
+
 $$R_i = n_e \alpha_i(T_e)\quad\text{s}^{-1}$$
 
 with $\alpha_i(T_e)$ the **recombination coefficient** in cm$^3$ s$^{-1}$ for ion stage $i$. depends weakly on $T_e$.
@@ -28,6 +29,7 @@ at $T_e = 2 \times 10^4$ K: $\alpha_B \sim 1.6 \times 10^{-13}$.
 ## the timescale
 
 recombination time = $1/(n_e \alpha)$. for a typical HII region with $n_e = 10^2$ cm$^{-3}$ and $\alpha_B = 2.6 \times 10^{-13}$:
+
 $$t_{\rm rec} = (10^2 \cdot 2.6 \times 10^{-13})^{-1}\,\text{s} \approx 4 \times 10^{10}\,\text{s} \approx 1200\,\text{yr}$$
 
 so each ion takes $\sim$ kyr to recombine on average. compare with the ionisation timescale ($\sim 30$ s for a typical photon density): photoionisation is much faster than recombination, so an HII region maintains a high ionisation fraction.
@@ -41,9 +43,11 @@ contributes significantly to the total recombination rate at $T = 10^5$ to $10^7
 ## the inverse of photoionisation
 
 in steady state, balance:
+
 $$n_X^i\,\Gamma_i = n_X^{i+1}\,n_e\,\alpha_i(T_e)$$
 
 solve for the ion fraction:
+
 $$\frac{n_X^{i+1}}{n_X^i} = \frac{\Gamma_i}{n_e\alpha_i}$$
 
 so high $\Gamma$ or low $n_e$ (high $U$) means more ionised; low $\Gamma$ or high $n_e$ means less ionised. see [[Photoionisation balance]] and [[Ionisation parameter U]].

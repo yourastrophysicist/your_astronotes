@@ -13,16 +13,25 @@ the professor (notes Section 0, p. 0.23; Rodighiero slides, Chapter 0, slide 37)
 ## the derivation (notes pp. 0.19-0.20)
 
 1. **null ray** in the RW metric, (0.16):
-$$\frac{c\,dt}{a(t)} = \frac{c}{a(t)}\frac{dt}{dz}\,dz = \frac{dr}{\sqrt{1-kr^2}}$$
+
+   $$\frac{c\,dt}{a(t)} = \frac{c}{a(t)}\frac{dt}{dz}\,dz = \frac{dr}{\sqrt{1-kr^2}}$$
+
 2. **left side, geometry**:
-$$\int_0^{r_0}\frac{dr}{\sqrt{1-kr^2}} = \frac{1}{\sqrt{\lvert k\rvert}}\times\begin{cases}\arcsin(r_0\sqrt{\lvert k\rvert}) & k > 0\\ r_0\sqrt{\lvert k\rvert} & k = 0\\ \text{arcsinh}(r_0\sqrt{\lvert k\rvert}) & k < 0\end{cases}$$
+
+   $$\int_0^{r_0}\frac{dr}{\sqrt{1-kr^2}} = \frac{1}{\sqrt{\lvert k\rvert}}\times\begin{cases}\arcsin(r_0\sqrt{\lvert k\rvert}) & k > 0\\ r_0\sqrt{\lvert k\rvert} & k = 0\\ \text{arcsinh}(r_0\sqrt{\lvert k\rvert}) & k < 0\end{cases}$$
+
 3. **right side, dynamics**, with $\lvert dt/dz\rvert = 1/[H_0(1+z)E(z)]$ from (0.15) and $1/a = 1+z$:
-$$\int_0^{z_e}\frac{c}{a}\left|\frac{dt}{dz}\right|dz = \frac{c}{H_0}\int_0^{z_e}\frac{dz}{\left[(1+z)^3\Omega_m + \Omega_K(1+z)^2 + \Omega_\Lambda\right]^{1/2}}$$
+
+   $$\int_0^{z_e}\frac{c}{a}\left|\frac{dt}{dz}\right|dz = \frac{c}{H_0}\int_0^{z_e}\frac{dz}{\left[(1+z)^3\Omega_m + \Omega_K(1+z)^2 + \Omega_\Lambda\right]^{1/2}}$$
+
 4. **invert**, (0.17), with $\Omega_K \equiv 1 - \Omega_m - \Omega_\Lambda$:
-$$\boxed{\,r_0(z_e) = \frac{c}{H_0}\frac{1}{\sqrt{\lvert\Omega_K\rvert}}\,\text{sinn}\left\{\sqrt{\lvert\Omega_K\rvert}\int_0^{z_e}\frac{dz}{\left[(1+z)^3\Omega_m + \Omega_K(1+z)^2 + \Omega_\Lambda\right]^{1/2}}\right\}\,}$$
-sinn = sin for $k > 0$, sinh for $k < 0$, identity for $k = 0$.
+
+   $$\boxed{\,r_0(z_e) = \frac{c}{H_0}\frac{1}{\sqrt{\lvert\Omega_K\rvert}}\,\text{sinn}\left\{\sqrt{\lvert\Omega_K\rvert}\int_0^{z_e}\frac{dz}{\left[(1+z)^3\Omega_m + \Omega_K(1+z)^2 + \Omega_\Lambda\right]^{1/2}}\right\}\,}$$
+
+   sinn = sin for $k > 0$, sinh for $k < 0$, identity for $k = 0$.
 5. **flat case**, (0.19):
-$$dr = \frac{c}{H_0}\frac{dz}{\left[\Omega_m(1+z)^3 + \Omega_\Lambda\right]^{1/2}}, \qquad d_C(z) = c\int_0^z \frac{dz'}{H(z')}$$
+
+   $$dr = \frac{c}{H_0}\frac{dz}{\left[\Omega_m(1+z)^3 + \Omega_\Lambda\right]^{1/2}}, \qquad d_C(z) = c\int_0^z \frac{dz'}{H(z')}$$
 
 **check on the $(1+z)$ factors.** the $(1+z)$ from $1/a$ cancels the one in $dt/dz$, leaving $c\,dz/(H_0E)$. the intermediate line on p. 0.19 of the notes keeps an extra $(1+z)$ in the denominator; the boxed (0.17) and (0.19) do not, and they are the correct ones (my check, consistent with Hogg 1999, $D_C = D_H\int dz/E$).
 
@@ -51,7 +60,9 @@ my check, astropy (flat, with radiation): `Planck18` ($H_0 = 67.66$, $\Omega_m =
 ## the high-$z$ approximation in the notes
 
 for $z \gg 1$ and finite $\Omega_m$ the notes give (0.26)
+
 $$d_M \approx \frac{2c}{H_0\Omega_m^{1/2}}\left[1 - z^{-1/2}\right]$$
+
 and at last scattering $d_M \approx 2c/(H_0\Omega_m^{1/2}) \approx 15.65$ Gpc (p. 0.29). this neglects $\Omega_\Lambda$ at low $z$, where it matters: the full integral gives $13.7$ Gpc for the same parameters (my check). the notes themselves say "a more precise determination requires the full integration" (p. 0.30).
 
 ## Figure 0.1

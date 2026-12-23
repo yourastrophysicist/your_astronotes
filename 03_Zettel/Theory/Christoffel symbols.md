@@ -7,6 +7,7 @@ Christoffel symbols $\Gamma^\rho{}_{\mu\nu}$ are the **price of using coordinate
 ## the formula
 
 assuming a torsion-free, metric-compatible connection (the **Levi-Civita** connection), Christoffels are uniquely determined by the metric:
+
 $$\boxed{\, \Gamma^\rho{}_{\mu\nu} = \frac{1}{2}g^{\rho\sigma}\!\left(\partial_\mu g_{\sigma\nu} + \partial_\nu g_{\sigma\mu} - \partial_\sigma g_{\mu\nu}\right) \,}$$
 
 so given a metric, you can mechanically compute all $\Gamma$s by partial differentiation.

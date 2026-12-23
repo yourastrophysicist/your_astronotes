@@ -7,6 +7,7 @@ the **optical depth** is the dimensionless measure of how much light is absorbed
 ## the definition
 
 along a path from $s_1$ to $s_2$ at frequency $\nu$:
+
 $$\tau_\nu = \int_{s_1}^{s_2} \kappa_\nu(s)\,ds$$
 
 with $\kappa_\nu$ the absorption coefficient (cm$^{-1}$). units: dimensionless.
@@ -21,6 +22,7 @@ equivalent forms:
 $\tau$ is the **average number of mean free paths** along the line of sight. equivalently, $1/\kappa$ is the photon mean free path; $\tau =$ (path) / (mean free path).
 
 probability that a photon travels a distance $\ge s$ without absorption:
+
 $$P(s) = e^{-\kappa s} = e^{-\tau(s)}$$
 
 so:
@@ -54,7 +56,9 @@ see [[Curve of growth]].
 ## $\tau$ and column density
 
 for a non-resonance transition with line cross section $\sigma_\nu$:
+
 $$\tau_\nu = N \sigma_\nu = N\,\frac{\pi e^2}{m_e c}\,f_{lu}\,\phi(\nu)$$
+
 where $N$ is the column density of absorbers (cm$^{-2}$), $f_{lu}$ is the oscillator strength, and $\phi(\nu)$ is the line profile.
 
 at line center ($\phi(\nu_0) \approx 1/\Delta\nu_D$ for a Doppler profile), $\tau_0 = N\,\pi e^2 f_{lu}/(m_e c \Delta\nu_D)$.

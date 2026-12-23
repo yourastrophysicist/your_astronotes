@@ -6,6 +6,7 @@ source: "C:\\Users\\user\\Documents\\Projects\\1st_Semester\\OBSERVATIONAL ASTRO
 ---
 # Photometric Concepts and Radiative Mechanisms (Topic 3, 2026/27)
 
+
 Direct PDF: 3. Radiative mechanisms, photometric concepts.pdf
 
 Lecture 3 of Observational Astrophysics (University of Padova, Prof. Paolo Cassata, A.Y. 2026/27), 134 slides (material from Karttunen, Oja, Poutanen, Donner, *Fondamenti di astronomia*, ch. 4 and 5). Covers radiation field parameters, atomic transitions and Boltzmann/Saha line excitation, blackbody and greybody radiation, Pogson magnitudes and error propagation, Vega and AB photometric systems, color indices and saturation, distance modulus and bolometric corrections, interstellar extinction, galaxy attenuation and Balmer decrement, stellar and gas-phase metallicity indicators, and transformations between photometric systems.
@@ -16,12 +17,17 @@ Index: [[Observational_Astrophysics_MOC]] | Problem set: [[2026_Magnitude_flux_p
 
 ## 1. Radiation field parameters and inverse-square law (slides 1 to 9)
 
+
 - **Multi-messenger context (slide 2)**: electromagnetic waves carry most astronomical information; gravitational waves and particles now add multi-messenger channels.
 - **Vacuum wavelength-frequency Jacobian (slide 3)**:
+
   $$\lambda = \frac{c}{\nu}, \qquad d\lambda = -\frac{c}{\nu^2}\,d\nu = -\frac{\lambda^2}{c}\,d\nu$$
+
 - **Specific intensity $I_\nu$ (slides 3 to 4)**: energy $dE_\nu = I_\nu \cos\theta\, d\sigma\, d\nu\, dt\, d\omega$ emitted from surface element $d\sigma$ at angle $\theta$ to normal $\vec{n}$ into solid angle $d\omega$. Units: $\text{erg cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}\text{ Hz}^{-1}$. Total intensity $I = \int_0^\infty I_\nu\, d\nu$. Conserved along a ray in vacuum ($dI_\nu/ds = 0$), so surface brightness does not depend on distance.
 - **Specific flux density $F_\nu$ (slides 5 to 6)**: observable integral over solid angle:
+
   $$F_\nu = \int_\Omega I_\nu(\phi, \theta)\cos\theta\, d\omega, \qquad F = \int_0^\infty F_\nu\, d\nu$$
+
   Units: $\text{erg cm}^{-2}\text{ s}^{-1}\text{ Hz}^{-1}$ or Jansky ($1\text{ Jy} = 10^{-23}\text{ erg cm}^{-2}\text{ s}^{-1}\text{ Hz}^{-1}$). For isotropic $I_\nu$, integrating over the full sphere gives $0$, while integrating over the outward hemisphere ($\theta \in [0, \pi/2]$) gives $F_\nu = \pi I_\nu$.
 - **Surface brightness (slide 7)**: $\mathrm{SB}_\nu = dF_\nu/d\omega = F_\nu/\Omega$. For an isotropic source viewed perpendicularly, $\mathrm{SB}_\nu = I_\nu$, so $d\mathrm{SB}_\nu/ds = 0$ (distance-independent in Euclidean space).
 - **Specific and total luminosity (slide 8)**: for a sphere of radius $R$, $L_\nu = \int_S F_\nu\, dS = 4\pi R^2 F_\nu$ ($\text{erg s}^{-1}\text{ Hz}^{-1}$) and $L = \int_0^\infty L_\nu\, d\nu = 4\pi R^2 F$ ($\text{erg s}^{-1}$).
@@ -33,6 +39,7 @@ Zettels: [[Specific intensity flux luminosity]] (slides 1 to 9).
 
 ## 2. Emission, absorption, and Boltzmann/Saha excitation (slides 10 to 15)
 
+
 - **Atomic transitions (slides 10 to 12)**: emission line spectra vs continuum spectra; bound-bound (absorption/emission), bound-free (ionization/recombination), and free-free transitions.
 - **Hydrogen series (slide 13)**: grouped by lower level ($n=1$ Lyman series, $n=2$ Balmer series in the optical), producing absorption lines on a stellar continuum.
 - **Boltzmann and Saha equations (slides 14 to 15)**: Boltzmann governs excitation level populations; Saha governs ionization balance. Their competition produces the peak of Balmer H absorption lines near $T \approx 10^4\text{ K}$ (A0 stars).
@@ -43,19 +50,25 @@ Zettels: [[Stellar spectra and spectral classification]] (slides 10 to 15).
 
 ## 3. Blackbody, greybody, and Stefan-Boltzmann law (slides 16 to 31)
 
+
 - **Continuum emission mechanisms (slide 16)**: free-free, synchrotron, blackbody.
 - **Blackbody and Planck law (slides 17 to 19)**: cavity in thermal equilibrium at temperature $T$ is a perfect absorber and emitter:
+
   $$B_\lambda(T) = \frac{2hc^2}{\lambda^5}\frac{1}{e^{hc/(k\lambda T)} - 1}, \qquad B_\nu(T) = \frac{2h\nu^3}{c^2}\frac{1}{e^{h\nu/(kT)} - 1}$$
+
   Same units as specific intensity ($\text{erg cm}^{-2}\text{ s}^{-1}\text{ sr}^{-1}\text{ Å}^{-1}$ or $\text{Hz}^{-1}$). Blackbody curves never intersect: a hotter (bluer) star emits more energy per unit area even at red wavelengths.
 - **Wien displacement law (slides 20 to 21)**: $\lambda_{\max} T = \text{const}$ ($2.898 \times 10^{-3}\text{ m K}$). At $T = 10^4\text{ K}$, $\lambda_{\max} = 2900\text{ Å}$ (UV, blocked by Earth's atmosphere); the human body peaks near $10\,\mu\text{m}$.
 - **Asymptotic regimes (slides 22 to 25)**:
   - **Rayleigh-Jeans ($h\nu \ll kT$)**: $B_\nu^{\rm RJ}(T) = \frac{2\nu^2}{c^2}kT$, $B_\lambda^{\rm RJ}(T) = \frac{2c}{\lambda^4}kT$.
   - **Wien ($h\nu \gg kT$)**: $B_\nu^{\rm W}(T) = \frac{2h\nu^3}{c^2}e^{-h\nu/(kT)}$, $B_\lambda^{\rm W}(T) = \frac{2hc^2}{\lambda^5}e^{-hc/(\lambda kT)}$.
 - **Planck law in photons (slide 26)**: dividing by photon energy $h\nu = hc/\lambda$ changes the wavelength/frequency exponents:
+
   $$N_\lambda(T) = \frac{2c}{\lambda^4}\frac{1}{e^{hc/(\lambda kT)} - 1}, \qquad N_\nu(T) = \frac{2\nu^2}{c^2}\frac{1}{e^{h\nu/(kT)} - 1}$$
+
 - **Greybody (slide 27)**: $G_\lambda = \epsilon(\lambda) B_\lambda(T)$ with emissivity $\epsilon(\lambda) < 1$. Constant emissivity lowers the curve without shifting the peak; decreasing emissivity $\epsilon_\lambda = \epsilon_0 (\lambda/\lambda_0)^{-\beta}$ shifts the peak to shorter $\lambda$.
 - **Stars as blackbodies (slides 28 to 29)**: low-resolution solar continuum is well matched by a $5800\text{ K}$ blackbody (deviations strongest in the UV).
 - **Stefan-Boltzmann law (slides 30 to 31)**: integrating $B_\nu(T)$ over frequency gives $B(T) = \frac{ac}{4\pi}T^4$; integrating over the outward hemisphere multiplies by $\pi$ to give emittance $F = \pi B(T) = \sigma T^4$ ($\sigma = 5.67 \times 10^{-5}\text{ erg cm}^{-2}\text{ K}^{-4}\text{ s}^{-1}$). For a spherical star:
+
   $$L = 4\pi R^2 \sigma T^4$$
 
 Zettels: [[Blackbody radiation and Stefan-Boltzmann]] (slides 16 to 31), [[Planck law Wien Stefan-Boltzmann]] (slides 17 to 31), [[Why hot massive stars dominate luminosity]] (slides 19 to 20, 30 to 31).
@@ -64,10 +77,15 @@ Zettels: [[Blackbody radiation and Stefan-Boltzmann]] (slides 16 to 31), [[Planc
 
 ## 4. Pogson magnitudes, error propagation, and worked problems (slides 32 to 40)
 
+
 - **Pogson's law (slides 32 to 33)**:
+
   $$\Delta m(\lambda) = m_1(\lambda) - m_2(\lambda) = -2.5\log_{10}\!\left(\frac{F_1(\lambda)}{F_2(\lambda)}\right), \qquad \frac{F_1}{F_2} = 10^{-0.4(m_1 - m_2)}$$
+
   Differentiating $m = m_0 - \frac{2.5}{\ln 10}\ln F$ gives the small-variation approximation:
+
   $$dm = -\frac{2.5}{\ln 10}\frac{dF}{F} \approx -1.086\,\frac{dF}{F}$$
+
 - **Asymmetric error propagation (slide 34)**: valid only for small $\sigma_m$. For $\sigma_m = \pm 0.05\text{ mag}$, $\sigma_F/F \approx \pm 5\%$ is nearly symmetric; for $\sigma_m = \pm 1\text{ mag}$, the exact flux interval is strongly asymmetric ($\sigma_F/F = +150\%$ / $-60\%$, exact $+151.2\%$ / $-60.2\%$).
 - **Benchmark table (slide 35)**: $\Delta m = -5, -2, -1, 0.5, 1, 2, 5$ corresponds to $F_1/F_2 = 100, 6.3, 2.512, 0.63, 0.398, 0.158, 0.01$; small steps $\Delta m = \pm 0.05, \pm 0.1, \pm 0.2$ give $\sim 5\%, 10\%, 20\%$ flux shifts.
 - **Five magnitude-flux problems (slides 36 to 40, new in 2026)**: (1) one magnitude deeper flux ratio ($m_{\rm lim}: 25 \to 26$), (2) Euclidean distance and volume scaling, (3) stellar mass uncertainty from $\sigma_m = 0.10\text{ mag}$ (linear vs exact), (4) luminosity distance uncertainty from $\sigma_m = 0.10\text{ mag}$, (5) observing-time cost of one magnitude (sky-limited vs source-limited). Full Python-verified solutions are in [[2026_Magnitude_flux_problems]].
@@ -78,14 +96,20 @@ Zettels: [[Pogson magnitudes and flux relation]] (slides 32 to 40), [[2026_Magni
 
 ## 5. Operational magnitudes, throughput, Vega and AB systems, and filters (slides 41 to 59)
 
+
 - **Relative calibration and benchmarks (slides 41 to 42)**: $m(\lambda) = m_0(\lambda) - 2.5\log_{10} F(\lambda)$; Polaris $+2.1$, Sirius/Canopus/Vega $-1.5$ to $0$, naked-eye limit $+6$, Venus $-4.5$, full Moon $-12.5$, Sun $-26.8$. In practice astronomy measures flux ratios relative to standard stars.
 - **System throughput convolution (slides 43 to 47)**: combining $n$ mirror reflections $R^n(\lambda)$, detector $\mathrm{QE}(\lambda)$, and filter transmission $S(\lambda)$ into total throughput $T(\lambda)$:
+
   $$m(\lambda_c) = m_0(\lambda_c) - 2.5\log_{10}\!\left(\frac{\int_{\lambda_1}^{\lambda_2} F(\lambda)\,T(\lambda)\,d\lambda}{\int_{\lambda_1}^{\lambda_2} T(\lambda)\,d\lambda}\right)$$
+
   Multi-band imaging across filters reconstructs the Spectral Energy Distribution (SED).
 - **Johnson UBV and Vega zeropoints (slides 48 to 51)**: mean wavelengths $364\text{ nm}$ ($U$), $442\text{ nm}$ ($B$), $540\text{ nm}$ ($V$). Zero point defined by $\mathrm{ZP} = m_0(\lambda) = m(\lambda) + 2.5\log_{10} F(\lambda) = +2.5\log_{10} F_{\rm Vega}$ for $m \approx 0$ (all negative in 2026). Historical Johnson-Cousins calibration leaves Vega slightly non-zero in individual bands.
 - **AB magnitude system (slides 52 to 54)**: constant reference flux density per unit frequency across all bands:
+
   $$F_\nu^{\rm AB} = 3.631 \times 10^{-20}\text{ erg s}^{-1}\text{ cm}^{-2}\text{ Hz}^{-1} = 3631\text{ Jy}, \qquad \mathrm{ZP}_{\nu,\rm AB} = 2.5\log_{10} F_\nu^{\rm AB} \simeq -48.60$$
+
   Chosen so $m_V^{\rm AB} \approx m_V^{\rm Vega}$ (corresponds to $3.6 \times 10^{-9}\text{ erg s}^{-1}\text{ cm}^{-2}\text{ Å}^{-1}$ at $5500\text{ Å}$; slide 52 has a missing minus sign in the exponent). Conversion between systems:
+
   $$m_{\rm AB} - m_{\rm Vega} = 2.5\log_{10}\!\left(\frac{F_{\rm AB}}{F_{\rm Vega}}\right) = \mathrm{ZP}_{\rm AB} - \mathrm{ZP}_{\rm Vega}$$
 
   | Band | $\lambda_{\rm eff}$ ($\text{Å}$) | $F_{\lambda,\rm Vega}$ ($\text{erg cm}^{-2}\text{ s}^{-1}\text{ Å}^{-1}$) | $\mathrm{ZP}_{\lambda,\rm Vega}$ | $F_{\nu,\rm Vega}$ ($\text{erg cm}^{-2}\text{ s}^{-1}\text{ Hz}^{-1}$) | $\mathrm{ZP}_{\nu,\rm Vega}$ | $m_{\rm AB} - m_{\rm Vega}$ (slide 54, $f_\nu$) |
@@ -105,10 +129,13 @@ Zettels: [[Magnitudes and photometric systems]] (slides 41 to 54), [[Filter syst
 
 ## 6. Color indices and blackbody color saturation (slides 60 to 68)
 
+
 - **Definition (slides 60 to 61)**: for $\lambda_1 < \lambda_2$, $c_{\lambda_1\lambda_2} = m_{\lambda_1} - m_{\lambda_2} = c_{0\lambda_1\lambda_2} - 2.5\log_{10}[F(\lambda_1)/F(\lambda_2)]$. Independent of stellar radius and (in transparent space) distance. Zero color for A0 V (Vega-like) stars does not mean equal flux in the two bands.
 - **Solar colors (slide 62)**: $U-B = +0.195$, $B-V = +0.65$, $V-R = +0.54$, $R-I = +0.34$, $V-K = +1.486$, $V-I = +0.88$, $J-H = +0.31$, $H-K = +0.06$.
 - **Blackbody colors and saturation (slides 63 to 68)**: convolving blackbodies with system throughput maps color to temperature (be careful to match ZP units when integrating!). For **low temperatures ($T \le 15\,000\text{ K}$, Wien regime)**, color follows **Russell's law**:
+
   $$c_{12} = m(\lambda_1) - m(\lambda_2) \approx A_{12} + \frac{B_{12}}{T}$$
+
   At high $T$ (entering the **Rayleigh-Jeans regime**), the flux ratio becomes independent of $T$ and colors saturate ($U-B \to -1.28$, $B-V \to -0.45$).
 
 Zettels: [[Color indices]] (slides 60 to 68).
@@ -117,11 +144,16 @@ Zettels: [[Color indices]] (slides 60 to 68).
 
 ## 7. Absolute magnitude, distance modulus, and bolometric correction (slides 69 to 78)
 
+
 - **Absolute magnitude and distance modulus (slides 69 to 72)**: $M$ is the magnitude at $10\text{ pc}$. From $F(\lambda) = L(\lambda)/(4\pi d^2)$ and Pogson's law:
+
   $$M(\lambda) = m(\lambda) - 5\log_{10} d + 5, \qquad \mathrm{DM}_\lambda = m_\lambda - M_\lambda = 5\log_{10} d - 5$$
+
   The subscript $\lambda$ is retained because interstellar absorption varies with wavelength, causing apparent distance moduli to differ across bands if dust is not corrected.
 - **Bolometric magnitude (slides 73 to 76)**: $m_{\rm bol} = \text{const} - 2.5\log_{10} F$, $M_{\rm bol} = 4.74 - 2.5\log_{10}(L/L_\odot)$ with $m_{\odot,\rm bol} = -26.83$, $L_\odot = 3.85 \times 10^{33}\text{ erg s}^{-1}$ (note slide 74 prints $\mathrm{DM}(1\text{ AU}) = -31.47$; exact $5\log_{10}(1/206265) - 5 = -31.57$, giving $-26.83 - (-31.57) = +4.74$). Comparing with the Sun:
+
   $$M_{\rm bol} - M_{\odot,\rm bol} = -2.5\log_{10}\!\left(\frac{R^2 T^4}{R_\odot^2 T_\odot^4}\right)$$
+
 - **Bolometric correction (slides 77 to 78)**: $m_{\rm bol} = m_V + \mathrm{BC}$. Zero for F5 stars (peak in $V$); always negative away from F5, reaching $-4$ for O stars and $-3$ for M stars. Explains why the horizontal branch is not horizontal in $M_V$.
 
 Zettels: [[Distance modulus]] (slides 69 to 72), [[Bolometric correction and effective temperature]] (slides 73 to 78).
@@ -130,10 +162,14 @@ Zettels: [[Distance modulus]] (slides 69 to 72), [[Bolometric correction and eff
 
 ## 8. Interstellar absorption, radiative transfer, galaxy attenuation, and Balmer decrement (slides 79 to 105)
 
+
 - **Evidence and dust physics (slides 79 to 84)**: Trumpler (1930) showed distant open clusters have larger luminosity distances than angular distances due to intervening dust. Toward the Galactic Center, $A_V = 30\text{ mag}$ (opaque in $V$, transparent in $K$). Dust forms in giant/supergiant atmospheres (silicates/carbonates with water-ice mantles, micron-scale); blue light is scattered/absorbed preferentially (Barnard 68).
 - **Radiative transfer equation (slides 85 to 90)**: with extinction coefficient $\alpha_\nu$ and emission coefficient $j_\nu$ (both including scattering), optical depth $\tau_\nu(s) = \int_{s_0}^s \alpha_\nu(s')\,ds'$, and source function $S_\nu = j_\nu/\alpha_\nu$:
+
   $$\frac{dI_\nu}{ds} = -\alpha_\nu I_\nu + j_\nu \implies \frac{dI_\nu}{d\tau_\nu} = -I_\nu + S_\nu$$
+
   $$I_\nu(\tau_\nu) = I_\nu(0)e^{-\tau_\nu} + \int_0^{\tau_\nu} e^{\tau'_\nu - \tau_\nu} S_\nu(\tau'_\nu)\,d\tau'_\nu$$
+
   In thermal equilibrium ($S_\nu = B_\nu(T)$), $I_\nu(\tau_\nu) = I_\nu(0)e^{-\tau_\nu} + B_\nu(T)(1 - e^{-\tau_\nu}) \to B_\nu(T)$ for $\tau_\nu \gg 1$. For pure extinction ($j_\nu = 0$), $I_\nu = I_\nu(0)e^{-\tau_\nu}$ and $m_\nu = m_{\nu,0} + A_\nu$ with $A_\nu = 1.086\,\tau_\nu$.
 - **Extinction curves and color excess (slides 91 to 95)**: Whitford (1958) rough scaling $A_\lambda \propto 1/\lambda$, revised by Fitzpatrick (1999). Color excess $E(X-Y) = (X-Y) - (X-Y)_0 = A_X - A_Y = A_X(1 - A_Y/A_X) > 0$. Total-to-selective ratio $R_V = A_V/E(B-V)$ ($\sim 3.1$ in Milky Way, not universal: depends on dust composition, geometry, distribution).
 - **Galaxy attenuation laws (slides 96 to 97)**: unresolved galaxies require bulk attenuation models whose curve depends on star-dust geometry (uniform/clumpy screen, scattering slab, internal scattering; Salim & Narayanan 2020).
@@ -156,6 +192,7 @@ Zettels: [[Interstellar absorption]] (slides 79 to 97, 100 to 105), [[Balmer dec
 
 ## 9. Metallicity indicators in stars and galaxies (slides 106 to 125)
 
+
 - **Mass fractions (slides 106 to 109)**: $X + Y + Z = 1$. Primordial: $X = 0.75$, $Y = 0.25$, $Z = \text{traces}$ (H/He number ratio $\simeq 12:1$). Sun: $X = 0.707 \pm 2.5\%$, $Y = 0.27 \pm 6\%$, $Z = 0.0189 \pm 8\%$, $f_{\rm H,burn} = (0.75 - 0.707)/0.75 = 5.7\%$. Caveats: only the photosphere ($\tau_\nu \sim 1$) is observed, heavier elements sediment inward, and nuclear burning occurs in the core.
 - **Stellar metallicity indicators (slides 110 to 116)**:
   1. $[\mathrm{Me}/\mathrm{H}]$ and $[\mathrm{Fe}/\mathrm{H}] = \log_{10}(N_{\rm Fe}/N_{\rm H})_\star - \log_{10}(N_{\rm Fe}/N_{\rm H})_\odot$.
@@ -168,7 +205,9 @@ Zettels: [[Interstellar absorption]] (slides 79 to 97, 100 to 105), [[Balmer dec
      - (i) Dust-correct spectrum via Balmer decrement ($\mathrm{H}\alpha/\mathrm{H}\beta = 2.86$).
      - (ii) Measure $T_e$ from auroral-to-nebular line ratio (e.g. $[\mathrm{O\,III}]\lambda 4363 / [\mathrm{O\,III}]\lambda 5007$) and $n_e$ from density-sensitive doublets ($[\mathrm{S\,II}]\lambda 6716/\lambda 6731$ or $[\mathrm{O\,II}]\lambda 3729/\lambda 3726$, or assume $n_e \simeq 100\text{ cm}^{-3}$).
      - (iii) Derive ionic abundances from emissivity ratios:
+
        $$\frac{I(5007)}{I(\mathrm{H}\beta)} = \frac{n(\mathrm{O}^{++})}{n(\mathrm{H}^+)}\frac{\varepsilon_{5007}(T_e, n_e)}{\varepsilon_{\mathrm{H}\beta}(T_e, n_e)}, \qquad \frac{I(3727)}{I(\mathrm{H}\beta)} = \frac{n(\mathrm{O}^+)}{n(\mathrm{H}^+)}\frac{\varepsilon_{3727}(T_e, n_e)}{\varepsilon_{\mathrm{H}\beta}(T_e, n_e)}$$
+
      - (iv) Sum $\mathrm{O}/\mathrm{H} \simeq \mathrm{O}^+/\mathrm{H}^+ + \mathrm{O}^{++}/\mathrm{H}^+$ to get $12 + \log_{10}(\mathrm{O}/\mathrm{H})$. First-principles and most accurate, but auroral lines are very weak at high $Z$. Faisst+26 (ALPINE $z \sim 5$, slide 123) contrasts $[\mathrm{O\,II}]$ (more $n_e$-dependent) vs $[\mathrm{O\,III}]$ (less $n_e$-dependent).
   2. **Strong-line method (slides 124 to 125)**: bright nebular line ratios ($[\mathrm{O\,II}]$, $[\mathrm{O\,III}]$, $[\mathrm{N\,II}]$, $[\mathrm{S\,II}]$, $\mathrm{H}\alpha$, $\mathrm{H}\beta$) exploiting implicit $(T_e, n_e, Z)$ relations calibrated against direct-$T_e$ H II regions (Curti+20).
 
@@ -181,17 +220,25 @@ Zettels: [[Metallicity and chemical evolution]] (slides 106 to 125), [[Spectrosc
 
 ## 10. Transformations among photometric systems (slides 126 to 134)
 
+
 - **Why a constant offset fails (slides 126 to 128)**:
   - Problem 1: different filter throughputs and $\lambda_{\rm eff}$ (e.g. SDSS-$i$ vs Cousins-$I$).
   - Problem 2: different stellar SEDs ($6000\text{ K}$ star has more flux in SDSS-$i$ than Cousins-$I$, while a $3000\text{ K}$ star has less).
 - **Linear color-term system (slides 129 to 131)**: fitting standard stars across spectral types O5 V to M5 V ($B-V$ from $-0.33$ to $+1.70$) in two bands:
+
   $$V - v = K_V(B - V) + C_V, \qquad B - b = K_B(B - V) + C_B$$
+
   Eliminating $B-V$ on the left gives the explicit color transformation:
+
   $$B - V = \frac{b - v}{1 + K_V - K_B} + \frac{C_B - C_V}{1 + K_V - K_B}$$
+
   The denominator controls color scaling: $1 + K_V - K_B > 1$ **compresses** $B-V$ relative to $b-v$, while $1 + K_V - K_B < 1$ **expands** $B-V$ relative to $b-v$ (fixed in 2026).
 - **Worked HST-to-Johnson example (slides 132 to 134)**:
+
   $$B - \mathrm{F435W} = -0.066\,(B - V) + 0.002, \qquad V - \mathrm{F555W} = -0.111\,(B - V) + 0.002$$
+
   $$B - V = \frac{\mathrm{F435W} - \mathrm{F555W}}{1 - 0.111 + 0.066} + 0 = \frac{\mathrm{F435W} - \mathrm{F555W}}{0.955}$$
+
   Linear fitting still leaves residuals $< 0.01\text{ mag}$.
 
 Zettels: [[Photometric system conversion and color terms]] (slides 126 to 134).
@@ -199,6 +246,7 @@ Zettels: [[Photometric system conversion and color terms]] (slides 126 to 134).
 ---
 
 ## What changed vs 2025 deck
+
 
 The 2026 deck expanded from 123 to 134 slides (+11 net slides) and fixed several physics, sign, and notation errors from 2025:
 
@@ -217,6 +265,7 @@ The 2026 deck expanded from 123 to 134 slides (+11 net slides) and fixed several
 ---
 
 ## Linked References
+
 
 - [[Observational_Astrophysics_MOC]]
 - [[2026_Magnitude_flux_problems]]

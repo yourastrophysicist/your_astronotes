@@ -22,13 +22,19 @@ Springel presents GADGET-2, a massively parallel cosmological simulation code co
 **Fundamental postulate**: cosmological structure formation is modeled as an $N$-body plus hydrodynamics problem — collisionless dark matter (and stars) evolve under mutual gravity alone, while gas is modeled as a Lagrangian fluid via SPH, with gravity computed to high accuracy across the enormous dynamic range of scales (sub-kpc galaxy interiors to hundreds-of-Mpc cosmological box sizes) using a hybrid method that plays to the strengths of two complementary techniques.
 
 **Tree-PM gravity solver**: long-range gravitational forces are computed efficiently on a mesh via a Particle-Mesh (PM) Fourier method (solving Poisson's equation $\nabla^2\Phi=4\pi G\rho$ via FFT, $\mathcal{O}(N\log N)$ cost), while short-range forces (below a specified splitting scale) are computed via a hierarchical oct-tree (Barnes-Hut) algorithm that groups distant particles into multipole expansions:
+
 $$\Phi(\vec{x}) = \Phi_{\rm PM}(\vec{x}) + \Phi_{\rm tree,short-range}(\vec{x})$$
+
 combining the PM method's efficiency at long range with the tree method's ability to resolve strongly clustered, small-scale structure that would alias on a finite mesh — the "Tree-PM" hybrid, now the standard approach across essentially all modern cosmological gravity solvers.
 
 **SPH gas dynamics**: fluid quantities are estimated at each particle's location by kernel-weighted summation over neighboring particles,
+
 $$\rho_i = \sum_j m_j\,W(|\vec{r}_i-\vec{r}_j|,h_i)$$
+
 where $W$ is a smoothing kernel of scale $h_i$ (adaptively set so each particle has a fixed effective number of neighbors), and the SPH equations of motion follow from a variational (Lagrangian) derivation ensuring simultaneous energy and entropy conservation:
+
 $$\frac{d\vec{v}_i}{dt} = -\sum_j m_j\left(\frac{P_i}{\rho_i^2}+\frac{P_j}{\rho_j^2}+\Pi_{ij}\right)\nabla_iW_{ij}$$
+
 where $\Pi_{ij}$ is an artificial-viscosity term needed to correctly capture shocks (which SPH, as a smooth interpolation scheme, cannot resolve as true discontinuities without added dissipation).
 
 **Adaptive timestepping and domain decomposition**: individual particles are advanced on their own adaptive timesteps (set by local dynamical/Courant conditions) rather than a single global timestep, combined with a space-filling-curve domain decomposition for parallel load balancing across many compute nodes — together enabling the code to efficiently span the enormous dynamic range in density and timescale characteristic of cosmological structure formation (from smooth cosmic-web filaments to dense galactic nuclei).

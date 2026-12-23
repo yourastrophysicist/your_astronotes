@@ -9,9 +9,11 @@ In inverse problems where a continuous parameter vector $\theta \in \mathbb{R}^k
 ## Maximum Likelihood Estimation (MLE)
 
 The likelihood function $L(\theta) \equiv p(D \mid \theta)$ evaluates the probability of obtaining the observed dataset $D$ under varying parameter values $\theta$. The MLE chooses the parameter values that maximize this sampling probability:
+
 $$\hat{\theta}_{\rm MLE} \equiv \arg\max_\theta p(D \mid \theta) = \arg\max_\theta \ln p(D \mid \theta)$$
 
 Setting the gradient of the log-likelihood (the score function $S(\theta)$) to zero yields the likelihood equations:
+
 $$S(\theta) \equiv \nabla_\theta \ln p(D \mid \theta) = 0$$
 
 ### Properties of the MLE
@@ -23,10 +25,13 @@ $$S(\theta) \equiv \nabla_\theta \ln p(D \mid \theta) = 0$$
 ## Maximum A Posteriori Estimation (MAP)
 
 The MAP estimator incorporates prior information $p(\theta)$ via Bayes' theorem:
+
 $$p(\theta \mid D) = \frac{p(D \mid \theta) p(\theta)}{p(D)}$$
+
 $$\hat{\theta}_{\rm MAP} \equiv \arg\max_\theta p(\theta \mid D) = \arg\max_\theta \left[ \ln p(D \mid \theta) + \ln p(\theta) \right]$$
 
 Setting the posterior gradient to zero:
+
 $$\nabla_\theta \ln p(D \mid \theta) + \nabla_\theta \ln p(\theta) = 0$$
 
 ### Decision-Theoretic Foundation

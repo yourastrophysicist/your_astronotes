@@ -67,6 +67,7 @@ both equal-inclination and equal-thickness fringes are products of *thin-film in
 for a fused-silica plate of thickness $d = 10$ mm ($n_f = 1.46$), at $\lambda = 632.8$ nm (HeNe):
 
 at normal incidence ($\theta_t = 0$):
+
 $$\Lambda = 2 \times 1.46 \times 10 \text{ mm} = 29.2 \text{ mm}$$
 
 corresponding to order $m = \Lambda/\lambda = 4.6 \times 10^4$.

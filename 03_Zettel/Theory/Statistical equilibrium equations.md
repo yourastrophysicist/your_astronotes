@@ -7,6 +7,7 @@ in non-LTE plasmas (HII regions, planetary nebulae, AGN narrow-line regions), at
 ## the equation
 
 for each level $i$:
+
 $$n_i \sum_{j \ne i} R_{ij} = \sum_{j \ne i} n_j R_{ji}$$
 
 where $R_{ij}$ is the transition rate from $i$ to $j$ (sum of all processes: radiative, collisional, recombinations into level $i$ from continuum, ...).
@@ -42,6 +43,7 @@ if collisions dominate and detailed balance holds, the SE equations reduce to Bo
 ## why this matters
 
 the line emissivity depends on the **upper-level population**:
+
 $$j_\nu = n_u\,A_{ul}\,h\nu_{ul} \cdot \phi(\nu)/(4\pi)$$
 
 so to predict line strengths in non-LTE, you **must** solve SE rather than just use Boltzmann.

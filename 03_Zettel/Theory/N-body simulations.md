@@ -14,7 +14,9 @@ the professor (course notes, Section 8; Cassata Topic 3, slides 23, 36-54): star
 
 - **the cosmic web:** matter collapses anisotropically into sheets (Zel'dovich pancakes), filaments, and dense virialised nodes (halos) surrounding vast underdense voids.
 - **universal NFW halo profile (Navarro, Frenk & White 1997):** dark-matter halos across all masses follow
+
   $$\rho(r) = \frac{\rho_s}{(r/r_s)(1 + r/r_s)^2}$$
+
   with inner slope $\rho \propto r^{-1}$ and outer slope $\rho \propto r^{-3}$.
 - **calibrated halo mass functions:** simulations (Millennium, Bolshoi) calibrate precision fits (Tinker et al. 2008) improving on Press-Schechter and Sheth-Tormen.
 - **hydrodynamic simulations (IllustrisTNG, EAGLE, SIMBA, FIRE):** add radiative gas cooling, star formation, supernova winds, and AGN feedback (quasar + radio mode) to reproduce the galaxy colour bimodality, stellar mass function, and WHIM baryon budget.

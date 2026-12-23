@@ -91,7 +91,9 @@ Modern stellar kinematics are extracted from galaxy spectra using the **pPXF** m
 1. A linear combination of optimal stellar population templates is constructed to eliminate template mismatch.
 2. The templates are convolved with a Gauss-Hermite parameterized LOSVD.
 3. The fit minimizes a penalized chi-squared.
+
    $$\chi_{\rm pen}^2 = \chi^2 \left( 1 + \lambda^2 \sum_{m=3}^M h_m^2 \right)$$
+
    where the penalty parameter $\lambda$ biases the higher moments toward zero when the observational signal-to-noise ratio is insufficient to justify non-zero skewness or kurtosis.
 
 ---

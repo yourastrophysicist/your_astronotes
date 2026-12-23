@@ -24,12 +24,15 @@ every AO system has three essential pieces:
 ## the Strehl ratio
 
 the headline figure of merit is
+
 $$S \equiv \frac{I_{\rm peak}^{\rm observed}}{I_{\rm peak}^{\rm diffraction-limited}}$$
 
 between $0$ (no correction) and $1$ (perfect). a well-running AO system in the K-band can deliver $S \gtrsim 0.5$. in the visible, $S \sim 0.05$ to $0.15$ is more typical. the wavefront errors are a much larger fraction of $\lambda$.
 
 Marechal approximation:
+
 $$S \approx \exp(-\sigma_\phi^2)$$
+
 with $\sigma_\phi$ the residual wavefront RMS in radians.
 
 ## key limits
@@ -37,7 +40,9 @@ with $\sigma_\phi$ the residual wavefront RMS in radians.
 ### isoplanatic angle
 
 the corrected patch is small. AO sees the wavefront only along the line to the guide star. far from the guide star, the atmospheric path is different, so the correction is wrong.
+
 $$\theta_0 \propto \lambda^{6/5}$$
+
 typical at K-band: $\theta_0 \sim 30''$.
 typical at V-band: $\theta_0 \sim 5''$.
 

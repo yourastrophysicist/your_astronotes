@@ -7,6 +7,7 @@ circular orbits in Schwarzschild are the GR generalisation of Kepler's circular 
 ## the orbital frequency
 
 for a circular orbit at radius $r$ in Schwarzschild, the orbital angular frequency $\Omega = d\phi/dt$ satisfies:
+
 $$\boxed{\, \Omega^2 = \frac{GM}{r^3} \,}$$
 
 **exactly the Kepler formula**, despite the GR setting. this is a famous coincidence: the Newtonian relation between orbital period and radius holds in Schwarzschild without modification (when expressed in coordinate time + Schwarzschild $r$).
@@ -14,15 +15,19 @@ $$\boxed{\, \Omega^2 = \frac{GM}{r^3} \,}$$
 ## the derivation
 
 from the geodesic equation in the equatorial plane, with $r =$ const:
+
 $$\ddot t = 0, \quad \ddot r = 0$$
 
 the radial equation:
+
 $$\ddot r + \Gamma^r{}_{tt}\dot t^2 + \Gamma^r{}_{\phi\phi}\dot\phi^2 = 0$$
 
 with $\Gamma^r{}_{tt} = (GM/r^2)(1 - 2GM/r)$ and $\Gamma^r{}_{\phi\phi} = -(r - 2GM)\sin^2\theta$ (in equatorial $\theta = \pi/2$, $\sin^2\theta = 1$):
+
 $$\frac{GM}{r^2}\!\left(1 - \frac{2GM}{r}\right)\dot t^2 = (r - 2GM)\dot\phi^2$$
 
 dividing:
+
 $$\frac{\dot\phi^2}{\dot t^2} = \frac{GM}{r^3}$$
 
 so $\Omega^2 = GM/r^3$ in coordinate time.
@@ -30,6 +35,7 @@ so $\Omega^2 = GM/r^3$ in coordinate time.
 ## ISCO - innermost stable circular orbit
 
 at $r < 6GM$, circular orbits become **unstable** (perturbations grow exponentially). the innermost **stable** circular orbit:
+
 $$\boxed{\, r_{\rm ISCO} = 6 GM \,}$$
 
 at ISCO:

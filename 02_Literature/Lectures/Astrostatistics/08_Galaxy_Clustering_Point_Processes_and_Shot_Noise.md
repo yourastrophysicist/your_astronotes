@@ -4,6 +4,7 @@ title: "08_Galaxy_Clustering_Point_Processes_and_Shot_Noise"
 ---
 # Galaxy Clustering, Point Processes, and Shot Noise
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -13,11 +14,12 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
 ## Large Scale Structure as a Stochastic Point Process
 
+
 While the cosmic microwave background represents a continuous, diffuse two-dimensional temperature field, large-scale structure (LSS) observations map the three-dimensional cosmic web through discrete tracers. Galaxy surveys (such as the Sloan Digital Sky Survey, the Dark Energy Spectroscopic Instrument, and the Euclid mission) record the celestial coordinates $(\alpha, \delta)$ and spectroscopic redshifts $z$ of millions of individual galaxies, quasars, and Lyman-alpha absorption systems.
 
 Because galaxies are discrete entities rather than a continuous fluid, the observational data must be formulated mathematically within the framework of stochastic spatial point processes.
 
-Let $\{\boldsymbol{x}_1, \boldsymbol{x}_2, \dots, \boldsymbol{x}_N\}$ denote the three-dimensional spatial coordinates of $N$ observed galaxies residing in an observational survey volume $V$. The microscopic galaxy number density field is represented as a sum of three-dimensional Dirac delta functions
+Let $\\{\boldsymbol{x}_1, \boldsymbol{x}_2, \dots, \boldsymbol{x}_N\\}$ denote the three-dimensional spatial coordinates of $N$ observed galaxies residing in an observational survey volume $V$. The microscopic galaxy number density field is represented as a sum of three-dimensional Dirac delta functions
 
 $$n(\boldsymbol{x}) \equiv \sum_{i=1}^N \delta_D(\boldsymbol{x} - \boldsymbol{x}_i)$$
 
@@ -30,6 +32,7 @@ In an idealized homogeneous universe without selection boundaries, $\bar{n}$ is 
 ---
 
 ## The Galaxy Density Contrast and Linear Bias
+
 
 The primary cosmological observable is not the absolute number density, but the fractional spatial fluctuation about the background mean, known as the galaxy density contrast
 
@@ -51,6 +54,7 @@ where $\delta_m(\boldsymbol{x}) \equiv \frac{\rho_m(\boldsymbol{x}) - \bar{\rho}
 
 ## The Spatial Two-Point Correlation Function $\xi(r)$
 
+
 Under the assumption of statistical homogeneity and isotropy, the two-point spatial clustering of galaxies depends purely on the scalar separation distance $r = \lvert \boldsymbol{x}_1 - \boldsymbol{x}_2\rvert$.
 
 The spatial two-point correlation function $\xi(r)$ is defined as the ensemble covariance of the density contrast field
@@ -59,9 +63,11 @@ $$\xi(r) \equiv \langle \delta_g(\boldsymbol{x}) \, \delta_g(\boldsymbol{x} + \b
 
 ### Physical Interpretation and Landy-Szalay Estimation
 
+
 Physically, $\xi(r)$ measures the excess probability, above an unclustered Poisson random distribution, of discovering a galaxy in an infinitesimal volume element $dV_2$ at a distance $r$ from another galaxy residing in volume element $dV_1$
 
 $$dP = \bar{n}^2 \left[ 1 + \xi(r) \right] dV_1 \, dV_2$$
+
 - If $\xi(r) = 0$, galaxies are distributed purely at random without spatial correlations.
 - If $\xi(r) > 0$, galaxies cluster attractively, showing positive correlation.
 - If $\xi(r) < 0$, galaxies exhibit anticorrelation or avoidance.
@@ -76,6 +82,7 @@ where $DD(r)$ is the normalized number of data-data galaxy pairs with separation
 
 ## The Three-Dimensional Galaxy Power Spectrum $P_g(k)$
 
+
 In theoretical cosmology, perturbation equations and gravitational growth are diagonal in Fourier space.
 
 Define the Fourier transform of the galaxy density contrast field
@@ -89,6 +96,7 @@ $$\langle \delta_g(\boldsymbol{k}) \, \delta_g^*(\boldsymbol{k}') \rangle = (2\p
 Statistical isotropy further ensures that the power spectrum depends solely on the scalar wavenumber magnitude $k = \lvert \boldsymbol{k}\rvert$, meaning $P_g(\boldsymbol{k}) = P_g(k)$.
 
 ### The Wiener-Khinchin Theorem
+
 
 The real-space correlation function $\xi(r)$ and the Fourier-space power spectrum $P_g(k)$ form a Fourier transform pair.
 
@@ -106,9 +114,11 @@ A prominent physical feature in both functions is the Baryon Acoustic Oscillatio
 
 ## Discreteness and Poisson Shot Noise
 
+
 Because an astronomical catalog records discrete galaxies rather than a smooth density fluid, the empirical power spectrum contains an unavoidable discreteness contribution known as Poisson shot noise.
 
 ### Derivation of the $1/\bar{n}$ Shot Noise Term
+
 
 Consider the product of microscopic density fields at two distinct points $\boldsymbol{x}$ and $\boldsymbol{x}'$
 
@@ -144,6 +154,7 @@ This fundamental result establishes the two regimes of large-scale structure obs
 
 ## The Feldman-Kaiser-Peacock (FKP) Weighting Scheme
 
+
 In any realistic spectroscopic galaxy survey, the selection function $\bar{n}(\boldsymbol{r})$ is strongly non-uniform, dropping off steeply as redshift $z$ increases.
 
 Feldman, Kaiser, and Peacock (1994) addressed the question of how to assign a spatial weight $w(\boldsymbol{r})$ to each volume element in order to minimize the fractional variance of the estimated power spectrum.
@@ -168,6 +179,7 @@ The FKP weight provides an optimal trade-off
 
 ## Redshift Space Distortions (RSD) and Geometric Anisotropy
 
+
 In spectroscopic surveys, the radial distance to a galaxy is inferred from its observed redshift $z$. However, observed redshifts include not only cosmological Hubble expansion, but also the line-of-sight component of the galaxy peculiar velocity $v_\parallel \equiv \boldsymbol{v} \cdot \hat{\boldsymbol{r}}$ driven by local gravitational potentials
 
 $$c z = H(z) r_\parallel + v_\parallel(\boldsymbol{r})$$
@@ -177,7 +189,7 @@ This Doppler displacement maps galaxies from real space into redshift space, dis
 Redshift space distortions introduce distinct physical signatures
 1. The Kaiser Effect (Large Scales) - galaxies participate in coherent gravitational bulk flows, falling inward toward massive overdensities. This coherent motion compresses structures along the line of sight in redshift space, enhancing clustering power. In linear theory, the redshift-space power spectrum becomes anisotropic
 
-$$P_s(\boldsymbol{k}) = \left( 1 + \beta \mu_{\boldsymbol{k}}^2 \right)^2 P_r(k)$$
+   $$P_s(\boldsymbol{k}) = \left( 1 + \beta \mu_{\boldsymbol{k}}^2 \right)^2 P_r(k)$$
 
 where $\mu_{\boldsymbol{k}} \equiv \hat{\boldsymbol{k}} \cdot \hat{\boldsymbol{r}} = \cos\theta$, and $\beta \equiv f / b$ is the redshift space distortion parameter, depending on the linear growth rate $f \equiv \frac{d\ln D}{d\ln a} \approx \Omega_m(z)^{0.55}$. Measuring this quadrupole anisotropy provides a direct test of general relativity.
 2. The Finger-of-God Effect (Small Scales) - inside virialized galaxy clusters, random thermal orbital velocities reach $\sim 1000 \, \text{km/s}$. These random velocities smear structures along the line of sight into elongated radial fingers, damping high-$k$ power.
@@ -188,18 +200,16 @@ Modeling both linear Kaiser amplification and non-linear Finger-of-God damping i
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[06_Fisher_Information_Matrix_Cramer_Rao_Bound_and_Survey_Forecasting]] - Fisher matrix forecasting for galaxy clustering surveys
 - [[07_CMB_Power_Spectrum_Likelihood_Analysis_and_Cosmic_Variance]] - Comparison between 2D CMB angular power spectra and 3D galaxy power spectra
 - [[09_Bayesian_Hierarchical_Models_for_Type_Ia_Supernovae]] - Point source distance measurements in inhomogeneous universes
 
-
-
 ## Linked References
+
 
 - [[Feldman-Kaiser-Peacock optimal weighting for galaxy surveys]]
 - [[Galaxy power spectrum and Poisson shot noise]]
 - [[Spatial two-point correlation function and Landy-Szalay estimator]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

@@ -49,6 +49,7 @@ consequence: spiral arms appear brilliantly bright because they are lit up by sh
 in the solar neighborhood ($R_0 \approx 8$ kpc, $V_0 \approx 220$ km/s), Jan Oort (1927) derived the radial velocity $v_r$ and proper motion $\mu_l$ of stars relative to the Sun:
 
 $$v_r = A \, d \, \sin(2l) \, \cos^2 b$$
+
 $$v_t = [A \, \cos(2l) + B] \, d \, \cos b$$
 
 where $l$ is Galactic longitude, $d$ is distance, and $A$ and $B$ are the fundamental **Oort Constants**:
@@ -56,6 +57,7 @@ where $l$ is Galactic longitude, $d$ is distance, and $A$ and $B$ are the fundam
 ![milkyway-29](../../assets/images/milkyway-29.png)
 
 $$\boxed{\, A \equiv -\frac{1}{2} R_0 \left(\frac{d\Omega}{dR}\right)_0 = \frac{1}{2} \left(\frac{V_0}{R_0} - \left.\frac{dV}{dR}\right\rvert_0\right) \approx +15 \text{ km s}^{-1}\text{ kpc}^{-1} \,}$$
+
 $$\boxed{\, B \equiv -\frac{1}{2} \left[R_0 \left(\frac{d\Omega}{dR}\right)_0 + 2\Omega_0\right] = -\frac{1}{2} \left(\frac{V_0}{R_0} + \left.\frac{dV}{dR}\right\rvert_0\right) \approx -12 \text{ km s}^{-1}\text{ kpc}^{-1} \,}$$
 
 ![milkyway-30](../../assets/images/milkyway-30.png)
@@ -74,9 +76,11 @@ using radio 21 cm observations of neutral hydrogen (HI), astronomers map the rot
 ![milkyway-31](../../assets/images/milkyway-31.png)
 
 along a line of sight at Galactic longitude $l$, the distance from the Galactic Center is $R^2 = R_0^2 + d^2 - 2 R_0 d \cos l$. the closest approach to the center is the **tangent point**, where the line of sight is strictly tangent to the circular orbit:
+
 $$R_{\text{min}} = R_0 \sin l$$
 
 at this tangent point, the entire circular velocity vector points directly toward or away from the Sun, producing the **maximum radial velocity** $v_{r,\text{max}}$ along that sightline:
+
 $$\boxed{\, V(R) = v_{r,\text{max}} + V_0 \sin l \,}$$
 
 by measuring $v_{r,\text{max}}(l)$ as a function of Galactic longitude $l$, radio astronomers directly trace the complete rotation curve $V(R)$ from $R \sim 2$ kpc out to $R_0 = 8$ kpc.

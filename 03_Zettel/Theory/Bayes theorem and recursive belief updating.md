@@ -32,13 +32,17 @@ Under the Bayesian interpretation established by Richard T. Cox (1946) and E. T.
 Let $H$ denote a physical hypothesis, and let $D$ denote an observed dataset. Both propositions depend on background information and assumptions $I$.
 
 By the Boolean commutativity of logical conjunction:
+
 $$(H \wedge D) \equiv (D \wedge H)$$
 
 Applying the product rule of probability to both sides:
+
 $$P(H, D \mid I) = P(H \mid D, I) P(D \mid I)$$
+
 $$P(D, H \mid I) = P(D \mid H, I) P(H \mid I)$$
 
 Equating the two expressions and solving for the conditional posterior probability $P(H \mid D, I)$:
+
 $$P(H \mid D, I) = \frac{P(D \mid H, I) P(H \mid I)}{P(D \mid I)}$$
 
 ---
@@ -50,7 +54,9 @@ $$\underbrace{P(\theta \mid D, I)}_{\text{Posterior}} = \frac{\overbrace{P(D \mi
 1. **Prior Probability $P(\theta \mid I)$**: Represents the state of knowledge or degree of plausibility assigned to parameters $\theta$ prior to incorporating the new data $D$.
 2. **Likelihood Function $\mathcal{L}(\theta) \equiv P(D \mid \theta, I)$**: Evaluates the probability of observing the specific data realization $D$ under the forward generative physical model parameterized by $\theta$.
 3. **Marginal Likelihood (Bayesian Evidence) $\mathcal{Z} \equiv P(D \mid I)$**: The multidimensional normalising constant ensuring $\int P(\theta \mid D, I) d\theta = 1$:
+
    $$\mathcal{Z} = \int_{\Omega_\theta} P(D \mid \theta, I) P(\theta \mid I) d^N\theta$$
+
 4. **Posterior Probability $P(\theta \mid D, I)$**: The complete updated probability density function over parameters $\theta$, synthesizing prior information with the empirical data.
 
 ---
@@ -60,12 +66,15 @@ $$\underbrace{P(\theta \mid D, I)}_{\text{Posterior}} = \frac{\overbrace{P(D \mi
 A vital property of Bayesian inference is recursive learning across sequential datasets:
 
 Suppose an astronomer observes dataset $D_1$. The posterior becomes:
+
 $$P(\theta \mid D_1, I) \propto P(D_1 \mid \theta, I) P(\theta \mid I)$$
 
 When a second, independent dataset $D_2$ is observed (for example, combining Planck CMB observations with Dark Energy Survey galaxy clustering):
+
 $$P(\theta \mid D_1, D_2, I) = \frac{P(D_2 \mid \theta, D_1, I) P(\theta \mid D_1, I)}{P(D_2 \mid D_1, I)}$$
 
 Assuming data conditional independence $P(D_2 \mid \theta, D_1, I) = P(D_2 \mid \theta, I)$:
+
 $$P(\theta \mid D_1, D_2, I) \propto P(D_2 \mid \theta, I) \times \left[ P(D_1 \mid \theta, I) P(\theta \mid I) \right]$$
 
 Thus, **today's posterior is tomorrow's prior**. The order in which independent datasets are processed is commutative and irrelevant to the final state of knowledge, satisfying Cox's Third Desideratum of consistency.

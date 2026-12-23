@@ -16,7 +16,9 @@ with:
 - $\sigma_{\rm RN}^2$: read-noise variance per pixel per readout.
 
 in Cassata's 2026 notation (`Npix`, `s`, `Sky`, `Dark`, `RON`, `SPN`), including residual **spatial pattern noise (SPN)** and writing $N_{\rm pix} \approx \pi (r_{\rm ap}/\text{scale})^2$:
+
 $$\boxed{\, \mathrm{SNR} = \frac{s\,t}{\sqrt{\,N_{\rm pix}\,\mathrm{RON}^2 + N_{\rm pix}\,\mathrm{Dark}\,t + s\,t + N_{\rm pix}\,S_{\rm sky}\,t + \bigl[\mathrm{SPN}\cdot(N_{\rm pix}\,S_{\rm sky} + s)\,t\bigr]^2\,}} \,}$$
+
 where $S_{\rm sky} = 10^{-0.4(\mu_{\rm sky} - \mathrm{ZP})}\cdot\text{scale}^2$ and $s = 10^{-0.4(m_\ast - \mathrm{ZP})}$ (in $\text{e}^-/\text{s}$, assuming $g = 1\text{ e}^-/\text{ADU}$ if rates are quoted in ADU). for $N_{\rm exp}$ independent exposures of total time $t$, replace $N_{\rm pix}\mathrm{RON}^2$ by $N_{\rm exp} N_{\rm pix}\mathrm{RON}^2$.
 
 Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 20 to 30). Worked problems: [[2026_Detectors_SNR_problems]] (Problems 1 to 5), [[2026_Magnitude_flux_problems]] (Question 5).
@@ -28,30 +30,47 @@ every exposure-time calculator on every observatory's website is running this ca
 depending on which term in the noise dominates, SNR scales differently with $t$:
 
 ### source-limited
+
 $$N_* \gg n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)$$
+
 $$\mathrm{SNR} \approx \sqrt{N_*} = \sqrt{R_*\, t}\quad\Rightarrow\quad \mathrm{SNR} \propto \sqrt{t}$$
+
 to double SNR, $4\times$ exposure time. typical for bright stars, photometric standards.
 
 ### sky-limited
+
 $$n_{\rm pix} N_{\rm sky} \gg N_*\,,\, N_d\,,\, \sigma_{\rm RN}^2$$
+
 $$\mathrm{SNR} \approx \frac{N_*}{\sqrt{n_{\rm pix} N_{\rm sky}}} = \frac{R_*\, t}{\sqrt{n_{\rm pix} R_{\rm sky}\, t}} = R_*\sqrt{\frac{t}{n_{\rm pix} R_{\rm sky}}}$$
+
 $$\mathrm{SNR} \propto \sqrt{t}$$
+
 the typical regime for faint extragalactic and faint-star science. SNR still grows as $\sqrt{t}$ but with a worse prefactor than source-limited.
 
 ### read-noise-limited
+
 $$\sigma_{\rm RN}^2 \gg N_{\rm sky}, N_d$$
+
 (typical for short exposures, NIR with cold instrument, narrow-band imaging, photon-counting):
+
 $$\mathrm{SNR} \approx \frac{N_*}{\sqrt{n_{\rm pix}}\,\sigma_{\rm RN}} = \frac{R_*\, t}{\sqrt{n_{\rm pix}}\,\sigma_{\rm RN}}$$
+
 $$\mathrm{SNR} \propto t$$
+
 crucially, **SNR scales linearly with $t$** here, not $\sqrt{t}$. consequence: for $K$ short exposures of total time $t$:
+
 $$\mathrm{SNR}_K \approx \frac{R_*\, t}{\sqrt{K\, n_{\rm pix}}\,\sigma_{\rm RN}}$$
+
 which is $\sqrt{K}$ **worse** than one long exposure of duration $t$.
 
 **this is why you take long exposures**: in the read-noise-limited regime, fewer reads = more SNR for the same total integration time. limit: avoid saturating the brightest sources, avoid cosmic-ray pile-up.
 
 ### SPN-limited (very long exposures)
+
 $$\bigl[\mathrm{SPN}\cdot(N_{\rm pix}\,S_{\rm sky} + s)\,t\bigr]^2 \gg N_{\rm pix}\,\mathrm{RON}^2 + (s + N_{\rm pix}\,S_{\rm sky} + N_{\rm pix}\,\mathrm{Dark})\,t$$
+
 $$\mathrm{SNR} \to \frac{s}{\mathrm{SPN}\cdot(s + N_{\rm pix}\,S_{\rm sky})} = \text{const}$$
+
 at large $t$, SPN grows linearly with $t$ just like the signal, so $t$ cancels and SNR saturates at a hard ceiling (for bright sources $s \gg N_{\rm pix} S_{\rm sky}$, $\mathrm{SNR} \to 1/\mathrm{SPN}$; for faint sky-dominated sources, it sets a time-independent limiting magnitude floor). see [[Spatial pattern noise and its mitigation]] and [[2026_Detectors_SNR_problems]] (Problems 3 and 5).
 
 ![obs26 ccd-27](../../assets/images/obs26_ccd-27.png)
@@ -66,7 +85,7 @@ target: galaxy with $R_\ast = 5$ e$^-$/s, $R_{\rm sky} = 10$ e$^-$/s/pix, $D = 0
 - $N_d = 6$
 - $\sigma_{\rm RN}^2 = 25$
 
-$$\mathrm{SNR} = \frac{3000}{\sqrt{3000 + 20 \cdot (6000 + 6 + 25)}} = \frac{3000}{\sqrt{123\,620}} \approx 8.5$$
+  $$\mathrm{SNR} = \frac{3000}{\sqrt{3000 + 20 \cdot (6000 + 6 + 25)}} = \frac{3000}{\sqrt{123\,620}} \approx 8.5$$
 
 interpretation: sky-limited (sky $\gg$ source, $20 \times 6000 \gg 3000$). doubling SNR requires $\sim 4\times$ time, or smaller aperture, or darker sky.
 

@@ -9,6 +9,7 @@ two limiting cases for hydrogen recombination cascades, distinguished by what ha
 all photons (including Lyman lines and the Lyman continuum) escape freely. each recombination cascades through some path of allowed transitions, emitting one photon at each step until reaching the ground state.
 
 recombination coefficient (sum of recombinations to all levels):
+
 $$\alpha_A(T_e) \approx 4.2 \times 10^{-13}\,\text{cm}^3\,\text{s}^{-1}\,\text{at } T_e = 10^4\,\text{K}$$
 
 valid in **very thin gas**: e.g. very dilute intergalactic medium, ISM through which Lyman alpha can escape over $\sim$ kpc paths.
@@ -20,6 +21,7 @@ in real HII regions, the gas is **optically thick to Lyman lines** (because $n$=
 so any photon emitted in a Lyman transition is re-absorbed in the gas, exciting another H atom which then re-emits. the net effect: **direct recombinations to ground state** count as zero (they would just produce a Lyman continuum photon that re-ionises somewhere else, no net change in ionisation state).
 
 recombination coefficient excludes direct-to-ground:
+
 $$\alpha_B(T_e) \approx 2.6 \times 10^{-13}\,\text{cm}^3\,\text{s}^{-1}\,\text{at } T_e = 10^4\,\text{K}$$
 
 so $\alpha_B \approx 0.6 \cdot \alpha_A$.

@@ -24,11 +24,15 @@ $$I_\nu(0, \mu) = I_\nu(\tau_{\text{max}}, \mu) e^{-\tau_{\text{max}}/\mu} + \in
 individual spectral lines undergo distinct broadening mechanisms:
 1. **Natural (lifetime) & Collisional (pressure) broadening**:
    quantum uncertainty and molecular collisions perturb energy levels, producing a **Lorentz profile**:
+
    $$\phi_L(\nu) = \frac{1}{\pi} \frac{\gamma_L}{(\nu - \nu_0)^2 + \gamma_L^2}$$
+
    with wide power-law wings $\propto (\nu - \nu_0)^{-2}$.
 2. **Thermal Doppler broadening**:
    Maxwellian velocity distribution of gas molecules produces a **Doppler Gaussian profile**:
+
    $$\phi_D(\nu) = \frac{1}{\sqrt{\pi} \Delta\nu_D} \exp\left( -\frac{(\nu - \nu_0)^2}{\Delta\nu_D^2} \right), \quad \Delta\nu_D = \frac{\nu_0}{c}\sqrt{\frac{2 k_B T}{m}}$$
+
    dominating the narrow line core.
 
 ## the voigt profile
@@ -46,15 +50,23 @@ evaluated in atmospheric codes (TauREx, petitRADTRANS) via the Faddeeva function
 ## as taught on 2026-11-03 (slides 56 to 60 of POD_CA26 Lecture 4, after Liou)
 
 in a plane-parallel atmosphere only the vertical direction varies. with the normal optical depth measured **downward** from the top, $\tau = \int_z^\infty k\rho\,dz'$, and $\mu = \cos\theta$ from the upward normal,
+
 $$\mu\frac{dI(\tau;\mu,\phi)}{d\tau} = I(\tau;\mu,\phi) - J(\tau;\mu,\phi).$$
+
 for a finite atmosphere between $\tau = 0$ (top) and $\tau = \tau^\ast$ (bottom):
 - **upward** ($\mu > 0$), multiply by $e^{-\tau/\mu}$ and integrate from $\tau$ to $\tau^\ast$,
-$$I(\tau;\mu,\phi) = I(\tau^*;\mu,\phi)\,e^{-(\tau^*-\tau)/\mu} + \int_\tau^{\tau^*} J(\tau';\mu,\phi)\,e^{-(\tau'-\tau)/\mu}\,\frac{d\tau'}{\mu}.$$
+
+  $$I(\tau;\mu,\phi) = I(\tau^*;\mu,\phi)\,e^{-(\tau^*-\tau)/\mu} + \int_\tau^{\tau^*} J(\tau';\mu,\phi)\,e^{-(\tau'-\tau)/\mu}\,\frac{d\tau'}{\mu}.$$
+
 - **downward**, replace $\mu$ by $-\mu$ and integrate from 0 to $\tau$,
-$$I(\tau;-\mu,\phi) = I(0;-\mu,\phi)\,e^{-\tau/\mu} + \int_0^{\tau} J(\tau';-\mu,\phi)\,e^{-(\tau-\tau')/\mu}\,\frac{d\tau'}{\mu}.$$
+
+  $$I(\tau;-\mu,\phi) = I(0;-\mu,\phi)\,e^{-\tau/\mu} + \int_0^{\tau} J(\tau';-\mu,\phi)\,e^{-(\tau-\tau')/\mu}\,\frac{d\tau'}{\mu}.$$
+
 - **emergent at the top** ($\tau = 0$), surface term plus atmosphere,
-$$I(0;\mu,\phi) = I(\tau^*;\mu,\phi)\,e^{-\tau^*/\mu} + \int_0^{\tau^*}J(\tau';\mu,\phi)\,e^{-\tau'/\mu}\,\frac{d\tau'}{\mu},$$
-and **at the bottom** ($\tau = \tau^\ast$), $I(\tau^\ast;-\mu,\phi) = I(0;-\mu,\phi)\,e^{-\tau^\ast/\mu} + \int_0^{\tau^\ast}J(\tau';-\mu,\phi)\,e^{-(\tau^\ast-\tau')/\mu}\,d\tau'/\mu$.
+
+  $$I(0;\mu,\phi) = I(\tau^*;\mu,\phi)\,e^{-\tau^*/\mu} + \int_0^{\tau^*}J(\tau';\mu,\phi)\,e^{-\tau'/\mu}\,\frac{d\tau'}{\mu},$$
+
+  and **at the bottom** ($\tau = \tau^\ast$), $I(\tau^\ast;-\mu,\phi) = I(0;-\mu,\phi)\,e^{-\tau^\ast/\mu} + \int_0^{\tau^\ast}J(\tau';-\mu,\phi)\,e^{-(\tau^\ast-\tau')/\mu}\,d\tau'/\mu$.
 
 slide 60 drops the minus signs in the top exponentials and writes the bottom boundary term as $I(\tau^\ast;-\mu,\phi)$, it must be $I(0;-\mu,\phi)$, the downward light entering at the top (my check, follows from the downward solution above). with $J = B(T)$ the emergent formula is the one at the top of this zettel.
 

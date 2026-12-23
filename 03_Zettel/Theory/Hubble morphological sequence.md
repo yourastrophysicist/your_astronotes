@@ -14,10 +14,14 @@ the Hubble morphological sequence, first formulated by Edwin Hubble (1926, 1936 
 ### 1. elliptical galaxies (E0 to E7)
 elliptical galaxies appear as smooth, featureless spheroids characterized by elliptical isophotes with no visible disks, dust lanes, or spiral structures.
 - **mathematical ellipticity** -
+
   $$\epsilon \equiv 1 - \frac{b}{a}$$
+
   where $a$ is the semi-major axis and $b$ is the semi-minor axis of the projected elliptical isophote.
 - **Hubble ellipticity class number** - the integer index $n$ in the designation $\text{E}n$ is defined by -
+
   $$n = 10 \, \epsilon = 10 \left( 1 - \frac{b}{a} \right)$$
+
   rounded to the nearest integer.
   - an E0 galaxy appears circular on the sky ($b/a = 1 \implies n = 0$).
   - an E7 galaxy represents the maximum observed flattening ($b/a = 0.3 \implies n = 7$).

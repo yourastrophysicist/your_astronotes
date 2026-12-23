@@ -18,25 +18,36 @@ the professor (notes Section 0, pp. 0.10-0.11; Rodighiero slides, Chapter 0, sli
 assumptions: homogeneous dust of density $\rho(t)$; an observer O taken as origin ("this is very arbitrary"); a shell of test particles at proper distance $x = a(t)\,r$, $r$ comoving.
 
 1. **Gauss's theorem.** the shell feels only the mass inside $x$, "will not be affected by all the rest of the surrounding universe":
-$$\mathbf F = m\ddot{\mathbf x} = -\frac{G m \rho V\,\mathbf x}{x^3} = -\frac{4\pi G m\rho\,\mathbf x}{3}$$
+
+   $$\mathbf F = m\ddot{\mathbf x} = -\frac{G m \rho V\,\mathbf x}{x^3} = -\frac{4\pi G m\rho\,\mathbf x}{3}$$
+
 2. **comoving coordinates**, $\mathbf x = a\,\mathbf r$ with $\mathbf r$ fixed:
-$$\ddot a(t)\,\mathbf r = -\frac{4\pi G\rho(t)\,a(t)\,\mathbf r}{3}$$
+
+   $$\ddot a(t)\,\mathbf r = -\frac{4\pi G\rho(t)\,a(t)\,\mathbf r}{3}$$
+
 3. **mass conservation**, $\rho(t) = \rho_0\,a(t)^{-3}$:
-$$\ddot a(t) = -\frac{4\pi G\rho(t)a(t)}{3} = -\frac{4\pi}{3}G\rho_0\,a(t)^{-2}$$
-the "dynamical equation" of slide 15.
+
+   $$\ddot a(t) = -\frac{4\pi G\rho(t)a(t)}{3} = -\frac{4\pi}{3}G\rho_0\,a(t)^{-2}$$
+
+   the "dynamical equation" of slide 15.
 4. **first integral** (multiply by $2\dot a$ and integrate in time; this step is implicit in the notes):
-$$\frac{d}{dt}\dot a^2 = -\frac{8\pi}{3}G\rho_0\,\frac{\dot a}{a^2} = \frac{d}{dt}\left(\frac{8\pi}{3}\frac{G\rho_0}{a}\right)$$
+
+   $$\frac{d}{dt}\dot a^2 = -\frac{8\pi}{3}G\rho_0\,\frac{\dot a}{a^2} = \frac{d}{dt}\left(\frac{8\pi}{3}\frac{G\rho_0}{a}\right)$$
+
 5. **the Friedmann law**, with $-kc^2$ the integration constant:
-$$\boxed{\,\dot a^2(t) = \frac{8\pi}{3}G\rho_0\,a(t)^{-1} - k c^2\,}$$
+
+   $$\boxed{\,\dot a^2(t) = \frac{8\pi}{3}G\rho_0\,a(t)^{-1} - k c^2\,}$$
 
 dividing by $a^2$ and using $\rho = \rho_0 a^{-3}$ it is the familiar $H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$. slide 16 labels it "energy conservation".
 
 ## the same result from energy
 
 for a test mass $m$ on a comoving sphere of radius $R = a\,r_0$, enclosing $M = \frac{4\pi}{3}\rho R^3$:
+
 $$E = \frac{1}{2}m\dot R^2 - \frac{GMm}{R} = \frac{1}{2}m\dot R^2 - \frac{4\pi}{3}G\rho R^2 m$$
 
 dividing by $\frac{1}{2}mR^2$ and identifying $-2E/(m r_0^2) = kc^2$:
+
 $$\left(\frac{\dot a}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}$$
 
 ## the constant $k$

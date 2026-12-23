@@ -151,13 +151,16 @@ so **conservation of stress-energy follows from coordinate invariance**. it is b
 worth memorizing:
 
 - **scalar field** $\phi$ with potential $V(\phi)$:
-$$T_{\mu\nu} = \nabla_\mu \phi \nabla_\nu \phi - \tfrac12 g_{\mu\nu}(\nabla^\rho \phi \nabla_\rho \phi + 2V)$$
+
+  $$T_{\mu\nu} = \nabla_\mu \phi \nabla_\nu \phi - \tfrac12 g_{\mu\nu}(\nabla^\rho \phi \nabla_\rho \phi + 2V)$$
 
 - **electromagnetic field**:
-$$T_{\mu\nu} = F_{\mu\rho}F_\nu{}^\rho - \tfrac14 g_{\mu\nu} F^{\rho\sigma}F_{\rho\sigma}$$
+
+  $$T_{\mu\nu} = F_{\mu\rho}F_\nu{}^\rho - \tfrac14 g_{\mu\nu} F^{\rho\sigma}F_{\rho\sigma}$$
 
 - **perfect fluid** with energy density $\rho$, pressure $p$, four-velocity $U^\mu$:
-$$\boxed{\,T_{\mu\nu} = (\rho + p) U_\mu U_\nu + p\,g_{\mu\nu}\,}$$
+
+  $$\boxed{\,T_{\mu\nu} = (\rho + p) U_\mu U_\nu + p\,g_{\mu\nu}\,}$$
 
 the perfect fluid is the workhorse of cosmology. it is what $T_{\mu\nu}$ looks like for the bulk content of the universe (matter, radiation, dark energy). all of Q18 - derive the acceleration equation through Q20 - matter plus radiation universe uses this form.
 

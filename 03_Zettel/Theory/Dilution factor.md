@@ -7,8 +7,11 @@ in low-density gas illuminated by a distant star, the radiation field is **geome
 ## the geometry
 
 at distance $r$ from a star of radius $R_\star$, the radiation field drops as $(R_\star/r)^2$. specifically, the **mean intensity** $J_\nu$ at a point in vacuum surrounding a uniformly bright sphere is:
+
 $$J_\nu(r) = \frac{1}{4\pi}\int I_\nu d\Omega = W(r)\,B_\nu(T_\star)$$
+
 with the **dilution factor**:
+
 $$\boxed{\, W(r) = \frac{1}{2}\left[1 - \sqrt{1 - (R_\star/r)^2}\right] \,}$$
 
 at $r \gg R_\star$: $W \approx (R_\star/r)^2/4$, dropping as the inverse-square law.
@@ -22,6 +25,7 @@ far from the star, the star subtends a small solid angle, and most of the sky is
 ## consequence for line emission
 
 photoexcitation rate of a line at distance $r$ from the star:
+
 $$R_{\rm photo} = W(r)\,\frac{4\pi B_\nu(T_\star)}{h\nu}\,\sigma_{\rm photo}$$
 
 so photoexcitation is suppressed by $W$ at large $r$. consequence: **far from the central star, photoexcitation is negligible** compared to local processes (collisions, recombination cascades). this is exactly the regime of HII regions and PNe at significant radial distance.
@@ -31,6 +35,7 @@ at the surface or just above ($r \sim R_\star$ to $\sim 10\,R_\star$), photoexci
 ## the dilute Boltzmann distribution
 
 a simple result: in pure resonance scattering with photoexcitation only (no collisions), the population balance gives a **dilute Boltzmann distribution**:
+
 $$\frac{n_u}{n_l} = \frac{g_u}{g_l}\,W \cdot e^{-h\nu/k_BT_\star}$$
 
 at $W = 1$ (full source), this is the LTE ratio at the source temperature. at $W \ll 1$ (dilute), suppression by $W$ relative to LTE.

@@ -7,9 +7,11 @@ a gravitational wave in TT gauge has **two physical polarisations**, $h_+$ and $
 ## the polarisation tensor
 
 for a GW propagating in the $z$ direction, the metric perturbation in TT gauge is:
+
 $$h_{ij}^{TT}(z, t) = h_+(t - z)\,e^+_{ij} + h_\times(t - z)\,e^\times_{ij}$$
 
 with **polarisation tensors**:
+
 $$e^+_{ij} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & -1 & 0 \\ 0 & 0 & 0 \end{pmatrix}, \quad e^\times_{ij} = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$$
 
 both: traceless, transverse to $\hat z$, symmetric.
@@ -17,6 +19,7 @@ both: traceless, transverse to $\hat z$, symmetric.
 ## what they do to test masses
 
 a small ring of free-falling test masses initially in the $xy$-plane, at separations $\xi^i$ from a centre. under a passing GW, the geodesic deviation equation gives:
+
 $$\ddot \xi_i = \tfrac{1}{2}\ddot h_{ij}^{TT}\,\xi^j$$
 
 ### $h_+$ effect
@@ -27,7 +30,7 @@ oscillating: at one phase, the ring is stretched along $x$ + squeezed along $y$.
 so a ring becomes an oscillating ellipse, with major axis along $x$ at phase $0$, major axis along $y$ at phase $\pi$, etc.
 
 ### $h_\times$ effect
-$h_{ij}^{TT} = h_\times(t)\begin{pmatrix} 0 & 1 \\ 1 & 0\end{pmatrix}$. mixes $x$ and $y$. equivalent to stretching along $x = y$ + squeezing along $x = -y$ (45° rotated from plus).
+$h_{ij}^{TT} = h_\times(t)\begin{pmatrix} 0 & 1 \\\\ 1 & 0\end{pmatrix}$. mixes $x$ and $y$. equivalent to stretching along $x = y$ + squeezing along $x = -y$ (45° rotated from plus).
 
 so a ring becomes an oscillating ellipse rotated $45°$ from the $h_+$ pattern.
 

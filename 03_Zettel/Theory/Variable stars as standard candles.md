@@ -9,6 +9,7 @@ certain pulsating variable stars have intrinsic luminosities that are predictabl
 ### Cepheid variables
 
 classical Cepheids are massive ($M \gtrsim 5\,M_\odot$) yellow supergiants, pulsating in radial mode with periods $1$ to $50$ days. they obey the **Leavitt period-luminosity relation**:
+
 $$M_V = a + b\,\log_{10}P(\text{days})$$
 
 calibration (HST + Gaia + Wesenheit relations): $b \approx -2.78$, $a \approx -1.35$ in V; brighter and tighter in the near-IR (Wesenheit indices). intrinsic dispersion: $\sim 0.1$ mag in NIR Wesenheit, $\sim 0.3$ mag in V.
@@ -20,9 +21,13 @@ calibrators: Galactic Cepheids with Gaia parallaxes; SMC and LMC Cepheids with e
 ### RR Lyrae
 
 old, low-mass ($\sim 0.5$ to $0.7\,M_\odot$) horizontal-branch pulsators with periods $\sim 0.2$ to $1$ day (Cassata slide 20). nearly fixed absolute magnitude:
+
 $$M_V \approx +0.6 \text{ to } +0.8$$
+
 with a metallicity dependence calibrated with Gaia DR2 (Muraveva et al. 2018, Cassata slide 19):
+
 $$M_V = (0.34 \pm 0.03)[\text{Fe/H}] + (1.17 \pm 0.04)$$
+
 (older globular cluster calibration cited on slide 21: $M_V = 0.15[\text{m/H}] + 0.84$, Harris 1976; Racine & Harris 1989; Caputo 2000 gave $0.21[\text{Fe/H}] + 0.95$). intrinsic scatter $\sim 0.1$ mag.
 
 ![obs26 dist-19](../../assets/images/obs26_dist-19.png)
@@ -35,7 +40,9 @@ found in old populations (globular clusters, halo). complementary to Cepheids, w
 ### Mira variables
 
 late-type AGB stars with very long periods ($100$ to $500$ days on slide 20; $\sim 200$ to $1000$ days on slide 18), typical absolute magnitude $-2$ to $-7$, red, pulsating with large amplitudes and irregular light curves. obey a period-luminosity relation in the NIR (where they are bright and dust is low):
+
 $$M_K \approx -4.0\,\log_{10} P + 1.0$$
+
 (approximate). large scatter in the PL relation.
 
 range: few Mpc to tens of Mpc in NIR (slide 20). used as alternatives to Cepheids in dust-heavy regions and old populations.
@@ -58,6 +65,7 @@ then the relation is applied to extragalactic targets where individual variable 
 ## why pulsating stars
 
 stars pulsate when there is a positive **κ-mechanism** in their envelopes: regions of partial ionisation where opacity rises with compression, trapping radiation and driving pulsation. the period $P$ depends on the dynamical timescale, which in turn depends on the mean density:
+
 $$P \propto \rho^{-1/2}$$
 
 since $\rho \propto M/R^3$ and $L \propto R^2 T^4$, the period correlates with luminosity at fixed effective temperature. this is the physical origin of the Leavitt PL relation.

@@ -22,12 +22,16 @@ tags:
 
 ## Eggleton formula
 The radius of the sphere with the same volume as the lobe, for the mass ratio $q = M_p/M_\star$ (Eggleton 1983),
+
 $$\frac{R_L}{a} = \frac{0.49\,q^{2/3}}{0.6\,q^{2/3}+\ln\left(1+q^{1/3}\right)} .$$
+
 It holds to about 1% for every $q$. For small $q$ it approaches $0.49\,q^{1/3}$, close to the Hill radius $a(q/3)^{1/3} = 0.69\,a\,q^{1/3}$ but smaller, because the Hill radius is the distance to the L1 point and the lobe is not a sphere.
 
 ## WASP-12 b
 $q = 9.78\times10^{-4}$ gives $R_L/a = 0.0480$. The transit gives the planet radius in the same unit,
+
 $$\frac{R_p}{a} = \frac{k}{a/R_\star} = \frac{0.11826}{2.962} = 0.0399, \qquad \frac{R_p}{R_L} = 0.831\pm0.015 .$$
+
 The stellar radius cancels. Only the mass ratio comes from outside the light curve, and it enters almost as a cube root.
 
 ## Two limits of the number

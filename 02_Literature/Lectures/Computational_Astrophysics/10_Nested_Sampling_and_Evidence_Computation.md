@@ -4,6 +4,7 @@ title: "10_Nested_Sampling_and_Evidence_Computation"
 ---
 # Lesson 10 – Nested Sampling and Evidence Computation
 
+
 *Computational Astrophysics, Prof. Tiziano Zingales*  
 *Index: [[Computational_Astrophysics_MOC]]*
 
@@ -13,6 +14,7 @@ title: "10_Nested_Sampling_and_Evidence_Computation"
 ---
 
 ## The Evidence Integration Challenge and the Typical Set
+
 
 In Bayesian model selection, comparing competing physical hypotheses requires computing the **Bayesian Evidence (Marginal Likelihood)**:
 
@@ -27,6 +29,7 @@ Standard Markov Chain Monte Carlo (MCMC) algorithms sample the typical set effec
 ---
 
 ## John Skilling's One-Dimensional Transformation (2004)
+
 
 John Skilling demonstrated that the intractable $D$-dimensional integral $\mathcal{Z}$ can be transformed into a **one-dimensional integral over prior mass $X$**:
 
@@ -51,6 +54,7 @@ where $w_i = \Delta X_i = \frac{1}{2}(X_{i-1} - X_{i+1})$ represents the differe
 
 ## The Nested Sampling Algorithm
 
+
 Rather than dividing $X$ into uniform steps (which is impossible because $X(\lambda)$ is unknown *a priori*), Nested Sampling estimates the sequence of $X_i$ values statistically using an active ensemble of **live points**.
 
 ```
@@ -67,6 +71,8 @@ Algorithm Flow:
 ```
 
 ### Statistical Shrinkage of the Prior Volume
+
+
 Let $K$ denote the constant number of active live points. At each iteration, removing the point with the lowest likelihood corresponds to discarding the largest remaining value of $X$ from an ensemble of $K$ points distributed uniformly on $[0, X_{i-1}]$.
 
 The compression ratio $t_i = \frac{X_i}{X_{i-1}}$ follows the **maximum order statistic** of $K$ uniform random variables on $[0, 1]$:
@@ -89,7 +95,10 @@ The prior volume compresses exponentially at a constant rate governed by $K$.
 
 ## Stopping Criteria and Final Particle Recycling
 
+
 ### 1. Stopping Condition
+
+
 The algorithm cannot continue indefinitely because $X_i \to 0$. At iteration $i$, the maximum remaining evidence that could possibly reside inside the current live point volume $X_i$ is bounded by:
 
 $$\Delta \mathcal{Z}_{\text{remain}} \approx \mathcal{L}_{\max} \cdot X_i$$
@@ -101,11 +110,14 @@ $$\frac{\Delta \mathcal{Z}_{\text{remain}}}{\hat{\mathcal{Z}}_i} < f_{\text{stop
 The threshold is a user setting. In `dynesty`, for example, the equivalent is a tolerance on the remaining $\Delta \ln \mathcal{Z}$.
 
 ### 2. Live Point Recycling
-Upon termination, the final $K$ live points $\{\boldsymbol{\theta}_k\}_{k=1}^K$ currently active in memory are not discarded. Each is assigned an equal share of the remaining prior mass $\frac{X_{\text{final}}}{K}$ and sorted by likelihood, adding their final contributions to $\hat{\mathcal{Z}}$.
+
+
+Upon termination, the final $K$ live points $\\{\boldsymbol{\theta}_k\\}_{k=1}^K$ currently active in memory are not discarded. Each is assigned an equal share of the remaining prior mass $\frac{X_{\text{final}}}{K}$ and sorted by likelihood, adding their final contributions to $\hat{\mathcal{Z}}$.
 
 ---
 
 ## Posterior Parameter Estimation from Discarded Points
+
 
 Nested Sampling computes the evidence $\mathcal{Z}$ directly, but also generates **posterior samples as a natural byproduct**.
 
@@ -127,14 +139,18 @@ Resampling these points with probabilities $p_i$ generates unweighted posterior 
 
 ## Information Gain and Error Propagation
 
+
 The number of iterations required to traverse from the prior to the typical set depends on the **information gain $H$** (the Kullback-Leibler divergence from prior $\pi$ to posterior $P$):
 
 $$H \equiv \int_{\Omega_{\boldsymbol{\theta}}} P(\boldsymbol{\theta} \mid \mathbf{D}) \ln\left( \frac{P(\boldsymbol{\theta} \mid \mathbf{D})}{\pi(\boldsymbol{\theta})} \right) d^D\boldsymbol{\theta} \approx \sum_{i=1}^{N+K} p_i \ln\left(\frac{\mathcal{L}_i}{\hat{\mathcal{Z}}}\right)$$
 
 - $H$ measures the compression in state space in units of nats: the typical set occupies a fraction $e^{-H}$ of the original prior volume.
 - The total number of iterations required to reach the posterior peak scales as:
+
   $$N_{\text{iter}} \approx K \cdot H$$
+
 - The statistical uncertainty on the estimated log-evidence from Poisson shrinkage fluctuations is:
+
   $$\sigma(\ln \hat{\mathcal{Z}}) \approx \sqrt{\frac{H}{K}}$$
 
 To double the precision of the log-evidence, the number of live points $K$ must be quadrupled.
@@ -142,6 +158,7 @@ To double the precision of the log-evidence, the number of live points $K$ must 
 ---
 
 ## Practical Multidimensional Sampling Engines
+
 
 The central computational challenge in Nested Sampling is step 2e: **drawing a new sample uniformly from the prior $\pi(\boldsymbol{\theta})$ subject to $\mathcal{L}(\boldsymbol{\theta}) > \mathcal{L}_i$**.
 
@@ -164,6 +181,8 @@ Method 0: Rejection Sampling from Prior    Method 1: Ellipsoidal Decomposition (
 ---
 
 ## Related Notes
+
+
 - [[08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx]]
 - [[09_Bayesian_Inference_and_Parameter_Estimation]]
 - [[11_Parallel_Computing_Architectures_and_HPC_Scaling]]
@@ -176,6 +195,7 @@ Method 0: Rejection Sampling from Prior    Method 1: Ellipsoidal Decomposition (
 
 ## Computational Visuals & Nested Sampling Architecture
 
+
 ![comp nestedsamp p10](../../../assets/images/comp_nestedsamp_p10.png)
 *Posterior estimation via sampling. Samples with weights, all equal to 1 for MCMC and $\hat p/q$ for importance sampling. Source: POD_CA25_Lecture7_Nested_Sampling.pdf, p. 10.*
 
@@ -187,6 +207,6 @@ Method 0: Rejection Sampling from Prior    Method 1: Ellipsoidal Decomposition (
 
 ## Linked References
 
+
 - [[Nested sampling algorithm and Bayesian evidence computation]]
 - [[Computational_Astrophysics_MOC]]
-

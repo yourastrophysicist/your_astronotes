@@ -46,6 +46,7 @@ with $G = 1$, the total energy is:
 $$E = \tfrac12 \sum_i m_i v_i^2 - \sum_{i < j} \frac{m_i m_j}{\lvert \mathbf{r}_i - \mathbf{r}_j\rvert}$$
 
 at $t = 0$ (rest):
+
 $$E_0 = -\frac{m_1 m_2}{5} - \frac{m_1 m_3}{4} - \frac{m_2 m_3}{3} = -\frac{12}{5} - \frac{15}{4} - \frac{20}{3} = -\frac{289}{20\cdot 3} \approx -12.81\overline{6}$$
 
 (exact value $-289/22 ish$ — work the LCD: $\frac{12}{5} = 144/60, \frac{15}{4} = 225/60, \frac{20}{3} = 400/60$, sum $769/60 = 12.8166\ldots$). so $E_0 \approx -12.817$.

@@ -13,7 +13,9 @@ the professor (Pablo Perez-Gonzalez, Lecture 2 `lecture2_AGN.pdf`, slides 1-75):
 ## Eddington limit and Salpeter timescale
 
 balancing radiation pressure on free electrons against gravity gives the **Eddington luminosity**:
+
 $$L_{\rm Edd} = \frac{4\pi G M_{\rm BH} m_p c}{\sigma_T} \approx 1.26\times 10^{38}\left(\frac{M_{\rm BH}}{M_\odot}\right)\text{ erg s}^{-1}$$
+
 growing at the Eddington limit yields exponential mass growth $M_{\rm BH}(t) = M_0 \exp(t/\tau_S)$ with the Salpeter e-folding time $\tau_S = \frac{\eta \sigma_T c}{4\pi G m_p(1-\eta)} \approx 45$ Myr for $\eta = 0.1$ (my check).
 
 ## unified model and AGN feedback

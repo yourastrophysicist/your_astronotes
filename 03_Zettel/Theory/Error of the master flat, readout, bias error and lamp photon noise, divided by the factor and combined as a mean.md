@@ -20,7 +20,9 @@ tags:
 
 ## Error of one debiased flat
 For a bias had only the readout noise. A flat has three contributors, with dark current neglected for short exposures,
+
 $$\sigma_{D_i}^2 = \sigma_{\rm RON}^2 + \sigma_B^2 + D_i, \qquad D_i = g\,F_i^{\rm ADU} - B .$$
+
 - Only sums and differences are involved, so the terms add in quadrature.
 - Photons arrive at a constant mean rate and independently of each other, so they are Poissonian and the variance equals the number of photoelectrons. It is taken on the **debiased** frame $D_i$, because the bias does not contribute to photon noise.
 ```python
@@ -30,11 +32,14 @@ stack_error = np.sqrt(readout_noise**2 + bias_std**2 + photon_noise**2)
 
 ## After normalisation
 The factor $n_i$ is treated as errorless, so the error is divided by the same number,
+
 $$\sigma_{f_i} = \frac{\sigma_{D_i}}{n_i}, \qquad \texttt{(stack\_error.T / normalization\_factors).T}$$
 
 ## Combining the frames
 The median has no analytic form. Approximate it with the mean,
+
 $$\bar f = \frac{1}{N}\sum_{i=1}^{N} f_i, \qquad \frac{\partial \bar f}{\partial f_i} = \frac{1}{N} \;\Rightarrow\; \sigma_{\bar f}^2 = \sum_{i=1}^{N}\frac{\sigma_{f_i}^2}{N^2}, \qquad \sigma_{\bar f} = \frac{1}{N}\sqrt{\sum_{i=1}^{N}\sigma_{f_i}^2}$$
+
 (the derivation the notebook leaves to the reader, from [[Propagation of independent Gaussian errors, the sum of squared partial derivatives]]).
 ```python
 median_normalized_flat_errors = np.sqrt(np.sum(stack_normalized_error**2, axis=0)) / n_images

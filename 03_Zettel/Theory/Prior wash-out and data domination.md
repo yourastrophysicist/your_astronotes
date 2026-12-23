@@ -9,7 +9,9 @@ Bayesian inference recovers objectivity through data. Observers who start from d
 ## Mechanism
 
 For $N$ independent observations the log-posterior is
+
 $$\ln p(\theta \mid D) = \sum_{i=1}^{N} \ln p(d_i \mid \theta) + \ln p(\theta) + \text{const}.$$
+
 The likelihood term grows as $\mathcal{O}(N)$ and the prior term stays $\mathcal{O}(1)$, so for large $N$ the likelihood dominates. The posterior then tends to a Gaussian centred on the maximum likelihood value, with width shrinking as $1/\sqrt{N}$. The formal statement is [[Bernstein-von Mises theorem and Bayesian asymptotics]].
 
 ## Coin toss picture

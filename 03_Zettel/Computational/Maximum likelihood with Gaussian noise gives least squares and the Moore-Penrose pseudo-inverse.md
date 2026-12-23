@@ -19,6 +19,7 @@ tags:
 ## Assumption
 
 Each target is the model plus zero mean Gaussian noise of precision $\beta = 1/\sigma^2$.
+
 $$t = y(\mathbf{x}, \mathbf{w}) + \epsilon, \qquad p(t \mid \mathbf{x}, \mathbf{w}, \beta) = \mathcal{N}\!\left(t \mid y(\mathbf{x}, \mathbf{w}),\ \beta^{-1}\right)$$
 
 The expected target is the model, $\mathbb{E}[t \mid \mathbf{x}] = y(\mathbf{x}, \mathbf{w})$.
@@ -26,9 +27,11 @@ The expected target is the model, $\mathbb{E}[t \mid \mathbf{x}] = y(\mathbf{x},
 ## Likelihood
 
 For $N$ independent points with $y = \mathbf{w}^T\boldsymbol{\phi}(\mathbf{x})$,
+
 $$p(\mathbf{t} \mid X, \mathbf{w}, \beta) = \prod_{n=1}^{N} \mathcal{N}\!\left(t_n \mid \mathbf{w}^T \boldsymbol{\phi}(\mathbf{x}_n),\ \beta^{-1}\right)$$
 
 The logarithm is monotonic, so it has the same maximum, and it turns the product into a sum.
+
 $$\ln p(\mathbf{t} \mid \mathbf{w}, \beta) = \frac{N}{2}\ln\beta - \frac{N}{2}\ln(2\pi) - \beta\, E_D(\mathbf{w}), \qquad E_D(\mathbf{w}) = \frac{1}{2}\sum_{n=1}^{N}\left\{t_n - \mathbf{w}^T \boldsymbol{\phi}(\mathbf{x}_n)\right\}^2$$
 
 Only the last term depends on $\mathbf{w}$, and it enters with a minus sign. **Maximum likelihood is least squares.**
@@ -46,16 +49,21 @@ $\boldsymbol{\Phi}^\dagger = (\boldsymbol{\Phi}^T\boldsymbol{\Phi})^{-1}\boldsym
 ## Bias and noise
 
 Maximising with respect to $w_0$ alone,
+
 $$w_0 = \bar{t} - \sum_{j=1}^{M-1} w_j\, \bar{\phi}_j, \qquad \bar{t} = \frac{1}{N}\sum_n t_n, \qquad \bar{\phi}_j = \frac{1}{N}\sum_n \phi_j(\mathbf{x}_n)$$
+
 The bias compensates the difference between the mean of the targets and the weighted mean of the basis functions. For a straight line it is the intercept.
 
 Maximising with respect to $\beta$,
+
 $$\frac{1}{\beta_{\rm ML}} = \frac{1}{N}\sum_{n=1}^{N}\left\{t_n - \mathbf{w}_{\rm ML}^T \boldsymbol{\phi}(\mathbf{x}_n)\right\}^2$$
+
 The estimated noise variance is the mean squared residual around the fitted model.
 
 ## Worked case
 
 One basis function $\phi(x) = x$ and no bias, the line through the origin of the board example.
+
 $$w_{\rm ML} = \frac{\sum_n x_n t_n}{\sum_n x_n^2}$$
 
 ## What to keep

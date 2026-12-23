@@ -4,6 +4,7 @@ title: "07_Direct_Imaging_Physics_and_High_Contrast_Techniques"
 ---
 # Lesson 07 – Direct Imaging I: Physics and High-Contrast Techniques
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 28/10/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
@@ -11,35 +12,48 @@ title: "07_Direct_Imaging_Physics_and_High_Contrast_Techniques"
 
 ## The Direct Imaging Challenge: Contrast and Resolution
 
+
 Direct imaging spatially resolves the photons emitted or reflected by an exoplanet separate from its host star. It is the primary technique for probing wide-orbit architectures ($a \gtrsim 5 - 100\text{ AU}$) and directly capturing atmospheric spectra without transit geometry.
 
 ![exo 2025-10-28 p22 contrast resolution](../../../assets/images/exo_2025-10-28_p22_contrast_resolution.png)
 *Contrast against angular separation for planets and instruments, why imaging needs both high contrast and high angular resolution (Snellen et al. 2022). Source: lecture_EP_28_10_2025.pdf, p. 22.*
 
 ### Contrast Ratio Formulations
+
+
 The difficulty of direct imaging stems from the immense planet-to-star flux ratio (contrast):
 
 1. **Reflected Light Regime (Mature / Cold Planets)**:
+
    $$\frac{F_p}{F_\star} = A_g \left( \frac{R_p}{a} \right)^2 \Phi(\alpha)$$
+
    where:
    - $A_g$: Geometric albedo ($A_g \approx 0.3-0.5$ for gas giants; $A_g \approx 0.3$ for Earth).
    - $a$: Planet-star orbital separation.
    - $\Phi(\alpha)$: Phase function at phase angle $\alpha$.
    - For an Earth-Sun analog ($a = 1\text{ AU}, R_p = 1 R_\oplus$) viewed at quadrature ($\Phi = 1/\pi$):
+
      $$\frac{F_p}{F_\star} \approx 0.3 \left( \frac{6371\text{ km}}{1.496 \times 10^8\text{ km}} \right)^2 \frac{1}{\pi} \sim 1.7 \times 10^{-10} \quad (\Delta m \approx 24.5\text{ mag})$$
+
    - For a Jupiter-Sun analog ($a = 5.2\text{ AU}, R_p = 1 R_J$):
+
      $$\frac{F_p}{F_\star} \approx 10^{-9} \quad (\Delta m \approx 22.5\text{ mag})$$
 
 2. **Thermal Emission Regime (Young / Hot Planets)**:
    Young gas giants retain the residual thermal energy from their initial gravitational collapse. For an effective temperature $T_{\text{eff}} \approx 600 - 2000\text{ K}$, thermal emission vastly exceeds reflected starlight. Approximating both bodies as blackbodies:
+
    $$\frac{F_p(\lambda)}{F_\star(\lambda)} = \left( \frac{R_p}{R_\star} \right)^2 \frac{B_\lambda(T_{\text{eff}, p})}{B_\lambda(T_{\text{eff}, \star})}$$
+
    By Wien's displacement law, a $1000\text{ K}$ giant planet peaks in the near/mid-infrared:
+
    $$\lambda_{\text{peak}} \approx \frac{2898\ \mu\text{m K}}{T} \approx 1.5 - 4.8\ \mu\text{m} \quad (J, H, K, L\text{ bands})$$
+
    In this infrared window, contrast drops to **$10^{-4} - 10^{-6}$**, making ground-based detection possible with 8-meter class telescopes.
 
 ---
 
 ## Planetary Evolutionary Cooling Tracks: Hot Start vs Cold Start
+
 
 Because mass cannot be measured dynamically from a single image, masses of directly imaged planets are inferred by comparing their measured luminosity $L_p$ and age with theoretical cooling tracks:
 
@@ -59,15 +73,20 @@ Because mass cannot be measured dynamically from a single image, masses of direc
 
 ## High-Contrast Imaging Technologies
 
+
 Spatially resolving a faint companion at an angular separation $\theta \sim 0.1'' - 1.0''$ requires suppressing the overwhelming diffraction halo and atmospheric speckles of the host star.
 
 ### 1. Extreme Adaptive Optics (Ex-AO)
+
+
 Ground-based atmospheric turbulence induces wavefront phase distortions characterized by Fried's parameter $r_0$ ($\approx 15-20\text{ cm}$ in visible; $\approx 1\text{ m}$ in K-band). Ex-AO systems utilize:
 - High-order deformable mirrors (DMs) with $1000 - 4000$ actuators.
 - High-speed wavefront sensors (Pyramid or Shack-Hartmann) operating at loop speeds $\ge 1.5 - 3\text{ kHz}$.
 - Delivers Strehl ratios $S > 85-90\%$ in the H-band ($1.6\ \mu\text{m}$), concentrating starlight into a clean diffraction core.
 
 ### 2. Coronagraphic Architectures
+
+
 Coronagraphs reject coherent on-axis starlight while transmitting off-axis planetary flux:
 - **Classical Lyot Coronagraph**: An opaque focal-plane mask (FPM) blocks the central star core; an undersized downstream pupil stop (**Lyot stop**) intercepts the bright diffracted light rings produced at the telescope entrance pupil edges.
 - **Apodized Pupil Lyot Coronagraph (APLC)**: Employs a grayscale pupil transmission mask (apodizer) prior to the FPM, optimizing diffraction rejection for centrally obscured pupils (e.g. VLT, Keck).
@@ -84,14 +103,19 @@ Coronagraphs reject coherent on-axis starlight while transmitting off-axis plane
 
 ## Post-Processing Speckle Suppression Algorithms
 
+
 Quasi-static optical aberrations in the telescope optics create a persistent pattern of "speckles" that mimic planetary point sources:
 
 ### 1. Angular Differential Imaging (ADI; Marois et al. 2006)
+
+
 - The telescope's field derotator is turned off, operating in **pupil-tracking mode**.
 - The telescope pupil, diffraction spiders, and instrumental aberrations remain strictly static on the detector, while the astrophysical sky field (and any true companion) rotates over time due to Earth's diurnal rotation.
 - A median reference image representing the stellar PSF is subtracted from each frame before de-rotating and co-adding the sequence.
 
 ### 2. Spectral Differential Imaging (SDI)
+
+
 - Exploits sharp molecular absorption features in cool planetary atmospheres—specifically the strong methane ($CH_4$) absorption band at $1.6\ \mu\text{m}$ ($H$-band).
 - Two simultaneous images are captured at adjacent wavelengths: $\lambda_1 = 1.58\ \mu\text{m}$ (continuum; planet is bright) and $\lambda_2 = 1.62\ \mu\text{m}$ (methane absorption; planet is dark).
 - Scaling and subtracting the two frames cancels the stellar speckles, leaving the planetary signal.
@@ -99,6 +123,7 @@ Quasi-static optical aberrations in the telescope optics create a persistent pat
 ---
 
 ## Landmark Discoveries in Direct Imaging
+
 
 1. **2M1207 b (Chauvin et al. 2004, ESO VLT/NACO)**:
    - First directly imaged planetary-mass companion ($M \approx 4 - 5 M_J$).
@@ -115,16 +140,15 @@ Quasi-static optical aberrations in the telescope optics create a persistent pat
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[06_Timing_Methods_and_Pulsar_Planets]]
 - Next Lecture: [[08_Direct_Imaging_Instrumentation_and_Astrometric_Synergies]]
 - Related Notes: [[Adaptive optics overview]] | [[Apodization]]
 
-
-
 ## Linked References
+
 
 - [[High-contrast direct imaging and extreme adaptive optics]]
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

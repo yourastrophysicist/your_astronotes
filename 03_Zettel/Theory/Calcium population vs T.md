@@ -6,7 +6,7 @@ Ca has $\chi_{\rm CaI} = 6.11$ eV and $\chi_{\rm CaII} = 11.87$ eV, intermediate
 
 ## Ca II H + K population
 
-Ca II ground state is $4s^1\,^2S_{1/2}$, just like an alkali. the H + K resonance lines come from the ground, so the lower-level Boltzmann factor is $1$.
+Ca II ground state is $4s^1\,{}^2S_{1/2}$, just like an alkali. the H + K resonance lines come from the ground, so the lower-level Boltzmann factor is $1$.
 
 so the line strength is just $f_{\rm CaII}(T)$, the fraction of Ca in the singly-ionised stage.
 
@@ -32,7 +32,7 @@ so Ca II H + K are strong from M through early A, peaking around G-K. the broade
 
 ## figures
 
-Ciroi's Figs. 2.14 to 2.17 below: Irwin's partition functions, the populations of the Ca II ground and $3\,^2D$ levels, H and K across spectral types, and the Ca triplet in a G against an A star.
+Ciroi's Figs. 2.14 to 2.17 below: Irwin's partition functions, the populations of the Ca II ground and $3\,{}^2D$ levels, H and K across spectral types, and the Ca triplet in a G against an A star.
 
 ## why Ca II is so prominent in galaxy spectra
 
@@ -46,12 +46,12 @@ so Ca II H + K are simultaneously:
 
 ## the Ca II IR triplet
 
-Ca II also has a strong NIR triplet at $8498, 8542, 8662$ Å from $3\,^2D \to 4\,^2P^o$. similar $T$ behaviour to H + K. preferred for galaxy velocity dispersions in the NIR clean continuum window.
+Ca II also has a strong NIR triplet at $8498, 8542, 8662$ Å from $3\,{}^2D \to 4\,{}^2P^o$. similar $T$ behaviour to H + K. preferred for galaxy velocity dispersions in the NIR clean continuum window.
 
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-Ca II ($1s^22s^22p^63s^23p^64s^1$): ground $4\,^2S_{1/2}$, first excited $3\,^2D_{3/2,5/2}$ at 1.69 and 1.70 eV, then $4\,^2P_{1/2,3/2}$ at 3.12 and 3.15 eV. Levels 1 to 3 give H and K, levels 2 to 3 the red triplet CaT (notes p. 30 to notes p. 32). With $P_e = 1$ Pa, $N_1/N_0 \simeq 0.0666\,(u_1/u_0)T^{5/2}e^{-70935.128/T}$ ($\chi_0 = 6.113$ eV), $N_2/N_1 \simeq 0.0666\,(u_2/u_1)T^{5/2}e^{-137750.844/T}$ ($\chi_1 = 11.871$ eV), and for CaT $N_{12}/N_1 = (10/u_1)e^{-19726.765/T}$.
+Ca II ($1s^22s^22p^63s^23p^64s^1$): ground $4\,{}^2S_{1/2}$, first excited $3\,{}^2D_{3/2,5/2}$ at 1.69 and 1.70 eV, then $4\,{}^2P_{1/2,3/2}$ at 3.12 and 3.15 eV. Levels 1 to 3 give H and K, levels 2 to 3 the red triplet CaT (notes p. 30 to notes p. 32). With $P_e = 1$ Pa, $N_1/N_0 \simeq 0.0666\,(u_1/u_0)T^{5/2}e^{-70935.128/T}$ ($\chi_0 = 6.113$ eV), $N_2/N_1 \simeq 0.0666\,(u_2/u_1)T^{5/2}e^{-137750.844/T}$ ($\chi_1 = 11.871$ eV), and for CaT $N_{12}/N_1 = (10/u_1)e^{-19726.765/T}$.
 
 Two observational points from the notes:
 - In F, G and K stars K and H are both strong. Towards hotter stars K fades while H seems to strengthen, because H (3968.5 Å) blends with H$\varepsilon$ (3970.1 Å), which grows as the Balmer lines grow.

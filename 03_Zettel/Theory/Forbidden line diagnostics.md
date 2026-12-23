@@ -46,6 +46,7 @@ these enter the **BPT diagram** for AGN classification. see [[BPT diagram]].
 ## abundance diagnostics
 
 once $T_e$ and $n_e$ are known, the **direct method** for abundances:
+
 $$\frac{n(O^{2+})}{n(H^+)} \approx \frac{F([OIII]\,\lambda 5007)}{F(H\beta)}\cdot\frac{j(H\beta)/n_p^2}{j(\lambda 5007)/n_e\,n_{O^{2+}}}$$
 
 cross-multiply with line emissivities at known $T_e, n_e$. apply ionisation correction factors (ICFs) to account for unobserved ionisation stages.

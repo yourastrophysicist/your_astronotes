@@ -7,8 +7,11 @@ the **Balmer continuum** is the emission from radiative recombination to the $n 
 ## the threshold
 
 energy needed to photoionise H from $n = 2$:
+
 $$\chi_2 = R_H/4 = 3.4\,\text{eV}$$
+
 corresponding to a wavelength threshold of:
+
 $$\lambda_{\rm Balmer\,edge} = 3646\,\text{Å}$$
 
 photons with $\lambda < 3646$ Å (or $h\nu > 3.4$ eV) can ionise H from $n = 2$. the inverse (recombination to $n = 2$) produces continuum photons at $\lambda < 3646$ Å.
@@ -16,6 +19,7 @@ photons with $\lambda < 3646$ Å (or $h\nu > 3.4$ eV) can ionise H from $n = 2$.
 ## emissivity
 
 at frequency $\nu$ above the Balmer edge:
+
 $$j_\nu^{\rm Balmer} = n_e n_p\,\alpha_2(T_e)\cdot\frac{h\nu}{k_BT_e}\,e^{-(h\nu - \chi_2)/k_BT_e}$$
 
 (approximate.) decays exponentially above the edge.
@@ -27,6 +31,7 @@ at $\lambda = 3646$ Å there's a discontinuity:
 - **just redward** ($\lambda > 3646$): only continuum from recombination to $n \ge 3$ (Paschen and higher series).
 
 the ratio between just-redward and just-blueward continuum levels is the **Balmer jump $D_{3646}$**:
+
 $$D_{3646} \equiv F(\lambda > 3646)/F(\lambda < 3646)$$
 
 depends on $T_e$ via the recombination coefficients. typical values:

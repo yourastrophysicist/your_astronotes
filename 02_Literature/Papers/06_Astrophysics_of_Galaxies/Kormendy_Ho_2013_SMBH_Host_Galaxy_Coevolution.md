@@ -20,18 +20,25 @@ Kormendy & Ho critically compile and reanalyze dynamically measured supermassive
 
 ## Key Equations & Theoretical Framework
 **Fundamental postulate**: black-hole mass is dynamically measured via the virial relation applied to spatially resolved stellar, gas, or maser kinematics within the black hole's sphere of influence, $r_{\mathrm{infl}}\sim GM_\bullet/\sigma^2$:
+
 $$M_\bullet = f\,\frac{R\,\sigma^2}{G} \quad \text{(generic virial estimator; $f$ an order-unity geometric factor)}$$
 
 **$M_\bullet$–$\sigma$ relation**, the tightest empirical scaling identified, relating black-hole mass to the host bulge's stellar velocity dispersion $\sigma$:
+
 $$\log\left(\frac{M_\bullet}{M_\odot}\right) = \alpha + \beta\,\log\left(\frac{\sigma}{200\,\mathrm{km\,s^{-1}}}\right)$$
+
 with best-fit (Kormendy & Ho 2013) values $\alpha\approx8.5$, $\beta\approx4.4$–$5.3$ depending on sample selection, and intrinsic scatter $\sim0.3$ dex — comparable to, or only slightly larger than, the measurement uncertainty on individual dynamical masses.
 
 **$M_\bullet$–$M_{\mathrm{bulge}}$ relation**, the corresponding mass-mass correlation:
+
 $$\log\left(\frac{M_\bullet}{M_\odot}\right) = \alpha' + \beta'\,\log\left(\frac{M_{\mathrm{bulge}}}{10^{11}M_\odot}\right)$$
+
 with typical normalization implying $M_\bullet/M_{\mathrm{bulge}}\sim10^{-3}$ for classical bulges/ellipticals — the ratio invoked in high-redshift black-hole "overmassive" comparisons (see [[Maiolino_2024_JADES_Broad_Line_AGN_High_Redshift]]).
 
 **Sphere-of-influence resolution requirement**: a dynamical mass measurement is considered reliable only if the telescope/instrument angular resolution $\theta_{\mathrm{res}}$ resolves the black hole's sphere of influence,
+
 $$\theta_{\mathrm{res}} \lesssim \theta_{\mathrm{infl}} = \frac{r_{\mathrm{infl}}}{D} = \frac{GM_\bullet}{\sigma^2 D}$$
+
 where $D$ is the galaxy's distance — this resolution criterion is central to the paper's critical re-vetting of the literature black-hole mass compilation, excluding measurements that do not satisfy it.
 
 **Asymptotic checks**: for a pure-disk galaxy with no classical bulge component, the paper finds the $M_\bullet$–$\sigma$ and $M_\bullet$–$M_{\mathrm{bulge}}$ relations break down or show much larger scatter — consistent with a picture where the correlation's physical origin is tied to bulge-building (violent, merger-driven) processes rather than a generic gravitational feedback loop operating in every galaxy regardless of morphology.

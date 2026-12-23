@@ -11,6 +11,7 @@ Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 31 to 33).
 ### 1. bias subtraction
 
 removes the constant analog offset added during readout. take many zero-second exposures with the shutter closed, average them (median or sigma-clipped mean) to make a **master bias**, subtract from every science frame:
+
 $$F_{\rm bias-corrected} = F_{\rm raw} - F_{\rm bias}$$
 
 also use the **overscan** strip per frame to track frame-by-frame bias variations.
@@ -18,6 +19,7 @@ also use the **overscan** strip per frame to track frame-by-frame bias variation
 ### 2. dark subtraction
 
 removes thermally generated electrons. take long exposures with the shutter closed at the science temperature, scaled to the science exposure time. average to make a **master dark**:
+
 $$F_{\rm dark-corrected} = F_{\rm bias-corrected} - F_{\rm dark}$$
 
 usually negligible for cooled science CCDs ($D \ll 0.01$ e$^-$/s), important for room-temperature instruments. modern science observations skip this step if the dark current is below the read-noise floor.
@@ -25,6 +27,7 @@ usually negligible for cooled science CCDs ($D \ll 0.01$ e$^-$/s), important for
 ### 3. flat-fielding
 
 corrects pixel-to-pixel response variations and large-scale illumination patterns (vignetting, dust spots on filters). uniformly illuminate the chip and divide:
+
 $$F_{\rm flat-corrected} = \frac{F_{\rm dark-corrected}}{F_{\rm flat}/\langle F_{\rm flat}\rangle}$$
 
 types of flats:

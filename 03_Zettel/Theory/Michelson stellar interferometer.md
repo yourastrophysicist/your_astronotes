@@ -11,7 +11,9 @@ the *first* astronomical interferometer to measure stellar diameters. Albert A. 
 ## optical layout and baseline extension
 
 the diffraction-limited angular resolution of a single telescope aperture of diameter $D$ is:
+
 $$\theta_{\text{single}} \approx 1.22 \frac{\lambda}{D}$$
+
 For the 100-inch Mt. Wilson telescope ($D = 2.5\text{ m}$) at optical wavelengths ($\lambda \approx 575\text{ nm}$), $\theta_{\text{single}} \approx 0.057''$. Since Betelgeuse has an angular diameter of $\approx 0.047''$, it appeared as an unresolved point source to the 100-inch dish alone.
 
 Michelson's solution: **artificially extend the baseline $B$ beyond the physical dish size $D$**.
@@ -20,7 +22,8 @@ Michelson's solution: **artificially extend the baseline $B$ beyond the physical
 - Light reflected off $M_1, M_4$ inward to fixed inner mirrors $M_2, M_3$, which directed two parallel pencil beams down the primary tube.
 - The primary mirror focused the two sub-beams to interfere at the focal plane eyepiece.
 - The effective baseline became $B$ (distance between $M_1$ and $M_4$), boosting resolution to:
-$$\theta_{\text{interf}} \approx 1.22 \frac{\lambda}{B}$$
+
+  $$\theta_{\text{interf}} \approx 1.22 \frac{\lambda}{B}$$
 
 ---
 
@@ -44,7 +47,7 @@ where $J_1(x)$ is the first-order Bessel function of the first kind.
   - As $B$ increases, light from opposite edges of the extended stellar disk arrives with phase differences, washing out fringe contrast.
   - **First Visibility Zero ($V = 0$)**: The first root of $J_1(x) = 0$ occurs at $x = 3.8317$.
 
-$$\frac{\pi \theta_* B_{\rm zero}}{\lambda} = 3.8317 \implies B_{\rm zero} = 1.2197 \frac{\lambda}{\theta_*} \approx 1.22 \frac{\lambda}{\theta_*}$$
+  $$\frac{\pi \theta_* B_{\rm zero}}{\lambda} = 3.8317 \implies B_{\rm zero} = 1.2197 \frac{\lambda}{\theta_*} \approx 1.22 \frac{\lambda}{\theta_*}$$
 
 ### 2. binary star separation model
 For a binary star system consisting of two equal-brightness point stars separated by angular distance $\theta_{\rm sep}$ aligned along the baseline:
@@ -65,10 +68,13 @@ $$B_{\rm zero} = 0.5 \frac{\lambda}{\theta_{\rm sep}}$$
 - At $B_{\rm zero} = 3.07\text{ m}$ ($\lambda = 575\text{ nm}$), the interference fringes completely vanished ($V = 0$).
 
 Solving for Betelgeuse's angular diameter:
+
 $$\theta_* = 1.22 \frac{\lambda}{B_{\rm zero}} = 1.22 \frac{575 \times 10^{-9}\text{ m}}{3.07\text{ m}} = 2.28 \times 10^{-7}\text{ rad} = 0.047''$$
 
 Assuming a parallax distance $d \approx 200\text{ pc}$, the physical radius of Betelgeuse was derived as:
+
 $$R_* = \theta_* \cdot d \approx 600 R_\odot$$
+
 confirming Betelgeuse as a red supergiant larger than the orbit of Mars.
 
 ---

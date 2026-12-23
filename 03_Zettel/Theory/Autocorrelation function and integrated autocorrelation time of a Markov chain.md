@@ -9,7 +9,9 @@ Each point of a chain is one step from the last, so the $1/\sqrt N$ Monte Carlo 
 ## Autocorrelation at lag $\tau$
 
 For a chain of $n$ points,
+
 $$\gamma(\tau) = \frac{1}{n-\tau}\sum_{i=1}^{n-\tau}(\theta_i - \bar\theta)(\theta_{i+\tau} - \bar\theta), \qquad \rho_\theta(\tau) = \frac{\gamma(\tau)}{\gamma(0)}.$$
+
 So $\rho_\theta(0) = 1$ and $\rho_\theta(-\tau) = \rho_\theta(\tau)$.
 
 Slide 123 prints $\frac{1}{n-\tau}$ in front of a ratio whose two sums have the same limits. That form gives $\rho_\theta(0) = 1/n$, so use the one above. On one AR(1) chain with $\phi = 0.9$, exact $\tau_f = 19$, the slide form gives $\tau_f = 1.0001$ and the form above gives 20.0, within the noise of a finite chain.
@@ -17,15 +19,21 @@ Slide 123 prints $\frac{1}{n-\tau}$ in front of a ratio whose two sums have the 
 ## Variance of the chain mean
 
 For a stationary chain with posterior variance $\sigma_\theta^2$,
+
 $$\mathrm{Var}(\bar\theta) = \frac{1}{N^2}\sum_{i=1}^{N}\sum_{k=1}^{N}\mathrm{Cov}(\theta_i, \theta_k) = \frac{\sigma_\theta^2}{N}\sum_{\tau=-(N-1)}^{N-1}\left(1 - \frac{|\tau|}{N}\right)\rho_\theta(\tau).$$
+
 There are $N - \lvert\tau\rvert$ pairs at lag $\tau$. For $N \gg \tau_f$ the weight is close to 1 wherever $\rho_\theta$ is not negligible, and
+
 $$\mathrm{Var}(\bar\theta) \simeq \frac{\tau_f}{N}\sigma_\theta^2, \qquad \tau_f = \sum_{\tau=-\infty}^{+\infty}\rho_\theta(\tau) = 1 + 2\sum_{\tau=1}^{\infty}\rho_\theta(\tau).$$
+
 This is the Monte Carlo error on the mean, not the width of the posterior. The slides write it $\mathrm{Var}(\theta)$ and call it the error on "parameter q", which is $\theta$ in a lost Greek font.
 
 ## Effective number of samples
 
 Comparing with $\sigma_\theta^2/N$ for independent draws,
+
 $$N_{\rm eff} = \frac{N}{\tau_f}.$$
+
 His example from 26 October, $10^4$ points with a correlation length of 10 are about $10^3$ independent points. Independent draws give $\rho_\theta(\tau) = 0$ for $\tau \ne 0$, so $\tau_f = 1$.
 
 ## Estimating it

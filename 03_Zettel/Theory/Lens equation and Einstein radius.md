@@ -43,7 +43,9 @@ checks:
 ## worked numbers
 
 the notes' scaling ([2.33], p. 2.25):
+
 $$\theta_E \simeq 3\times10^{-6}\left(\frac{M}{M_\odot}\right)^{1/2}\left(\frac{D'}{1\,\text{Gpc}}\right)^{-1/2}\ \text{arcsec}$$
+
 my check: $4GM_\odot/c^2 = 5.9$ km, divided by 1 Gpc $= 3.09\times10^{25}$ m and square-rooted gives $1.38\times10^{-11}$ rad $= 2.85\times10^{-6}$ arcsec.
 
 | lens | $M$ | $D'$ | $\theta_E$ |

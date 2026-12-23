@@ -105,9 +105,13 @@ $$\rho \ge \frac{3 M_\bullet}{4\pi r_{\rm in}^3} = \frac{3 (3.9 \times 10^7 M_\o
 
 At a stellar number density exceeding $10^{12}$ stars per cubic parsec.
 1. The collision timescale between stars is.
+
    $$t_{\rm coll} \sim \frac{1}{n \sigma_{\rm coll} v} \ll 10^7 \, \mathrm{yr}$$
+
 2. The core collapse and evaporative timescale is.
+
    $$t_{\rm evap} \sim 10^8 \, \mathrm{yr}$$
+
 Both timescales are orders of magnitude smaller than the age of the galaxy ($\sim 10^{10}\,\mathrm{yr}$). A cluster of objects would have merged into a single singularity or evaporated. This proves the central object is a supermassive black hole.
 
 ---

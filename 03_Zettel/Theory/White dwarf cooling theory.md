@@ -9,9 +9,13 @@ a white dwarf has no nuclear energy source. it is essentially a hot, degenerate 
 ## mestel cooling
 
 the simplest model, due to Mestel (1952), treats the degenerate interior as isothermal at temperature $T_c$ (because degenerate electron conduction makes the core a near-perfect heat conductor) and the thin non-degenerate envelope as a radiative atmosphere. the energy reservoir is the thermal energy of the **ions** (the electrons are degenerate, so their thermal contribution is suppressed):
+
 $$U_{\rm ion} \simeq \frac{3}{2}\frac{M}{A m_H} k T_c.$$
+
 the photon luminosity at the surface scales as $L \propto T_c^{7/2}/M$ in Mestel's original derivation (using a Kramers-like envelope opacity). combining $L = -dU/dt$ with this scaling gives the famous result
+
 $$t_{\rm cool} \propto M\, L^{-5/7}.$$
+
 that is, fainter WDs are older, with the cooling slowing dramatically as luminosity drops. roughly $t_{\rm cool} \sim 1$ Gyr at $L \sim 10^{-3} L_\odot$ and $\sim 10$ Gyr at $L \sim 10^{-4.5} L_\odot$.
 
 ## crystallisation and Debye cooling

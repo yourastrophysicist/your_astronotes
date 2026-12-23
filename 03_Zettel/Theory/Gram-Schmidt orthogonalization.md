@@ -4,15 +4,18 @@ title: "Gram-Schmidt orthogonalization"
 ---
 # Gram-Schmidt orthogonalization
 
-a constructive procedure that turns a linearly independent set of vectors $\{\mathbf{a}_0, \mathbf{a}_1, \ldots, \mathbf{a}_{N-1}\}$ into an *orthonormal* set $\{\mathbf{q}_0, \mathbf{q}_1, \ldots, \mathbf{q}_{N-1}\}$ spanning the same subspace.
+a constructive procedure that turns a linearly independent set of vectors $\\{\mathbf{a}_0, \mathbf{a}_1, \ldots, \mathbf{a}_{N-1}\\}$ into an *orthonormal* set $\\{\mathbf{q}_0, \mathbf{q}_1, \ldots, \mathbf{q}_{N-1}\\}$ spanning the same subspace.
 
 ## the geometric picture
 
 the first vector is just normalized:
+
 $$\mathbf{q}_0 = \mathbf{a}_0 / \\lvert \mathbf{a}_0\\rvert$$
 
 the second vector is what is left of $\mathbf{a}_1$ after removing its projection onto $\mathbf{q}_0$:
+
 $$\mathbf{u}_1 = \mathbf{a}_1 - (\mathbf{q}_0 \cdot \mathbf{a}_1)\mathbf{q}_0$$
+
 $$\mathbf{q}_1 = \mathbf{u}_1 / \\lvert \mathbf{u}_1\\rvert$$
 
 the third vector is $\mathbf{a}_2$ minus its projections onto $\mathbf{q}_0$ and $\mathbf{q}_1$, normalized. and so on.
@@ -77,7 +80,7 @@ stack as columns:
 
 $$A = QR$$
 
-with $Q$ orthogonal ($Q^T Q = I$) and $R$ upper triangular with diagonal $\\lvert \mathbf{u}_i\\rvert$ and off-diagonal $(\mathbf{q}_k \cdot \mathbf{a}_i)$. this is [[QR decomposition]], Gram-Schmidt is *one* way to compute it.
+with $Q$ orthogonal ($Q^T Q = I$) and $R$ upper triangular with diagonal $\\\\lvert \mathbf{u}_i\\\\rvert$ and off-diagonal $(\mathbf{q}_k \cdot \mathbf{a}_i)$. this is [[QR decomposition]], Gram-Schmidt is *one* way to compute it.
 
 ## why it matters in physics
 

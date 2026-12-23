@@ -22,15 +22,21 @@ Fortney, Marley & Barnes compute self-consistent planetary interior and radius m
 **Fundamental postulate**: planetary interior structure is governed by the same hydrostatic-equilibrium and mass-continuity equations as stellar interiors (see [[Stellar structure equations]]), but with the pressure-density relation set by a cold or warm equation of state appropriate to degenerate/semi-degenerate matter (hydrogen-helium, ice, rock, iron) rather than an ideal or radiation-dominated gas, and with an additional surface boundary condition set by the absorbed stellar flux for irradiated giant planets.
 
 **Interior structure equations** (identical hydrostatic form to the stellar case):
+
 $$\frac{dP}{dr} = -\frac{Gm(r)\rho(r)}{r^2}, \qquad \frac{dm}{dr} = 4\pi r^2\rho(r)$$
+
 closed by a composition-specific equation of state $P=P(\rho,T)$ — for cold hydrogen-helium at high pressure, electron degeneracy pressure dominates at the highest masses (analogous to, though quantitatively distinct from, the white-dwarf case in [[Chandrasekhar mass limit]]), while at lower masses/pressures a combination of Coulomb-lattice and partial-degeneracy physics governs the equation of state.
 
 **Non-monotonic mass-radius relation for hydrogen-helium planets**: unlike rocky planets (where $R$ increases monotonically, then eventually decreases, with $M$ as gravity progressively compresses matter — see Exoplanet Interior Equations of State and Mass-Radius), gas-giant radii are nearly **mass-independent** over a wide range because increasing electron degeneracy pressure compensates almost exactly for increasing self-gravity:
+
 $$R_p \approx \mathrm{const} \quad (\text{for } M_p \sim 0.3\text{--}3\,M_{\rm Jup}, \text{ cold hydrogen-helium})$$
+
 with $R_p$ actually *decreasing* with mass above $\sim3\,M_{\rm Jup}$ as degeneracy pressure begins to dominate self-gravity's compressive effect — the giant-planet analogue of the white-dwarf $R\propto M^{-1/3}$ scaling.
 
 **Insolation-driven radius inflation**: for close-in, highly irradiated hot Jupiters, absorbed stellar flux heats the outer radiative atmosphere, slowing interior cooling/contraction and inflating the observed radius above the value predicted for an equivalent-mass, unirradiated (cold) planet:
+
 $$R_p(\mathrm{irradiated}) > R_p(\mathrm{isolated}) \quad \text{at fixed } M_p$$
+
 this radius inflation is a strong function of incident flux $F_\ast \propto L_\ast/a^2$, requiring the joint mass-radius-insolation grids computed in this paper (rather than a mass-radius relation alone) to correctly interpret hot-Jupiter bulk compositions.
 
 **Asymptotic checks**: as $M_p\to0$ (terrestrial/rocky regime), $R_p\propto M_p^{1/3}$-ish scaling from incompressible-matter geometry dominates, with degeneracy pressure irrelevant; as $M_p\to$ very large (deep brown-dwarf/low-mass-star regime), electron degeneracy pressure fully dominates and $R_p$ decreases with increasing $M_p$, smoothly connecting the giant-planet mass-radius relation to the white-dwarf-like degenerate mass-radius relation at much higher mass.

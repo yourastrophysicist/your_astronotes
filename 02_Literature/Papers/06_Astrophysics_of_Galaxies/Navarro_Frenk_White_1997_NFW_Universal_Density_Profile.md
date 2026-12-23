@@ -22,19 +22,25 @@ Navarro, Frenk & White show, using N-body simulations of dark-matter halo format
 **Fundamental postulate**: gravitational hierarchical clustering of collisionless dark matter under CDM initial conditions, evolved via cosmological N-body simulation, reaches a statistical equilibrium (virialized) density structure independent of the microscopic initial power spectrum details, dependent only on the halo's overall mass-assembly history.
 
 **The NFW density profile**:
+
 $$\rho(r) = \frac{\rho_0}{\left(\dfrac{r}{r_s}\right)\left(1+\dfrac{r}{r_s}\right)^2}$$
+
 where:
 - $\rho_0$ is a characteristic density normalization
 - $r_s$ is the scale radius at which the local logarithmic density slope equals $-2$ (the profile is shallower, $\rho\propto r^{-1}$, at $r\ll r_s$, and steeper, $\rho\propto r^{-3}$, at $r\gg r_s$)
 
 **Enclosed mass**, integrating the density profile over a spherical shell $dM = 4\pi r^2\rho(r)\,dr$:
+
 $$M(<r) = 4\pi\rho_0 r_s^3\left[\ln\!\left(1+\frac{r}{r_s}\right) - \frac{r/r_s}{1+r/r_s}\right]$$
 
 **Concentration parameter**, relating the scale radius to the halo's virial radius $r_{200}$ (the radius within which the mean enclosed density equals $200$ times the critical density $\rho_{\mathrm{crit}}$):
+
 $$c \equiv \frac{r_{200}}{r_s}, \qquad M_{200} = \frac{4}{3}\pi r_{200}^3\,(200\,\rho_{\mathrm{crit}})$$
+
 The simulations show $c$ decreases systematically with increasing halo mass (more massive halos, which assemble later in hierarchical clustering, are less concentrated), providing a testable mass-concentration relation.
 
 **Circular velocity profile**, from $v_c^2(r) = GM(< r)/r$:
+
 $$v_c^2(r) = \frac{4\pi G\rho_0 r_s^3}{r}\left[\ln\!\left(1+\frac{r}{r_s}\right) - \frac{r/r_s}{1+r/r_s}\right]$$
 
 **Asymptotic regimes**:

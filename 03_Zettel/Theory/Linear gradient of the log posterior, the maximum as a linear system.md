@@ -9,20 +9,27 @@ The best fit is where the gradient of the log posterior vanishes. In general tha
 ## The general problem
 
 With $L(\boldsymbol{x}) = \ln P(\boldsymbol{x} \mid \boldsymbol{d})$ and parameters $\boldsymbol{x} = (x_1, \dots, x_n)$,
+
 $$\nabla L(\boldsymbol{x}_0) = \boldsymbol{0}, \qquad \nabla\nabla L\,\big|_{\boldsymbol{x}_0} \text{ negative definite}.$$
+
 The frequentist solves the same equation with the log likelihood. For a nonlinear model in many parameters, "99.99% of the cases in practice" according to Prof. Liguori, this is very hard, analytically and numerically.
 
 ## The linear case
 
 $$\nabla L = A\boldsymbol{x} + \boldsymbol{c}, \qquad A\boldsymbol{x}_0 + \boldsymbol{c} = \boldsymbol{0} \;\Rightarrow\; \boldsymbol{x}_0 = -A^{-1}\boldsymbol{c}.$$
+
 $A$ is a constant $n \times n$ matrix and $\boldsymbol{c}$ a constant vector.
 
 ## Error bars are exact
 
 The Hessian is $\nabla\nabla L = A$, constant everywhere. All third and higher derivatives vanish, so the second order Taylor expansion around $\boldsymbol{x}_0$ is exact,
+
 $$L(\boldsymbol{x}) = L(\boldsymbol{x}_0) + \tfrac{1}{2}(\boldsymbol{x} - \boldsymbol{x}_0)^T A\,(\boldsymbol{x} - \boldsymbol{x}_0).$$
+
 The posterior is exactly a multivariate Gaussian with precision $-A$ and covariance
+
 $$\Sigma = -A^{-1}, \qquad \sigma_i = \sqrt{\Sigma_{ii}} \quad \text{(68\%, marginalised over the others)}.$$
+
 Elsewhere the same formula is the Laplace approximation ([[Laplace quadratic approximation of the posterior]]). Here it is not an approximation.
 
 ## The cost

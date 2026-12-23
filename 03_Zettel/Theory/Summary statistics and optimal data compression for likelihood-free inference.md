@@ -19,6 +19,7 @@ tags:
 ## Why compress
 
 The data and the simulations are huge, so $\Delta(d, s)$ almost never falls below a useful $\epsilon$. Use a statistic $T$, any function of the data,
+
 $$\pi_\epsilon(\theta, s \mid d) \propto \mathbb 1\big[\Delta(T(d), T(s)) \le \epsilon\big]\,\pi(s \mid \theta)\,\pi(\theta).$$
 
 ## Optimal compression

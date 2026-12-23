@@ -12,22 +12,33 @@ Traditional galaxy spectral classification relied on visual inspection of promin
 ## 1. Mathematical Formulation of Spectral PCA
 
 Consider a sample of $N$ galaxy spectra, each sampled uniformly across $M$ wavelength pixels $\lambda_j$ ($j = 1, \dots, M$). Let $f_i(\lambda_j)$ be the rest-frame flux of galaxy $i$, normalized such that total flux is unity -
+
 $$\sum_{j=1}^M f_i(\lambda_j) = 1$$
+
 The mean spectrum across the entire ensemble is -
+
 $$\bar{f}(\lambda_j) = \frac{1}{N} \sum_{i=1}^N f_i(\lambda_j)$$
 
 ### The Spectral Covariance Matrix
 Subtracting the mean spectrum defines the flux perturbation matrix $\Delta f_i(\lambda_j) \equiv f_i(\lambda_j) - \bar{f}(\lambda_j)$. The $M \times M$ spectral covariance matrix $\mathbf{C}$ is -
+
 $$C_{jk} = \frac{1}{N} \sum_{i=1}^N \Delta f_i(\lambda_j) \Delta f_i(\lambda_k)$$
+
 Because $\mathbf{C}$ is real and symmetric ($C_{jk} = C_{kj}$), the Spectral Theorem guarantees that it can be diagonalized into $M$ orthogonal eigenvectors $\vec{e}_k$ with non-negative eigenvalues $\lambda_k$ -
+
 $$\mathbf{C} \vec{e}_k = \lambda_k \vec{e}_k$$
+
 $$\vec{e}_j \cdot \vec{e}_k = \sum_{m=1}^M e_j(\lambda_m) e_k(\lambda_m) = \delta_{jk}$$
+
 The eigenvectors $e_k(\lambda)$ are the **eigenspectra**, and the eigenvalues $\lambda_k$ represent the variance accounted for by each component, arranged in descending order ($\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_M$).
 
 ### Spectral Expansion and Projection Coefficients
 Any galaxy spectrum $f_i(\lambda)$ is expanded exactly as -
+
 $$f_i(\lambda) = \bar{f}(\lambda) + \sum_{k=1}^M a_{ik} e_k(\lambda)$$
+
 where the projection coefficients (eigenspectrum scores) $a_{ik}$ are computed via inner product -
+
 $$a_{ik} = \sum_{j=1}^M \left[ f_i(\lambda_j) - \bar{f}(\lambda_j) \right] e_k(\lambda_j)$$
 
 ---
@@ -49,7 +60,9 @@ In the 2dFGRS analysis of over 170,000 galaxy spectra in the rest-frame waveleng
 ## 3. The 2dFGRS $\eta$ Parameter and Objective Spectral Types
 
 In a scatter plot of the second principal component $a_2$ versus the first principal component $a_1$, galaxies form a continuous sequence extending from passive early-type galaxies to starburst systems. Because the sequence is inclined relative to the $a_1$ axis, Madgwick et al. (2002) performed an orthogonal coordinate rotation by an angle $\theta \approx -20^\circ$ to define a single master spectral parameter $\eta$ -
+
 $$\eta \equiv a_1 \cos\theta + a_2 \sin\theta = a_1 \cos(-20^\circ) + a_2 \sin(-20^\circ) \approx 0.940 \, a_1 - 0.342 \, a_2$$
+
 The orthogonal coordinate $\zeta \equiv -a_1 \sin\theta + a_2 \cos\theta$ has small intrinsic dispersion and reflects secondary effects such as dust extinction and stellar metallicity.
 
 ### The Four Objective Spectral Types
@@ -64,7 +77,9 @@ Based on the distribution of $\eta$, galaxies are classified into four discrete,
 
 ### Correlation with the Birthrate Parameter $b$
 The $\eta$ parameter correlates directly with the stellar birthrate parameter $b$, defined as the ratio of current star formation rate to the past-average star formation rate ($b \equiv \text{SFR} / \langle \text{SFR} \rangle_{\mathrm{past}}$) -
+
 $$\ln b \approx 0.74 \, \eta - 0.88$$
+
 - For Type 1 passive galaxies ($\eta < -1.4$), $b \approx 0$, confirming that current star formation is negligible.
 - For Type 4 starburst galaxies ($\eta > 3.5$), $b \gg 1$, indicating that the galaxy is producing stars at an order of magnitude above its historical average rate.
 

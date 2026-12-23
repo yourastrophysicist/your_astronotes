@@ -7,8 +7,11 @@ the **scalar-vector-tensor (SVT) decomposition** splits the 10 components of $h_
 ## the decomposition
 
 write the 4D linearized metric perturbation as:
+
 $$h_{00} = -2\phi$$
+
 $$h_{0i} = \partial_i B + S_i$$
+
 $$h_{ij} = -2\psi\,\delta_{ij} + 2\partial_i\partial_j E + \partial_i F_j + \partial_j F_i + \chi_{ij}$$
 
 where:

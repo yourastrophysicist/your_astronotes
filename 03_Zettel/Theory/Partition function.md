@@ -22,6 +22,7 @@ at $T = 20\,000$ K (B5), $k_BT = 1.7$ eV, $e^{-10.2/1.7} = e^{-6} \approx 0.0025
 ## why it appears in Saha
 
 the Saha equation written rigorously uses partition functions, not bare statistical weights:
+
 $$\frac{n_{i+1} n_e}{n_i} = \frac{2 Z_{i+1}(T)}{Z_i(T)}\left(\frac{2\pi m_e k_BT}{h^2}\right)^{3/2}e^{-\chi/k_BT}$$
 
 at most temperatures, $Z_i \approx g_i^{\rm ground}$ to a few percent (because excitation to high levels costs much more than $k_BT$). but in regimes where many levels are populated (large atoms, very high $T$, or near ionisation thresholds), the full $Z$ matters and is tabulated by Irwin 1981, Halenka & Madej, etc.

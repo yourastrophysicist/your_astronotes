@@ -15,31 +15,41 @@ Richard T. Cox (1946) established that probability theory is the unique mathemat
 ## Derivation of Product and Sum Rules
 
 Let $AB$ denote the logical conjunction ($A \text{ and } B$). The plausibility of $AB$ given background information $I$, written $(AB \mid I)$, must depend on $(B \mid I)$ and the plausibility of $A$ given that $B$ is true, $(A \mid BI)$:
+
 $$(AB \mid I) = F[(A \mid BI), (B \mid I)]$$
 
 By associativity of conjunction, $A(BC) = (AB)C$, the functional equation for $F$ satisfies:
+
 $$F[F(x, y), z] = F[x, F(y, z)]$$
 
 Cox proved that the only continuous, strictly monotonic solution to this functional associativity equation is isomorphic to multiplication:
+
 $$w(AB \mid I) = w(A \mid BI) w(B \mid I)$$
+
 where $w$ is a positive, continuous, strictly monotonic rescaling of plausibility.
 
 Applying consistency to negation $\neg A$, where the plausibility of $\neg A$ is a function $S(w(A \mid I))$, leads to the complementary sum rule:
+
 $$w^m(A \mid I) + w^m(\neg A \mid I) = 1$$
 
 Setting the arbitrary exponent $m = 1$ establishes standard Kolmogorov normalization without invoking set-theoretic measure theory:
+
 $$P(AB \mid I) = P(A \mid BI) P(B \mid I)$$
+
 $$P(A \mid I) + P(\neg A \mid I) = 1$$
 
 ## Bayes' Theorem as a Mathematical Identity
 
 Commutativity of logical conjunction ($AB = BA$) implies $P(AB \mid I) = P(BA \mid I)$. Equating the two product rule expansions:
+
 $$P(A \mid BI) P(B \mid I) = P(B \mid AI) P(A \mid I)$$
 
 Isolating the conditional probability $P(A \mid BI)$ yields Bayes' theorem:
+
 $$P(A \mid BI) = \frac{P(B \mid AI) P(A \mid I)}{P(B \mid I)}$$
 
 In observational astrophysics, identifying $A$ with a physical hypothesis or parameter vector $\theta$ and $B$ with observed data $D$ transforms deductive reasoning into optimal Bayesian inference:
+
 $$P(\theta \mid D, I) = \frac{P(D \mid \theta, I) P(\theta \mid I)}{P(D \mid I)}$$
 
 ## See Also

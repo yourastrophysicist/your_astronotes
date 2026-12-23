@@ -17,7 +17,9 @@ tags:
 
 ## Why non-linearity
 Two linear layers are one linear layer,
+
 $$\mathbf{W}_2(\mathbf{W}_1\mathbf{x} + \mathbf{b}_1) + \mathbf{b}_2 = (\mathbf{W}_2\mathbf{W}_1)\,\mathbf{x} + (\mathbf{W}_2\mathbf{b}_1 + \mathbf{b}_2)$$
+
 so depth adds nothing unless a non-linear $h$ sits between them. "This is the part where we break the linearity", needed to follow non-linear data.
 
 ## The functions

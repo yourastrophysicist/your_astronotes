@@ -7,7 +7,9 @@ the most famous insight in stellar astrophysics: the OBAFGKM spectral sequence i
 ## the empirical pattern
 
 Annie Cannon, working from photographic spectra, ordered stars by line-strength patterns into the famous letter sequence:
+
 $$\text{O} \to \text{B} \to \text{A} \to \text{F} \to \text{G} \to \text{K} \to \text{M}$$
+
 ("Oh Be A Fine Girl/Guy Kiss Me", an aid that stuck.)
 
 each class has a recognisable spectrum:

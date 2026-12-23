@@ -9,19 +9,25 @@ When independent Gaussian measurements of the same quantity have different known
 ## Model and posterior
 
 $$x_i = \mu + n_i, \qquad \langle n_i^2 \rangle = \sigma_i^2.$$
+
 With independent data and a uniform prior,
+
 $$p(\mu \mid \{x_i\}, \{\sigma_i\}, I) \propto \prod_{i=1}^{N} \exp\left[-\frac{(x_i - \mu)^2}{2\sigma_i^2}\right], \qquad \ln P = \text{const} - \frac{1}{2}\sum_{i=1}^{N} \frac{(x_i - \mu)^2}{\sigma_i^2}.$$
+
 The sum is the $\chi^2$ of the data for a constant model, so maximising the posterior is minimising $\chi^2$, see [[Weighted least squares]].
 
 ## Best estimate
 
 $$\frac{d \ln P}{d\mu} = \sum_{i=1}^{N} \frac{x_i - \mu}{\sigma_i^2} = 0 \implies \sum_{i=1}^{N} \frac{x_i}{\sigma_i^2} = \mu \sum_{i=1}^{N} \frac{1}{\sigma_i^2}$$
+
 $$\hat\mu = \frac{\sum_{i=1}^{N} x_i/\sigma_i^2}{\sum_{i=1}^{N} 1/\sigma_i^2}.$$
+
 With weights $w_i = 1/\sigma_i^2$ this is $\hat\mu = \sum_i w_i x_i / \sum_i w_i$.
 
 ## Error bar
 
 $$\frac{\partial^2 \ln P}{\partial \mu^2} = -\sum_{i=1}^{N} \frac{1}{\sigma_i^2} \implies \sigma_{\hat\mu} = \left(\sum_{i=1}^{N} \frac{1}{\sigma_i^2}\right)^{-1/2}.$$
+
 As in the homogeneous case the log posterior is a parabola in $\mu$, so the posterior is exactly Gaussian with this width.
 
 ## Limits and reading

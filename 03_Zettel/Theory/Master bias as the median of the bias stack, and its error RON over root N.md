@@ -24,7 +24,9 @@ One bias frame carries the full readout noise in every pixel (about 7 e on the A
 
 ## The error
 With the same $\sigma_{\rm RON}$ on each of $N$ frames, the average rule gives
+
 $$\sigma_{\bar B}^2 = \frac{1}{N^2}\sum_{i=1}^{N}\sigma_{\rm RON}^2 = \frac{\sigma_{\rm RON}^2}{N}, \qquad \sigma_{\bar B} = \frac{\sigma_{\rm RON}}{\sqrt N}.$$
+
 Our frames, $7.60/\sqrt{30} = 1.39$ e.
 
 ## Median rather than mean

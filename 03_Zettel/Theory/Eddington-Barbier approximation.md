@@ -7,11 +7,13 @@ a simple but useful result for the **emergent intensity** from a stellar atmosph
 ## the statement
 
 for a plane-parallel, semi-infinite atmosphere with linear source function $S_\nu(\tau) \approx a + b\tau$:
+
 $$I_\nu(0, \mu) = a + b\mu = S_\nu(\tau = \mu)$$
 
 where $\mu = \cos\theta$ is the cosine of the viewing angle. for vertical viewing ($\mu = 1$): emergent intensity is the source function at $\tau = 1$. averaged over the hemisphere of viewing angles, the result is $\tau = 2/3$.
 
 so:
+
 $$\boxed{\, I_\nu^{\rm emerg} \approx S_\nu(\tau \approx 1)\quad\text{(at LTE, $\approx B_\nu(T_{\rm photo}))$}\,}$$
 
 ## physical interpretation
@@ -43,7 +45,9 @@ by measuring the line shapes and using the Eddington-Barbier rule, one can **inv
 a key consequence: at the limb of a star ($\mu \to 0$), the line of sight enters the atmosphere obliquely. $\tau = 1$ is reached at a smaller geometric depth, where $T$ is lower. so the limb appears **darker** than the centre.
 
 quantitatively, the linear law:
+
 $$I_\nu(\mu) = I_\nu(1)\,(1 - u + u\mu)$$
+
 with $u$ the limb-darkening coefficient ($\sim 0.5$ in the Sun's V-band).
 
 see [[Limb darkening]].
@@ -60,7 +64,9 @@ modern stellar-atmosphere codes (PHOENIX, MARCS, ATLAS9) bypass Eddington-Barbie
 ## In Ciroi's notes
 
 Ciroi's derivation (notes p. 39, notes p. 40): take $S_\nu = a_\nu + b_\nu\tau_\nu$, then $I_\nu(0,\vartheta) = a_\nu + b_\nu\cos\vartheta$, so $I_\nu(0,0) = a_\nu + b_\nu$ at disc centre and $a_\nu$ at the limb. The flux is
+
 $$\pi F_\nu(0) = 2\pi\int_0^1 (a_\nu + b_\nu\cos\vartheta)\cos\vartheta\,d(\cos\vartheta) = \pi\left(a_\nu + \tfrac23 b_\nu\right),$$
+
 hence $F_\nu(0) = S_\nu(\tau_\nu = 2/3)$, the Eddington-Barbier relation. In LTE $F_\nu(0) = B_\nu(T(\tau = 2/3))$, and integrating over $\nu$, $\pi F(0) = \sigma_{SB}T_1^4$ with $T_1 = T(\tau = 2/3)$. Since $\pi F(0) = \sigma_{SB}T_{\rm eff}^4$ by definition, $T_{\rm eff}$ is the temperature of the atmosphere at $\tau = 2/3$.
 
 The grey-atmosphere temperature profile used in chapter 4 is $T^4(\tau) = \tfrac34T_{\rm eff}^4[\tau + q(\tau)]$, with $q(0) = 0.577$ and $q(\infty) = 0.71$ (notes p. 41).

@@ -25,9 +25,11 @@ four fundamental macroscopic parameters completely characterize a non-rotating, 
 ## the Stefan-Boltzmann connection: $L = 4\pi R^2 \sigma T_{\text{eff}}^4$
 
 relating the four parameters:
+
 $$\boxed{\, L = 4\pi R^2 \sigma T_{\text{eff}}^4 \,}$$
 
 normalizing to solar units ($R_\odot \approx 6.96 \times 10^8$ m, $T_{\text{eff},\odot} \approx 5778$ K):
+
 $$\frac{L}{L_\odot} = \left(\frac{R}{R_\odot}\right)^2 \left(\frac{T_{\text{eff}}}{T_{\text{eff},\odot}}\right)^4$$
 
 consequence: if any two quantities of $(L, R, T_{\text{eff}})$ are known (e.g. $L$ from distance modulus and flux, $T_{\text{eff}}$ from spectral type or color index), the stellar radius $R$ is uniquely determined.
@@ -43,11 +45,14 @@ consequence: if any two quantities of $(L, R, T_{\text{eff}})$ are known (e.g. $
 ## the Mass-Luminosity relation on the Main Sequence
 
 for stars burning hydrogen on the main sequence, observational measurements of detached, double-lined eclipsing binary stars establish a tight empirical and theoretical power-law relation:
+
 $$\boxed{\, L \propto M^\alpha \,}$$
 
 where the exponent $\alpha$ depends on the stellar mass range:
 - for intermediate-mass stars ($2 M_\odot \lesssim M \lesssim 20 M_\odot$): $\alpha \approx 3.5 - 4.0$:
+
   $$\frac{L}{L_\odot} \approx \left(\frac{M}{M_\odot}\right)^{3.5}$$
+
 - for low-mass stars ($0.43 M_\odot < M < 2 M_\odot$): $\alpha \approx 4.0$.
 - for very massive stars ($M > 20 M_\odot$): radiation pressure becomes significant in the core, flattening the relation toward $L \propto M^1$ (the Eddington limit).
 
@@ -56,7 +61,9 @@ where the exponent $\alpha$ depends on the stellar mass range:
 ### profound consequences of the steep mass-luminosity relation:
 1. **extreme brightness contrast**: a $10 M_\odot$ B-star has $L \approx 10^{3.5} L_\odot \approx 3160 L_\odot$. a $50 M_\odot$ O-star has $L > 10^5 L_\odot$. conversely, an $0.1 M_\odot$ M-dwarf has $L \approx 10^{-3.5} L_\odot \approx 3 \times 10^{-4} L_\odot$.
 2. **stellar lifetimes**: because the nuclear fuel available is proportional to mass $M$, the main sequence lifetime scales as:
+
    $$t_{\text{MS}} \propto \frac{\text{Fuel}}{\text{Consumption Rate}} = \frac{M}{L} \propto \frac{M}{M^{3.5}} = M^{-2.5}$$
+
    massive stars burn through their hydrogen reserves at a prodigal rate and die in millions of years, while low-mass stars live for trillions of years!
 
 ---

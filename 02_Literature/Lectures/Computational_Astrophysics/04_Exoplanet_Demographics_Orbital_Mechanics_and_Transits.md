@@ -4,6 +4,7 @@ title: "04_Exoplanet_Demographics_Orbital_Mechanics_and_Transits"
 ---
 # Lesson 04 – Exoplanet Demographics, Orbital Mechanics, and Transits
 
+
 *Computational Astrophysics, Prof. Tiziano Zingales*  
 *Index: [[Computational_Astrophysics_MOC]]*
 
@@ -12,6 +13,7 @@ title: "04_Exoplanet_Demographics_Orbital_Mechanics_and_Transits"
 ---
 
 ## Exoplanet Demographics and Detection Physics
+
 
 The International Astronomical Union (IAU 2006) defines a planet within the Solar System as a celestial body that:
 1. Orbits the host star.
@@ -29,6 +31,8 @@ For extrasolar planets (exoplanets), the operational working definition extends 
 | Astrometry | angular wobble | 3D orbit and true mass | Gaia |
 
 ### Direct Imaging and the Contrast Ratio Challenge
+
+
 Direct imaging detects thermal emission or reflected stellar light from widely separated, young gas giants. The fundamental observational bottleneck is the extreme contrast ratio:
 
 $$\frac{F_\star}{F_p} \sim 10^{3} - 10^{9}$$
@@ -38,6 +42,7 @@ $$\frac{F_\star}{F_p} \sim 10^{3} - 10^{9}$$
 ---
 
 ## Keplerian Two-Body Orbital Mechanics in Three Dimensions
+
 
 The relative motion of a planet of mass $M_p$ orbiting a host star of mass $M_\ast$ under Newtonian gravitation is governed by the two-body central force equation:
 
@@ -50,6 +55,8 @@ $$r(\nu) = \frac{a(1 - e^2)}{1 + e \cos \nu}$$
 where $a$ is the semi-major axis, $e$ is the orbital eccentricity, and $\nu$ is the **true anomaly** (angular displacement from periastron).
 
 ### The Seven Classical Keplerian Orbital Elements
+
+
 1. $a$: Semi-major axis (defines orbit scale).
 2. $e$: Eccentricity ($0 \le e < 1$ for bound elliptical orbits).
 3. $P$: Orbital period, linked to $a$ and masses via Kepler's Third Law.
@@ -66,6 +73,7 @@ Auxiliary angular relations:
 ---
 
 ## The Radial Velocity (Doppler) Semi-Amplitude
+
 
 The motion of the star around the system barycenter produces a time-varying stellar velocity along the observer's line of sight ($z$-axis):
 
@@ -84,6 +92,8 @@ For planets where $M_p \ll M_\ast$ on circular orbits ($e = 0$):
 $$K \approx 28.4\text{ m s}^{-1} \left(\frac{P}{1\text{ yr}}\right)^{-1/3} \left(\frac{M_p \sin i}{M_{\text{Jup}}}\right) \left(\frac{M_*}{M_\odot}\right)^{-2/3}$$
 
 ### Observable Scales
+
+
 - **Jupiter at 5.2 AU** ($P \approx 11.9\text{ yr}$): $K_{\text{Jup}} \approx 12.5\text{ m s}^{-1}$
 - **Hot Jupiter (51 Pegasi b)** ($P \approx 4.23\text{ d}$): $K \approx 56\text{ m s}^{-1}$ (Mayor & Queloz 1995, Nobel Prize 2019)
 - **Earth at 1 AU** ($P = 1.0\text{ yr}$): $K_\oplus \approx 0.09\text{ m s}^{-1} = 9\text{ cm s}^{-1}$ (state-of-the-art limit for instruments like ESPRESSO)
@@ -94,9 +104,12 @@ Because radial velocity measures only the line-of-sight velocity component, RV s
 
 ## Transit Photometry: Geometry and Observables
 
+
 When an exoplanet's orbital plane is aligned close to the line of sight ($i \approx 90^\circ$), the planet periodically occults a fraction of the stellar disk.
 
 ### 1. Geometric Transit Probability
+
+
 Assuming an isotropic distribution of orbital angular momentum vectors, the probability $\mathcal{P}_{\text{tr}}$ that a planet on a circular orbit passes across any part of the stellar disk is given by the solid angle ratio:
 
 $$\mathcal{P}_{\text{tr}} = \frac{R_* + R_p}{a} \approx \frac{R_*}{a}$$
@@ -105,16 +118,22 @@ $$\mathcal{P}_{\text{tr}} = \frac{R_* + R_p}{a} \approx \frac{R_*}{a}$$
 - For a Hot Jupiter ($a = 0.05\text{ AU} \approx 10 R_\odot$): $\mathcal{P}_{\text{tr}} = \frac{1}{10} = 10\%$
 
 ### 2. Primary Transit Observables
+
+
 A primary transit light curve is characterized by four primary parameters:
 1. Orbital period $P$
 2. Transit depth $\delta$:
+
    $$\delta \equiv \frac{\Delta F}{F} = \left(\frac{R_p}{R_*}\right)^2$$
+
    - Hot Jupiter around Solar star: $\delta \approx (0.1)^2 = 10^{-2} = 1\%$ ($10,000\text{ ppm}$)
    - Earth around Solar star: $\delta \approx (0.009)^2 \approx 8.4 \times 10^{-5} \approx 84\text{ ppm}$
 3. Total duration $t_T$ (First contact $t_I$ to fourth contact $t_{IV}$)
 4. Full transit duration $t_F$ (Second contact $t_{II}$ to third contact $t_{III}$)
 
 ### 3. Impact Parameter and Chord Geometry
+
+
 The impact parameter $b$ is the projected distance between the planetary center and the stellar center at mid-transit, normalized by the stellar radius:
 
 $$b \equiv \frac{a \cos i}{R_*}$$
@@ -130,6 +149,7 @@ $$t_F = \frac{P}{\pi} \arcsin\left( \frac{R_*}{a} \frac{\sqrt{(1 - p)^2 - b^2}}{
 ---
 
 ## Analytical Inversion and Stellar Density (Seager & Mallén-Ornelas 2003)
+
 
 Under the assumption of a circular orbit ($e = 0$) and negligible limb darkening, Seager & Mallén-Ornelas (2003) demonstrated that **a high-precision transit light curve uniquely constrains the mean stellar density $\rho_\ast$ without requiring prior knowledge of the star**:
 
@@ -153,28 +173,45 @@ When combined with an empirical stellar mass-radius relation ($R_\ast / R_\odot 
 
 ## Stellar Limb Darkening and Mandel & Agol (2002) Analytical Models
 
+
 A real stellar atmosphere is not a uniform disk. Due to temperature gradients with optical depth, rays emerging at inclined angles $\theta$ sample cooler, higher layers, causing the stellar disk to appear dimmer near its limbs.
 
 At the disk centre ($\mu = 1$) the line of sight reaches deep, hot layers. At the limb ($\mu = 0$) it reaches only shallow, cooler ones.
 
 ### Limb Darkening Laws
+
+
 Defining $\mu = \cos \theta = \sqrt{1 - (r / R_\ast)^2}$:
 1. **Linear law**:
+
    $$\frac{I(\mu)}{I(1)} = 1 - u (1 - \mu)$$
+
 2. **Quadratic law**:
+
    $$\frac{I(\mu)}{I(1)} = 1 - u_1 (1 - \mu) - u_2 (1 - \mu)^2$$
+
 3. **Claret (2000) 4-parameter non-linear law**:
+
    $$\frac{I(\mu)}{I(1)} = 1 - \sum_{n=1}^4 c_n \left(1 - \mu^{n/2}\right)$$
 
 ### The Mandel & Agol (2002) Formulation
+
+
 Mandel & Agol solved the overlapping circle geometry analytically. Let $p = R_p / R_\ast$ and $z = d / R_\ast$ (normalized projected separation between planetary center and stellar center):
 - **Out of transit** ($z \ge 1 + p$):
+
   $$\lambda(p, z) = 0$$
+
 - **Total eclipse / full ingress** ($z \le 1 - p$):
+
   $$\lambda(p, z) = p^2 \quad \text{(uniform source)}$$
+
 - **Ingress / Egress phase** ($1 - p < z < 1 + p$):
+
   $$\lambda(p, z) = \frac{1}{\pi} \left[ p^2 \kappa_0 + \kappa_1 - \sqrt{\frac{4 z^2 - (1 + z^2 - p^2)^2}{4}} \right]$$
+
   where:
+
   $$\kappa_0 = \arccos\left(\frac{p^2 + z^2 - 1}{2 p z}\right), \quad \kappa_1 = \arccos\left(\frac{1 - p^2 + z^2}{2 z}\right)$$
 
 In the presence of limb darkening, the normalized flux is evaluated by integrating over annular rings:
@@ -187,6 +224,7 @@ This analytical formalism is implemented in the C-accelerated Python package `ba
 
 ## Stellar Activity and Instrumental Systematics
 
+
 Real space-based photometric light curves (from Kepler, K2, TESS) deviate from idealized models due to astrophysical and instrumental noise:
 - **Occulted Starspots**: When the transiting planet occults a cooler starspot on the stellar surface, the missing flux is temporarily reduced, causing a **positive flux anomaly (bump)** inside the transit trough.
 - **Unocculted Starspots**: Dim the mean stellar flux outside transit, causing the observed transit depth $\delta_{\text{obs}} = \frac{R_p^2}{R_\ast^2 (1 - f_{\text{spot}})}$ to appear artificially deeper.
@@ -195,6 +233,8 @@ Real space-based photometric light curves (from Kepler, K2, TESS) deviate from i
 ---
 
 ## Related Notes
+
+
 - [[00_Course_Overview_and_Computational_Laboratories]]
 - [[03_Modular_Python_Software_Architecture_and_Packaging]]
 - [[05_Machine_Learning_Foundations_and_Regression_Models]]
@@ -203,6 +243,7 @@ Real space-based photometric light curves (from Kepler, K2, TESS) deviate from i
 - [[Limb Darkening Computation with ldtk]]
 
 ## Computational Visuals & Keplerian Solvers
+
 
 ![comp exo p05](../../../assets/images/comp_exo_p05.png)
 *What is a planet. The three IAU criteria (orbits a star, round under its own gravity, cleared its orbit). Source: POD_CA25_Lecture1_introduction to_Exoplanets.pdf, p. 5.*
@@ -215,5 +256,5 @@ Real space-based photometric light curves (from Kepler, K2, TESS) deviate from i
 
 ## Linked References
 
-- [[Computational_Astrophysics_MOC]]
 
+- [[Computational_Astrophysics_MOC]]

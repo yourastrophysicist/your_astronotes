@@ -22,12 +22,16 @@ tags:
 ---
 
 ## Where it comes from
+
 $$T_{14} = \frac{P}{\pi}\arcsin\left[\frac{R_\star}{a}\frac{\sqrt{(1+k)^2-b^2}}{\sin i}\right], \qquad b = \frac{a}{R_\star}\cos i .$$
+
 The duration is measured very well, $3.000\pm0.013$ h. It fixes one combination, roughly $\sqrt{(1+k)^2-b^2}\,/\,(a/R_\star)$. If $b$ grows, the chord is shorter, and a larger star (smaller $a/R_\star$) restores the duration. A larger $b$ also means a lower inclination, so $a/R_\star$ and $i$ move together.
 
 ## What breaks it
 The ingress time. The limb is crossed at an angle that depends on $b$,
+
 $$\tau \simeq \frac{T_{14}-T_{23}}{2} \approx \frac{P}{\pi}\frac{R_\star}{a}\frac{k}{\sqrt{1-b^2}} .$$
+
 We find $23.58^{+0.86}_{-0.89}$ min, a 4% error against 0.4% on the duration. Limb darkening blurs the contact points and weakens this constraint further.
 
 ## Our posterior

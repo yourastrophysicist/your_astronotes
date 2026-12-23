@@ -15,11 +15,15 @@ the partial pressure of species $i$ with volume mixing ratio $x_i$ is $P_i = x_i
 ## 1. thermal (Jeans) escape
 
 in thermal equilibrium at temperature $T$, molecular speeds follow the Maxwell-Boltzmann distribution:
+
 $$f(v) = 4\pi \left(\frac{m}{2\pi k_B T}\right)^{3/2} v^2 \exp\!\left(-\frac{m v^2}{2 k_B T}\right)$$
+
 with root-mean-square speed from equipartition ($\frac{1}{2}m\langle v^2\rangle = \frac{3}{2}k_B T$):
+
 $$v_{\rm rms} = \sqrt{\frac{3 k_B T}{m}}$$
 
 comparing against planetary escape speed $v_{\rm esc} = \sqrt{2GM/R}$ (for Earth, $v_{\rm esc} \approx 11.2\ \mathrm{km\,s^{-1}}$), the rule of thumb for long-term retention over Gyr timescales is:
+
 $$\boxed{\, v_{\rm rms} \lesssim 0.2\, v_{\rm esc} \,}$$
 
 for Earth, $0.2\,v_{\rm esc} = 2.24\ \mathrm{km\,s^{-1}}$. at surface temperature $T = 288\ \mathrm{K}$:
@@ -36,7 +40,9 @@ on Earth, most carbon is not in the atmosphere because it is sequestered into ro
 3. carbonate minerals precipitate (or form marine shells) and accumulate as sediment.
 
 the net schematic balance is the **Urey reaction**:
+
 $$\mathrm{CaSiO_3 + CO_2 \longrightarrow CaCO_3 + SiO_2}$$
+
 burial, subduction, metamorphism, and volcanic outgassing eventually return $\mathrm{CO_2}$ to the atmosphere. because warmer climates accelerate rainfall and weathering (removing $\mathrm{CO_2}$ and cooling the planet) while colder climates slow weathering (letting volcanic $\mathrm{CO_2}$ build up), the cycle acts as a long-term negative feedback thermostat. it requires **liquid water** and exposed silicates, so it does not operate on present-day Venus or Mars. tectonic uplift events such as the rise of the Himalayas ($\sim 50\ \mathrm{Myr}$ ago) exposed fresh silicates and helped draw atmospheric $\mathrm{CO_2}$ down from $\sim 2000\ \mathrm{ppm}$ to $< 500\ \mathrm{ppm}$ (Raymo & Ruddiman 1992; Clift 2017).
 
 ![obs26 atm-14](../../assets/images/obs26_atm-14.png)

@@ -23,12 +23,16 @@ tags:
 
 ## Equation
 With target flux $F_\star$ and constant extra flux $F_c$, the measured depth is
+
 $$\delta_{\rm obs} = \frac{\delta\,F_\star}{F_\star+F_c} = \frac{\delta}{1+f}, \qquad f = \frac{F_c}{F_\star}, \qquad k_{\rm true} = k_{\rm obs}\sqrt{1+f}.$$
+
 The effect on $k$ is half the effect on the depth.
 
 ## Two different contaminants
 **Field stars in the TESS pixels** (21 arcsec per pixel). The keyword `CROWDSAP` is the fraction of the aperture flux that belongs to the target, 0.9898 for WASP-12 in Sector 20. The correction is
+
 $$F_{\rm corr} = \frac{F - (1-C)\,\mathrm{median}(F)}{C\,\mathrm{median}(F)}, \qquad k \to k/\sqrt{0.9898} = 1.005\,k .$$
+
 In the joint fit $k$ rises from 0.11826 to $0.11883^{+0.00055}_{-0.00060}$. PDCSAP already contains this correction, SAP does not.
 
 **The M-dwarf pair** at 1 arcsec, physically bound to WASP-12 (Bergfors et al. 2013, Bechter et al. 2014), $\Delta i' = 4.03$ mag. It contributes $10^{-0.4\times4.03} = 2.4\%$ of the light of the primary. No aperture excludes it, either in our 1.04 arcsec pixels or in TESS. Collins et al. (2017) estimate that $k$ is too low by about 1.2%.

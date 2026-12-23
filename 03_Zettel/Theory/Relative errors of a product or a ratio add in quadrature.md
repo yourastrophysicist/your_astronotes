@@ -19,9 +19,13 @@ tags:
 
 ## Derivation for a ratio
 $f = a/b$, with $\partial f/\partial a = 1/b$ and $\partial f/\partial b = -a/b^2$.
+
 $$\sigma_f^2 = \frac{\sigma_a^2}{b^2} + \frac{a^2\sigma_b^2}{b^4}$$
+
 Divide both sides by $f^2 = a^2/b^2$.
+
 $$\left(\frac{\sigma_f}{f}\right)^2 = \frac{\sigma_a^2}{a^2} + \frac{\sigma_b^2}{b^2}$$
+
 For $f = ab$ the same steps give the same result.
 
 ## The relative error

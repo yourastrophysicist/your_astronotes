@@ -15,7 +15,9 @@ with:
 - $\phi(\nu)$ = line profile function.
 
 integrated over the line, the **integrated emissivity**:
+
 $$\epsilon_{\rm line} = n_e\,n_{i+1}\,\alpha^{\rm eff}_{ul}\,h\nu_{ul}$$
+
 units: erg cm$^{-3}$ s$^{-1}$.
 
 ## the $\alpha^{\rm eff}$ table
@@ -35,13 +37,17 @@ these values **scale as $T_e^{-0.85}$** (mildly inverse), so are nearly $T$-inde
 ## H$\alpha$ luminosity from an HII region
 
 for a roughly uniform HII region of volume $V$:
+
 $$L(H\alpha) = j(H\alpha) \cdot 4\pi \cdot V = n_e n_p\,\alpha^{\rm eff}_{H\alpha}\,h\nu_{H\alpha}\,V$$
 
 equivalently, in terms of the **ionising photon production rate** $Q_{H,\rm ion}$ that maintains the HII region in equilibrium:
+
 $$L(H\alpha) = \frac{\alpha^{\rm eff}_{H\alpha}}{\alpha_B}\,Q_{H,\rm ion}\,h\nu_{H\alpha} \approx 0.45\,Q_{H,\rm ion}\,h\nu_{H\alpha}$$
 
 so $L(H\alpha)$ is essentially proportional to the ionising-photon production rate. since this comes from massive young stars, $L(H\alpha)$ is a **calibrated SFR tracer**:
+
 $$\text{SFR} \approx 7.9 \times 10^{-42}\,L(H\alpha)\,M_\odot/\text{yr}$$
+
 (Kennicutt 1998).
 
 ## scaling with conditions
@@ -55,6 +61,7 @@ this is why **dense compact HII regions** (around O stars) have very high surfac
 ## emissivity vs ionising luminosity
 
 since recombination rate $= n_e n_p \alpha_B$, equilibrium at steady state requires this to balance the ionising-photon rate per unit volume. so:
+
 $$Q_{H,\rm ion} = \int n_e n_p \alpha_B\,dV$$
 
 each recombination produces **one Balmer photon** on average (about $0.45$ H$\alpha$ photons; the fraction varies with $T_e$). so HII regions are recombination-line "engines" that convert ionising photons (mostly UV) into Balmer-line photons (visible).

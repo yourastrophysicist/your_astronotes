@@ -4,6 +4,7 @@ title: "Malavolta 01 - Bias Analysis and Detector Calibration"
 ---
 # Malavolta 01 — Bias Analysis and Detector Calibration
 
+
 > **Prof source**: lecture01_bias_analysis.pdf (17 pp.)
 
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
@@ -12,6 +13,7 @@ title: "Malavolta 01 - Bias Analysis and Detector Calibration"
 ---
 
 ## The Four Fundamental Noise Regimes
+
 
 An astronomical CCD image is corrupted by four distinct physical noise sources:
 1. **Readout Noise (RON)**: electronic noise from the on-chip output FET transistor and off-chip analog amplifiers. It is independent of exposure time and photon flux.
@@ -22,6 +24,7 @@ An astronomical CCD image is corrupted by four distinct physical noise sources:
 ---
 
 ## FITS File Architecture and Header Metadata
+
 
 Astronomical data are stored in Flexible Image Transport System (FITS) files:
 - **Primary HDU (Header Data Unit)**:
@@ -51,22 +54,29 @@ with fits.open('bias_01.fits') as hdul:
 
 ## Bias Frame Physics
 
+
 A bias frame is an image acquired with zero exposure time ($t_{\text{exp}} = 0\text{ s}$) and the telescope shutter closed.
 - **Physical Purpose**: to measure the baseline electronic offset voltage applied by the ADC to prevent negative digital values from electronic noise fluctuations.
 - A raw bias pixel value represents:
-$$I_{\text{bias}}(x, y) = \text{Offset}_{\text{ADC}} + \text{FixedPattern}(x, y) + \epsilon_{\text{RON}}(x, y)$$
+
+  $$I_{\text{bias}}(x, y) = \text{Offset}_{\text{ADC}} + \text{FixedPattern}(x, y) + \epsilon_{\text{RON}}(x, y)$$
 
 ---
 
 ## Master Bias Construction
 
+
 To eliminate random readout noise while preserving the true fixed-pattern electronic offset, multiple bias frames ($N \ge 20?30$) are combined.
 
 ### Median Stacking vs Mean Stacking
+
+
 - The **sample mean** minimizes variance ($\,\sigma_{\text{mean}} = \sigma / \sqrt{N}$), but is catastrophic in the presence of cosmic ray hits or electronic spikes: a single outlier skews the mean permanently.
 - The **sample median** is robust against outliers, with an asymptotic variance:
-$$\sigma_{\text{median}} = \sqrt{\frac{\pi}{2}} \frac{\sigma}{\sqrt{N}} \approx 1.253 \frac{\sigma}{\sqrt{N}}$$
-Although the median has a $\sim 25\%$ higher statistical error than the mean for pure Gaussian noise, its outlier rejection makes it the mandatory standard in astronomical pipelines.
+
+  $$\sigma_{\text{median}} = \sqrt{\frac{\pi}{2}} \frac{\sigma}{\sqrt{N}} \approx 1.253 \frac{\sigma}{\sqrt{N}}$$
+
+  Although the median has a $\sim 25\%$ higher statistical error than the mean for pure Gaussian noise, its outlier rejection makes it the mandatory standard in astronomical pipelines.
 
 ```python
 import numpy as np
@@ -79,26 +89,43 @@ master_bias = np.median(bias_cube, axis=0)
 
 ## Empirical Measurement of Readout Noise and Gain
 
+
 ### Readout Noise from Difference Frames
+
+
 The readout noise can be empirically measured by subtracting two consecutive, uncalibrated bias frames ($B_1, B_2$):
+
 $$\Delta B(x, y) = B_1(x, y) - B_2(x, y)$$
+
 Subtraction perfectly cancels the static fixed-pattern offset:
+
 $$\text{Var}(\Delta B) = \text{Var}(B_1) + \text{Var}(B_2) = 2 \, \sigma_{\text{RON, ADU}}^2$$
+
 $$\sigma_{\text{RON, ADU}} = \frac{\sigma(\Delta B)}{\sqrt{2}}$$
+
 Converting to physical units of electrons ($e^-$):
+
 $$\sigma_{\text{RON}} [e^-] = g \cdot \sigma_{\text{RON, ADU}}$$
 
 ### Janesick Photon Transfer Method for Gain
+
+
 The gain $g$ ($e^-/\text{ADU}$) is determined using the Poisson nature of photons. For two flat field frames ($F_1, F_2$) at identical illumination level:
+
 $$\bar{F} = \frac{\text{median}(F_1) + \text{median}(F_2)}{2} - \text{median}(\text{MasterBias})$$
+
 $$\sigma_{\Delta F}^2 = \text{Var}(F_1 - F_2)$$
+
 From variance propagation:
+
 $$\sigma_{\Delta F}^2 = 2 \left( \frac{\bar{F} [e^-]}{g^2} + \sigma_{\text{RON, ADU}}^2 \right) = \frac{2 \bar{F} [\text{ADU}]}{g} + 2 \sigma_{\text{RON, ADU}}^2$$
+
 $$g = \frac{2 \bar{F} [\text{ADU}]}{\sigma_{\Delta F}^2 - 2 \sigma_{\text{RON, ADU}}^2} \quad [e^- / \text{ADU}]$$
 
 ---
 
 ## Spatial Structure and Temporal Stability
+
 
 1. **Spatial Gradients**: checking column and row profile projections:
 ```python
@@ -111,18 +138,17 @@ Detects ADC baseline drift, reset ramps, and horizontal/vertical fixed pattern n
 ---
 
 ## Related Notes
+
+
 - [[Bias Frame and Electronic Offset]]
 - [[CCD Readout Noise and Output Amplifier]]
 - [[Janesick Photon Transfer Method for Gain and Readout Noise]]
 - [[Laboratory Exercise - Bias Frame Calibration and RON Measurement]]
 
-
-
 ## Linked References
+
 
 - [[Laboratory Exercise - Bias Frame Calibration and RON Measurement]]
 - [[Bias Frame and Electronic Offset]]
 - [[Janesick Photon Transfer Method for Gain and Readout Noise]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

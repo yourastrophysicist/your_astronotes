@@ -55,7 +55,9 @@ tags:
 - The properties of planets depend on many parameters at once. Size and mass of the planet, type of host star, period or semi-major axis, metallicity of the system, age. With few planets per bin, every statistic is partial. His warning. The next lectures may feel confusing, and that is the state of the field, not a fault of the student.
 
 ## Selection functions in one line each (my addition)
+
 $$\mathcal{P}_{\rm tr} \simeq \frac{R_\star}{a} \propto P^{-2/3}, \qquad K \propto M_p \sin i\, P^{-1/3}, \qquad \alpha_{\rm astrom} \propto \frac{M_p\, a}{M_\star\, d}$$
+
 - Transits and radial velocities fall with distance, astrometry grows with it. The empty region around 1 to 10 AU and below Saturn mass is a hole in detectability, not in nature ([[Exoplanet detection methods compared, mass and semi-major axis coverage and biases]]).
 
 ---

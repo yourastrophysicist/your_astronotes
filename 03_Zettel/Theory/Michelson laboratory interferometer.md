@@ -20,6 +20,7 @@ a coherent source illuminates a 50/50 beam splitter. the splitter sends:
 each mirror reflects the light back to the beam splitter, where the two beams recombine and exit toward a detector. one output goes to the detector; the other returns toward the source.
 
 the OPD is determined by the *difference* of the round-trip distances:
+
 $$\Lambda = 2 (\ell_1 - \ell_2)$$
 
 (factor of 2 because each beam goes to its mirror and back.)

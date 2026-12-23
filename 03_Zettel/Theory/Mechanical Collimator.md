@@ -18,6 +18,7 @@ The detector is surrounded by **absorbing walls** (often made of lead, tungsten,
 	\tonly photons arriving within the **collimation angle** pass through to the detector
 
 The **collimation angle** (half-angle of the accepted cone):
+
 $$\Delta\theta \approx \frac{d}{L}$$
 
 where
@@ -42,6 +43,7 @@ Since a collimator cannot image the sky,
 	measure the total count rate $s + b$
 
 The source count rate is recovered by subtraction:
+
 $$s = (s+b) - b$$
 
 This method requires that the background is **stable and spatially uniform**

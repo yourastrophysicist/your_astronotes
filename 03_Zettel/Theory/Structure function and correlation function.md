@@ -21,15 +21,19 @@ The correlation function tells us how similar the phase is at two different loca
 ## key derivation & equations
 
 The correlation function $B_\phi(r)$ describes the covariance of the phase $\phi$ at two points separated by a vector $\mathbf{r}$
+
 $$B_\phi(r) = \langle \phi(\mathbf{x}) \phi(\mathbf{x}+\mathbf{r}) \rangle$$
 
 The structure function $D_\phi(r)$ is the mean-squared phase difference
+
 $$D_\phi(r) = \langle [\phi(\mathbf{x}) - \phi(\mathbf{x}+\mathbf{r})]^2 \rangle$$
 
 These two functions are related mathematically by
+
 $$D(r) = 2[B(0) - B(r)]$$
 
 For standard Kolmogorov atmospheric turbulence, the phase structure function scales with the 5/3 power of the separation distance normalized by the Fried parameter $r_0$
+
 $$D_\phi(r) = 6.88 \left( \frac{r}{r_0} \right)^{5/3}$$
 
 ---

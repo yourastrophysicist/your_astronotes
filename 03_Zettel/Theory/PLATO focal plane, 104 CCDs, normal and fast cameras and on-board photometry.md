@@ -29,7 +29,9 @@ tags:
 
 ## Telemetry limit
 At 25 s cadence the raw data rate would be
+
 $$\frac{2.1\times10^{9}\ \text{pixels} \times 16\ \text{bit}}{25\ \text{s}} \approx 1.3\ \text{Gbit/s},$$
+
 far beyond the downlink from L2 (my estimate, the lecture only says the telemetry does not allow it). So for most stars only a small **window** of pixels around the star is used, and the photometry, the same operation done by hand in the lab, is done **automatically by on-board software**.
 
 ## Exoplanetary Astrophysics, 21 Dec 2026

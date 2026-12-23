@@ -22,9 +22,13 @@ equivalently $q_0 = -\ddot a(t_0)/H_0^2$ with $a(t_0) = 1$.
 ## the derivation
 
 1. **acceleration equation in parameter form**, first of (0.6):
-$$\ddot a = -\frac{\Omega_m H_0^2}{2a^2} + \Omega_\Lambda H_0^2\,a$$
+
+   $$\ddot a = -\frac{\Omega_m H_0^2}{2a^2} + \Omega_\Lambda H_0^2\,a$$
+
 2. **evaluate today**, $a = 1$, $\dot a = H_0$:
-$$\ddot a(t_0) = H_0^2\left(-\frac{\Omega_m}{2} + \Omega_\Lambda\right)$$
+
+   $$\ddot a(t_0) = H_0^2\left(-\frac{\Omega_m}{2} + \Omega_\Lambda\right)$$
+
 3. **divide by $-\dot a^2/a = -H_0^2$**: (0.8).
 
 with radiation (pressure $p = \rho c^2/3$ counts in $\rho + 3p/c^2$): $q_0 = \Omega_m/2 + \Omega_r - \Omega_\Lambda$.
@@ -40,20 +44,28 @@ in the notes' section 0.4 the models are labelled by $q_0$: open $q_0 < 0.5$, fl
 ## the general formula and its evolution
 
 for fluids with equation of state $w_i$:
+
 $$q = \frac{1}{2}\sum_i \Omega_i(z)\left(1 + 3 w_i\right)$$
+
 a component accelerates only if $w < -1/3$. also
+
 $$q = -1 - \frac{\dot H}{H^2}$$
+
 so $q = -1$ means $H$ constant (de Sitter).
 
 flat $\Lambda$CDM, no radiation:
+
 $$q(z) = \frac{\tfrac{1}{2}\Omega_m (1+z)^3 - \Omega_\Lambda}{\Omega_m(1+z)^3 + \Omega_\Lambda}$$
+
 $q \to 1/2$ at high $z$, $q \to -1$ in the future.
 
 ## the two redshifts that get confused
 
 - **acceleration starts** at $q = 0$, $\Omega_m(1+z)^3 = 2\Omega_\Lambda$:
-$$1 + z_{\rm acc} = \left(\frac{2\Omega_\Lambda}{\Omega_m}\right)^{1/3}$$
-$z_{\rm acc} = 0.63$ for $0.315/0.685$, $0.67$ for $0.3/0.7$ (my check). this is the notes' "transition to phase a $z \sim 0.7$" (p. 0.31). the look-back time to $z_{\rm acc}$ is about 6 Gyr (my check).
+
+  $$1 + z_{\rm acc} = \left(\frac{2\Omega_\Lambda}{\Omega_m}\right)^{1/3}$$
+
+  $z_{\rm acc} = 0.63$ for $0.315/0.685$, $0.67$ for $0.3/0.7$ (my check). this is the notes' "transition to phase a $z \sim 0.7$" (p. 0.31). the look-back time to $z_{\rm acc}$ is about 6 Gyr (my check).
 - **$\Lambda$ equals matter** at $\Omega_m(1+z)^3 = \Omega_\Lambda$: $z_\Lambda = 0.30$ ($0.315/0.685$) or $0.33$ ($0.3/0.7$) (my check).
 
 acceleration starts before $\Lambda$ dominates because its pressure counts three times in $\rho + 3p/c^2$.
@@ -61,10 +73,13 @@ acceleration starts before $\Lambda$ dominates because its pressure counts three
 ## where the series comes from
 
 Taylor expansion around today, $a(t_0) = 1$:
+
 $$a(t) = 1 + H_0\,(t - t_0) - \frac{1}{2}\, q_0 H_0^2\,(t - t_0)^2 + \dots$$
+
 $H_0$ and $q_0$ are defined **kinematically**, without dynamics. the Friedmann equations enter only to relate $q_0$ to the content, as in (0.8).
 
 inserting in $1 + z = 1/a$ and $d_C = c\int dt/a$:
+
 $$d_L = \frac{c}{H_0}\left[z + \frac{1 - q_0}{2}\, z^2 + \dots\right]$$
 
 ## the discovery

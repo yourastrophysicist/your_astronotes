@@ -20,9 +20,11 @@ so for a photon census, "the photons of the universe" means essentially "the CMB
 ## the CMB blackbody spectrum
 
 the CMB is the most perfect blackbody we have ever measured. the Planck spectrum:
+
 $$I_\nu = \frac{2h\nu^3}{c^2} \frac{1}{e^{h\nu/k_B T} - 1}$$
 
 best-fit temperature from FIRAS on COBE:
+
 $$T_0 = 2.725 \pm 0.002~\text{K} \quad (95\%~\text{CL})$$
 
 no spectral distortions detected, except $y$-distortions from the Sunyaev-Zel'dovich effect through clusters.
@@ -38,9 +40,11 @@ datasets that confirmed the Planck shape over multiple decades of frequency: FIR
 setting $c = k_B = \hbar = 1$ and integrating the Planck function:
 
 energy density:
+
 $$\rho_\gamma = \frac{4\pi}{c}\int d\nu\, I_\nu = \frac{8\pi h}{c^3}\int d\nu\, \frac{\nu^3}{e^{h\nu/k_B T} - 1} \;\to\; \rho_\gamma = \frac{\pi^2}{15} T^4$$
 
 number density:
+
 $$n_\gamma = \frac{4\pi}{c}\int d\nu\, \frac{I_\nu}{h\nu} = \frac{8\pi}{c^3}\int d\nu\, \frac{\nu^2}{e^{h\nu/k_B T} - 1} \;\to\; n_\gamma = \frac{2\zeta(3)}{\pi^2} T^3 \simeq 422~\text{cm}^{-3}$$
 
 (at $T = T_0 = 2.725$ K)
@@ -65,7 +69,9 @@ even though the CMB looks like a perfect blackbody, the standard model predicts 
 $$\frac{\Delta I_\nu}{I_\nu} < 10^{-4}, \quad y < 1.5\times 10^{-5}, \quad \mu/T < 9 \times 10^{-5} \quad (95\%~\text{CL})$$
 
 a $\mu$-distortion would mean a chemical potential in the photon distribution
+
 $$f = \frac{1}{e^{(h\nu - \mu)/k_BT} - 1}$$
+
 and a $y$-distortion would be Compton scattering by hot electrons (SZ-like).
 
 ![intro-11](../../assets/images/intro-11.png)

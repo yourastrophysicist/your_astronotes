@@ -22,17 +22,21 @@ so the speckles *do* carry diffraction-limited information. the trick is to extr
 ## the math
 
 a single speckle frame is the image of the source convolved with a *single-frame PSF* (a speckle pattern):
+
 $$I_{\rm speckle}(\mathbf l) = O(\mathbf l) * S(\mathbf l)$$
 
 with $O$ the true source, $S$ the speckle PSF. the speckle PSF $S$ is *random* — different from frame to frame. but it has a *statistical* structure: in the spatial-frequency domain, it has power up to the diffraction-limit cutoff $u_{\max} = D/\lambda$.
 
 now compute the *autocorrelation* of the speckle frame:
+
 $$A(\mathbf l) = I_{\rm speckle} \star I_{\rm speckle}$$
 
 (where $\star$ is autocorrelation). in Fourier space:
+
 $$\lvert\tilde I_{\rm speckle}\rvert^2 = \lvert\tilde O\rvert^2 \cdot \lvert\tilde S\rvert^2$$
 
 average over many frames:
+
 $$\langle   \vert\tilde I_{\rm speckle}\vert ^2 \rangle = \lvert \tilde O\rvert^2 \cdot \langle   \vert\tilde S\vert ^2 \rangle$$
 
 the average of $\lvert \tilde S\rvert^2$ is the **speckle transfer function**. it has *non-zero* response up to the full diffraction-limit cutoff $u_{\max}$ — unlike the long-exposure transfer function, which dies away at $r_0/\lambda$.
@@ -42,6 +46,7 @@ so by averaging $\lvert \tilde I\rvert^2$ over many speckle frames, we recover $
 ## the speckle transfer function
 
 derived by Labeyrie:
+
 $$\langle   \vert\tilde S(\mathbf u)\vert ^2 \rangle = T_{\rm long}(\mathbf u) + T_{\rm speckle}(\mathbf u)$$
 
 with:

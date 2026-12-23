@@ -23,21 +23,34 @@ The galaxy disk is decomposed into a set of concentric, circular rings of radius
 - Expansion or radial inflow velocity $v_{\rm exp}(r)$
 
 Let $(x, y)$ be the rectangular sky coordinates of a pixel. The corresponding disk plane coordinates $(r, \theta)$ satisfy the transformation equations
+
 $$x - x_0 = -r \sin(\theta - \phi_0) \sin i$$
+
 $$y - y_0 = r \cos(\theta - \phi_0)$$
+
 Dividing the first equation by $\sin i$ and squaring both equations
+
 $$r = \sqrt{\left(\frac{-(x - x_0)\sin\phi_0 + (y - y_0)\cos\phi_0}{\cos i}\right)^2 + \left[ -(x - x_0)\cos\phi_0 - (y - y_0)\sin\phi_0 \right]^2}$$
+
 The angle $\psi$ in the disk plane relative to the major axis satisfies
+
 $$\cos\psi = \frac{-(x - x_0)\sin\phi_0 + (y - y_0)\cos\phi_0}{r}$$
+
 $$\sin\psi = \frac{-(x - x_0)\cos\phi_0 - (y - y_0)\sin\phi_0}{r \cos i}$$
 
 ### The Projected Line-of-Sight Velocity Field Equation
 Under pure circular rotation ($v_{\rm exp} = 0$), the projected line-of-sight velocity observed at sky position $(x, y)$ is
+
 $$v_{\rm LOS}(x, y) = v_{\rm sys} + v_{\rm rot}(r) \cos\psi \sin i$$
+
 If radial inflow or expansion occurs, an additional orthogonal term enters
+
 $$v_{\rm LOS}(x, y) = v_{\rm sys} + v_{\rm rot}(r) \cos\psi \sin i + v_{\rm exp}(r) \sin\psi \sin i$$
+
 Along the major axis ($\psi = 0$ or $\pi$, where $\cos\psi = \pm 1$), the line-of-sight projection is maximized
+
 $$v_{\rm LOS, major} = v_{\rm sys} \pm v_{\rm rot}(r) \sin i$$
+
 Along the minor axis ($\psi = \pm \pi/2$, where $\cos\psi = 0$), the circular rotation projects to zero ($v_{\rm LOS} = v_{\rm sys}$).
 Non-linear least squares optimization fits the tilted-ring parameters ring by ring, tracking warps where $i(r)$ and $\phi_0(r)$ vary with radius.
 
@@ -53,23 +66,39 @@ Stars, however, form a collisionless system possessing substantial random veloci
 
 ### Complete Derivation of the Asymmetric Drift Equation
 From the steady-state Axisymmetric Collisionless Boltzmann Equation in cylindrical coordinates $(R, \phi, z)$
+
 $$\frac{\partial(\nu \langle v_R^2 \rangle)}{\partial R} + \frac{\partial(\nu \langle v_R v_z \rangle)}{\partial z} + \frac{\nu}{R} \left( \langle v_R^2 \rangle - \langle v_\phi^2 \rangle \right) = -\nu \frac{\partial\Phi}{\partial R}$$
+
 Recall that the true circular velocity $v_c$ is governed purely by the radial gravitational potential gradient
+
 $$v_c^2(R) \equiv R \frac{\partial\Phi}{\partial R}$$
+
 The second moments decompose into mean streaming velocity and velocity dispersion
+
 $$\langle v_R^2 \rangle = \sigma_R^2 \quad (\text{since } \bar{v}_R = 0)$$
+
 $$\langle v_\phi^2 \rangle = \bar{v}_\phi^2 + \sigma_\phi^2$$
+
 $$\langle v_R v_z \rangle = \sigma_{Rz}^2$$
+
 Substituting these definitions into the Jeans equation
+
 $$\frac{\partial(\nu \sigma_R^2)}{\partial R} + \frac{\partial(\nu \sigma_{Rz}^2)}{\partial z} + \frac{\nu}{R} \left( \sigma_R^2 - \bar{v}_\phi^2 - \sigma_\phi^2 \right) = -\nu \frac{v_c^2}{R}$$
+
 Multiplying through by $\frac{R}{\nu}$ and rearranging to isolate $v_c^2 - \bar{v}_\phi^2$
+
 $$v_c^2(R) - \bar{v}_\phi^2(R) = \sigma_R^2 \left[ \frac{\sigma_\phi^2}{\sigma_R^2} - 1 - \frac{\partial\ln(\nu \sigma_R^2)}{\partial\ln R} - \frac{R}{\sigma_R^2} \frac{\partial(\nu \sigma_{Rz}^2)}{\nu \partial z} \right]$$
+
 Near the galactic midplane ($z = 0$), the cross-term $\frac{\partial(\nu \sigma_{Rz}^2)}{\partial z}$ vanishes due to reflection symmetry across the disk.
 Using the epicyclic approximation, the ratio of azimuthal to radial dispersion is fixed by Oort's constants $A$ and $B$
+
 $$\frac{\sigma_\phi^2}{\sigma_R^2} \approx \frac{-B}{A - B} = \frac{1}{2} \left( 1 + \frac{d\ln v_c}{d\ln R} \right)$$
+
 For a flat rotation curve ($d\ln v_c / d\ln R = 0$), $\sigma_\phi^2 / \sigma_R^2 = 1/2$.
 Assuming an exponential stellar disk $\nu(R) \propto e^{-R/R_d}$ and exponential dispersion profile $\sigma_R^2(R) \propto e^{-R/R_\sigma}$, the asymmetric drift correction $v_a \equiv v_c - \bar{v}_\phi$ is approximately
+
 $$v_c^2 - \bar{v}_\phi^2 \approx \sigma_R^2 \left( \frac{R}{R_d} + \frac{R}{R_\sigma} - \frac{1}{2} \right)$$
+
 Applying this correction is mandatory to reconstruct the true gravitational potential from stellar kinematic maps.
 
 ---

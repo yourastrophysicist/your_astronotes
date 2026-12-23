@@ -19,7 +19,9 @@ tags:
 ## Algorithm
 
 Initialise $\theta_0$ (for example from the prior). At each $t$, propose $\theta' \sim q(\theta' \mid \theta_t)$, simulate $s' \sim \pi(s \mid \theta')$, compute $T(s')$, and accept with
+
 $$\alpha = \min\left\{1,\; \frac{\rho_\epsilon\big(T(d), T(s')\big)\,\pi(\theta')\,q(\theta_t \mid \theta')}{\rho_\epsilon\big(T(d), T(s_t)\big)\,\pi(\theta_t)\,q(\theta' \mid \theta_t)}\right\},$$
+
 otherwise stay and count the current point again.
 
 ## Why it collapses to "accept if close"

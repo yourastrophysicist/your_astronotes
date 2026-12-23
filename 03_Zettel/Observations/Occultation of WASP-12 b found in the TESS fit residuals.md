@@ -23,12 +23,16 @@ tags:
 
 ## Measurement
 Fold the TESS residuals of the joint fit. Compare the mean around phase 0.5 with the mean just before and just after.
+
 $$\delta_{\rm occ} = 398\pm71\ \mathrm{ppm} \quad (5.6\sigma), \qquad \text{Wong et al. 2022, } 466\pm35\ \mathrm{ppm}.$$
+
 The two agree within $0.9\sigma$. Ours is a difference of means in one sector. Theirs is a full phase-curve fit to four sectors.
 
 ## What the depth means
 At phase 0.5 the star hides the planet, so the depth is the ratio of the day side to the star,
+
 $$\delta_{\rm occ} = \frac{F_{\rm p,day}}{F_\star} \simeq k^2\,\frac{B_\lambda(T_{\rm day})}{B_\lambda(T_\star)} + A_g\left(\frac{R_p}{a}\right)^2 .$$
+
 The first term is thermal light, the second reflected light with geometric albedo $A_g$. For WASP-12 b the albedo is low and thermal emission dominates in the TESS band.
 
 ## Why it is in the report

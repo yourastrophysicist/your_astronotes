@@ -8,8 +8,10 @@ to convert a spectrum's $y$ axis from "counts" to "erg/s/cm$^2$/Å" you need a k
 
 1. **observe a spectrophotometric standard star** during the same night, through the same instrument, ideally at similar airmass to the science target.
 2. **divide the observed standard spectrum by its catalogued flux** to get the **sensitivity function** $S(\lambda)$:
-$$S(\lambda) = \frac{F_{\rm cat}(\lambda)}{F_{\rm obs}(\lambda)}$$
-units: erg/s/cm$^2$/Å per ADU/s (or per electron/s).
+
+   $$S(\lambda) = \frac{F_{\rm cat}(\lambda)}{F_{\rm obs}(\lambda)}$$
+
+   units: erg/s/cm$^2$/Å per ADU/s (or per electron/s).
 3. **multiply your science spectrum** by $S(\lambda)$ to get the absolute flux of the target.
 
 ## the standards

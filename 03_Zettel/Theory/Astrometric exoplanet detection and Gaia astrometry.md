@@ -26,13 +26,17 @@ for Jupiter around the Sun at $10\text{ pc}$, $\alpha_{\text{Jup}} \approx 500\,
 the observed apparent angular position $(\Delta\alpha^\ast, \Delta\delta)$ in right ascension and declination is:
 
 $$\Delta\alpha^*(t) = B X(t) + G Y(t)$$
+
 $$\Delta\delta(t) = A X(t) + F Y(t)$$
 
 where $(X(t), Y(t))$ are normalized orbital coordinates in the orbital plane ($X = \cos E - e, Y = \sqrt{1 - e^2} \sin E$), and $A, B, F, G$ are the **Thiele-Innes constants**:
 
 $$A = a_\star (\cos\omega \cos\Omega - \sin\omega \sin\Omega \cos i)$$
+
 $$B = a_\star (\cos\omega \sin\Omega + \sin\omega \cos\Omega \cos i)$$
+
 $$F = a_\star (-\sin\omega \cos\Omega - \cos\omega \sin\Omega \cos i)$$
+
 $$G = a_\star (-\sin\omega \sin\Omega + \cos\omega \cos\Omega \cos i)$$
 
 fitting this 2D ellipse determines the orbital inclination $i$ and ascending node $\Omega$ directly, measuring the **true mass** $M_p$ without any $\sin i$ ambiguity.
@@ -71,7 +75,9 @@ ESA's Gaia space astrometry mission measures positions of $> 1.8$ billion stars 
 
 ## As written on the slides (2026-11-09 and 2026-11-10 decks)
 - **The signature** (9 Nov p. 37 = 10 Nov p. 2). The slide writes
-$$\Delta\alpha = 0.33 \left(\frac{a_p}{1\,{\rm AU}}\right)\left(\frac{M_p}{1\,M_\oplus}\right)\left(\frac{M_\star}{1\,M_\odot}\right)^{-1}\left(\frac{d}{10\,{\rm pc}}\right)^{-1}\ \mu{\rm as}.$$
+
+  $$\Delta\alpha = 0.33 \left(\frac{a_p}{1\,{\rm AU}}\right)\left(\frac{M_p}{1\,M_\oplus}\right)\left(\frac{M_\star}{1\,M_\odot}\right)^{-1}\left(\frac{d}{10\,{\rm pc}}\right)^{-1}\ \mu{\rm as}.$$
+
   The exact coefficient is $3.00\times10^{-6} \times 0.1'' = 0.30\ \mu$as (my check). The table uses 0.33 with $M_p = 300\,M_\oplus$ for Jupiter, which is why Jupiter comes out at 495 instead of about 497 $\mu$as.
 - **The table** (all values from the slide):
 
@@ -89,7 +95,9 @@ $$\Delta\alpha = 0.33 \left(\frac{a_p}{1\,{\rm AU}}\right)\left(\frac{M_p}{1\,M_
 - **Known planets** (10 Nov p. 3). Estimated signature of the 1160 planets known on 15 Feb 2018, all put at 10 pc, against period. Almost four orders of magnitude separate a Jupiter at 10 pc (about 500 $\mu$as) from a habitable-zone Earth (0.3 $\mu$as). Only a small fraction have more than 1 mas with $P < 20$ yr and $M \gtrsim 1\,M_J$, which is why astrometry found so few planets in the last 20 years, until Gaia DR4.
 - **Mass against period** (p. 4), with detection lines for a 0.33 $\mu$as instrument at 2.5 pc around an M star and at 10 pc around a solar star.
 - **The wobble formula** (p. 11, slide by Tristan Röll). $\rho = \frac{m_p}{m_\star + m_p}\,\frac{a}{D}$, then Kepler's third law for $a$. For a circular orbit the peak-to-peak signal is
-$$\Theta\,[{\rm mas}] = 2\,a_{\rm wobble} = 1.91 \times \frac{a_{\rm comp}\,[{\rm AU}]}{d\,[{\rm pc}]}\,\frac{M_{\rm comp}\,[M_J]}{M_\star\,[M_\odot]}.$$
+
+  $$\Theta\,[{\rm mas}] = 2\,a_{\rm wobble} = 1.91 \times \frac{a_{\rm comp}\,[{\rm AU}]}{d\,[{\rm pc}]}\,\frac{M_{\rm comp}\,[M_J]}{M_\star\,[M_\odot]}.$$
+
   Jupiter and Sun seen from 5 pc give 2 mas, from 100 pc 0.1 mas. Earth and Sun from 5 pc give 1.2 $\mu$as. Note the factor 2: $\Theta$ is the full width of the wobble, $\Delta\alpha$ above is its semi-major axis.
 - **First astrometric planets.** The 6.7 $M_J$ ground-based planet is **GJ 676A b** (p. 14), from FORS2 at the VLT (Sahlmann et al. 2016), $M_b = 6.7^{+1.8}_{-1.5}\,M_J$ in a 1052-day orbit, 40% above the radial velocity minimum mass. So not VB 10 b, my earlier reading was wrong. GJ 676A b and c are targets for the Roman coronagraph.
 - **HST** (p. 15). The only telescope that had delivered astrometric exoplanet results: Gl 876 b (Benedict et al. 2002), 55 Cnc d (McArthur et al. 2004), Epsilon Eridani b (Benedict et al. 2006).

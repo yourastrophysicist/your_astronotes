@@ -20,6 +20,7 @@ Measure the length of a desk. The data are $d = s + n$, with $s$ the true length
 ## Signal plus noise
 
 $$\boldsymbol{d} = \boldsymbol{s} + \boldsymbol{n}, \quad \boldsymbol{s} \sim \mathcal{N}(\boldsymbol{0}, S), \quad \boldsymbol{n} \sim \mathcal{N}(\boldsymbol{0}, N) \quad \Rightarrow \quad \boldsymbol{d} \sim \mathcal{N}(\boldsymbol{0}, S + N).$$
+
 The theorist provides $S$, the instrument team provides $N$, and the two are added ([[Sum of independent multivariate Gaussian vectors, convolution and addition of covariances]]). The cosmological parameters enter through $S$, so they sit in the covariance and not in the mean ([[Gaussian linear model, when a Gaussian likelihood gives a Gaussian posterior]]).
 
 ## The condition that makes it work

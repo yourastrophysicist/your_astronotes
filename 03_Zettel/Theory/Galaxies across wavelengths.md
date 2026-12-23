@@ -67,6 +67,7 @@ every waveband isolates distinct physical emission mechanisms:
 - **wavelength**: $\lambda = 656.28$ nm ($n=3 \to n=2$ Balmer transition).
 - **emission mechanism**: photoionized gas in **HII regions**. massive O-stars emit energetic ionizing photons ($h\nu > 13.6$ eV) that strip electrons from hydrogen atoms. cascading radiative recombinations emit bright $H\alpha$ photons.
 - **diagnostic**: the total $H\alpha$ luminosity $L(H\alpha)$ is directly proportional to the instantaneous star formation rate (over timescales $\sim 10$ Myr):
+
   $$\text{SFR}(M_\odot/\text{yr}) \approx 5.5 \times 10^{-42} \, L(H\alpha) \, [\text{erg/s}]$$
 
 ---
@@ -91,7 +92,9 @@ every waveband isolates distinct physical emission mechanisms:
 
 - **wavelength**: $24\,\mu$m, $70\,\mu$m, $100\,\mu$m, $160\,\mu$m, $250\,\mu$m.
 - **emission mechanism**: **thermal re-emission from interstellar dust grains**. dust grains absorb UV and optical starlight from young stars, heat up to $T \sim 20 - 50$ K, and re-radiate this energy as modified blackbodies in the far-infrared:
+
   $$F_\nu \propto \nu^\beta B_\nu(T_{\text{dust}}), \qquad \beta \approx 1.5 - 2.0$$
+
 - **diagnostic**: traces **dust-obscured star formation**. in dusty galaxies, up to $90-99\%$ of total star formation is invisible in UV/optical and can only be detected in the FIR!
 
 ![galaxies-40](../../assets/images/galaxies-40.png)
@@ -134,7 +137,9 @@ when the emission across all wavebands is plotted together, it forms the charact
 3. **radio tail ($> 1$ mm)**: synchrotron and free-free emission.
 
 energy conservation requires that:
+
 $$L_{\text{bol, dust}} = L_{\text{bol, absorbed starlight}}$$
+
 every photon absorbed by dust in the UV/optical is precisely re-emitted in the infrared!
 
 ![galaxies-46](../../assets/images/galaxies-46.png)

@@ -27,6 +27,7 @@ $$\bar{\rho}_\star = \frac{3\pi}{G P^2} \left( \frac{a}{R_\star} \right)^3$$
 the total transit duration $T_{\text{tot}}$ (first to fourth contact) and flat-bottom duration $T_{\text{flat}}$ (second to third contact) are:
 
 $$T_{\text{tot}} = \frac{P}{\pi} \arcsin\left( \frac{R_\star}{a} \frac{\sqrt{(1 + k)^2 - b^2}}{\sin i} \right)$$
+
 $$T_{\text{flat}} = \frac{P}{\pi} \arcsin\left( \frac{R_\star}{a} \frac{\sqrt{(1 - k)^2 - b^2}}{\sin i} \right)$$
 
 in the small angle approximation ($\arcsin x \approx x$):

@@ -200,3 +200,26 @@ main,
   .sem-num { font-size: 40px; }
   .semester-body ul { grid-template-columns: 1fr; }
 }
+
+/* Easy reading: notes and MOCs */
+.content, main, article { max-width: 46rem; }
+main p, main li, article p, article li { line-height: 1.7; }
+main h2 { margin: 2em 0 .5em; padding-bottom: .25em; border-bottom: 1px solid var(--nb-blue); }
+main h3 { margin: 1.5em 0 .4em; }
+main h4 { margin: 1.3em 0 .3em; }
+main table { width: 100%; border-collapse: collapse; font-size: .93em; display: block; overflow-x: auto; }
+main th, main td { padding: .5em .75em; text-align: left; border-bottom: 1px solid var(--nb-blue); }
+main blockquote { margin: 1.1em 0; padding: .7em 1em; border-left: 4px solid var(--nb-blue); background: var(--nb-stage-2); }
+main .katex-display { overflow-x: auto; overflow-y: hidden; margin: 1em 0; }
+
+/* hero tags and buttons, same as the studio hero on yourastro.space */
+.hero-creds { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; margin: 0 0 28px !important; padding: 0 !important; }
+.hero-creds li { font: 500 13px/1.6 var(--ys-label); font-stretch: 75%; letter-spacing: .1em; text-transform: uppercase; color: var(--nb-ink); margin: 0 !important; }
+.hero-creds li::before { content: ''; display: inline-block; width: 5px; height: 5px; background: var(--nb-ink); margin-right: 8px; vertical-align: middle; }
+.hero-btns { display: flex; justify-content: center; gap: 8px; margin: 0 0 8px; }
+.hero-btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 0; background: var(--nb-blue); color: #fff !important; font: 500 15px/1 var(--ys-label); font-stretch: 75%; letter-spacing: .1em; text-transform: uppercase; text-decoration: none !important; }
+.hero-btn:hover { background: #0000cc; }
+.hero-btn-grey { background: rgba(0,0,242,.12); color: var(--nb-ink) !important; }
+.hero-btn-grey:hover { background: rgba(0,0,242,.2); }
+:root[data-theme="dark"] .hero-btn-grey { background: rgba(242,242,242,.14); color: #f2f2f2 !important; }
+@media (max-width: 560px) { .hero-btns { flex-direction: column; align-items: stretch; margin: 0 20px 8px; } }

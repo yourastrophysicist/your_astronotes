@@ -29,7 +29,9 @@ at each rung I will write: the geometry, the formula, the calibration source, an
 ### the historical version (transits)
 
 a **transit** of Venus across the Sun is observed simultaneously from two locations on Earth separated by a baseline $B$ (typically $\sim$ several thousand km, roughly Earth's diameter projected onto the line of sight). the two observers see Venus tracking slightly different chords across the solar disk. the angular shift $\theta$ of the apparent Venus position is related to the Earth-Venus distance $d_{EV}$ by simple parallax geometry:
+
 $$\theta = \frac{B}{d_{EV}}\,\left(1 - \frac{a_V}{a_E}\right)^{-1}$$
+
 the factor $(1 - a_V/a_E)$ accounts for the fact that the Sun behind Venus is also a finite distance away, so the parallax baseline is effectively shortened. with the Venus-Earth orbital ratio known from periods (next step), this is solvable.
 
 historical Venus transits used for this: $1761$, $1769$ (Captain Cook's voyage to Tahiti), $1874$, $1882$. Mercury transits work too, with smaller signal.
@@ -37,7 +39,9 @@ historical Venus transits used for this: $1761$, $1769$ (Captain Cook's voyage t
 ### the modern version (radar)
 
 since the 1960s, a radar pulse is sent from Earth, reflected off Venus, and the round-trip time $t$ measured. the speed of light is known to $9$ digits, so:
+
 $$d_{EV} = \frac{c\, t}{2}$$
+
 this is direct, geometric, and now defines the AU at $\sim 1$ part in $10^{11}$.
 
 a side note: the received radar power scales as $1/d^4$ because the pulse spreads on the way out *and* on the way back. for the Earth-Venus distance ($\sim 0.3$ AU) this is feasible with a few-MW transmitter. pushing radar much further runs into the inverse-fourth-power wall.
@@ -45,11 +49,15 @@ a side note: the received radar power scales as $1/d^4$ because the pulse spread
 ### Kepler converts $d_{EV}$ to AU
 
 Kepler's third law for circular orbits in the solar system: $P^2 \propto a^3$ with $G(M_\odot + m) \approx GM_\odot$ for any planet. taking the ratio for Earth and Venus,
+
 $$\left(\frac{P_V}{P_E}\right)^2 = \left(\frac{a_V}{a_E}\right)^3$$
+
 so the orbital ratio $a_V/a_E$ comes from periods alone, observable to high precision over centuries.
 
 at **inferior conjunction** (Venus between Earth and Sun, so collinear), the geometry is the simplest: $d_{EV} = a_E - a_V$. solving:
+
 $$a_E = \frac{d_{EV}}{1 - a_V/a_E}$$
+
 and $a_V/a_E$ is known. plug in $d_{EV}$ in km from radar, get $a_E = 1$ AU $\simeq 1.496 \times 10^8$ km.
 
 modern value, defined by IAU 2012: $1$ AU $\equiv 149\,597\,870\,700$ m exactly.
@@ -61,12 +69,15 @@ modern value, defined by IAU 2012: $1$ AU $\equiv 149\,597\,870\,700$ m exactly.
 once the AU is known, Earth's orbit is itself a $2$ AU baseline. observe a nearby star from two opposite points in Earth's orbit (six months apart). the star appears to shift against the much-more-distant background stars by the **parallax angle** $p$.
 
 geometry (small-angle approximation):
+
 $$\tan p \approx p = \frac{1\,\text{AU}}{d}$$
 
 definition of the **parsec**: the distance at which $1$ AU subtends $1$ arcsecond.
+
 $$1\,\text{pc} \equiv \frac{1\,\text{AU}}{1\,\text{arcsec}} \times \frac{180 \cdot 3600}{\pi} = 3.086 \times 10^{16}\,\text{m} = 3.262\,\text{light-years}$$
 
 the practical formula:
+
 $$\boxed{\, d(\text{pc}) = \frac{1}{p(\text{arcsec})} \,}$$
 
 **range and precision**:
@@ -83,14 +94,17 @@ parallax is **the only fully geometric method** in the entire ladder. every rung
 ### the magnitude scale
 
 flux scales as $F \propto 1/d^2$ for isotropic emission (the inverse-square law). magnitudes are logarithmic flux ratios (Pogson):
+
 $$m_1 - m_2 = -2.5 \log_{10}\!\left(\frac{F_1}{F_2}\right)$$
 
 so for a single source seen at distances $d_1$ and $d_2$:
+
 $$m_1 - m_2 = +2.5 \log_{10}\!\left(\frac{d_1^2}{d_2^2}\right) = 5 \log_{10}\!\left(\frac{d_1}{d_2}\right)$$
 
 ### the distance modulus
 
 define **absolute magnitude** $M$ as the magnitude the source would have at $d = 10$ pc. setting $d_2 = 10$ pc, $m_2 = M$, $d_1 = d$, $m_1 = m$:
+
 $$\boxed{\, m - M = 5 \log_{10}\!\left(\frac{d}{10\,\text{pc}}\right) = 5\log_{10}(d_{\rm pc}) - 5\,}$$
 
 this is the **distance modulus** $\mu \equiv m - M$. a star at $10$ pc has $\mu = 0$. at $1$ kpc, $\mu = 10$. at $10$ Mpc, $\mu = 30$. at $1$ Gpc, $\mu = 40$. very compact way to talk about distances.
@@ -100,9 +114,13 @@ quick check: $m_V = 10$, $M_V = 5$, then $\mu = 5$, $\log_{10}(d_{\rm pc}) = 2$,
 ### dust correction
 
 extinction $A_\lambda$ dims the source by $A_\lambda$ magnitudes in band $\lambda$. so the observed magnitude is brighter by $A_\lambda$ than what the inverse-square law alone predicts:
+
 $$m_{\rm obs} = m_0 + A_\lambda$$
+
 where $m_0$ is the magnitude that would be observed if no dust intervened. the correct distance modulus is therefore
+
 $$\mu = m_{\rm obs} - M - A_\lambda$$
+
 correcting for dust *reduces* $\mu$, so the inferred distance is *smaller* than the naive estimate. this is the main result of `obs2.pdf` part 2.
 
 reddening: extinction is wavelength-dependent, stronger in the blue, so colors get redder. quantified by $E(B-V) = A_B - A_V$ and $R_V \equiv A_V/E(B-V) \approx 3.1$ for diffuse Galactic ISM. determining $E(B-V)$ from a measured color excess (e.g. by comparing observed colors to intrinsic colors expected for the spectral type, or from the **Balmer decrement** $F(H\alpha)/F(H\beta)$ vs the case-B intrinsic ratio of $2.86$) gives me $A_V$ and hence the dust-corrected distance.
@@ -115,12 +133,16 @@ if I know $M$ from physics, then measuring $m$ (and correcting for dust) gives m
 - **binary stars**: [[Dynamic parallax and eclipsing binaries]] (slides 23-31; Sirius A-B, Atlas and HD 23642 in the Pleiades), providing geometric/semi-geometric checks on open clusters.
 - **RR Lyrae**: horizontal-branch pulsators, $M_V \approx +0.6$ to $+0.8$ with Gaia DR2 metallicity relation $M_V = (0.34 \pm 0.03)[\text{Fe/H}] + (1.17 \pm 0.04)$ (Muraveva+18, slide 19). range: globular clusters, halo, Magellanic Clouds (~100 kpc).
 - **classical Cepheids** (Pop I): pulsation **period-luminosity relation** (Henrietta Leavitt 1908-1912):
-$$M_V \approx -2.78 \log_{10} P(\text{days}) - 1.35$$
-(Madore & Freedman calibration). Cepheids are bright ($M_V \sim -3$ to $-6$), live in the disks of star-forming galaxies, observable to $\sim 30-40$ Mpc with HST/JWST.
+
+  $$M_V \approx -2.78 \log_{10} P(\text{days}) - 1.35$$
+
+  (Madore & Freedman calibration). Cepheids are bright ($M_V \sim -3$ to $-6$), live in the disks of star-forming galaxies, observable to $\sim 30-40$ Mpc with HST/JWST.
 - **TRGB**: at the $0.45\,M_\odot$ core helium flash, the tip of the red giant branch sits at a fixed $M_I \approx -4.0$, minimizing metallicity and dust sensitivity in $I$-band. observable to $\sim 20$ Mpc with HST/JWST (slide 32).
 - **SN Ia**: thermonuclear explosions of $\sim 1.4\,M_\odot$ white dwarfs. intrinsic $M_{B,\max} = -19.3 \pm 0.3$, $M_{V,\max} = -19.6 \pm 0.3$ (slide 37), $L_{\rm peak} \approx 2 \times 10^{43}\text{ erg/s} \approx 5 \times 10^9\,L_\odot$ (slide 36), standardized using the **Phillips relation** between peak brightness and decline rate $\Delta m_{15}$:
-$$M_V^{\rm peak} = M_V^0 - \alpha (\Delta m_{15} - 1.1)$$
-range: cosmological distances ($z > 1$), workhorse for dark energy.
+
+  $$M_V^{\rm peak} = M_V^0 - \alpha (\Delta m_{15} - 1.1)$$
+
+  range: cosmological distances ($z > 1$), workhorse for dark energy.
 
 each candle is calibrated against the rung below. parallax to Galactic Cepheids, Cepheids in galaxies hosting SN Ia, SN Ia out to cosmological distances. break a single rung and the whole ladder shifts.
 
@@ -133,6 +155,7 @@ at $z \gtrsim 0.01$, peculiar velocities ($\sim 300$ km/s) are small compared to
 ### redshift from spectra
 
 the observed wavelength of a known emission/absorption line is shifted relative to its rest wavelength:
+
 $$\boxed{\, z = \frac{\lambda_{\rm obs} - \lambda_{\rm rest}}{\lambda_{\rm rest}} \,}$$
 
 at small $z$, recession velocity $v \approx cz$ (special-relativistic Doppler, low-velocity limit). for `obs2.pdf`'s example, $H\alpha$ rest at $656.3$ nm observed at $721.9$ nm gives $z = 0.10$, $v \approx 30\,000$ km/s, $d = cz/H_0 \approx 430$ Mpc for $H_0 = 70$ km/s/Mpc.
@@ -140,7 +163,9 @@ at small $z$, recession velocity $v \approx cz$ (special-relativistic Doppler, l
 ### Hubble's law
 
 at low redshift,
+
 $$v = H_0 d \quad\Rightarrow\quad d[\text{Mpc}] \approx \frac{cz}{H_0}, \qquad DM = 5\log_{10}\!\left(\frac{cz}{H_0}\right) + 25$$
+
 (Cassata slide 55, fixed in 2026 for $d$ in Mpc). the **Hubble diagram** plots $cz$ (or $v$) vs $d$, and the slope is $H_0$. Hubble's original 1929 plot gave $H_0 = 500$ km/s/Mpc and reached $\sim 2$ Mpc. modern Hubble diagrams using SN Ia reach $z > 1$ (Betoule+14, slide 54).
 
 age of the Universe (slide 62): $t_H = 1/H_0 = 9.78 \times 10^9\,h^{-1}$ yr ($\approx 14.0$ Gyr for $H_0 = 70$ km/s/Mpc), and exact $t_0 = \frac{1}{H_0}\int_0^\infty \frac{dz}{(1+z)E(z)}$.
@@ -154,8 +179,10 @@ Source 2026: [[2026_Distance_ladder]] (Deck 5 slides 1-77)
 three things break the simple $cz/H_0$ formula:
 1. **peculiar velocities**: at $z \lesssim 0.01$, peculiar motion of the host galaxy can be a $\sim 30\%$ correction. that is why low-$z$ Hubble-law distances are unreliable. you need either many galaxies (averaging out) or independent distance estimators (Tully-Fisher, SN Ia at $z \sim 0.01$ to $0.1$).
 2. **cosmological dependence**: at $z \gtrsim 0.1$, the simple $v = cz$ Doppler approximation breaks. the proper distance depends on the full FLRW solution:
-$$d_L(z) = (1+z) \frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}$$
-(flat $\Lambda$CDM). this is what makes high-$z$ SN Ia so useful: their Hubble diagram constrains $\Omega_m$ and $\Omega_\Lambda$. see [[Luminosity distance]].
+
+   $$d_L(z) = (1+z) \frac{c}{H_0}\int_0^z \frac{dz'}{\sqrt{\Omega_m(1+z')^3 + \Omega_\Lambda}}$$
+
+   (flat $\Lambda$CDM). this is what makes high-$z$ SN Ia so useful: their Hubble diagram constrains $\Omega_m$ and $\Omega_\Lambda$. see [[Luminosity distance]].
 3. **K-correction**: at high $z$ a fixed-band magnitude samples a different rest-frame wavelength than at $z = 0$. the K-correction translates between them. see [[K-correction]] and [[K-correction in optical vs sub-mm]].
 
 ### the modern $H_0$ tension

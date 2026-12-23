@@ -19,20 +19,28 @@ Marquardt combines two previously separate approaches to nonlinear least-squares
 ---
 
 ## Key Equations & Theoretical Framework
-**Fundamental postulate**: given a model $f(\vec x;\vec p)$ with parameters $\vec p$ and data $\{(\vec x_i,y_i)\}$ with measurement uncertainties $\sigma_i$, minimize the $\chi^2$ merit function
+**Fundamental postulate**: given a model $f(\vec x;\vec p)$ with parameters $\vec p$ and data $\\{(\vec x_i,y_i)\\}$ with measurement uncertainties $\sigma_i$, minimize the $\chi^2$ merit function
+
 $$\chi^2(\vec p) = \sum_i \left(\frac{y_i - f(x_i;\vec p)}{\sigma_i}\right)^2$$
+
 via iterative parameter updates, using local linearization of $f$ around the current parameter estimate.
 
 **Gauss-Newton step**: linearizing $f$ to first order in a parameter perturbation $\Delta\vec p$ and minimizing the resulting linear-least-squares problem gives the normal-equations update
+
 $$\left(J^TJ\right)\Delta\vec p = J^T\left(\vec y - f(\vec p)\right)$$
+
 where $J_{ij}=\partial f(x_i)/\partial p_j$ is the Jacobian of the model with respect to its parameters — this converges very rapidly (quadratically) near the true minimum, but can diverge or oscillate wildly far from it, since it discards the curvature information neglected by the linear approximation.
 
 **Steepest-descent step**: alternatively, simply stepping along the negative gradient of $\chi^2$,
+
 $$\Delta\vec p \propto -\nabla\chi^2 = J^T\left(\vec y-f(\vec p)\right)$$
+
 converges reliably (monotonically decreasing $\chi^2$) from far from the minimum, but becomes extremely slow to converge once near it, since it does not exploit the local curvature structure of $\chi^2(\vec p)$.
 
 **Levenberg-Marquardt combined update**:
+
 $$\boxed{\, \left(J^TJ + \lambda\,\mathrm{diag}(J^TJ)\right)\Delta\vec p = J^T\left(\vec y - f(\vec p)\right) \,}$$
+
 where $\lambda$ is an adaptively tuned damping parameter:
 - for $\lambda\to0$, the update reduces exactly to the Gauss-Newton step (fast convergence near the minimum)
 - for $\lambda\to\infty$, the update reduces to a small step along the (rescaled) steepest-descent direction (robust, if slow, convergence far from the minimum)
@@ -40,7 +48,9 @@ where $\lambda$ is an adaptively tuned damping parameter:
 At each iteration, $\lambda$ is decreased if the proposed step improves $\chi^2$ (moving the algorithm toward Gauss-Newton behavior as the fit approaches the minimum) and increased if the step worsens $\chi^2$ (falling back toward the more robust steepest-descent behavior) — this adaptive damping is the core innovation that makes the combined method both fast (near the minimum) and robust (far from it), outperforming either pure method individually across essentially all practical nonlinear fitting problems.
 
 **Parameter uncertainty estimation**: at convergence, the covariance matrix of the fitted parameters is approximated from the local curvature of $\chi^2$,
+
 $$\mathrm{Cov}(\vec p) \approx \left(J^TJ\right)^{-1}$$
+
 (up to an overall scaling by the reduced $\chi^2$ if the quoted measurement uncertainties $\sigma_i$ are not independently trusted at face value) — the standard basis for reporting parameter error bars from a least-squares fit.
 
 **Asymptotic checks**: sufficiently close to the true minimum, where the model is well-approximated as linear in its parameters over the relevant uncertainty scale, $\lambda\to0$ and the method achieves the full quadratic convergence rate of Gauss-Newton; far from the minimum, in the regime where the linear (Gauss-Newton) approximation would otherwise cause the iteration to diverge, the large-$\lambda$ steepest-descent-like behavior guarantees $\chi^2$ decreases monotonically at every accepted step, at the cost of speed — the algorithm's adaptivity is precisely the mechanism by which it need not sacrifice one property for the other.

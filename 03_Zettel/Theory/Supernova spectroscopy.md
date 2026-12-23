@@ -60,6 +60,7 @@ the user has plot:
 ## the role of $^{56}$Ni decay
 
 a critical link to spectroscopy: SNe Ia (and most core-collapse) are powered late-time by **radioactive decay**:
+
 $$^{56}{\rm Ni} \xrightarrow{6.1\,{\rm d}} ^{56}{\rm Co} \xrightarrow{77.3\,{\rm d}} ^{56}{\rm Fe}$$
 
 energy from gamma-rays + positrons heats the ejecta, driving the late-time emission. nebular Fe + Co lines directly trace the produced $^{56}$Ni mass: $\sim 0.6\,M_\odot$ for typical Ia, $\sim 0.05\,M_\odot$ for core-collapse.

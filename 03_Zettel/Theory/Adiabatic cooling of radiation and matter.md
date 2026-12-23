@@ -23,8 +23,10 @@ assumptions: photons are not created or destroyed after the fluid decoupled, and
 1. **energy density of a blackbody.** $\varepsilon_\gamma = \frac{4\pi}{c}\int I_\nu\,d\nu$ with $I_\nu = B_\nu(T)$ [5.14] gives $\varepsilon_\gamma = a_{\rm rad} T^4$.
 2. **insert the radiation scaling.** from [5.8], $\rho_\gamma \propto a^{-4}$, so $T^4 \propto a^{-4}$ and $T \propto a^{-1}$ [5.15].
 3. **check the shape is kept, not only the temperature.** at $t_1$ the photon number per unit frequency is $dN/d\nu = (8\pi\nu^2/c^3)/[\exp(h\nu/kT)-1]$. later, every photon frequency is divided by $(1+z)$, the frequency interval shrinks by the same factor, and the number density falls as $(1+z)^3$:
-$$\frac{dN_0}{d\nu_0} = \frac{dN/(1+z)^3}{d\nu/(1+z)} = \frac{8\pi\nu_0^2/c^3}{\exp(h\nu_0/kT_0)-1}, \qquad T_0 = \frac{T}{1+z}$$
-so a Planck spectrum stays a Planck spectrum with a lower temperature (notes p. 5.10, slide 18).
+
+   $$\frac{dN_0}{d\nu_0} = \frac{dN/(1+z)^3}{d\nu/(1+z)} = \frac{8\pi\nu_0^2/c^3}{\exp(h\nu_0/kT_0)-1}, \qquad T_0 = \frac{T}{1+z}$$
+
+   so a Planck spectrum stays a Planck spectrum with a lower temperature (notes p. 5.10, slide 18).
 
 check: today $T_0 = 2.72548 \pm 0.00057$ K (Fixsen 2009, arXiv:0911.1955), and at $z = 1100$ this gives $T \approx 3000$ K (my check).
 
@@ -35,7 +37,9 @@ assumptions: after recombination the gas exchanges no heat with the photons, it 
 1. **equation of state.** $P_m = \rho_m k T_m/(\mu m_H)$, and for an adiabat $P_m = {\rm const}\,\rho_m^{\gamma}$.
 2. **eliminate the pressure.** dividing the two gives $T_m = {\rm const}\,\rho_m^{\gamma-1}$.
 3. **insert the matter scaling.** $\rho_m \propto a^{-3}$ [5.7], so
-$$T_m = 3000\,{\rm K}\left(\frac{\rho}{\rho_{\rm rec}}\right)^{\gamma-1} = 3000\,{\rm K}\left(\frac{a(t)}{a_{\rm rec}}\right)^{-3(\gamma-1)} = 3000\,{\rm K}\left(\frac{1+z}{1000}\right)^{2}$$
+
+   $$T_m = 3000\,{\rm K}\left(\frac{\rho}{\rho_{\rm rec}}\right)^{\gamma-1} = 3000\,{\rm K}\left(\frac{a(t)}{a_{\rm rec}}\right)^{-3(\gamma-1)} = 3000\,{\rm K}\left(\frac{1+z}{1000}\right)^{2}$$
+
 4. **compare.** $T_m \propto (1+z)^2$ while $T_\gamma \propto (1+z)$.
 
 the notes give a second argument that does not need the word "adiabatic". peculiar velocities decay by Hubble drag, $v \propto a^{-1}$ (eq. 3.22 in Section 3), so the thermal (Brownian) velocities do too, and $T_m \propto \langle v^2\rangle \propto a^{-2} = (1+z)^2$ (notes p. 5.10). this is the same physics as the momentum redshift $p \propto 1/a$ for any free particle: for photons $E = pc$ gives $a^{-1}$, for slow particles $E = p^2/2m$ gives $a^{-2}$.

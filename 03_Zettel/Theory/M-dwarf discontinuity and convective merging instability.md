@@ -45,7 +45,9 @@ $$\nabla_{\text{rad}} = \frac{3}{16\pi a c G} \frac{\kappa P L(r)}{m(r) T^4}$$
 In stars close to the transition boundary ($M \sim 0.35 M_\odot$), hydrogen fusion occurs via the proton-proton (p-p) chain:
 
 $$p + p \rightarrow d + e^+ + \nu_e$$
+
 $$d + p \rightarrow {^3}\text{He} + \gamma$$
+
 $${^3}\text{He} + {^3}\text{He} \rightarrow {^4}\text{He} + 2p$$
 
 At temperatures $T < 10^7\text{ K}$ (in the outer, cooler parts of the core), the first two reactions occur, but the third reaction (which destroys $^{3}\text{He}$) is highly inefficient because it requires a higher Coulomb barrier. This causes a massive, localized peak in the concentration of $^{3}\text{He}$ just outside the stellar center.

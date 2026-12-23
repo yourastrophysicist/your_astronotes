@@ -27,6 +27,7 @@ what the late 20th century added on top of this is the **Standard Model of Cosmo
 ![intro-06](../../assets/images/intro-06.png)
 
 the present-day pie chart, from a Kolb arXiv preprint:
+
 $$\Omega_\Lambda \simeq 68.5\%, \quad \Omega_{dm} \simeq 26\%, \quad \Omega_{H,He\,gas} \simeq 4\%, \quad \Omega_\nu \simeq 0.26\%, \quad \Omega_\star \simeq 0.5\%, \quad \Omega_{\rm chem} \simeq 0.025\%, \quad \Omega_\gamma \simeq 0.005\%$$
 
 basically: 95% of the universe is something we cannot see directly. 5% is "stuff that emits photons." within that 5%, only a tenth is stars and chemical elements. the rest is just hot diffuse hydrogen and helium gas.
@@ -88,6 +89,7 @@ $$n_\gamma = \frac{4\pi}{c}\int d\nu\, \frac{I_\nu}{h\nu} = \frac{8\pi}{c^3}\int
 ![intro-10](../../assets/images/intro-10.png)
 
 with the critical density
+
 $$\rho_{0,\rm crit} = \frac{3H_0^2}{8\pi G} = 1.88\,h^2 \times 10^{-29}~\text{g cm}^{-3} \simeq 8.1\times10^{-11}\,h^2\,(\text{eV})^4$$
 
 and $H_0 = 100\,h$ km/s/Mpc $= 2.133 \times 10^{-33}\,h$ eV (Planck 2018: $H_0 = 67.4 \pm 0.5$ km/s/Mpc):
@@ -103,7 +105,9 @@ even though the CMB looks like a perfect blackbody, the standard cosmological mo
 $$\frac{\Delta I_\nu}{I_\nu} < 10^{-4}, \quad y < 1.5\times10^{-5}, \quad \mu/T < 9 \times 10^{-5} \quad (95\%\,\text{CL})$$
 
 a $\mu$-distortion would mean a chemical potential in the photon distribution
+
 $$f = \frac{1}{e^{(h\nu - \mu)/k_BT} - 1}$$
+
 and a y-distortion would be Compton scattering by hot electrons (SZ-like).
 
 ![intro-11](../../assets/images/intro-11.png)
@@ -138,6 +142,7 @@ methods 3 and 4 are in *excellent* agreement. methods 1 used to give a smaller n
 ![intro-14](../../assets/images/intro-14.png)
 
 from Planck 2018:
+
 $$\boxed{\,\Omega_b h^2 = 0.0224 \pm 0.0001\,}$$
 
 ### baryons leave fingerprints on the CMB peaks
@@ -169,9 +174,11 @@ at galactic scales (spirals, ellipticals) $M/L \sim 10$ in solar units. at clust
 ### dark matter on galactic scales - rotation curves
 
 the textbook argument. for a circular orbit at radius $r$ inside a spherical mass distribution $M(r)$:
+
 $$V^2(r) = \frac{GM(r)}{r}$$
 
 if all the mass is luminous and concentrated in a stellar disk, then beyond the disk edge $r_\ast$ the mass enclosed is constant and the velocity drops:
+
 $$V(r) \propto \frac{1}{r^{1/2}} \qquad (\text{Keplerian fall-off})$$
 
 ![intro-18](../../assets/images/intro-18.png)
@@ -185,6 +192,7 @@ a high-quality rotation curve looks like this:
 ![intro-19](../../assets/images/intro-19.png)
 
 the velocity is measured from the Doppler shift of emission lines (one side blueshifted, the other redshifted). a galaxy is parametrized by its center, systemic velocity $V_{sys}$, circular velocity $V(R)$, inclination $i$, and azimuth $\theta$:
+
 $$V_{obs}(\xi,\eta) = V_{sys} + V(R)\cos\theta\sin i$$
 
 historically, Rubin & Ford (1970), Roberts & Whitehurst (1975), and the entire Rubin sample of 21 Sc galaxies (1980) all show: **no rotation curve follows the stellar disk velocity profile**. the discrepancy at large radii is universal.
@@ -213,6 +221,7 @@ galactic rotation curves only give you a galaxy-scale measurement. the more comp
 ![intro-23](../../assets/images/intro-23.png)
 
 from Planck 2018:
+
 $$\boxed{\,\Omega_m = 0.315 \pm 0.007, \quad \Omega_{dm} h^2 = 0.120 \pm 0.001\,}$$
 
 so the matter density is about five times the baryon density. *most of the matter in the universe is not baryons*. it has to be some new species. we call it dark matter.
@@ -228,6 +237,7 @@ the second peak height and the relative heights of the peaks fix $\Omega_m h^2$:
 ### the matter power spectrum and BAO
 
 once you allow density perturbations, the universe is not so smooth after all. the **matter power spectrum** $P_m(k)$ measures the variance of $\delta\rho_m/\bar\rho_m$ at wavenumber $k$ (loosely $\lambda \sim 1/k$):
+
 $$P_m(k) \sim \langle   \vert\delta\rho_m/\bar\rho_m\vert ^2 \rangle$$
 
 modern measurements stitch together Planck CMB, DES cosmic shear, SDSS LRG galaxies, and BOSS Ly-α forest, and they all sit on a single curve:
@@ -255,8 +265,10 @@ cosmic neutrinos:
 - were in equilibrium with the thermal plasma at very early times
 - **decoupled** at $T \sim 1$ MeV when their interaction rate fell below H
 - today should sit at a temperature
-$$T_\nu = \left(\frac{4}{11}\right)^{1/3} T_\gamma$$
-because $e^\pm$ annihilation after neutrino decoupling reheated the photons but not the neutrinos.
+
+  $$T_\nu = \left(\frac{4}{11}\right)^{1/3} T_\gamma$$
+
+  because $e^\pm$ annihilation after neutrino decoupling reheated the photons but not the neutrinos.
 
 even without a direct detection, neutrinos leave specific imprints on the CMB and on small-scale structure formation. from Planck 2018 + lensing + BAO:
 
@@ -271,6 +283,7 @@ $$\boxed{\,\sum m_\nu < 0.12\,\text{eV}\quad(95\%\,\text{CL}), \qquad \Omega_\nu
 ### the Hubble diagram
 
 still our most direct evidence that the universe is expanding. at low redshift, the linear Hubble law holds:
+
 $$v = H_0 d, \qquad z \simeq v/c$$
 
 ![intro-30](../../assets/images/intro-30.png)
@@ -282,7 +295,9 @@ local SN Ia measurements give $H_0 = 73.04 \pm 1.04$ km/s/Mpc (Riess et al. 2022
 ### at high redshift the Hubble law turns into something else
 
 at high z the simple Doppler $z = v/c$ breaks down. you need the full luminosity-distance relation
+
 $$d_L(z) \,\, \text{depends on}\,\, \Omega_m, \Omega_\Lambda, \Omega_k$$
+
 and the relation $m - M = 5\log d_{L,\rm Mpc} + 25 + K(z)$.
 
 what we want at high redshift are **standard candles**, objects whose intrinsic brightness is known. then from the apparent brightness we get distance, and from the distance + redshift we get a fit to $\Omega_m, \Omega_\Lambda$.
@@ -302,6 +317,7 @@ at high z the SN Ia turn out to be **fainter** than they should be in any matter
 ![intro-33](../../assets/images/intro-33.png)
 
 the small-z form of the luminosity distance, expanded:
+
 $$d_L = \frac{c}{H_0}\left[z + \tfrac12(1 - q_0)z^2 + \cdots\right], \qquad q_0 = -\frac{\ddot a(t_0) a_0}{\dot a(t_0)^2}$$
 
 a positive $q_0$ means deceleration. a negative $q_0$ (acceleration) requires $\Omega_\Lambda > \Omega_m/2$.
@@ -309,6 +325,7 @@ a positive $q_0$ means deceleration. a negative $q_0$ (acceleration) requires $\
 ![intro-34](../../assets/images/intro-34.png)
 
 best fit (Choudhury & Padmanabhan A&A 429, 807, 2005, with later updates):
+
 $$\boxed{\,\Omega_\Lambda = 0.6847 \pm 0.0073\,}$$
 
 cosmological constant: same value across SN Ia, BAO, CMB. consistent.
@@ -316,6 +333,7 @@ cosmological constant: same value across SN Ia, BAO, CMB. consistent.
 ### dark energy in the energy budget
 
 from CMB temperature anisotropies, the total density parameter today is
+
 $$\Omega_K = 1 - \Omega_0 = 0.001 \pm 0.002 \quad (68\%\,\text{CL})$$
 
 i.e. **the universe is flat to a fraction of a percent**. this is also what generic inflation models predict.
@@ -333,6 +351,7 @@ at present, a $\Lambda$ term is the form of dark energy that fits the most data.
 ### age of the universe
 
 a final historical piece of evidence. for a *matter-dominated* universe the age would be
+
 $$t_0 = \frac{2}{3 H_0}$$
 
 with the measured $H_0 = 67.4$ km/s/Mpc, $H_0^{-1} = 9.7776\,h^{-1} \times 10^9$ yr, so $t_0 \approx 9.6 \times 10^9$ yr in EdS.

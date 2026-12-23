@@ -9,6 +9,7 @@ a counterintuitive failure of polynomial interpolation. as I increase the polyno
 ## the canonical example
 
 interpolate
+
 $$f(x) = \frac{1}{1 + 25 x^2}$$
 
 on $[-1, 1]$ with $N+1$ equispaced points. the function is analytic, smooth, infinitely differentiable. yet:

@@ -4,12 +4,14 @@ title: "11_Parallel_Computing_Architectures_and_HPC_Scaling"
 ---
 # Lesson 11 – Parallel Computing Architectures and HPC Scaling
 
+
 *Computational Astrophysics, Prof. Tiziano Zingales*  
 *Index: [[Computational_Astrophysics_MOC]]*
 
 ---
 
 ## The Computational Imperative in Astrophysics
+
 
 Theoretical and observational astrophysics generate problems whose computational demands far exceed the capabilities of single-core processors:
 1. **Time-Series Exoplanet Searches**: Evaluating Box Least Squares (BLS) or transit models across $10^5$ Kepler or TESS light curves, each containing tens of thousands of cadence points.
@@ -22,31 +24,41 @@ Parallel computing is the simultaneous use of multiple compute resources (cores,
 
 ## Flynn's Classical Hardware Taxonomy
 
+
 Michael J. Flynn (1966) classified computer architectures based on the multiplicity of hardware instruction streams and data streams:
 
 ![comp 2025 parallel p10 flynn](../../../assets/images/comp_2025_parallel_p10_flynn.png)
 *Serial and parallel models, SISD, SIMD, MISD and MIMD. Source: POD_CA25_Lecture8_Parallelization_and_MPI.pdf, p. 10.*
 
 ### 1. SISD (Single Instruction, Single Data)
+
+
 - A single processor executes a single instruction stream on data stored in a single memory location per clock cycle.
 - The classical von Neumann architecture (single-core CPUs, legacy mainframes).
 
 ### 2. SIMD (Single Instruction, Multiple Data)
+
+
 - A single control unit issues a single instruction that is executed in lockstep across multiple processing elements, each operating on distinct data elements.
 - **Architectures**: Modern graphics processing units (GPUs), vector extension registers (AVX-512, SSE).
 - **Astrophysical Use**: Highly regular matrix operations, image convolutions, pixel-by-pixel CCD flat-fielding, and uniform cross-section interpolations.
 
 ### 3. MISD (Multiple Instruction, Single Data)
+
+
 - Multiple processors execute different instructions on the same single data stream.
 - Rare in scientific computing; utilized primarily in redundant, fault-tolerant flight control systems (e.g., Space Shuttle and spacecraft avionics).
 
 ### 4. MIMD (Multiple Instruction, Multiple Data)
+
+
 - Multiple autonomous processors simultaneously execute different instruction streams on different data streams.
 - The standard architecture of all modern supercomputers and multi-core clusters (e.g., CINECA Leonardo, CloudVeneto).
 
 ---
 
 ## Memory Architectures: Shared vs. Distributed Memory
+
 
 ![comp 2025 parallel p23 shared memory](../../../assets/images/comp_2025_parallel_p23_shared_memory.png)
 *Shared memory, all processors access one global address space. Source: POD_CA25_Lecture8_Parallelization_and_MPI.pdf, p. 23.*
@@ -55,6 +67,8 @@ Michael J. Flynn (1966) classified computer architectures based on the multiplic
 *Distributed memory, each processor has its own local memory and they communicate over a network. Source: POD_CA25_Lecture8_Parallelization_and_MPI.pdf, p. 25.*
 
 ### 1. Shared Memory Systems
+
+
 All processors access a single global physical address space over a high-speed system bus:
 - **UMA (Uniform Memory Access)**: Symmetric Multi-Processing (SMP) where all processors share physical memory with identical access latencies.
 - **NUMA (Non-Uniform Memory Access)**: Multiple processor sockets have physically local memory banks; accessing memory attached to another socket incurs higher latency.
@@ -62,6 +76,8 @@ All processors access a single global physical address space over a high-speed s
 - **Limitation**: Memory bus saturation and cache coherency traffic prevent shared memory architectures from scaling efficiently beyond $\approx 64 - 128$ cores on a single motherboard.
 
 ### 2. Distributed Memory Systems
+
+
 The system consists of independent compute nodes connected via high-speed network fabrics (InfiniBand, 100GbE):
 - Each processor has exclusive access to its private physical memory.
 - Processors exchange data strictly by passing messages across the network.
@@ -69,6 +85,8 @@ The system consists of independent compute nodes connected via high-speed networ
 - **Scalability**: Can scale to millions of cores across thousands of racks without bus bottlenecks.
 
 ### 3. Hybrid Programming Model
+
+
 Modern high-performance computing centers (including EuroHPC Leonardo) employ a tiered hybrid model:
 - **Node-to-Node**: MPI handles distributed memory communication across network cables.
 - **Intra-Node (Sockets/Cores)**: OpenMP or multi-threading handles shared-memory loops.
@@ -78,9 +96,12 @@ Modern high-performance computing centers (including EuroHPC Leonardo) employ a 
 
 ## Theoretical Limits to Parallel Scaling
 
+
 Adding compute cores does not decrease wall-clock execution time indefinitely. Two fundamental laws govern parallel scaling efficiency.
 
 ### 1. Amdahl's Law (Strong Scaling)
+
+
 Amdahl's Law evaluates how execution time scales when running a **fixed problem size** across an increasing number of processors $N$.
 
 Let $p \in [0, 1]$ denote the fraction of code that can be parallelized, and $(1 - p)$ denote the strictly serial fraction (I/O, initial condition setup, parameter broadcasting):
@@ -97,6 +118,8 @@ $$S_{\max} = \lim_{N \to \infty} S(N) = \frac{1}{1 - p}$$
 **Physical Consequence**: If only $5\%$ of an exoplanet retrieval pipeline is serial ($p = 0.95$), the maximum theoretical speedup is capped at $20\times$, regardless of whether 100 or 100,000 cores are assigned.
 
 ### 2. Gustafson's Law (Weak Scaling)
+
+
 John Gustafson (1988) observed that researchers do not use supercomputers to solve fixed small problems faster; they use supercomputers to solve **proportionally larger, higher-resolution physical problems**.
 
 Assuming the parallel workload scales linearly with the number of processors $N$, the scaled speedup is:
@@ -109,27 +132,29 @@ Under weak scaling, speedup increases linearly with processor count, enabling la
 
 ## Performance Factors: Latency, Bandwidth, and Granularity
 
+
 The real-world scaling of a parallel code is bounded by communication overhead:
 1. **Network Latency**: The fixed time required to initiate a data packet across the network ($\sim 0.5 - 2\text{ }\mu\text{s}$ on InfiniBand; $\sim 20 - 50\text{ }\mu\text{s}$ on standard Ethernet).
 2. **Bandwidth**: The capacity of the network link to transmit data volume per unit time ($\text{GB/s}$).
 3. **Computational Granularity**: The ratio of computation time to communication time:
+
    $$\text{Granularity} = \frac{T_{\text{computation}}}{T_{\text{communication}}}$$
+
    - **Coarse-Grained (Embarrassingly Parallel)**: Tasks execute prolonged computational routines independently with minimal communication (e.g., evaluating independent light curve likelihoods or Monte Carlo walker trajectories). High scaling efficiency.
    - **Fine-Grained**: Tasks require synchronization every few floating-point operations. Highly vulnerable to latency bottlenecks.
 
 ---
 
 ## Related Notes
+
+
 - [[08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx]]
 - [[10_Nested_Sampling_and_Evidence_Computation]]
 - [[12_MPI_Distributed_Memory_Programming_with_Python]]
 - [[13_CloudVeneto_HPC_Infrastructure_and_OpenStack_Deployment]]
 
-
-
 ## Linked References
+
 
 - [[Parallel computing architectures and Amdahl scaling laws]]
 - [[Computational_Astrophysics_MOC]]
-
-

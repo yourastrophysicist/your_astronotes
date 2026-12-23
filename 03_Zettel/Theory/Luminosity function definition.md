@@ -13,7 +13,9 @@ $$dN = \Phi(L) \, dL \, dV$$
 where $dN$ is the expected number of galaxies in a comoving volume element $dV$ with intrinsic luminosities in the interval $[L, L + dL]$.
 
 - **Physical Units of $\Phi(L)$**:
+
   $$[\Phi(L)] = \frac{\text{number of galaxies}}{[\text{Volume}] \cdot [\text{Luminosity}]} = \mathrm{Mpc}^{-3} \, L_\odot^{-1} \quad \left(\text{or } \mathrm{Mpc}^{-3} \, (\mathrm{erg\,s^{-1}})^{-1}\right)$$
+
 - **Physical Units of $\Phi(L) \, dL$**: $\mathrm{Mpc}^{-3}$ (number density).
 
 ---
@@ -32,14 +34,23 @@ $$dN = \Phi(L) \, |dL| \, dV = \Phi(M) \, |dM| \, dV \implies \Phi(M) = \Phi(L) 
 
 #### Step-by-Step Derivation of $\lvert dL/dM\rvert$:
 1. **Pogson's Relation**:
+
    $$M - M_0 = -2.5 \log_{10}\left(\frac{L}{L_0}\right) = -\frac{2.5}{\ln 10} \ln\left(\frac{L}{L_0}\right)$$
+
 2. **Inverting for Luminosity**:
+
    $$L = L_0 \cdot 10^{-0.4(M - M_0)} = L_0 \exp\left[ -0.4 \ln(10) (M - M_0) \right]$$
+
 3. **Differentiating with respect to $M$**:
+
    $$\frac{dL}{dM} = L_0 \cdot \left( -0.4 \ln 10 \right) \cdot 10^{-0.4(M - M_0)} = -0.4 \ln(10) \, L$$
+
 4. **Taking the Absolute Value**:
+
    $$\left| \frac{dL}{dM} \right| = 0.4 \ln(10) \, L \approx 0.92103 \, L$$
+
 5. **Final Transformation**:
+
    $$\boxed{ \Phi(M) = 0.4 \ln(10) \, L \, \Phi(L) }$$
 
 ---
@@ -63,9 +74,12 @@ $$\boxed{ j = \rho_L \equiv \int_0^\infty L \, \Phi(L) \, dL }$$
 
 - **Physical Origin**: 
   If $dN/dV = \Phi(L) dL$ represents the number density of galaxies in $[L, L+dL]$, and each galaxy emits power $L$, then the differential luminosity density contributed by this bin is:
+
   $$d\rho_L = L \left( \frac{dN}{dV} \right) = L \, \Phi(L) \, dL$$
+
   Integrating over all possible luminosities $L \in [0, \infty)$ yields the total cosmic luminosity density $\rho_L$.
 - **Physical Units**:
+
   $$[j] = [\rho_L] = [L] \times [\Phi(L) \, dL] = L_\odot \, \mathrm{Mpc}^{-3} \quad \left(\text{or } \mathrm{erg} \, \mathrm{s}^{-1} \, \mathrm{Mpc}^{-3}\right)$$
 
 ---
@@ -79,15 +93,20 @@ $$\Phi(L) \, dL = \phi^* \left(\frac{L}{L^*}\right)^\alpha \exp\left(-\frac{L}{L
 where $\phi^\ast$ is the normalization ($\mathrm{Mpc}^{-3}$), $L^\ast$ is the characteristic transition luminosity, and $\alpha$ is the faint-end slope.
 
 #### Step 1 — Substitute into the Integral
+
 $$j = \int_0^\infty L \left[ \phi^* \left(\frac{L}{L^*}\right)^\alpha \exp\left(-\frac{L}{L^*}\right) \frac{dL}{L^*} \right]$$
 
 Since $\phi^\ast$ and $L^\ast$ do not depend on $L$, factor $\phi^\ast$ out of the integral:
+
 $$j = \phi^* \int_0^\infty L \left(\frac{L}{L^*}\right)^\alpha \exp\left(-\frac{L}{L^*}\right) \frac{dL}{L^*}$$
 
 #### Step 2 — Dimensionless Variable Substitution
 Define the dimensionless luminosity variable:
+
 $$x \equiv \frac{L}{L^*} \implies L = L^* x$$
+
 Differentiating:
+
 $$dL = L^* dx \implies \frac{dL}{L^*} = dx$$
 
 Examine the integration limits:
@@ -98,23 +117,32 @@ The limits remain $[0, \infty)$.
 
 #### Step 3 — Algebraic Simplification
 Substitute $L = L^\ast x$ and $dL/L^\ast = dx$ into the integrand:
+
 $$j = \phi^* \int_0^\infty (L^* x) \cdot x^\alpha \cdot e^{-x} \, dx$$
+
 Factor out the constant $L^\ast$:
+
 $$j = \phi^* L^* \int_0^\infty x \cdot x^\alpha \cdot e^{-x} \, dx$$
+
 Combine powers of $x$ via $x^1 \cdot x^\alpha = x^{\alpha + 1}$:
+
 $$j = \phi^* L^* \int_0^\infty x^{\alpha + 1} e^{-x} \, dx$$
 
 #### Step 4 — Connection to the Euler Gamma Function
 Recall the formal definition of the Euler Gamma function:
+
 $$\Gamma(z) \equiv \int_0^\infty t^{z - 1} e^{-t} \, dt \quad (\text{for } \mathrm{Re}(z) > 0)$$
 
 Match the exponent of $x$ to $z - 1$:
+
 $$z - 1 = \alpha + 1 \implies z = \alpha + 2$$
 
 Thus, the integral is identically $\Gamma(\alpha + 2)$:
+
 $$\int_0^\infty x^{(\alpha + 2) - 1} e^{-x} \, dx = \Gamma(\alpha + 2)$$
 
 #### Step 5 — Final Exact Analytical Expression
+
 $$\boxed{ j = \rho_L = \phi^* L^* \, \Gamma(\alpha + 2) }$$
 
 ---
@@ -127,26 +155,38 @@ A central question in extragalactic astrophysics is why the total galaxy number 
 Near $x \to 0$, $e^{-x} \approx 1$. 
 - **For Luminosity Density $j$**:
   The behavior near zero is given by:
+
   $$\int_0^\epsilon x^{\alpha + 1} \, dx = \left[ \frac{x^{\alpha + 2}}{\alpha + 2} \right]_0^\epsilon$$
+
   This integral converges at the lower bound if and only if:
+
   $$\alpha + 2 > 0 \implies \boxed{\alpha > -2}$$
+
 - **For Total Galaxy Number Density $n_{\rm gal}$**:
   Evaluating $n_{\rm gal} = \phi^\ast \int_0^\infty x^\alpha e^{-x} dx = \phi^\ast \Gamma(\alpha + 1)$:
+
   $$\int_0^\epsilon x^\alpha \, dx = \left[ \frac{x^{\alpha + 1}}{\alpha + 1} \right]_0^\epsilon$$
+
   This integral converges at the lower bound if and only if:
+
   $$\alpha + 1 > 0 \implies \boxed{\alpha > -1}$$
 
 #### B. Observational Reality and Cosmic Implications
 In empirical galaxy surveys (e.g. Blanton et al. 2003, SDSS $r$-band):
+
 $$\alpha_{\rm obs} \approx -1.1 \text{ to } -1.25$$
 
 1. **Number Divergence ($\alpha \le -1$)**:
    Since $\alpha_{\rm obs} \approx -1.2$, we have $\alpha + 1 \approx -0.2 < 0$. The Euler Gamma function $\Gamma(\alpha + 1)$ has a pole at zero and diverges for negative non-integers:
+
    $$n_{\rm gal} = \phi^* \, \Gamma(\alpha + 1) \to \infty$$
+
    *Physical Meaning*: An untruncated Schechter function predicts an infinite number of infinitely faint dwarf galaxies. In the real universe, galaxy formation is suppressed below halo masses $M_{\rm halo} \lesssim 10^8 M_\odot$ by cosmic reionization photoheating and supernova feedback.
 2. **Luminosity Convergence ($\alpha > -2$)**:
    Since $\alpha_{\rm obs} \approx -1.2 > -2$, we have $\alpha + 2 \approx +0.8 > 0$. The Gamma function $\Gamma(\alpha + 2)$ is strictly finite:
+
    $$j = \phi^* L^* \, \Gamma(\alpha + 2) < \infty$$
+
    *Physical Meaning*: The total energy output of galaxies per unit volume is finite, naturally resolving Olbers-type divergence issues.
 3. **The Dominant Contributors to Cosmic Light**:
    Because $L \Phi(L) \propto (L/L^\ast)^{\alpha + 1} e^{-L/L^\ast} \approx (L/L^\ast)^{+0.8} e^{-L/L^\ast}$:

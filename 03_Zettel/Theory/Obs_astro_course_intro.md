@@ -7,6 +7,7 @@ the first-semester Observational Astrophysics course at the University of Padova
 ## the conceptual chain
 
 every lecture is one stage in this chain:
+
 $$\text{coordinates} \to \text{atmosphere} \to \text{photons in a filter} \to \text{counts on a CCD} \to \text{magnitude} \to \text{distance} \to \text{intrinsic property of stars or populations}$$
 
 so the syllabus is not "topics about astronomy" but a sequence of *steps* a photon takes from emission to scientific result.

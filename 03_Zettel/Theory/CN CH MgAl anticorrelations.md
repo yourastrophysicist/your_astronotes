@@ -7,7 +7,9 @@ the [[Na O anticorrelation]] is the most famous, but it is one of a family of el
 ## the C-N anti-correlation (CN cycle)
 
 at the lowest activation temperature ($T \gtrsim 20$ MK) the ordinary CN cycle operates:
+
 $$^{12}\text{C}(p,\gamma)^{13}\text{N}(\beta^+)^{13}\text{C}(p,\gamma)^{14}\text{N}$$
+
 converting carbon to nitrogen at equilibrium ratios that are strongly N-rich.
 
 observationally:
@@ -22,7 +24,9 @@ UV photometry from HST F275W + F336W is essentially a high-contrast CN+NH thermo
 ## the Mg-Al anti-correlation (MgAl cycle)
 
 at higher temperature ($T \gtrsim 65$-$80$ MK) the MgAl cycle activates:
+
 $$^{24}\text{Mg}(p,\gamma)^{25}\text{Al}(\beta^+)^{25}\text{Mg}(p,\gamma)^{26}\text{Al}(\beta^+)^{26}\text{Mg}(p,\gamma)^{27}\text{Al}$$
+
 + similar branches involving $^{25,26}\text{Mg}$. the net effect is conversion of Mg isotopes to Al.
 
 key features:

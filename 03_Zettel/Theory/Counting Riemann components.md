@@ -3,6 +3,7 @@ layout: "default"
 title: "Counting Riemann components"
 ---
 in $n$ dimensions, the Riemann tensor has independent components:
+
 $$\boxed{\, \frac{n^2(n^2 - 1)}{12} \,}$$
 
 a quick reference for the cases that matter:
@@ -25,6 +26,7 @@ Riemann $R_{\rho\sigma\mu\nu}$ has 4 indices, so naively $n^4$ components. apply
 4. **first Bianchi**: subtract the $\binom{n}{4}$ cyclic constraints.
 
 doing the algebra:
+
 $$\frac{1}{2}\binom{n(n-1)/2}{2}\!\left[\binom{n(n-1)/2}{2} + 1\right] - \binom{n}{4} = \frac{n^2(n^2 - 1)}{12}$$
 
 ## physical interpretation per dimension
@@ -53,6 +55,7 @@ Ricci has $\binom{n}{2} + n = n(n+1)/2$ components, Weyl has the rest. higher-di
 ## the Ricci/Weyl decomposition
 
 in 4D:
+
 $$R_{\rho\sigma\mu\nu} = \underbrace{C_{\rho\sigma\mu\nu}}_{\text{Weyl, 10}} + \underbrace{(\text{Ricci traces})}_{\text{Ricci, 10}}$$
 
 with Weyl trace-free: $C^\mu{}_{\sigma\mu\nu} = 0$. Weyl carries the "vacuum" gravitational degrees of freedom (the GW). Ricci carries the matter-coupled part.

@@ -25,6 +25,7 @@ $$\boxed{\, L_\lambda^{\text{gal}}(t) = \iint \ell_\lambda(M, t', Z) \, \xi(M) \
 ## 1. the Initial Mass Function (IMF) $\xi(M)$
 
 the **Initial Mass Function (IMF)** specifies the relative number of stars born per mass interval in a single starburst:
+
 $$\xi(M) \equiv \frac{dN}{dM}$$
 
 ![galaxies-51](../../assets/images/galaxies-51.png)
@@ -32,7 +33,9 @@ $$\xi(M) \equiv \frac{dN}{dM}$$
 ### standard IMF formulations:
 1. **Salpeter IMF (1955)**:
    a single power law across all stellar masses ($0.1 M_\odot \le M \le 100 M_\odot$):
+
    $$\xi(M) \propto M^{-\alpha}, \qquad \alpha = 2.35$$
+
    in logarithmic mass: $dN/d\log M \propto M^{-1.35}$. 
    *limitation*: overpredicts the number of low-mass stars ($M < 0.5 M_\odot$), leading to an inflated total stellar mass.
 2. **Kroupa IMF (2001)**:
@@ -42,7 +45,9 @@ $$\xi(M) \equiv \frac{dN}{dM}$$
    - $\alpha_3 = 2.3$ for $M \ge 0.5 M_\odot$
 3. **Chabrier IMF (2003)**:
    a log-normal distribution below $1 M_\odot$ with a Salpeter power-law tail at high masses:
+
    $$\xi(M) \propto \frac{1}{M} \exp\left[-\frac{(\ln M - \ln M_c)^2}{2\sigma^2}\right] \quad (M \le 1 M_\odot)$$
+
    with $M_c \approx 0.08 M_\odot$ and $\sigma \approx 0.69$. modern extragalactic astrophysics standard.
 
 ![galaxies-52](../../assets/images/galaxies-52.png)
@@ -59,6 +64,7 @@ a **Simple Stellar Population (SSP)** is an idealized single-burst stellar popul
 1. take theoretical stellar evolutionary tracks (isochrones, e.g. PARSEC, Padova, MIST) giving $(L, T_{\text{eff}}, \log g)$ as a function of initial mass $M$ at age $t$.
 2. assign to each point on the isochrone a synthetic or empirical stellar spectrum $\ell_\lambda(T_{\text{eff}}, \log g, Z)$ from stellar spectral libraries (e.g. BaSeL, MILES).
 3. integrate across the IMF:
+
    $$L_\lambda^{\text{SSP}}(t, Z) = \int_{M_{\text{lower}}}^{M_{\text{upper}}} \ell_\lambda(M, t, Z) \, \xi(M) \, dM$$
 
 ![galaxies-54](../../assets/images/galaxies-54.png)
@@ -104,6 +110,7 @@ interstellar dust absorbs UV and optical photons and re-emits them in the infrar
 ### SED fitting with multi-band photometry:
 astronomers observe galaxies through calibrated filter sets spanning from UV to near-infrared (e.g. $u, g, r, i, z, J, H, K_s$).
 synthetic models project the synthetic SED through the filter response functions $S_i(\lambda)$:
+
 $$F_i^{\text{model}} = \frac{\int L_\lambda^{\text{gal}} \, S_i(\lambda) \, d\lambda}{4\pi d_L^2 \int S_i(\lambda) \, d\lambda}$$
 
 using $\chi^2$ minimization or Markov Chain Monte Carlo (MCMC) Bayesian inference (codes like **FAST**, **CIGALE**, **Prospector**), the observed photometry is inverted to uniquely determine:

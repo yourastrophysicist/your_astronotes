@@ -13,7 +13,9 @@ Let the host star be located at the origin of a Cartesian coordinate system $(X,
 - The orbital inclination $i$ is the angle between the normal to the orbital plane and the line of sight ($i = 90^\circ$ corresponds to edge-on transit geometry).
 
 The projected separation $d(t)$ between the center of the planet and the center of the star on the sky plane is:
+
 $$d(t) = \sqrt{X(t)^2 + Y(t)^2} = r(t) \sqrt{\sin^2(\omega + \nu(t)) + \cos^2 i \cos^2(\omega + \nu(t))}$$
+
 where:
 - $r(t) = \frac{a(1 - e^2)}{1 + e \cos \nu(t)}$ is the orbital radius vector.
 - $\nu(t)$ is the true anomaly.
@@ -21,9 +23,11 @@ where:
 
 ## Impact Parameter $b$
 The impact parameter $b$ is the projected distance at mid-transit ($\,\omega + \nu = 90^\circ$), normalized to the stellar radius $R_\star$:
+
 $$b = \frac{d(t_{\text{mid}})}{R_\star} = \frac{a}{R_\star} \cos i \left( \frac{1 - e^2}{1 + e \sin \omega} \right)$$
 
 For circular orbits ($e=0$):
+
 $$b = \frac{a}{R_\star} \cos i$$
 
 ### Transit Regimes:

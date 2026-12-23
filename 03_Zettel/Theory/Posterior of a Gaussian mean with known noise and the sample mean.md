@@ -9,32 +9,43 @@ The second one parameter example of the course, after the coin toss. $N$ indepen
 ## Model
 
 $$x_i = \mu + n_i, \qquad n_i \sim \mathcal{N}(0, \sigma^2), \qquad i = 1, \dots, N.$$
+
 $\sigma$ is assumed known. Estimating $\mu$ and $\sigma$ together is a two parameter problem, see [[Gaussian mean with unknown noise, marginalising sigma and the Bessel corrected error]].
 
 ## Likelihood, prior and posterior
 
 Independent data give a product of Gaussians, see [[Factorised likelihood for independent measurements]]. The prior is uniform between two bounds,
+
 $$p(\mu \mid I) = \text{const} \times \theta[\mu_1, \mu_2],$$
+
 with $\theta$ a top hat function. Inside the bounds
+
 $$p(\mu \mid \{x_i\}, \sigma, I) \propto \prod_{i=1}^{N} \exp\left[-\frac{(x_i - \mu)^2}{2\sigma^2}\right], \qquad L = \ln P = \text{const} - \sum_{i=1}^{N} \frac{(x_i - \mu)^2}{2\sigma^2}.$$
 
 ## Best estimate
 
 $$\frac{dL}{d\mu} = \sum_{i=1}^{N} \frac{x_i - \mu}{\sigma^2} = 0 \implies \hat\mu = \frac{1}{N} \sum_{i=1}^{N} x_i.$$
+
 The maximum of the posterior is the sample mean. It does not depend on $\sigma$.
 
 ## Error bar
 
 Using the recipe of [[Laplace quadratic approximation of the posterior]],
+
 $$\frac{d^2 L}{d\mu^2} = -\frac{N}{\sigma^2} \implies \sigma_{\hat\mu} = \left(-\frac{d^2 L}{d\mu^2}\right)^{-1/2} = \frac{\sigma}{\sqrt{N}}.$$
+
 The result is reported as $\hat\mu \pm \sigma/\sqrt{N}$ at 68% credibility.
 
 ## The approximation is exact here
 
 Completing the square,
+
 $$\sum_{i=1}^{N} (x_i - \mu)^2 = N(\mu - \hat\mu)^2 + \sum_{i=1}^{N} (x_i - \hat\mu)^2,$$
+
 and the second term does not depend on $\mu$. Inside the prior range the posterior is therefore exactly
+
 $$p(\mu \mid \{x_i\}, \sigma, I) \propto \exp\left[-\frac{(\mu - \hat\mu)^2}{2\sigma^2/N}\right],$$
+
 a Gaussian with no higher order terms. The log posterior is a parabola, so the Taylor expansion stops at second order by itself.
 
 ## Reading

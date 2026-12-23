@@ -4,12 +4,14 @@ title: "05_Gravitational_Microlensing_Principles_and_Light_Curves"
 ---
 # Lesson 05 – Gravitational Microlensing: Principles and Light Curves
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 21/10/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
 ---
 
 ## Physical Foundations of Gravitational Deflection
+
 
 Gravitational microlensing exploits the gravitational deflection of light from a background source star by an intervening foreground lens system (star plus planetary companion). In General Relativity (Einstein 1915), a photon passing a point mass $M_L$ at an impact parameter $\xi$ is deflected by an angle:
 
@@ -46,6 +48,7 @@ $$R_E = D_L \theta_E \approx 2 - 4\text{ AU}$$
 
 ## Single-Lens Photometry: The Paczyński Light Curve
 
+
 Solving the quadratic lens equation $\theta^2 - \beta \theta - \theta_E^2 = 0$ yields two collinear images on opposite sides of the lens:
 
 $$\theta_{\pm} = \frac{1}{2} \left( \beta \pm \sqrt{\beta^2 + 4 \theta_E^2} \right)$$
@@ -68,12 +71,15 @@ $$u(t) = \sqrt{u_0^2 + \left( \frac{t - t_0}{t_E} \right)^2}$$
 where:
 - $u_0$: Minimum impact parameter at time $t_0$.
 - $t_E$: **Einstein crossing timescale**:
+
   $$t_E = \frac{\theta_E}{\mu_{\text{rel}}}$$
+
   For typical stellar lenses in the Galaxy, $t_E \approx 15 - 40\text{ days}$.
 
 ---
 
 ## Binary Lenses and Planetary Perturbations
+
 
 When the lens consists of a host star ($M_1$) and a planetary companion ($M_2 = M_p$), the system is parameterized by:
 1. Mass ratio: $q \equiv \frac{M_p}{M_\star} \ll 1$ (typically $10^{-5} \le q \le 10^{-2}$).
@@ -81,6 +87,8 @@ When the lens consists of a host star ($M_1$) and a planetary companion ($M_2 = 
 3. Angle of source trajectory $\alpha$ relative to the binary axis.
 
 ### Complex Coordinate Formulation
+
+
 In the complex plane ($z = x + iy$), the binary lens equation maps image positions $z$ to source positions $\zeta$:
 
 $$\zeta = z - \frac{1}{1 + q} \frac{1}{\bar{z} - \bar{z}_1} - \frac{q}{1 + q} \frac{1}{\bar{z} - \bar{z}_2}$$
@@ -88,6 +96,8 @@ $$\zeta = z - \frac{1}{1 + q} \frac{1}{\bar{z} - \bar{z}_1} - \frac{q}{1 + q} \f
 This mapping yields either 3 or 5 discrete images.
 
 ### Caustics and Critical Curves
+
+
 - **Critical Curves**: Closed contours in the lens plane where the Jacobian determinant vanishes ($\det J = 0$).
 - **Caustics**: The projection of critical curves onto the source plane. For a point source crossing a caustic, the theoretical magnification formally diverges ($A \to \infty$).
 
@@ -95,6 +105,8 @@ This mapping yields either 3 or 5 discrete images.
 *Source tracks across the lens plane and the resulting light curves, with the source size, the lensed images, the lens and the Einstein ring. Source: lecture_EP_21_10_2025.pdf, p. 13.*
 
 ### The "Lensing Zone"
+
+
 Planetary caustics are most pronounced when the planet lies in the **lensing zone**:
 
 $$0.6 \lesssim s \lesssim 1.6 \implies d \sim 1 - 5\text{ AU}$$
@@ -105,9 +117,12 @@ This coincides directly with the circumstellar snow line around M and K dwarf le
 
 ## Breaking Mass-Distance Degeneracies
 
+
 A standard single-lens light curve yields only $t_E = \theta_E / \mu_{\text{rel}}$, leaving a three-fold degeneracy among lens mass $M_L$, distance $D_L$, and relative velocity $v_{\text{rel}}$. To measure the physical mass $M_L$ and planetary mass $M_p = q M_L$, observers require two additional second-order parameters:
 
 ### 1. Finite Source Effects ($\rho$)
+
+
 When the source star passes over or near a caustic cusp, its finite angular radius $\theta_\star$ resolves the caustic singularity. The resulting light curve peak is broadened and rounded. Modeling this shape determines the normalized source radius:
 
 $$\rho \equiv \frac{\theta_\star}{\theta_E}$$
@@ -117,6 +132,8 @@ Because $\theta_\star$ can be deduced from dereddened broad-band colors and stan
 $$\theta_E = \frac{\theta_\star}{\rho}$$
 
 ### 2. Microlensing Parallax ($\pi_E$)
+
+
 As the Earth accelerates around the Sun during an extended microlensing event ($t_E \gtrsim 20-30\text{ d}$), the apparent trajectory of the source is curved, causing subtle light curve asymmetries:
 - **Orbital Parallax**: Ground-based distortion from Earth's orbital acceleration.
 - **Terrestrial Parallax**: Simultaneous observations from well-separated ground observatories (e.g., Chile vs South Africa vs Australia).
@@ -127,6 +144,8 @@ The microlensing parallax vector $\boldsymbol{\pi}_E$ has magnitude:
 $$\pi_E = \frac{\pi_{\text{rel}}}{\theta_E}$$
 
 ### Direct Mass Extraction
+
+
 Combining $\theta_E$ and $\pi_E$ yields the lens mass without any assumptions:
 
 $$M_L = \frac{\theta_E}{\kappa \pi_E}$$
@@ -139,16 +158,22 @@ $$D_L = \frac{\text{AU}}{\pi_E \theta_E + \pi_S}$$
 
 ## Free-Floating Planets (FFPs)
 
+
 When an isolated planetary-mass body drifts through interstellar space without a host star, it acts as an isolated single lens.
 - Because $t_E \propto \sqrt{M_L}$, an isolated planet of $M_p \approx 1 M_J$ produces an ultra-short crossing time:
+
   $$t_E \approx 1 - 2\text{ days}$$
+
   Earth-mass rogue planets produce events lasting only a few hours:
+
   $$t_E \approx 1 - 3\text{ hours}$$
+
 - **Sumi et al. (2011)** and **Mróz et al. (2017, 2020)** using OGLE-IV detected a population of terrestrial and Jovian rogue planet candidates, establishing that free-floating planets are either ejected during chaotic planet-planet scattering or formed via brown-dwarf-like cloud collapse.
 
 ---
 
 ## Observational Surveys: OGLE, MOA, and Roman Space Telescope
+
 
 - **OGLE (Optical Gravitational Lensing Experiment)**: Operational since 1992 at Las Campanas Observatory (Warsaw 1.3m telescope). Monitors over $10^8$ stars in the Galactic Bulge.
 - **MOA (Microlensing Observations in Astrophysics)**: 1.8m telescope at Mt. John Observatory, New Zealand.
@@ -159,16 +184,15 @@ When an isolated planetary-mass body drifts through interstellar space without a
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[04_Small_Planets_and_Host_Star_Correlations]]
 - Next Lecture: [[06_Timing_Methods_and_Pulsar_Planets]]
 - Related Notes: Exoplanet detection techniques | Planetary system dynamics and resonance
 
-
-
 ## Linked References
+
 
 - [[Gravitational microlensing of planetary systems]]
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

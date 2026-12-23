@@ -4,14 +4,16 @@ title: "09_Bayesian_Hierarchical_Models_for_Type_Ia_Supernovae"
 ---
 # Bayesian Hierarchical Models for Type Ia Supernovae
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
-> **Source check (2026-10-27).** The course material for this topic is the four handwritten pages of BHM_Summary.pdf. They write the posterior for $\boldsymbol\theta = \{\Omega_m, \Omega_\Lambda, \alpha, \beta, \sigma_{\rm int}\}$, add the latent variables (true $m$, $M$, $x$, $c$ and the true redshift $z$, with hyperparameters $x_\ast, R_x, c_\ast, R_c, M_0$), factorise into error, theory and prior terms, and remove the true $m$ with a delta function. They stop at the integral over the remaining latent variables. The SALT2 and Tripp background, the critique of the $\chi^2$ fit, the closed-form marginalisation and the selection-bias section below are not in the notes. They follow March et al. (2011) and the general literature.
+> **Source check (2026-10-27).** The course material for this topic is the four handwritten pages of BHM_Summary.pdf. They write the posterior for $\boldsymbol\theta = \\{\Omega_m, \Omega_\Lambda, \alpha, \beta, \sigma_{\rm int}\\}$, add the latent variables (true $m$, $M$, $x$, $c$ and the true redshift $z$, with hyperparameters $x_\ast, R_x, c_\ast, R_c, M_0$), factorise into error, theory and prior terms, and remove the true $m$ with a delta function. They stop at the integral over the remaining latent variables. The SALT2 and Tripp background, the critique of the $\chi^2$ fit, the closed-form marginalisation and the selection-bias section below are not in the notes. They follow March et al. (2011) and the general literature.
 
 ---
 
 ## Type Ia Supernovae as Cosmological Probes
+
 
 The discovery of cosmic acceleration in 1998 (Riess et al., Perlmutter et al.) relied on Type Ia Supernovae (SNIa) as standardizable candles. SNIa originate from the thermonuclear disruption of carbon-oxygen white dwarfs in binary systems when the degenerate star approaches the Chandrasekhar mass limit ($M_{\text{Ch}} \approx 1.44 \, M_\odot$).
 
@@ -38,6 +40,7 @@ where $d_L$ is the cosmological luminosity distance.
 
 ## The Classical Chi-Squared Approach and Its Structural Failures
 
+
 In classical analyses, cosmological parameters are determined by minimizing a simple chi-squared objective function
 
 $$\chi^2(\boldsymbol{\Omega}, \alpha, \beta, M_0) = \sum_{i=1}^N \frac{\left[ \hat{\mu}_i(\alpha, \beta, M_0) - \mu_{\text{theory}}(z_i; \boldsymbol{\Omega}) \right]^2}{\sigma_{\mu, i}^2 + \sigma_{\text{int}}^2}$$
@@ -58,6 +61,7 @@ This standard chi-squared approach suffers from multiple fatal statistical flaws
 
 ## The Bayesian Hierarchical Model (BHM) Framework
 
+
 To resolve these biases simultaneously, modern cosmological analyses formulate the problem as a Bayesian Hierarchical Model (March et al. 2011, Rubin et al. 2015).
 
 A Bayesian Hierarchical Model organizes the complex physical data-generating process into three probabilistic tiers
@@ -67,7 +71,9 @@ A Bayesian Hierarchical Model organizes the complex physical data-generating pro
 
 ### Directed Acyclic Graph and Joint Posterior
 
+
 The causal structure of the hierarchical model forms a Directed Acyclic Graph (DAG)
+
 $$\boldsymbol{\Omega}, \boldsymbol{\theta}_{\text{nuis}}, \sigma_{\text{int}}, \boldsymbol{\theta}_{\text{pop}} \longrightarrow \boldsymbol{z}_i^{\text{true}} \longrightarrow \hat{\boldsymbol{D}}_i$$
 
 By the product rule, the full joint posterior over all parameters and latent variables is
@@ -75,6 +81,7 @@ By the product rule, the full joint posterior over all parameters and latent var
 $$p\left(\boldsymbol{\Omega}, \boldsymbol{\theta}_{\text{nuis}}, \sigma_{\text{int}}, \boldsymbol{\theta}_{\text{pop}}, \{\boldsymbol{z}_i^{\text{true}}\}_{i=1}^N \, \middle| \, \{\hat{\boldsymbol{D}}_i\}_{i=1}^N \right) \propto \pi(\boldsymbol{\Omega}) \, \pi(\boldsymbol{\theta}_{\text{nuis}}) \, \pi(\sigma_{\text{int}}) \, \pi(\boldsymbol{\theta}_{\text{pop}}) \prod_{i=1}^N p\left(\hat{\boldsymbol{D}}_i \, \middle| \, \boldsymbol{z}_i^{\text{true}}\right) \, p\left(\boldsymbol{z}_i^{\text{true}} \, \middle| \, \boldsymbol{\Omega}, \boldsymbol{\theta}_{\text{nuis}}, \sigma_{\text{int}}, \boldsymbol{\theta}_{\text{pop}}\right)$$
 
 ### Level 3 - Observational Likelihood
+
 
 Conditional on the true latent values $\boldsymbol{z}_i^{\text{true}}$, the observed data vector $\hat{\boldsymbol{D}}_i = (\hat{m}_{Bi}, \hat{x}_{1i}, \hat{c}_i)^T$ follows a multivariate Gaussian distribution governed by the known observational covariance matrix $\boldsymbol{C}_i$
 
@@ -85,6 +92,7 @@ where the true apparent observables are linked to the true latent variables and 
 $$\boldsymbol{D}_i^{\text{true}} = \begin{pmatrix} \mu_{\text{theory}}(z_i; \boldsymbol{\Omega}) + M_i^{\text{true}} \\ x_{1i}^{\text{true}} \\ c_i^{\text{true}} \end{pmatrix}$$
 
 ### Level 2 - Latent Population Prior
+
 
 The true latent properties of the supernova population are modeled through underlying physical distributions.
 
@@ -100,7 +108,8 @@ $$p(x_{1i}^{\text{true}} \mid \bar{x}_*, \sigma_{x*}) = \mathcal{N}(\bar{x}_*, \
 
 ## Analytical Marginalization over Latent Variables
 
-A naive MCMC implementation sampling all latent variables $\{\boldsymbol{z}_i^{\text{true}}\}_{i=1}^N$ requires sampling $3N$ additional parameters. For a modern catalog of $N = 1500$ supernovae (such as Pantheon+), this introduces 4500 nuisance dimensions, rendering MCMC convergence difficult.
+
+A naive MCMC implementation sampling all latent variables $\\{\boldsymbol{z}_i^{\text{true}}\\}_{i=1}^N$ requires sampling $3N$ additional parameters. For a modern catalog of $N = 1500$ supernovae (such as Pantheon+), this introduces 4500 nuisance dimensions, rendering MCMC convergence difficult.
 
 However, because both the observational likelihood and the population priors are Gaussian, the latent variables $\boldsymbol{z}_i^{\text{true}}$ can be integrated out analytically in closed form.
 
@@ -144,6 +153,7 @@ This reduction shrinks the MCMC parameter space from thousands of latent coordin
 
 ## Correcting Malmquist and Survey Selection Biases
 
+
 To eliminate selection effects, the hierarchical likelihood must explicitly condition on the event that the supernova was detected by the survey instrument.
 
 Let $S_i = 1$ denote the binary proposition that supernova $i$ satisfied all telescope trigger, spectroscopic confirmation, and quality cut criteria.
@@ -168,14 +178,15 @@ The denominator renormalises the likelihood to the detectable part of the popula
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals]] - Likelihood derivation and credible intervals
 - [[03_Multivariate_Gaussians_Marginalization_Conditioning_and_Linear_Models]] - Analytical marginalization of Gaussian block matrices
 - [[05_Monte_Carlo_Metropolis_Hastings_and_MCMC_Convergence_Diagnostics]] - MCMC algorithms applied to cosmological likelihoods
 - [[06_Fisher_Information_Matrix_Cramer_Rao_Bound_and_Survey_Forecasting]] - Fisher matrix calculation for dark energy equation of state parameters
 
-
 ## Lecture Visuals & Hierarchical Bayesian Modeling
+
 
 ![astrostat bhm p01](../../../assets/images/astrostat_bhm_p01.png)
 *Handwritten summary of the BHM for SNe Ia, page 1. The data, the posterior over cosmological, nuisance and latent parameters, and the product rule used repeatedly to factorise it. Source: BHM_Summary.pdf, p. 1.*
@@ -183,11 +194,8 @@ The denominator renormalises the likelihood to the detectable part of the popula
 ![astrostat bhm p03](../../../assets/images/astrostat_bhm_p03.png)
 *Handwritten summary of the BHM for SNe Ia, page 3. Everything collected into one expression, with the latent variables integrated out. Source: BHM_Summary.pdf, p. 3.*
 
-
-
 ## Linked References
+
 
 - [[Bayesian hierarchical modeling for Type Ia supernovae]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

@@ -22,7 +22,9 @@ tags:
 
 ## Idea
 A star oscillates in many resonant modes. The sound waves depend on the local temperature and composition, so the frequencies reveal the interior. The oscillations change the radius, so the luminosity changes, since
+
 $$L=4\pi R^{2}\sigma T_{\rm eff}^{4}.$$
+
 The changes are small but PLATO can measure them with high precision, so models can fit the oscillation spectrum.
 
 ## Why it matters for planets

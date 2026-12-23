@@ -21,12 +21,17 @@ Nissen & Gustafsson review the methodology enabling differential stellar abundan
 
 ## Key Equations & Theoretical Framework
 **Fundamental postulate**: for two stars with nearly identical atmospheric parameters, systematic errors in atomic line data (oscillator strengths $f$, damping constants) and in model-atmosphere physics (convection treatment, NLTE departures) largely cancel in a **differential** abundance determination, because both stars are analyzed with the same imperfect atomic/model input:
+
 $$[\mathrm{X/H}]_{\star} - [\mathrm{X/H}]_{\odot} = \Delta\log\epsilon_X(\star) - \Delta\log\epsilon_X(\odot) + \delta_{\mathrm{syst}}$$
+
 where the systematic term $\delta_{\mathrm{syst}}$ is strongly suppressed (rather than eliminated) when the comparison star closely matches the Sun (or reference star) in $T_{\mathrm{eff}}$, $\log g$, $[\mathrm{Fe/H}]$, and $\xi_{\mathrm{micro}}$ (microturbulence).
 
 **Equivalent-width abundance determination** for a given transition, via the standard curve-of-growth relation (see [[Curve of growth abundance analysis]]):
+
 $$\log\epsilon_X = \log\epsilon_{X,\odot} + \log\left(\frac{W_\lambda/\lambda}{(W_\lambda/\lambda)_\odot}\right) + \text{(differential curve-of-growth correction)}$$
+
 with random errors on $\log\epsilon_X$ set by photon-noise-limited equivalent-width measurement precision, $\sigma(W_\lambda)\propto (\mathrm{S/N})^{-1}$, averaged down further by combining $N_{\mathrm{lines}}$ independent transitions of the same species:
+
 $$\sigma(\log\epsilon_X) \approx \frac{\sigma_{\mathrm{line}}}{\sqrt{N_{\mathrm{lines}}}}$$
 
 **Abundance-age and abundance-$T_{\mathrm{cond}}$ relations**: differential abundances $[\mathrm{X/Fe}]$ are examined as functions of stellar age $\tau$ and of the element's dust condensation temperature $T_{\mathrm{cond}}$ (the temperature at which element $X$ would condense into solids in a cooling protoplanetary nebula), revealing trends attributed to planet formation removing condensable (high-$T_{\mathrm{cond}}$) material from the surface convection zone of planet-hosting stars, or to Galactic chemical evolution.

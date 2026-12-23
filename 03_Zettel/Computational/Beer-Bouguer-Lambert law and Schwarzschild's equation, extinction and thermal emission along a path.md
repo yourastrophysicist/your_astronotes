@@ -17,16 +17,21 @@ tags:
 
 ## The general equation (slides 49 to 50)
 Extinction, $dI_\lambda = -k_\lambda\rho I_\lambda\,ds$, with $k_\lambda$ the mass extinction cross section (absorption plus scattering). Emission and scattering into the beam, $dI_\lambda = j_\lambda\rho\,ds$. With the source function $J_\lambda \equiv j_\lambda/k_\lambda$,
+
 $$\frac{dI_\lambda}{k_\lambda\rho\,ds} = -I_\lambda + J_\lambda .$$
 
 ## Beer-Bouguer-Lambert (slides 51 to 52)
 No emission and no diffuse light (e.g. direct sunlight, 0.2 to 5 $\mu$m),
+
 $$I_\lambda(s_1) = I_\lambda(0)\exp\!\left(-\int_0^{s_1}k_\lambda\rho\,ds\right) = I_\lambda(0)\,e^{-k_\lambda u}, \qquad u = \int_0^{s_1}\rho\,ds,$$
+
 for a homogeneous medium. The minus sign in the exponent is missing on slide 52 (my check). No direction appears, so it holds for intensity, flux density and flux.
 
 ## Schwarzschild's equation (slides 53 to 55)
 Non-scattering medium in LTE, so $J_\lambda = B_\lambda(T)$ (Kirchhoff). With the optical thickness $\tau_\lambda(s_1,s) = \int_s^{s_1}k_\lambda\rho\,ds'$,
+
 $$I_\lambda(s_1) = I_\lambda(0)\,e^{-\tau_\lambda(s_1,0)} + \int_0^{s_1}B_\lambda[T(s)]\,e^{-\tau_\lambda(s_1,s)}\,k_\lambda\rho\,ds .$$
+
 First term, the source attenuated (Beer). Second, emission of every layer, attenuated on the way out. With $T(s)$, $\rho(s)$ and $k_\lambda(s)$ known, it is integrated numerically.
 
 **Check (mine).** For an isothermal layer with $I(0) = 0$, the integral gives $I = B(1 - e^{-\tau})$, so $I \to B$ when $\tau \gg 1$ (blackbody) and $I \approx B\tau$ when $\tau \ll 1$ (optically thin).

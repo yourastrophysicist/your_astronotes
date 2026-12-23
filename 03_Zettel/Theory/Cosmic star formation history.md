@@ -9,16 +9,21 @@ the **cosmic star formation history** (Madau-Dickinson plot) tracks the comoving
 Wikipedia ([Star formation](https://en.wikipedia.org/wiki/Star_formation)): the cosmic star formation rate density measures the total mass of stars formed per unit time per unit comoving volume as a function of redshift, obtained by integrating galaxy luminosity functions converted via multi-wavelength SFR tracers.
 
 the professor (Pablo Perez-Gonzalez, Lecture 1A `lecture1A_statprop.pdf` and Lecture 1B `lecture1B_SFG.pdf`; course notes Section 10, pp. 10.1-10.36):
+
 $$\rho_{\rm SFR}(z) = \int \left(\frac{\mathrm{SFR}}{L}\right) L\,\Phi(L, z)\,dL$$
+
 combining UV luminosity functions (tracing unobscured young OB stars, e.g. Bouwens et al. 2010 at $z = 4-8$) with IR luminosity functions (tracing dust-reprocessed starlight, e.g. Perez-Gonzalez et al. 2005 with Spitzer 24 $\mu$m).
 
 ## the Madau-Dickinson parametrisation and stellar mass integral
 
 Madau & Dickinson (2014) fit the combined UV + IR compilation from $z = 0$ to $z \sim 8$ as
+
 $$\psi(z) = 0.015\,\frac{(1+z)^{2.7}}{1 + [(1+z)/2.9]^{5.6}}\ M_\odot\,\text{yr}^{-1}\,\text{Mpc}^{-3}$$
+
 checks: at $z = 0$, $\psi(0) \approx 0.015$; at $z = 1.9$ (peak), $\psi(1.9) \approx 0.13$ (about $9-10$ times higher, my check). Half of all stars in the universe today formed around cosmic noon ($1 \lesssim z \lesssim 3$), dominated by dust-obscured LIRGs and ULIRGs.
 
 integrating $\rho_{\rm SFR}(z)$ over cosmic time, corrected for the stellar mass fraction $R$ returned to the ISM by winds and supernovae ($R \approx 0.27$ for Salpeter, $R \approx 0.41$ for Chabrier), must reproduce the independently measured cosmic stellar mass density $\rho_\ast(z)$ (Perez-Gonzalez et al. 2008):
+
 $$\rho_{\rm SFR}(z) = \frac{1}{1 - R}\,\frac{d\rho_*(t)}{dt}$$
 
 ## three regimes

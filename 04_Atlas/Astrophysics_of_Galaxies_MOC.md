@@ -4,19 +4,21 @@ title: "Astrophysics_of_Galaxies_MOC"
 ---
 # Astrophysics of Galaxies  -  Map of Content
 
-> **Oral Exam Scheduled** - **Deferred to Winter Session (January / February 2027)**, Aula A, Ex Rizzato (Examiner - **Prof. Alessandro Pizzella**).
 
+> **Oral Exam Scheduled** - **Deferred to Winter Session (January / February 2027)**, Aula A, Ex Rizzato (Examiner - **Prof. Alessandro Pizzella**).
 
 A.Y. 2025/2026, second semester at the University of Padova. Complete lecture material from `C -\Users\user\Documents\1_PROJECTS\2nd_Semester\Astrophysics of Galaxies` (13 core lecture decks with 585 slides, plus 65 publication figures from `figures/` and `smbh_figures/` extracted to `07_Images/Astrophysics_of_Galaxies/`), complemented by the student's master LaTeX synthesis documents `Astrophysics_of_Galaxies.tex` and `SMBH_in_Galaxies.tex`.
 
 This course extends [[Observational_Cosmology_MOC]] and [[Fundamentals_Astrophysics_Cosmology_MOC]] into the full physical anatomy of **galaxies** - how they are measured, morphologically classified, spectrally dissected, kinematically modeled, and used to constrain dark matter and black hole co-evolution.
 
 The core anatomical chain -
+
 $$\text{photometry} \to \text{morphology} \to \text{spectra} \to \text{kinematics} \to \text{stellar populations} \to \text{dark matter halo} \to \text{evolutionary history}$$
 
 ---
 
 ## Reference Texts and Course Dispensas
+
 
 All core textbooks, lecture dispensas, and student synthesis documents reside locally in `C - \Users\user\Documents\1_PROJECTS\2nd_Semester\Astrophysics of Galaxies` - 
 
@@ -67,11 +69,13 @@ All core textbooks, lecture dispensas, and student synthesis documents reside lo
 
 ## Block 0  -  Course Frame
 
+
 - [[Galaxies_course_intro]]  -  course syllabus, structure, exam requirements with Prof. Alessandro Pizzella, and connection to Observational Cosmology and Fundamentals.
 
 ---
 
 ## Block 1  -  The Galaxy Luminosity Function & Observational Basics
+
 
 Statistical distribution of galaxy luminosities, selection effects, and SDSS foundations.
 *Course slides* - `gal_lf1-01..50`, `gal_lf2-01..26`. *Dispensa* - `dispense_LF1_1_eng-1.pdf` (pp. 1-20). *Synthesis* - `Astrophysics_of_Galaxies.tex` (Part I, pp. 4-12). *Textbooks* - Mo, van den Bosch & White Ch. 2 (pp. 83-89). Binney & Merrifield Ch. 4 (pp. 232-246). *Master Derivation* - Schechter Integrals & Divergence Proof. *Master Graph* - SDSS LF Blackboard Sketch.
@@ -85,21 +89,32 @@ Statistical distribution of galaxy luminosities, selection effects, and SDSS fou
 - [[SDSS overview]]  -  Sloan Digital Sky Survey 2.5m telescope, five-band $ugriz$ filter system, spectroscopic fiber plug plates, K-corrections (`gal_lf2-09..12`, `blanton2003_kcorrection.png`, `dispense_LF1_1_eng-1.pdf` pp. 8-11, `Astrophysics_of_Galaxies.tex` p. 16).
 
 ### Master Derivations & Mathematical Rigor (Block 1)
+
+
 1. **Schechter Integrals & Asymptotic Divergence**:
+
    $$\Phi(L) dL = \phi^* \left(\frac{L}{L^*}\right)^\alpha e^{-L/L^*} \frac{dL}{L^*} \xrightarrow{x \equiv L/L^*} \phi^* x^\alpha e^{-x} dx$$
+
    - Total Number Density: $n_{\rm gal} = \phi^\ast \int_0^\infty x^\alpha e^{-x} dx = \phi^\ast \Gamma(\alpha+1)$. Converges if and only if $\alpha > -1$. Since observed $\alpha \approx -1.2 \le -1$, $n_{\rm gal}$ diverges at $L \to 0$.
    - Total Luminosity Density: $j = \phi^\ast L^\ast \int_0^\infty x^{\alpha+1} e^{-x} dx = \phi^\ast L^\ast \Gamma(\alpha+2)$. Converges if and only if $\alpha > -2$. Since $\alpha \approx -1.2 > -2$, $j$ is finite and dominated by galaxies near $L^\ast$.
 2. **Magnitude Transformation**:
+
    $$M - M^* = -2.5 \log_{10}(L/L^*) \implies L/L^* = 10^{-0.4(M-M^*)}$$
+
    $$\left|\frac{dL}{dM}\right| = 0.4 \ln(10) L \implies \Phi(M) dM = 0.4 \ln(10) \phi^* 10^{-0.4(\alpha+1)(M-M^*)} \exp\left[-10^{-0.4(M-M^*)}\right] dM$$
+
 3. **The $1/V_{\rm max}$ Schmidt Estimator & Poisson Error**:
+
    $$d_{\rm max, i} = d_i \cdot 10^{0.2(m_{\rm lim} - m_i)} \implies V_{\rm max, i} = \frac{\Omega}{3} d_{\rm max, i}^3, \quad \Phi(M)\Delta M = \sum_{i=1}^{N_{\rm bin}} \frac{1}{V_{\rm max, i}}, \quad \sigma^2 = \frac{1}{(\Delta M)^2}\sum_{i=1}^{N_{\rm bin}} \frac{1}{V_{\rm max, i}^2}$$
+
 4. **Petrosian Tolman Invariance**:
+
    $$\eta(r) \equiv \frac{I_{\rm obs}(r)}{\langle I_{\rm obs}(<r)\rangle} = \frac{I_{\rm emit}(r)\cdot (1+z)^{-4}}{\frac{2}{r^2}\int_0^r I_{\rm emit}(r')(1+z)^{-4} r' dr'} = \frac{I_{\rm emit}(r)}{\langle I_{\rm emit}(<r)\rangle} \implies r_P \text{ is strictly redshift-independent.}$$
 
 ---
 
 ## Block 2  -  Galaxy Populations, Bimodality & Deep Surveys
+
 
 Statistical segregation of galaxies into active and quiescent families.
 *Course slides* - `gal_lf3-01..32`, `gal_morph-40..47`. *Dispensa* - `dispense_LF1_1_eng-1.pdf` (pp. 21-27). *Synthesis* - `Astrophysics_of_Galaxies.tex` (Part I pp. 12-15, Part II pp. 16-26). *Textbooks* - Mo, van den Bosch & White Ch. 2 (pp. 86-89, 94-103). Peter Schneider Ch. 4 & Ch. 6 (pp. 273-285). *Master Graph* - Color Bimodality & CMD, The Madau Plot, and Morphology-Density Relation.
@@ -114,40 +129,54 @@ Statistical segregation of galaxies into active and quiescent families.
 - [[Madau plot]]  -  cosmic star formation rate density $\rho_{\rm SFR}(z)$, cosmic noon peak at $z \approx 1.5 - 2$, stellar mass density growth $\rho_\ast(z)$ (`madau2014_SFR_history.png`, `bouwens2015_SFR_density.png`, `madau2014_stellar_mass.png`, `dispense_LF1_1_eng-1.pdf` pp. 22-23, `Astrophysics_of_Galaxies.tex` pp. 23-25, Mo et al. pp. 100-103).
 
 ### Master Derivations & Mathematical Rigor (Block 2)
+
+
 1. **CAS Non-Parametric Metrics**:
    - $C = 5\log_{10}(r_{80}/r_{20})$ ($C \approx 2.7$ for exponential disk, $C \approx 5.2$ for de Vaucouleurs profile).
    - Asymmetry: $A = \frac{\sum \lvert I_0 - I_{180}\rvert}{2\sum \lvert I_0\rvert} - B_{180}$. Minimization condition: rotation center $(x_0, y_0)$ satisfies $\partial A/\partial x_0 = 0, \partial A/\partial y_0 = 0$.
    - Smoothness: $S = \frac{\sum \lvert I_0 - I_s\rvert}{\sum \lvert I_0\rvert} - B_s$ with filter scale $\sigma = 0.2 r_P$ and central core $r < \sigma$ masked.
    - Merger criterion: $A > 0.35$ and $A > S$.
 2. **Madau-Dickinson Integral & Stellar Mass Accumulation**:
+
    $$\rho_{\rm SFR}(z) = \mathcal{K}_{\rm UV} \cdot \rho_{\rm UV, corr}(z) = \mathcal{K}_{\rm UV} \left[ 10^{0.4 A_{\rm UV}} \phi^*(z) L^*(z) \Gamma(\alpha(z)+2) \right]$$
+
    $$\rho_*(z) = (1 - R) \int_z^\infty \frac{\rho_{\rm SFR}(z')}{(1+z') H(z')} dz' \quad (R \approx 0.41 \text{ for Chabrier IMF})$$
 
 ---
 
 ## Block 3  -  Morphological and Photometric Classification
 
+
 Visual morphology, Sérsic profiles, and bulge-disk decomposition.
 *Course slides* - `gal_morph-01..47`, `gal_ell-01..43`, `gal_disk-01..34`. *Textbooks* - Mo, van den Bosch & White Ch. 2 (pp. 59-70). Binney & Merrifield Ch. 4 (pp. 143-232). Peter Schneider Ch. 3 (pp. 111-122, 144-155). *Master Derivation* - Sérsic Luminosity Proof.
 
 - [[Hubble morphological sequence]]  -  Hubble tuning fork, E0-E7 ellipticals ($e = 10(1-b/a)$), S0 lenticulars, Sa-Sc and SBa-SBc spirals, irregulars (`gal_morph-01..16`, Mo et al. pp. 59-64, Binney & Merrifield pp. 144-154).
 - [[Galaxy morphology vs physical properties]]  -  correlation with $V/\sigma$, gas content, specific SFR, concentration index $C = r_{90}/r_{50}$ (`gal_morph-17..30`, `strateva2001_concentration.png`, `Astrophysics_of_Galaxies.tex` pp. 10-11).
-- [[Sersic profile]]  -  master radial surface brightness law - $I(R) = I_e \exp\left\{-b_n\left[\left(\frac{R}{R_e}\right)^{1/n} - 1\right]\right\}$, effective radius $R_e$, Sersic index $n$, total luminosity $L = \frac{2\pi n e^{b_n} R_e^2 I_e}{b_n^{2n}} \Gamma(2n)$ (`gal_ell-01..20`, Mo et al. pp. 64-70, Binney & Merrifield pp. 194-204, Master Derivations and Mathematical Rigor).
+- [[Sersic profile]]  -  master radial surface brightness law - $I(R) = I_e \exp\left\\{-b_n\left[\left(\frac{R}{R_e}\right)^{1/n} - 1\right]\right\\}$, effective radius $R_e$, Sersic index $n$, total luminosity $L = \frac{2\pi n e^{b_n} R_e^2 I_e}{b_n^{2n}} \Gamma(2n)$ (`gal_ell-01..20`, Mo et al. pp. 64-70, Binney & Merrifield pp. 194-204, Master Derivations and Mathematical Rigor).
 - [[De Vaucouleurs and exponential profiles]]  -  de Vaucouleurs $R^{1/4}$ profile ($n=4, b_4=7.67$) for ellipticals/classical bulges vs exponential disk ($n=1, b_1=1.678, R_e = 1.678 h_R$), 2D bulge-disk decomposition (`gal_ell-21..43`, `gal_disk-01..34`, Binney & Merrifield pp. 210-232).
 
 ### Master Derivations & Mathematical Rigor (Block 3)
+
+
 1. **Sérsic Total Luminosity Integration**:
+
    $$L = \int_0^\infty 2\pi R \, I(R) \, dR = 2\pi I_e e^{b_n} \int_0^\infty R \exp\left[ -b_n \left(\frac{R}{R_e}\right)^{1/n} \right] dR$$
+
    Substitute $x \equiv b_n (R/R_e)^{1/n} \implies R = R_e b_n^{-n} x^n \implies dR = n R_e b_n^{-n} x^{n-1} dx$:
+
    $$R \, dR = n R_e^2 b_n^{-2n} x^{2n-1} dx \implies L = 2\pi n e^{b_n} R_e^2 I_e b_n^{-2n} \int_0^\infty x^{2n-1} e^{-x} dx = \boxed{\frac{2\pi n \, e^{b_n}}{b_n^{2n}} I_e R_e^2 \, \Gamma(2n)}$$
+
 2. **Half-Light Condition for $b_n$**:
+
    $$L(<R_e) = \frac{1}{2} L \iff \gamma(2n, b_n) = \frac{1}{2} \Gamma(2n) \implies b_n \approx 2n - \frac{1}{3} + \frac{0.0079}{n}$$
+
    - $n = 1$ (Exponential disk): $b_1 \approx 1.6783$, $L = 2\pi I_0 h_R^2$ with $R_e = 1.678 h_R$.
    - $n = 4$ (de Vaucouleurs): $b_4 \approx 7.6692$, $L \approx 7.215 \pi R_e^2 I_e$.
 
 ---
 
 ## Block 4  -  Spectral Classification & Principal Component Analysis (PCA)
+
 
 Dimensionality reduction of galaxy spectra and objective classification.
 *Course slides* - `gal_pca-01..31`. *Paper* - `PCA_spectra-1.pdf` (Madgwick et al. 2002). *Synthesis* - `Astrophysics_of_Galaxies.tex` (Part IV, pp. 35-37). *Master Derivation* - Spectral PCA Derivation.
@@ -156,16 +185,24 @@ Dimensionality reduction of galaxy spectra and objective classification.
 - [[Eigenspectra and spectral types]]  -  2dFGRS classification parameter $\eta = a_1 \cos\theta + a_2 \sin\theta$ ($\theta \approx -20^\circ$), objective spectral classification from passive ($\eta < -1.4$) to starburst ($\eta > 1.1$) correlating with birthrate parameter $b$ (`gal_pca-17..31`, `madgwick2002_PCA_b.png`, `Astrophysics_of_Galaxies.tex` pp. 36-37).
 
 ### Master Derivations & Mathematical Rigor (Block 4)
+
+
 1. **Spectral PCA Covariance Matrix & Eigenvalues**:
+
    $$\Delta X_{ij} = \tilde{f}_{ij} - \bar{f}_j, \quad C = \frac{1}{N} \Delta X^T \Delta X \implies C \mathbf{e}_k = \lambda_k \mathbf{e}_k$$
+
    $$\mathbf{f}_i \approx \bar{\mathbf{f}} + \sum_{k=1}^K a_{ik} \mathbf{e}_k, \quad a_{ik} = (\tilde{\mathbf{f}}_i - \bar{\mathbf{f}}) \cdot \mathbf{e}_k$$
+
 2. **The 2dFGRS Spectral Type Parameter $\eta$**:
+
    $$\eta \equiv a_1 \cos\theta + a_2 \sin\theta \quad (\theta \approx -20^\circ)$$
+
    Directly correlates with the stellar birthrate parameter $b \equiv \mathrm{SFR}/\langle\mathrm{SFR}\rangle$, ordering galaxies objectively from passive absorption-line ellipticals to extreme starbursts.
 
 ---
 
 ## Block 5  -  Galaxy Spectroscopy - 1D, 2D, and IFU Datacubes
+
 
 From longslit spectra to integral field datacubes (CALIFA, MaNGA, MUSE).
 *Synthesis* - `Astrophysics_of_Galaxies.tex` (Part II pp. 19, Part III pp. 30-34). *Master Derivation* - Voronoi Adaptive Binning Derivation.
@@ -177,16 +214,22 @@ From longslit spectra to integral field datacubes (CALIFA, MaNGA, MUSE).
 - [[Datacube redshift measurement]]  -  cross-correlation per spaxel with synthetic templates.
 
 ### Master Derivations & Mathematical Rigor (Block 5)
+
+
 1. **Line-of-Sight Velocity Extraction**:
    Cross-correlation of template spectrum $T(\lambda)$ with galaxy spaxel spectrum $G(\lambda)$ in logarithmic wavelength $x \equiv \ln\lambda$:
+
    $$CCF(s) = \int G(x) T(x - s) dx \implies v_{\rm LOS} = c \cdot s_{\rm peak}$$
+
 2. **Voronoi 2D Adaptive Binning Criterion**:
    Preserves minimum target signal-to-noise ratio $\mathrm{SNR}_{\rm target}$ per kinematic bin:
+
    $$\mathrm{SNR}_{\rm bin} = \frac{\sum_{i \in \rm bin} S_i}{\sqrt{\sum_{i \in \rm bin} \sigma_i^2}} \ge \mathrm{SNR}_{\rm target}$$
 
 ---
 
 ## Block 6  -  Galaxy Kinematics & Dynamics
+
 
 Stellar and gas motions, velocity distributions, and rotation curves.
 *Course slides* - `gal_dm-01..22`. *Dispensa* - `dispense_DM_2_eng.pdf` (pp. 1-7, 21-30). `dispense_smbh_20_eng.pdf` (pp. 17-20). *Synthesis* - `SMBH_in_Galaxies.tex` (pp. 9-12). *Textbooks* - Binney & Tremaine Ch. 4 (pp. 340-355). Mo, van den Bosch & White Ch. 5 (pp. 252-270) & Ch. 11 (pp. 517-534). *Master Derivation* - Jeans Equation & Anisotropy Proof. *Master Graph* - Rotation Curve Decomposition and LOSVD & Gauss-Hermite Moments.
@@ -197,19 +240,29 @@ Stellar and gas motions, velocity distributions, and rotation curves.
 - [[Rotation curves]]  -  flat rotation curves in spirals ($V(R) \approx \text{const}$ out to several $R_{25}$), mass deconstruction - $V_{\rm circ}^2(R) = V_{\rm disk}^2 + V_{\rm bulge}^2 + V_{\rm gas}^2 + V_{\rm halo}^2$ (`gal_dm-01..22`, `dispense_DM_2_eng.pdf` pp. 1-7, 24-29, Mo et al. pp. 70-76, 517-534).
 
 ### Master Derivations & Mathematical Rigor (Block 6)
+
+
 1. **Gauss-Hermite LOSVD Expansion**:
+
    $$f(v) = \frac{\gamma}{\sqrt{2\pi}\sigma} e^{-\frac{1}{2}y^2} \left[ 1 + h_3 H_3(y) + h_4 H_4(y) \right], \quad y \equiv \frac{v - V}{\sigma}$$
+
    $$H_3(y) = \frac{1}{\sqrt{6}}(2\sqrt{2}y^3 - 3\sqrt{2}y) \quad (\text{skewness, } V \cdot h_3 < 0 \text{ traces embedded disk})$$
+
    $$H_4(y) = \frac{1}{\sqrt{24}}(4y^4 - 12y^2 + 3) \quad (\text{kurtosis, } h_4 > 0 \text{ traces radial orbits / central cusp})$$
+
 2. **Spherical Jeans Equation & Mass-Anisotropy Degeneracy**:
    From Collisionless Boltzmann Equation:
+
    $$\frac{d(\nu \sigma_r^2)}{dr} + \frac{2\beta(r)}{r} \nu \sigma_r^2 = -\nu \frac{d\Phi}{dr} = -\nu \frac{G M(r)}{r^2}$$
+
    $$\boxed{M(r) = -\frac{r \sigma_r^2(r)}{G} \left[ \frac{d\ln\nu}{d\ln r} + \frac{d\ln\sigma_r^2}{d\ln r} + 2\beta(r) \right]}$$
+
    where Binney's anisotropy parameter is $\beta(r) \equiv 1 - \frac{\sigma_\theta^2(r)}{\sigma_r^2(r)}$. Broken observationally by modeling $h_4$ with IFU JAM/Schwarzschild models.
 
 ---
 
 ## Block 7  -  The Local Group & Galaxy Clusters
+
 
 The local cosmic neighborhood and rich cluster environments.
 *Course slides* - `gal_lg-01..38`. *Dispensa* - `dispense_DM_2_eng.pdf` (pp. 38-42). *Synthesis* - `Astrophysics_of_Galaxies.tex` (Part V, pp. 38-45). *Textbooks* - Peter Schneider Ch. 6 (pp. 273-340). Mo, van den Bosch & White Ch. 2 (pp. 89-94) & Ch. 12 (pp. 590-595). *Master Derivation* - Kahn-Woltjer Timing Argument Proof. *Master Graph* - Cluster Projected Phase-Space.
@@ -219,18 +272,26 @@ The local cosmic neighborhood and rich cluster environments.
 - [[Coma cluster]]  -  rich regular cluster ($d \approx 100$ Mpc), relaxed morphology, dark matter domination from Zwicky 1933 virial theorem, hot ICM ($T \sim 10^8$ K) X-ray emission (`gal_lg-27..38`, `dispense_DM_2_eng.pdf` p. 38, `Astrophysics_of_Galaxies.tex` pp. 39-40, Schneider pp. 282-295).
 
 ### Master Derivations & Mathematical Rigor (Block 7)
+
+
 1. **Kahn-Woltjer Local Group Timing Argument**:
    Milky Way and M31 separated by $r_0 \approx 780$ kpc, approaching radially at $v_0 \approx -120\,\mathrm{km\,s^{-1}}$.
    Parametric cycloid solution:
+
    $$r(\eta) = a(1 - \cos\eta), \quad t(\eta) = \sqrt{\frac{a^3}{G M_{\rm tot}}}(\eta - \sin\eta), \quad v(\eta) = \sqrt{\frac{G M_{\rm tot}}{a}} \frac{\sin\eta}{1 - \cos\eta}$$
+
    Setting $t = t_0 = 13.8$ Gyr and solving for $\eta \in (\pi, 2\pi)$ yields:
+
    $$\boxed{M_{\rm tot} \approx \frac{\pi^2 r_{\rm max}^3}{8 G t_0^2} \approx (4-5) \times 10^{12} M_\odot}$$
+
 2. **Cluster Virial Mass (Zwicky 1933)**:
+
    $$2K + U = 0 \implies 3 M \sigma^2 = \frac{G M^2}{R_{\rm vir}} \implies M_{\rm vir} = \frac{3 R_{\rm vir} \sigma^2}{G} \sim 10^{15} M_\odot \implies M/L \sim 300 \, M_\odot/L_\odot$$
 
 ---
 
 ## Block 8  -  Supermassive Black Holes (SMBHs) in Galaxies
+
 
 Central engines, dynamic mass determinations, scaling relations, and co-evolution.
 *Course slides* - `gal_bh-01..74`. *Dispensa* - `dispense_smbh_20_eng.pdf` (pp. 1-27). *Synthesis* - `SMBH_in_Galaxies.tex` (pp. 3-26). *Textbooks* - Mo, van den Bosch & White Ch. 14 (pp. 640-673). Peter Schneider Ch. 5 (pp. 210-245). *Master Derivation* - Reverberation Mapping Proof and AGN Blowout Proof. *Master Graph* - S2 Orbit Around Sgr A*, NGC 4258 Water Masers, Reverberation Velocity-Delay Map, and M_BH - sigma Scaling Relation.
@@ -245,20 +306,30 @@ Central engines, dynamic mass determinations, scaling relations, and co-evolutio
 - [[Magorrian relation]]  -  linear scaling between black hole mass and host bulge mass - $M_\bullet \approx 0.001 - 0.002 M_{\rm bulge}$ (Magorrian et al. 1998, Kormendy & Ho 2013), self-regulated growth via AGN feedback energy/momentum driven outflows (`gal_bh-69..74`, `kormendy2013_ML.png`, `mcconnell2013_ML.png`, `dispense_smbh_20_eng.pdf` p. 27, `SMBH_in_Galaxies.tex` pp. 23-25).
 
 ### Master Derivations & Mathematical Rigor (Block 8)
+
+
 1. **Reverberation Mapping Isodelay Paraboloids**:
+
    $$\tau(r, \theta) = \frac{r(1 - \cos\theta)}{c} \implies c\tau + z = \sqrt{x^2 + y^2 + z^2} \implies \boxed{z = \frac{x^2 + y^2}{2c\tau} - \frac{c\tau}{2}}$$
+
    For an inclined Keplerian ring: $(v_{\rm LOS} / v_K\sin i)^2 + ((c\tau - r)/r\sin i)^2 = 1$ (maps to an ellipse in $(v_{\rm LOS}, \tau)$).
    Virial mass:
+
    $$\boxed{M_\bullet = f \frac{c \tau_{\rm cent} \Delta V^2}{G}}$$
+
 2. **Self-Regulated AGN Feedback ($M_\bullet - \sigma$ Scaling)**:
    - Momentum-driven blowout (radiation thrust balances gas weight):
+
      $$\dot{P}_{\rm rad} = \frac{L_{\rm Edd}}{c} = \frac{4\pi G M_\bullet m_p}{\sigma_T}, \quad F_{\rm grav} = \frac{G M_{\rm tot} M_{\rm gas}}{r^2} = \frac{4 f_{\rm gas}\sigma^4}{G}$$
+
      $$\dot{P}_{\rm rad} = F_{\rm grav} \implies \boxed{M_\bullet = \left(\frac{f_{\rm gas}\sigma_T}{\pi G^2 m_p}\right) \sigma^4 \propto \sigma^4}$$
+
    - Energy-driven blowout: $\dot{E}_{\rm wind} \sim \frac{f_{\rm gas}\sigma^5}{G} \implies \boxed{M_\bullet \propto \sigma^5}$.
 
 ---
 
 ## Block 9  -  Interstellar Medium of Galaxies
+
 
 Gas reservoirs, star formation laws, and phase transitions.
 *Course slides* - `gal_ism-01..31`. *Dispensa* - `dispense_DM_2_eng.pdf` (pp. 8-15). *Textbooks* - Mo, van den Bosch & White Ch. 9 (pp. 439-470). Binney & Merrifield Ch. 8-9 (pp. 535-614). *Master Derivation* - Schmidt-Kennicutt Derivation.
@@ -270,16 +341,24 @@ Gas reservoirs, star formation laws, and phase transitions.
 - [[H II region spectroscopy]]  -  photoionized nebulae around O/B stars, Strömgren sphere radius $r_S = \left(\frac{3 Q_0}{4\pi n_H^2 \alpha_B}\right)^{1/3}$ (`gal_ism-28..31`).
 
 ### Master Derivations & Mathematical Rigor (Block 9)
+
+
 1. **Free-Fall Collapse Derivation of the Kennicutt-Schmidt Law**:
+
    $$\dot{\rho}_* = \epsilon_{\rm SF} \frac{\rho_g}{t_{\rm ff}} \propto \rho_g \left(\frac{1}{\sqrt{1/G\rho_g}}\right) \propto \rho_g^{1.5}$$
+
    In hydrostatic equilibrium, disk scale height $H \propto \sigma_g^2 / G \Sigma_g \implies \rho_g \propto \Sigma_g / H$:
+
    $$\Sigma_{\rm SFR} \approx 2 H \dot{\rho}_* \propto H \left(\frac{\Sigma_{\rm gas}}{H}\right)^{1.5} \propto \Sigma_{\rm gas}^{1.5} \quad (\text{matches empirical } \Sigma_{\rm SFR} \propto \Sigma_{\rm gas}^{1.4})$$
+
 2. **Orbital Frequency Formulation & Toomre Stability**:
+
    $$\Sigma_{\rm SFR} = 0.017 \, \Sigma_{\rm gas} \, \Omega = 0.017 \, \frac{\Sigma_{\rm gas}}{t_{\rm orb}}, \quad Q = \frac{\kappa \sigma_g}{\pi G \Sigma_{\rm gas}} > 1 \implies \Sigma_{\rm thresh} \approx 5-10 \, M_\odot\,\mathrm{pc}^{-2}$$
 
 ---
 
 ## Block 10  -  Dark Matter in Galaxies & Alternative Gravity
+
 
 Empirical evidence for galactic dark matter halos and tests of gravity.
 *Course slides* - `gal_dm-01..80`. *Dispensa* - `dispense_DM_2_eng.pdf` (pp. 21-50). *Textbooks* - Mo, van den Bosch & White Ch. 2 (pp. 70-76), Ch. 7 (pp. 373-384), Ch. 11 (pp. 517-534). Peter Schneider Ch. 3 (pp. 122-138) & Ch. 6 (pp. 282-320). *Master Derivation* - Isothermal Halo & Hydrostatic Gas Proofs. *Master Graph* - Rotation Curve Decomposition.
@@ -293,21 +372,34 @@ Empirical evidence for galactic dark matter halos and tests of gravity.
 - [[Modified gravity alternatives]]  -  TeVeS, MOG, challenges with CMB acoustic peaks and cluster collision kinematics (`gal_dm-71..80`).
 
 ### Master Derivations & Mathematical Rigor (Block 10)
+
+
 1. **Flat Rotation Curves & Isothermal Halo**:
+
    $$v_c(R) = V_{\rm flat} = \text{const} \implies \frac{G M(R)}{R} = V_{\rm flat}^2 \implies M(R) = \frac{V_{\rm flat}^2 R}{G} \propto R$$
+
    $$\rho_{\rm DM}(R) = \frac{1}{4\pi R^2} \frac{dM}{dR} = \frac{V_{\rm flat}^2}{4\pi G R^2} \propto R^{-2}$$
+
 2. **Hydrostatic Equilibrium of Hot X-ray Gas in Ellipticals**:
+
    $$\frac{dP_g}{dr} = -\rho_g \frac{G M(r)}{r^2}, \quad P_g = \frac{\rho_g k_B T}{\mu m_p} \implies \boxed{M(r) = -\frac{k_B T(r) r}{G \mu m_p}\left[\frac{d\ln\rho_g}{d\ln r} + \frac{d\ln T}{d\ln r}\right]}$$
+
    For the $\beta$-model ($\rho_g(r) = \rho_0 [1 + (r/r_c)^2]^{-\frac{3}{2}\beta_{\rm fit}}$) with isothermal gas $T = T_0$:
+
    $$M(r) = \left(\frac{3\beta_{\rm fit} k_B T_0}{G \mu m_p}\right) \frac{r^3}{r_c^2 + r^2} \xrightarrow{r \gg r_c} \propto r \implies \rho_{\rm tot}(r) \propto r^{-2}$$
+
 3. **Deep-MOND Limit & Baryonic Tully-Fisher Relation**:
+
    $$\mu\left(\frac{a}{a_0}\right) a = g_N \xrightarrow{a \ll a_0} \frac{a^2}{a_0} = \frac{G M_{\rm bar}}{r^2} \implies a = \frac{\sqrt{G M_{\rm bar} a_0}}{r}$$
+
    Equating to centripetal acceleration $v^2/r$:
+
    $$\frac{v^2}{r} = \frac{\sqrt{G M_{\rm bar} a_0}}{r} \implies v^4 = G M_{\rm bar} a_0 \implies \boxed{M_{\rm bar} = \frac{1}{G a_0} v_{\rm flat}^4}$$
 
 ---
 
 ## Block 11  -  Stellar Populations in Early-Type Galaxies
+
 
 Chemical enrichment, downsizing, and formation timescales.
 *Course slides* - `gal_sre-01..52`. *Textbooks* - Mo, van den Bosch & White Ch. 10 (pp. 471-516) & Ch. 13 (pp. 628-635). Binney & Merrifield Ch. 4 (pp. 193-194) & Ch. 5 (pp. 250-324). *Master Derivation* - Alpha-Fe Clock Chemical Equations.
@@ -317,9 +409,14 @@ Chemical enrichment, downsizing, and formation timescales.
 - [[Color gradients in ellipticals]]  -  radial color gradients driven by metallicity gradients $d[Z/H]/d\log r \sim -0.2$ to $-0.4$ dex/decade rather than age gradients, supporting inside-out formation (`gal_sre-37..52`, Binney & Merrifield pp. 193-194).
 
 ### Master Derivations & Mathematical Rigor (Block 11)
+
+
 1. **The $[\alpha/\text{Fe}]$ Cosmic Chemical Clock**:
+
    $$\frac{dM_\alpha}{dt} = -Z_\alpha \psi(t) + y_\alpha^{\rm CCSN}(1 - R)\psi(t)$$
+
    $$\frac{dM_{\rm Fe}}{dt} = -Z_{\rm Fe} \psi(t) + y_{\rm Fe}^{\rm CCSN}(1 - R)\psi(t) + \int_0^t \psi(t - \tau) y_{\rm Fe}^{\rm Ia} \Psi(\tau) d\tau$$
+
    - For rapid starbursts ($t < \tau_{\rm Ia} \sim 1$ Gyr), the SN Ia integral vanishes: $[\alpha/\text{Fe}]_{\rm plateau} \approx +0.35 \text{ to } +0.45$ dex.
    - For extended star formation ($t > 1$ Gyr), SN Ia iron drops $[\alpha/\text{Fe}]$, creating the "knee". In massive ellipticals, $[\alpha/\text{Fe}] \approx +0.25$ dex proves star formation ceased within $\Delta t < 0.8$ Gyr (**downsizing**).
 2. **Lick Indices Age-Metallicity Degeneracy**:
@@ -331,6 +428,7 @@ Chemical enrichment, downsizing, and formation timescales.
 
 ## Block 12  -  Scaling Relations & Galaxy Structure
 
+
 Empirical relations revealing virial equilibrium, homology, and star formation efficiency.
 *Course slides* - `gal_srs-01..47`. *Dispensa* - `Notes_FP_2_0eng.pdf` (pp. 1-13). *Textbooks* - Mo, van den Bosch & White Ch. 11 (pp. 534-537) & Ch. 13 (pp. 624-628). Binney & Merrifield Ch. 4 (pp. 204-210) & Ch. 7 (pp. 422-429). Peter Schneider Ch. 3 (pp. 136-138, 165-171). *Master Derivation* - Tully-Fisher & Fundamental Plane Proofs. *Master Graph* - FP & TF Blackboard Sketches.
 
@@ -341,15 +439,23 @@ Empirical relations revealing virial equilibrium, homology, and star formation e
 - [[Low surface brightness galaxies]]  -  $\mu_0(B) > 23$ mag/arcsec$^2$, Ultra-Diffuse Galaxies (UDGs), dark matter domination at all radii (`gal_srs-41..47`, `dispense_DM_2_eng.pdf` p. 48).
 
 ### Master Derivations & Mathematical Rigor (Block 12)
+
+
 1. **Tully-Fisher Derivation for Spiral Disks**:
+
    $$v_c^2 \approx \frac{G M}{R_c}, \quad L = 2\pi I_0 h_R^2 \implies h_R \propto (L/I_0)^{1/2}, \quad M = \Upsilon L$$
+
    $$v_c^2 \propto \frac{G \Upsilon L}{(L/I_0)^{1/2}} = G \Upsilon I_0^{1/2} L^{1/2} \implies v_c^4 \propto G^2 \Upsilon^2 I_0 L \implies \boxed{L = \left(\frac{C_R^2}{2\pi G^2 \Upsilon^2 I_0}\right) v_c^4 \propto v_c^4}$$
+
    Requires constant central surface brightness $I_0$ (Freeman's law) and constant mass-to-light ratio $\Upsilon$.
 2. **Virial Fundamental Plane & Tilt for Ellipticals**:
    Scalar Virial Theorem: $2K + U = 0 \implies 3 M \sigma_0^2 = c_2 \frac{G M^2}{R_e} \implies M = c_1 \frac{R_e \sigma_0^2}{G}$.
    Relate mass to luminosity $M = \Upsilon L$ and mean surface brightness $L = 2\pi R_e^2 \langle I\rangle_e$:
+
    $$\Upsilon (2\pi R_e^2 \langle I\rangle_e) = c_1 \frac{R_e \sigma_0^2}{G} \implies \boxed{R_e = \left(\frac{c_1}{2\pi G}\right) \sigma_0^2 \, \langle I\rangle_e^{-1} \, \Upsilon^{-1}}$$
+
    $$\log R_e = 2\log\sigma_0 - \log\langle I\rangle_e - \log\Upsilon + \text{const}$$
+
    - **The Tilt**: Empirical fit gives $\log R_e = 1.24\log\sigma_0 - 0.82\log\langle I\rangle_e + \text{const}$.
    - The deviation from exponents $(2, -1)$ is caused by $\Upsilon \equiv M/L \propto M^{0.2}$, structural non-homology (Sérsic $n$ varying with mass), and increasing dark matter fraction.
 3. **Faber-Jackson Relation as a Projection**:
@@ -358,6 +464,7 @@ Empirical relations revealing virial equilibrium, homology, and star formation e
 ---
 
 ## Literature & Primary Sources
+
 
 Canonical and modern arXiv astro-ph.GA/HE benchmark papers underlying the dark-matter halo, luminosity-function, and SMBH-scaling-relation physics above.
 
@@ -369,7 +476,9 @@ Canonical and modern arXiv astro-ph.GA/HE benchmark papers underlying the dark-m
 ---
 
 <!-- moc-sources:wiki-arxiv -->
+
 ## Wikipedia and arXiv sources
+
 
 Every zettel in this map ends with a short sourced section: a definition quoted from Wikipedia (63 zettels) or from the abstract of an arXiv review (41 zettels), and, where a free figure exists, the credited lead figure of the Wikipedia article (Wikimedia Commons) or a figure from an openly licensed arXiv paper. The lecture-slide figures above are unchanged.
 
@@ -443,6 +552,7 @@ Every zettel in this map ends with a short sourced section: a definition quoted 
 
 ## Prof. Alessandro Pizzella Oral Exam Defense Preparation Matrix
 
+
 This defense matrix prepares the student for typical examination questions asked by **Prof. Alessandro Pizzella**, drawn from the course lectures and student LaTeX synthesis notes.
 
 | Topic # & Subject | Typical Exam Question | Key Blackboard Derivations | Trap Points & Crucial Insights | Target Zettel |
@@ -461,6 +571,7 @@ This defense matrix prepares the student for typical examination questions asked
 ---
 
 ## Essential Galaxy Formulas Quick Sheet
+
 
 $$\boxed{\Phi(L) dL = \frac{\Phi^*}{L^*}\left(\frac{L}{L^*}\right)^\alpha e^{-L/L^*} dL} \qquad \text{(Schechter Luminosity Function)}$$
 
@@ -492,7 +603,9 @@ $$\boxed{a = \sqrt{a_N a_0} \implies v_{\rm flat} = (G M a_0)^{1/4}} \qquad \tex
 
 ## Master Figure Index - Astrophysics of Galaxies (650 Images)
 
+
 ### Part A - Curated Publication Figures
+
 
 | Figure Image | Originating Paper / Source | Physical Topic Illustrated | Host Zettel Note |
 |  - --- |  - --- |  - --- |  - --- |
@@ -563,6 +676,7 @@ $$\boxed{a = \sqrt{a_N a_0} \implies v_{\rm flat} = (G M a_0)^{1/4}} \qquad \tex
 | `![[strateva2001_concentration.png]]` | Strateva et al. (2001) | Color bimodality and concentration index C | [[Color bimodality of galaxies]] |
 
 ### Part B - Core Lecture Slides (585 Slides Across 13 Decks)
+
 
 | Slide Image | Originating Lecture Deck | Physical Topic Illustrated | Host Zettel Note |
 |  - --- |  - --- |  - --- |  - --- |
@@ -1155,6 +1269,7 @@ $$\boxed{a = \sqrt{a_N a_0} \implies v_{\rm flat} = (G M a_0)^{1/4}} \qquad \tex
 ---
 
 ## Dynamic Zettel Index (Dataview)
+
 
 ```dataview
 LIST

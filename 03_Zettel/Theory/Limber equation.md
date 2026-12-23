@@ -36,19 +36,28 @@ with $H(z) = H_0\sqrt{\Omega_m(1+z)^3 + \Omega_K(1+z)^2 + \Omega_\Lambda}$ and $
 3. **Limber hypothesis.** factorise: $G(L_1,L_2,r_{12}) = \xi(r_{12})$, independent of $L$ [A.3].
 4. **selection.** flux limit $S_0$ through a selection function $f(S/S_0)$. typical distance $d^\ast = (L^\ast/4\pi S_0)^{1/2}$ [A.4].
 5. **surface density.** with $dV = d^2\,dd\,d\Omega$ and $S = L/4\pi d^2$:
-$$n_\Omega = \frac{d^{*3}}{3}\int_0^\infty \psi(x)\,x^2 dx, \qquad \psi(x) = \int_0^\infty \Phi(L)\,f\!\left[\frac{L}{L^*}x^{-2}\right]dL \quad [A.5]$$
-$\psi$ is the probability that a source at reduced distance $x$ is selected.
+
+   $$n_\Omega = \frac{d^{*3}}{3}\int_0^\infty \psi(x)\,x^2 dx, \qquad \psi(x) = \int_0^\infty \Phi(L)\,f\!\left[\frac{L}{L^*}x^{-2}\right]dL \quad [A.5]$$
+
+   $\psi$ is the probability that a source at reduced distance $x$ is selected.
 6. **pair counts on the sky.** integrate [A.2] along both lines of sight and compare with [1.3]:
-$$n_\Omega^2[1 + w]\,d\Omega_1 d\Omega_2 = d\Omega_1 d\Omega_2\,\frac{d^{*6}}{9}\int\psi(x_1)x_1^2dx_1\int\psi(x_2)x_2^2[1 + \xi(r_{12})]\,dx_2 \quad [A.6]$$
-the "1" term reproduces $n_\Omega^2$ and cancels, leaving $w$ as the $\xi$-weighted double integral over $[\int\psi x^2dx]^2$.
+
+   $$n_\Omega^2[1 + w]\,d\Omega_1 d\Omega_2 = d\Omega_1 d\Omega_2\,\frac{d^{*6}}{9}\int\psi(x_1)x_1^2dx_1\int\psi(x_2)x_2^2[1 + \xi(r_{12})]\,dx_2 \quad [A.6]$$
+
+   the "1" term reproduces $n_\Omega^2$ and cancels, leaving $w$ as the $\xi$-weighted double integral over $[\int\psi x^2dx]^2$.
 7. **geometry.** cosine rule, [A.7]: $r_{12}^2/d^{\ast2} = x_1^2 + x_2^2 - 2x_1x_2\cos\theta$.
 8. **small angle, close pairs.** $\cos\theta \simeq 1 - \theta^2/2$, so $r_{12}^2 = d^{\ast2}[(x_1 - x_2)^2 + x_1x_2\theta^2]$. only $x_1 \approx x_2$ contribute; set $x = (x_1+x_2)/2$, $x_1x_2 \approx x^2$, $y = (x_1-x_2)/(x\theta)$:
-$$r_{12}^2 = d^{*2}x^2\theta^2(1 + y^2) \quad [A.8]$$
+
+   $$r_{12}^2 = d^{*2}x^2\theta^2(1 + y^2) \quad [A.8]$$
+
 9. **change variables.** $dx_2 \to d(x_1 - x_2) = x\theta\,dy$, extend $y$ to $\pm\infty$ (the integrand dies off since $\xi$ decays). this splits the integral into one along the line of sight ($x$) and one across the pair ($y$), giving [A.9] above.
 10. **power law.** insert $\xi = Br^{-\gamma}$:
-$$w(\theta) = \theta^{1-\gamma}\,B\,d^{*-\gamma}\left[\int\psi x^2dx\right]^{-2}\int_0^\infty\psi^2(x)\,x^{5-\gamma}dx\int_{-\infty}^{\infty}(1+y^2)^{-\gamma/2}dy$$
+
+    $$w(\theta) = \theta^{1-\gamma}\,B\,d^{*-\gamma}\left[\int\psi x^2dx\right]^{-2}\int_0^\infty\psi^2(x)\,x^{5-\gamma}dx\int_{-\infty}^{\infty}(1+y^2)^{-\gamma/2}dy$$
+
 11. **the $y$ integral.** with $z = 1 + y^2$ it is a Beta function:
-$$\int_{-\infty}^{\infty}(1+y^2)^{-\gamma/2}dy = \frac{\Gamma(1/2)\,\Gamma[(\gamma-1)/2]}{\Gamma(\gamma/2)} \equiv H_\gamma$$
+
+    $$\int_{-\infty}^{\infty}(1+y^2)^{-\gamma/2}dy = \frac{\Gamma(1/2)\,\Gamma[(\gamma-1)/2]}{\Gamma(\gamma/2)} \equiv H_\gamma$$
 
 result: $w(\theta) = A\,\theta^{1-\gamma}$, so
 

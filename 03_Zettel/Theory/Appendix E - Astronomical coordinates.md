@@ -40,6 +40,7 @@ The **vernal equinox** $\gamma$ is the reference point:
 The **ecliptic** is the plane of Earth's orbit around the Sun, projected onto the celestial sphere
 
 The **obliquity** $\varepsilon$ is the angle between the ecliptic and the celestial equator:
+
 $$\varepsilon \approx 23°27'$$
 
 This tilt is responsible for the seasons
@@ -63,6 +64,7 @@ To convert from equatorial $(\alpha, \delta)$ to altazimuth $(A, h)$
 \tone needs the observer's **latitude** $\phi$ and the **local sidereal time** (LST)
 
 The **hour angle** $H$ is defined as:
+
 $$H = \text{LST} - \alpha$$
 
 it measures how far past the meridian the object has traveled

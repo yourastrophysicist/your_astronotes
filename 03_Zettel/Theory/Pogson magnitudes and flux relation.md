@@ -9,9 +9,11 @@ Source 2026: [[2026_Radiative_mechanisms_photometry]] (Deck 3 slides 32-40) (Pog
 ## Pogson's law
 
 for two sources with fluxes $F_1$ and $F_2$:
+
 $$\boxed{\, m_1 - m_2 = -2.5 \log_{10}\!\left(\frac{F_1}{F_2}\right) \,}$$
 
 equivalently:
+
 $$\frac{F_1}{F_2} = 10^{-(m_1 - m_2)/2.5}$$
 
 interpretation:
@@ -39,9 +41,11 @@ so each $5$ magnitudes is a factor $100$ in flux. $25$ mag faint = $10^{10}$ tim
 ## the small-magnitude approximation
 
 for percent-level photometry I often need to convert a small magnitude residual to a fractional flux change. take the differential of Pogson:
+
 $$dm = -2.5 \cdot \frac{1}{\ln 10}\,\frac{dF}{F} = -1.0857\,\frac{dF}{F}$$
 
 so
+
 $$\boxed{\, dm \approx -1.086\,\frac{dF}{F}\quad\text{or}\quad \frac{dF}{F} \approx -0.921\,dm\,}$$
 
 useful checks:

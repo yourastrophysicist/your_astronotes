@@ -15,13 +15,19 @@ the professor (course notes, Section 3, pp. 3.1-3.10; Cassata slides, Topic 1, s
 assumptions: sub-horizon scales ($\lambda \ll c/H$), non-relativistic fluid ($P \ll \rho c^2$), linear regime ($\lvert\Delta\rvert \ll 1$, products of first-order quantities dropped), adiabatic (isentropic) perturbations ($\delta P = c_s^2 \bar\rho \Delta$).
 
 1. **continuity equation** (mass conservation in comoving coordinates, notes eq. 3.10):
+
    $$\dot\Delta + \frac{1}{a}\nabla\cdot\vec u = 0$$
+
 2. **Euler equation** (momentum conservation with Hubble drag $H\vec u$, notes eq. 3.14):
+
    $$\dot{\vec u} + H\vec u = -\frac{1}{a}\nabla\phi - \frac{c_s^2}{a}\nabla\Delta$$
+
 3. **Poisson equation** (self-gravity of the perturbation):
+
    $$\nabla^2\phi = 4\pi G \bar\rho a^2 \Delta$$
 
 differentiating continuity in time, substituting $\nabla\cdot\dot{\vec u}$ from Euler, and using Poisson gives the master linear perturbation equation in Fourier space ($\nabla^2 \to -k^2$):
+
 $$\ddot\Delta_k + 2H\dot\Delta_k + \left(\frac{c_s^2 k^2}{a^2} - 4\pi G\bar\rho\right)\Delta_k = 0$$
 
 checks: in the static limit ($H = 0$, $a = 1$) this reduces to the classical Jeans equation with exponential collapse above $\lambda_J$. In an expanding universe, the $2H\dot\Delta_k$ Hubble friction turns exponential collapse into power-law growth ($\Delta \propto a$ in a matter-dominated universe).
@@ -36,7 +42,9 @@ checks: in the static limit ($H = 0$, $a = 1$) this reduces to the classical Jea
 ## transfer function and Meszaros turnover
 
 modes that enter the horizon before matter-radiation equality ($k > k_{\rm eq} = a_{\rm eq} H_{\rm eq}/c \approx 0.015\,h\,\text{Mpc}^{-1}$) suffer Meszaros stagnation during the radiation era, suppressing their amplitude by $(k_{\rm eq}/k)^2$ relative to super-horizon modes. The late-time linear power spectrum is
+
 $$P(k, z) = P_{\rm prim}(k)\,T^2(k)\,D^2(z)$$
+
 with $T(k) \approx 1$ for $k \ll k_{\rm eq}$ and $T(k) \propto k^{-2}\ln(k/k_{\rm eq})$ for $k \gg k_{\rm eq}$, producing the turnover peak in $P(k)$ at $k_{\rm eq}$ (see [[Matter power spectrum and BAO]]).
 
 ![obscos notes s3 p151](../../assets/images/obscos_notes_s3_p151.png)

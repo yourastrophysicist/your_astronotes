@@ -19,13 +19,16 @@ $r_{12}$ is a scalar because of isotropy. $\xi = 0$ random, $\xi > 0$ "sources s
 ## Definition of the Two-Point Correlation Function
 
 Let $dV_1$ and $dV_2$ be two infinitesimal volume elements separated by distance $r$. The joint probability $dP$ of finding a galaxy in both volumes is:
+
 $$dP = \bar{n}^2 \left[ 1 + \xi(r) \right] dV_1 dV_2$$
+
 where $\bar{n}$ is the mean spatial number density.
 - $\xi(r) > 0$: Clustering (excess galaxies relative to random).
 - $\xi(r) = 0$: Pure Poisson random distribution.
 - $\xi(r) < 0$: Anti-clustering / exclusion.
 
 In terms of the continuous density contrast $\delta(x) \equiv \frac{\rho(x) - \bar{\rho}}{\bar{\rho}}$:
+
 $$\xi(r) = \mathbb{E}[\delta(x)\delta(x+r)]$$
 
 the notes prove this equivalence in [1.29] and [1.30]: the covariance function $\langle\Delta(\vec x)\Delta(\vec x + \vec r)\rangle$ of the continuous field and $\xi(r)$ of the point sample "are essentially the same thing" (see [[Power spectrum and correlation function as a Fourier pair]]).
@@ -55,21 +58,28 @@ the notes use the same estimators as for $w(\theta)$, [1.5] and [1.5b], with 3D 
 
 ### Classical Estimators
 1. **Peebles-Hauser (1974)**:
-$$\hat{\xi}_{\rm PH}(r) = \frac{DD(r)}{RR(r)} - 1$$
-Suffers from severe variance because survey boundary edge effects introduce first-order errors in the mean density estimation ($\text{Var} \propto 1/\bar{n}$).
+
+   $$\hat{\xi}_{\rm PH}(r) = \frac{DD(r)}{RR(r)} - 1$$
+
+   Suffers from severe variance because survey boundary edge effects introduce first-order errors in the mean density estimation ($\text{Var} \propto 1/\bar{n}$).
 
 2. **Davis-Peebles (1983)**:
-$$\hat{\xi}_{\rm DP}(r) = \frac{DD(r)}{DR(r)} - 1$$
+
+   $$\hat{\xi}_{\rm DP}(r) = \frac{DD(r)}{DR(r)} - 1$$
 
 ## The Landy-Szalay Estimator (1993)
 
 Landy and Szalay proved that the optimal minimum-variance estimator is:
+
 $$\hat{\xi}_{\rm LS}(r) = \frac{DD(r) - 2DR(r) + RR(r)}{RR(r)}$$
 
 ### Mathematical Superiority
 By Taylor-expanding the fluctuation in the observed galaxy number density:
+
 $$\text{Var}\left(\hat{\xi}_{\rm LS}\right) = \frac{1 + \xi(r)}{RR(r)} \approx \frac{1}{RR(r)}$$
+
 whereas for Peebles-Hauser:
+
 $$\text{Var}\left(\hat{\xi}_{\rm PH}\right) \approx \frac{1 + \xi(r)}{RR(r)} + \frac{4}{N_D}$$
 
 The $-2DR$ cross-term cancels first-order density estimation fluctuations $\mathcal{O}(1/\sqrt{N_D})$, leaving only second-order residual variance. The Landy-Szalay estimator is the uncontested standard across all modern cosmological galaxy surveys (SDSS, BOSS, DESI).
@@ -98,7 +108,9 @@ SDSS projected correlation functions (notes Fig. 5, p. 1.13; slide 18, Wang et a
 ## worked numbers
 
 neighbour excess at $r = r_0$ (my check). with the power law in [1.2],
+
 $$\langle N(r)\rangle = \frac{4\pi}{3}n_V r^3\left[1 + \frac{3}{3-\gamma}\left(\frac{r_0}{r}\right)^\gamma\right]$$
+
 at $r = r_0$ and $\gamma = 1.8$ the bracket is $1 + 3/1.2 = 3.5$: a galaxy has 2.5 times more neighbours within $r_0$ than a random point. the factor 2 in the definition of $r_0$ refers to the local density at $r_0$, not to the integrated count.
 
 ## where it goes wrong

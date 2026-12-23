@@ -66,6 +66,7 @@ each actuator's effect on the mirror surface is described by an *influence funct
 - **segmented**: each segment moves rigidly, with discontinuities at boundaries
 
 the total mirror shape:
+
 $$\phi_{\rm DM}(\mathbf x) = \sum_i a_i f_i(\mathbf x)$$
 
 where $a_i$ are the actuator commands. AO computer's job: solve for the $a_i$ that best cancels the measured wavefront error.
@@ -73,6 +74,7 @@ where $a_i$ are the actuator commands. AO computer's job: solve for the $a_i$ th
 ## the WFS-DM matrix
 
 the AO control problem reduces to:
+
 $$\mathbf s = M \mathbf a$$
 
 with $\mathbf s$ the WFS measurement (slopes), $\mathbf a$ the actuator commands, $M$ a known matrix from calibration. invert: $\mathbf a = M^+ \mathbf s$ ($M^+$ pseudoinverse).

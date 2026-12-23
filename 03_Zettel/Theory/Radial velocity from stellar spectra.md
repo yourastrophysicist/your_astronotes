@@ -9,17 +9,23 @@ a stellar spectrum carries a Doppler-shifted version of the rest-frame line list
 ## the basic relation
 
 for a non-relativistic source moving with line-of-sight velocity $v_r$,
+
 $$\frac{\Delta\lambda}{\lambda_0} = \frac{v_r}{c}.$$
+
 positive $v_r$ corresponds to a redshift (recession), negative to a blueshift (approach). conventionally one corrects for the Earth's motion to refer the velocity to the heliocentric or barycentric frame.
 
 precision scales as
+
 $$\sigma_{v_r} \approx \frac{c}{R\,\sqrt{N_{\rm lines}}\,\text{S/N}},$$
+
 where $R = \lambda/\Delta\lambda$ is the spectral resolution. high-resolution echelle spectrographs reach $R \sim 100{,}000$ and, with iodine cells or laser frequency combs for wavelength stability, can reach $\sim 1$ m/s.
 
 ## how it is measured
 
 **cross-correlation.** the standard technique (Tonry & Davis 1979). compute
+
 $$C(v) = \int F_*(\lambda)\,T(\lambda(1+v/c))\,d\lambda,$$
+
 where $T$ is a template (a synthetic spectrum or a high-S/N reference star) and $F_\ast$ is the observation. the peak position of $C(v)$ is the RV. uncertainties come from the width and noise of the peak.
 
 **least-squares deconvolution / matched filter.** uses many lines simultaneously, equivalent to a weighted cross-correlation in line space.
@@ -41,7 +47,8 @@ where $T$ is a template (a synthetic spectrum or a high-S/N reference star) and 
 - **line asymmetries** from convective granulation (3D effects) introduce wavelength-dependent shifts of order tens of m/s.
 - **template mismatch.** using a template with wrong $T_{\rm eff}$, $\log g$, [Fe/H], or $v\sin i$ broadens the cross-correlation peak and biases its centroid.
 - **gravitational redshift** of the photons leaving the star contributes a constant offset of order
-$$v_{\rm GR} = \frac{GM}{Rc} \approx 0.6\;\text{km/s}\quad\text{for the sun}.$$
+
+  $$v_{\rm GR} = \frac{GM}{Rc} \approx 0.6\;\text{km/s}\quad\text{for the sun}.$$
 
 ## absolute vs differential
 

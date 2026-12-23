@@ -9,17 +9,24 @@ The prefactor $1/[(2\pi)^{n/2}\sqrt{\det C}]$ of the multivariate Gaussian is de
 ## Statement
 
 For a symmetric positive definite precision matrix $V = C^{-1}$,
+
 $$\int d^n x\, \exp\left[-\frac{1}{2}(\boldsymbol{x} - \boldsymbol\mu)^T V (\boldsymbol{x} - \boldsymbol\mu)\right] = \frac{(2\pi)^{n/2}}{\sqrt{\det V}} = (2\pi)^{n/2}\sqrt{\det C}.$$
 
 ## Derivation
 
 1. Shift the origin, $\boldsymbol{x} - \boldsymbol\mu \to \boldsymbol{x}$. The integral runs over all of $\mathbb{R}^n$, so the shift changes nothing.
 2. $V$ is real and symmetric, so an orthogonal matrix $O$ diagonalises it,
+
    $$O^T V O = \Lambda, \qquad \Lambda = \mathrm{diag}(\lambda_1, \dots, \lambda_n), \qquad \lambda_k > 0.$$
+
 3. Change variables with the rotation $\boldsymbol{x} = O\boldsymbol{y}$. The Jacobian is $\lvert\det O\rvert = 1$, so $d^n x = d^n y$, and
+
    $$\boldsymbol{x}^T V \boldsymbol{x} = \boldsymbol{y}^T O^T V O\, \boldsymbol{y} = \boldsymbol{y}^T \Lambda \boldsymbol{y} = \sum_{k=1}^n \lambda_k y_k^2.$$
+
 4. The exponential factorises,
+
    $$\int d^n y\, \exp\left(-\frac{1}{2}\sum_k \lambda_k y_k^2\right) = \prod_{k=1}^n \int dy_k\, e^{-\frac{1}{2}\lambda_k y_k^2} = \prod_{k=1}^n \sqrt{\frac{2\pi}{\lambda_k}} = \frac{(2\pi)^{n/2}}{\sqrt{\det \Lambda}}.$$
+
 5. The determinant is invariant under the rotation, $\det \Lambda = \det(O^T V O) = \det V$, and $\det V = 1/\det C$. Hence the result.
 
 ## Properties of rotations used

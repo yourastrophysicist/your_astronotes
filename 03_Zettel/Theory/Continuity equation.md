@@ -7,12 +7,15 @@ the **cosmological continuity equation** governs how the energy density of cosmi
 ## the equation
 
 for a perfect fluid in FLRW:
+
 $$\boxed{\, \dot\rho + 3H(\rho + p) = 0 \,}$$
 
 with $H = \dot a/a$. in words: the energy density's time evolution is governed by both **dilution due to volume expansion** ($-3H\rho$) and **work done against the surroundings** ($-3Hp$).
 
 equivalent forms:
+
 $$\frac{d}{dt}(\rho a^3) = -p\,\frac{d}{dt}(a^3)$$
+
 $$\frac{dE}{dV} = -p\,\frac{dV}{V}$$
 
 so this is the **first law of thermodynamics** for an adiabatic fluid in an expanding volume: $dE = -p\,dV$.
@@ -20,6 +23,7 @@ so this is the **first law of thermodynamics** for an adiabatic fluid in an expa
 ## the derivation from stress-energy conservation
 
 $\nabla^\mu T_{\mu\nu} = 0$ for a perfect fluid $T^{\mu\nu} = (\rho + p)u^\mu u^\nu + p g^{\mu\nu}$ in FLRW. the $\nu = 0$ component gives:
+
 $$\dot \rho + 3H(\rho + p) = 0$$
 
 (after using $u^\mu = (1, 0, 0, 0)$ for comoving observers and computing the relevant Christoffels.)
@@ -27,9 +31,11 @@ $$\dot \rho + 3H(\rho + p) = 0$$
 ## with equation of state $p = w\rho$
 
 assume $p = w\rho$ with $w$ constant. then:
+
 $$\dot\rho + 3H\rho(1 + w) = 0 \quad\Rightarrow\quad \frac{\dot\rho}{\rho} = -3(1 + w)\frac{\dot a}{a}$$
 
 integrate:
+
 $$\boxed{\, \rho \propto a^{-3(1+w)} \,}$$
 
 three canonical cases:
@@ -55,6 +61,7 @@ so dark energy density doesn't dilute. as the universe expands, dark energy "fil
 ## conservation of multiple species
 
 each species (photons, baryons, dark matter, dark energy) **separately** satisfies continuity, as long as they don't exchange energy with each other. for matter + radiation:
+
 $$\rho_m \propto a^{-3}, \quad \rho_r \propto a^{-4}$$
 
 so radiation dilutes faster than matter, leading to **matter-radiation equality** at $a_{\rm eq} \sim 1/3400$. see [[Matter radiation equality]].

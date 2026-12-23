@@ -24,9 +24,11 @@ In high-resolution spectroscopy (HRS), we do not initially need to isolate any s
 
 ## Signal-to-noise scaling
 In the photon-limited regime, combining $N_{\mathrm{lines}}$ spectral lines gives:
+
 $$
 \mathrm{SNR}_{\mathrm{planet}} = \frac{S_p \sqrt{N_{\mathrm{lines}}}}{\sqrt{S_\star + \sigma_{\mathrm{bg}}^2 + \sigma_{\mathrm{read}}^2 + \sigma_{\mathrm{dark}}^2}}
 $$
+
 where $S_p$ and $S_\star$ are the planet and star signals per resolution element, and $\sigma_{\mathrm{bg}}, \sigma_{\mathrm{read}}, \sigma_{\mathrm{dark}}$ represent background, readout, and dark noise. At low spectral resolution ($R \sim 100$), molecular bands blur together and individual lines are lost; at high resolution ($R \sim 30{,}000\text{--}100{,}000$), many sharp lines remain separable.
 
 ## Why planetary motion separates the signal
@@ -40,9 +42,11 @@ where $S_p$ and $S_\star$ are the planet and star signals per resolution element
 
 ## Total measured planetary velocity
 The observed velocity of the planetary lines in ground-based data is:
+
 $$
 V_p = V_{\mathrm{RV}} + V_{\mathrm{sys}} + V_{\mathrm{bary}}
 $$
+
 where $V_{\mathrm{RV}}$ is the variable Keplerian radial velocity of the planet around the barycentre, $V_{\mathrm{sys}}$ is the constant systemic velocity (proper motion of the star-planet barycentre), and $V_{\mathrm{bary}}$ is the observer's velocity due to the Earth's motion (which varies across multi-day campaigns and must be corrected).
 
 ## Vault Connections

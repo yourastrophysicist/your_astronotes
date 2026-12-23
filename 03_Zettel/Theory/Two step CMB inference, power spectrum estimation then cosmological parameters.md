@@ -21,7 +21,9 @@ tags:
 Pixel likelihood with the parameters in the covariance, $\mathcal L(\Delta\mid\theta)\propto(\det C(\theta))^{-1/2}e^{-\frac12\Delta^TC(\theta)^{-1}\Delta}$. A Metropolis-Hastings chain on $\theta$ needs $C^{-1}$ at every step, with $N_{\rm pix}\sim10^7$. COBE papers did simple chi-square minimisation, later 90s papers [[Newton-Raphson maximisation of the log posterior\|Newton-Raphson]], and both need the inversion.
 
 On the full sky with white uniform noise the harmonic covariance is diagonal,
+
 $$\ln\mathcal L(\theta) = -\sum_{\ell m}\left[\frac{|a_{\ell m}|^2}{C_\ell(\theta)+N_\ell} + \ln\big(C_\ell(\theta)+N_\ell\big)\right] + \text{const},$$
+
 and a chain is easy (this is the exercise Liguori offered on 2026-11-09, with $\Omega_m$ and $\sigma_8$ injected in a simulated map). Real data (mask, uneven noise, beam) make it dense again, see [[Sky mask breaks isotropy, the coupling kernel that mixes multipoles on the cut sky]].
 
 ## The split (class, 2026-11-09)

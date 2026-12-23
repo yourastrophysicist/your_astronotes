@@ -19,6 +19,7 @@ so the photon energy is $\ge \chi_n$, the binding energy of the final level. rec
 ## the spectrum
 
 the emissivity at frequency $\nu$ is the convolution of the velocity distribution of the captured electrons with the recombination cross section $\sigma(v, n)$. for hydrogenic ions with Maxwellian electrons at $T_e$:
+
 $$j_\nu = \frac{n_e n_p\,h^4 \nu^3}{2 (m_e c)^3}\,\frac{1}{(k_BT_e)^{3/2}}\sum_n \left[\frac{2 \chi_n}{n^3}\right]\,e^{-(h\nu-\chi_n)/k_BT_e}\,\Theta(h\nu - \chi_n)$$
 
 (simplified.) key features:
@@ -40,6 +41,7 @@ dominant nebular continuum source in the **near-UV** ($3000$ to $3646$ Å). toge
 ## the integrated continuum luminosity
 
 integrating $j_\nu$ over $\nu$ above the Lyman edge:
+
 $$L_{\rm rec\,cont}^{\rm Ly} = n_e n_p\,\alpha_A^{\rm cont}\,k_BT_e \cdot V$$
 
 a rough fraction of the total recombination energy goes into continuum vs lines; in HII regions it's $\sim 30$ to $50\%$ of the recombination radiation.

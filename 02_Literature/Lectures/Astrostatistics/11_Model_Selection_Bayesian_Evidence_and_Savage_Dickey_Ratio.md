@@ -4,6 +4,7 @@ title: "11_Model_Selection_Bayesian_Evidence_and_Savage_Dickey_Ratio"
 ---
 # Model Selection, Bayesian Evidence, and the Savage-Dickey Ratio
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -12,6 +13,7 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 ---
 
 ## Beyond Parameter Estimation - The Problem of Model Selection
+
 
 In standard parameter estimation, we assume a specific theoretical model $M$ (such as flat $\Lambda\text{CDM}$) and determine the posterior probability distribution of its parameters $\boldsymbol{\theta}$. However, one of the primary goals of modern cosmology is to decide between competing physical paradigms.
 - Is the spatial geometry of the universe strictly flat ($\Omega_k = 0$), or is there evidence for spatial curvature ($\Omega_k \neq 0$)?
@@ -27,7 +29,8 @@ The Bayesian framework provides a consistent, self-regulating mathematical mecha
 
 ## Bayesian Model Comparison and the Bayes Factor
 
-Let $\{M_1, M_2, \dots\}$ denote a discrete set of competing physical models. Each model $M_i$ possesses its own parameter space $\boldsymbol{\theta}_i$ of dimension $D_i$, with a corresponding prior $\pi(\boldsymbol{\theta}_i \mid M_i)$ and likelihood function $\mathcal{L}_i(\boldsymbol{\theta}_i) \equiv p(\boldsymbol{d} \mid \boldsymbol{\theta}_i, M_i)$.
+
+Let $\\{M_1, M_2, \dots\\}$ denote a discrete set of competing physical models. Each model $M_i$ possesses its own parameter space $\boldsymbol{\theta}_i$ of dimension $D_i$, with a corresponding prior $\pi(\boldsymbol{\theta}_i \mid M_i)$ and likelihood function $\mathcal{L}_i(\boldsymbol{\theta}_i) \equiv p(\boldsymbol{d} \mid \boldsymbol{\theta}_i, M_i)$.
 
 Applying Bayes' theorem at the model level
 
@@ -53,6 +56,7 @@ If the investigator has no prior theoretical preference between the two models, 
 
 ## The Jeffreys Scale for Evaluating Evidence
 
+
 To interpret the numerical value of the Bayes factor, Harold Jeffreys (1961) proposed an empirical scale, later refined by Trotta (2008) for astrophysical and cosmological contexts.
 
 Evaluating evidence via $\ln B_{12}$
@@ -64,6 +68,7 @@ Evaluating evidence via $\ln B_{12}$
 ---
 
 ## The Bayesian Evidence as an Automatic Occam's Razor
+
 
 The Bayesian evidence (or marginal likelihood) $\mathcal{Z}$ for model $M$ is defined as the integral of the likelihood weighted by the prior over the entire parameter space $\Omega_{\boldsymbol{\theta}}$
 
@@ -80,6 +85,7 @@ Unless the extra parameter improves the fit by an amount large enough to overcom
 ---
 
 ## The Laplace Approximation
+
 
 When the posterior distribution is unimodal and well-behaved, the multidimensional evidence integral can be estimated analytically using the Laplace approximation.
 
@@ -111,6 +117,7 @@ $$\ln \mathcal{Z} \approx \ln \mathcal{L}(\hat{\boldsymbol{\theta}}) + \ln \pi(\
 
 ### Derivation of the Occam Factor
 
+
 To see the Occam factor clearly, consider a single parameter $\theta$. Assume a uniform prior over range $\Delta \theta_{\text{prior}}$, so $\pi(\hat{\theta}) = 1/\Delta \theta_{\text{prior}}$.
 
 The Hessian is the scalar curvature $H = 1/\sigma_{\text{post}}^2$, where $\sigma_{\text{post}}$ is the posterior standard deviation.
@@ -129,11 +136,13 @@ is the quantitative Occam factor. It represents the fraction of the prior volume
 
 ## The Savage-Dickey Density Ratio (SDDR)
 
+
 Calculating the multidimensional evidence integral $\mathcal{Z}$ using numerical algorithms (such as nested sampling or thermodynamic integration) is computationally demanding.
 
 For nested models, the Savage-Dickey Density Ratio provides an exact mathematical shortcut that computes the Bayes factor directly from the posterior of the extended model, eliminating the need to compute either evidence integral.
 
 ### Definition of Nested Cosmological Models
+
 
 Two models are nested if the simpler model $M_0$ is obtained by fixing one (or more) parameters of the extended model $M_1$ to a constant theoretical value $\omega_0$.
 - Example 1 (Cosmic Curvature) - $M_0$ is flat $\Lambda\text{CDM}$ with $\Omega_k = 0$; $M_1$ has spatial curvature $\Omega_k$ free ($\omega_0 = 0$).
@@ -146,6 +155,7 @@ Under model $M_0$, parameters are $\boldsymbol{\psi}$. Under model $M_1$, parame
 
 ### The Separability Condition on Priors
 
+
 The Savage-Dickey density ratio requires that under the extended model $M_1$, the prior distribution on the common parameters $\boldsymbol{\psi}$ conditional on $\omega = \omega_0$ matches the prior on $\boldsymbol{\psi}$ under the base model $M_0$
 
 $$\pi(\boldsymbol{\psi} \, \mid \, \omega = \omega_0, M_1) = \pi(\boldsymbol{\psi} \, \mid \, M_0)$$
@@ -153,6 +163,7 @@ $$\pi(\boldsymbol{\psi} \, \mid \, \omega = \omega_0, M_1) = \pi(\boldsymbol{\ps
 If the prior factorizes separably under $M_1$ such that $\pi(\omega, \boldsymbol{\psi} \mid M_1) = \pi(\omega \mid M_1) \pi(\boldsymbol{\psi} \mid M_1)$, this condition states that $\pi(\boldsymbol{\psi} \mid M_1) = \pi(\boldsymbol{\psi} \mid M_0)$.
 
 ### Complete Step-by-Step Derivation
+
 
 The proof below reaches the same result as the handwritten notes by a shorter route. The notes (pp. 6 to 9) use the opposite labels: $M_1$ is the base model with parameters $\phi$, $M_2$ adds $\psi$, and the result is written as $B_{12} = \int d\phi\, p(\phi, \psi_0 \mid \boldsymbol d) / \pi_2(\psi_0)$. They multiply $B_{12}$ by $p(\psi_0 \mid \boldsymbol d)/p(\psi_0 \mid \boldsymbol d)$, stress that everything is exact up to that point, and only then assume the separable prior $\pi_2(\phi, \psi) = \pi_1(\phi)\,\pi_2(\psi)$, "common in cosmology". Their example is a flat model extended by $\Omega_k$.
 
@@ -204,6 +215,7 @@ This equation is the Savage-Dickey Density Ratio.
 
 ### Operational Importance in Cosmological Research
 
+
 The operational power of the Savage-Dickey ratio cannot be overstated.
 
 To compute the Bayes factor between a base cosmological model $M_0$ and an extended model $M_1$, an investigator does not need to compute two separate, difficult multidimensional evidence integrals.
@@ -216,6 +228,7 @@ Instead, the researcher performs standard MCMC sampling of the extended model $M
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations]] - Bayesian evidence definition and normalization
 - [[04_Frequentist_vs_Bayesian_Inference_and_Confidence_Intervals]] - Lindley's paradox and the distinction between $p$-values and Bayes factors
@@ -224,8 +237,8 @@ Instead, the researcher performs standard MCMC sampling of the extended model $M
 - [[Homework 11 - Analytic marginalisation over a linear amplitude]] - Analytic Occam volume factor $F^{-1/2}$ and improper-prior warning
 - [[Homework 12 - Bayesian spectrum analysis and the periodogram]] - Marginal MAP vs least squares differing by $-\frac12\ln\det M(\omega)$
 
-
 ## Lecture Visuals & Bayesian Model Selection
+
 
 ![astrostat model p01](../../../assets/images/astrostat_model_p01.png)
 *Handwritten model selection notes, page 1. The question model selection asks, Bayes' theorem for a model, and the Bayesian evidence as the integral of likelihood times prior. Source: model_selection_notes.pdf, p. 1.*
@@ -236,12 +249,9 @@ Instead, the researcher performs standard MCMC sampling of the extended model $M
 ![astrostat model p04](../../../assets/images/astrostat_model_p04.png)
 *Handwritten model selection notes, page 4. Gaussian (Laplace) approximation of the likelihood around its maximum so that the evidence integral can be done analytically. Source: model_selection_notes.pdf, p. 4.*
 
-
-
 ## Linked References
+
 
 - [[Bayesian evidence and model selection]]
 - [[Savage-Dickey density ratio for nested model comparison]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

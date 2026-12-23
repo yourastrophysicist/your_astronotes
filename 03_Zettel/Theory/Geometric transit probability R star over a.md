@@ -21,12 +21,16 @@ tags:
 
 ## Derivation (circular orbit, standard geometry)
 The planet transits if its orbital plane passes within a cylinder of radius $R_\star$ pointed at the observer. On a sphere of radius $a$ the transiting orbits fill a band of area $2\pi a\cdot 2R_\star$ out of the total $4\pi a^{2}$,
+
 $$P_{\rm tr}=\frac{2\pi a\,(2R_\star)}{4\pi a^{2}}=\frac{R_\star}{a}.$$
+
 A finer version uses $(R_\star+R_p)/a$ and an eccentricity factor $1/(1-e^2)$.
 
 ## Eccentric orbits and the survey count (Exoplanets, 2026-11-30)
 With $e$ and $\omega$ known from RVs (Winn 2011),
+
 $$p_{\rm tra} = \frac{R_\star \pm R_p}{a}\,\frac{1+e\sin\omega}{1-e^2},\qquad p_{\rm occ} = \frac{R_\star \pm R_p}{a}\,\frac{1-e\sin\omega}{1-e^2},$$
+
 plus including grazing transits, minus for full ones. Marginalising over $\omega$ leaves $1/(1-e^2)$ for both. The limit for $R_p \ll R_\star$, $e = 0$ is $p_{\rm tra} \approx 0.005\,(R_\star/R_\odot)(a/1\,\text{AU})^{-1}$. Piotto assumes orbits oriented at random, "not sure it's completely true". The number of stars needed is in [[Transit survey yield, N about one over eta times the transit probability, and why surveys watch hundreds of thousands of stars]], the Solar System values in [[Solar System planets seen in transit from outside, depth, probability, duration and time in transit]]. Source: 2026-11-30 Exoplanets, lecture_EP_30_11_2026.pdf, pp. 8 to 10, and lecture_EP_01_12_2026.pdf, p. 6.
 
 ## Numbers

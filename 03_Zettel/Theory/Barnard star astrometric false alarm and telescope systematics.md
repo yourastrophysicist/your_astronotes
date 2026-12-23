@@ -22,6 +22,7 @@ tags:
 ## Core Physical and Historical Context
 
 Barnard's Star ($V \approx 9.5$, spectral type M4V) is a red dwarf situated at a distance of only $d \approx 1.83\text{ pc}$ ($5.96\text{ light-years}$) in the constellation Ophiuchus. Discovered by E. E. Barnard in 1916, it exhibits the largest known stellar proper motion of any star in the sky:
+
 $$\mu \approx 10.39\text{ arcsec yr}^{-1}$$
 
 Because of its close proximity to Earth and low stellar mass ($M_\star \approx 0.14 - 0.16 M_\odot$), any planetary companion orbiting Barnard's Star induces a comparatively large angular reflex motion on the celestial sphere, making it the premier historical target for ground-based astrometric exoplanet detection programs.
@@ -35,17 +36,23 @@ In 1963, van de Kamp announced in the *Astronomical Journal* that Barnard's Star
 ## The Astrometric Astrodynamics
 
 In astrometric detection, the measured quantity is the angular displacement of the star around the barycenter projected on the sky:
+
 $$\alpha_\star = \frac{a_\star}{d} = \left( \frac{M_p}{M_\star + M_p} \right) \frac{a}{d}$$
 
 Expressing semi-major axis $a$ in astronomical units ($\text{AU}$), stellar distance $d$ in parsecs ($\text{pc}$), and masses in solar masses ($M_\odot$):
+
 $$\alpha_\star \approx \left( \frac{M_p}{M_\star} \right) \left( \frac{a}{1\text{ AU}} \right) \left( \frac{d}{1\text{ pc}} \right)^{-1}\text{ arcsec}$$
 
 For a Jupiter-mass planet ($M_p \approx 10^{-3} M_\odot$) orbiting Barnard's Star ($M_\star \approx 0.15 M_\odot$) at $a \approx 4\text{ AU}$ ($P \approx 17\text{ yr}$) at distance $d \approx 1.83\text{ pc}$:
+
 $$\alpha_\star \approx \left( \frac{10^{-3}}{0.15} \right) \times 4 \times \frac{1}{1.83} \approx 0.0146\text{ arcsec} \approx 15\text{ milliarcseconds (mas)}$$
 
 Van de Kamp's detected perturbation had an amplitude of:
+
 $$\alpha_{\text{obs}} \approx 0.024\text{ arcsec} = 24\text{ mas}$$
+
 On the Sproul photographic plates, 24 mas corresponded to a physical displacement of only:
+
 $$\Delta x = \frac{0.024\text{ arcsec}}{18.87\text{ arcsec mm}^{-1}} \approx 1.27\ \mu\text{m}$$
 
 This microscopic displacement had to be measured across emulsion grain variations over several decades of observations.

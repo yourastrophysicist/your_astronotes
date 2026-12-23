@@ -22,14 +22,19 @@ This review synthesizes a decade of red-giant asteroseismology enabled by the Co
 **Fundamental postulate**: stochastically excited, standing acoustic (pressure, "p-mode") waves resonate within the stellar envelope, with the resonant frequency spectrum encoding the star's internal sound-speed profile via the same physics governing solar five-minute oscillations, extended to giant stars where gravity ("g-mode") waves in the radiative core can additionally couple to p-modes in "mixed modes" that carry direct information about the deep stellar interior.
 
 **Asymptotic p-mode frequency relation** (large frequency separation), analogous to organ-pipe overtone spacing, relating the spacing between consecutive same-degree overtones to the stellar mean density:
+
 $$\Delta\nu \approx \left(2\int_0^R \frac{dr}{c_s(r)}\right)^{-1} \propto \sqrt{\frac{M}{R^3}} \propto \sqrt{\bar\rho}$$
+
 where $c_s(r)$ is the local adiabatic sound speed — $\Delta\nu$ directly measures the star's mean density given the sound-crossing time of the stellar interior.
 
 **Frequency of maximum oscillation power**, empirically found to scale with the acoustic cutoff frequency (above which waves are no longer trapped and instead escape the stellar atmosphere):
+
 $$\nu_{\rm max} \propto \frac{g}{\sqrt{T_{\rm eff}}} \propto \frac{M}{R^2\sqrt{T_{\rm eff}}}$$
 
 **Combined seismic scaling relations for mass and radius**, obtained by combining $\Delta\nu$ and $\nu_{\rm max}$ with the (independently, e.g. spectroscopically, determined) effective temperature $T_{\rm eff}$:
+
 $$\frac{M}{M_\odot} \approx \left(\frac{\nu_{\rm max}}{\nu_{\rm max,\odot}}\right)^3\left(\frac{\Delta\nu}{\Delta\nu_\odot}\right)^{-4}\left(\frac{T_{\rm eff}}{T_{\rm eff,\odot}}\right)^{3/2}, \qquad \frac{R}{R_\odot} \approx \left(\frac{\nu_{\rm max}}{\nu_{\rm max,\odot}}\right)\left(\frac{\Delta\nu}{\Delta\nu_\odot}\right)^{-2}\left(\frac{T_{\rm eff}}{T_{\rm eff,\odot}}\right)^{1/2}$$
+
 giving model-independent (to within the scaling relations' own calibration accuracy) mass and radius estimates for any star with detected solar-like oscillations and a known $T_{\rm eff}$ — enabling asteroseismic distance-independent stellar parameters for tens of thousands of field red giants observed by Kepler.
 
 **Mixed-mode period spacing and core rotation**: for dipole ($\ell=1$) mixed modes, which have g-mode character (evanescent p-mode coupling) in the radiative core and p-mode character in the convective envelope, the asymptotic period spacing $\Delta P$ of the pure g-mode component distinguishes red-giant-branch stars (larger $\Delta P$, less evolved, hydrogen-shell-burning around an electron-degenerate helium core) from core-helium-burning red clump stars (smaller $\Delta P$, non-degenerate helium-burning core) — resolving a classical CMD degeneracy (RGB and clump stars overlap in color-magnitude space) via seismology alone. Rotational splitting of the mixed-mode multiplets further isolates the otherwise unobservable core rotation rate, decoupled from the (separately measurable, via surface $v\sin i$) envelope rotation rate.

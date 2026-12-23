@@ -22,8 +22,9 @@ $\sigma = S/\Omega$ with:
 - flux $S = L/(4\pi d_L^2)$ ([[Luminosity distance]]);
 - solid angle of an object of proper area $A$: $\Omega = A/d_A^2$ ([[Angular diameter distance]]).
 
-$$\sigma_{\rm obs} = \frac{L}{4\pi d_L^2}\cdot\frac{d_A^2}{A} = \frac{L}{4\pi A}\cdot\frac{1}{(1+z)^4} = \frac{\sigma_{\rm int}}{(1+z)^4}$$
-using $d_L = (1+z)^2 d_A$ (0.28). the distance itself cancels: only $z$ remains.
+  $$\sigma_{\rm obs} = \frac{L}{4\pi d_L^2}\cdot\frac{d_A^2}{A} = \frac{L}{4\pi A}\cdot\frac{1}{(1+z)^4} = \frac{\sigma_{\rm int}}{(1+z)^4}$$
+
+  using $d_L = (1+z)^2 d_A$ (0.28). the distance itself cancels: only $z$ remains.
 
 ![obs dist-75](../../assets/images/obs_dist-75.png)
 *In a static universe flux and solid angle both fall as $1/d^2$, so surface brightness is constant; in an expanding one $F \propto L/D_L^2$ and $\Omega \propto A/D_A^2$ give $SB_{\rm obs} = SB_{\rm int}/(1+z)^4$ (distance lecture slides, slide 75).*
@@ -38,7 +39,9 @@ flux is lowered by $(1+z)^2$ and spread over $(1+z)^2$ more sky: $(1+z)^{-4}$.
 ## per unit frequency
 
 for a surface brightness per unit frequency, $I_\nu/\nu^3$ is conserved along a ray, so
+
 $$I_{\nu_0} = \frac{I_{\nu_e}}{(1+z)^3}, \qquad \nu_e = (1+z)\nu_0$$
+
 the fourth power is recovered once the bandwidth factor is included (or by integrating over frequency). so the notes' "erg/cm$^2$/Hz/deg$^2$ ... $\propto (1+z)^{-4}$" holds exactly for bolometric quantities; per Hz it is $(1+z)^{-3}$ times the K-correction-like ratio $I(\nu_e)/I(\nu_0)$.
 
 ## the numbers

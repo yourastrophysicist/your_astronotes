@@ -9,9 +9,13 @@ the workhorse general-purpose ODE integrator. four function evaluations per step
 ## the formulas
 
 $$\mathbf{k}_1 = \mathbf{f}(\mathbf{y}_n, t_n)$$
+
 $$\mathbf{k}_2 = \mathbf{f}(\mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_1,\; t_n + \tfrac{h}{2})$$
+
 $$\mathbf{k}_3 = \mathbf{f}(\mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_2,\; t_n + \tfrac{h}{2})$$
+
 $$\mathbf{k}_4 = \mathbf{f}(\mathbf{y}_n + h\mathbf{k}_3,\; t_n + h)$$
+
 $$\mathbf{y}_{n+1} = \mathbf{y}_n + \tfrac{h}{6}(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4)$$
 
 interpretation:

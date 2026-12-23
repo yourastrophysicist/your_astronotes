@@ -25,7 +25,9 @@ The header JD is when the photons reached the observatory. Over the year the Ear
 - **TDB** (Barycentric Dynamical Time) runs uniformly, with no jumps, and includes the relativistic effects of the Earth's motion and of the Solar System potential. It continues the old ephemeris time, so orbits of comets and asteroids stay consistent over centuries.
 
 ## The standard
+
 $$\mathrm{BJD_{TDB}} = \text{barycentric place} + \text{TDB scale}$$
+
 Transit and eclipse times go in $\mathrm{BJD_{TDB}}$. A $\mathrm{BJD_{UTC}}$ fixes the place and keeps the jumps, so it is still wrong.
 
 ## When it matters

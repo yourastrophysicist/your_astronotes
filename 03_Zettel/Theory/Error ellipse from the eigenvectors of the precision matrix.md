@@ -9,18 +9,23 @@ In the Gaussian approximation the contours of constant posterior are ellipses ce
 ## Quadratic form
 
 With $\boldsymbol\delta = (x - x_0, y - y_0)^T$ the approximate posterior is $\propto e^{-Q/2}$ with
+
 $$Q = \boldsymbol\delta^T\, (-H)\, \boldsymbol\delta = \boldsymbol\delta^T\, \Sigma^{-1}\, \boldsymbol\delta.$$
+
 A contour of constant posterior is $Q = k$. Since $-H$ is symmetric and positive definite, both its eigenvalues are positive and the curve is an ellipse (a quadratic form with eigenvalues of opposite sign would give a hyperbola).
 
 ## Eigenvalue problem
 
 $$(-H)\, \boldsymbol{e}_i = \lambda_i\, \boldsymbol{e}_i, \qquad i = 1, 2, \qquad \lambda_i > 0.$$
+
 The minus sign matters. The eigenvalues of $H$ itself are negative, those of the precision matrix $-H$ are positive. The eigenvectors $\boldsymbol{e}_1 = (x_1, y_1)$ and $\boldsymbol{e}_2 = (x_2, y_2)$ are orthogonal because the matrix is symmetric.
 
 ## Geometry of the contour
 
 In the rotated coordinates $u_i = \boldsymbol{e}_i \cdot \boldsymbol\delta$ (unit eigenvectors) the quadratic form is diagonal,
+
 $$Q = \lambda_1 u_1^2 + \lambda_2 u_2^2 = k.$$
+
 - **Centre.** The best fit point $(x_0, y_0)$.
 - **Directions of the principal axes.** The eigenvectors $\boldsymbol{e}_1$ and $\boldsymbol{e}_2$.
 - **Lengths of the semi-axes.** $a_i = \sqrt{k/\lambda_i}$. A large eigenvalue of the precision matrix is a direction of strong curvature and gives a short axis, a small eigenvalue gives a long axis.
@@ -31,7 +36,9 @@ The contour level $k$ sets the probability content, see [[Joint credible regions
 ## Uncorrelated case
 
 If $H_{12} = 0$ the matrix is already diagonal. The axes of the ellipse are aligned with the parameter axes, the eigenvalues are $-H_{11}$ and $-H_{22}$, and the posterior factorises,
+
 $$p(x, y) = \mathcal{N}(x \mid x_0, \sigma_x^2)\, \mathcal{N}(y \mid y_0, \sigma_y^2), \qquad \sigma_x^2 = -\frac{1}{H_{11}}, \qquad \sigma_y^2 = -\frac{1}{H_{22}}.$$
+
 The two parameters are uncorrelated and, being jointly Gaussian, statistically independent.
 
 ## Correlated case

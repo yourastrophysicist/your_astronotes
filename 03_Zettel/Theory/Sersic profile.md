@@ -24,15 +24,19 @@ $$L = \int_0^\infty 2\pi R\, I(R)\, dR = 2\pi I_e e^{b_n} \int_0^\infty R \exp\l
 
 ### Step-by-Step Substitution
 Define the dimensionless substitution variable $x$.
+
 $$x \equiv b_n \left(\frac{R}{R_e}\right)^{1/n}$$
 
 Invert for $R$ in terms of $x$.
+
 $$\left(\frac{R}{R_e}\right)^{1/n} = \frac{x}{b_n} \implies \frac{R}{R_e} = \left(\frac{x}{b_n}\right)^n \implies R(x) = R_e b_n^{-n} x^n$$
 
 Differentiate $R(x)$ with respect to $x$.
+
 $$dR = R_e b_n^{-n} \cdot n x^{n-1} dx$$
 
 Now construct the differential area product $R dR$.
+
 $$R\, dR = \left( R_e b_n^{-n} x^n \right) \cdot \left( R_e b_n^{-n} n x^{n-1} dx \right) = R_e^2\, n\, b_n^{-2n} x^{2n - 1} dx$$
 
 Transform the integration limits.
@@ -76,6 +80,7 @@ $$\boxed{\gamma(2n, b_n) = \frac{1}{2} \Gamma(2n)}$$
 
 ### Numerical Asymptotics (Ciotti & Bertin 1999)
 For $0.5 \le n \le 10$, $b_n$ is well approximated by.
+
 $$b_n \approx 2n - \frac{1}{3} + \frac{0.0079}{n}$$
 
 - **Exponential Disk ($n = 1$) -**

@@ -9,12 +9,15 @@ the fundamental advantage of HBT-style intensity interferometry over amplitude i
 ## the math
 
 amplitude interferometry combines the *fields* $E_1, E_2$ from two telescopes:
+
 $$\mathcal V = \langle E_1^* E_2 \rangle$$
 
 at telescope $i$, the *measured* field is the source field times the atmospheric transfer function:
+
 $$E_{i, \rm meas} = E_{i, \rm source} \cdot e^{i\phi_{i, \rm atm}}$$
 
 substituting:
+
 $$\mathcal V_{\rm meas} = \langle E_1^* E_2 \rangle_{\rm source} \cdot e^{-i \phi_{1, \rm atm}} e^{i \phi_{2, \rm atm}} = \mathcal V_{\rm source} \cdot e^{i \Delta\phi_{\rm atm}}$$
 
 the atmospheric phase difference $\Delta\phi_{\rm atm}$ corrupts the visibility. on integration timescales longer than the coherence time, $\Delta\phi_{\rm atm}$ randomizes and the average visibility magnitude is reduced (or zeros out).
@@ -25,14 +28,17 @@ the atmospheric phase difference $\Delta\phi_{\rm atm}$ corrupts the visibility.
 
 
 now compute the *intensities*:
+
 $$I_i = \lvert E_{i, \rm meas}\rvert^2 = \lvert E_{i, \rm source}\rvert^2 \cdot \lvert e^{i \phi_{i, \rm atm}}\rvert^2 = \lvert E_{i, \rm source}\rvert^2$$
 
 **the atmospheric phase cancels** in $I = \lvert E\rvert^2$. each telescope's intensity is unaffected by atmospheric phase corruption. only the source matters.
 
 so when we compute the intensity correlation:
+
 $$C_{12} = \langle I_1 I_2 \rangle - \langle I_1 \rangle \langle I_2 \rangle$$
 
 the result depends only on source-side properties — specifically, on the modulus squared of the source's spatial coherence:
+
 $$C_{12} \propto \lvert \gamma_{\rm source}^{(1)}(\mathbf B)\rvert^2$$
 
 **the atmosphere is gone**. measuring $C_{12}$ at multiple baselines traces $\lvert \gamma\rvert^2$ vs $\mathbf B$, recovering source structure exactly as amplitude interferometry would, but without phase-stability requirements.

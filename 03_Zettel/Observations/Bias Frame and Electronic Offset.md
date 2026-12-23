@@ -12,14 +12,20 @@ A bias frame is an image acquired with zero seconds exposure time ($t_{\text{exp
 
 ## Pixel Composition
 A raw bias pixel consists of:
+
 $$I_{\text{bias}}(x, y) = \text{Pedestal}_{\text{ADC}} + \text{FixedPattern}(x, y) + \epsilon_{\text{RON}}(x, y)$$
+
 where $\epsilon_{\text{RON}}$ is zero-mean Gaussian electronic readout noise with standard deviation $\sigma_{\text{RON, ADU}}$.
 
 ## Creation of the Master Bias
 Combining $N$ bias frames via median stacking removes random electronic fluctuations and cosmic ray hits:
+
 $$\text{MasterBias}(x, y) = \text{median}\left( \{ B_k(x, y) \}_{k=1}^N \right)$$
+
 Residual variance of the master bias:
+
 $$\sigma_{\text{MasterBias}}^2 \approx \frac{\pi}{2 N} \sigma_{\text{RON, ADU}}^2 \approx \frac{1.57}{N} \sigma_{\text{RON, ADU}}^2$$
+
 With $N = 30$ frames, the master bias contributes less than $5\%$ to the overall instrumental error budget.
 
 ## Related Notes

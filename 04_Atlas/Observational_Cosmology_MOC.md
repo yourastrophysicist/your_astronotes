@@ -4,10 +4,6 @@ title: "Observational_Cosmology_MOC"
 ---
 # Observational Cosmology - Map of Content
 
-My own writing for this course: Observational Cosmology, in my words | 00 Start Here
-
-
-
 
 A.Y. 2024/2025 - **Prof. Giulia Rodighiero** (Sections 0-1: Friedmann universe, distances, large-scale structure), **Dr. Andrea Enia** (Section 2: gravitational lensing), **Prof. Paolo Cassata** (Sections 3-9: perturbations, peculiar velocities, thermal history, CMB, protoclusters, structure formation, IGM), and visiting **Prof. Pablo Pérez-González** (Section 10: galaxy formation and evolution). University of Padova.
 
@@ -16,6 +12,7 @@ This course is the observational branch of [[Fundamentals_Astrophysics_Cosmology
 > *How do we measure the universe itself, and everything inside it, from inside it?*
 
 Every topic connects along one observational chain:
+
 $$\text{distant source} \to \text{cosmological redshift} \to \text{expanding geometry} \to \text{distances} \to \text{observables (flux, size, clustering, lensing)} \to \text{cosmological parameters} \to \text{thermal relics, IGM, galaxies}$$
 
 Every measurement we make is imprinted by the universe we are trying to measure: the K-correction, the angular-diameter turnover, $(1+z)^{-4}$ surface-brightness dimming, redshift-space distortions, and gravitational lensing are all fingerprints of the expanding spacetime on its photons.
@@ -23,6 +20,7 @@ Every measurement we make is imprinted by the universe we are trying to measure:
 ---
 
 ## Reference texts and course materials
+
 
 - **Franceschini / Rodighiero**, *Observational Cosmology* (`Observational Cosmology.pdf`, 624 pp.) - the official Padova course notes defining Sections 0 through 10 (pp. 0.1-10.36).
 - **Lecture slide decks** (`Documents/Projects/2nd_Semester/Observational Cosmology/`): Rodighiero Ch. 0 & Ch. 1 (LSS), Enia Lessons 1-2 (Lensing), Cassata Topics 1-3 (Perturbations, Peculiar velocities, Structure formation), Ch. 5 (Thermal), Ch. 6-a/6-b (CMB), Protocluster Lectures 1-2, and Pérez-González Lectures 0, 1A, 1B, 2, 3 (Galaxies).
@@ -36,6 +34,7 @@ Every measurement we make is imprinted by the universe we are trying to measure:
 
 ## Timetable and lecturers
 
+
 - **24 Feb - 24 Mar** - G. Rodighiero (Sections 0-1: Friedmann universe, distances, large-scale structure)
 - **31 Mar - 3 Apr** - P. Pérez-González (Section 10: galaxy studies, star formation, AGN, high-$z$ JWST)
 - **7-8 Apr** - A. Enia (Section 2: gravitational lensing)
@@ -45,9 +44,12 @@ Every measurement we make is imprinted by the universe we are trying to measure:
 
 ## Section 0 - Homogeneous Friedmann universe, distances, and ΛCDM
 
+
 The mathematical spine assumed by every exam combination (course notes Section 0, pp. 0.1-0.32; Rodighiero Ch. 0 slides 1-57).
 
 ### Part 0A - Friedmann universe and dynamics
+
+
 - [[Cosmological principle]] - homogeneity and isotropy above $\sim 100$ Mpc, fundamental observers (notes p. 0.7).
 - [[Hubble law]] - $\vec v = H_0 \vec d$, recession velocity, SH0ES vs Planck $H_0$ tension (`obs_dist-51`).
 - [[Robertson-Walker metric]] - $ds^2 = -c^2 dt^2 + a^2(t)[dr^2/(1-kr^2) + r^2 d\Omega^2]$, scale factor $a(t) = R(t)/R_0$.
@@ -65,6 +67,8 @@ The mathematical spine assumed by every exam combination (course notes Section 0
 - [[Cosmic look-back time]] - $t_L(z) = \int_0^z dz'/[(1+z')H(z')]$, age of universe $t_0 \approx 13.8$ Gyr (notes p. 0.22).
 
 ### Part 0B - Cosmological distances and Hubble diagrams
+
+
 - [[Radial comoving distance]] - $d_C(z) = (c/H_0)\int_0^z dz'/E(z')$, particle horizon (notes p. 0.30, Fig. 0.1).
 - [[Angular diameter distance]] - $d_A = D/d\vartheta = d_M/(1+z)$, non-monotonic turnover at $z \approx 1.6$ ($1.25$ in EdS), $\sim 8$ kpc/arcsec at $z \sim 1-3$ (notes pp. 0.23-0.25, `obs_dist-68`).
 - [[Luminosity distance]] - $d_L = (1+z)d_M = (1+z)^2 d_A$ (Etherington reciprocity), energy + rate factors (notes p. 0.25, `obs_dist-69`).
@@ -74,6 +78,8 @@ The mathematical spine assumed by every exam combination (course notes Section 0
 - [[Supernova Hubble diagram]] - Perlmutter, Riess, Schmidt (1998), Union2.1 (`suzuki_hubble_fig4..6`), $z \sim 0.5$ SNe Ia $\sim 0.2$ mag fainter $\implies \Omega_\Lambda \approx 0.7$.
 
 ### Part 0C - The ΛCDM standard model
+
+
 - [[ΛCDM current parameters]] - Planck 2018 6 base parameters ($\Omega_b h^2 = 0.02237$, $\Omega_c h^2 = 0.1200$, $100\theta_\ast = 1.0409$, $\tau = 0.054$, $A_s$, $n_s = 0.965$), derived $H_0 = 67.4$, $\Omega_m = 0.315$, $\Omega_\Lambda = 0.685$, Hubble & $S_8$ tensions.
 - [[Transition epochs]] - radiation-to-matter equality ($z_{\rm eq} \approx 3400$), recombination ($z \approx 1100$), acceleration onset ($z_{\rm acc} \approx 0.63$), matter-$\Lambda$ equality ($z_{m\Lambda} \approx 0.30$).
 - [[Various models of the universe]] - Einstein-de Sitter vs open vs flat $\Lambda$CDM trajectories.
@@ -81,6 +87,7 @@ The mathematical spine assumed by every exam combination (course notes Section 0
 ---
 
 ## Section 1 - Large-scale structure of the present-day universe *(Rodighiero)*
+
 
 Quantifying the 2D and 3D cosmic web from galaxy catalogues (course notes Section 1, pp. 1.1-1.53; Rodighiero Ch. 1 deck, slides 1-70).
 
@@ -101,6 +108,7 @@ Quantifying the 2D and 3D cosmic web from galaxy catalogues (course notes Sectio
 ---
 
 ## Section 2 - Deviations from homogeneity and gravitational lensing *(Rodighiero + Enia)*
+
 
 Bending of light by mass concentrations as an equilibrium-free weigh-scale for dark matter, $H_0$, and cosmic shear (course notes Section 2, pp. 2.1-2.48; Enia Lessons 1-2, 120 slides).
 
@@ -124,6 +132,7 @@ Bending of light by mass concentrations as an equilibrium-free weigh-scale for d
 
 ## Section 3 - Evolution of density perturbations in the cosmic fluid *(Cassata)*
 
+
 Linear gravitational instability in an expanding FLRW fluid (course notes Section 3, pp. 3.1-3.36; Cassata Topic 1 deck, 60 slides).
 
 - [[Cosmological evolution of perturbations in the cosmic fluid]] - comoving continuity/Euler/Poisson equations, master equation $\ddot\Delta_k + 2H\dot\Delta_k + (c_s^2 k^2/a^2 - 4\pi G\bar\rho)\Delta_k = 0$, Meszaros stagnation, transfer function $T(k)$ (notes Fig. 3.1).
@@ -135,6 +144,7 @@ Linear gravitational instability in an expanding FLRW fluid (course notes Sectio
 
 ## Section 4 - The peculiar velocity field *(Cassata)*
 
+
 Deviations from the Hubble flow as a dynamical probe of total matter density $\Omega_m$ (course notes Section 4, pp. 4.1-4.18; Cassata Topic 2 deck, 24 slides).
 
 - [[Peculiar velocities of galaxies and structures]] - rotational decay ($a^{-1}$) vs potential flow $\vec v_{\rm pec} \propto f(\Omega_m)\int \Delta(\vec r')\hat r/r^2 d^3r'$, scale-independent Virgo infall $v_{\rm pec}/v_{\rm Hubble} = (f/3)\Delta$, CMB dipole vs deep galaxy dipole measuring $\beta = f(\Omega_m)/b$.
@@ -142,6 +152,7 @@ Deviations from the Hubble flow as a dynamical probe of total matter density $\O
 ---
 
 ## Section 5 - Thermal history of the universe *(Cassata)*
+
 
 Running the Friedmann universe backwards through equilibrium, freeze-outs, BBN, and recombination (course notes Section 5, pp. 5.1-5.25; Ch. 5 deck, 47 slides).
 
@@ -161,6 +172,7 @@ Running the Friedmann universe backwards through equilibrium, freeze-outs, BBN, 
 
 ## Section 6 - The Cosmic Microwave Background *(Cassata)*
 
+
 The $2.7255$ K blackbody and its $10^{-5}$ temperature and polarisation anisotropies (course notes Section 6, pp. 6.1-6.176; Ch. 6-a & 6-b decks, 107 slides).
 
 - [[CMB - discovery and blackbody spectrum]] - Penzias & Wilson 1965, COBE/FIRAS ($T_0 = 2.7255 \pm 0.0006$ K, peak $160$ GHz), $\mu$ and $y$ spectral-distortion limits (Ch. 6-a slide 3).
@@ -172,6 +184,7 @@ The $2.7255$ K blackbody and its $10^{-5}$ temperature and polarisation anisotro
 
 ## Section 7 - Primordial universe and protocluster detection *(Cassata)*
 
+
 Original Section 7 (primordial universe and inflation) was replaced in AY 2024/2025 by detection techniques for high-$z$ protoclusters (Protocluster Lectures 1-2, 134 slides; Overzier 2016; Chiang et al. 2013, 2017).
 
 - [[Protocluster detection techniques]] - unvirialised $10-30$ cMpc progenitors at $z = 2-10$, descendant mass $M_{z=0} = \bar\rho_{m,0}V(1+\delta_g/b)$, why X-ray/SZ/red-sequence fail, six detection methods (HzRGs, LAEs, LBGs/photo-$z$, sub-mm, Ly$\alpha$ tomography, JWST/VIMOS spectroscopy).
@@ -181,6 +194,7 @@ Original Section 7 (primordial universe and inflation) was replaced in AY 2024/2
 ---
 
 ## Section 8 - Origin and evolution of cosmological structure *(Cassata)*
+
 
 From linear power spectra to virialised dark-matter halos and the cosmic web (course notes Section 8, pp. 8.1-8.32; Cassata Topic 3 deck, 54 slides).
 
@@ -193,6 +207,7 @@ From linear power spectra to virialised dark-matter halos and the cosmic web (co
 
 ## Section 9 - Post-recombination universe, diffuse baryons, and IGM *(Cassata)*
 
+
 Tracking the $85\%-90\%$ of baryons outside galaxies from the Dark Ages to the $z = 0$ WHIM (course notes Section 9, pp. 9.1-9.32).
 
 - [[Reionization]] - Gunn-Peterson optical depth $\tau_{\rm GP} \approx 4.9\times 10^5 x_{\rm HI}$ (completion at $z \approx 6$, Becker 2001, Fan 2006), Planck $\tau = 0.054$ ($z_{\rm mid} \approx 7.7$), 21 cm Wouthuysen-Field cosmology (Pritchard & Loeb 2012), He II reionisation at $z \sim 3$.
@@ -204,29 +219,40 @@ Tracking the $85\%-90\%$ of baryons outside galaxies from the Dark Ages to the $
 
 ## Section 10 - Galaxy formation and evolution *(Pablo Pérez-González + Cassata)*
 
+
 This block is where observational cosmology touches down into actual galaxies and the data Pablo works on.
 
 Pablo's lecture series (31 March – 3 April):
 
 ### Lecture 0 — historical introduction
+
+
 - [[Pablo_01_Introduction_to_galaxy_studies]] — historical arc from Al-Sufi's "small cloud" to JWST
 
 ### Lecture 1A — statistical properties of galaxies (lecture overview)
+
+
 - [[Pablo_02_Statistical_properties_of_galaxies]] — the master overview of this block
 
 #### Distributions of galaxy parameters
+
+
 - [[Color bimodality of galaxies]] — Baldry 2004 two peaks in $u-r$
 - [[Red sequence and blue cloud]] — passive vs star-forming populations
 - [[Green valley and quenching tracks]] — Faber 2007 evolutionary arrows
 - [[Galaxy color, density and morphology]] — Hogg 2004, Blanton & Moustakas 2009
 
 #### Counts
+
+
 - [[Galaxy number counts N(m)]] — the Euclidean prediction $N(< m) \propto 10^{0.6 m}$
 - [[Differential vs cumulative number counts]] — $dN/dm$ vs $N(< m)$, $dN/dS$
 - [[Galaxy counts at different wavelengths]] — Durham compilation, optical to sub-mm
 - [[Driver 1998 counts by morphology]] — faint blue galaxy excess
 
 #### Sizes and biases
+
+
 - [[Galaxy size-luminosity relation]] — $R_e$ vs $M_B$ across galaxy classes
 - [[Redshift distribution of flux-limited samples]] — Brinchmann 2008
 - [[Malmquist bias]] — flux-limited samples preferentially select luminous sources
@@ -234,6 +260,8 @@ Pablo's lecture series (31 March – 3 April):
 - [[Photo-z biases and catastrophic outliers]] — Oyaizu 2008, failure modes
 
 #### Luminosity function
+
+
 - [[Luminosity function definition]] — $dN = \phi(L)\, dL\, dV$
 - [[Schechter function]] — $\phi(L) = (\phi^\ast/L^\ast)(L/L^\ast)^\alpha e^{-L/L^\ast}$
 - [[Schechter function in magnitudes]] — the form fit to data
@@ -244,17 +272,23 @@ Pablo's lecture series (31 March – 3 April):
 - [[LF by morphology and SED]] — Driver 2006, Wolf 2003
 
 #### Mass functions and the halo connection
+
+
 - [[Stellar mass function]] — Cole 2001, Bell 2003, Pérez-González 2008
 - [[Halo mass function vs galaxy mass function]] — the factor-of-six gap
 - [[Halo gravity suppression of galaxy formation]] — SN feedback at low mass, AGN feedback at high mass
 - [[Stellar-to-halo mass ratio]] — Behroozi 2013 peak at $M_h \sim 10^{12}\,M_\odot$
 
 #### Cosmic histories (integrals over $z$)
+
+
 - [[Cosmic star formation history]] — Madau-Dickinson plot, peak at $z \sim 2$
 - [[Cosmic stellar mass density growth]] — Pérez-González 2008a buildup
 - [[SFR and stellar mass density connection]] — $\rho_{SFR} = d\rho_\ast/dt$
 
 #### Scaling relations
+
+
 - [[Galaxy main sequence of star formation]] — Rodighiero 2011, Santini 2017
 - [[Fundamental plane of ellipticals]] — $R_e \propto \sigma^{1.4} \langle I \rangle_e^{-0.9}$
 - [[Tully-Fisher relation]] — $L \propto V_{\text{flat}}^4$
@@ -262,15 +296,21 @@ Pablo's lecture series (31 March – 3 April):
 - [[Magorrian relation]] — $M_{BH} \approx 10^{-3}\, M_{\text{bulge}}$
 
 ### Lecture 1B — star formation in galaxies
+
+
 - [[Pablo_03_Star_formation_in_galaxies]] — the master overview of this block
 
 #### Definitions and time scales
+
+
 - [[Star formation rate and sSFR]] — $\psi = dM_\ast/dt$, sSFR as doubling-time inverse
 - [[Star formation history parametrizations]] — SSP, CON, τ, delayed, non-parametric
 - [[Galaxy time scales]] — Hubble, dynamical $\sqrt{3\pi/16 G\rho}$, cooling, SF, enrichment, merger
 - [[Initial mass function]] — Salpeter 1955 ($\alpha = 2.35$), Kroupa 2001, Chabrier 2003
 
 #### SFR tracers across the spectrum
+
+
 - [[UV SFR tracer]] — Kennicutt 1998, $1.4 \times 10^{-28} L_\nu$
 - [[UV slope and IRX-beta relation]] — Meurer 1999, dust correction without IR
 - [[Dust attenuation and extinction curves]] — Calzetti 2000, Cardelli 1989, Charlot & Fall 2000
@@ -285,37 +325,55 @@ Pablo's lecture series (31 March – 3 April):
 - [[SFR tracer comparison]] — Cardiel 2003, tracer disagreements as diagnostics
 
 #### SFH reconstruction and SPS
+
+
 - [[SFH from resolved CMDs]] — Local Group, Ferguson 2002, Tolstoy 2009, Harris & Zaritsky 2004
 - [[SED fitting for SFH]] — Papovich 2001, Pérez-González 2008, modern codes
 - [[Stellar population synthesis]] — BC03, Maraston 2005, FSPS, Starburst99, Lick indices
 
 #### Galaxy classes
+
+
 - [[Starburst galaxies]] — M82, Wolf-Rayet, BCDs, SSCs, superwinds
 - [[Post-starburst galaxies]] — E+A, Balmer absorption, Kriek 2010
 - [[LIRGs ULIRGs HyLIRGs]] — IRAS 1983, Sanders & Mirabel 1996, Arp 220
 - [[Galaxy mergers and SF]] — $f_m \propto (1+z)^{2-3}$, merger-ULIRG-elliptical sequence
 
 #### Chemical evolution
+
+
 - [[Chemical evolution of galaxies]] — Tinsley 1979, α/Fe clock, mass-metallicity, yields
 
 ### Lecture 1C — nuclear activity and supermassive black holes in galaxies
+
+
 - [[Pablo_04_Nuclear_activity_in_galaxies]] — the master overview of accretion physics, AGN demographics, and feedback
 
 #### Accretion engines and unified model
+
+
 - [[AGN taxonomy unified model and feedback]] — Eddington limit, Antonucci-Miller unified model, Magorrian / M-sigma relations, and quasar vs radio mode feedback
 - [[AGN and supermassive black holes]] — EHT event-horizon shadows (M87*, Sgr A*), relativistic jets, and GRAVITY BLR kinematics
 
 #### Spectroscopic classification
+
+
 - [[BPT emission line diagnostic diagram]] — [O III]/Hβ vs [N II]/Hα line ratios, Kewley vs Kauffmann starburst boundaries, Seyferts, and LINERs
 
 ### Lecture 1D — galaxies at cosmological distances and cosmic dawn
+
+
 - [[Pablo_05_Galaxies_at_cosmological_distances]] — the master overview of high-z galaxy selection, JWST discoveries, and structural evolution
 
 #### High-redshift selection and cosmic dawn
+
+
 - [[High-redshift galaxy selection and Lyman break technique]] — 912 Å photoelectric dropouts (U, B, V dropouts), LAEs, and sub-mm galaxies
 - [[Cosmic dawn and high-redshift galaxies with JWST]] — JADES-GS-z14-0 ($z=14.32$), $z > 10$ overabundance puzzle, and Little Red Dots (LRDs)
 
 #### Morphology and SED analysis
+
+
 - [[Non-parametric galaxy morphology metrics]] — CAS system ($C, A, S$), Gini coefficient ($G$), and $M_{20}$ merger diagnostics
 - [[Galaxy SED fitting]] — multi-wavelength photometric redshifts, stellar mass estimation, and star formation history inversion
 - [[Galaxy morphology vs physical properties]] — Hubble sequence physical drivers, visual classification, and environmental morphology-density relation
@@ -323,6 +381,7 @@ Pablo's lecture series (31 March – 3 April):
 ---
 
 ## Literature & Primary Sources
+
 
 Canonical and modern arXiv astro-ph.CO benchmark papers underlying the BAO and weak-lensing techniques above.
 
@@ -334,6 +393,7 @@ Canonical and modern arXiv astro-ph.CO benchmark papers underlying the BAO and w
 
 ## Appendices and tools
 
+
 - [[Cosmology calculator - how to use H0 Omega_m Omega_Lambda to get dL dA t_lookback\|Cosmology calculator — how to use H0 Ω_m Ω_Λ to get d_L, d_A, t_lookback]]
 - [[Surveys to remember]] — 2dFGRS, SDSS, DEEP-2, BOSS, WiggleZ, WFMOS, 4MOST
 - [[Space and ground facilities relevant for OC]] — HST, Chandra, XMM, Spitzer, Herschel, JWST, Keck, VLT, Subaru, LBT, GTC, ALMA; upcoming ELT, SKA
@@ -343,6 +403,7 @@ Canonical and modern arXiv astro-ph.CO benchmark papers underlying the BAO and w
 ---
 
 ## Dynamic Zettel Index (Dataview)
+
 
 ```dataview
 LIST
@@ -355,9 +416,11 @@ SORT file.name ASC
 
 ## Figure index
 
+
 Images in `07_Images/Observational_Cosmology/`. Captions checked against the slides on 2026-11-29 (the old index had one generic caption for every slide and filed Enia's lensing slides under growth factor and perturbations).
 
 ### Course slides, Enia (Section 2, lensing)
+
 
 | Image | What it shows | Zettel |
 |---|---|---|
@@ -371,6 +434,7 @@ Images in `07_Images/Observational_Cosmology/`. Captions checked against the sli
 | `![[obscos_lesson2_p55.png]]` | Enia Lesson 2, slide 55: weak lensing and the large-scale structure | [[Strong vs weak lensing]] |
 
 ### Course slides, Pérez-González (Section 10)
+
 
 | Image | What it shows | Zettel |
 |---|---|---|
@@ -400,6 +464,7 @@ Images in `07_Images/Observational_Cosmology/`. Captions checked against the sli
 
 ### Papers
 
+
 | Image | What it shows | Zettel |
 |---|---|---|
 | `![[suzuki_hubble_fig4.png]]` | Union2.1 Hubble diagram, 580 SNe Ia (Suzuki et al. 2012, Fig. 4) | [[Supernova Hubble diagram]] |
@@ -423,6 +488,7 @@ Images in `07_Images/Observational_Cosmology/`. Captions checked against the sli
 
 ### Course slides and notes, Sections 3, 4, 6, 7, 8 (rendered 2026-11-29)
 
+
 | Image | What it shows | Zettel |
 |---|---|---|
 | `![[obscos_notes_s3_p151.png]]` | Course notes Section 3, Fig. 3.1 (p. 3.18): $\log\Delta(a)$ vs $\log a$ for open models ($\Omega_\Lambda = 0$) | [[Cosmological evolution of perturbations in the cosmic fluid]] |
@@ -443,10 +509,15 @@ Sections 0, 1, 2, 3, 4, 5, 6, 7 (protoclusters), 8, 9, and 10 are now enriched f
 
 ## Oral preparation matrix (CMB, Gunn-Peterson, 21 cm)
 
+
 ### Question 1: Physics of CMB Acoustic Peaks and Parameter Sensitivities
+
+
 - **Blackboard Prompt**: *Derive the sound horizon $r_s$ at recombination. How do the positions and relative heights of the acoustic peaks in the Planck $D_\ell^{TT}$ spectrum constrain $\Omega_b h^2$, $\Omega_c h^2$, and spatial curvature $\Omega_k$?*
 - **Starting Equation**: 
+
   $$r_s(z_*) = \int_{z_*}^\infty \frac{c_s(z)}{H(z)} dz, \quad c_s(z) = \frac{c}{\sqrt{3\left(1 + \frac{3\rho_b}{4\rho_\gamma}\right)}}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. Prior to recombination ($z_\ast \approx 1090$), photons and baryons are tightly coupled by Thomson scattering into a single relativistic fluid, oscillating inside dark matter gravitational potential wells.
   2. The sound speed is $c_s = c/\sqrt{3(1 + R)}$, where $R = 3\rho_b/(4\rho_\gamma) = \frac{31500 \Omega_b h^2}{T_{\rm CMB}/2.7255}(1+z)^{-1}$.
@@ -459,38 +530,52 @@ Sections 0, 1, 2, 3, 4, 5, 6, 7 (protoclusters), 8, 9, and 10 are now enriched f
      - *Cold Dark Matter $\Omega_c h^2$*: Governs early matter-radiation equality. Higher $\Omega_c$ moves equality earlier, shortening radiation driving and suppressing the amplitude of all peaks relative to the Sachs-Wolfe plateau.
 
 ### Question 2: The Gunn-Peterson Trough and Reionization Optical Depth
+
+
 - **Blackboard Prompt**: *Derive the Gunn-Peterson optical depth for neutral hydrogen in the intergalactic medium. Why does even a tiny neutral fraction ($x_{\rm HI} \sim 10^{-4}$) produce total absorption in quasar spectra at $z > 6$?*
 - **Starting Equation**: 
+
   $$\tau_{\rm GP} = \int \sigma_\alpha(\nu) n_{\rm HI}(z) \frac{c dt}{dz} dz$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. The resonant cross-section for the Lyman-$\alpha$ transition ($\lambda_0 = 1215.67$ Å) is: $\sigma_\alpha(\nu) = \frac{\pi e^2}{m_e c} f_{12} \phi(\nu)$, where oscillator strength $f_{12} = 0.4162$.
   2. In an expanding universe, photon frequency redshifts as $\nu(z) = \nu_{\rm obs}(1+z)$. In the narrow resonance approximation $\phi(\nu) \approx \delta(\nu - \nu_0)$, changing variables from path length $dl = c dt$ gives:
+
      $$\tau_{\rm GP} = \frac{\pi e^2 f_{12}}{m_e c} \frac{n_{\rm HI}(z)}{H(z) \nu_0} = \frac{\pi e^2 f_{12} \lambda_0}{m_e c} \frac{n_{\rm HI}(z)}{H(z)}$$
+
   3. For a high-redshift universe in the matter-dominated regime ($H(z) \approx H_0 \sqrt{\Omega_m}(1+z)^{3/2}$) with total baryon number density $n_H(z) = n_{H,0}(1+z)^3$:
+
      $$\tau_{\rm GP}(z) \approx 4.9 \times 10^5 \left(\frac{\Omega_b h^2}{0.022}\right) \left(\frac{\Omega_m h^2}{0.14}\right)^{-1/2} \left(\frac{1+z}{7}\right)^{3/2} x_{\rm HI}$$
+
   4. Notice the prefactor: $\approx 5 \times 10^5$!
   5. For transmission $e^{-\tau}$ to be measurable ($e^{-\tau} > 0.01 \implies \tau < 4.6$), the neutral fraction must be less than $x_{\rm HI} < 10^{-5}$!
   6. Therefore, the observed transmission in quasar spectra at $z < 5.5$ requires the IGM to be ionized to greater than $99.999\%$. The complete blackout observed at $z > 6$ (Becker et al. 2001, Fan et al. 2006) demonstrates that $x_{\rm HI}$ rises above $10^{-4}-10^{-3}$, marking the final percolation boundary of reionization.
 
 ### Question 3: Cosmological 21cm Line Radiative Transfer
+
+
 - **Blackboard Prompt**: *Derive the differential brightness temperature $\delta T_b$ of the 21cm hydrogen hyperfine transition against the CMB. What physical mechanisms couple the spin temperature $T_S$ to the gas kinetic temperature $T_K$ vs CMB temperature $T_\gamma$?*
 - **Starting Equation**: 
+
   $$\delta T_b(\nu) = \frac{T_S - T_\gamma}{1+z} (1 - e^{-\tau_{21}}) \approx \frac{T_S - T_\gamma}{1+z} \tau_{21}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. The 21cm line arises from the magnetic dipole transition between the singlet ($F=0$) and triplet ($F=1$) states of neutral hydrogen (energy splitting $\Delta E = 5.87 \times 10^{-6}$ eV, $A_{10} = 2.85 \times 10^{-15}\,{\rm s}^{-1}$).
   2. The spin temperature $T_S$ parameterizes the level population: $\frac{n_1}{n_0} = \frac{g_1}{g_0}e^{-\frac{h\nu_{21}}{k_B T_S}} = 3 e^{-\frac{T_\ast}{T_S}}$, where $T_\ast = h\nu_{21}/k_B = 0.068$ K.
   3. In steady state, $T_S$ is a weighted average of radiation temperature $T_\gamma$ and gas kinetic temperature $T_K$:
+
      $$T_S^{-1} = \frac{T_\gamma^{-1} + x_c T_K^{-1} + x_\alpha T_\alpha^{-1}}{1 + x_c + x_\alpha}$$
+
      where $x_c$ is the collisional coupling coefficient ($H-H$ and $H-e^-$ collisions) and $x_\alpha$ is the Wouthuysen-Field resonant Ly$\alpha$ scattering coupling.
   4. Regimes of 21cm cosmology:
      - *Dark Ages ($z \sim 30-200$)*: High density $\implies x_c \gg 1 \implies T_S \approx T_K$. Gas expands adiabatically ($T_K \propto (1+z)^2$) faster than CMB ($T_\gamma \propto 1+z$). Hence $T_S < T_\gamma \implies \delta T_b < 0$ (**absorption**).
      - *Cosmic Dawn ($z \sim 15-30$)*: Universe expands, collisions become inefficient ($x_c \to 0$). $T_S \to T_\gamma \implies \delta T_b \approx 0$. Then first stars ignite, emitting Ly$\alpha$ photons that trigger the Wouthuysen-Field effect ($x_\alpha \gg 1$), recoupling $T_S \to T_K$. Since gas is still cold, a deep absorption trough develops (probed by EDGES/HERA).
      - *Epoch of Heating & Reionization ($z \sim 6-15$)*: X-rays from first black holes heat gas so $T_K > T_\gamma \implies T_S > T_\gamma \implies \delta T_b > 0$ (**emission**), until UV photons ionize neutral hydrogen, setting $x_{\rm HI} \to 0$ and terminating the signal.
 
-
 ---
 
 ## Essential Observational Cosmology Formulas Quick Sheet
+
 
 | Quantity / Law | Mathematical Expression | Physical Interpretation & Cosmological Role |
 |---|---|---|

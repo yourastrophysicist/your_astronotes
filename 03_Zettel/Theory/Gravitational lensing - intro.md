@@ -15,12 +15,15 @@ the course programme for this chapter: point-like and isothermal lenses, lens po
 ## the basic physics
 
 light bending by mass $M$ at impact parameter $b$ (Einstein 1915):
+
 $$\Delta\phi = \frac{4GM}{c^2 b}$$
 
 twice the Newtonian-expected value due to gravitational time dilation + spatial curvature contributing equally. see [[Light deflection]] for the course derivation ([2.0]-[2.5]).
 
 for an extended mass distribution at distance $d_L$ from observer + $d_{LS}$ from source, with angular separation $\beta$ (true source position) and $\theta$ (apparent image position), the lens equation:
+
 $$\beta = \theta - \alpha(\theta)$$
+
 with $\alpha(\theta)$ the (reduced) deflection angle due to all the mass. see [[Lens equation and Einstein radius]].
 
 the deflection does not depend on photon energy, so lensing is **achromatic** (notes p. 2.6; Enia Lesson 1, slide 32).

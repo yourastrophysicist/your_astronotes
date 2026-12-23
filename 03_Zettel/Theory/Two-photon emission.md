@@ -6,7 +6,7 @@ title: "Two-photon emission"
 
 ## the H I $2s \to 1s$ case
 
-the H I $2s$ level ($2\,^2S_{1/2}$) is metastable. single-photon decay $2s \to 1s$ would emit a $\lambda 1216$ Å Ly$\alpha$ photon, but this transition is **forbidden** (parity unchanged: both even). decay proceeds via:
+the H I $2s$ level ($2\,{}^2S_{1/2}$) is metastable. single-photon decay $2s \to 1s$ would emit a $\lambda 1216$ Å Ly$\alpha$ photon, but this transition is **forbidden** (parity unchanged: both even). decay proceeds via:
 
 $$\boxed{\, 2s \to 1s + 2\gamma \,}$$
 
@@ -15,6 +15,7 @@ two photons emitted with summed energy $h\nu_1 + h\nu_2 = h\nu({\rm Ly}\alpha) =
 ## the spectrum
 
 since the two photons share the energy, neither has a fixed wavelength. the spectrum is **broad**, peaking around half the Ly$\alpha$ energy ($\sim 1500$ Å):
+
 $$\phi(y) = \frac{6}{\pi}\,y(1-y)\left[\ln\!\frac{1}{y(1-y)} - 0.4\right]$$
 
 where $y = \nu/\nu_{Ly\alpha}$. integrates to two photons per decay.
@@ -42,6 +43,7 @@ the sum gives the **observed UV continuum** of an HII region, used to predict an
 ## quenching at high $n_e$
 
 at high density ($n_e > 10^4$ cm$^{-3}$), collisional **redistribution** depopulates the $2s$ level:
+
 $$2s + e^- \to 2p + e^- \to 1s + Ly\alpha$$
 
 so high-density nebulae have **reduced** 2-photon continuum and **enhanced** Ly$\alpha$ emission. crossover at $n_e \sim 10^4$ cm$^{-3}$. used as a density discriminator in some contexts.

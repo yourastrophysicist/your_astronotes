@@ -13,10 +13,13 @@ with $T = g^{\mu\nu}T_{\mu\nu}$, the trace of stress-energy.
 ## the derivation
 
 start with $G_{\mu\nu} = 8\pi G T_{\mu\nu}$. contract with $g^{\mu\nu}$:
+
 $$g^{\mu\nu}G_{\mu\nu} = R - 2R = -R = 8\pi G T \quad\Rightarrow\quad R = -8\pi G T$$
 
 substitute back into $G_{\mu\nu} = R_{\mu\nu} - \tfrac{1}{2}g_{\mu\nu}R = 8\pi G T_{\mu\nu}$:
+
 $$R_{\mu\nu} - \tfrac{1}{2}g_{\mu\nu}(-8\pi G T) = 8\pi G T_{\mu\nu}$$
+
 $$R_{\mu\nu} = 8\pi G T_{\mu\nu} - 4\pi G g_{\mu\nu}T = 8\pi G\!\left(T_{\mu\nu} - \tfrac{1}{2}g_{\mu\nu}T\right)$$
 
 so we have moved the trace from $G$ to $T$.
@@ -27,15 +30,18 @@ several reasons:
 
 ### vacuum case: $R_{\mu\nu} = 0$
 in vacuum ($T = 0$), the trace-reversed form gives directly:
+
 $$R_{\mu\nu} = 0$$
 
 so vacuum solutions of GR are Ricci-flat. the **Schwarzschild metric**, **Kerr metric**, and pure gravitational waves all satisfy $R_{\mu\nu} = 0$.
 
 ### Newtonian limit
 in the slow-motion, weak-field limit, $T^{00} \approx \rho c^2$ dominates. so $T \approx -\rho c^2$ (because $g_{00} \approx -1$), and:
+
 $$R_{00} \approx 8\pi G(\rho c^2 - \tfrac{1}{2}(-1)(-\rho c^2)) = 4\pi G \rho c^2$$
 
 then $R_{00} \to -2\nabla^2 \Phi$ in the Newtonian limit, giving:
+
 $$\nabla^2 \Phi = 4\pi G \rho$$
 
 **Poisson's equation** of Newtonian gravity. see [[Newtonian limit of GR]] and Q10 - weak-field Ricci scalar.

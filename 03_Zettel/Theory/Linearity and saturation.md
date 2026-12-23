@@ -7,6 +7,7 @@ a CCD pixel responds linearly to incoming photons up to some fraction of its ful
 ## the linear regime
 
 ideally, pixel output (in ADU) is exactly proportional to integrated electrons:
+
 $$N_{\rm ADU} = N_{\rm e^-}/g$$
 
 deviations from this linearity are typically $< 0.5\%$ for $0$ to $\sim 70\%$ of full well, and grow toward saturation. the "linear regime" is conventionally taken to extend to $50\%$ to $70\%$ of full well capacity for safe photometry.
@@ -16,7 +17,9 @@ practical exposure-planning rule: **aim for peak source flux at $\sim 50\%$ of f
 ### linearity correction
 
 if the response is well-characterised, residual non-linearity can be calibrated and removed:
+
 $$N_{\rm e^-, true} = f_{\rm lin}(N_{\rm e^-, obs})$$
+
 typically a low-order polynomial fit. needed for high-precision photometry approaching the well limit.
 
 ## saturation and full-well

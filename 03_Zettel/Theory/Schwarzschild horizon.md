@@ -18,7 +18,9 @@ for a stationary observer outside the horizon, several effects manifest:
 
 ### gravitational time dilation
 clocks at smaller $r$ tick slower. proper time vs coordinate time:
+
 $$d\tau = \sqrt{1 - 2GM/r}\,dt$$
+
 at $r \to 2GM$, $d\tau \to 0$: clocks freeze relative to infinity.
 
 ### infinite redshift

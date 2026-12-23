@@ -26,6 +26,7 @@ the equation says: **given a distribution of matter and energy, here is the spac
 ## the conservation law
 
 the contracted Bianchi identity gives $\nabla^\mu G_{\mu\nu} = 0$ identically. so the geometry side of Einstein's equation is automatically conserved. for the equation to be consistent, the matter side must also be conserved:
+
 $$\nabla^\mu T_{\mu\nu} = 0$$
 
 this is **stress-energy conservation**: the GR generalisation of $\partial_\mu T^{\mu\nu} = 0$ from special relativity. encodes energy + momentum conservation.
@@ -35,7 +36,9 @@ this is **stress-energy conservation**: the GR generalisation of $\partial_\mu T
 Einstein's first attempt: $R_{\mu\nu} = 8\pi G T_{\mu\nu}$. this **fails** because $\nabla^\mu R_{\mu\nu} \ne 0$ in general, but $\nabla^\mu T_{\mu\nu} = 0$ must hold.
 
 fixing this requires the **trace-reversed combination**:
+
 $$G_{\mu\nu} = R_{\mu\nu} - \tfrac{1}{2}g_{\mu\nu}R$$
+
 which by Bianchi is automatically conserved. this is the unique "two-derivative-of-metric" tensor combination that's symmetric, divergence-free, and gives the right Newtonian limit.
 
 ## the constant $8\pi G$
@@ -45,10 +48,13 @@ fixed by demanding the **Newtonian limit**: in the weak-field, slow-motion limit
 ## the equivalent form - trace-reversed
 
 Einstein's equation can be rewritten by contracting with $g^{\mu\nu}$:
+
 $$R - 2R = 8\pi G T \quad\Rightarrow\quad R = -8\pi G T$$
+
 (with $T = g^{\mu\nu}T_{\mu\nu}$, the trace).
 
 substituting:
+
 $$\boxed{\, R_{\mu\nu} = 8\pi G(T_{\mu\nu} - \tfrac{1}{2}g_{\mu\nu}T) \,}$$
 
 this **trace-reversed form** is sometimes more convenient. it shows that:

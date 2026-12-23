@@ -14,6 +14,7 @@ with:
 - $\gamma_{ij}$ = spatial metric of constant curvature.
 
 equivalently in spherical coordinates:
+
 $$ds^2 = -dt^2 + a(t)^2\!\left(\frac{dr^2}{1 - kr^2} + r^2 d\Omega^2\right)$$
 
 with $k$ the **spatial curvature parameter**:
@@ -38,6 +39,7 @@ the scale factor stretches all comoving distances:
 - **proper distance** (instantaneous): $a(t) \Delta x$.
 
 today, $a(t_0) = 1$ by convention. at earlier times, $a < 1$. the **redshift** of a photon emitted at $t_e$ and received now:
+
 $$1 + z = a(t_0)/a(t_e) = 1/a(t_e)$$
 
 so $a$ at any time = $1/(1+z)$ at that time.
@@ -51,7 +53,9 @@ the rate of expansion. at present, $H_0 \approx 67$ to $73$ km/s/Mpc. dimension 
 ## the Friedmann equations
 
 plugging FLRW + a perfect fluid into Einstein's equation gives the **Friedmann equations**:
+
 $$H^2 = \frac{8\pi G}{3}\rho - \frac{k}{a^2}$$
+
 $$\frac{\ddot a}{a} = -\frac{4\pi G}{3}(\rho + 3p)$$
 
 these govern the cosmic evolution. see [[Friedmann equations]].
@@ -59,6 +63,7 @@ these govern the cosmic evolution. see [[Friedmann equations]].
 ## redshift physics
 
 a photon emitted at $t_e$ with wavelength $\lambda_e$ is received at $t_0$ with wavelength $\lambda_0$:
+
 $$\lambda_0/\lambda_e = a(t_0)/a(t_e) = 1 + z$$
 
 so the photon's wavelength expands with the universe. equivalently, the photon **loses energy** by factor $a$, mimicking a "redshift."

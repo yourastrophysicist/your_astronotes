@@ -31,6 +31,7 @@ so a multi-wavelength source produces a sequence of spectra at successively high
 ## order overlap
 
 the danger: at angle $\theta$, multiple wavelengths satisfy the grating equation simultaneously:
+
 $$\rho\sin\theta = 1 \cdot \lambda_1 = 2 \cdot \lambda_2 = 3 \cdot \lambda_3 = \dots$$
 
 so a given pixel contains $\lambda_1$ from $m = 1$ + $\lambda_1/2$ from $m = 2$ + $\lambda_1/3$ from $m = 3$ + .... example: $\lambda_1 = 6000$ Å in $m = 1$ overlaps with $3000$ Å in $m = 2$. need to **block** the unwanted orders.
@@ -42,6 +43,7 @@ solutions:
 ## free spectral range
 
 the wavelength range in a single order before it overlaps with the next:
+
 $$\Delta\lambda_{FSR} = \lambda/m$$
 
 at high $m$ (echelle), the FSR is small and orders pile up densely. needs a cross-disperser. at $m = 1$, FSR $= \lambda$, simpler instrument.

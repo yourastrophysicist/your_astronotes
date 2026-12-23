@@ -7,9 +7,11 @@ in a photoionised nebula, **heating** comes from photoelectrons released during 
 ## the formula
 
 for hydrogen photoionisation, each ionising photon of energy $h\nu$ leaves behind a photoelectron with kinetic energy $E = h\nu - \chi_H$. averaged over the spectrum:
+
 $$\langle E\rangle = \int (h\nu - \chi_H)\,F_\nu/h\nu\,\sigma_\nu\,d\nu / \int F_\nu/h\nu\,\sigma_\nu\,d\nu$$
 
 per unit volume, the heating rate is:
+
 $$G \approx n_H\,\Gamma\,\langle E\rangle\quad\text{erg cm}^{-3}\,\text{s}^{-1}$$
 
 (approximating, full formula has integrals over $\nu$ above threshold and over species).
@@ -49,6 +51,7 @@ beyond hydrogen photoionisation:
 ## balance with cooling
 
 heating is balanced by **cooling** ([[Cooling rate in HII regions]]) at the equilibrium $T_e$:
+
 $$G(T_e) = L(T_e)$$
 
 solving gives the local $T_e$. for typical HII regions, $T_e \approx 7000$ to $14\,000$ K.

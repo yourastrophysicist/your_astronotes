@@ -54,8 +54,11 @@ useful: $1\,\mu$Jy at $\nu = 1$ THz corresponds to $\sim 23.9$ mag (AB).
 ## angular conversions
 
 $$1\,\text{rad} = 206\,265''$$
+
 $$1''= 4.848 \times 10^{-6}\,\text{rad}$$
+
 $$1\,\text{arcmin} = 60'' = 0.01667°$$
+
 $$1\,\text{deg} = 60' = 3600''$$
 
 ## distance / size formulae

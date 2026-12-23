@@ -4,6 +4,7 @@ title: "Malavolta 06 - Python Class Design for Photometry Pipelines"
 ---
 # Malavolta 06 — Python Class Design for Photometry Pipelines
 
+
 > **Prof source**: lecture06_python_classes.pdf (12 pp.)
 
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
@@ -12,6 +13,7 @@ title: "Malavolta 06 - Python Class Design for Photometry Pipelines"
 ---
 
 ## Motivation for Object-Oriented Pipelines
+
 
 Scientific data processing pipelines that handle hundreds or thousands of sequential FITS frames quickly become unmaintainable when written as loose scripts with nested procedural functions. Object-Oriented Programming (OOP) in Python provides:
 - **Encapsulation**: bundling image data arrays, variance maps, centroid coordinates, and photometric measurements into self-contained objects.
@@ -22,6 +24,7 @@ Scientific data processing pipelines that handle hundreds or thousands of sequen
 
 ## Pipeline Class Architecture
 
+
 The reduction architecture is built around modular classes:
 1. `CalibratedFrame`: encapsulates a single calibrated scientific exposure, variance array, and FITS header metadata.
 2. `StarCentroid`: encapsulates cutout generation, marginal fitting, 2D Gaussian fitting, and drift coordinates.
@@ -30,6 +33,7 @@ The reduction architecture is built around modular classes:
 ---
 
 ## Implementation of the AperturePhotometry Class
+
 
 ```python
 import numpy as np
@@ -91,6 +95,7 @@ class AperturePhotometry:
 
 ## Batch Execution and Data Persistence
 
+
 The class is deployed across the complete time series of observations:
 ```python
 import pickle
@@ -122,15 +127,14 @@ with open('photometry_results.pkl', 'wb') as f:
 ---
 
 ## Related Notes
+
+
 - [[Python Class Architecture for Astronomical Pipelines]]
 - [[Malavolta 05 - Local Background Subtraction and Aperture Photometry]]
 - [[Malavolta 07 - Differential Photometry and Atmospheric Detrending]]
 
-
-
 ## Linked References
+
 
 - [[Python Class Architecture for Astronomical Pipelines]]
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

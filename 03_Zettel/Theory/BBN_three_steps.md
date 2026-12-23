@@ -9,12 +9,15 @@ primordial nucleosynthesis happens in three rough steps, each at a different tem
 ## Step 1 - $T \sim 10$ MeV ($t \sim 10^{-2}$ sec)
 
 universe is **radiation-dominated**. relativistic species: photons, $e^\pm$, three light neutrino species, total
+
 $$g_* = 10.75 \quad (T_\nu = T_\gamma)$$
 
 **all weak interactions are efficient**, $\Gamma \gg H$, so $(n/p) = (n/p)_{\rm EQ} \approx 1$ (since $T \gg Q = 1.293$ MeV).
 
 light elements are in NSE but their abundances are *tiny* because $T \gg B_A$ and $\eta$ is small:
+
 $$X_n \approx X_p \approx 0.5$$
+
 $$X_2 \sim 10^{-12}, \quad X_3 \sim 10^{-23}, \quad X_4 \sim 10^{-30}$$
 
 ![bbn-23](../../assets/images/bbn-23.png)
@@ -30,9 +33,11 @@ this is where the action happens.
 just before this, **neutrinos decouple** from the plasma when $\Gamma_w \sim H$ (see [[Decoupling and freeze-out]]).
 
 at $T \sim m_e/3 \sim 0.5$ MeV, **electrons and positrons annihilate**, transferring their entropy to photons but not to the (already decoupled) neutrinos. this raises the photon temperature relative to the neutrino temperature by:
+
 $$\frac{T_\gamma}{T_\nu} = \left(\frac{11}{4}\right)^{1/3} \approx 1.4$$
 
 at around the same epoch ($T \sim 1$ MeV), weak interactions interconverting n and p **freeze out** when $\Gamma_w$ becomes inefficient relative to $H$, so the n/p ratio gets frozen at approximately its equilibrium value at $T_F \sim 0.8$ MeV:
+
 $$\left(\frac{n}{p}\right)_{\rm freeze-out} = e^{-Q/T_F} = e^{-1.293/0.8} \approx \frac{1}{6}$$
 
 → see [[BBN_neutron_proton_ratio]].
@@ -40,7 +45,9 @@ $$\left(\frac{n}{p}\right)_{\rm freeze-out} = e^{-Q/T_F} = e^{-1.293/0.8} \appro
 ![bbn-24](../../assets/images/bbn-24.png)
 
 abundances at this point still tiny:
+
 $$X_n \approx 1/7, \quad X_p \approx 6/7$$
+
 $$X_2 \sim 10^{-12}, \quad X_3 \sim 10^{-23}, \quad X_4 \sim 10^{-28}, \quad X_{12} \sim 10^{-108}$$
 
 (the n/p ratio has shifted from $1/6$ to $\sim 1/7$ due to occasional free neutron decays, with $\tau_{1/2}(n) \approx 610$ s.)
@@ -71,13 +78,15 @@ the relevant reactions:
 their rates $\Gamma = n_A \sigma v$ are low for two reasons:
 1. the abundances of the "fuels" D, $^3$He, $^3$H are still very low ($X_A \sim 10^{-12}$)
 2. the cross-sections $\sigma$ are suppressed by the **Coulomb barrier**:
-$$\sigma \propto \exp\left[-2(A_1 A_2/(A_1 + A_2))^{1/3} Z_1 Z_2\, T_{\rm MeV}^{-1/3}\right]$$
+
+   $$\sigma \propto \exp\left[-2(A_1 A_2/(A_1 + A_2))^{1/3} Z_1 Z_2\, T_{\rm MeV}^{-1/3}\right]$$
 
 ![bbn-28](../../assets/images/bbn-28.png)
 
 once the abundances of D, $^3$He, $^3$H reach order unity at $T_{\rm NUCL} \sim 0.1$ MeV, the reactions become fast enough, and **essentially all the neutrons are bound into $^4$He**, the most tightly bound light species.
 
 mass fraction of $^4$He, assuming all neutrons go into $^4$He:
+
 $$X_4 = \frac{4 n_4}{n_N} \simeq \frac{2(n/p)_{\rm NUCL}}{1 + (n/p)_{\rm NUCL}} \simeq \frac{2(1/7)}{1 + 1/7} = \frac{1}{4} = 25\%$$
 
 ![bbn-29](../../assets/images/bbn-29.png)
@@ -87,9 +96,11 @@ $$X_4 = \frac{4 n_4}{n_N} \simeq \frac{2(n/p)_{\rm NUCL}}{1 + (n/p)_{\rm NUCL}} 
 ## what about D, $^3$He, $^7$Li?
 
 a substantial amount of D and $^3$He is produced in the sense that some is left **unburnt**:
+
 $$D/H \sim {}^3\text{He}/H \sim 10^{-5} \text{ to } 10^{-4}$$
 
 this happens because the rates burning them into $^4$He depend on $\eta$:
+
 $$\Gamma \propto n_{2,3}\, \sigma v \propto X_{2,3}(\eta n_\gamma)\, \sigma v$$
 
 so as $X_2$, $X_3$ decrease (because $^4$He is being made), the rates fall and the reactions freeze out, leaving leftover D and $^3$He.
@@ -97,6 +108,7 @@ so as $X_2$, $X_3$ decrease (because $^4$He is being made), the rates fall and t
 since these rates depend on a power of $\eta$, **higher $\eta$ → faster burning → less unburnt D and $^3$He**.
 
 a small amount of $^7$Li:
+
 $${}^7\text{Li}/H \sim 10^{-10} \text{ to } 10^{-11}$$
 
 via two channels:

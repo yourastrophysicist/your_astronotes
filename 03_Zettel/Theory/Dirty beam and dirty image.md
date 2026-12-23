@@ -9,6 +9,7 @@ the raw output of an aperture-synthesis interferometer, before deconvolution. th
 ## the math
 
 let the visibility be $V(\mathbf u)$ and the sampling function be $S(\mathbf u)$:
+
 $$S(\mathbf u) = \sum_k \delta(\mathbf u - \mathbf u_k)$$
 
 (a sum of delta functions at every measured (u, v) point).
@@ -16,6 +17,7 @@ $$S(\mathbf u) = \sum_k \delta(\mathbf u - \mathbf u_k)$$
 the **measured visibility** is $V_{\rm meas}(\mathbf u) = V(\mathbf u) \cdot S(\mathbf u)$, the true visibility *sampled* by the array.
 
 inverse FT:
+
 $$I_{\rm dirty}(\mathbf l) = \mathcal F^{-1}[V \cdot S] = I_{\rm true}(\mathbf l) * B_{\rm dirty}(\mathbf l)$$
 
 where $B_{\rm dirty}(\mathbf l) = \mathcal F^{-1}[S]$ is the **dirty beam** (sometimes called the **synthesized beam** or **PSF**).

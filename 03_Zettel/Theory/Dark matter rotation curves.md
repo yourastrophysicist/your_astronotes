@@ -50,11 +50,17 @@ and $I_n(y), K_n(y)$ are modified Bessel functions of the first and second kinds
 
 #### Key Mathematical Properties of the Freeman Disk
 - **The Velocity Peak** - Differentiating $v_{\rm disk}(R)$ with respect to $R$ and setting the derivative to zero locates the peak at.
+
   $$R_{\rm max} \approx 2.15 \, R_d$$
+
   with a maximum velocity of.
+
   $$v_{\rm disk, max} \approx 0.88 \sqrt{\frac{G M_{\rm disk}}{R_d}}$$
+
 - **The Keplerian Asymptotic Tail** - For radii $R \gg R_d$ ($y \gg 1$), asymptotic expansions of the Bessel functions ($I_n(y) K_n(y) \to \frac{1}{2y}$) yield.
+
   $$v_{\rm disk}(R) \to \sqrt{\frac{G M_{\rm disk}}{R}} \propto R^{-1/2}$$
+
   The stellar disk alone cannot sustain a flat rotation curve at large radii.
 
 ### 2. The Interstellar Gas Disk

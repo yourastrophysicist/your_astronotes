@@ -3,6 +3,7 @@ layout: "default"
 title: "Boltzmann equation in cosmology"
 ---
 when interactions become slow compared to the Hubble rate, a species departs from thermal equilibrium and its phase-space distribution must be tracked dynamically. the master equation for this is the **Boltzmann equation**:
+
 $$\frac{df}{dt} = C[f]$$
 
 with $f(p, t)$ the phase-space distribution function and $C[f]$ the **collision operator** that accounts for all the relevant interactions.
@@ -18,9 +19,11 @@ in cosmology this is what governs:
 ## the FRW form of $df/dt$
 
 in an expanding universe, the total time derivative includes both the explicit time dependence and the redshifting of momentum:
+
 $$\frac{df}{dt} = \frac{\partial f}{\partial t} - H\, p\, \frac{\partial f}{\partial p}$$
 
 so the Boltzmann equation in FRW becomes:
+
 $$\frac{\partial f}{\partial t} - H\, p\, \frac{\partial f}{\partial p} = C[f]$$
 
 ---
@@ -38,6 +41,7 @@ the LHS is the rate of change of $n$ minus the dilution from expansion ($3Hn$). 
 ## a generic two-particle reaction $1 + 2 \leftrightarrow 3 + 4$
 
 assume thermal kinetic equilibrium so that all species follow Maxwell-Boltzmann velocity distributions. then the collision operator simplifies to:
+
 $$\frac{dn_1}{dt} + 3 H n_1 = -\langle\sigma v\rangle_{12 \to 34}\left[n_1 n_2 - \left(\frac{n_1 n_2}{n_3 n_4}\right)_{\rm EQ} n_3 n_4\right]$$
 
 with $\langle\sigma v\rangle$ the thermally averaged cross-section times relative velocity. the equation says: net rate $\propto$ (forward rate) $-$ (backward rate, balanced by detailed balance).
@@ -51,11 +55,13 @@ out of equilibrium ($\Gamma \lesssim H$), the bracketed term is nonzero, and $n$
 ## application 1 - dark matter freeze-out
 
 for a thermal relic $\chi$ that annihilates into SM particles, $\chi\bar\chi \leftrightarrow X\bar X$:
+
 $$\frac{dn_\chi}{dt} + 3 H n_\chi = -\langle\sigma v\rangle [n_\chi^2 - n_{\chi,{\rm EQ}}^2]$$
 
 at high $T$ ($\Gamma \gg H$), $n_\chi \approx n_{\chi,{\rm EQ}}$ which decreases as $e^{-m_\chi/T}$. at low $T$ ($\Gamma \lesssim H$), the annihilation slows down, and $n_\chi$ "freezes out" at some asymptotic value.
 
 solving gives:
+
 $$\Omega_\chi h^2 \approx \frac{3 \times 10^{-27}\,\text{cm}^3/\text{s}}{\langle\sigma v\rangle}$$
 
 → the **WIMP miracle**. see Dark matter relics - WIMP miracle.
@@ -65,6 +71,7 @@ $$\Omega_\chi h^2 \approx \frac{3 \times 10^{-27}\,\text{cm}^3/\text{s}}{\langle
 ## application 2 - BBN
 
 for primordial nucleosynthesis, we need the Boltzmann equation for *each* nuclear species, with collision terms for all the nuclear reactions among them. this gives a coupled system of ODEs:
+
 $$\frac{d n_A}{dt} + 3 H n_A = \sum_{\rm reactions}\dots$$
 
 solved numerically by codes like PArthENoPE, PRIMAT, AlterBBN. the abundances of D, $^3$He, $^4$He, $^7$Li versus $\eta$ all come out of these calculations. → see [[BBN_predictions]].
@@ -74,6 +81,7 @@ solved numerically by codes like PArthENoPE, PRIMAT, AlterBBN. the abundances of
 ## application 3 - recombination
 
 for the ionization fraction $X_e = n_e/n_b$:
+
 $$\frac{dX_e}{dt} = ...$$
 
 (the **Peebles equation**, simplified version of the Boltzmann equation for hydrogen.) the Saha equation is the equilibrium limit. as recombination proceeds, $X_e$ deviates from Saha and freezes out at $X_e \sim 10^{-3}$. → see [[Saha equation and recombination]].

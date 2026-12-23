@@ -38,15 +38,19 @@ Struve calculated that moving a Jupiter-mass planet to $a = 0.05\text{ AU}$ woul
 ### 1. High-Precision Radial Velocity Reflex Motion
 
 For a star of mass $M_\star$ orbited by a planet of mass $M_p$ at distance $a$ with orbital period $P$, Kepler's Third Law gives:
+
 $$P^2 = \frac{4\pi^2 a^3}{G(M_\star + M_p)}$$
 
 The Keplerian orbital speed of the close-in planet reaches:
+
 $$v_p = \sqrt{\frac{G M_\star}{a}} \approx 29.8\text{ km s}^{-1} \left( \frac{M_\star}{M_\odot} \right)^{1/2} \left( \frac{a}{1\text{ AU}} \right)^{-1/2} \approx 133\text{ km s}^{-1}$$
 
 The parent star executes an orbital reflex around the common barycenter with line-of-sight Doppler semi-amplitude:
+
 $$K = \left( \frac{2\pi G}{P} \right)^{1/3} \frac{M_p \sin i}{(M_\star + M_p)^{2/3}} \frac{1}{\sqrt{1 - e^2}}$$
 
 For a circular orbit ($e = 0$) with $M_\star \approx 1 M_\odot$, $M_p \approx 1 M_{\text{Jup}}$, and $a \approx 0.02 - 0.05\text{ AU}$:
+
 $$K \approx 100 - 200\text{ m s}^{-1}$$
 
 For a super-Jupiter ($M_p \sim 10 M_{\text{Jup}}$), $K$ reaches up to $1 - 2\text{ km s}^{-1}$. Struve pointed out that high-dispersion coudé spectrographs in the 1950s already achieved velocity precisions of $\sim 0.1 - 0.2\text{ km s}^{-1}$, meaning these massive signals were well within reach of contemporary technology.
@@ -56,12 +60,14 @@ For a super-Jupiter ($M_p \sim 10 M_{\text{Jup}}$), $K$ reaches up to $1 - 2\tex
 Struve also recognized that if the orbital plane is oriented edge-on ($\sin i \approx 1$), the planet periodically eclipses the stellar disk.
 
 The geometric transit probability for randomly oriented orbits scales inversely with orbital radius:
+
 $$\mathcal{P}_{\text{tr}} = \frac{R_\star + R_p}{a} \approx \frac{R_\star}{a}$$
 
 - In the Solar System (Jupiter at $5.2\text{ AU}$): $\mathcal{P}_{\text{tr}} \approx \frac{0.00465\text{ AU}}{5.2\text{ AU}} \approx 0.089\%$.
 - For a Hot Jupiter at $0.05\text{ AU}$: $\mathcal{P}_{\text{tr}} \approx \frac{0.00465\text{ AU}}{0.05\text{ AU}} \approx 9.3\%$.
 
 The fractional transit depth is:
+
 $$\delta \equiv \frac{\Delta F}{F} \approx \left( \frac{R_p}{R_\star} \right)^2 \approx \left( \frac{0.1 R_\odot}{1 R_\odot} \right)^2 \approx 0.01 \quad (1\%)$$
 
 A $1\%$ flux dip lasting several hours was comfortably detectable with photoelectric photometers available in the 1950s.

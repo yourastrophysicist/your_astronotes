@@ -21,10 +21,15 @@ tags:
 
 ## The relation
 Southworth, Wheatley and Sams 2007 (MNRAS 379, L11). For a circular orbit seen edge-on the slope of the RV curve at conjunction is the star's acceleration,
+
 $$\frac{dv_r}{dt} = \frac{2\pi K}{P} = \frac{GM_p}{a^2} = g_p\,\frac{R_p^2}{a^2},$$
+
 so
+
 $$\frac{2\pi K}{P} = g_p\left(\frac{R_p}{R_\star}\right)^2\left(\frac{R_\star}{a}\right)^2.$$
+
 In general
+
 $$g_p = \frac{2\pi}{P}\,\frac{\sqrt{1-e^2}\,K}{(R_p/a)^2\sin i}.$$
 
 ## Where each piece comes from
@@ -35,6 +40,7 @@ $$g_p = \frac{2\pi}{P}\,\frac{\sqrt{1-e^2}\,K}{(R_p/a)^2\sin i}.$$
 
 ## Derivation
 $K = 2\pi a M_p\sin i/(P M_\star\sqrt{1-e^2})$ for $M_p \ll M_\star$, and $GM_\star = 4\pi^2a^3/P^2$. Then
+
 $$g_p = \frac{GM_p}{R_p^2} = \frac{GM_\star}{R_p^2}\,\frac{K P\sqrt{1-e^2}}{2\pi a\sin i} = \frac{2\pi}{P}\,\frac{\sqrt{1-e^2}\,K}{(R_p/a)^2\sin i}.$$
 
 ## Why it matters
@@ -44,7 +50,9 @@ $$g_p = \frac{GM_p}{R_p^2} = \frac{GM_\star}{R_p^2}\,\frac{K P\sqrt{1-e^2}}{2\pi
 
 ## From surface gravity to bulk density
 Once $R_\star$ is inferred from stellar models or from stellar angular diameter and Gaia parallax, $R_p = (R_p/R_\star)R_\star$ gives the planetary bulk density (1 Dec p. 7),
+
 $$\rho_p = \frac{3g_p}{4\pi G R_p}.$$
+
 Note that 1 Dec p. 5 omits the $4\pi/3$ factor and writes $R_\star = \theta/\pi$, giving $\rho_p = \frac{g_p\pi}{G\theta}(R_\star/R_p)$; p. 7 prints the exact relation.
 
 ---

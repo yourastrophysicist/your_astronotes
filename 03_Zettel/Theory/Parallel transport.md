@@ -7,9 +7,11 @@ title: "Parallel transport"
 ## the definition
 
 a vector $V^\mu$ is parallel-transported along a curve $x^\mu(\lambda)$ if its **covariant derivative along the curve vanishes**:
+
 $$\frac{DV^\mu}{d\lambda} \equiv \dot x^\nu \nabla_\nu V^\mu = \dot x^\nu \partial_\nu V^\mu + \Gamma^\mu{}_{\nu\rho}\dot x^\nu V^\rho = 0$$
 
 equivalently:
+
 $$\dot V^\mu + \Gamma^\mu{}_{\nu\rho}\dot x^\nu V^\rho = 0$$
 
 with the dot meaning $d/d\lambda$. the Christoffel correction is the price of using coordinates on a curved manifold.
@@ -33,6 +35,7 @@ for a curve $x^\mu(\lambda)$ with parametrisation, the equation $\dot V^\mu + \G
 ## connection to the geodesic equation
 
 a curve $x^\mu(\lambda)$ is a **geodesic** iff its tangent vector $\dot x^\mu$ is parallel-transported along itself:
+
 $$\dot x^\nu \nabla_\nu \dot x^\mu = 0 \quad\Leftrightarrow\quad \ddot x^\mu + \Gamma^\mu{}_{\nu\rho}\dot x^\nu\dot x^\rho = 0$$
 
 this is the "auto-parallel" definition of geodesic: a curve whose tangent is parallel-transported. equivalent to the "extremal proper time" definition (for the Levi-Civita connection).
@@ -40,6 +43,7 @@ this is the "auto-parallel" definition of geodesic: a curve whose tangent is par
 ## connection to metric compatibility
 
 [[Metric compatibility]] $\nabla g = 0$ implies that **inner products are preserved** under parallel transport:
+
 $$\frac{d}{d\lambda}(g_{\mu\nu}V^\mu W^\nu) = 0$$
 
 so two vectors parallel-transported along the same curve maintain their relative angle and magnitudes.
@@ -49,6 +53,7 @@ consequence: a unit timelike vector parallel-transported stays a unit timelike v
 ## holonomy and the Riemann tensor
 
 parallel-transport a vector around an infinitesimal closed loop. the change in the vector is proportional to the area enclosed times the Riemann tensor:
+
 $$\delta V^\mu \approx -R^\mu{}_{\nu\rho\sigma}V^\nu A^{\rho\sigma}$$
 
 with $A^{\rho\sigma}$ the antisymmetric area tensor of the loop. so the **Riemann tensor is the curvature of the connection**, measured by holonomy.

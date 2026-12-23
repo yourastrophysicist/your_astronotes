@@ -4,6 +4,7 @@ title: "Lesson 01 - Linux Environment and Scientific Python Setup"
 ---
 # Lesson 01 — Linux Environment and Scientific Python Setup
 
+
 > **Prof source**: Lesson 01 - Linux and Python Introduction.pdf (21 slides)
 
 *Astrophysics Laboratory 2, Prof. Luca Malavolta*  
@@ -13,9 +14,12 @@ title: "Lesson 01 - Linux Environment and Scientific Python Setup"
 
 ## The Scientific Computing Environment
 
+
 Modern observational astrophysics relies heavily on Unix-like operating systems (Linux, macOS) and the scientific Python ecosystem. Reproducible data reduction pipelines require structured terminal workflows, version control, and isolated virtual environments.
 
 ### Core Shell Commands and Filesystem Navigation
+
+
 - `~`: shorthand for the user home directory (`/home/username`)
 - `.`: current working directory
 - `..`: parent directory
@@ -35,6 +39,7 @@ Italian keyboard terminal shortcuts:
 
 ## Environment Management with Conda
 
+
 To prevent package dependency conflicts, all lab pipelines run inside an isolated Conda environment:
 
 ```bash
@@ -49,6 +54,7 @@ conda install numpy scipy matplotlib astropy jupyter ipykernel
 ```
 
 ### Specialized Exoplanet and Photometry Packages
+
 
 The exoplanet transit modeling and Bayesian sampling pipeline requires specific specialized packages installed via `pip`:
 
@@ -72,6 +78,7 @@ Package roles:
 
 ## Python Coding Standards for Astrophysics Pipelines
 
+
 Pipeline code in this course follows strict modular guidelines:
 1. Vectorization over explicit loops: use NumPy array broadcasting and vector operations for pixel manipulation
 2. Explicit memory management: avoid loading large series of 2D image arrays into memory simultaneously; process frames iteratively or use memory mapping (`memmap=True` in `fits.open`)
@@ -81,14 +88,13 @@ Pipeline code in this course follows strict modular guidelines:
 ---
 
 ## Related Notes
+
+
 - [[Lesson 00 - Course Overview and Research Methodology]]
 - [[Python Class Architecture for Astronomical Pipelines]]
 - [[Science Frame Calibration and Variance Propagation]]
 
-
-
 ## Linked References
 
+
 - [[Astrophysics_Laboratory_2_MOC]]
-
-

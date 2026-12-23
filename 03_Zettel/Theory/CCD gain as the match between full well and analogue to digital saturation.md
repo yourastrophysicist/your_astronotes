@@ -25,21 +25,30 @@ tags:
 - **Digital saturation.** An A/D converter with $n$ bits gives at most $2^{n}$ numbers. With 16 bits the counts stop at $65\,536$ whatever the charge is.
 
 ## The gain
+
 $$N_{e} = g\,N_{\rm ADU}, \qquad g\ [e^-/\text{ADU}]$$
+
 A good setup makes the two limits coincide,
+
 $$g \simeq \frac{N_{\rm FW}}{2^{n}}, \qquad \frac{10^{5}}{65\,536} \approx 1.5\ e^-/\text{ADU},$$
+
 which is why scientific CCDs today have gains between 1 and 2.
 
 ## The trade-off
 - With few bits (the first systems, 12 bit, 4096 levels) one has to assign many electrons to one ADU to cover the full well, for example $g = 10^{5}/4096 \approx 24\ e^-/\text{ADU}$. Then the electrons are no longer counted one by one and precision is lost. The quantisation error is $g/\sqrt{12}$ electrons.
 - With $g \approx 1$ and few bits the converter saturates long before the pixel does and the bright end is wasted.
 - The **dynamic range** is the ratio of the largest to the smallest measurable signal,
-$$\mathrm{DR} = \frac{\min(N_{\rm FW},\ g\,2^{n})}{\sigma_{\rm RON}}.$$
+
+  $$\mathrm{DR} = \frac{\min(N_{\rm FW},\ g\,2^{n})}{\sigma_{\rm RON}}.$$
 
 ## From ADU back to photons
+
 $$N_{\gamma}(\lambda) = \frac{g\,N_{\rm ADU}}{\mathrm{QE}(\lambda)}$$
+
 The gain turns counts into electrons and the quantum efficiency turns electrons into photons, which is the link between the numbers in the image and the luminosity of the star. Poisson errors must be computed on **electrons**, never on ADU,
+
 $$\sigma_{\rm ADU} = \frac{\sqrt{g\,N_{\rm ADU}}}{g} = \sqrt{\frac{N_{\rm ADU}}{g}}.$$
+
 The reduction software needs $g$, the read noise and the saturation level as inputs.
 
 ---

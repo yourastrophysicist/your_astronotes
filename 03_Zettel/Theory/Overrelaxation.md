@@ -9,6 +9,7 @@ an acceleration trick for [[Relaxation method\|relaxation]] iterations and for [
 $$x_{n+1} = x_n + \omega (g(x_n) - x_n)$$
 
 equivalently
+
 $$x_{n+1} = (1 - \omega) x_n + \omega g(x_n)$$
 
 if the iteration converges with rate $\lvert g'(x^\ast)\rvert$ slowly approaching 1, overrelaxation can accelerate it dramatically by canceling the leading error mode.

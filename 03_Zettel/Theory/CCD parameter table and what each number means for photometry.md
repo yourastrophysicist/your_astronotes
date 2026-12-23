@@ -36,14 +36,18 @@ tags:
 
 ## Dark current in the words of the lecture
 The silicon atoms of the crystal vibrate because the device is not at absolute zero. The warmer the CCD, the more often this thermal energy frees an electron. That electron is collected by the pixel and **cannot be told apart** from a photoelectron. An image taken with no light still has counts, and they grow about linearly with the exposure time,
+
 $$N_{\rm dark} = D(T)\,t_{\rm exp}, \qquad D(T) \propto T^{3/2}\exp\!\left(-\frac{E_g}{2 k_B T}\right), \qquad \sigma_{\rm dark} = \sqrt{N_{\rm dark}}.$$
+
 The mean is subtracted. Its Poisson noise stays.
 
 ## Linearity in the words of the lecture
 One photon gives one electron (times the QE) only in a limited range. At very low flux the pixel may fail to deliver the electron, at very high flux electrons are lost. Photographic plates and the first CCDs were linear over a very narrow range of brightness, which was a major problem. Modern CCDs are linear almost up to the full well and the small residual is easy to correct.
 
 ## Putting it together
+
 $$N_\gamma = \frac{g\,(N_{\rm ADU} - \text{bias}) - D\,t_{\rm exp}}{\mathrm{QE}(\lambda)}, \qquad \sigma_{e}^{2} = N_{\star} + n_{\rm pix}\left(N_{\rm sky} + N_{\rm dark} + \sigma_{\rm RON}^{2}\right)$$
+
 The first relation ties the number in the image to the photons from the star, the second is the error budget of [[The CCD equation]].
 
 ## Two uses

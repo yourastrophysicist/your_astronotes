@@ -4,6 +4,7 @@ title: "01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations"
 ---
 # Plausible Reasoning, Cox Theorem, and Bayesian Foundations
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -13,6 +14,7 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
 ## The Problem of Inference in Physical Sciences
 
+
 Physical sciences operate by confronting theoretical hypotheses with empirical observations. In astronomical and cosmological contexts, this confrontation exhibits distinct structural challenges. Unlike laboratory physics, where experiments can be repeated under identical controlled settings, observational cosmology deals with a single unique realization of the observable universe. We cannot re-run the Big Bang to observe the distribution of alternative outcomes. Every observation arrives burdened with instrumental noise, cosmic variance, selection effects, and incomplete sky coverage.
 
 The central problem is inverse inference. Given an observed dataset $D$ (such as temperature anisotropies in the cosmic microwave background or spatial coordinates of galaxies in a redshift survey), what mathematical framework allows us to make quantitative, consistent, and truth-tracking statements regarding underlying physical parameters $\theta$ or cosmological models $M$?
@@ -20,6 +22,7 @@ The central problem is inverse inference. Given an observed dataset $D$ (such as
 ---
 
 ## Aristotelian Deductive Logic and Its Boundaries
+
 
 Classical formal logic, structured from Aristotle through Boole, operates entirely within the binary realm of certainty. Let $A$ and $B$ denote classical propositions that evaluate either strictly to True (1) or strictly to False (0).
 
@@ -39,11 +42,13 @@ The objective of plausible reasoning is to construct an extension of classical b
 
 ## The Desiderata of Richard T. Cox (1946)
 
+
 Richard T. Cox set out to determine whether any system of plausible reasoning that satisfies basic requirements of common sense must necessarily be isomorphic to classical mathematical probability theory.
 
 Cox formulated three foundational qualitative desiderata (or axioms of consistency).
 
 ### Desideratum 1. Representation of Plausibility by Real Numbers
+
 
 The degree of plausibility associated with a proposition must be represented by a single real number. If proposition $A$ is more plausible than proposition $B$ given background information $I$, then their real-valued assignments must satisfy
 
@@ -53,9 +58,11 @@ This implies that plausibility assignments possess a complete transitive orderin
 
 ### Desideratum 2. Qualitative Correspondence with Common Sense
 
+
 As the evidence supporting the truth of a proposition increases, the numerical plausibility assigned to that proposition must increase continuously and monotonically. Furthermore, in the limiting case where a proposition becomes definitively true or false, the algebra of plausibilities must reduce smoothly to classical Boolean deductive logic.
 
 ### Desideratum 3. Structural and Internal Consistency
+
 
 Internal consistency demands that if a conclusion can be arrived at through multiple valid reasoning pathways, every pathway must yield the exact same numerical plausibility assignment. Plausibility cannot depend on the arbitrary order in which equivalent pieces of background information or data are introduced.
 
@@ -65,9 +72,11 @@ Furthermore, equivalent states of knowledge must be represented by identical num
 
 ## Mathematical Derivation of the Product and Sum Rules
 
+
 From these minimal desiderata, Cox demonstrated that the algebraic rules governing plausible reasoning are uniquely fixed up to an arbitrary monotonic rescaling.
 
 ### The Product Rule
+
 
 Consider the joint proposition $AB$, representing the assertion that both proposition $A$ and proposition $B$ are true simultaneously, conditional on background knowledge $I$.
 
@@ -103,6 +112,7 @@ This is the standard product rule of probability theory.
 
 ### The Sum Rule
 
+
 Next, consider the negation of a proposition, denoted $\bar{A}$, which asserts that $A$ is false.
 
 The plausibility of the negation $\bar{A} \mid I$ must depend purely on the plausibility of the assertion $A \mid I$. Therefore, there must exist a continuous, monotonically decreasing function $S(x)$ such that
@@ -133,11 +143,13 @@ where $A + B$ denotes the logical disjunction ($A$ or $B$).
 
 ### Significance of Cox's Theorem
 
+
 Cox's theorem provides an epistemological justification for Bayesian probability. Probability is not merely the asymptotic limiting frequency of outcomes in an imaginary ensemble of infinite repetitions. Probability is the unique, mathematically consistent extension of Boolean deductive logic to situations involving incomplete information. Any quantitative system for reasoning under uncertainty that violates the rules of probability calculus will inevitably exhibit internal contradictions or fall victim to Dutch book betting paradoxes.
 
 ---
 
 ## Bayes' Theorem and Its Structural Anatomy
+
 
 From the symmetry of the product rule for propositions $A$ and $B$
 
@@ -155,17 +167,21 @@ Every component of this equation carries a distinct physical meaning.
 
 ### The Prior Distribution $p(\theta \mid M)$
 
+
 The prior probability density, often denoted $\pi(\theta)$, quantifies the state of knowledge regarding parameter $\theta$ before the dataset $D$ is analyzed. It encapsulates physical constraints (such as positive masses, bounded sound horizons, or temperature non-negativity), theoretical limits, and previous independent experimental results (such as using local distance ladder measurements to inform Hubble constant priors in high-redshift analyses).
 
 ### The Likelihood Function $p(D \mid \theta, M)$
+
 
 The likelihood, written $\mathcal{L}(\theta) \equiv p(D \mid \theta, M)$, represents the forward probability of obtaining the observed dataset $D$ assuming parameter values $\theta$ and model $M$. The likelihood incorporates the physical generative model of the cosmos, the transfer function of the instrument, beam convolutions, noise covariance matrices, and observational selection masks. It is a function of the parameters $\theta$ for fixed data $D$, although it is not a probability distribution over $\theta$ (its integral over $\theta$ does not generally equal 1).
 
 ### The Posterior Distribution $p(\theta \mid D, M)$
 
+
 The posterior probability density function represents the complete updated state of knowledge regarding $\theta$ after taking into account both the prior information and the observational dataset $D$. All scientific inferences, parameter constraints, error bars, and correlations are derived directly from the posterior.
 
 ### The Bayesian Evidence (Marginal Likelihood) $p(D \mid M)$
+
 
 The denominator $\mathcal{Z} \equiv p(D \mid M)$ is obtained by integrating the numerator over the entire continuous parameter space $\Omega_\theta$
 
@@ -185,9 +201,11 @@ However, when comparing distinct physical models $M_1$ and $M_2$ (for example, f
 
 ## Frequentist versus Bayesian Interpretations
 
+
 The philosophical divide between frequentist and Bayesian schools centers on the definition of probability itself.
 
 ### Frequentist Paradigm
+
 
 In the frequentist approach, probability is defined strictly as the long-run limiting frequency of an event occurring in an infinite sequence of identical, independent, hypothetical repeated trials
 
@@ -200,6 +218,7 @@ Under this definition
 
 ### Bayesian Paradigm
 
+
 In the Bayesian approach, probability is defined as a measure of degree of belief or plausibility of a proposition given incomplete information.
 
 Under this definition
@@ -210,6 +229,7 @@ Under this definition
 ---
 
 ## Recursive Bayesian Updating
+
 
 A powerful operational property of Bayes' theorem is its capacity for sequential updating as new data arrive over time.
 
@@ -231,6 +251,7 @@ This proves that updating beliefs sequentially step by step produces the exact s
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals]] - Likelihood derivation and credible regions
 - [[04_Frequentist_vs_Bayesian_Inference_and_Confidence_Intervals]] - Neyman constructions, coverage, and stopping rule paradoxes
@@ -240,17 +261,14 @@ This proves that updating beliefs sequentially step by step produces the exact s
 - [[Homework 02 - Two politicians and sequential testimony]] - Recursive likelihood-ratio updating with unreliable testimony
 - [[Homework 03 - Bacillum Bayesianum and the base rate]] - Diagnostic testing and the base rate fallacy
 
-
 ## Lecture Visuals & Theoretical Slides
+
 
 ![astrostat liguori p02](../../../assets/images/astrostat_liguori_p02.png)
 *Chapter 1, the basics of Bayesian statistics. Cox's desiderata, the sum and product rules, Bayes' theorem and marginalisation (Section 1.0.2). Source: notes_liguori_astrostatistics.pdf, p. 2.*
 
-
-
 ## Linked References
+
 
 - [[Cox theorem and probability as extended logic]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

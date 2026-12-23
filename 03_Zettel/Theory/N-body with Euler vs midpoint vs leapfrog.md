@@ -11,18 +11,27 @@ the canonical demonstration in computational astrophysics: integrate a Kepler or
 for the equation $\ddot{\mathbf{r}} = \mathbf{a}(\mathbf{r})$ with $\mathbf{a} = -GM\hat{\mathbf{r}}/r^2$ (Kepler):
 
 **Euler** (1st order, *not* symplectic):
+
 $$\mathbf{r}_{n+1} = \mathbf{r}_n + h \mathbf{v}_n$$
+
 $$\mathbf{v}_{n+1} = \mathbf{v}_n + h \mathbf{a}(\mathbf{r}_n)$$
 
 **Midpoint** (RK2, 2nd order, *not* symplectic):
+
 $$\mathbf{r}_{n+1/2} = \mathbf{r}_n + \tfrac{h}{2} \mathbf{v}_n$$
+
 $$\mathbf{v}_{n+1/2} = \mathbf{v}_n + \tfrac{h}{2} \mathbf{a}(\mathbf{r}_n)$$
+
 $$\mathbf{r}_{n+1} = \mathbf{r}_n + h \mathbf{v}_{n+1/2}$$
+
 $$\mathbf{v}_{n+1} = \mathbf{v}_n + h \mathbf{a}(\mathbf{r}_{n+1/2})$$
 
 **Leapfrog** (DKD form, 2nd order, **symplectic**):
+
 $$\mathbf{r}_{n+1/2} = \mathbf{r}_n + \tfrac{h}{2} \mathbf{v}_n$$
+
 $$\mathbf{v}_{n+1} = \mathbf{v}_n + h \mathbf{a}(\mathbf{r}_{n+1/2})$$
+
 $$\mathbf{r}_{n+1} = \mathbf{r}_{n+1/2} + \tfrac{h}{2} \mathbf{v}_{n+1}$$
 
 note the structural similarity between midpoint and leapfrog. the *sequence of operations* is what makes leapfrog symplectic and midpoint not. specifically: leapfrog updates $\mathbf{v}$ using $\mathbf{a}$ at the half-step *position*, then uses the *new* $\mathbf{v}$ to advance $\mathbf{r}$. midpoint uses the *original* $\mathbf{v}_n$ to advance $\mathbf{r}$ to $t + h$.

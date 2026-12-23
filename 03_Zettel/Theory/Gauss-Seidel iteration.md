@@ -9,9 +9,11 @@ an *iterative* method for solving $A\mathbf{x} = \mathbf{b}$. instead of factori
 ## the idea
 
 write the linear system row by row:
+
 $$A_{ii} x_i + \sum_{j \neq i} A_{ij} x_j = b_i$$
 
 solve for $x_i$:
+
 $$x_i = \frac{1}{A_{ii}}\left(b_i - \sum_{j \neq i} A_{ij} x_j\right)$$
 
 if I knew the $x_j$ for $j \neq i$, I could compute $x_i$ exactly. I don't, but I have a guess. so I update each $x_i$ using the latest available values of the other components, sweep through $i = 1, 2, \ldots, N$, and repeat.
@@ -24,7 +26,7 @@ $$x_i^{(k+1)} = \frac{1}{A_{ii}}\left(b_i - \sum_{j < i} A_{ij} x_j^{(k+1)} - \s
 
 note the *latest* $x_j$ are used: components below $i$ use the new value already computed in this sweep. that is what distinguishes Gauss-Seidel from Jacobi (which uses only old values).
 
-stop when $\\lvert \mathbf{x}^{(k+1)} - \mathbf{x}^{(k)}\\rvert < \epsilon$ for some tolerance.
+stop when $\\\\lvert \mathbf{x}^{(k+1)} - \mathbf{x}^{(k)}\\\\rvert < \epsilon$ for some tolerance.
 
 ## python implementation
 

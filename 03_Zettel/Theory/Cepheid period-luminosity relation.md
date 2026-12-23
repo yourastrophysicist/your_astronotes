@@ -11,12 +11,15 @@ $$\boxed{\, M_V = a + b\,\log_{10} P(\text{days}) \,}$$
 with modern HST + Gaia + LMC EB calibrations: $b \approx -2.78$, $a \approx -1.35$. so a $10$-day Cepheid has $M_V \approx -4.1$, and a $30$-day has $M_V \approx -5.5$.
 
 the Wesenheit magnitude (extinction-corrected):
+
 $$W = m_X - R(m_Y - m_Z)$$
+
 with R chosen to make the index dust-insensitive (e.g. for HST $W = m_F555W - 2.45(m_F555W - m_F814W)$). Wesenheit relations have intrinsic scatter $\sim 0.1$ mag, much tighter than V-band PL.
 
 ## physical origin
 
 stellar pulsation period scales with the dynamical (free-fall) timescale:
+
 $$P \propto \rho^{-1/2}$$
 
 since $L \propto R^2 T^4$ and $M \propto \rho R^3$, $P$ depends on $L, T_{\rm eff}, M$. pulsating Cepheids occupy a narrow **instability strip** in the HR diagram (a near-vertical band at $T_{\rm eff} \approx 6000$ K spanning a range of luminosities). along the strip, $L$ correlates tightly with period.

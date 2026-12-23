@@ -11,12 +11,15 @@ a beautifully classical (pre-GR) way to derive the Friedmann equation: just Newt
 consider a homogeneous, isotropic universe filled with non-relativistic matter of density $\rho$. by symmetry, pick any point as the center. by Birkhoff's theorem (which Newton effectively knew), only the matter *inside* a spherical shell of radius $r$ contributes to the gravitational force on the shell.
 
 a test mass $m$ on the shell experiences gravity:
+
 $$F = -\frac{G M(<r) m}{r^2}, \qquad M(<r) = \frac{4\pi}{3} r^3 \rho$$
 
 so its equation of motion:
+
 $$\ddot r = -\frac{4\pi G}{3} \rho\, r$$
 
 now use the cosmological principle: physical distance scales as $r(t) = a(t) r_0$ for comoving radius $r_0$. dividing by $r$:
+
 $$\frac{\ddot a}{a} = -\frac{4\pi G}{3}\rho$$
 
 → this is the **acceleration equation** for matter in Newtonian cosmology.
@@ -26,15 +29,19 @@ $$\frac{\ddot a}{a} = -\frac{4\pi G}{3}\rho$$
 ## the energy integral
 
 multiply by $\dot a/a$ and integrate. using $\rho \propto a^{-3}$ for matter (i.e. $\rho a^3 = \rho_0 a_0^3 =$ const):
+
 $$\frac{d}{dt}\left[\frac{1}{2}\dot a^2\right] = -\frac{4\pi G}{3} \rho_0 a_0^3 \cdot \dot a/a^2$$
 
 integrating once:
+
 $$\frac{1}{2}\dot a^2 = \frac{4\pi G \rho_0 a_0^3}{3 a} + \text{const}$$
 
 calling the integration constant $-\tfrac12 k c^2$:
+
 $$\boxed{\,\dot a^2 = \frac{8\pi G \rho_0 a_0^3}{3} \cdot \frac{1}{a} - k c^2\,}$$
 
 or, dividing by $a^2$:
+
 $$\boxed{\,H^2 = \left(\frac{\dot a}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{k c^2}{a^2}\,}$$
 
 → the **Friedmann equation**, in its most familiar form.
@@ -49,7 +56,9 @@ the integration constant $k$ is interpreted as **spatial curvature** in the GR d
 - $k < 0$ ($E > 0$): unbound, expansion forever — open
 
 the **critical density**
+
 $$\rho_{\rm crit} = \frac{3 H^2}{8\pi G}$$
+
 is the density that makes a flat universe at any given $H$.
 
 ---

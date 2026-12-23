@@ -20,7 +20,9 @@ tags:
 
 ## The four numbers per planet
 For a planet of radius $R_p$ on a circular orbit of radius $a$ and period $P$ around the Sun,
+
 $$\delta = \left(\frac{R_p}{R_\odot}\right)^2,\qquad p_{\rm tra} = \frac{R_\odot}{a},\qquad T \simeq \frac{P}{\pi}\frac{R_\odot}{a}\ (b=0),\qquad \frac{T}{P} \simeq \frac{R_\odot}{\pi a}.$$
+
 Since $P \propto a^{3/2}$, $T \propto a^{1/2}$ and $p_{\rm tra}, T/P \propto a^{-1}$.
 
 | planet | $\Delta I/I$ | Prob. | $N$ | $\tau$ (hrs) | $f_{\rm orbit}$ |

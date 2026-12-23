@@ -27,6 +27,7 @@ tags:
 
 ## Normalisation
 Subtract the bias $B_i$ from the flat $F_i$ and divide by the mean, so that the average pixel is 1,
+
 $$f_i = \frac{F_i - B_i}{\langle F - B \rangle}, \qquad \langle f \rangle = 1 .$$
 
 | value of $f_i$ | meaning |
@@ -38,7 +39,9 @@ $$f_i = \frac{F_i - B_i}{\langle F - B \rangle}, \qquad \langle f \rangle = 1 .$
 A value above 1 is not an efficiency above 100%. It is relative to the mean, an arithmetic consequence of forcing the average to 1.
 
 ## The correction
+
 $$S_i^{\rm corr} = \frac{S_i - B_i}{f_i}$$
+
 After this division all the stars are on the same level whatever pixel they fell on. That is needed for absolute photometry and for differential photometry, where target and comparison stars sit on different pixels.
 
 ## Why the same filter
@@ -52,7 +55,9 @@ After this division all the stars are on the same level whatever pixel they fell
 
 ## The flat has its own error
 A flat is a true exposure, so it has photon noise. Flats are bias subtracted, averaged and then normalised, and the error of the master flat goes into every corrected pixel,
+
 $$\left(\frac{\sigma_{S^{\rm corr}}}{S^{\rm corr}}\right)^{2} = \frac{\sigma_{S-B}^{2}}{(S-B)^{2}} + \frac{\sigma_{f}^{2}}{f^{2}} .$$
+
 With flats of $30\,000\ e^-$ per pixel and 30 frames, $\sigma_f/f = 1/\sqrt{30 \times 30\,000} \approx 0.1\%$.
 
 ---

@@ -17,16 +17,21 @@ this is why the CMB inventory is so clean. one number ($T_0$) and a few integral
 ## from phase space to number density
 
 a photon gas at temperature $T$ has occupation number
+
 $$f(\nu) = \frac{1}{e^{h\nu/k_BT} - 1}$$
+
 which counts how many photons sit in a given quantum state of frequency $\nu$. to go from "states" to "photons per cubic centimetre," I weight by the density of states.
 
 momentum-space volume element, with the $g = 2$ photon polarisations:
+
 $$dn = g \cdot \frac{4\pi p^2\, dp}{(2\pi\hbar)^3}\, f(p)$$
 
 photons satisfy $E = pc$, so $p = h\nu/c$ and $dp = (h/c)\, d\nu$. swap variables:
+
 $$\frac{dn}{d\nu} = \frac{8\pi\nu^2}{c^3}\, \frac{1}{e^{h\nu/k_BT} - 1}$$
 
 this is the **photon number spectrum**, photons per unit volume per unit frequency. multiplying by $h\nu$ gives the **energy spectrum** (the Planck $u_\nu$), and multiplying by $c/4\pi$ gives the specific intensity $I_\nu$ that radiometers actually measure. the three live in the same family:
+
 $$I_\nu = \frac{c}{4\pi} h\nu\, \frac{dn}{d\nu} = \frac{2h\nu^3}{c^2}\, \frac{1}{e^{h\nu/k_BT} - 1}$$
 
 now I integrate.
@@ -40,12 +45,15 @@ now I integrate.
 $$n_\gamma = \int_0^\infty \frac{8\pi\nu^2}{c^3}\, \frac{1}{e^{h\nu/k_BT} - 1}\, d\nu$$
 
 substitute $x = h\nu/k_BT$:
+
 $$n_\gamma = \frac{8\pi}{c^3}\left(\frac{k_BT}{h}\right)^3 \int_0^\infty \frac{x^2}{e^x - 1}\, dx$$
 
 the integral is a Bose-Einstein moment. using the geometric series $1/(e^x-1) = \sum_{n=1}^\infty e^{-nx}$:
+
 $$\int_0^\infty \frac{x^2}{e^x - 1}\, dx = \sum_{n=1}^\infty \int_0^\infty x^2 e^{-nx}\, dx = \sum_{n=1}^\infty \frac{2}{n^3} = 2\zeta(3)$$
 
 so
+
 $$n_\gamma = \frac{16\pi\zeta(3)}{c^3}\left(\frac{k_BT}{h}\right)^3 = \frac{2\zeta(3)}{\pi^2}\left(\frac{k_BT}{\hbar c}\right)^3$$
 
 (using $h = 2\pi\hbar$ to flip the $\pi$ powers around). this is exactly the boson formula in [[Number density and energy density at thermal equilibrium]] with $g = 2$.
@@ -55,18 +63,23 @@ $$n_\gamma = \frac{16\pi\zeta(3)}{c^3}\left(\frac{k_BT}{h}\right)^3 = \frac{2\ze
 $$\rho_\gamma = \int_0^\infty h\nu \cdot \frac{8\pi\nu^2}{c^3}\, \frac{1}{e^{h\nu/k_BT} - 1}\, d\nu = \frac{8\pi h}{c^3}\int_0^\infty \frac{\nu^3}{e^{h\nu/k_BT} - 1}\, d\nu$$
 
 same substitution:
+
 $$\rho_\gamma = \frac{8\pi}{c^3 h^3}(k_BT)^4 \int_0^\infty \frac{x^3}{e^x - 1}\, dx$$
 
 the new Bose moment, by the same trick:
+
 $$\int_0^\infty \frac{x^3}{e^x - 1}\, dx = \sum_{n=1}^\infty \frac{6}{n^4} = 6\zeta(4) = \frac{\pi^4}{15}$$
 
 (using $\zeta(4) = \pi^4/90$, the $1735$ Euler result.) so
+
 $$\rho_\gamma = \frac{8\pi^5}{15 c^3 h^3}(k_BT)^4 = \frac{\pi^2}{15}\, \frac{(k_BT)^4}{(\hbar c)^3}$$
 
 ### sanity check, Stefan-Boltzmann
 
 the radiation flux out of a blackbody surface is $F = \sigma_{SB} T^4$, with $\sigma_{SB} = \pi^2 k_B^4/(60 \hbar^3 c^2)$. its relation to the energy density is $F = (c/4)\rho_\gamma$, giving
+
 $$\rho_\gamma = \frac{4\sigma_{SB}}{c}T^4 = a_{\rm rad}T^4$$
+
 with $a_{\rm rad} = \pi^2 k_B^4/(15\hbar^3 c^3)$, the radiation constant. exactly what I just derived. (see [[Blackbody radiation and Stefan-Boltzmann]].)
 
 ---
@@ -82,11 +95,13 @@ $$\hbar c = 3.16 \times 10^{-17}\,\text{erg cm} = 1.973 \times 10^{-5}\,\text{eV
 $$\frac{k_B T_0}{\hbar c} = 11.91\,\text{cm}^{-1}\quad\Rightarrow\quad \left(\frac{k_B T_0}{\hbar c}\right)^3 = 1690\,\text{cm}^{-3}$$
 
 with $2\zeta(3)/\pi^2 = 2(1.20206)/9.8696 = 0.2436$:
+
 $$\boxed{\, n_{0\gamma} \simeq 411\,\text{cm}^{-3}\,}$$
 
 (textbooks quote anything from $410$ to $422$ depending on whether they round $T_0$ to $2.725$ or use $2.7255$ and how many digits of $\zeta(3)$ they keep, but $\sim 411$ is the standard.)
 
 and
+
 $$\rho_{0\gamma} = \frac{\pi^2}{15}\frac{(k_B T_0)^4}{(\hbar c)^3} \simeq 4.18 \times 10^{-13}\,\text{erg cm}^{-3} \simeq 0.260\,\text{eV cm}^{-3}$$
 
 the **average energy per photon** is $\rho_{0\gamma}/n_{0\gamma} \simeq 6.3 \times 10^{-4}$ eV, in the microwave band as expected for a 2.7 K bath. mean photon frequency around $160$ GHz, peak intensity at the Planckian $\nu_{\rm peak} \approx 2.82\, k_BT/h \approx 160$ GHz too. (the difference between energy-weighted and number-weighted spectra is about $20\%$, but for orientation the same ballpark.)
@@ -96,11 +111,13 @@ the **average energy per photon** is $\rho_{0\gamma}/n_{0\gamma} \simeq 6.3 \tim
 ## $\Omega_{0\gamma}$, the photon's share of the budget
 
 the critical density is
+
 $$\rho_{0,\rm crit} = \frac{3H_0^2}{8\pi G} = 1.878 \times 10^{-29}\, h^2\,\text{g cm}^{-3} \simeq 8.1 \times 10^{-11}\, h^2\,\text{eV}^4 \;(\text{natural units})$$
 
 with $H_0 = 100\, h$ km/s/Mpc and the $2026$ Planck value $h = 0.674$.
 
 dividing:
+
 $$\Omega_{0\gamma} = \frac{\rho_{0\gamma}}{\rho_{0,\rm crit}} = \frac{4.18 \times 10^{-13}\,\text{erg cm}^{-3}/c^2}{1.878 \times 10^{-29}\, h^2\,\text{g cm}^{-3}} = \frac{4.65 \times 10^{-34}}{1.878 \times 10^{-29}\, h^2}$$
 
 $$\boxed{\, \Omega_{0\gamma} \simeq 2.47 \times 10^{-5}\, h^{-2}\,}$$
@@ -108,7 +125,9 @@ $$\boxed{\, \Omega_{0\gamma} \simeq 2.47 \times 10^{-5}\, h^{-2}\,}$$
 with $h = 0.674$ this gives $\Omega_{0\gamma} \simeq 5.4 \times 10^{-5}$, the $\sim 0.005\%$ slice in the [[Cosmic_inventory_overview]] pie chart.
 
 a useful equivalent form:
+
 $$\Omega_{0\gamma} h^2 = 2.47 \times 10^{-5} \left(\frac{T_0}{2.725\,\text{K}}\right)^4$$
+
 the temperature is the *only* thing it depends on. once you have FIRAS, you have $\Omega_\gamma$ to four decimal places, no $H_0$ needed inside the box.
 
 ---
@@ -116,9 +135,11 @@ the temperature is the *only* thing it depends on. once you have FIRAS, you have
 ## the baryon-to-photon ratio
 
 with $\Omega_b h^2 \simeq 0.0224$ (Planck), the baryon number density today is
+
 $$n_{0b} = \frac{\Omega_b\, \rho_{0,\rm crit}}{m_p} \simeq 2.5 \times 10^{-7}\, \text{cm}^{-3}$$
 
 so
+
 $$\eta \equiv \frac{n_b}{n_\gamma} \simeq 6.1 \times 10^{-10}$$
 
 this $\eta$ is one of the most important numbers in cosmology. it controls BBN (see [[BBN_baryon_to_photon_ratio]]) because the deuterium and helium abundances depend on it directly, and the agreement between BBN $\eta$ and CMB $\eta$ is the single best confirmation of the hot Big Bang. the smallness of $\eta$ is the *baryon asymmetry* of the universe: in the early plasma there was only a $\sim 10^{-9}$ excess of matter over antimatter. everything else annihilated.
@@ -143,15 +164,21 @@ so when I said in [[Cosmic_inventory_photons]] that "the photons of the universe
 ## scaling with redshift and matter-radiation equality
 
 the photon temperature redshifts as $T(a) = T_0/a$ as long as the photon number per comoving volume is conserved (which is exactly what entropy conservation buys, see [[Conservation of entropy in a comoving volume]]). so
+
 $$\rho_\gamma(a) = \frac{\pi^2}{15}\frac{(k_B T_0)^4}{(\hbar c)^3}\, a^{-4}$$
+
 $$\rho_m(a) = \rho_{0m}\, a^{-3}$$
 
 equality, $\rho_\gamma(a_{\rm eq}) = \rho_m(a_{\rm eq})$:
+
 $$1 + z_{\rm eq} = \frac{\Omega_{0m}}{\Omega_{0\gamma}}$$
 
 note this uses photons *only*, not the full radiation. if I include the three relic neutrino species (massless approximation, $T_\nu = (4/11)^{1/3} T_\gamma$, see [[Cosmic_inventory_neutrinos]]),
+
 $$\frac{\rho_\nu}{\rho_\gamma} = \frac{7}{8}\cdot 3 \cdot \left(\frac{4}{11}\right)^{4/3} \simeq 0.681$$
+
 so the total radiation density is $\Omega_{0r} \simeq 1.681\, \Omega_{0\gamma} \simeq 4.15 \times 10^{-5}\, h^{-2}$. with $\Omega_{0m} = 0.315$ and $h = 0.674$,
+
 $$1 + z_{\rm eq} \simeq \frac{\Omega_{0m} h^2}{\Omega_{0r} h^2} \simeq \frac{0.143}{4.15 \times 10^{-5}} \simeq 3440$$
 
 so $z_{\rm eq} \approx 3300$, the equality redshift quoted in the [[Brief thermal history]]. before this, the universe was radiation-dominated, and after it, matter-dominated. this is the single most important consequence of the photon inventory. **the universe has a definite age at which gravitational structure could begin to grow on subhorizon scales**, and that age is set entirely by the ratio $\Omega_{0m}/\Omega_{0\gamma}$, both of which we have measured.

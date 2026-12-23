@@ -19,7 +19,9 @@ $$c\,\Delta t_p = -\int (1+z_D)\,\frac{2\Phi}{c^2}\,dl \qquad [2.53]$$
 $$\Delta t = \Delta t_g + \Delta t_p, \qquad \Delta t \propto H_0^{-1}$$
 
 compact form (Fermat potential; standard, e.g. Narayan and Bartelmann; Enia Lesson 2, slide 40): the arrival time of an image at $\theta$ is
+
 $$t(\theta) = \frac{(1+z_D)}{c}\frac{D_D D_S}{D_{DS}}\left[\tfrac12(\theta-\beta)^2 - \psi(\theta)\right]$$
+
 and images form at its stationary points (Fermat's principle). the prefactor $D_{\Delta t} = (1+z_D)D_DD_S/D_{DS}$ is the **time-delay distance**.
 
 ## the derivation
@@ -39,8 +41,10 @@ checks:
 - QSO 0957+561 (Walsh, Carswell and Weymann 1979): two images 6 arcsec apart, lens galaxy G1 in a cluster at $z_d = 0.36$ (notes Fig. 17, p. 2.38). evidence that it is one quasar: identical spectra, frequency-independent flux ratio, a foreground galaxy between the images, VLBI knots corresponding in both radio images (p. 2.5).
 - measured delay $424.9 \pm 1.2$ days (notes Fig. 18); Wikipedia quotes $417 \pm 3$ days (Kundić et al. 1997). the two values come from different campaigns.
 - Grogin and Narayan (1996), notes [2.54]:
-$$H_0 = (79 \pm 7)\,\text{km s}^{-1}\text{Mpc}^{-1}\left(\frac{\sigma_v}{300\ \text{km/s}}\right)^2\left(\frac{\Delta t}{1\ \text{yr}}\right)^{-1}$$
-the $\sigma_v^2$ dependence is the lens-model (mass normalisation) uncertainty. with $\Delta t = 1.16$ yr and an illustrative $\sigma_v = 300$ km/s this gives about 68 (my check).
+
+  $$H_0 = (79 \pm 7)\,\text{km s}^{-1}\text{Mpc}^{-1}\left(\frac{\sigma_v}{300\ \text{km/s}}\right)^2\left(\frac{\Delta t}{1\ \text{yr}}\right)^{-1}$$
+
+  the $\sigma_v^2$ dependence is the lens-model (mass normalisation) uncertainty. with $\Delta t = 1.16$ yr and an illustrative $\sigma_v = 300$ km/s this gives about 68 (my check).
 - modern time-delay cosmography: H0LiCOW, 4 quads, blind analysis, $H_0 = 72.5^{+2.1}_{-2.3}$ km/s/Mpc, 3% in flat $\Lambda$CDM (Enia Lesson 2, slide 42); H0LiCOW XIII with six lenses, $H_0 = 73.3^{+1.7}_{-1.8}$, 2.4%, $3.1\sigma$ from Planck (Wong et al. 2020).
 - SN Refsdal (Enia Lesson 2, slide 44): a supernova in a $z = 1.49$ galaxy multiply imaged by a cluster, seen to explode several times, as Refsdal proposed in 1964.
 

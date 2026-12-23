@@ -5,7 +5,9 @@ title: "Initial-final mass relation IFMR"
 # initial-final mass relation ifmr
 
 the initial-final mass relation (IFMR) is the empirical mapping
+
 $$M_{\rm WD} = f(M_{\rm ZAMS})$$
+
 between a star's zero-age main-sequence mass and the mass of the white dwarf it eventually leaves behind. it is one of the central inputs of stellar population synthesis, because it tells you how much mass is locked into compact remnants vs. returned to the interstellar medium by each generation of stars, and therefore how the chemical and dynamical history of the galaxy unfolds.
 
 ## what it encodes

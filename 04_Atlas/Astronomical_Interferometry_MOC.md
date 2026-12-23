@@ -4,6 +4,7 @@ title: "Astronomical_Interferometry_MOC"
 ---
 # Astronomical Interferometry - Map of Content
 
+
 A.Y. 2025/2026, **Prof. Mauro D'Onofrio**, University of Padova. Master's-level second-semester course in the Astrophysics and Cosmology programme. exam scheduled **Wednesday 3 June 2026** (oral, after a written component for some sessions). this is now the first exam in the summer block.
 
 interferometry is the technique that lets us see things smaller than any single telescope can resolve. it is the technology behind every milli-arcsecond image in modern astrophysics, from the imaging of stellar surfaces and YSO disks to the Event Horizon Telescope's M87 black hole picture. by combining the light (or radio waves) from multiple telescopes coherently, we *synthesize* an aperture as large as the largest separation between them. it is *the* high-angular-resolution technique, and the entire course is one long answer to: how does this actually work?
@@ -11,6 +12,7 @@ interferometry is the technique that lets us see things smaller than any single 
 the course covers both **optical/IR interferometry** (Labeyrie's textbook is the spine) and **radio interferometry** (the practical aperture-synthesis techniques behind VLA, ALMA, EVN, EHT). the physics is the same, phase, coherence, Van Cittert-Zernike, but the instruments and operating regimes differ in important ways that this MOC tries to keep clear.
 
 ## the question this course is trying to answer
+
 
 > **how do I see something whose angular size is smaller than the diffraction limit of any telescope I can afford to build?**
 
@@ -21,6 +23,7 @@ interferometry's answer: *do not build a 100 m telescope. build two 10 m telesco
 the catch: I cannot directly form the image. what I measure are **fringe visibilities**, the contrast and phase of the interference pattern. these are *Fourier components* of the source brightness distribution. to get the image back, I must invert a partial Fourier transform, sample by sample, baseline by baseline. this is **aperture synthesis**, the central technique of the field.
 
 ## the chain of objects, what we will build
+
 
 interferometry rests on a chain of physical and mathematical objects:
 
@@ -41,6 +44,7 @@ so the entire course is an extended answer to *how do I get from a sky brightnes
 
 ## reference texts
 
+
 - **Labeyrie, Lipson, Nisenson**, *An Introduction to Optical Stellar Interferometry* (CUP 2006) - the spine. full coverage from Young's experiment to space missions
 - **Thompson, Moran, Swenson**, *Interferometry and Synthesis in Radio Astronomy* (3rd ed., Springer Open Access) - the standard reference of radio interferometry. dense, rigorous, complete
 - **Haniff**, *Garching primer on optical interferometry* (in source folder) - concise pedagogical introduction
@@ -50,6 +54,7 @@ so the entire course is an extended answer to *how do I get from a sky brightnes
 - **Lyne & Smith**, *Pulsar Astronomy* - for the timing-array applications
 
 ## how to use this map
+
 
 every blue link drops into a single concept zettel. recommended reading order for studying:
 
@@ -63,6 +68,7 @@ every zettel follows the same pattern: motivation, math, physical interpretation
 
 ## block 0 - course frame
 
+
 before any physics, just *what is this course, who teaches it, what is the exam*.
 
 - [[Interferometry course intro]] - instructor, scope, how the optical and radio halves fit together
@@ -73,6 +79,7 @@ before any physics, just *what is this course, who teaches it, what is the exam*
 ---
 
 ## block 1 - the physics fundamentals
+
 
 before any interferometer, the underlying physics: light is a wave, waves superpose, superposition produces interference. once we have these in hand, every interferometer is "just" a clever way to make two waves from the same source meet at a detector.
 
@@ -86,6 +93,7 @@ before any interferometer, the underlying physics: light is a wave, waves superp
 - [[Fringe visibility and contrast]] - $V = (I_{\max} - I_{\min})/(I_{\max} + I_{\min})$, the observable
 
 ### block 1.5 - classical-optics interferometers (D'Onofrio Lezione 1-2)
+
 
 before astronomical interferometers, the laboratory ones. D'Onofrio's course develops these in detail because every astronomical interferometer is descended from one of them.
 
@@ -107,6 +115,7 @@ before astronomical interferometers, the laboratory ones. D'Onofrio's course dev
 
 ## block 2 - interference, diffraction, and coherence
 
+
 the formal toolkit of wave optics. coherence is what makes fringes possible. the Van Cittert-Zernike theorem is the single most important result in this course.
 
 - [[Fraunhofer diffraction]] - far-field approximation, diffraction integral as a Fourier transform
@@ -126,6 +135,7 @@ the formal toolkit of wave optics. coherence is what makes fringes possible. the
 
 ## block 3 - aperture synthesis
 
+
 the engineering of building an image from many baselines. a single baseline samples one Fourier component. an array samples many. we Fourier-invert. the $(u, v)$ plane and its sampling are the unifying picture.
 
 - [[Aperture synthesis principle]] - multiple separated apertures = synthetic large aperture, sampling the (u, v) plane
@@ -142,6 +152,7 @@ the engineering of building an image from many baselines. a single baseline samp
 ---
 
 ## block 4 - optical effects of the atmosphere
+
 
 the atmosphere is the worst enemy of optical interferometry and a manageable nuisance for radio. understanding *why* gives the techniques to get around it.
 
@@ -161,6 +172,7 @@ the atmosphere is the worst enemy of optical interferometry and a manageable nui
 
 ## block 5 - single-aperture high-resolution techniques
 
+
 before full interferometry, there are tricks to push a single telescope past the seeing-limited resolution. these are the historical precursors and still useful today.
 
 - [[Speckle interferometry]] - short exposures freeze the seeing, autocorrelation recovers the diffraction-limited power spectrum
@@ -173,6 +185,7 @@ before full interferometry, there are tricks to push a single telescope past the
 
 ## block 6 - intensity interferometry
 
+
 a different beast: correlate intensity fluctuations rather than wave amplitudes. relaxes the phase-stability requirements at the cost of much lower sensitivity. invented by Hanbury Brown and Twiss for stellar diameters.
 
 - [[Intensity interferometry concept]] - the HBT effect, $\langle I_1 I_2\rangle - \langle I_1\rangle\langle I_2\rangle \neq 0$ for a coherent source
@@ -184,6 +197,7 @@ a different beast: correlate intensity fluctuations rather than wave amplitudes.
 ---
 
 ## block 7 - amplitude interferometry instruments
+
 
 the workhorses: optical/IR interferometers that combine wave amplitudes from separated apertures. each has its quirks, and knowing them is what the exam tests.
 
@@ -202,6 +216,7 @@ the workhorses: optical/IR interferometers that combine wave amplitudes from sep
 ---
 
 ## block 8 - radio interferometry
+
 
 the parallel universe. radio observations have it easier (no daytime brightness, Earth-rotation aperture synthesis works perfectly, electronics can heterodyne) but harder (huge antennas needed for sensitivity, RFI). the techniques are the same, the practical implementation completely different.
 
@@ -226,6 +241,7 @@ the parallel universe. radio observations have it easier (no daytime brightness,
 
 ## block 9 - calibration and imaging
 
+
 raw visibilities are not images. the path from voltages to a science-ready image is calibration → flagging → deconvolution → self-calibration → cleaning. this block covers the algorithmic side.
 
 - [[Calibration overview]] - bandpass, flux, phase calibrators, the ABC of radio reduction
@@ -245,6 +261,7 @@ raw visibilities are not images. the path from voltages to a science-ready image
 
 ## block 10 - special techniques - nulling, coronagraphy, hypertelescope
 
+
 interferometry-adjacent techniques for high-contrast imaging and pushing the resolution further.
 
 - [[Nulling interferometry]] - destructive on-axis interference suppresses bright stars, lets faint companions through
@@ -256,6 +273,7 @@ interferometry-adjacent techniques for high-contrast imaging and pushing the res
 ---
 
 ## block 11 - interferometric science
+
 
 what we have actually learned with this technique. organized roughly by source class.
 
@@ -276,6 +294,7 @@ what we have actually learned with this technique. organized roughly by source c
 
 ## block 12 - future projects
 
+
 ground-based and space-based instruments under development or planned.
 
 - [[Future ground-based optical]] - OVLA, CARLINA hypertelescopes, OHANA fiber-link
@@ -287,6 +306,7 @@ ground-based and space-based instruments under development or planned.
 ---
 
 ## the problem-class taxonomy (for the exam)
+
 
 every interferometry exam question maps to one of these boxes. recognising the box on first read is half the battle:
 
@@ -307,6 +327,7 @@ every interferometry exam question maps to one of these boxes. recognising the b
 
 ## Literature & Primary Sources
 
+
 Canonical and modern arXiv astro-ph.IM benchmark papers underlying the interferometric theory and calibration techniques above.
 
 - [[Monnier_2003_Optical_Interferometry_in_Astronomy\|Monnier (2003) - Optical Interferometry in Astronomy]] - Van Cittert-Zernike theorem, closure phase/amplitude derivations
@@ -316,6 +337,7 @@ Canonical and modern arXiv astro-ph.IM benchmark papers underlying the interfero
 ---
 
 ## related MOCs and where this work leaks into
+
 
 - [[Observational_Cosmology_MOC]] - radio surveys, ALMA continuum studies of high-$z$ galaxies
 - 04_Atlas/Lab_High-Energy_MOC - instrumentation, calibration philosophy carries across wavelengths
@@ -327,6 +349,7 @@ Canonical and modern arXiv astro-ph.IM benchmark papers underlying the interfero
 ---
 
 ## appendix - exam project folder
+
 
 the exam project lives at `05_Projects/Exam/First Year/Interferometry Exam 2026/`. it contains:
 
@@ -346,6 +369,7 @@ source materials for the course live at `~/Documents/2/interferometry/`:
 ---
 
 ## Master Figure Index (134 Total Images)
+
 
 Every single instrument layout, fringe diagram, UV coverage simulation, and observational asset in `07_Images/Interferometry/` is cataloged below with direct links and diagnostic context:
 
@@ -486,35 +510,45 @@ Every single instrument layout, fringe diagram, UV coverage simulation, and obse
 | `![[vlti_delay_line_eso9811a.jpg]]` | Optical delay line compensation for geometric path delay $\vec{B} \cdot \hat{s}$ | Delay lines and path compensation |
 | `![[young_double_slit_interference.svg]]` | Interferometric observational diagnostic, instrument layout, or Fourier transform analysis | [[Astronomical_Interferometry_MOC]] |
 
-
 ---
 
 ## Astronomical Interferometry Oral Exam Defense Preparation Matrix
 
+
 ### Question 1 - The Van Cittert-Zernike Theorem & Spatial Coherence
+
+
 - **Blackboard Prompt**: *State and prove the Van Cittert-Zernike theorem. How does the mutual coherence function of light from an incoherent source relate to its spatial intensity distribution?*
 - **Starting Equation**: 
+
   $$\mu(\vec{r}_1, \vec{r}_2, 0) = \frac{\iint I(\vec{s}) e^{-i \frac{2\pi}{\lambda} \vec{s} \cdot (\vec{r}_1 - \vec{r}_2)} d\Omega}{\iint I(\vec{s}) d\Omega}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. Consider an extended, spatially incoherent thermal source at distance $R$. Two points on the source $\vec{s}_1, \vec{s}_2$ satisfy $\langle E(\vec{s}_1) E^\ast(\vec{s}_2) \rangle = I(\vec{s}_1) \delta(\vec{s}_1 - \vec{s}_2)$.
   2. Propagate electric fields to two detectors on Earth located at $\vec{r}_1, \vec{r}_2$ via spherical Huygens wavelets: $E(\vec{r}_1) = \int \frac{E(\vec{s})}{R} e^{i k \lvert\vec{r}_1 - \vec{s}\rvert} d^2 s$.
   3. Write the mutual cross-correlation (coherence function) $\Gamma_{12} = \langle E(\vec{r}_1) E^\ast(\vec{r}_2) \rangle$.
   4. Expand $\lvert\vec{r}_1 - \vec{s}\rvert \approx R - \vec{s} \cdot \vec{r}_1 / R$. In the Fraunhofer approximation, the distance cancels out.
   5. The resulting complex degree of coherence $\mu_{12}$ is exactly the two-dimensional spatial Fourier transform of the normalized sky brightness distribution $I_{\rm norm}(\vec{\sigma})$.
-  6. Define baseline coordinates in units of wavelength: $u = (x_1 - x_2)/\lambda$, $v = (y_1 - y_2)/\lambda$. The complex visibility is $V(u,v) = \mathcal{F}\{I(x,y)\}$.
+  6. Define baseline coordinates in units of wavelength: $u = (x_1 - x_2)/\lambda$, $v = (y_1 - y_2)/\lambda$. The complex visibility is $V(u,v) = \mathcal{F}\\{I(x,y)\\}$.
 - **Professor Trap Points**:
   - *Trap*: Confusing temporal coherence with spatial coherence. Temporal coherence depends on spectral bandwidth $\Delta\nu$ (coherence length $l_c = c/\Delta\nu$), whereas spatial coherence depends on source angular diameter $\theta_{\rm source}$ (coherence area $A_c \sim \lambda^2 / \theta^2$).
 
 ### Question 2 - Closure Phase & Atmospheric Phase Elimination
+
+
 - **Blackboard Prompt**: *Atmospheric turbulence introduces arbitrary, time-varying phase shifts above each telescope: $\phi_i(t)$. Prove that the closure phase around a closed loop of three telescopes is completely immune to station-based atmospheric phase corruptions.*
 - **Starting Equation**: 
+
   $$\Phi_{123} = \phi_{12}^{\rm obs} + \phi_{23}^{\rm obs} + \phi_{31}^{\rm obs}$$
+
 - **Derivation & Blackboard Walkthrough**:
   1. Let the true astronomical phase on baseline $ij$ be $\phi_{ij}^{\rm true}$.
   2. Each telescope $i$ suffers an atmospheric phase error $\theta_i(t)$ along its optical path (where $\theta_i$ varies rapidly on timescales $\tau_0 \sim 1-10$ ms).
   3. The observed phase on baseline $ij$ is: $\phi_{ij}^{\rm obs} = \phi_{ij}^{\rm true} + (\theta_i - \theta_j)$.
   4. Sum the three observed baseline phases around closed triangle 1-2-3:
+
      $$\Phi_{123} = [\phi_{12}^{\rm true} + (\theta_1 - \theta_2)] + [\phi_{23}^{\rm true} + (\theta_2 - \theta_3)] + [\phi_{31}^{\rm true} + (\theta_3 - \theta_1)]$$
+
   5. Regroup the atmospheric terms: $(\theta_1 - \theta_2) + (\theta_2 - \theta_3) + (\theta_3 - \theta_1) = 0$ identically!
   6. Therefore, $\Phi_{123}^{\rm obs} = \phi_{12}^{\rm true} + \phi_{23}^{\rm true} + \phi_{31}^{\rm true} = \Phi_{123}^{\rm true}$.
   7. The closure phase preserves pure, uncorrupted astronomical source information even when individual visibility phases fluctuate wildly!
@@ -522,12 +556,16 @@ Every single instrument layout, fringe diagram, UV coverage simulation, and obse
   - *Trap*: For an array of $N$ antennas, how many independent closure phases are there? Total baselines: $N(N-1)/2$. Number of independent closure phases is $(N-1)(N-2)/2$. The fraction of phase information recovered is $(N-2)/N$, which approaches $100\%$ as $N$ becomes large (e.g. ALMA, VLA).
 
 ### Question 3 - UV Coverage, Dirty Beam, and the CLEAN Deconvolution Algorithm
+
+
 - **Blackboard Prompt**: *Why does an interferometer produce a dirty map with sidelobes? Walk through Högbom's CLEAN algorithm and explain how it reconstructs the true sky brightness distribution.*
 - **Derivation & Blackboard Walkthrough**:
   1. The sampled visibility is $V_{\rm sampled}(u,v) = V(u,v) \cdot S(u,v)$, where $S(u,v)$ is the sampling function (zero where no baselines exist).
   2. By the Convolution Theorem: 
+
      $$I_{\rm dirty}(x,y) = \mathcal{F}^{-1}\{V_{\rm sampled}\} = I_{\rm true}(x,y) * B_{\rm dirty}(x,y)$$
-     where $B_{\rm dirty}(x,y) = \mathcal{F}^{-1}\{S(u,v)\}$ is the **dirty beam** (point spread function).
+
+     where $B_{\rm dirty}(x,y) = \mathcal{F}^{-1}\\{S(u,v)\\}$ is the **dirty beam** (point spread function).
   3. The dirty beam has prominent diffraction rings and sidelobes caused by holes in UV coverage.
   4. **CLEAN Algorithm (Högbom 1974)**:
      - Step 1: Find the pixel with maximum absolute intensity in $I_{\rm dirty}$.
@@ -537,10 +575,10 @@ Every single instrument layout, fringe diagram, UV coverage simulation, and obse
      - Step 5: Convolve the accumulated CLEAN point-source model with an idealized elliptical Gaussian (the **CLEAN beam**, fitted to the central peak of $B_{\rm dirty}$).
      - Step 6: Add back the final residuals to produce the final restored image.
 
-
 ---
 
 ## Essential Astronomical Interferometry Formulas Quick Sheet
+
 
 | Law / Relation | Formula | Physical Meaning & Key Parameters |
 |---|---|---|
@@ -553,6 +591,6 @@ Every single instrument layout, fringe diagram, UV coverage simulation, and obse
 | **Closure Amplitude Relation** | $A_{1234} = \frac{\lvert V_{12}\rvert \lvert V_{34}\rvert}{\lvert V_{13}\rvert \lvert V_{24}\rvert}$ | Ratio of 4 visibilities cancels station-based gain errors $g_i$ |
 | **Geometric Delay** | $\tau_g = \frac{\vec{B} \cdot \hat{s}}{c}$ | Wavefront arrival time difference between antennas along baseline $\vec{B}$ |
 | **Delay Line Optical Path** | $\Delta L = c \tau_g = \vec{B} \cdot \hat{s}$ | Path length compensation required in real-time delay carts |
-| **UV Coordinate Transformation** | $\begin{pmatrix} u \\ v \\ w \end{pmatrix} = \frac{1}{\lambda} \mathbf{R}(\delta, H) \begin{pmatrix} B_x \\ B_y \\ B_z \end{pmatrix}$ | Projects ground baseline vector $(B_x, B_y, B_z)$ onto plane perpendicular to line of sight |
+| **UV Coordinate Transformation** | $\begin{pmatrix} u \\\\ v \\\\ w \end{pmatrix} = \frac{1}{\lambda} \mathbf{R}(\delta, H) \begin{pmatrix} B_x \\\\ B_y \\\\ B_z \end{pmatrix}$ | Projects ground baseline vector $(B_x, B_y, B_z)$ onto plane perpendicular to line of sight |
 | **Number of Independent Baselines** | $N_{\rm base} = \frac{N(N-1)}{2}$ | Total simultaneous interferometer baselines for $N$ antennas |
 | **Number of Independent Closure Phases** | $N_{\rm closure} = \frac{(N-1)(N-2)}{2}$ | Independent closure phase constraints available for phase reconstruction |

@@ -9,9 +9,11 @@ the standard 1D root finder when I have $f$ *and* $f'$. uses a local linearizati
 ## the idea
 
 near $x_n$, approximate $f$ by its tangent line:
+
 $$f(x) \approx f(x_n) + f'(x_n)(x - x_n)$$
 
 set this to zero and solve:
+
 $$x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$$
 
 this is the Newton iteration. geometrically: draw the tangent at $x_n$, slide along it to where it crosses the x-axis, that is $x_{n+1}$.

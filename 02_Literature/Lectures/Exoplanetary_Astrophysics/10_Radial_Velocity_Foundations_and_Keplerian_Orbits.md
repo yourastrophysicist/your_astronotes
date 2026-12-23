@@ -4,6 +4,7 @@ title: "10_Radial_Velocity_Foundations_and_Keplerian_Orbits"
 ---
 # Lesson 10 – Radial Velocity I: Foundations and Keplerian Orbits
 
+
 *Exoplanetary Astrophysics, Prof. Giampaolo Piotto (Lecture 11/11/2025)*  
 *Index: [[Exoplanetary_Astrophysics_MOC]]*
 
@@ -11,12 +12,15 @@ title: "10_Radial_Velocity_Foundations_and_Keplerian_Orbits"
 
 ## The Keplerian Two-Body Problem in Radial Velocity
 
+
 The radial velocity (Doppler) method measures the line-of-sight component of the host star's gravitational reflex motion around the center of mass of the star-planet system. 
 
 ![exo 2025-11-11 p14 orbit elements](../../../assets/images/exo_2025-11-11_p14_orbit_elements.png)
 *Orbital elements that radial velocities measure (P, ω, e, T, K) and those they cannot (Ω, i). Source: lecture_EP_11_11_2025.pdf, p. 14.*
 
 ### Governing Celestial Mechanics
+
+
 The relative two-body orbit is governed by the separation vector $\mathbf{r}(t)$:
 
 $$r(\nu) = \frac{a (1 - e^2)}{1 + e \cos \nu}$$
@@ -50,6 +54,7 @@ where:
 
 ## Derivation of the Semi-Amplitude $K$
 
+
 The semi-amplitude represents the maximum line-of-sight orbital velocity modulation:
 
 $$K \equiv \frac{2\pi a_\star \sin i}{P \sqrt{1 - e^2}}$$
@@ -59,6 +64,8 @@ Applying Kepler's Third Law $a = \left[ \frac{G (M_\star + M_p) P^2}{4\pi^2} \ri
 $$K = \left( \frac{2\pi G}{P} \right)^{1/3} \frac{M_p \sin i}{(M_\star + M_p)^{2/3}} \frac{1}{\sqrt{1 - e^2}}$$
 
 ### Planetary Mass Function
+
+
 Cubing the semi-amplitude expression yields the **binary mass function** $f(m)$:
 
 $$f(m) \equiv \frac{(M_p \sin i)^3}{(M_\star + M_p)^2} = \frac{P K^3}{2\pi G} (1 - e^2)^{3/2}$$
@@ -68,6 +75,8 @@ Because $M_p \ll M_\star$, the denominator simplifies to $(M_\star + M_p)^2 \app
 $$M_p \sin i \approx K \left( \frac{P}{2\pi G} \right)^{1/3} M_\star^{2/3} \sqrt{1 - e^2}$$
 
 ### Practical Scaling Approximations
+
+
 For circular orbits ($e = 0$):
 
 $$K \approx 28.4\text{ m s}^{-1} \left( \frac{M_p \sin i}{M_J} \right) \left( \frac{M_\star}{M_\odot} \right)^{-2/3} \left( \frac{P}{1\text{ yr}} \right)^{-1/3}$$
@@ -87,23 +96,35 @@ $$K \approx 8.9\text{ cm s}^{-1} \left( \frac{M_p \sin i}{M_\oplus} \right) \lef
 
 ## Solving Kepler's Equation for the Radial Velocity Curve
 
+
 To evaluate $v_r(t)$ at an arbitrary epoch $t$, one must transform mean anomaly $M(t)$ into true anomaly $\nu(t)$:
 
 The chain goes from the mean anomaly $M(t)$, through Kepler's equation, to the eccentric anomaly $E(t)$, and then through a trigonometric relation to the true anomaly $\nu(t)$.
 
 1. **Mean Anomaly**:
+
    $$M(t) = \frac{2\pi}{P} (t - T_0)$$
+
    where $T_0$ is the time of periastron passage.
 2. **Kepler's Equation**:
+
    $$M(t) = E(t) - e \sin E(t)$$
+
    Transcendental equation solved numerically via Newton-Raphson iteration:
+
    $$E_{n+1} = E_n - \frac{E_n - e \sin E_n - M}{1 - e \cos E_n}$$
+
 3. **Conversion to True Anomaly**:
+
    $$\tan \frac{\nu(t)}{2} = \sqrt{\frac{1 + e}{1 - e}} \tan \frac{E(t)}{2}$$
 
 ### Influence of Eccentricity on Light Curve Morphology
+
+
 - **Circular Orbits ($e = 0$)**: The radial velocity curve is a pure sinusoid:
+
   $$v_r(t) = \gamma + K \cos\left( \frac{2\pi}{P} (t - T_0) + \omega \right)$$
+
 - **Eccentric Orbits ($e > 0$)**: The curve distorts into an asymmetric saw-tooth profile with rapid velocity swings during periastron passage and slow variations near apastron. The skewness and peak orientation depend strictly on the argument of periastron $\omega$.
 
 ![exo 2025-11-11 p17 rv eccentricity](../../../assets/images/exo_2025-11-11_p17_rv_eccentricity.png)
@@ -113,13 +134,16 @@ The chain goes from the mean anomaly $M(t)$, through Kepler's equation, to the e
 
 ## The Cross-Correlation Function (CCF) Technique
 
+
 Modern Doppler spectroscopy does not measure radial velocity from a single absorption line (where photon noise limits precision to $\sim 50-100\text{ m s}^{-1}$). Instead, it combines thousands of stellar absorption lines simultaneously using the **Cross-Correlation Function (CCF)** (Baranne et al. 1996, Pepe et al. 2002):
 
 The stellar spectrum $S(\lambda)$ is cross-correlated with a binary mask $M(\lambda)$ to give the cross-correlation function $\mathrm{CCF}(v)$, and a Gaussian fit to the CCF gives the radial velocity $v_r$.
 
 1. A numerical stellar mask $M(\lambda)$ is constructed from a synthetic or high-SNR empirical stellar template matching the star's spectral type (e.g., G2, K5, M2). The mask consists of zero weights everywhere except at the rest wavelengths of neutral and ionized metal lines (Fe I, Fe II, Ti I, Ca I), where boxcar or delta functions are defined.
 2. The observed stellar spectrum $S(\lambda)$ is cross-correlated with the mask shifted by trial velocity steps $v$:
+
    $$\text{CCF}(v) = \sum_k S(\lambda_k) \cdot M\left( \lambda_k \left[ 1 + \frac{v}{c} \right] \right)$$
+
 3. The resulting CCF represents an average, high-SNR inverted absorption line profile.
 4. Fitting a Gaussian to the CCF yields:
    - **Centroid**: The stellar radial velocity $v_r$.
@@ -129,16 +153,15 @@ The stellar spectrum $S(\lambda)$ is cross-correlated with a binary mask $M(\lam
 ---
 
 ## Cross-Links & Vault Navigation
+
+
 - Master Map of Content: [[Exoplanetary_Astrophysics_MOC]]
 - Previous Lecture: [[09_Astrometric_Detection_and_Gaia_Capabilities]]
 - Next Lecture: [[11_High_Precision_Spectrographs_and_Doppler_Measurement]]
 - Related Notes: Radial velocity method and Keplerian orbits | [[Binary star orbits]]
 
-
-
 ## Linked References
+
 
 - [[Keplerian radial velocity and Doppler semi-amplitude]]
 - [[Exoplanetary_Astrophysics_MOC]]
-
-

@@ -9,6 +9,7 @@ X-ray photons can **scatter off atomic electrons** while they pass through matte
 ![Screenshot 2026-04-07 at 01.21.46](../../assets/images/Screenshot%202026-04-07%20at%2001.21.46.png)
 
 The energy of the scattered photon depends on the angle $\theta$ and its original energy:
+
 $$E'_{ph} = \frac{E_{ph}}{1 + \frac{E_{ph}}{m_e c^2}(1 - \cos\theta)}$$
 
 where $m_e c^2$ is the rest energy of the electron ($511~\text{keV}$), and the energy of the Compton electron is $E_{ph} - E'_{ph}$
@@ -47,6 +48,7 @@ The two solid lines represent the regions of the plot where $\sigma_{ph} = \sigm
 ---
 
 An important parameter is the **linear attenuation coefficient** $\mu$ (in units of $\text{cm}^{-1}$), that is the probability per unit length of a photon to interact with the absorber:
+
 $$\mu = \sigma n \qquad \lambda = \frac{1}{\mu}$$
 
 where

@@ -13,11 +13,15 @@ consequence: **all celestial objects appear higher above the horizon than their 
 ## Snell's law in a plane-parallel and spherical atmosphere
 
 for a stratified atmosphere where $n = n(r)$, Snell's law in spherical coordinates states:
+
 $$n(r) \, r \, \sin z(r) = \text{constant} = n_0 R_E \sin z_{\text{app}}$$
+
 where $n_0$ is the refractive index at ground level, $R_E$ is Earth's radius, and $z_{\text{app}}$ is the observed (apparent) zenith distance.
 
 the total **refraction angle** $R$ is defined as the difference between the true geometric zenith distance $z_{\text{true}}$ and the apparent zenith distance $z_{\text{app}}$:
+
 $$\boxed{\, R = z_{\text{true}} - z_{\text{app}} = a_{\text{app}} - a_{\text{true}} > 0 \,}$$
+
 so the true altitude is always lower: $a_{\text{true}} = a_{\text{app}} - R$.
 
 ![sphereastro2-15](../../assets/images/sphereastro2-15.png)
@@ -27,9 +31,11 @@ so the true altitude is always lower: $a_{\text{true}} = a_{\text{app}} - R$.
 ## approximations for moderate zenith angles
 
 for objects well above the horizon ($z \le 70^\circ$), the curvature of the atmosphere can be neglected, yielding the classical Cassini/radau formula:
+
 $$R \approx (n_0 - 1) \tan z_{\text{app}}$$
 
 at standard sea-level temperature and pressure ($T = 0^\circ$C, $P = 1013.25$ hPa), $(n_0 - 1) \approx 2.93 \times 10^{-4}$ rad $\approx 60.4'' \approx 1'$. therefore:
+
 $$\boxed{\, R \approx 1' \tan z_{\text{app}} \approx 60'' \tan z_{\text{app}} \,}$$
 
 ### typical values
@@ -45,7 +51,9 @@ $$\boxed{\, R \approx 1' \tan z_{\text{app}} \approx 60'' \tan z_{\text{app}} \,
 ## horizon refraction and the sunset illusion
 
 near the horizon ($z \to 90^\circ$), the $\tan z$ approximation diverges unphysically. full spherical integration through the atmospheric density profile gives $R \approx 34'$ to $35'$ at standard conditions (and up to $\sim 50'$ depending on pressure and temperature, as shown in Cassata's 2026 notes Fig. 38):
+
 $$\boxed{\, R(z = 90^\circ) \approx 34'\text{ to }35' \approx 0.58^\circ \,}$$
+
 refraction always acts strictly along the local **vertical circle** (the great circle through the source and the zenith). for standard telescope observations above $a \approx 30^\circ-40^\circ$, total refraction is small ($\lesssim 1'-2'$) and handled by the pointing model, whereas chromatic [[Atmospheric dispersion]] still matters for broadband imaging and slit spectroscopy.
 
 Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 4 and sec 7; 1.1 slide 38; 1.2 slide 29.
@@ -61,6 +69,7 @@ Source 2026: [[2026_Spherical_astronomy_notes]] (Spherical notes PDF) sec 4 and 
 ## atmospheric dispersion (chromatic refraction)
 
 the refractive index $n(\lambda)$ is wavelength-dependent (Cauchy dispersion): blue light bends more than red light:
+
 $$n_{\text{blue}} > n_{\text{red}} \implies R(\lambda_{\text{blue}}) > R(\lambda_{\text{red}})$$
 
 as a result, point-like stars observed at high airmass ($z > 30^\circ$) are dispersed into a tiny vertical spectrum with a blue top and red bottom. in astronomical imaging and high-resolution spectroscopy, this is corrected using an **Atmospheric Dispersion Corrector (ADC)** (a pair of counter-rotating prisms).

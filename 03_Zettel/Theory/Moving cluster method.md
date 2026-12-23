@@ -14,6 +14,7 @@ at the convergent point, the angle $\theta$ between the cluster's centre and the
 - $\lvert \vec V\rvert \cos\theta = v_r$ and $\lvert \vec V\rvert \sin\theta = v_t = 4.74\,\mu\, d({\rm pc})$ km/s ($4.74$ is the conversion factor for $\mu$ in arcsec/yr and $d$ in pc).
 
 solve for distance:
+
 $$\boxed{\, d = \frac{v_r \tan\theta}{4.74\,\mu}\,\text{pc}\,}$$
 
 with $v_r$, $\mu$, and $\theta$ all observed.

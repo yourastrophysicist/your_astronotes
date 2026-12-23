@@ -22,7 +22,9 @@ Kley & Nelson review the gravitational interaction between an embedded planet an
 **Fundamental postulate**: a planet embedded in a differentially rotating, viscous gaseous disk excites trailing spiral density waves at Lindblad resonances (where the planet's forcing frequency matches the disk's local epicyclic frequency) and, for non-zero disk vortensity gradients, exerts an additional corotation torque from gas librating in the planet's co-orbital region.
 
 **Type I migration torque** (linear, low-mass-planet regime), the sum of differential Lindblad and corotation torques:
+
 $$\boxed{\, \Gamma_{\mathrm{Type\,I}} \propto \left(\frac{M_p}{M_*}\right)^2\left(\frac{h}{r}\right)^{-2}\Sigma r^4\Omega^2 \,}$$
+
 where:
 - $M_p/M_\ast$ is the planet-to-star mass ratio
 - $h/r$ is the disk aspect ratio (scale height over radius)
@@ -32,10 +34,13 @@ where:
 The **migration timescale** follows as $\tau_{\rm I} \sim L_p/\Gamma_{\rm I}$, where $L_p=M_p\sqrt{GM_\ast a}$ is the planet's orbital angular momentum — for Earth-to-Neptune-mass planets in typical disks, $\tau_{\rm I}$ can be as short as $10^4$–$10^5$ yr, posing the classical "Type I migration problem" (migration faster than the disk lifetime, threatening to remove low-mass planets before they can grow to gas-giant cores) that motivated much of the subsequent theoretical refinement (corotation torque saturation, entropy-related torques, and disk thermodynamics corrections that can reverse the torque sign — "outward" migration in specific disk regions).
 
 **Gap-opening (Type II) criterion**: a planet opens a gap once its Hill radius exceeds the local disk scale height and the planet's tidal torque exceeds the disk's viscous replenishment torque, approximately:
+
 $$\frac{M_p}{M_*} \gtrsim 40\,\nu\, \left(\frac{h}{r}\right)^3 \Big/ \Omega r^2 \quad\text{(order-of-magnitude gap-opening condition, viscosity } \nu = \alpha c_s H\text{)}$$
 
 **Type II migration rate**, once a gap is opened, is set by the disk's own viscous inflow/outflow rate at the gap location:
+
 $$\dot a \approx -\frac{3\nu}{2a} = -\frac{3\alpha c_s H}{2a}$$
+
 i.e. the planet migrates locked to the disk's viscous evolution timescale, generically slower than Type I but still potentially fast enough to matter over a disk lifetime of a few Myr.
 
 **Asymptotic checks**: as $M_p\to0$, $\Gamma_{\rm I}\to0$ quadratically — vanishingly low-mass test particles do not migrate; as $M_p$ crosses the gap-opening threshold, the torque formalism transitions discontinuously in this simplified picture (in reality, smoothly, as captured by more detailed simulations) from the Type I to Type II scaling, and the qualitative migration rate typically *decreases* despite the larger planet mass, since Type II migration is now disk-viscosity-limited rather than torque-limited.

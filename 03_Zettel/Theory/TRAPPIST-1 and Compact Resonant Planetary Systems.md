@@ -38,10 +38,13 @@ The orbital periods of all seven planets form an unbroken chain of first-order a
 $$P_b : P_c \approx 8:5, \quad P_c : P_d \approx 5:3, \quad P_d : P_e \approx 3:2, \quad P_e : P_f \approx 3:2, \quad P_f : P_g \approx 4:3, \quad P_g : P_h \approx 3:2$$
 
 The generalized three-body Laplace resonance angle for adjacent triplets $(k, k+1, k+2)$ is librating:
+
 $$\phi = p \lambda_k - (p + q) \lambda_{k+1} + q \lambda_{k+2}$$
+
 where $\lambda$ are mean longitudes, and the libration of $\phi$ around a fixed equilibrium value protects the planets from close chaotic encounters.
 
 Because the planets perturb each other gravitationally at each conjunction, their transit times deviate from strict periodicity. These **Transit Timing Variations (TTVs)** exhibit amplitudes of tens of minutes. Inverting these TTV signals yields precise, non-Doppler dynamical mass measurements without the $\sin i$ ambiguity:
+
 $$\Delta t_{\text{TTV}} \propto \frac{M_{\text{pert}}}{M_\star} P_{\text{transit}}$$
 
 Combined with ultra-precise transit depths $\delta = (R_p / R_\star)^2$ from Spitzer, Kepler/K2, HST, and JWST, the bulk densities $\bar{\rho}_p = M_p / (\frac{4}{3}\pi R_p^3)$ are determined to within $\sim 2-3\%$ precision, confirming pure rocky, Earth-like core-to-mantle fractions with modest volatile or water fractions.

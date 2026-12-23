@@ -15,7 +15,9 @@ so the centre is brighter than the limb. for the Sun in V-band, the limb is $\si
 ## the linear law
 
 a simple parameterisation:
+
 $$\frac{I_\nu(\mu)}{I_\nu(1)} = 1 - u(1 - \mu)$$
+
 or equivalently $I(\mu)/I(1) = 1 - u + u\mu$.
 
 with $u$ the **linear limb-darkening coefficient**, between $0$ (no darkening) and $1$ (full darkening to zero at limb).

@@ -4,6 +4,7 @@ title: "03_Multivariate_Gaussians_Marginalization_Conditioning_and_Linear_Models
 ---
 # Multivariate Gaussians, Marginalization, Conditioning, and Linear Models
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -12,6 +13,7 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 ---
 
 ## The Multivariate Gaussian Distribution
+
 
 The multivariate normal distribution represents the cornerstone of astronomical data analysis and theoretical cosmology. From the primordial Gaussian scalar perturbations generated during cosmic inflation to the instrumental noise profiles of bolometric detectors, multivariate Gaussians provide the exact or leading-order statistical description.
 
@@ -31,6 +33,7 @@ The inverse of the covariance matrix is the precision matrix (or information mat
 
 ## Partitioning, Marginalization, and Conditioning
 
+
 A fundamental reason for the ubiquity of Gaussian models is that marginal distributions and conditional distributions derived from a joint Gaussian remain strictly Gaussian, with closed-form analytic solutions.
 
 Partition the $D$-dimensional vector $\boldsymbol{x}$ into two subvectors $\boldsymbol{x}_1 \in \mathbb{R}^p$ and $\boldsymbol{x}_2 \in \mathbb{R}^q$, where $p + q = D$
@@ -44,6 +47,7 @@ $$\boldsymbol{\Sigma} = \begin{pmatrix} \boldsymbol{\Sigma}_{11} & \boldsymbol{\
 where $\boldsymbol{\Sigma}_{21} = \boldsymbol{\Sigma}_{12}^T$ and $\boldsymbol{\Lambda}_{21} = \boldsymbol{\Lambda}_{12}^T$.
 
 ### The Marginal Distribution
+
 
 In astronomical problems, we frequently want to eliminate nuisance parameters $\boldsymbol{x}_2$ (such as instrumental calibration zero-points or foreground dust amplitudes) to obtain inferences purely on cosmological parameters $\boldsymbol{x}_1$.
 
@@ -77,6 +81,7 @@ This yields a practical rule. To marginalize over a subset of Gaussian variables
 
 ### The Conditional Distribution
 
+
 Now consider the case where the subvector $\boldsymbol{x}_2$ is directly measured or fixed to a known value $\boldsymbol{x}_2 = \boldsymbol{a}$. The conditional distribution is defined by Bayes' rule
 
 $$p(\boldsymbol{x}_1 \mid \boldsymbol{x}_2) = \frac{p(\boldsymbol{x}_1, \boldsymbol{x}_2)}{p(\boldsymbol{x}_2)}$$
@@ -92,6 +97,7 @@ $$\boldsymbol{\mu}_{1\mid2} = \boldsymbol{\mu}_1 + \boldsymbol{\Sigma}_{12} \bol
 $$\boldsymbol{\Sigma}_{1\mid2} = \boldsymbol{\Sigma}_{11} - \boldsymbol{\Sigma}_{12} \boldsymbol{\Sigma}_{22}^{-1} \boldsymbol{\Sigma}_{21} = \boldsymbol{\Lambda}_{11}^{-1}$$
 
 ### Physical Implications - Marginalizing versus Conditioning
+
 
 Comparing the marginal covariance $\boldsymbol{\Sigma}_{11}$ and the conditional covariance $\boldsymbol{\Sigma}_{1\mid2}$ reveals a foundational principle in physical error budgeting.
 
@@ -110,6 +116,7 @@ When an astronomer fixes a correlated nuisance parameter to an assumed known val
 ---
 
 ## Linear Models and Generalized Least Squares
+
 
 A wide class of astrophysical observations can be formulated as linear forward models. Suppose we observe a data vector $\boldsymbol{d} \in \mathbb{R}^N$ modeled as a linear combination of $M$ model template vectors (or basis functions) corrupted by additive Gaussian noise $\boldsymbol{n} \sim \mathcal{N}(\mathbf{0}, \boldsymbol{C})$
 
@@ -161,6 +168,7 @@ This derivation encompasses template fitting for cosmic microwave background for
 
 ## The Characteristic Function of a Multivariate Gaussian
 
+
 The characteristic function $\phi(\boldsymbol{k})$ of a continuous probability distribution $p(\boldsymbol{x})$ is defined as the Fourier transform of the probability density function
 
 $$\phi(\boldsymbol{k}) \equiv \left\langle \exp\left( i \boldsymbol{k}^T \boldsymbol{x} \right) \right\rangle = \int_{\mathbb{R}^D} \exp\left( i \boldsymbol{k}^T \boldsymbol{x} \right) p(\boldsymbol{x}) \, d^D\boldsymbol{x}$$
@@ -172,6 +180,7 @@ $$\phi(\boldsymbol{k}) = \exp\left( i \boldsymbol{k}^T \boldsymbol{\mu} - \frac{
 We demonstrate this fundamental result through two distinct analytical methods.
 
 ### Method 1. Completing the Square in the Integrand
+
 
 Substitute the explicit Gaussian density into the definition
 
@@ -200,6 +209,7 @@ $$\phi(\boldsymbol{k}) = \exp\left( i \boldsymbol{k}^T \boldsymbol{\mu} - \frac{
 By contour integration along the shifted complex plane, the bracketed term is the normalization integral of a standard Gaussian distribution, which integrates identically to 1. This completes the first proof.
 
 ### Method 2. Orthogonal Diagonalization
+
 
 Because the covariance matrix $\boldsymbol{\Sigma}$ is real and symmetric, it can be diagonalized by an orthogonal transformation matrix $\boldsymbol{O}$ such that $\boldsymbol{O}^T \boldsymbol{O} = \boldsymbol{I}$ and
 
@@ -231,6 +241,7 @@ Combining this with $\exp(i \boldsymbol{k}^T \boldsymbol{\mu})$ recovers the ide
 
 ### Generating Moments and Unnormalized Gaussian Structure
 
+
 The characteristic function serves as a moment-generating engine. By differentiating $\phi(\boldsymbol{k})$ with respect to $(-i k_\alpha)$ and evaluating at $\boldsymbol{k} = \mathbf{0}$, arbitrary moments of the distribution are generated
 
 $$\langle x_\alpha \rangle = \left. \frac{\partial \phi(\boldsymbol{k})}{\partial (i k_\alpha)} \right\rvert_{\boldsymbol{k}=\mathbf{0}} = \mu_\alpha$$
@@ -247,6 +258,7 @@ is itself an unnormalized multivariate Gaussian distribution in Fourier space, c
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals]] - General likelihood and Bayesian error estimation
 - [[06_Fisher_Information_Matrix_Cramer_Rao_Bound_and_Survey_Forecasting]] - Curvature of Gaussian likelihoods and forecasting
@@ -261,12 +273,9 @@ is itself an unnormalized multivariate Gaussian distribution in Fourier space, c
 - [[Homework 12 - Bayesian spectrum analysis and the periodogram]] - Sinusoidal marginalisation and Bretthorst's Bayesian periodogram
 - [[Homework_Problems_and_Solutions]] - Combined reference summary (superseded by Homework 01 to 12 above)
 
-
-
 ## Linked References
+
 
 - [[Generalized least squares and correlated measurement errors]]
 - [[Multivariate Gaussian conditioning and marginalization]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-

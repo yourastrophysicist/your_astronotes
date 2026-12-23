@@ -24,15 +24,19 @@ the professor (notes Section 0, pp. 0.8-0.9; Rodighiero slides, Chapter 0, slide
 ## the three line elements
 
 **flat space** ($k = 0$): Euclidean $\mathbb R^3$:
+
 $$d\ell^2 = dx^2 + dy^2 + dz^2$$
 
 **positively curved** ($k = +1$): a 3-sphere embedded in 4-dimensional Euclidean space:
+
 $$d\ell^2 = dx^2 + du^2, \qquad x^2 + u^2 = a^2$$
 
 **negatively curved** ($k = -1$): a hyperboloid embedded in 4-dimensional Lorentzian space:
+
 $$d\ell^2 = dx^2 - du^2, \qquad x^2 - u^2 = -a^2$$
 
 unifying all three after rescaling:
+
 $$d\ell^2 = a^2 \left[\frac{dr^2}{1 - kr^2} + r^2\,d\Omega^2\right]$$
 
 ---
@@ -47,20 +51,24 @@ with "physical dimension of length$^{-2}$". its inverse square root is the **cur
 
 $$\Re = R_c(t_0) = k^{-1/2}, \qquad R_c(t) = \Re\, a(t)$$
 
-so the $\{-1, 0, +1\}$ convention and the dimensional convention are the same physics: one puts the size of the curvature in $a$, the other in $k$. only the **sign** of $k$ is fixed by geometry.
+so the $\\{-1, 0, +1\\}$ convention and the dimensional convention are the same physics: one puts the size of the curvature in $a$, the other in $k$. only the **sign** of $k$ is fixed by geometry.
 
 ## relation to the density parameter
 
 the Friedmann equation today (see [[GR Friedmann with Lambda]]) is
+
 $$H_0^2 = \frac{8\pi G}{3}\rho_0 - \frac{k c^2}{a_0^2} + \frac{\Lambda c^2}{3}$$
 
 dividing by $H_0^2$ with $\rho_{\rm crit} = 3H_0^2/(8\pi G)$:
+
 $$1 = \Omega_m + \Omega_\Lambda - \frac{k c^2}{H_0^2 a_0^2}$$
 
 defining the **curvature density parameter** (the notes' $\Omega_K \equiv 1 - \Omega_m - \Omega_\Lambda$, p. 0.19)
+
 $$\Omega_K \equiv -\frac{k c^2}{H_0^2 a_0^2}$$
 
 we get
+
 $$\boxed{\,\Omega_m + \Omega_\Lambda + \Omega_K = 1\,}$$
 
 - $\Omega_m + \Omega_\Lambda > 1 \Rightarrow \Omega_K < 0 \Rightarrow k > 0$: closed, finite volume
@@ -68,6 +76,7 @@ $$\boxed{\,\Omega_m + \Omega_\Lambda + \Omega_K = 1\,}$$
 - $\Omega_m + \Omega_\Lambda < 1 \Rightarrow \Omega_K > 0 \Rightarrow k < 0$: open
 
 the boundary case defines the **critical density**:
+
 $$\rho_{\rm crit} = \frac{3 H_0^2}{8\pi G} \approx 1.88\,h^2 \times 10^{-29}~\text{g/cm}^3$$
 
 see [[Curvature-dynamics relation]] for the physics of (0.7).
@@ -77,10 +86,13 @@ see [[Curvature-dynamics relation]] for the physics of (0.7).
 ## what observations say
 
 Planck 2018 (TT,TE,EE+lowE+lensing+BAO):
+
 $$\Omega_K = 0.0007 \pm 0.0019$$
+
 (the abstract-level summary quotes $0.001 \pm 0.002$). the universe is **flat to a fraction of a percent**, as generic inflation predicts (see [[Inflation overview]]).
 
 in practice I work with $k = 0$:
+
 $$d\ell^2 = a^2(t)[dr^2 + r^2 d\Omega^2], \qquad d_C(z) = \int_0^z \frac{c\,dz'}{H(z')}$$
 
 ---

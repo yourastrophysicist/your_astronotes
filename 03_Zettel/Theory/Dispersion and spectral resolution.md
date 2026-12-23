@@ -7,13 +7,17 @@ two distinct figures of merit for a spectrograph: **dispersion** (how spread out
 ## dispersion (angular and linear)
 
 differentiate the grating equation $\sin\theta + \sin i = \rho m\lambda$ at fixed $i$:
+
 $$\cos\theta\,d\theta = \rho m\, d\lambda$$
+
 so the **angular dispersion**:
+
 $$\boxed{\, \frac{d\lambda}{d\theta} = \frac{\cos\theta}{\rho m} \,}$$
 
 units: Å/rad, or with conversion, Å/arcsec.
 
 linear dispersion at the detector (multiply by $f_{\rm cam}$):
+
 $$\frac{d\lambda}{dx} = \frac{\cos\theta}{\rho m\, f_{\rm cam}}$$
 
 units: Å/mm or, dividing by pixel size, Å/pix. typical low-resolution: $2$ to $10$ Å/pix. high-resolution echelle: $0.03$ Å/pix.
@@ -28,14 +32,19 @@ implications:
 the line is **as wide as the slit image projected onto the detector**. to resolve it, this must be smaller than the spread between two lines $\Delta\lambda$.
 
 slit width on detector: $s' = s (f_{\rm cam}/f_{\rm coll})$. setting $s'$ equal to the spread $\Delta\lambda \cdot (d\lambda/dx)^{-1}$:
+
 $$\Delta\lambda = s \cdot \frac{f_{\rm cam}}{f_{\rm coll}} \cdot \frac{\cos\theta}{\rho m\, f_{\rm cam}} = \frac{s \cos\theta}{\rho m\, f_{\rm coll}}$$
 
 so the resolving power:
+
 $$R = \frac{\lambda}{\Delta\lambda} = \frac{\rho m \lambda f_{\rm coll}}{s \cos\theta}$$
 
 using the slit width $s = \alpha f_{\rm tel}$ and the F-number matching $D_{\rm coll} = D_{\rm tel} f_{\rm coll}/f_{\rm tel}$:
+
 $$\boxed{\, R = \frac{\rho m W}{\alpha} \cdot \frac{D_{\rm coll}}{D_{\rm tel}} \cdot \frac{\lambda}{\Delta\lambda_{\rm grat}}\,}$$
+
 or equivalently in compact form:
+
 $$R = \rho m W\, \frac{F_{\rm coll}}{s} = \rho m W\, \frac{F_{\rm coll}\,\lambda}{\alpha f_{\rm tel}\,\lambda}$$
 
 depends on $\rho m$ (grating choice), $W$ (illuminated grating width), and inversely on the slit width $s$ (or angular slit width $\alpha$ on the sky).
@@ -54,7 +63,9 @@ practical rule: $s = \theta_{\rm seeing}$ on a typical night. for high-resolutio
 ## a numerical example (Boller & Chivens at Asiago T120)
 
 $\rho = 200$ lines/mm $= 2 \times 10^5$ /m, $m = 1$, $f_{\rm coll} = 300$ mm, $s = 100\,\mu$m, $\theta = 10°$:
+
 $$R = \frac{(2\times 10^5)(1)(\lambda)(300\times 10^{-3})}{(100\times 10^{-6})(\cos 10°)} \approx \frac{6 \times 10^4\,\lambda}{10^{-4} \cdot 0.985} \approx 6 \times 10^8\,\lambda$$
+
 at $\lambda = 5000$ Å $= 5 \times 10^{-7}$ m: $R \approx 300$. consistent with the actual instrument's low-$\rho$ low-$R$ mode.
 
 with a $1200$ lines/mm grating instead: $R$ scales linearly $\to R \approx 1800$.

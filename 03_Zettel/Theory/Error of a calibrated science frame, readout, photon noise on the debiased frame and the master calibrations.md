@@ -20,11 +20,14 @@ tags:
 
 ## Debiasing
 With the raw frame $S$ in electrons and $D = S - B$,
+
 $$\sigma_D^2 = \sigma_{\rm RON}^2 + D + \sigma_B^2.$$
+
 The photon variance equals the counts. It uses $D$, not $S$, because the bias is an instrumental offset and is not Poissonian.
 
 ## Flat division
 With $C = D/F$,
+
 $$\sigma_C = C\,\sqrt{\left(\frac{\sigma_D}{D}\right)^2 + \left(\frac{\sigma_F}{F}\right)^2}.$$
 
 ## Why the photon term comes before the flat

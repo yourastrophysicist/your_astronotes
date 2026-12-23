@@ -33,39 +33,64 @@ The decisive power of the Bullet Cluster stems from the fundamentally contrastin
 ### Component 1 - Collisionless Optical Galaxies
 Galaxies are composed of discrete stars. Consider a stellar population where each star has radius $R_\odot \approx 6.96 \times 10^{10}$ cm and mass $M_\odot \approx 1.99 \times 10^{33}$ g.
 The physical geometric cross section per unit mass is
+
 $$\frac{\sigma_*}{m_*} = \frac{\pi R_\odot^2}{M_\odot} \approx \frac{\pi \times (6.96 \times 10^{10} \text{ cm})^2}{1.989 \times 10^{33} \text{ g}} \approx 7.65 \times 10^{-12} \text{ cm}^2 \text{ g}^{-1}$$
+
 In a cluster core with a high stellar surface mass density of $\Sigma_\ast \sim 0.1 \text{ g cm}^{-2} \approx 500 M_\odot \text{ pc}^{-2}$, the optical depth for direct physical collisions between stars during the cluster crossing is
+
 $$\tau_* = \Sigma_* \left(\frac{\sigma_*}{m_*}\right) \sim 0.1 \text{ g cm}^{-2} \times (7.65 \times 10^{-12} \text{ cm}^2 \text{ g}^{-1}) \sim 7.6 \times 10^{-13} \ll 1$$
+
 The mean free path between direct stellar collisions is
+
 $$\lambda_* = \frac{1}{n_* \sigma_*} \sim 10^8 \text{ pc} \gg R_{\rm cluster} \sim 1 \text{ Mpc}$$
+
 Consequently, the optical galaxies behave as a purely collisionless fluid, passing through the collision zone completely unaffected by physical drag.
 
 ### Component 2 - Collisional Intracluster Medium (ICM) Gas
 The intracluster gas is a fully ionized hydrogen-helium plasma at $T \sim 10^8$ K ($k_B T \approx 14$ keV) with electron number density $n_e \sim 10^{-3} \text{ cm}^{-3}$.
 Protons interact via Coulomb scattering with cross section
+
 $$\sigma_C \approx \frac{4\pi e^4}{(k_B T)^2} \ln\Lambda \sim 10^{-15} \text{ cm}^2$$
+
 The mean free path of ions in the plasma is
+
 $$\lambda_{\rm gas} = \frac{1}{n_e \sigma_C} \sim \frac{1}{(10^{-3} \text{ cm}^{-3}) \times (10^{-15} \text{ cm}^2)} \sim 10^{18} \text{ cm} \approx 0.3 \text{ pc}$$
+
 Because $\lambda_{\rm gas} \ll R_{\rm cluster} \sim 1$ Mpc, the gas behaves as a classical hydrodynamic fluid.
 When the two cluster gas clouds collide at $v_{\rm coll} \approx 4500$ km/s, the ram pressure exerted by the gas is
+
 $$P_{\rm ram} = \rho_{\rm ICM} v_{\rm coll}^2$$
+
 This ram pressure produces a dramatic supersonic bow shock. The sound speed in the $14$ keV plasma is
+
 $$c_s = \sqrt{\frac{\gamma k_B T}{\mu m_p}} \approx \sqrt{\frac{(5/3) \times (1.38 \times 10^{-16} \text{ erg K}^{-1}) \times (1.6 \times 10^8 \text{ K})}{0.6 \times (1.67 \times 10^{-24} \text{ g})}} \approx 1550 \text{ km s}^{-1}$$
+
 The Mach number of the shock is
+
 $$\mathcal{M} = \frac{v_{\rm shock}}{c_s} \approx \frac{4700 \text{ km s}^{-1}}{1550 \text{ km s}^{-1}} \approx 3.0 \pm 0.4$$
+
 Under the Rankine-Hugoniot shock jump conditions, the density and temperature jump across the shock front by
+
 $$\frac{\rho_2}{\rho_1} = \frac{(\gamma + 1) \mathcal{M}^2}{(\gamma - 1) \mathcal{M}^2 + 2} = \frac{(8/3) \times 9}{(2/3) \times 9 + 2} = \frac{24}{8} = 3.0$$
+
 $$\frac{T_2}{T_1} = \frac{[2\gamma \mathcal{M}^2 - (\gamma - 1)][(\gamma - 1)\mathcal{M}^2 + 2]}{(\gamma + 1)^2 \mathcal{M}^2} \approx 2.8$$
+
 The X-ray gas experienced severe dissipative drag, lost its orbital kinetic energy, and was stripped from the galaxies, coming to rest near the center of mass of the system.
 
 ### Component 3 - Gravitational Mass Reconstructed via Lensing
 Gravitational lensing is sensitive solely to the projected total gravitational potential $\Phi$, independent of the baryonic or non-baryonic state of the matter.
 The dimensionless convergence $\kappa(\mathbf{\theta})$ relates directly to the surface mass density $\Sigma(\mathbf{\theta})$
+
 $$\kappa(\mathbf{\theta}) = \frac{\Sigma(\mathbf{\theta})}{\Sigma_{\rm crit}}$$
+
 where the critical surface mass density depends on the cosmological angular diameter distances to the lens $D_l$, to the source $D_s$, and between lens and source $D_{ls}$
+
 $$\Sigma_{\rm crit} = \frac{c^2}{4\pi G} \frac{D_s}{D_l D_{ls}}$$
+
 The complex gravitational shear $\gamma(\mathbf{\theta}) = \gamma_1 + i \gamma_2$ is measured from the quadrupole shape distortions of thousands of faint background galaxies. Using the non-local Kaiser & Squires (1993) inversion
+
 $$\kappa(\mathbf{\theta}) = \frac{1}{\pi} \int \mathcal{D}^*(\mathbf{\theta} - \mathbf{\theta}') \gamma(\mathbf{\theta}') d^2\theta'$$
+
 where the convolution kernel is $\mathcal{D}(\mathbf{\theta}) = \frac{\theta_1^2 - \theta_2^2 + 2 i \theta_1 \theta_2}{\lvert\mathbf{\theta}\rvert^4}$.
 Strong gravitational lensing arcs observed with HST near the cluster core provide absolute calibration of $\Sigma(\mathbf{\theta})$ without mass-sheet degeneracy.
 
@@ -83,7 +108,9 @@ Therefore, in the Bullet Cluster, the Vast majority of baryonic matter resides i
 
 ### The Modified Gravity Prediction vs Observation
 In any modified gravity theory where dark matter particles do not exist (including standard Milgrom MOND, Bekenstein's relativistic TeVeS, or Moffat's MOG), the gravitational potential is governed by the distribution of visible baryonic matter via a modified Poisson equation
+
 $$\nabla \cdot \left[ \mu\left(\frac{|\nabla\Phi|}{a_0}\right) \nabla\Phi \right] = 4\pi G \rho_{\rm baryon}$$
+
 Because $\rho_{\rm baryon}$ is heavily dominated by the X-ray plasma ($85-90\%$), the center of the gravitational potential well $\Phi$ MUST coincide with the center of the X-ray gas distribution.
 
 ![paper clowe2006 fig1](../../assets/images/paper_clowe2006_fig1.png)
@@ -109,16 +136,26 @@ Because the dark matter sub-halo of the bullet cluster survived the collision wi
 
 ### Derivation of the Self-Interaction Limit
 The scattering probability (optical depth) of a dark matter particle traversing a column of dark matter with surface mass density $\Sigma_{\rm DM}$ is
+
 $$\tau_{\rm DM} = \left(\frac{\sigma_{\rm DM}}{m}\right) \Sigma_{\rm DM}$$
+
 The observed surface mass density of the main cluster target halo is
+
 $$\Sigma_{\rm DM} \approx 0.3 \text{ g cm}^{-2} \approx 1400 M_\odot \text{ pc}^{-2}$$
+
 For the bullet sub-cluster halo to survive the transit intact without suffering catastrophic mass loss, the scattering optical depth must satisfy $\tau_{\rm DM} < 1$.
 Therefore
+
 $$\frac{\sigma_{\rm DM}}{m} < \frac{1}{\Sigma_{\rm DM}} = \frac{1}{0.3 \text{ g cm}^{-2}} \approx 3.3 \text{ cm}^2 \text{ g}^{-1}$$
+
 Detailed hydrodynamical and N-body simulations that model the observed mass-to-light ratio preservation and the small galaxy-halo offset place a refined upper limit (Markevitch et al. 2004, Clowe et al. 2006, Randall et al. 2008)
+
 $$\frac{\sigma_{\rm DM}}{m} < 1.25 \text{ cm}^2 \text{ g}^{-1} \quad (95\% \text{ confidence})$$
+
 In particle physics units ($1 \text{ barn} = 10^{-24} \text{ cm}^2$, $1 \text{ GeV} \approx 1.78 \times 10^{-24}$ g)
+
 $$\frac{\sigma_{\rm DM}}{m} < 1.25 \times \frac{10^{-24} \text{ cm}^2}{1.78 \times 10^{-24} \text{ g}} \approx 2.2 \text{ barn GeV}^{-1}$$
+
 This limit decisively rules out strongly self-interacting dark matter (SIDM) models with cross sections exceeding $2 \text{ cm}^2 \text{ g}^{-1}$, while remaining fully compatible with standard collisionless Cold Dark Matter (CDM) candidates such as WIMPs and axions where $\sigma/m < 10^{-10} \text{ cm}^2 \text{ g}^{-1}$.
 
 ---

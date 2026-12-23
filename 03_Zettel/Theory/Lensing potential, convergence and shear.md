@@ -67,7 +67,7 @@ likely oral questions:
 
 ## where it goes wrong
 
-- the printed shear matrix in [2.32] has $\cos\phi$ in both diagonal entries and uses $\phi$ instead of $2\phi$. the trace-free part must be $\begin{pmatrix}\cos2\phi & \sin2\phi\\ \sin2\phi & -\cos2\phi\end{pmatrix}$ (standard form in Bartelmann and Schneider 2001, section 3; my check: otherwise $\mathrm{Tr}A \neq 2(1-\kappa)$).
+- the printed shear matrix in [2.32] has $\cos\phi$ in both diagonal entries and uses $\phi$ instead of $2\phi$. the trace-free part must be $\begin{pmatrix}\cos2\phi & \sin2\phi\\\\ \sin2\phi & -\cos2\phi\end{pmatrix}$ (standard form in Bartelmann and Schneider 2001, section 3; my check: otherwise $\mathrm{Tr}A \neq 2(1-\kappa)$).
 - calling $\gamma$ a vector. it transforms as spin 2.
 - the mass-sheet degeneracy: adding a uniform sheet and rescaling, $\kappa \to \lambda\kappa + (1-\lambda)$, leaves image shapes unchanged. shear alone fixes $\kappa$ only up to this.
 - confusing $\Sigma^\ast$ with the cosmological critical density $\rho_c$ ([[Critical density]]).

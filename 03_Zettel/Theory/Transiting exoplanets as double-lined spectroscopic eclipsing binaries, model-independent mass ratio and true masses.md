@@ -21,16 +21,20 @@ tags:
 
 ## Cancelling the inclination ambiguity
 In standard single-lined radial velocity surveys, only the stellar semi-amplitude $K_\star$ is measured, leaving the minimum-mass degeneracy $M_p \sin i$. When high-resolution atmospheric spectroscopy also yields the planetary radial velocity semi-amplitude $K_p$ from the same spectrum, the inclination $i$ is identical for both bodies and cancels in the ratio:
+
 $$
 \frac{K_\star}{K_p} = \frac{M_p}{M_\star}
 $$
+
 If the stellar mass $M_\star$ is known from independent astrophysics (spectral type, stellar models, or asteroseismology such as PLATO), this immediately gives the **true** planetary mass $M_p$ without assuming an inclination.
 
 ## Non-transiting inclination from orbital speed
 For a non-transiting planet, knowing the planetary orbital velocity $V_{\mathrm{orb}}$ (from Kepler's third law and $M_\star$) together with the measured $K_p$ yields the orbital inclination:
+
 $$
 \sin i = \frac{K_p}{V_{\mathrm{orb}}}
 $$
+
 (Note: lecture_23_12_2025.pdf, p. 15 prints the typo `Kp=Vorb`.)
 
 ## The eclipsing double-lined binary analogue

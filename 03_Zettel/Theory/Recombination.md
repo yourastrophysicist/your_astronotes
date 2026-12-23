@@ -17,6 +17,7 @@ the professor (course notes, Section 5, pp. 5.7-5.8, 5.12-5.13; Rodighiero slide
 before recombination, the universe was a **plasma** of free electrons + protons + photons. photons scattered constantly off free electrons via Thomson scattering. mean free path was tiny; **opaque**.
 
 as the universe expanded, $T$ dropped. eventually, electrons + protons combined to form **neutral H**:
+
 $$e^- + p^+ \to H + \gamma$$
 
 once enough electrons are bound up in atoms, photons stop scattering frequently; mean free path becomes longer than the Hubble radius. **transparent**.
@@ -28,6 +29,7 @@ naive expectation: H ionises at $\chi_H = 13.6$ eV, so recombines around $T \sim
 **why much lower**: there are $\eta^{-1} \sim 10^9$ photons per baryon. even a small fraction in the Wien tail above $13.6$ eV is enough to keep H ionised. you need $T$ to drop until the **Wien tail population is below $\sim n_b$**. that gives $T \sim 0.26$ eV.
 
 quantitative: Saha equation 
+
 $$\frac{n_p n_e}{n_H} = \left(\frac{m_e k_BT}{2\pi\hbar^2}\right)^{3/2}\,e^{-\chi_H/k_BT}$$
 
 solving for ionisation fraction $X_e = n_e/n_b$:
@@ -41,17 +43,25 @@ so recombination is **rapid** but not instantaneous. happens over $\Delta z \sim
 ## the professor's two-step estimate
 
 **step 1, the naive answer** [5.19]. set $kT$ equal to the ionization energy:
+
 $$T = \frac{h\nu}{k} = \frac{13.6\,{\rm eV}}{k} = \frac{13.6\times1.6\times10^{-12}}{1.38\times10^{-16}} \simeq 157\,000\ {\rm K}$$
+
 which with $T_0 = 2.728$ K would mean $z \sim 58\,000$ ($a \sim 1.7\times10^{-5}$). wrong, because it ignores that there are $\sim 10^9$ photons per baryon [5.18] and only one energetic photon per atom is needed.
 
 **step 2, the Wien tail** [5.20]. the fraction of blackbody photons above energy $E$, in the Wien limit, is
+
 $$\frac{n(\varepsilon_\gamma > E)}{n(\varepsilon_\gamma > 0)} = \frac{8\pi (kT/hc)^3 e^{-x}(2+2x+x^2)}{16\pi (kT/hc)^3} = e^{-x}\left(1 + x + \frac{x^2}{2}\right), \qquad x = \frac{E}{kT}$$
+
 (the denominator uses $\int_0^\infty x^2/(e^x - 1)\,dx \approx 2$, the notes' approximation of $2\zeta(3) = 2.40$). set this equal to the number of atoms per photon, $10^{-9}$, with $E = 13.6$ eV: $x \simeq 26.68$, so
+
 $$T \simeq \frac{157\,000\ {\rm K}}{26.68} \simeq 5900\ {\rm K}$$
+
 above which the universe is fully ionized. check (my check): $e^{-26.68}(1 + 26.68 + 355.9) \approx 9.9\times10^{-10}$.
 
 **step 3, the detailed calculation** (Saha plus kinetics, Section 6 of the notes) moves the peak of neutral-hydrogen production lower, to $T \simeq 3000$ K:
+
 $$z_{\rm rec} \simeq 3000/2.728 \simeq 1100 \quad (a \sim 9\times10^{-4}) \qquad [5.21]$$
+
 the ionized fraction drops over $\Delta z \sim 200$ around $z \sim 1080$. the age follows from the full $H(z)$ with $\Lambda$: $t_{\rm rec} \simeq 380\,000$ yr [5.30].
 
 the factor $\sim 27$ between 13.6 eV and the real ionization temperature is the "photon-to-baryon lever"; the notes reuse the same argument for the deuterium bottleneck in [[Big Bang nucleosynthesis]].
@@ -62,9 +72,11 @@ the factor $\sim 27$ between 13.6 eV and the real ionization temperature is the 
 ## the redshift + age
 
 with $T(z) = T_0(1 + z)$ + $T_0 = 2.725$ K $= 2.35 \times 10^{-4}$ eV:
+
 $$z_{\rm rec} = T_{\rm rec}/T_0 - 1 \approx 1100$$
 
 corresponding cosmic age:
+
 $$t_{\rm rec} \approx 380\,000\,\text{yr}$$
 
 (in $\Lambda$CDM).

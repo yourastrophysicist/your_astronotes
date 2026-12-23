@@ -22,12 +22,16 @@ tags:
 
 ## The rule
 Photons arrive at random with a constant mean rate, so their number in an exposure follows Poisson statistics, and the uncertainty on $N$ counted events is
+
 $$\sigma_N = \sqrt{N}.$$
+
 Example of the lecture. A star that gives 100 photons is measured as $100 \pm 10$, from the photon noise alone. All the other errors are added to this.
 
 ## Where the mistake is made
 The image holds ADU, not electrons. With the gain $g$ in $e^-$/ADU,
+
 $$N_e = g\,N_{\rm ADU}, \qquad \sigma_e = \sqrt{g\,N_{\rm ADU}}, \qquad \sigma_{\rm ADU} = \frac{\sigma_e}{g} = \sqrt{\frac{N_{\rm ADU}}{g}}.$$
+
 Taking $\sqrt{N_{\rm ADU}}$ directly is wrong by a factor $\sqrt{g}$.
 
 ## Worked example

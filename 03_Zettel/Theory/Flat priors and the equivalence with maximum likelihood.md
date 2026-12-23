@@ -9,7 +9,9 @@ The coin toss, the Gaussian mean and the weighted mean all give numbers that are
 ## The argument
 
 With a prior that is constant inside $[\theta_1, \theta_2]$ and zero outside,
+
 $$p(\theta \mid D, I) \propto \mathcal{L}(D \mid \theta)\, p(\theta \mid I) \propto \mathcal{L}(D \mid \theta) \quad \text{for } \theta_1 \leq \theta \leq \theta_2.$$
+
 If the bounds are far out in the tails of the likelihood, the cut removes a negligible amount of probability. The posterior then has the same shape as the likelihood, with the same maximum and the same curvature at the maximum. Best fit and error bar coincide with the maximum likelihood estimate and its standard error.
 
 ## Examples from the course

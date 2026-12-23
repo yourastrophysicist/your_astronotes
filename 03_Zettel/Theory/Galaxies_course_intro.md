@@ -14,6 +14,7 @@ the central question:
 ## the chain of analysis
 
 every galaxy observation walks through this chain:
+
 $$\text{photometry} \to \text{morphology} \to \text{spectra} \to \text{kinematics} \to \text{stellar populations} \to \text{dark matter halo} \to \text{evolutionary history}$$
 
 each block of the course handles one piece. the exam expects fluency at every link.

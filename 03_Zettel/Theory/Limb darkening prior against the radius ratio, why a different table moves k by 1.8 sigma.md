@@ -23,7 +23,9 @@ tags:
 
 ## Hand estimate
 A small planet at projected distance $b$ hides a fraction of the light equal to $k^2$ times the local intensity over the disc average. For the quadratic law
+
 $$\delta \simeq k^2\,\Lambda, \qquad \Lambda = \frac{1-u_1(1-\mu_b)-u_2(1-\mu_b)^2}{1-u_1/3-u_2/6}, \qquad \mu_b = \sqrt{1-b^2}.$$
+
 The data fix $\delta$, so $k \propto \Lambda^{-1/2}$. At our $b = 0.432$, $\mu_b = 0.902$.
 
 | TESS coefficients | $(u_1,u_2)$ | $\Lambda$ |
@@ -32,6 +34,7 @@ The data fix $\delta$, so $k \propto \Lambda^{-1/2}$. At our $b = 0.432$, $\mu_b
 | Wong et al. 2022 | (0.22, 0.30) | 1.1128 |
 
 $$k \to 0.11826\sqrt{1.0937/1.1128} = 0.1172$$
+
 The full refit with narrow literature priors gives $0.11724\pm0.00047$. The estimate and the fit agree, so the shift is understood (*computed*).
 
 ## What it means

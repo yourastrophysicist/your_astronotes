@@ -105,6 +105,7 @@ where the $\partial_\mu = \partial/\partial x^\mu$ are the **basis vectors** in 
 example, polar coordinates in 2D flat space:
 
 $$\partial_r = \cos\phi\, \partial_x + \sin\phi\, \partial_y$$
+
 $$\partial_\phi = -r\sin\phi\, \partial_x + r\cos\phi\, \partial_y$$
 
 unlike cartesian basis vectors, **the polar basis vectors depend on position**. $\partial_\phi$ is short near the origin and long far away (because $\lvert \partial_\phi\rvert = r$). this is exactly why Christoffel symbols (Block 1) are non-zero in polar coordinates: the basis is twisting as i move.

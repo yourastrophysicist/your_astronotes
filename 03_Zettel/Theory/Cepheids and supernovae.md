@@ -14,8 +14,9 @@ working at Harvard College Observatory, **Henrietta Swan Leavitt** cataloged var
 - because all stars in the SMC are located at virtually the exact same distance from Earth, their apparent magnitudes directly reflect their relative absolute magnitudes.
 - Leavitt discovered that brighter Cepheids systematically have longer pulsation periods!
 
-$$\boxed{\, M_V = -2.76 \log_{10}(P / 10\text{ days}) - 4.16 \,}$$
-(where $P$ is the pulsation period in days).
+  $$\boxed{\, M_V = -2.76 \log_{10}(P / 10\text{ days}) - 4.16 \,}$$
+
+  (where $P$ is the pulsation period in days).
 
 measuring the pulsation period $P$ (simply by timing the light curve variations) yields the star's **absolute magnitude $M_V$**! comparing $M_V$ with observed apparent magnitude $m_V$ immediately returns the distance modulus $\mu = m_V - M_V$.
 
@@ -35,7 +36,9 @@ Cepheids sit in the vertical **instability strip** of the HR diagram. their puls
 4. **heat release**: cooling allows electrons to recombine ($He^{++} \to He^+$), opacity drops, trapped heat escapes, pressure drops, and gravity pulls the layer back inward, restarting the cycle!
 
 the natural period of this radial acoustic oscillation scales with the dynamical timescale:
+
 $$P \propto \frac{1}{\sqrt{G \bar{\rho}}} \propto \frac{R^{3/2}}{M^{1/2}}$$
+
 because more luminous supergiants have vastly larger radii $R$, their average density $\bar\rho$ is much lower, naturally explaining why **more luminous stars pulsate with longer periods**.
 
 ![distancescale-11](../../assets/images/distancescale-11.png)
@@ -59,6 +62,7 @@ measuring its period ($P = 31.4$ days) and applying Leavitt's Period-Luminosity 
 because Cepheids are luminous supergiants ($L > 10^4 L_\odot$), the **Hubble Space Telescope (HST)** was specifically built with angular resolution sufficient to resolve individual Cepheids in galaxies out to the **Virgo Cluster ($d \approx 16-20$ Mpc)**.
 
 the HST Key Project (Freedman et al. 2001) observed Cepheids in dozens of spiral galaxies, using them to calibrate secondary distance indicators (Type Ia supernovae, Tully-Fisher relation) and measuring the Hubble constant with an unprecedented $10\%$ precision:
+
 $$H_0 = 72 \pm 8 \text{ km s}^{-1}\text{ Mpc}^{-1}$$
 
 ![distancescale-13](../../assets/images/distancescale-13.png)

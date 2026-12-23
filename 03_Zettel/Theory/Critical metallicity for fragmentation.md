@@ -41,6 +41,7 @@ once metals dominate the cooling, $t_{\rm cool}$ drops below $t_{\rm dyn}$ at th
 Bromm & Loeb 2003 estimated $Z_{\rm crit}$ by requiring that fine-structure cooling of C II ($\lambda 158\,\mu$m) + O I ($\lambda 63\,\mu$m) overcomes adiabatic compressional heating at the density where Pop III collapse occurs. result:
 
 $$Z_{\rm crit,C} \sim 10^{-3.5}\,Z_\odot \text{ for C alone}$$
+
 $$Z_{\rm crit,O} \sim 10^{-3.0}\,Z_\odot \text{ for O alone}$$
 
 with both, $Z_{\rm crit} \sim 10^{-5}$-$10^{-4}\,Z_\odot$ depending on conditions.

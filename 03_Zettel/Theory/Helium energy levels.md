@@ -6,30 +6,30 @@ helium has two electrons. their spins can be antiparallel (singlet, $S = 0$, **p
 
 ## the ground state
 
-$1s^2$, $L = 0$, $S = 0$, $J = 0$ $\to$ $1\,^1S_0^e$. statistical weight $g = 1$. the only possible ground state (Pauli forces antiparallel spins for two equivalent $1s$ electrons).
+$1s^2$, $L = 0$, $S = 0$, $J = 0$ $\to$ $1\,{}^1S_0^e$. statistical weight $g = 1$. the only possible ground state (Pauli forces antiparallel spins for two equivalent $1s$ electrons).
 
-orthohelium has no $1s^2$ analogue: with $S = 1$ both spins parallel, you need two distinct orbitals. lowest orthohelium state is $1s^1 2s^1$, term $2\,^3S_1^e$, **metastable** (forbidden to ground at E1 since same parity, but at $19.82$ eV above ground).
+orthohelium has no $1s^2$ analogue: with $S = 1$ both spins parallel, you need two distinct orbitals. lowest orthohelium state is $1s^1 2s^1$, term $2\,{}^3S_1^e$, **metastable** (forbidden to ground at E1 since same parity, but at $19.82$ eV above ground).
 
 ## excited states
 
 | configuration | terms |
 |---|---|
-| $1s^1 2s^1$ | $2\,^1S_0^e$ (parahelium) and $2\,^3S_1^e$ (orthohelium) |
-| $1s^1 2p^1$ | $2\,^1P_1^o$ and $2\,^3P_{0,1,2}^o$ |
-| $1s^1 3s^1$ | $3\,^1S_0^e$ and $3\,^3S_1^e$ |
-| $1s^1 3p^1$ | $3\,^1P_1^o$ and $3\,^3P_{0,1,2}^o$ |
-| $1s^1 3d^1$ | $3\,^1D_2^e$ and $3\,^3D_{1,2,3}^e$ |
+| $1s^1 2s^1$ | $2\,{}^1S_0^e$ (parahelium) and $2\,{}^3S_1^e$ (orthohelium) |
+| $1s^1 2p^1$ | $2\,{}^1P_1^o$ and $2\,{}^3P_{0,1,2}^o$ |
+| $1s^1 3s^1$ | $3\,{}^1S_0^e$ and $3\,{}^3S_1^e$ |
+| $1s^1 3p^1$ | $3\,{}^1P_1^o$ and $3\,{}^3P_{0,1,2}^o$ |
+| $1s^1 3d^1$ | $3\,{}^1D_2^e$ and $3\,{}^3D_{1,2,3}^e$ |
 
 ## the famous lines
 
 | line | transition | $\lambda$ (Å) | system |
 |---|---|---|---|
-| He I $\lambda 5876$ (D3) | $3\,^3D \to 2\,^3P^o$ | 5875.6 | triplet |
-| He I $\lambda 6678$ | $3\,^1D \to 2\,^1P^o$ | 6678.2 | singlet |
-| He I $\lambda 4471$ | $4\,^3D \to 2\,^3P^o$ | 4471.5 | triplet |
-| He I $\lambda 4922$ | $4\,^1D \to 2\,^1P^o$ | 4921.9 | singlet |
-| He I $\lambda 4026$ | $5\,^3D \to 2\,^3P^o$ | 4026.2 | triplet |
-| He I $\lambda 5048$ | $4\,^1S \to 2\,^1P^o$ | 5047.7 | singlet |
+| He I $\lambda 5876$ (D3) | $3\,{}^3D \to 2\,{}^3P^o$ | 5875.6 | triplet |
+| He I $\lambda 6678$ | $3\,{}^1D \to 2\,{}^1P^o$ | 6678.2 | singlet |
+| He I $\lambda 4471$ | $4\,{}^3D \to 2\,{}^3P^o$ | 4471.5 | triplet |
+| He I $\lambda 4922$ | $4\,{}^1D \to 2\,{}^1P^o$ | 4921.9 | singlet |
+| He I $\lambda 4026$ | $5\,{}^3D \to 2\,{}^3P^o$ | 4026.2 | triplet |
+| He I $\lambda 5048$ | $4\,{}^1S \to 2\,{}^1P^o$ | 5047.7 | singlet |
 
 He I lines are diagnostic of stellar temperature in B and O stars and of ionisation state in HII regions and AGN.
 
@@ -54,22 +54,22 @@ so the He I / He II ratio is a temperature thermometer for early-type stars. plu
 <!-- ciroi-sync -->
 ## In Ciroi's notes
 
-The first excited level above the ground is $2\,^3S_1$ at 19.82 eV, the second $2\,^1S_0$ at 20.62 eV (notes p. 15). Ciroi's table of He I lines in the visible and near IR (notes p. 16):
+The first excited level above the ground is $2\,{}^3S_1$ at 19.82 eV, the second $2\,{}^1S_0$ at 20.62 eV (notes p. 15). Ciroi's table of He I lines in the visible and near IR (notes p. 16):
 
 | Lower | Upper | $E_n$ (eV) | $E_m$ (eV) | $\lambda$ (Å) | Line |
 |---|---|---|---|---|---|
-| $2\,^1S_0$ | $4\,^1P_1$ | 20.62 | 23.74 | 3964.73 | He I λ3965 |
-| $2\,^1P_1$ | $4\,^1D_2$ | 21.22 | 23.74 | 4921.93 | He I λ4922 |
-| $2\,^1S_0$ | $3\,^1P_1$ | 20.62 | 23.09 | 5015.68 | He I λ5016 |
-| $2\,^1P_1$ | $3\,^1D_2$ | 21.22 | 23.07 | 6678.15 | He I λ6678 |
-| $2\,^3S_1$ | $4\,^3P_{2,1,0}$ | 19.82 | 23.70 | 3187.75 | He I λ3187 |
-| $2\,^3S_1$ | $3\,^3P_{2,1,0}$ | 19.82 | 23.00 | 3888.65 | He I λ3889 |
-| $2\,^3P_{2,1,0}$ | $5\,^3D_{3,2,1}$ | 20.96 | 24.04 | 4026.19 | He I λ4026 |
-| $2\,^3P_{2,1,0}$ | $4\,^3D_{3,2,1}$ | 20.96 | 23.74 | 4471.48 | He I λ4471 |
-| $2\,^3P_{2,1,0}$ | $4\,^3S_1$ | 20.96 | 23.59 | 4713.14 | He I λ4713 |
-| $2\,^3P_{2,1,0}$ | $3\,^3D_{3,2,1}$ | 20.96 | 23.07 | 5875.62 | He I λ5876 |
-| $2\,^3P_{2,1,0}$ | $3\,^3S_1$ | 20.96 | 22.72 | 7065.19 | He I λ7065 |
-| $2\,^3S_1$ | $2\,^3P_{2,1,0}$ | 19.82 | 20.96 | 10830.3 | He I λ10830 |
+| $2\,{}^1S_0$ | $4\,{}^1P_1$ | 20.62 | 23.74 | 3964.73 | He I λ3965 |
+| $2\,{}^1P_1$ | $4\,{}^1D_2$ | 21.22 | 23.74 | 4921.93 | He I λ4922 |
+| $2\,{}^1S_0$ | $3\,{}^1P_1$ | 20.62 | 23.09 | 5015.68 | He I λ5016 |
+| $2\,{}^1P_1$ | $3\,{}^1D_2$ | 21.22 | 23.07 | 6678.15 | He I λ6678 |
+| $2\,{}^3S_1$ | $4\,{}^3P_{2,1,0}$ | 19.82 | 23.70 | 3187.75 | He I λ3187 |
+| $2\,{}^3S_1$ | $3\,{}^3P_{2,1,0}$ | 19.82 | 23.00 | 3888.65 | He I λ3889 |
+| $2\,{}^3P_{2,1,0}$ | $5\,{}^3D_{3,2,1}$ | 20.96 | 24.04 | 4026.19 | He I λ4026 |
+| $2\,{}^3P_{2,1,0}$ | $4\,{}^3D_{3,2,1}$ | 20.96 | 23.74 | 4471.48 | He I λ4471 |
+| $2\,{}^3P_{2,1,0}$ | $4\,{}^3S_1$ | 20.96 | 23.59 | 4713.14 | He I λ4713 |
+| $2\,{}^3P_{2,1,0}$ | $3\,{}^3D_{3,2,1}$ | 20.96 | 23.07 | 5875.62 | He I λ5876 |
+| $2\,{}^3P_{2,1,0}$ | $3\,{}^3S_1$ | 20.96 | 22.72 | 7065.19 | He I λ7065 |
+| $2\,{}^3S_1$ | $2\,{}^3P_{2,1,0}$ | 19.82 | 20.96 | 10830.3 | He I λ10830 |
 
 He II λ4686 is the Pa$\alpha$-like $4 \to 3$ transition of hydrogenic He$^+$.
 <!-- /ciroi-sync -->

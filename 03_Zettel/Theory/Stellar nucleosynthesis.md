@@ -11,9 +11,11 @@ stars are the nuclear crucibles of the cosmos. through thermonuclear fusion in t
 ## the Coulomb barrier and quantum tunneling
 
 atomic nuclei are positively charged ($+Ze$). for two nuclei to fuse, they must overcome the repulsive Coulomb electrostatic potential:
+
 $$V_C = \frac{Z_1 Z_2 e^2}{4\pi\varepsilon_0 r}$$
 
 classically, the kinetic energy required requires temperatures of $T \sim 10^{10}$ K. in real stars, central temperatures are only $T \sim 10^7 - 10^8$ K. fusion occurs entirely via **quantum mechanical tunneling** through the Coulomb barrier (the Gamow factor):
+
 $$P_{\text{tunnel}} \propto e^{-\sqrt{E_G / E}}, \qquad E_G = 2 m_r c^2 (\pi \alpha Z_1 Z_2)^2$$
 
 the convolution of the Maxwell-Boltzmann energy distribution with the quantum tunneling probability produces a narrow energy window where reactions occur: the **Gamow peak**.
@@ -28,28 +30,42 @@ dominant in low-mass and solar-type stars ($M \lesssim 1.5 M_\odot$, $T_c \lesss
 energy generation rate: $\epsilon_{pp} \propto \rho X_H^2 T^4$.
 
 all branches begin with the rate-limiting weak interaction step:
+
 $$p + p \to {}^2\text{H} + e^+ + \nu_e \quad (Q = 1.442 \text{ MeV})$$
+
 (because this requires a simultaneous weak decay $p \to n + e^+ + \nu_e$ during a proton collision, the mean lifetime of a proton in the Sun against fusion is $\sim 10^{10}$ years!).
 
 followed immediately by rapid proton capture:
+
 $${}^2\text{H} + p \to {}^3\text{He} + \gamma \quad (Q = 5.49 \text{ MeV})$$
 
 ![stellar-27](../../assets/images/stellar-27.png)
 
 from ${}^3\text{He}$, the reaction branches into three pathways:
 - **pp-I branch ($\sim 85\%$ in Sun)**:
+
   $${}^3\text{He} + {}^3\text{He} \to {}^4\text{He} + 2p \quad (Q = 12.86 \text{ MeV})$$
+
 - **pp-II branch ($\sim 15\%$ in Sun)**:
+
   $${}^3\text{He} + {}^4\text{He} \to {}^7\text{Be} + \gamma$$
+
   $${}^7\text{Be} + e^- \to {}^7\text{Li} + \nu_e$$
+
   $${}^7\text{Li} + p \to 2\,{}^4\text{He}$$
+
 - **pp-III branch ($< 0.02\%$ in Sun, but produces high-energy solar neutrinos detected on Earth)**:
+
   $${}^7\text{Be} + p \to {}^8\text{B} + \gamma$$
+
   $${}^8\text{B} \to {}^8\text{Be}^* + e^+ + \nu_e \quad (E_\nu \le 14 \text{ MeV})$$
+
   $${}^8\text{Be}^* \to 2\,{}^4\text{He}$$
 
 **net result of all branches**:
+
 $$\boxed{\, 4p \to {}^4\text{He} + 2e^+ + 2\nu_e + 2\gamma \,}$$
+
 total energy released: $Q = 26.73$ MeV (about $0.7\%$ of the rest mass converted into energy via $E = \Delta m c^2$).
 
 ![stellar-28](../../assets/images/stellar-28.png)
@@ -61,16 +77,24 @@ total energy released: $Q = 26.73$ MeV (about $0.7\%$ of the rest mass converted
 discovered independently by Carl Friedrich von Weizsäcker (1938) and Hans Bethe (1939). dominant in massive stars ($M \gtrsim 1.5 M_\odot$, $T_c > 2 \times 10^7$ K).
 
 Carbon, Nitrogen, and Oxygen nuclei act as pure nuclear catalysts:
+
 $${}^{12}\text{C} + p \to {}^{13}\text{N} + \gamma$$
+
 $${}^{13}\text{N} \to {}^{13}\text{C} + e^+ + \nu_e$$
+
 $${}^{13}\text{C} + p \to {}^{14}\text{N} + \gamma$$
+
 $${}^{14}\text{N} + p \to {}^{15}\text{O} + \gamma \quad (\text{slowest, bottleneck step})$$
+
 $${}^{15}\text{O} \to {}^{15}\text{N} + e^+ + \nu_e$$
+
 $${}^{15}\text{N} + p \to {}^{12}\text{C} + {}^4\text{He}$$
 
 **net result**: identical to pp-chain: $4p \to {}^4\text{He} + 2e^+ + 2\nu_e + \gamma$ ($Q = 26.73$ MeV).
 **extreme temperature sensitivity**:
+
 $$\boxed{\, \epsilon_{\text{CNO}} \propto \rho X_H X_{\text{CNO}} \, T^{16 - 18} \,}$$
+
 a slight increase in core temperature causes an enormous surge in energy output, driving intense core convection.
 
 ![stellar-29](../../assets/images/stellar-29.png)
@@ -88,7 +112,9 @@ because ${}^8\text{Be}$ is wildly unstable (decaying back into two alphas in $10
 Fred Hoyle (1954) famously predicted that this reaction would be impossibly slow unless ${}^{12}\text{C}$ possessed an excited nuclear resonance state at exactly $7.65$ MeV (the **Hoyle state**), which was subsequently confirmed experimentally by Willy Fowler.
 
 further alpha capture produces oxygen:
+
 $${}^{12}\text{C} + \alpha \to {}^{16}\text{O} + \gamma \quad (Q = 7.16 \text{ MeV})$$
+
 **temperature sensitivity**: $\epsilon_{3\alpha} \propto \rho^2 Y^3 T^{40}$!
 
 ![stellar-30](../../assets/images/stellar-30.png)

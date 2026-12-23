@@ -18,7 +18,9 @@ Following Maciejewski et al. (2016), Patra et al. (2017) present new transit and
 ## Key Equations and Parameters
 
 - **Constant phase-lag tidal decay** (from Goldreich & Soter 1966)
+
   $$\frac{\mathrm{d}P}{\mathrm{d}t} = -\frac{27\pi}{2 Q'_\star}\frac{M_p}{M_\star}\left(\frac{R_\star}{a}\right)^5$$
+
   giving a decay timescale $P/\lvert\dot{P}\rvert \approx 3.2\ \mathrm{Myr}$ and a modified stellar tidal quality factor $Q'_\star \approx 2 \times 10^5$.
 - **Apsidal precession alternative** A slightly eccentric orbit ($e \sim 0.002$) undergoing $\sim 14\ \mathrm{yr}$ precession gives a planetary Love number $k_p \approx 0.44 \pm 0.10$, distinguishable from monotonic decay by observing whether occultations shift in the same direction (decay) or opposite direction (precession) relative to transits.
 

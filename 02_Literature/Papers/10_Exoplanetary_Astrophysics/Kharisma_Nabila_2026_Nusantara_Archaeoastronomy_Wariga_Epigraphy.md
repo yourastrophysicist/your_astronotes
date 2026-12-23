@@ -32,7 +32,9 @@ In Old Javanese epigraphy, the establishment of sacred foundations, royal decree
 2. **Māsa & Tīthi**: Lunar month and lunar day (calculated from New Moon or Full Moon phases).
 3. **Grahacāra**: Planetary courses and alignments of visible planets (Mercury, Venus, Mars, Jupiter, Saturn).
 4. **Nakṣatra**: The 27 (or 28) sidereal lunar mansions, each spanning an ecliptic arc of:
+
    $$\Delta \lambda = \frac{360^\circ}{27} = 13^\circ 20' = 13.333^\circ$$
+
    The Moon's sidereal orbital period of $P_{\text{sid}} \approx 27.32166\text{ days}$ means the Moon traverses approximately one *nakṣatra* per diurnal cycle.
 5. **Rāśi**: Tropical/sidereal solar zodiacal constellations (each $30^\circ$ of ecliptic longitude).
 6. **Dewatā**: Tutelary deities associated with specific star asterisms.

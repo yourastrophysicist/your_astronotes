@@ -11,6 +11,7 @@ Source 2026: [[2026_CCD_and_SNR]] (Deck 4 slides 15 to 26). Worked problems: [[2
 ### 1. source photon noise (Poisson)
 
 incoming source photons are statistically independent, so their detected count follows Poisson statistics:
+
 $$\sigma_*^2 = N_*$$
 
 irreducible: it is the fundamental quantum-counting noise floor. cannot be lowered without collecting more photons. at SNR $\propto \sqrt{N_\ast}$, doubling SNR requires $4\times$ photons.
@@ -18,6 +19,7 @@ irreducible: it is the fundamental quantum-counting noise floor. cannot be lower
 ### 2. sky photon noise (Poisson)
 
 the sky background ([[Sky brightness]]) contributes photons to every pixel:
+
 $$\sigma_{\rm sky}^2 = N_{\rm sky}\quad\text{per pixel}$$
 
 with $N_{\rm sky} = R_{\rm sky}\, t$ where $R_{\rm sky}$ is the sky count rate (e$^-$/s/pixel) for the given filter and site. Poisson, like source noise.
@@ -25,6 +27,7 @@ with $N_{\rm sky} = R_{\rm sky}\, t$ where $R_{\rm sky}$ is the sky count rate (
 ### 3. dark current (Poisson)
 
 thermal generation of electrons in silicon, even with the shutter closed:
+
 $$\sigma_d^2 = N_d = D\, t\quad\text{per pixel}$$
 
 with $D$ the dark current rate (e$^-$/s/pixel). suppressed exponentially by cooling: at $-100°$C, $D \ll 0.001$ e$^-$/s, negligible. at room temperature, $D \sim 10^4$ e$^-$/s, fatal. all science CCDs are LN2- or thermoelectrically-cooled.
@@ -32,6 +35,7 @@ with $D$ the dark current rate (e$^-$/s/pixel). suppressed exponentially by cool
 ### 4. read noise (Gaussian)
 
 per-pixel per-readout electronics noise:
+
 $$\sigma_{\rm RN}^2\quad\text{per pixel per readout}$$
 
 Gaussian (not Poisson). does not scale with $t$ or with signal. one readout = one $\sigma_{\rm RN}$.
@@ -39,9 +43,11 @@ Gaussian (not Poisson). does not scale with $t$ or with signal. one readout = on
 ## independence and adding variances
 
 since the four sources are statistically independent, variances add (not standard deviations):
+
 $$\sigma_{\rm total}^2 = N_* + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)$$
 
 where $n_{\rm pix}$ is the number of pixels in the source aperture (the source noise is already integrated over those pixels). the total noise:
+
 $$\sigma_{\rm total} = \sqrt{N_* + n_{\rm pix}(N_{\rm sky} + N_d + \sigma_{\rm RN}^2)}$$
 
 dividing the source signal by this gives the SNR formula (see [[The CCD equation]]).
@@ -49,7 +55,9 @@ dividing the source signal by this gives the SNR formula (see [[The CCD equation
 ## electrons vs ADU (Poisson trap)
 
 Poisson statistics apply strictly to **photoelectrons**, not ADU ([[2026_CCD_and_SNR]] slides 15 to 19). with gain $g = \text{e}^-/\text{ADU}$:
+
 $$\mu_{\rm ADU} = \frac{\mu_e}{g}, \qquad \sigma_{\rm ADU} = \frac{\sqrt{\mu_e}}{g} = \sqrt{\frac{\mu_{\rm ADU}}{g}}, \qquad \sigma_{\rm ADU}^2 = \frac{\mu_{\rm ADU}}{g} \neq \mu_{\rm ADU}$$
+
 the ratio $\mathrm{S/N} = \mu_{\rm ADU}/\sigma_{\rm ADU} = \sqrt{\mu_e}$ is independent of gain, but taking $\sqrt{\mu_{\rm ADU}}$ directly is wrong whenever $g \neq 1$ (e.g. for $1000\text{ e}^-$ and $g = 2\text{ e}^-/\text{ADU}$, $\mu_{\rm ADU} = 500$, $\sigma_{\rm ADU} = 15.81$, whereas $\sqrt{500} = 22.36$ is wrong).
 
 ![obs26 ccd-17](../../assets/images/obs26_ccd-17.png)

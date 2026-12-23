@@ -29,17 +29,24 @@ $$F_{\rm obs}(x, y, \lambda) = \int_{\Omega} d\alpha\, d\delta \int_0^\infty d\l
 where:
 - $\mathrm{PSF}(x - \alpha, y - \delta; \lambda')$ is the spatial **Point Spread Function** of the atmosphere and telescope optics (often parameterized as a Moffat or 2D Gaussian profile with $\mathrm{FWHM}_{\rm PSF} \sim 0.6'' - 1.0''$ in seeing-limited mode, or $\sim 0.05'' - 0.1''$ with Adaptive Optics).
 - $\mathrm{LSF}(\lambda - \lambda'; x, y)$ is the instrumental **Line Spread Function** characterizing the spectral resolution:
+
   $$R \equiv \frac{\lambda}{\Delta\lambda_{\rm FWHM}} = \frac{c}{\Delta v_{\rm inst}}$$
+
   where $\Delta v_{\rm inst} \approx \frac{c}{R \sqrt{8\ln 2}}$ sets the minimum measurable stellar velocity dispersion.
 - $N(x, y, \lambda)$ is the total noise variance tensor (Poisson photon shot noise from galaxy + sky background + detector readout noise and dark current).
 
 ### 2D Kinematic Moment Maps
 By collapsing or fitting the datacube along the spectral coordinate $\lambda$ at each spaxel $(x, y)$, astronomers construct 2D physical maps:
 1. **0-th Spectral Moment (Flux Map / Narrow-band Image)**:
+
    $$F_0(x, y) = \int_{\lambda_1}^{\lambda_2} F(x, y, \lambda) \, d\lambda$$
+
 2. **1-st Spectral Moment (Mean Velocity Field $V(x, y)$)**:
+
    $$\bar{v}(x, y) = c \frac{\int (\lambda - \lambda_0) F_{\rm line}(x, y, \lambda) \, d\lambda}{\lambda_0 \int F_{\rm line}(x, y, \lambda) \, d\lambda}$$
+
 3. **2-nd Spectral Moment (Velocity Dispersion Map $\sigma(x, y)$)**:
+
    $$\sigma_{\rm obs}^2(x, y) = c^2 \frac{\int (\lambda - \bar{\lambda})^2 F_{\rm line}(x, y, \lambda) \, d\lambda}{\lambda_0^2 \int F_{\rm line}(x, y, \lambda) \, d\lambda} - \sigma_{\rm inst}^2$$
 
 ---
@@ -80,7 +87,9 @@ Naive spatial averaging (such as $N \times N$ rectangular binning or circular ra
 ### The Voronoi Tessellation Solution (Cappellari & Copin 2003)
 The optimal solution is **adaptive 2D Voronoi binning**, which partitions the 2D sky plane into contiguous polygonal cells (Voronoi bins) such that:
 1. Every individual bin achieves a user-defined target signal-to-noise ratio:
+
    $$\mathrm{SNR}_{\rm bin} \equiv \frac{\sum_{i \in \mathrm{bin}} S_i}{\sqrt{\sum_{i \in \mathrm{bin}} \sigma_i^2}} \ge \mathrm{SNR}_{\rm target} \quad (\text{typically } 30 - 50)$$
+
 2. In the bright central regions where single spaxels already satisfy $S_i / \sigma_i \ge \mathrm{SNR}_{\rm target}$, the bin size remains a **single spaxel**, preserving maximum telescope spatial resolution.
 3. In the faint outer regions, bins organically expand into larger polygons, pooling photons to meet the SNR threshold without azimuthal smearing.
 
@@ -101,10 +110,13 @@ where:
 - $w_k \ge 0$ are non-negative weights assigned to an empirical library of single stellar populations (MILES, Indo-U.S., or synthetic SSP models).
 - $P_l(x)$ are additive/multiplicative Legendre polynomials correcting for residual continuum flux calibration and interstellar dust extinction.
 - $\mathcal{L}(v)$ is parameterized by mean velocity $V$, dispersion $\sigma$, and Gauss-Hermite skewness ($h_3$) and kurtosis ($h_4$):
+
   $$\mathcal{L}(v) = \frac{1}{\sqrt{2\pi}\sigma} \exp\left(-\frac{y^2}{2}\right) \left[ 1 + h_3 H_3(y) + h_4 H_4(y) \right], \qquad y \equiv \frac{v - V}{\sigma}$$
 
 The fit minimizes a penalized objective function:
+
 $$\chi_{\rm pen}^2 = \chi^2 \left( 1 + \lambda^2 \left[ h_3^2 + h_4^2 \right] \right)$$
+
 The penalty parameter $\lambda$ prevents unphysical runaway values of $h_3$ and $h_4$ in low-SNR spectra, smoothly recovering pure Gaussians when data quality degrades.
 
 ### Gas vs. Stellar Kinematics Decoupling

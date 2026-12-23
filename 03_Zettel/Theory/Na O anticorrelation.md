@@ -21,11 +21,15 @@ field halo stars at the same [Fe/H] sit only at the 1G locus. they do not show N
 oxygen depletion + sodium enhancement come from H burning at high temperature, where two proton-capture cycles activate beyond the ordinary CNO cycle:
 
 the **NeNa cycle** burns $^{20}\text{Ne}$ to $^{22}\text{Ne}$ to $^{23}\text{Na}$:
+
 $$^{20}\text{Ne}(p,\gamma)^{21}\text{Na}(\beta^+)^{21}\text{Ne}(p,\gamma)^{22}\text{Na}(\beta^+)^{22}\text{Ne}(p,\gamma)^{23}\text{Na}$$
+
 producing sodium from neon at $T \gtrsim 30$-$40$ MK.
 
 the **ON branch** of the CNO cycle, activated at $T \gtrsim 40$ MK, runs:
+
 $$^{16}\text{O}(p,\gamma)^{17}\text{F}(\beta^+)^{17}\text{O}(p,\alpha)^{14}\text{N}$$
+
 destroying oxygen + boosting nitrogen.
 
 so a region hot enough to do both will simultaneously deplete O + enhance Na, producing the anti-correlation. critically these temperatures are reached in:

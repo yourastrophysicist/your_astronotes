@@ -9,13 +9,17 @@ since nuclei are made of protons and neutrons, the **neutron-to-proton ratio** $
 ## the relevant weak interactions
 
 at $T \gg 1$ MeV, the n/p ratio is regulated by **weak interactions**:
+
 $$n \leftrightarrow p + e^- + \bar\nu_e$$
+
 $$n + \nu_e \leftrightarrow p + e^-$$
+
 $$e^+ + n \leftrightarrow p + \bar\nu_e$$
 
 (here $\nu_e$ is the electron neutrino.)
 
 while the rates $\Gamma_i$ for these are $\Gamma_i \gg H$, chemical equilibrium also holds:
+
 $$\mu_n + \mu_\nu = \mu_p + \mu_e$$
 
 ![bbn-16](../../assets/images/bbn-16.png)
@@ -25,9 +29,11 @@ $$\mu_n + \mu_\nu = \mu_p + \mu_e$$
 ## the equilibrium n/p ratio
 
 in (thermal) equilibrium:
+
 $$\frac{n}{p} = \frac{n_n}{n_p} = \frac{X_n}{X_p} = \frac{e^{(\mu_n - m_n)/T}}{e^{(\mu_p - m_p)/T}} = e^{-(m_n - m_p)/T}\, e^{(\mu_n - \mu_p)/T}$$
 
 using the chemical-equilibrium relation:
+
 $$\boxed{\,\frac{n}{p} = e^{-Q/T}\, e^{(\mu_e - \mu_\nu)/T}\,}$$
 
 where $Q = m_n - m_p = 1.293$ MeV (the neutron-proton mass difference).
@@ -38,6 +44,7 @@ where $Q = m_n - m_p = 1.293$ MeV (the neutron-proton mass difference).
 - $\mu_\nu/T$: we lack direct cosmic neutrino background detection, so cannot measure. but on theoretical grounds (related to baryogenesis), we assume $\mu_\nu/T \ll 1$
 
 both terms negligible, so:
+
 $$\boxed{\,\left(\frac{n}{p}\right)_{\rm EQ} = e^{-Q/T}\,}$$
 
 ![bbn-17](../../assets/images/bbn-17.png)
@@ -47,6 +54,7 @@ $$\boxed{\,\left(\frac{n}{p}\right)_{\rm EQ} = e^{-Q/T}\,}$$
 ## when equilibrium holds
 
 at $T \gg Q = 1.293$ MeV, $(n/p)_{\rm EQ} \approx 1$. for weak interactions:
+
 $$\frac{\Gamma_w}{H} \sim \left(\frac{T}{1\,\text{MeV}}\right)^3$$
 
 so as long as $T \gg 1$ MeV, weak interactions are fast and $(n/p)$ tracks its equilibrium value of 1.
@@ -70,9 +78,11 @@ this is one of the most important examples in cosmology of a process that goes o
 ## decay during the wait - $1/6 \to 1/7$
 
 the universe is **not done yet** at $T_F$. between $T = 0.8$ MeV and $T = 0.1$ MeV (where $^4$He synthesis actually occurs), about 250 seconds elapse. during this time, free neutrons can $\beta$-decay:
+
 $$n \to p + e^- + \bar\nu_e, \quad \tau_n \approx 880\,\text{s}$$
 
 so a fraction of neutrons decay between freeze-out and BBN. when $^4$He synthesis kicks in at $T_{\rm NUCL} \sim 0.1$ MeV, the n/p ratio has shifted slightly:
+
 $$\left(\frac{n}{p}\right)_{\rm NUCL} \approx \frac{1}{7}$$
 
 (more rigorously, we should solve the time evolution of $(n/p)$ with the decay rate built in, but this is a good approximation.)
@@ -88,6 +98,7 @@ in step 3 of BBN ($T \sim 0.1$ MeV), essentially all neutrons end up bound into 
 $$X_4 = \frac{4 n_4}{n_N} \simeq \frac{4(n_n/2)}{n_n + n_p} = \frac{2(n/p)_{\rm NUCL}}{1 + (n/p)_{\rm NUCL}}$$
 
 substituting $(n/p)_{\rm NUCL} = 1/7$:
+
 $$X_4 \simeq \frac{2(1/7)}{1 + 1/7} = \frac{2}{8} = \frac{1}{4} = 25\%$$
 
 → **the famous prediction of BBN: about 25% of the universe's baryonic mass locked into $^4$He, primordially**.
@@ -115,13 +126,19 @@ increasing $g_\ast$ (e.g. extra neutrino species, primordial gravitational waves
 the course notes (Section 5, pp. 5.20-5.23; Rodighiero slides, Chapter 5, slides 36-37, 44) do the same physics with round numbers and temperatures in kelvin.
 
 1. **equilibrium** through the weak reactions [5.34], with the Boltzmann ratio
-$$N_n/N_p = \exp(-\Delta m\,c^2/kT) = \exp(-1.5\times10^{10}\,{\rm K}/T) \qquad [5.35]$$
-($\Delta m\,c^2 = 1.3$ MeV $\leftrightarrow 1.5\times10^{10}$ K).
+
+   $$N_n/N_p = \exp(-\Delta m\,c^2/kT) = \exp(-1.5\times10^{10}\,{\rm K}/T) \qquad [5.35]$$
+
+   ($\Delta m\,c^2 = 1.3$ MeV $\leftrightarrow 1.5\times10^{10}$ K).
 2. **freeze-out** at the end of the leptonic era, when neutrinos decouple and the leptons that drive [5.34] disappear (between $10^{10}$ K and $5\times10^9$ K, 1 to 4 s). the notes take $T = 10^{10}$ K:
-$$N_n/N_p = \exp(-1.5) \simeq 0.2, \qquad \frac{N_n}{N_n + N_p} = \frac{0.2}{1.2} \simeq 0.16$$
+
+   $$N_n/N_p = \exp(-1.5) \simeq 0.2, \qquad \frac{N_n}{N_n + N_p} = \frac{0.2}{1.2} \simeq 0.16$$
+
 3. **free decay** with the lifetime used in the notes, 886 s:
-$$\frac{N_n}{N_n + N_p} \simeq 0.16\,\exp(-t/886\ {\rm s}) \qquad [5.36]$$
-"the neutrons at this point are at risk to disappear completely in a time of fifteen minutes".
+
+   $$\frac{N_n}{N_n + N_p} \simeq 0.16\,\exp(-t/886\ {\rm s}) \qquad [5.36]$$
+
+   "the neutrons at this point are at risk to disappear completely in a time of fifteen minutes".
 4. **rescue** by nuclear burning at $T \simeq 10^9$ K, about 3 min, after the deuterium bottleneck. at $t \simeq 200$ s, $X_n \simeq 0.12$ and $Y = 2X_n \simeq 0.24$ [5.38]. see [[Big Bang nucleosynthesis]].
 
 the professor's 0.2 at $10^{10}$ K (0.86 MeV) is the same number as the $1/5$ from $T_F \approx 0.8$ MeV below. the notes' $\tau_n = 886$ s is an older value; the worked example below uses 879 s.

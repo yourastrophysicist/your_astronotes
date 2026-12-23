@@ -20,7 +20,9 @@ tags:
 ---
 
 ## Width as a quality test
+
 $$\sigma_{\rm obs}^{2}(\text{colour}) = \sigma_{\rm phot}^{2} + \sigma_{\rm intrinsic}^{2}$$
+
 - For a single population $\sigma_{\rm intrinsic}\approx 0$, so the observed width of the main sequence measures the photometric error. In the 1990s the photometry groups judged (and joked about) each other by how narrow a sequence they could produce.
 - A narrow sequence is useful. It is compared with models to get the age and the masses of the stars.
 
@@ -35,6 +37,7 @@ The same progress in detectors and software is what makes transit work possible.
 
 ## Colour error
 For a colour $c = m_1 - m_2$ with independent errors
+
 $$\sigma_c = \sqrt{\sigma_{m_1}^{2} + \sigma_{m_2}^{2}}, \qquad \sigma_m \simeq \frac{1.0857}{\mathrm{SNR}}.$$
 
 ---

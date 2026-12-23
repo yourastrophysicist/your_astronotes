@@ -15,7 +15,9 @@ Which [[Markov chains on a discrete state space, the Markov property and the tra
 ## Stationary distribution
 
 A distribution $p$ on $\Omega$ is **stationary** for the chain if one step leaves it unchanged,
+
 $$p(y) = \sum_{x \in \Omega} T(y \mid x)\, p(x) .$$
+
 The right hand side marginalises the joint $T(y \mid x)p(x)$ over the previous state. In matrix form $p = T p$, so $p$ is an eigenvector of $T$ with eigenvalue 1. Liguori's example, a frog with stationary 0.2, 0.1, 0.3, 0.4 on four rocks. Come back after three days and the probabilities of finding it on each rock are the same.
 
 The point for inference. Once the chain is in its stationary distribution, **every jump is a draw from it**. If the stationary distribution is the posterior, histogramming the positions of the frog samples the posterior.
@@ -23,11 +25,15 @@ The point for inference. Once the chain is in its stationary distribution, **eve
 ## The convergence theorem (stated in class without proof)
 
 From an initial distribution $p_0$,
+
 $$p_1 = T p_0, \qquad p_2 = T^2 p_0, \qquad p_n = T^n p_0 .$$
+
 - A **finite, irreducible** chain admits a stationary distribution.
 - If it is also **aperiodic and positive recurrent**, the limit
-$$\lim_{n\to\infty} \text{prob}(X_n = s \mid p_0) = p(s)$$
-exists, is unique, does not depend on $p_0$, and is the stationary distribution. The chain forgets its initial conditions.
+
+  $$\lim_{n\to\infty} \text{prob}(X_n = s \mid p_0) = p(s)$$
+
+  exists, is unique, does not depend on $p_0$, and is the stationary distribution. The chain forgets its initial conditions.
 
 ## The practical gap
 

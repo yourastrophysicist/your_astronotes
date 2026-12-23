@@ -40,9 +40,12 @@ a crucial distinction exists between two definitions of stellar mass in populati
 
 1. **formed stellar mass ($M_{\rm form}$)**:
    the time integral of the past star formation history:
+
    $$M_{\rm form} \equiv \int_0^t \psi(t')\,dt'$$
+
 2. **current surviving stellar mass ($M_\ast$ or $M_{\rm now}$)**:
    the mass currently contained in living stars plus stellar remnants (white dwarfs, neutron stars, black holes):
+
    $$M_*(t) = M_{\rm form} \left[ 1 - R(t) \right]$$
 
 where $R(t)$ is the **returned mass fraction** lost to the ISM via stellar winds, planetary nebulae, and supernovae:

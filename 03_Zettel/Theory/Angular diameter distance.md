@@ -9,7 +9,9 @@ the **angular diameter distance** $d_A$ relates the **physical size** of an obje
 Wikipedia ([Angular diameter distance](https://en.wikipedia.org/wiki/Angular_diameter_distance)): "angular diameter distance is a distance defined in terms of an object's physical size, $x$, and its angular size, $\theta$, as viewed from Earth", $d_A = x/\theta$.
 
 the professor (notes Section 0, p. 0.23, eq. (0.23); Rodighiero slides, Chapter 0, slides 36, 38-40): one of the "at least two kinds of distances obviously related to observations", "the one relating the observed angular scale and the intrinsic size",
+
 $$d_A = \frac{D}{d\vartheta} \quad (0.23)$$
+
 with $D$ the intrinsic size and $d\vartheta$ the apparent angular size. the notes follow Carroll, Press and Turner (1992).
 
 ## the formula
@@ -88,6 +90,7 @@ the galaxy distribution carries the same comoving scale, $r_d \approx 147$ Mpc. 
 ### high-$z$ galaxy sizes
 
 a galaxy of physical size $D = 10$ kpc at $z = 5$:
+
 $$\theta = D/d_A = 10\,\text{kpc}/(1324\,\text{Mpc}) \approx 1.6\,\text{arcsec}$$
 
 between $z = 1$ and $z = 3$ one arcsecond is always about 8 kpc. the resolution of JWST at $2\,\mu$m, about $0.07''$, is then about 0.6 kpc at every redshift in that range.

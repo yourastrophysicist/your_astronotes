@@ -22,12 +22,16 @@ tags:
 
 ## The two measurements
 - **Radial velocity (two-body problem).** The star moves around the barycentre, the line-of-sight component gives a Doppler shift. The amplitude $K$ depends on $M_p\sin i$ and on the star mass (from its spectral type), so we only get a **minimum mass** because $0\le\sin i\le 1$.
-$$K=\left(\frac{2\pi G}{P}\right)^{1/3}\frac{M_p\sin i}{(M_\star+M_p)^{2/3}}\frac{1}{\sqrt{1-e^{2}}}$$
+
+  $$K=\left(\frac{2\pi G}{P}\right)^{1/3}\frac{M_p\sin i}{(M_\star+M_p)^{2/3}}\frac{1}{\sqrt{1-e^{2}}}$$
+
 - **Transit (geometry).** The flux drop is $\delta\simeq(R_p/R_\star)^2$. It requires the orbit to be edge-on within one to two degrees, so $\sin i\approx1$, and the shape of the light curve fixes the inclination and other orbit parameters.
 
 ## Combining them
 With a transit, $i$ is known, so $M_p\sin i$ becomes the **true mass** $M_p$. With the radius we get the volume and the **bulk density**
+
 $$\rho_p=\frac{3M_p}{4\pi R_p^{3}}.$$
+
 Comparison with reference densities tells whether the planet is rocky or gaseous. Earth $5.5\ \text{g/cm}^3$, Neptune $1.6$, Jupiter $1.3$, Saturn below $1$. A planet with Jupiter mass and a large radius, such as HD 209458 b ($\rho\approx0.4\ \text{g/cm}^3$, standard values), is a puffy hot Jupiter.
 - **Surface-gravity route (Exoplanets, 2026-12-01).** Combining $K$, $P$ and the transit depth/duration also gives $g_p$ without $R_\star$ (Southworth et al. 2007), and then $\rho_p = 3g_p/(4\pi G R_p)$ once $R_\star$ (and hence $R_p$) comes from stellar models or stellar angular diameter and Gaia parallax (lecture_EP_01_12_2026.pdf, pp. 5 and 7, see [[Planet surface gravity from the RV amplitude, the period and the transit, without the planet mass]]).
 

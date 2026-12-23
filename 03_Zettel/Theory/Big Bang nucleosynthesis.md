@@ -8,17 +8,21 @@ title: "Big Bang nucleosynthesis"
 
 Wikipedia: "In physical cosmology, Big Bang nucleosynthesis (also known as primordial nucleosynthesis, and abbreviated as BBN) is a model for the production of light nuclei (including, but not limited to, 2H, 3He, 4He, and 7Li) during the first ~20 minutes of the evolution of the universe" ([Big Bang nucleosynthesis](https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis)).
 
-the professor (course notes, Section 5, pp. 5.18-5.25; Rodighiero slides, Chapter 5, slides 35-47): between about 1 s and a few minutes the cosmic fluid had the density and temperature for thermonuclear burning of part of the hydrogen into $^4$He, D and $^7$Li. it is the main indirect window on the epoch before recombination, and it solved the old problem of the universal $\sim 28\%$ helium mass fraction in stars, which stellar burning cannot explain because stars also destroy helium (e.g. $3\,^4{\rm He} \to {}^{12}$C).
+the professor (course notes, Section 5, pp. 5.18-5.25; Rodighiero slides, Chapter 5, slides 35-47): between about 1 s and a few minutes the cosmic fluid had the density and temperature for thermonuclear burning of part of the hydrogen into $^4$He, D and $^7$Li. it is the main indirect window on the epoch before recombination, and it solved the old problem of the universal $\sim 28\%$ helium mass fraction in stars, which stellar burning cannot explain because stars also destroy helium (e.g. $3\,{}^4{\rm He} \to {}^{12}$C).
 
 ## the professor's chain of steps
 
 1. **pair equilibrium** [5.33]. a particle of mass $m$ is created and annihilated in pairs while $kT \gtrsim mc^2$. when expansion cools the bath below that, pairs annihilate and are not replaced: the critical temperature, the annihilation epoch.
 2. **hadronic era** ends at $T \sim 10^{13}$ K, $t < 10^{-6}$ s (from [5.32]); **leptonic era** lasts to $T \sim 10^{10}$ K, $t \sim 1$ s.
 3. **n/p by weak reactions** [5.34]: $n + \nu_e \leftrightarrow p + e^-$, $n + e^+ \leftrightarrow p + \bar\nu_e$, $n \leftrightarrow p + e^- + \bar\nu_e$, with Boltzmann ratio
-$$N_n/N_p = \exp(-\Delta m\,c^2/kT) = \exp(-1.5\times10^{10}\,{\rm K}/T) \qquad [5.35]$$
+
+   $$N_n/N_p = \exp(-\Delta m\,c^2/kT) = \exp(-1.5\times10^{10}\,{\rm K}/T) \qquad [5.35]$$
+
 4. **freeze-out** at neutrino decoupling, $T \simeq 10^{10}$ K: $N_n/N_p \simeq 0.2$, then only free decay, $N_n/(N_n + N_p) \simeq 0.16\,\exp(-t/886\,{\rm s})$ [5.36]. details in [[BBN_neutron_proton_ratio]].
 5. **two-body chain** [5.37], because at $\rho_{3\,{\rm min}} \sim 30$ g m$^{-3}$ three-body encounters are too rare:
-$$n + p \to {\rm D} + \gamma,\quad {\rm D} + {\rm D} \to {}^3{\rm He} + n,\quad {}^3{\rm He} + n \to {}^3{\rm H} + p,\quad {}^3{\rm H} + {\rm D} \to {}^4{\rm He} + n$$
+
+   $$n + p \to {\rm D} + \gamma,\quad {\rm D} + {\rm D} \to {}^3{\rm He} + n,\quad {}^3{\rm He} + n \to {}^3{\rm H} + p,\quad {}^3{\rm H} + {\rm D} \to {}^4{\rm He} + n$$
+
 6. **deuterium bottleneck** (below).
 7. **stop at helium.** no stable nuclei with $A = 5$ or $A = 8$, and $^4$He is very tightly bound (28 MeV), so only $^7$Li follows in significant amounts. BBN is over by $\sim 15$ min (Fig. 4).
 
@@ -39,7 +43,9 @@ BBN happens in a **very narrow window** around $T \sim 0.1$ MeV, when the temper
 ## the bottleneck
 
 the professor's version (notes pp. 5.21-5.22, slide 41): deuterium has a weak bond, broken by photons of 2.2 MeV ($T \simeq 2.5\times10^{10}$ K). D forms at higher temperatures too, but with $10^9$ photons per baryon it is destroyed faster than made. the temperature where D survives comes from the same Wien-tail argument used for recombination ([5.20], see [[Recombination]]): divide by $\sim 20$,
+
 $$T \sim 2.5\times10^{10}\,{\rm K}/20 \sim 10^9\ {\rm K}$$
+
 reached about 3 minutes after the Big Bang. then the chain [5.37] runs quickly and almost all surviving neutrons end up in $^4$He.
 
 before $T \sim 0.07$ MeV, **deuterium is destroyed** by Wien-tail photons faster than it forms. but $T$ is high enough for nuclear reactions.
@@ -59,9 +65,13 @@ light element fractions (mass fractions $Y_X$):
 ## the professor's helium prediction
 
 at $t \simeq 200$ s, the moment of maximal activity in Fig. 4, the neutron mass fraction from [5.36] is
+
 $$X_n = \frac{N_n}{N_n + N_p} \simeq 0.16\,\exp(-200/886) \simeq 0.12$$
+
 each $^4$He has two neutrons and two protons of nearly equal mass, so the helium mass fraction is twice the neutron one:
+
 $$Y \equiv X_{\rm He} \simeq 2\times0.12 = 0.24 \qquad [5.38]$$
+
 and by number $n_{\rm He}/(n_{\rm He} + n_H) \simeq 0.06$. (footnote 6 of the notes works this through: all neutrons sit in helium, which is half neutrons by mass, so $X_{\rm He} = 2X_n$.) check (my check): $0.16\,e^{-200/886} = 0.128$, so $Y \approx 0.25$ before rounding.
 
 observed: helium in hot stars (UV lines) and in HII regions, extrapolated to zero metallicity because stars add helium. Fig. 5 of the notes (Olive 2000) gives $Y = 0.238 \pm 0.005$, "spectacularly consistent". the professor calls it a test with no free parameter, resting only on the CMB photon number and temperature and on laboratory cross sections (notes p. 5.24). method: [[Primordial helium abundance from HII regions]].
@@ -69,7 +79,9 @@ observed: helium in hot stars (UV lines) and in HII regions, extrapolated to zer
 ## the baryometer: D, $^3$He, $^7$Li
 
 D and $^7$Li depend strongly on the baryon density at BBN (notes pp. 5.24-5.25, slide 46). high density: the chain runs to completion and burns D into He. low density: two-body encounters are rare and D, $^3$He are left unburned. since comoving baryon density is conserved, a primordial D/H in unprocessed gas measures $\Omega_b$ today. the notes' value from D:
+
 $$\Omega_b \simeq (0.041 \pm 0.002)\left(\frac{H_0}{71\ {\rm km\,s^{-1}\,Mpc^{-1}}}\right)^{-2} \qquad [5.40]$$
+
 i.e. $\Omega_b h^2 \simeq 0.021$ (my check), about 10 times the baryons in stars. the rest is believed to be a hard-to-see plasma at $\sim 10^5$ K (see [[Missing baryons]]).
 
 modern D/H: $(2.527 \pm 0.030)\times10^{-5}$ from quasar absorbers (Cooke, Pettini & Steidel 2018, arXiv:1710.11129).
@@ -82,14 +94,17 @@ modern D/H: $(2.527 \pm 0.030)\times10^{-5}$ from quasar absorbers (Cooke, Petti
 $\eta$ is the **only free parameter** in standard BBN (assuming standard model + 3 neutrino species). measuring light-element abundances pins down $\eta$.
 
 modern values from BBN abundances:
+
 $$\eta_{\rm BBN} = 6.1 \times 10^{-10}$$
 
 equivalent to:
+
 $$\Omega_b h^2 = 0.0224$$
 
 ## the agreement with CMB
 
 independent measurement: CMB acoustic peak structure gives $\Omega_b h^2$:
+
 $$\Omega_b h^2 = 0.0224 \pm 0.0001\quad(\text{Planck 2018, arXiv:1807.06209})$$
 
 **identical** to BBN value to high precision. **the great triumph** of $\Lambda$CDM: two independent probes of the universe at $z \sim 10^9$ + $z \sim 1100$ giving the same baryon density.
@@ -108,6 +123,7 @@ active area of research. Fields et al. (2020, arXiv:1912.01132) find the problem
 ## the constraint on neutrino species
 
 extra neutrino species would speed up the early-universe expansion, make n/p freeze out earlier and hotter, increase $^4$He. constraints:
+
 $$N_\nu = 2.86 \pm 0.15\ \ (\text{BBN + CMB, Fields et al. 2020}), \qquad N_{\rm eff} = 2.99 \pm 0.17\ \ (\text{Planck 2018})$$
 
 consistent with the standard 3 light neutrinos. rules out extra relativistic species at the $\sim 1$ unit level.

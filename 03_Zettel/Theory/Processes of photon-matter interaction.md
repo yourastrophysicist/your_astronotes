@@ -47,14 +47,17 @@ Read more: [[Compton scattering and pair production]]
 
 All three processes remove photons from a beam
 	the total removal rate is described by the **linear attenuation coefficient** $\mu$ ($\text{cm}^{-1}$):
+
 $$\mu = \sigma_{total} \cdot n_{atoms}$$
 
 $$\sigma_{total} = \sigma_{ph} + \sigma_C + \sigma_{pp}$$
 
 A beam of initial intensity $I_0$ passing through thickness $x$ of material is attenuated as:
+
 $$I(x) = I_0 \, e^{-\mu x}$$
 
 The **mean free path** $\lambda$ is the average distance before an interaction:
+
 $$\lambda = \frac{1}{\mu}$$
 
 ---

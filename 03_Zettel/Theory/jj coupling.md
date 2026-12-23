@@ -7,9 +7,11 @@ title: "jj coupling"
 ## the construction
 
 for each electron, first couple its own orbital and spin to get its individual total $\vec j_i$:
+
 $$\vec j_i = \vec\ell_i + \vec s_i, \quad j_i = \ell_i \pm 1/2$$
 
 then sum the individual $\vec j_i$ to get the total:
+
 $$\vec J = \sum_i \vec j_i$$
 
 contrast with [[Russell-Saunders LS coupling]] where you first sum all $\ell$s, then all $s$s, then couple.
@@ -24,7 +26,9 @@ for light atoms ($Z < 30$), LS works. for heavy atoms ($Z > 80$, like Pb, Au, Bi
 ## notation
 
 states in jj coupling are labelled differently:
+
 $$(j_1, j_2, \dots)_J$$
+
 e.g. $(3/2, 1/2)_2$ for two electrons with individual $j = 3/2$ and $j = 1/2$ summing to total $J = 2$.
 
 ## selection rules differ

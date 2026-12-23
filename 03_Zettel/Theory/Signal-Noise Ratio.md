@@ -8,6 +8,7 @@ The **signal-to-noise ratio (SNR)** quantifies how well a source signal can be d
 
 In X-ray astronomy, every detected photon is a **discrete Poisson event**
 	the noise is not an instrumental artifact — it is an **irreducible property of the counting process**:
+
 $$\sigma = \sqrt{\lambda} \quad \text{for a Poisson count with mean } \lambda$$
 
 ---
@@ -32,9 +33,11 @@ Net source counts: $N_{src} = N_{tot} - N_{bg} = st$
 
 The signal is $N_{src} = st$
 The noise on $N_{src}$ (from Poisson statistics on $N_{tot}$, assuming $N_{bg}$ is known exactly):
+
 $$\sigma = \sqrt{(s+b)t}$$
 
 Therefore:
+
 $$\boxed{SNR = \frac{st}{\sqrt{(s+b)t}} = \frac{s\sqrt{t}}{\sqrt{s+b}}}$$
 
 ---
@@ -42,6 +45,7 @@ $$\boxed{SNR = \frac{st}{\sqrt{(s+b)t}} = \frac{s\sqrt{t}}{\sqrt{s+b}}}$$
 ## Two limiting regimes
 
 ### Source-dominated regime: $s \gg b$
+
 $$SNR \approx \frac{st}{\sqrt{st}} = \sqrt{st}$$
 
 The noise is dominated by **Poisson fluctuations of the source photons themselves**
@@ -49,6 +53,7 @@ The noise is dominated by **Poisson fluctuations of the source photons themselve
 	to double the SNR: need 4× more exposure time
 
 ### Background-dominated regime: $s \ll b$
+
 $$SNR \approx \frac{st}{\sqrt{bt}} = s\sqrt{\frac{t}{b}}$$
 
 The noise is dominated by **background photon fluctuations**
@@ -61,6 +66,7 @@ The noise is dominated by **background photon fluctuations**
 ## Full formula including detector noise
 
 For real CCDs, the readout noise $\sigma_{RON}$ (electrons rms) and dark current $D$ (electrons per second) add:
+
 $$SNR = \frac{s \cdot t \cdot A \cdot w}{\sqrt{(s+b) \cdot t \cdot A \cdot w + D \cdot t + \sigma_{RON}^2}}$$
 
 where $A$ is the effective area and $w$ accounts for the energy-to-electron conversion
@@ -75,6 +81,7 @@ For a **point source** observed with extraction radius $\theta_{PSF}$:
 	number of background counts in the source region: $b \propto \theta_{PSF}^2 \cdot b_{surf}$ (background surface brightness × area)
 
 In the background-dominated regime:
+
 $$SNR \propto \frac{s}{\sqrt{b}} \propto \frac{s}{\theta_{PSF}} \propto A_{eff} \cdot \frac{1}{HPD}$$
 
 This is why:
@@ -86,9 +93,11 @@ This is why:
 ## Minimum detectable flux
 
 From the background-dominated SNR formula, the **minimum detectable source count rate** for a given $SNR_{min}$, $b$, and $t$ is:
+
 $$s_{min} = \frac{SNR_{min}\sqrt{b}}{\sqrt{t}}$$
 
 Converting to flux via the effective area and energy conversion factor:
+
 $$F_{min} = \frac{s_{min}}{A_{eff} \cdot ECF}$$
 
 This determines the **sensitivity limit** of a mission — the faintest sources it can detect

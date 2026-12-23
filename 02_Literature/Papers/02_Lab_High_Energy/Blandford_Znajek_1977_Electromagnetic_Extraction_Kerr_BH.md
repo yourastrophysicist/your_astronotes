@@ -22,11 +22,15 @@ Blandford & Znajek show that a spinning (Kerr) black hole threaded by a large-sc
 **Fundamental postulate**: the force-free electrodynamics approximation ($\rho_e E^\mu + (J\times B)^\mu/c = 0$, plasma inertia negligible) applied to the exterior of a Kerr black hole in Boyer-Lindquist coordinates, with the "membrane paradigm" treating the event horizon as a conducting 2-surface with surface resistivity $R_H = 4\pi/c = 377\,\Omega$ (impedance of free space).
 
 **Horizon angular velocity** (the analogue of the conductor's rotation rate) for a Kerr black hole of mass $M$ and spin parameter $a=J/Mc$:
+
 $$\Omega_H = \frac{ac}{2Mr_+/G}= \frac{a}{r_+^2+a^2}$$
+
 (in geometrized units $G=c=1$), where $r_+ = M+\sqrt{M^2-a^2}$ is the outer horizon radius.
 
 **Blandford-Znajek power** extracted electromagnetically, for an ordered poloidal field threading the horizon with flux $\Phi_H$:
+
 $$P_{\mathrm{BZ}} \approx \frac{\kappa}{4\pi c}\,\Phi_H^2\,\Omega_H^2 \;\propto\; B^2 M^2 a^2 \quad \text{(low-spin expansion, } a\ll M\text{)}$$
+
 where:
 - $\Phi_H$ is the magnetic flux threading the horizon
 - $\Omega_H$ is the horizon angular velocity defined above

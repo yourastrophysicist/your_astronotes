@@ -20,6 +20,7 @@ tags:
 
 ## Poisson
 A discrete distribution for the number of events in a fixed interval, when they happen at a known constant mean rate and independently of the time since the last event,
+
 $$P(k;\lambda) = \frac{\lambda^{k}e^{-\lambda}}{k!}, \qquad \langle k\rangle = \lambda, \qquad \mathrm{Var}(k) = \lambda .$$
 
 ## The normal limit

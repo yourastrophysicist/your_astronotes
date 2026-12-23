@@ -28,15 +28,21 @@ tags:
 ## Fisher's criterion
 - Within-class scatter of the projected class $k$, $s_k^2 = \sum_{n \in C_k}(y_n - m_k)^2$, the square of about one standard deviation of the projected distribution. Total within-class scatter $s_1^2 + s_2^2$.
 - Maximise the separation of the means and minimise the scatter at the same time,
-$$J(\mathbf{w}) = \frac{(m_2 - m_1)^2}{s_1^2 + s_2^2} = \frac{\mathbf{w}^T\mathbf{S}_B\mathbf{w}}{\mathbf{w}^T\mathbf{S}_W\mathbf{w}}$$
+
+  $$J(\mathbf{w}) = \frac{(m_2 - m_1)^2}{s_1^2 + s_2^2} = \frac{\mathbf{w}^T\mathbf{S}_B\mathbf{w}}{\mathbf{w}^T\mathbf{S}_W\mathbf{w}}$$
+
   with the between-class matrix $\mathbf{S}_B = (\mathbf{m}_2 - \mathbf{m}_1)(\mathbf{m}_2 - \mathbf{m}_1)^T$ and the within-class matrix $\mathbf{S}_W = \sum_k \sum_{n \in C_k}(\mathbf{x}_n - \mathbf{m}_k)(\mathbf{x}_n - \mathbf{m}_k)^T$.
 - No assumption on the geometry or distribution of the data.
 
 ## The solution (the step he skipped, my derivation)
 Setting $\partial J/\partial \mathbf{w} = 0$ gives
+
 $$(\mathbf{w}^T\mathbf{S}_B\mathbf{w})\,\mathbf{S}_W\mathbf{w} = (\mathbf{w}^T\mathbf{S}_W\mathbf{w})\,\mathbf{S}_B\mathbf{w}$$
+
 The brackets are scalars, and $\mathbf{S}_B\mathbf{w} = (\mathbf{m}_2 - \mathbf{m}_1)\,[(\mathbf{m}_2 - \mathbf{m}_1)^T\mathbf{w}]$ always points along $\mathbf{m}_2 - \mathbf{m}_1$. Only the direction matters, so
+
 $$\mathbf{w} \propto \mathbf{S}_W^{-1}(\mathbf{m}_2 - \mathbf{m}_1)$$
+
 - $J$ does not change if $\mathbf{w}$ is multiplied by a constant, so the length is fixed by normalisation, for example $\lvert\mathbf{w}\rvert = 1$. "Just a mathematical trick, you just want the vector that defines the direction."
 - If $\mathbf{S}_W$ is proportional to the identity, Fisher reduces to the first try, $\mathbf{w} \propto \mathbf{m}_2 - \mathbf{m}_1$.
 

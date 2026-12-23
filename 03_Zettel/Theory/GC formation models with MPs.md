@@ -45,7 +45,9 @@ this scenario applies to ~17% of galactic GCs + dovetails with gaia-era classifi
 ## the retention condition
 
 regardless of polluter, the cluster must retain ejecta against SN winds + radiation pressure. the criterion is roughly:
+
 $$v_\text{ejecta} \lesssim v_\text{esc} \sim \sqrt{\frac{2 G M}{r}}$$
+
 for typical GC masses ($10^5$-$10^6\, M_\odot$) + half-light radii ($\sim 3$ pc), $v_\text{esc} \sim 30$-$80$ km/s. AGB winds at $\sim 10$ km/s + FRMS disc winds at similar speeds satisfy this. SN ejecta at $10^4$ km/s do not, which is why GCs have no [Fe/H] spread (except type II, where dwarf-galaxy potentials retain SN ejecta).
 
 this **deep potential well** condition translates directly into the mass threshold ($M \gtrsim 10^{4.5}\, M_\odot$) for hosting MPs.

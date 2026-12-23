@@ -17,6 +17,7 @@ $$\Gamma = \frac{L}{L_{\text{Edd}}}$$
 effective surface gravity and escape velocity:
 
 $$g_{\text{eff}} = -\frac{G M}{R^2}(1 - \Gamma)$$
+
 $$v_{\text{esc}} = \left[\frac{2 G M}{R}(1 - \Gamma)\right]^{1/2}$$
 
 as $\Gamma \rightarrow 1$, the escape velocity drops, enabling line-driven radiation pressure to launch the wind.

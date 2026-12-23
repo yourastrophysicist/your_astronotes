@@ -34,6 +34,7 @@ where $\lambda_0$ is the *vacuum* wavelength and $k_0 = 2\pi/\lambda_0$ is the *
 ## constructive and destructive interference
 
 intensities of the two waves combine as
+
 $$I = I_1 + I_2 + 2\sqrt{I_1 I_2} \cos\delta$$
 
 so:
@@ -49,6 +50,7 @@ so each step of $\lambda_0$ in OPD shifts the fringe pattern by one full period.
 ## the case of equal intensities
 
 when $I_1 = I_2 = I_0$:
+
 $$I = 2I_0 (1 + \cos\delta) = 4 I_0 \cos^2(\delta/2)$$
 
 range: 0 to $4I_0$. the visibility (fringe contrast) is **1**. this is the canonical Young's experiment result.

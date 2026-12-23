@@ -19,16 +19,22 @@ Cosmic inflation flips the sign of cosmic acceleration. Because $\ddot{a} > 0$ d
 ## key derivation & equations
 
 Differentiating the curvature density parameter $\Omega_k = -k/(aH)^2$:
+
 $$\frac{d\Omega_k}{d\ln a} = \Omega_k \Omega (1 + 3w) = \Omega_k (1 - \Omega_k)(1 + 3w)$$
 
 * In the standard Hot Big Bang:
   - Radiation era ($w = 1/3$): $1 + 3w = 2 > 0 \implies \lvert \Omega_k\rvert \propto a^2$
   - Matter era ($w = 0$): $1 + 3w = 1 > 0 \implies \lvert \Omega_k\rvert \propto a$
+
   $$\frac{\lvert \Omega_k(t_{\rm Pl})\rvert}{\lvert \Omega_k(t_0)\rvert} \approx \left(\frac{a_{\rm Pl}}{a_{\rm eq}}\right)^2 \left(\frac{a_{\rm eq}}{a_0}\right) \sim 10^{-60}$$
+
 * During inflation ($w < -1/3$):
   $1 + 3w < 0$. For pure de Sitter ($w = -1$), $1 + 3w = -2$:
+
   $$\frac{d\Omega_k}{d\ln a} = -2\Omega_k \implies \Omega_k(a) \propto a^{-2} \propto e^{-2N}$$
+
   After $N \approx 60$ e-folds of inflation:
+
   $$\lvert \Omega_k\rvert \sim e^{-120} \sim 10^{-52}$$
 
 ---

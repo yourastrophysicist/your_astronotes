@@ -9,7 +9,9 @@ a rotating star has its near limb moving toward the observer (blueshift) and far
 for a star rotating with surface equatorial velocity $V$ at inclination $i$, the maximum line-of-sight velocity is **$v\sin i$** at the limbs.
 
 the rotational profile has a characteristic shape:
+
 $$\phi_{\rm rot}(v) = \frac{2}{\pi v\sin i}\sqrt{1 - (v/v\sin i)^2} \cdot (1 - \beta) + \beta \cdot ...$$
+
 (more carefully, with limb darkening $\beta$ included). without limb darkening, this is the famous **two-horned profile** with sharp edges at $\pm v\sin i$.
 
 ## why two-horned

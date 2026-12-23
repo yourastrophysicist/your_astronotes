@@ -4,11 +4,13 @@ title: "General_Relativity_MOC"
 ---
 # General Relativity for Astrophysics and Cosmology, Map of Content
 
+
 A.Y. 2025/2026, University of Padua. Master's-level course taught in the first semester. The exam (oral, with written portion) draws from a published list of 20 questions.
 
 ---
 
 ## the question this whole course is trying to answer
+
 
 before any equations, before any tensors, before any of the machinery, here is the question I want to keep in my head for the entire course:
 
@@ -31,6 +33,7 @@ that is the whole course in one sentence. everything else is the math we need to
 ---
 
 ## the chain of objects, what we will build
+
 
 GR's mathematical machinery is **one chain**. start with a metric (the geometry of spacetime), differentiate it carefully to get curvature, contract it to get something matter can source, and equate it to matter. the chain looks like this:
 
@@ -58,6 +61,7 @@ so the whole course is: what is $g$, how do i get $\Gamma$ from $g$, how do i ge
 
 ## the two halves of GR, told as a sentence
 
+
 a famous summary by John Wheeler:
 
 > **matter tells spacetime how to curve, spacetime tells matter how to move.**
@@ -73,6 +77,7 @@ the two halves connect through the metric. matter sources curvature in the metri
 
 ## how to use this map
 
+
 this MOC is the spine of my GR study. every blue link drops into a single concept note that I can read in a sitting. the structure i recommend:
 
 1. **read this entire MOC top to bottom** to get the big picture
@@ -86,6 +91,7 @@ every concept note follows the same teaching order: motivation, analogy, definit
 
 ## block 0, before we start
 
+
 these are not equations, they are the rules and the conventions.
 
 - GR exam rules what the exam looks like, the 20-question system, what is allowed
@@ -95,6 +101,7 @@ these are not equations, they are the rules and the conventions.
 ---
 
 ## block 1, the language, what spacetime is and how to write it
+
 
 before we can do anything, we have to agree on a language for "spacetime as a geometric object." this is differential geometry. it sounds intimidating but the idea is simple: a curved space (like the surface of the Earth) can be described locally by patches of coordinates that we sew together. we put a metric on top to measure distances. we define vectors and tensors that live on the space without depending on which coordinates we picked.
 
@@ -117,6 +124,7 @@ reading: [[Ch 1 - Gravity is Geometry]] for the motivation, [[Ch 2 - Some Differ
 
 ## block 2, curvature, what it actually means for space to be "curved"
 
+
 now that we have the language, what is "curvature"? the question matters because Newton's gravity has nothing like it: in Newton, space is flat and gravity is a force on top of flatness. in GR, space itself bends. what does that mean operationally?
 
 physical question this block answers: **how do i know if a space is curved, and how do i quantify it?**
@@ -138,6 +146,7 @@ reading: [[Ch 4 - Spacetime Curvature]].
 ---
 
 ## block 3, geodesics, how matter moves through curved spacetime
+
 
 a geodesic is the curved-space version of a "straight line." in flat space, an unaccelerated particle moves in a straight line, the shortest path between two points. in curved space, an unaccelerated (free-falling) particle moves in a geodesic, which is still the "straightest" possible path locally but globally can curve back on itself.
 
@@ -166,6 +175,7 @@ reading: [[Ch 3 - A First Look at Geodesics]] (gives a great pedagogical derivat
 
 ## block 4, Einstein's equation, how matter sources curvature
 
+
 we now have the language (Block 1), the curvature object (Block 2), and the equation of motion (Block 3). what we still need is the **field equation**: the analog of Maxwell's equations for gravity. Einstein looked for it for nearly ten years.
 
 physical question this block answers: **given a distribution of matter and energy, what is the spacetime?**
@@ -191,6 +201,7 @@ reading: [[Ch 5 - The Einstein Equation]].
 ---
 
 ## block 5, Schwarzschild, the gravitational field of a star or black hole
+
 
 with Einstein's equation in hand, we can finally solve for some real spacetimes. the simplest non-trivial case is **the gravitational field outside a spherically symmetric, non-rotating mass**: a star, a planet, a non-rotating black hole. the solution is the **Schwarzschild metric**, and it is one of the most important objects in physics.
 
@@ -227,6 +238,7 @@ reading: [[Ch 5 - The Einstein Equation]] (Schwarzschild derivation), [[Ch 6 - B
 
 ## block 6, linearized gravity, GR for weak fields
 
+
 GR is a non-linear theory. the equations are notoriously hard to solve. but in many real situations the field is **weak**, the spacetime is "almost flat" with a small perturbation. then we can linearize and the equations become tractable.
 
 physical question this block answers: **how do i do GR perturbation theory?**
@@ -253,6 +265,7 @@ reading: [[Ch 8 - Gravitational Waves]] § 8.1 for the linearized formalism.
 
 ## block 7, gravitational waves, ripples in spacetime
 
+
 vacuum solutions of linearized GR. the equations $\Box \bar h_{\mu\nu} = 0$ admit traveling wave solutions, **gravitational waves**. they propagate at the speed of light, carry energy, and were directly detected by LIGO in 2015.
 
 physical question this block answers: **what are gravitational waves and what do they do?**
@@ -272,6 +285,7 @@ reading: [[Ch 8 - Gravitational Waves]] § 8.2 to 8.4.
 ---
 
 ## block 8, FLRW cosmology, the universe as a dynamical system
+
 
 the **cosmological principle** says the universe is homogeneous (same at every point) and isotropic (same in every direction) on large scales. plugging this assumption into Einstein's equations gives the **FLRW metric** and the **Friedmann equations**. the result: the universe is one giant geodesic problem with one scale factor $a(t)$.
 
@@ -307,6 +321,7 @@ reading: [[Ch 7 - Cosmology]].
 ---
 
 ## the 20 exam questions, with the topic each one tests
+
 
 every question is a calculation that lives inside one of the eight blocks. when i prepare each one, i should think: which block? which physical concept? then the calculation falls out.
 
@@ -348,6 +363,7 @@ every question is a calculation that lives inside one of the eight blocks. when 
 
 ## Literature & Primary Sources
 
+
 Canonical and modern arXiv gr-qc/astro-ph.HE benchmark papers underlying the Kerr-metric and gravitational-wave physics above.
 
 - [[Bardeen_Press_Teukolsky_1972_Rotating_Black_Holes\|Bardeen, Press & Teukolsky (1972) - Rotating Black Holes]] - locally nonrotating frames, the ISCO formula, accretion efficiency
@@ -357,6 +373,7 @@ Canonical and modern arXiv gr-qc/astro-ph.HE benchmark papers underlying the Ker
 ---
 
 ## connections to other courses
+
 
 GR is the geometric trunk that other courses graft onto.
 
@@ -368,12 +385,14 @@ GR is the geometric trunk that other courses graft onto.
 
 ## personal study notes
 
+
 - GR by Jessica notes my own running notes
 - Lez 4 13102025 · Lez 5 14012025 4Velocity · Lez 7 21102025 Energy momentum · Lez 10 3112025 Curvilinear lecture notes from class
 
 ---
 
 ## sources and references
+
 
 - **Sean Carroll, *Spacetime and Geometry*** the standard rigorous treatment, source for most of the equation sheet
 - **Bernard Schutz, *A First Course in General Relativity*** more physical, intuition-first
@@ -386,6 +405,7 @@ GR is the geometric trunk that other courses graft onto.
 
 ## the one-paragraph version of the entire course, for emergency oral situations
 
+
 > general relativity replaces Newton's "gravity is a force" with "gravity is geometry." spacetime is a Lorentzian manifold whose metric $g_{\mu\nu}$ encodes how distances are measured. coordinate axes generally tilt as i move around, captured by the Christoffel symbols $\Gamma^\alpha{}_{\mu\nu}$, the unique symbols that are both metric-compatible and torsion-free. true curvature is captured by the Riemann tensor, defined by the path-dependence of parallel transport, and physically by the relative acceleration of nearby geodesics (tidal forces). matter sources curvature through Einstein's equation $G_{\mu\nu} = 8\pi G T_{\mu\nu}$, where $G_{\mu\nu} = R_{\mu\nu} - \tfrac12 g_{\mu\nu}R$ is the unique "second-derivative of metric" combination that is automatically conserved. matter responds by following geodesics $\ddot x + \Gamma \dot x \dot x = 0$. solving Einstein's equation in special cases gives Schwarzschild (spherical vacuum, models stars and black holes), FLRW (homogeneous-isotropic, models the universe), and linearized perturbations on Minkowski (gravitational waves and the Newtonian limit). every measurable consequence of GR, perihelion precession, light deflection, gravitational redshift, expansion of the universe, gravitational waves, comes out of this single chain.
 
 see also: [[Observational_Cosmology_MOC]] · [[Lab_High-Energy_MOC]] · Interests_MOC
@@ -393,6 +413,7 @@ see also: [[Observational_Cosmology_MOC]] · [[Lab_High-Energy_MOC]] · Interest
 ---
 
 ## Master Figure Index (31 Total Images)
+
 
 Every single oral question solution card, Cambridge lecture diagram, and blackboard lecture sheet in `07_Images/General_Relativity/` is cataloged below with direct links and pedagogical context:
 
@@ -432,14 +453,16 @@ Every single oral question solution card, Cambridge lecture diagram, and blackbo
 | `![[lez07_energy_momentum_tensor.png]]` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Continuity equation]] |
 | `![[lez10_curvilinear_coordinates.png]]` | Padova University GR Lecture Blackboard Summary Sheet: Four-velocity, equivalence principle, energy-momentum tensor, or curvilinear coordinates | [[Coordinate transformations and tensors]] |
 
-
 ---
 
 ## Professors Nicola Bartolo & Marco Peloso Oral Exam Defense Preparation Matrix
 
+
 The oral examination for General Relativity draws directly from a published bank of 20 core mathematical problems. The following defense matrix details the exact question, starting formula, rigorous blackboard derivation steps, and key trap points for all 20 questions:
 
 ### Question 01 - Flat 2D Euclidean Metric in Cartesian vs Polar Coordinates
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q01_solution.png]]`
 - **Starting Formula**: $$ds^2 = dx^2 + dy^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -449,6 +472,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Confusing non-zero Christoffel symbols with intrinsic curvature. Christoffel symbols depend on coordinate choice, Riemann tensor $R^i{}_{jkl} = 0$ proves the manifold is intrinsically flat!*
 
 ### Question 02 - Geodesic Equations in 2D Polar Coordinates via Euler-Lagrange
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q02_solution.png]]`
 - **Starting Formula**: $$L = \frac{1}{2} g_{\mu\nu} \dot{x}^\mu \dot{x}^\nu = \frac{1}{2}(\dot{r}^2 + r^2 \dot{\phi}^2)$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -459,6 +484,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting the symmetry factor 2 when matching $\Gamma^\phi_{r\phi}$ in $\ddot{x}^i + \Gamma^i_{jk}\dot{x}^j\dot{x}^k = 0$ because $\dot{r}\dot{\phi}$ appears twice!*
 
 ### Question 03 - 2D Spacetime Symmetries and Killing Vectors
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q03_solution.png]]`
 - **Starting Formula**: $$ds^2 = -(1+x^2)dt^2 + dx^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -468,6 +495,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Thinking $x$ provides a second Killing vector. The metric depends explicitly on $x$, so $\partial_x$ is NOT a Killing vector!*
 
 ### Question 04 - Christoffel Symbols and Riemann Curvature of 2D Metric
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q04_solution.png]]`
 - **Starting Formula**: $$ds^2 = (1+x^2)dx^2 + (1+y^2)dy^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -478,6 +507,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Performing tedious algebra on Riemann without recognizing that a diagonal metric whose components depend only on their own coordinates ($g_{11}(x^1), g_{22}(x^2)$) can always be transformed to flat space by simple 1D coordinate changes!*
 
 ### Question 05 - Weak-Field Metric Outside Earth and Clock Rates
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q05_solution.png]]`
 - **Starting Formula**: $$ds^2 = -(1+2\Phi)dt^2 + (1-2\Phi)dr^2 + r^2 d\Omega^2, \quad \Phi = -\frac{GM}{r}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -487,6 +518,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting that $\Phi < 0$ for attractive Newtonian gravity, which flips the sign if not tracked carefully!*
 
 ### Question 06 - Christoffel and Curvature of Unit 2-Sphere $S^2$
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q06_solution.png]]`
 - **Starting Formula**: $$ds^2 = d\theta^2 + \sin^2\theta d\phi^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -497,6 +530,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting that $R_{\phi\phi} = \sin^2\theta$, so the contracted scalar $R = g^{\theta\theta}R_{\theta\theta} + g^{\phi\phi}R_{\phi\phi} = 1 + 1 = 2$, NOT 1!*
 
 ### Question 07 - Parallel Transport on 2-Sphere and Holonomy Angle
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q07_solution.png]]`
 - **Starting Formula**: $$\nabla_{\dot{\gamma}} V^\mu = 0 \implies \frac{dV^\mu}{d\lambda} + \Gamma^\mu_{\alpha\beta} V^\alpha \frac{dx^\beta}{d\lambda} = 0$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -508,6 +543,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Stating that the vector returns unchanged. On a curved manifold, parallel transport around a closed loop rotates the vector by an angle equal to the integrated curvature!*
 
 ### Question 08 - Commutator of Covariant Derivatives and Bianchi Identity
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q08_solution.png]]`
 - **Starting Formula**: $$[\nabla_\mu, \nabla_\nu] W^{\alpha\beta} = R^\alpha{}_{\lambda\mu\nu} W^{\lambda\beta} + R^\beta{}_{\lambda\mu\nu} W^{\alpha\lambda}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -518,6 +555,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Assuming $[\nabla_\mu, \nabla_\nu] W^{\mu\nu} = 0$ holds for any tensor. If $W^{\mu\nu}$ has an antisymmetric part $A^{\mu\nu}$, the contraction yields $2 R_{\mu\nu} A^{\mu\nu} \ne 0$!*
 
 ### Question 09 - Photon Trajectory and Coordinate Speed of Light in 2D
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q09_solution.png]]`
 - **Starting Formula**: $$ds^2 = -(1 + x^2/\ell^2)dt^2 + dx^2 = 0$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -528,6 +567,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Confusing coordinate velocity $\frac{dx}{dt}$ with locally measured physical velocity $\frac{dx^{\hat{1}}}{dt^{\hat{0}}}$. Local velocity of light is ALWAYS $c$!*
 
 ### Question 10 - Schwarzschild Christoffel Symbols $\Gamma^r_{rr}$ and $\Gamma^r_{\phi\phi}$
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q10_solution.png]]`
 - **Starting Formula**: $$ds^2 = -\left(1 - \frac{2GM}{r}\right)dt^2 + \left(1 - \frac{2GM}{r}\right)^{-1}dr^2 + r^2(d\theta^2 + \sin^2\theta d\phi^2)$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -538,6 +579,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Missing the negative sign in $\Gamma^r_{\phi\phi} = -\frac{1}{2}g^{rr}\partial_r g_{\phi\phi}$ which comes from the Euler-Lagrange kinetic term $-\frac{\partial L}{\partial r}$!*
 
 ### Question 11 - Effective Potential and Circular Orbits in Schwarzschild
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q11_solution.png]]`
 - **Starting Formula**: $$\frac{1}{2}\left(\frac{dr}{d\lambda}\right)^2 + V_{\rm eff}(r) = \frac{E^2 - 1}{2}, \quad V_{\rm eff}(r) = -\frac{GM}{r} + \frac{L^2}{2r^2} - \frac{GML^2}{r^3}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -549,6 +592,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting the relativistic term $-GML^2/r^3$ in the effective potential, which has no Newtonian analog and is responsible for orbital instability and ISCO!*
 
 ### Question 12 - Radial Free-Fall Infall Proper Time vs Coordinate Time
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q12_solution.png]]`
 - **Starting Formula**: $$\left(\frac{dr}{d\tau}\right)^2 = \frac{2GM}{r} \quad \text{(released from rest at } r_0 \to \infty \text{)}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -560,6 +605,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Stating that the astronaut cannot cross the horizon because $t \to \infty$. Coordinate time $t$ is pathological at $r = 2GM$, proper time $\tau$ is the physical invariant!*
 
 ### Question 13 - Photon Sphere and Weak Light Deflection
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q13_solution.png]]`
 - **Starting Formula**: $$\left(\frac{dr}{d\lambda}\right)^2 + V_{\rm eff}^{\rm null}(r) = \frac{1}{b^2}, \quad V_{\rm eff}^{\rm null}(r) = \frac{1}{r^2}\left(1 - \frac{2GM}{r}\right)$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -571,6 +618,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Mixing up the Newtonian deflection $\Delta\phi_{\rm Newton} = \frac{2GM}{c^2 b}$ with Einstein's GR deflection $\frac{4GM}{c^2 b}$. Space curvature doubles the Newtonian prediction!*
 
 ### Question 14 - Perihelion Precession of Mercury
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q14_solution.png]]`
 - **Starting Formula**: $$\frac{d^2 u}{d\phi^2} + u = \frac{GM}{L^2} + 3GM u^2$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -584,6 +633,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Dropping the factor of 3 in the relativistic term $3GM u^2$ or failing to identify the secular resonance term $\phi\sin\phi$!*
 
 ### Question 15 - Linearized Gravity and Gauge Invariance
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q15_solution.png]]`
 - **Starting Formula**: $$g_{\mu\nu} = \eta_{\mu\nu} + h_{\mu\nu}, \quad \lvert h_{\mu\nu}\rvert \ll 1$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -595,6 +646,8 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Forgetting to trace-reverse $h_{\mu\nu}$. In terms of unreversed $h_{\mu\nu}$, the equations contain extra trace terms that do not decouple cleanly into wave equations!*
 
 ### Question 16 - Transverse-Traceless (TT) Gauge for Gravitational Waves
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q16_solution.png]]`
 - **Starting Formula**: $$\Box h_{ij}^{\rm TT} = 0, \quad h_{0\mu}^{\rm TT} = 0, \quad h^i{}_i^{\rm TT} = 0, \quad \partial^j h_{ij}^{\rm TT} = 0$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -602,10 +655,14 @@ The oral examination for General Relativity draws directly from a published bank
   1. We can use 4 gauge parameters to set: $h_{0\mu} = 0$ (4 conditions: no time components), $h^i{}_i = 0$ (1 condition: traceless), and $\partial^j h_{ij} = 0$ (3 conditions: transverse). Total 8 conditions on the 10 components of symmetric $h_{\mu\nu}$.
   1. This leaves exactly $10 - 8 = 2$ physical degrees of freedom for a gravitational wave: the two polarization modes $h_+$ and $h_\times$.
   1. For a wave propagating along the $+z$-axis ($k^\mu = (\omega, 0, 0, \omega)$):
+
   $$h_{ij}^{\rm TT}(t, z) = \begin{pmatrix} h_+ & h_\times & 0 \\ h_\times & -h_+ & 0 \\ 0 & 0 & 0 \end{pmatrix} \cos(\omega(t - z/c))$$
+
 - **Professor Trap Points**: *Believing gravitational waves carry scalar or longitudinal modes in General Relativity. In GR, gravitational waves are strictly transverse and quadrupolar (spin-2)!*
 
 ### Question 17 - Gravitational Wave Effect on Ring of Test Particles
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q17_solution.png]]`
 - **Starting Formula**: $$\frac{D^2 \xi^i}{dt^2} = R^i{}_{0j0} \xi^j = -\frac{1}{2}\ddot{h}_{ij}^{\rm TT}\xi^j$$
 - **Blackboard Derivation & Step-by-Step Proof**:
@@ -617,27 +674,37 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Confusing coordinate motion with physical separation. In TT coordinates, the coordinate positions of the masses are constant ($\ddot{x}^i = 0$), but proper distance $d = \sqrt{g_{ij}\Delta x^i \Delta x^j}$ oscillates!*
 
 ### Question 18 - Friedmann and Fluid Equations - Acceleration and Deceleration
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q18_solution.png]]`
 - **Starting Formula**: $$H^2 = \frac{8\pi G}{3}\rho - \frac{k}{a^2}, \quad \dot{\rho} + 3H(\rho + p) = 0$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Differentiate the Friedmann equation with respect to cosmic time $t$: $2H\dot{H} = \frac{8\pi G}{3}\dot{\rho} + \frac{2k\dot{a}}{a^3}$.
   1. Substitute $\dot{\rho} = -3H(\rho + p)$ and $k/a^2 = \frac{8\pi G}{3}\rho - H^2$:
+
   $$2H\dot{H} = \frac{8\pi G}{3}[-3H(\rho + p)] + 2H\left(\frac{8\pi G}{3}\rho - H^2\right) = -8\pi G H p - 2H^3$$
+
   $$\dot{H} = -4\pi G(\rho + p) - H^2$$
+
   1. Using $\frac{\ddot{a}}{a} = \dot{H} + H^2$, we obtain the **acceleration equation**: $\frac{\ddot{a}}{a} = -\frac{4\pi G}{3}(\rho + 3p)$.
   1. Define deceleration parameter: $q_0 = -\frac{\ddot{a}a}{\dot{a}^2} = -\frac{\ddot{a}}{a H^2} = \frac{4\pi G}{3H_0^2}(\rho_0 + 3p_0) = \frac{1}{2}\Omega_m - \Omega_\Lambda$.
   1. For acceleration ($\,\ddot{a} > 0 \implies q_0 < 0$), we require dark energy dominance: $\Omega_\Lambda > \frac{1}{2}\Omega_m$. With $\Omega_m \approx 0.3, \Omega_\Lambda \approx 0.7$, $q_0 \approx 0.15 - 0.70 = -0.55 < 0$!
 - **Professor Trap Points**: *Forgetting the $+3p$ term in $(\rho + 3p)$. In General Relativity, pressure gravitates! Positive pressure enhances deceleration, negative pressure ($p = -\rho$) drives cosmic acceleration.*
 
 ### Question 19 - Expansion of Flat Universe with Single Fluid $p = w\rho$
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q19_solution.png]]`
 - **Starting Formula**: $$\dot{\rho} + 3\frac{\dot{a}}{a}(1+w)\rho = 0 \implies \rho(a) = \rho_0 a^{-3(1+w)}$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. For flat universe ($k=0$): $H^2 = \left(\frac{\dot{a}}{a}\right)^2 = \frac{8\pi G}{3}\rho_0 a^{-3(1+w)}$.
   1. Take square root: $\frac{\dot{a}}{a} = H_0 a^{-\frac{3}{2}(1+w)} \implies a^{\frac{3}{2}(1+w) - 1} da = H_0 dt$.
   1. Integrate from $t=0$ where $a=0$:
+
   $$\int_0^a a'^{\frac{3w+1}{2}} da' = H_0 t \implies \frac{2}{3(1+w)} a^{\frac{3(1+w)}{2}} = H_0 t$$
+
   $$a(t) = \left(\frac{3(1+w)}{2} H_0 t\right)^{\frac{2}{3(1+w)}}$$
+
   1. Special cases:
   - Matter-dominated ($w=0$): $a(t) \propto t^{2/3}$, age $t_0 = \frac{2}{3H_0}$.
   - Radiation-dominated ($w=1/3$): $a(t) \propto t^{1/2}$, age $t_0 = \frac{1}{2H_0}$.
@@ -646,26 +713,34 @@ The oral examination for General Relativity draws directly from a published bank
 - **Professor Trap Points**: *Integrating with $w=-1$ using the power law formula. When $w=-1$, the exponent has $1+w=0$ in the denominator, the integral yields $\ln a = H t \implies a(t) \propto e^{Ht}$!*
 
 ### Question 20 - Exact Solution for Flat $\Lambda$CDM Universe
+
+
 - **Official Exam Question & Figure Asset**: `![[gr_q20_solution.png]]`
 - **Starting Formula**: $$H^2 = \left(\frac{\dot{a}}{a}\right)^2 = H_0^2\left[\Omega_m a^{-3} + \Omega_\Lambda\right]$$
 - **Blackboard Derivation & Step-by-Step Proof**:
   1. Separate variables: $\frac{da}{a\sqrt{\Omega_m a^{-3} + \Omega_\Lambda}} = H_0 dt \implies \frac{\sqrt{a}\,da}{\sqrt{\Omega_m + \Omega_\Lambda a^3}} = H_0 dt$.
   1. Substitute $u = a^{3/2} \implies du = \frac{3}{2}\sqrt{a}\,da$. The integral becomes:
+
   $$\frac{2}{3\sqrt{\Omega_\Lambda}} \int \frac{du}{\sqrt{u^2 + \Omega_m/\Omega_\Lambda}} = H_0 t$$
+
   $$\operatorname{arcsinh}\left(\sqrt{\frac{\Omega_\Lambda}{\Omega_m}} u\right) = \frac{3}{2}\sqrt{\Omega_\Lambda} H_0 t$$
+
   1. Inverting for $u = a^{3/2}$ gives the celebrated exact analytic solution:
+
   $$a(t) = \left(\frac{\Omega_m}{\Omega_\Lambda}\right)^{1/3} \sinh^{2/3}\left(\frac{3}{2}\sqrt{\Omega_\Lambda} H_0 t\right)$$
+
   1. As $t \to 0$, $\sinh(x) \approx x$, so $a(t) \propto t^{2/3}$ (matter-dominated power law). As $t \to \infty$, $\sinh(x) \approx \frac{1}{2}e^x$, so $a(t) \propto e^{\sqrt{\Omega_\Lambda} H_0 t}$ (cosmological constant de Sitter phase).
   1. Age of the universe today ($a=1$):
+
   $$t_0 = \frac{2}{3H_0\sqrt{\Omega_\Lambda}} \operatorname{arcsinh}\left(\sqrt{\frac{\Omega_\Lambda}{\Omega_m}}\right)$$
+
   With $H_0 = 67.4$ km/s/Mpc, $\Omega_m = 0.315, \Omega_\Lambda = 0.685$, $t_0 = 13.8$ Gyr!
 - **Professor Trap Points**: *Forgetting the substitution $u = a^{3/2}$. Integrating $H_0 dt = \frac{\sqrt{a}da}{\sqrt{\Omega_m + \Omega_\Lambda a^3}}$ directly without the $u$ substitution leads to intractable elliptic integrals, whereas $u=a^{3/2}$ transforms it into the standard $\operatorname{arcsinh}$ form instantly!*
-
-
 
 ---
 
 ## Essential General Relativity Formulas Quick Sheet
+
 
 | Quantity / Concept | Mathematical Expression | Physical Meaning & Indices |
 |---|---|---|

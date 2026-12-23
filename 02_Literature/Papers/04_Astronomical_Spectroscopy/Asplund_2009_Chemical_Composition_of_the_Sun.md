@@ -22,17 +22,25 @@ This review re-derives the solar photospheric elemental abundances using a reali
 **Fundamental postulate**: local thermodynamic equilibrium (LTE) or non-LTE radiative transfer through a granulation-resolving 3D RHD atmosphere, with elemental abundances $\epsilon_X = \log_{10}(N_X/N_H) + 12$ determined by matching synthetic to observed line profiles/equivalent widths.
 
 **Equivalent width and abundance**, via the curve-of-growth relation linking a measured line equivalent width $W_\lambda$ to the column density of absorbers:
+
 $$W_\lambda = \int \left(1 - \frac{F_\lambda}{F_c}\right)\, d\lambda \;\;\propto\;\; N_X\, f_{\mathrm{osc}}\, \lambda^2$$
+
 where $N_X$ is the column density of the absorbing species, $f_{\mathrm{osc}}$ the transition oscillator strength, and $F_\lambda/F_c$ the line-to-continuum flux ratio (see [[Voigt profile]] for the microscopic line-shape function entering $F_\lambda$).
 
 **3D granulation correction**: the emergent line strength depends non-linearly on the local temperature via the Saha-Boltzmann population factors and the Planck function's temperature sensitivity; because hot, upwelling granule centers and cool, downwelling intergranular lanes contribute unequally to a spatially unresolved disk-integrated spectrum, the 3D-average line strength differs systematically from the strength computed in a 1D atmosphere with the same mean temperature structure:
+
 $$\langle W_\lambda\rangle_{\mathrm{3D}} \neq W_\lambda(\langle T\rangle_{\mathrm{1D}})$$
+
 This inequality — a consequence of Jensen's inequality applied to the non-linear temperature dependence of the line source function — is the physical origin of the abundance revision.
 
 **Metallicity and the solar modeling problem**: the total heavy-element mass fraction
+
 $$Z = 1 - X - Y$$
+
 (with $X, Y$ the hydrogen and helium mass fractions) decreased from $Z\approx0.019$ (older compilations) to $Z\approx0.0134$ under the new abundances, directly lowering the opacity $\kappa(\rho,T,Z)$ in the solar radiative-zone energy-transport equation
+
 $$\frac{dT}{dr} = -\frac{3\kappa\rho L}{16\pi a c r^2 T^3}$$
+
 (see [[Stellar Structure Equations]]), which shifts the predicted sound-speed profile $c_s^2 = \Gamma_1 P/\rho$ away from the helioseismically inferred profile.
 
 **Asymptotic checks**: in the limit of a strictly 1D, horizontally homogeneous atmosphere (no granulation), the 3D correction vanishes identically and the classical abundances are recovered — confirming the revision's physical origin is the granulation-induced temperature inhomogeneity, not a change in atomic input data.

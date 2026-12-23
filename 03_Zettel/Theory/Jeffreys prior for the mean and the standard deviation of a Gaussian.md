@@ -19,27 +19,35 @@ tags:
 ## Setup
 
 One datum $x$ with
+
 $$\mathcal L(x \mid \mu, \sigma) = \frac{1}{\sqrt{2\pi}\,\sigma}\exp\left[-\frac{(x - \mu)^2}{2\sigma^2}\right], \qquad \ln\mathcal L = -\tfrac{1}{2}\ln 2\pi - \ln\sigma - \frac{(x - \mu)^2}{2\sigma^2}.$$
+
 Each case is a one-parameter problem. The other parameter is known (conditioning), not marginalised.
 
 ## Mean, $\sigma$ known (slide 218)
 
 $$\frac{d\ln\mathcal L}{d\mu} = \frac{x - \mu}{\sigma^2}, \qquad \frac{d^2\ln\mathcal L}{d\mu^2} = -\frac{1}{\sigma^2}, \qquad F(\mu) = \frac{1}{\sigma^2}.$$
+
 The Fisher information does not depend on $\mu$, so $J(\mu) = \text{const}$. This is the improper uniform prior of a location parameter, since $\mathcal L$ depends on $\mu$ only through $x - \mu$.
 
 ## Standard deviation, $\mu$ known (slide 219)
 
 The score is
+
 $$\frac{d\ln\mathcal L}{d\sigma} = -\frac{1}{\sigma} + \frac{(x - \mu)^2}{\sigma^3} = \frac{(x - \mu)^2 - \sigma^2}{\sigma^3}.$$
 
 **Curvature route (slide).**
+
 $$\frac{d^2\ln\mathcal L}{d\sigma^2} = \frac{1}{\sigma^2} - \frac{3(x - \mu)^2}{\sigma^4}, \qquad F(\sigma) = -\frac{1}{\sigma^2} + \frac{3\sigma^2}{\sigma^4} = \frac{2}{\sigma^2}.$$
 
 **Score-squared route (class, 2026-11-18).** Using $F = \langle(\partial_\sigma\ln\mathcal L)^2\rangle$, $\langle(x - \mu)^2\rangle = \sigma^2$ and the Gaussian fourth central moment $\langle(x - \mu)^4\rangle = 3\sigma^4$,
+
 $$F(\sigma) = \frac{1}{\sigma^6}\left[3\sigma^4 - 2\sigma^2\cdot\sigma^2 + \sigma^4\right] = \frac{2}{\sigma^2}.$$
 
 Hence
+
 $$J(\sigma) = \sqrt{F(\sigma)} \propto \frac{1}{\sigma},$$
+
 the scale-invariant prior, flat in $\ln\sigma$. In $\rho = \ln\sigma$ the Fisher information is $F(\rho) = F(\sigma)\sigma^2 = 2$, a constant, so the Jeffreys prior is flat there.
 
 ## Remarks

@@ -7,9 +7,11 @@ the atmospheric refractive index $n(\lambda)$ depends on wavelength: blue light 
 ## the geometry
 
 refraction angle (see [[Atmospheric refraction]]):
+
 $$R(\lambda) \approx (n_0(\lambda) - 1)\tan z$$
 
 since $n_0(\lambda) - 1$ varies with wavelength, $R(\lambda)$ does too. the differential between two wavelengths $\lambda_1$ and $\lambda_2$:
+
 $$\Delta R = R(\lambda_1) - R(\lambda_2) = [n_0(\lambda_1) - n_0(\lambda_2)]\tan z$$
 
 typical magnitude:
@@ -52,7 +54,9 @@ modern AO instruments (NACO, SPHERE, KECK NIRC2) all include an ADC.
 ## sources of $n(\lambda)$
 
 the refractive index of dry air at standard $T, P$:
+
 $$n_0(\lambda) - 1 \approx 287.6 \times 10^{-6} \left[1 + 1.6 \times 10^{-2}/(\lambda^2/\mu m^2)\right]$$
+
 weakly chromatic in the optical, more strongly so in the UV. water vapour adds a small correction.
 
 ## see also

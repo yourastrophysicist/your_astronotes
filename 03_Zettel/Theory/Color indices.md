@@ -3,6 +3,7 @@ layout: "default"
 title: "Color indices"
 ---
 a **color index** (or just "color") is a magnitude difference between two filters of the same source:
+
 $$\text{color} \equiv m_1 - m_2 = -2.5\log_{10}(F_1/F_2)$$
 
 intrinsically a one-number summary of the **shape** of the SED across two bandpasses. removes distance and geometry, keeps spectral information.
@@ -51,7 +52,9 @@ for galaxies: a color-magnitude diagram of galaxies in a cluster shows the red s
 ## reddening corrections
 
 observed colors are dust-affected. correction:
+
 $$(B - V)_0 = (B - V)_{\rm obs} - E(B - V)$$
+
 with $E(B - V)$ from spectral fitting, Balmer decrement, or dust maps (Schlegel-Finkbeiner-Davis 1998).
 
 reddening vector on the CMD: a parallel shift along $B - V$ proportional to $E(B - V)$, with a slope $A_V/E(B-V) = R_V \approx 3.1$ for diffuse Galactic ISM.

@@ -15,6 +15,7 @@ This is distinct from **sensitivity** (ability to detect faint sources)
 ## Diffraction limit
 
 For any aperture of diameter $D$, the minimum resolvable angle is set by **diffraction** of light at the aperture:
+
 $$\boxed{\theta_{min} = 1.22 \frac{\lambda}{D}}$$
 
 This is the **Rayleigh criterion** — see [[Rayleigh criterion]] for the full derivation from the Airy pattern
@@ -33,6 +34,7 @@ Examples:
 ## Plate scale
 
 The angular scale on the focal plane is set by the **plate scale**:
+
 $$S = \frac{1~\text{radian}}{f} = \frac{206265''}{f} \quad [\text{arcsec mm}^{-1}]$$
 
 where $f$ is the focal length in mm
@@ -49,6 +51,7 @@ This connects the physical pixel size on the detector to the angular resolution 
 ### Optical telescopes (ground-based)
 Diffraction limit $\ll$ seeing limit
 	the resolution is set entirely by **atmospheric [[Seeing Effect\|seeing]]**:
+
 $$\theta_{seeing} \approx \frac{\lambda}{r_0} \sim 0.5''$$
 
 With **adaptive optics (AO)**:
@@ -83,6 +86,7 @@ For two equally bright point sources to be resolved, their angular separation mu
 ## Resolving power and spectral resolution for gratings
 
 For X-ray **gratings**, the telescope's angular resolution directly limits the **spectral resolving power**:
+
 $$R = \frac{\lambda}{\Delta\lambda} = \frac{\tan\theta}{\Delta\theta} \approx \frac{\theta}{\Delta\theta}$$
 
 where $\Delta\theta$ is set by the PSF width

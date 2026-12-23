@@ -7,12 +7,15 @@ in unresolved stellar systems (galaxies, clusters), individual stars contribute 
 ## the formula
 
 an integrated spectrum has each line broadened by the convolution with a velocity-dispersion profile. for a Gaussian dispersion of width $\sigma_v$:
+
 $$\Phi(\lambda) = \phi_{\rm intrinsic}(\lambda) * \mathcal G(\lambda; \sigma_v\lambda/c)$$
 
 so each line in the integrated spectrum has FWHM:
+
 $$\Delta\lambda_{\rm obs}^2 = \Delta\lambda_{\rm intrinsic}^2 + (\sigma_v \lambda/c)^2 \cdot 2\sqrt{2\ln 2}^2$$
 
 equivalently, in velocity units:
+
 $$\Delta v_{\rm obs}^2 = \Delta v_{\rm intrinsic}^2 + \sigma_v^2 \cdot (8\ln 2)$$
 
 ## extracting $\sigma_v$
@@ -39,9 +42,13 @@ so $\sigma_v$ scales roughly with $\sqrt{M}$ via the **virial theorem**.
 ## the virial mass
 
 assuming gravitational binding:
+
 $$M \sim \frac{R\,\sigma_v^2}{G}$$
+
 with $R$ a characteristic size. for a standard ellipsoidal galaxy:
+
 $$M = 5\,R_e\,\sigma_v^2/G$$
+
 (approximate.)
 
 so measuring $\sigma_v$ + $R_e$ from imaging gives **dynamical mass**.
@@ -49,9 +56,11 @@ so measuring $\sigma_v$ + $R_e$ from imaging gives **dynamical mass**.
 ## the Faber-Jackson and fundamental plane
 
 elliptical galaxies follow the **Faber-Jackson** relation:
+
 $$L \propto \sigma_v^4$$
 
 which extends to the **fundamental plane**:
+
 $$R_e \propto \sigma_v^{1.4}\,\langle I\rangle_e^{-0.9}$$
 
 both projections of the underlying virial relation. used as galaxy distance indicators ([[Fundamental plane of ellipticals]]).
@@ -59,6 +68,7 @@ both projections of the underlying virial relation. used as galaxy distance indi
 ## $M-\sigma$ relation for SMBHs
 
 central black hole masses correlate with bulge velocity dispersion:
+
 $$\log(M_{BH}/M_\odot) \approx 4.4\log(\sigma/200\,\text{km/s}) + 8.5$$
 
 (Tremaine et al. 2002, McConnell & Ma 2013). so measuring $\sigma$ in galaxy bulges via spectroscopy gives SMBH mass to factor $\sim 2$. the **$M-\sigma$ relation** is a key constraint on co-evolution of BHs and bulges.

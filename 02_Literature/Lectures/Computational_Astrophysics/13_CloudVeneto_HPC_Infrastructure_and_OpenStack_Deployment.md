@@ -4,6 +4,7 @@ title: "13_CloudVeneto_HPC_Infrastructure_and_OpenStack_Deployment"
 ---
 # Lesson 13 – CloudVeneto HPC Infrastructure and OpenStack Deployment
 
+
 > **Prof source**: POD_CA25_Lecture0.pdf, slides 33 and 35 and POD_CA25_Laboratory0.pdf, slide 9
 
 *Computational Astrophysics, Prof. Tiziano Zingales*  
@@ -12,6 +13,7 @@ title: "13_CloudVeneto_HPC_Infrastructure_and_OpenStack_Deployment"
 ---
 
 ## The CloudVeneto Infrastructure
+
 
 **CloudVeneto** is the scientific cloud computing facility jointly operated by the University of Padua (UNIPD) and the National Institute for Nuclear Physics (INFN-Padova / LNL). Built upon the **OpenStack** open-source cloud operating system, it provides high-throughput virtualized compute clusters, high-memory virtual machines (VMs), GPU nodes, and Ceph-backed distributed storage for scientific research.
 
@@ -28,11 +30,16 @@ The connection goes through four steps.
 
 ## OpenStack Instance Provisioning
 
+
 ### 1. Account Access and Project Allocation
+
+
 - Authenticate to the OpenStack Horizon web dashboard ([cloudveneto.ict.unipd.it](https://cloudveneto.ict.unipd.it/dashboard)) using University of Padua Single Sign-On (SSO).
 - Verify assignment to the project domain: `PhysicsOfData-students`.
 
 ### 2. Keypair Management
+
+
 Before instantiating compute nodes, generate a dedicated SSH keypair (do not use default names):
 ```bash
 ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_cloudveneto -C "student@cloudveneto"
@@ -40,6 +47,8 @@ ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_cloudveneto -C "student@cloudveneto"
 Upload the public key (`id_cloudveneto.pub`) under `Compute -> Key Pairs -> Import Key Pair` in the Horizon dashboard.
 
 ### 3. Launching the Course Virtual Machine
+
+
 In the Horizon dashboard, select `Compute -> Instances -> Launch Instance`:
 1. **Details**: Assign an instance name formatted as `CA25_groupname`.
 2. **Source**: Select `Instance Snapshot` $\to$ choose **`CA25_base`** (the pre-configured course environment containing Ubuntu 22.04, Docker Engine, compilers, and OpenMPI).
@@ -54,9 +63,12 @@ Upon launching, the instance is allocated a private internal IP address (e.g., `
 
 ## Network Routing and the Bastion Gate
 
+
 Because compute instances reside on private internal subnets without public IPv4 routable addresses, external connections must pass through the public bastion host: **`gate.cloudveneto.it`**.
 
 ### Two-Step Manual Connection
+
+
 1. Transfer your private SSH key to your home directory on the gateway:
    ```bash
    scp ~/.ssh/id_cloudveneto username@gate.cloudveneto.it:~/.ssh/
@@ -74,9 +86,12 @@ Because compute instances reside on private internal subnets without public IPv4
 
 ## Automated Direct Access via SSH ProxyJump
 
+
 Manually hopping through the gateway impedes file transfers, IDE integration, and port forwarding. We configure the local SSH client (`~/.ssh/config`) to route transparently through the bastion using **`ProxyJump`**.
 
 ### Local `~/.ssh/config` Configuration
+
+
 Edit or create `~/.ssh/config` on your local laptop:
 
 ```ssh-config
@@ -109,6 +124,7 @@ OpenSSH automatically negotiates an encrypted tunnel through `gate.cloudveneto.i
 
 ## Port Forwarding and Headless Services
 
+
 To interact with Jupyter notebooks or web-based dashboards running inside the remote VM's Docker container, configure **Local SSH Port Forwarding** (`-L`):
 
 ```bash
@@ -124,6 +140,7 @@ Open any browser on your laptop and navigate to `http://localhost:8008` to acces
 
 ## IDE Integration: VS Code Remote-SSH
 
+
 To develop interactively on CloudVeneto using Visual Studio Code:
 1. Install the **Remote - SSH** extension in VS Code.
 2. Press `F1` $\to$ select `Remote-SSH: Connect to Host...`.
@@ -134,6 +151,7 @@ To develop interactively on CloudVeneto using Visual Studio Code:
 ---
 
 ## Multi-User Team Access and Key Sharing
+
 
 To allow group members to collaborate on a single VM without sharing private keys:
 1. Each teammate generates their own keypair locally:
@@ -151,6 +169,7 @@ To allow group members to collaborate on a single VM without sharing private key
 
 ## Resource Decommissioning and Quotas
 
+
 CloudVeneto resources in the `PhysicsOfData-students` project are shared across cohorts, thesis candidates, and faculty. When group simulations and oral examinations are completed:
 1. Terminate all background Docker containers: `docker stop $(docker ps -q)`.
 2. Back up all package code, git branches, and project reports to GitLab/GitHub.
@@ -160,16 +179,15 @@ CloudVeneto resources in the `PhysicsOfData-students` project are shared across 
 ---
 
 ## Related Notes
+
+
 - [[00_Course_Overview_and_Computational_Laboratories]]
 - [[01_Linux_Containers_and_Docker_Architecture]]
 - [[11_Parallel_Computing_Architectures_and_HPC_Scaling]]
 - [[12_MPI_Distributed_Memory_Programming_with_Python]]
 
-
-
 ## Linked References
+
 
 - [[CloudVeneto HPC OpenStack infrastructure and remote clusters]]
 - [[Computational_Astrophysics_MOC]]
-
-

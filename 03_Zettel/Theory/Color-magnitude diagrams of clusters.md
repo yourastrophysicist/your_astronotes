@@ -24,6 +24,7 @@ diagonal band of H-burning stars, from M dwarfs at the bottom to O stars at the 
 
 ### turnoff (TO)
 where the MS bends rightward as stars exhaust core hydrogen. luminosity at TO:
+
 $$L_{\rm TO}/L_\odot \approx (M_{\rm TO}/M_\odot)^{3.5}, \quad \tau_{\rm TO} \approx 10\,\text{Gyr}\,(M_{\rm TO}/M_\odot)^{-2.5}$$
 
 so $\tau \sim 10\,\text{Gyr}\,(L_{\rm TO}/L_\odot)^{-0.7}$.

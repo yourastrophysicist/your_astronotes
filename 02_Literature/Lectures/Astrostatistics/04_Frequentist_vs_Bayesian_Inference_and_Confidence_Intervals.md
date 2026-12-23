@@ -4,6 +4,7 @@ title: "04_Frequentist_vs_Bayesian_Inference_and_Confidence_Intervals"
 ---
 # Frequentist versus Bayesian Inference and Confidence Interval Subtleties
 
+
 Graduate lecture notes in Astro-Statistics and Cosmology, taught by Prof. Michele Liguori at the University of Padua.
 Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 
@@ -12,6 +13,7 @@ Reference index [[Astro-Statistics_and_Cosmology_MOC]]
 ---
 
 ## The Foundational Epistemological Divide
+
 
 The debate between frequentist and Bayesian approaches to statistical inference is not a mere technical dispute over computational recipes. It reflects two fundamentally distinct epistemological stances on the meaning of probability and the nature of scientific evidence.
 
@@ -23,11 +25,13 @@ In the Bayesian formulation, probability is a formal quantitative measure of deg
 
 ## Frequentist Point Estimation and Classical Desiderata
 
+
 In the frequentist paradigm, parameter estimation begins by proposing an estimator. An estimator $\hat{\theta}(\boldsymbol{d})$ is a deterministic function of the random data vector $\boldsymbol{d}$. Because the data fluctuate across hypothetical repeated experiments, the estimator $\hat{\theta}$ is itself a random variable with a sampling distribution $p(\hat{\theta} \mid \theta_{\text{true}})$.
 
 Classical frequentist statistics evaluates estimators based on average properties over hypothetical repetitions.
 
 ### Bias
+
 
 The bias of an estimator is the difference between its expected value across infinite repetitions and the true underlying parameter value
 
@@ -36,6 +40,7 @@ $$\operatorname{Bias}(\hat{\theta}) \equiv \langle \hat{\theta} \rangle - \theta
 An estimator is unbiased if $\operatorname{Bias}(\hat{\theta}) = 0$ for all possible values of $\theta_{\text{true}}$.
 
 ### Variance and Mean Squared Error
+
 
 The sampling variance measures the dispersion of the estimator about its expected value
 
@@ -49,6 +54,7 @@ This decomposition highlights the bias-variance tradeoff. Imposing strict unbias
 
 ### Consistency and Efficiency
 
+
 An estimator is consistent if it converges in probability to the true parameter value as the sample size $N$ approaches infinity
 
 $$\lim_{N \to \infty} P( \mid \hat{\theta}_N - \theta_{\text{true}} \mid > \epsilon) = 0 \quad \text{for any } \epsilon > 0$$
@@ -59,11 +65,13 @@ An unbiased estimator is efficient if its variance achieves the theoretical lowe
 
 ## Neyman Construction of Frequentist Confidence Intervals
 
+
 One of the most widely misunderstood concepts in physical science is the distinction between a frequentist confidence interval and a Bayesian credible interval.
 
 Jerzy Neyman (1937) formulated the classical confidence interval to provide statements regarding parameters without assigning probability distributions to them.
 
 ### The Formal Coverage Property
+
 
 Let $\boldsymbol{d}$ be an observed dataset drawn from $p(\boldsymbol{d} \mid \theta_{\text{true}})$. A frequentist confidence interval at confidence level $1 - \alpha$ consists of two data-dependent boundary functions $L(\boldsymbol{d})$ and $U(\boldsymbol{d})$ constructed such that across hypothetical infinite repetitions of the experiment, the random interval $[L(\boldsymbol{d}), U(\boldsymbol{d})]$ covers the fixed true value $\theta_{\text{true}}$ with probability at least $1 - \alpha$
 
@@ -77,6 +85,7 @@ In strict frequentist logic, one cannot assert that "there is a 95% probability 
 
 ### The Bayesian Credible Interval
 
+
 In direct contrast, a Bayesian credible interval conditions strictly on the observed data $\boldsymbol{d}_{\text{obs}}$
 
 $$P\left( \theta \in [L, U] \, \middle| \, \boldsymbol{d}_{\text{obs}} \right) = \int_L^U p(\theta \mid \boldsymbol{d}_{\text{obs}}) \, d\theta = 1 - \alpha$$
@@ -87,9 +96,11 @@ Here, the boundaries $L$ and $U$ are fixed numbers computed from the posterior d
 
 ## Subtle Paradoxes and Divergences
 
+
 The fundamental philosophical division produces stark operational divergences in specific observational scenarios.
 
 ### The Stopping Rule Paradox and the Likelihood Principle
+
 
 Consider an experiment designed to measure the success rate $p$ of a rare cosmic event (such as detecting an optical flash associated with a fast radio burst). Suppose the experiment records $N = 12$ attempts, yielding $k = 3$ successful detections and 9 null events.
 
@@ -119,6 +130,7 @@ This illustrates the Likelihood Principle, which states that all information abo
 
 ### Physical Boundaries and Empty Confidence Intervals
 
+
 Another critical failure mode of classical frequentist confidence intervals occurs in bounded parameter spaces.
 
 Suppose an experiment measures the square of the neutrino mass $\theta = m_\nu^2$, where physical consistency strictly demands $\theta \ge 0$. Suppose the measurement yields a Gaussian distribution $d \sim \mathcal{N}(\theta, \sigma^2)$ with $\sigma = 1.0 \, \text{eV}^2$.
@@ -132,6 +144,7 @@ This standard frequentist interval lies entirely within the unphysical realm. If
 In the Bayesian framework, physical boundaries are incorporated from the outset through the prior density, setting $\pi(\theta) = 0$ for $\theta < 0$. The posterior probability density automatically vanishes in the unphysical sector, and the resulting credible interval will naturally lie entirely within the physically permissible region $[0, \theta_{\text{upper}}]$, properly conveying that the downward noise fluctuation provides a tight upper limit on the mass.
 
 ### Lindley's Paradox
+
 
 Lindley's paradox demonstrates a striking discrepancy between frequentist hypothesis tests and Bayesian model comparisons in large sample sizes.
 
@@ -147,17 +160,15 @@ This paradox underscores that statistical significance in the frequentist sense 
 
 ## Conceptual Connections
 
+
 - [[Astro-Statistics_and_Cosmology_MOC]] - Master syllabus map of content
 - [[01_Plausible_Reasoning_Cox_Theorem_and_Bayesian_Foundations]] - Cox theorem and probability foundations
 - [[02_Parameter_Estimation_Gaussian_Noise_and_Credible_Intervals]] - Credible intervals and HPD regions
 - [[11_Model_Selection_Bayesian_Evidence_and_Savage_Dickey_Ratio]] - Bayes factors and quantitative Occam factors resolving Lindley's paradox
 
-
-
 ## Linked References
+
 
 - [[Frequentist confidence intervals versus Bayesian credible regions]]
 - [[Lindley paradox in statistical hypothesis testing]]
 - [[Astro-Statistics_and_Cosmology_MOC]]
-
-
