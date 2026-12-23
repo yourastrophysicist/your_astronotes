@@ -118,7 +118,6 @@ variability → size constraint: $R \leq c\Delta t$. for MCG-6-30-15, $\Delta t 
 - some Sy 2s show **broad lines in polarized light** — light from the hidden BLR scattered by material above the torus. this was one of the strongest early proofs of the unified model. see AGN polarization.
 
 ## the classification zoo
-![AGNUnificationFull_PDF.pdf](../../../assets/images/AGNUnificationFull_PDF.pdf) 
 
 ### seyfert galaxies (Seyfert 1943)
 

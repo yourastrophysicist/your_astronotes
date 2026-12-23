@@ -17,9 +17,11 @@ title: "Master's Curriculum in Astrophysics & Cosmology"
 <div class="semester-grid">
 
   <!-- SEMESTER 1 -->
-  <div class="semester-card">
+  <div class="semester-card" id="semester-1">
     <div class="semester-head">
-      <h3>Semester 1 (Foundations)</h3>
+      <span class="sem-num">01</span>
+      <h3>Semester 1</h3>
+      <p class="sem-sub">Year 1 · Foundations · 5 courses</p>
     </div>
     <div class="semester-body">
       <ul>
@@ -33,9 +35,11 @@ title: "Master's Curriculum in Astrophysics & Cosmology"
   </div>
 
   <!-- SEMESTER 2 -->
-  <div class="semester-card">
+  <div class="semester-card" id="semester-2">
     <div class="semester-head">
-      <h3>Semester 2 (Stars, Galaxies, Cosmology)</h3>
+      <span class="sem-num">02</span>
+      <h3>Semester 2</h3>
+      <p class="sem-sub">Year 1 · Stars, galaxies, cosmology · 5 courses</p>
     </div>
     <div class="semester-body">
       <ul>
@@ -49,9 +53,11 @@ title: "Master's Curriculum in Astrophysics & Cosmology"
   </div>
 
   <!-- YEAR 2 SEMESTER 1 -->
-  <div class="semester-card">
+  <div class="semester-card" id="semester-3">
     <div class="semester-head">
-      <h3>Year 2, Semester 1 (in progress)</h3>
+      <span class="sem-num">03</span>
+      <h3>Semester 3</h3>
+      <p class="sem-sub">Year 2 · in progress · 4 courses</p>
     </div>
     <div class="semester-body">
       <ul>

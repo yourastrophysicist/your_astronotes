@@ -1,122 +1,202 @@
-/* Dark, quiet look in the spirit of hermesagent.com and nousresearch.com:
-   near-black ground, one real astronomy photograph behind everything, mono capitals for labels,
-   large light display titles, thin hairline borders. It is the default; the light/dark button
-   still switches back to the blue-on-grey theme from site-theme.css.
-   Background: NGC 3372, the Carina Nebula. NASA, ESA, N. Smith (UC Berkeley) and the Hubble
-   Heritage Team (STScI/AURA); CTIO image N. Smith and NOAO/AURA/NSF. Public domain, via
-   Wikimedia Commons, file "NGC 3372a-full.jpg". Darkened and resized for the web. */
+/* Look after nousresearch.com and hermesagent.com, in both themes.
+   Dark: deep navy stage. Light: pale grey stage with everything in electric blue, as on Nous.
+   Shared: electric blue frame and banner, condensed uppercase Oswald headings, Mona Sans
+   Condensed capitals for links and labels, flat square buttons, blue dithered strip. */
 
+:root {
+  --nb-blue: #0000f2;
+  --nb-stage: #f2f2f2;
+  --nb-stage-2: #ffffff;
+  --nb-ink: #0000f2;
+  --nb-body: #1a1ab8;
+  --nb-muted: #5c5cc8;
+  --nb-num: #0000f2;
+  --nb-hover: rgba(0, 0, 242, 0.07);
+  --nb-hover-strong: rgba(0, 0, 242, 0.12);
+
+  --bg-color: var(--nb-stage);
+  --content-bg: var(--nb-stage);
+  --text-color: var(--nb-body);
+  --text-muted: var(--nb-muted);
+  --heading-color: var(--nb-ink);
+  --primary-color: #0000f2;
+  --primary-hover: #000099;
+  --link-visited: #0000f2;
+  --v-accent: #0000f2;
+  --v-accent-soft: rgba(0, 0, 242, 0.08);
+  --border-color: rgba(0, 0, 242, 0.22);
+  --border-subtle: rgba(0, 0, 242, 0.10);
+  --sidebar-bg: var(--nb-stage);
+  --sidebar-hover: rgba(0, 0, 242, 0.06);
+  --sidebar-active: rgba(0, 0, 242, 0.12);
+  --toc-bg: var(--nb-stage-2);
+  --toc-border: rgba(0, 0, 242, 0.22);
+  --toc-active: #0000f2;
+  --code-bg: rgba(0, 0, 242, 0.06);
+  --code-text: #1a1ab8;
+  --badge-bg: rgba(0, 0, 242, 0.07);
+  --list-marker: var(--nb-muted);
+  --quote-bar: var(--nb-blue);
+  --ys-display: 'Oswald', 'Arial Narrow', sans-serif;
+  --ys-label: 'Mona Sans', 'Inter Tight', 'Arial Narrow', sans-serif;
+  --ys-text: 'Inter Tight', 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
 :root[data-theme="dark"] {
-  --bg-color: #05070b;
-  --content-bg: rgba(8, 11, 17, 0.82);
-  --text-color: #dfe3ea;
-  --text-muted: #8b94a5;
-  --heading-color: #f4f6fa;
-  --primary-color: #9fc4ff;
+  --nb-stage: #10102a;
+  --nb-stage-2: #161636;
+  --nb-ink: #f2f2f2;
+  --nb-body: #dcdcec;
+  --nb-muted: #9a9ab8;
+  --nb-num: #aab0ff;
+  --nb-hover: rgba(242, 242, 242, 0.06);
+  --nb-hover-strong: rgba(0, 0, 242, 0.30);
+  --text-color: #dcdcec;
+  --primary-color: #aab0ff;
   --primary-hover: #ffffff;
-  --link-visited: #9fc4ff;
-  --v-accent: #9fc4ff;
-  --v-accent-soft: rgba(159, 196, 255, 0.10);
-  --border-color: rgba(223, 227, 234, 0.16);
-  --border-subtle: rgba(223, 227, 234, 0.09);
-  --sidebar-bg: rgba(5, 7, 11, 0.72);
-  --sidebar-hover: rgba(223, 227, 234, 0.06);
-  --sidebar-active: rgba(159, 196, 255, 0.12);
-  --toc-bg: rgba(8, 11, 17, 0.82);
-  --toc-border: rgba(223, 227, 234, 0.16);
-  --toc-active: #9fc4ff;
-  --code-bg: rgba(223, 227, 234, 0.07);
-  --code-text: #dfe3ea;
-  --badge-bg: rgba(223, 227, 234, 0.08);
-  --list-marker: #8b94a5;
-  --quote-bar: #9fc4ff;
-  --ys-display: 'Inter Tight', 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --link-visited: #aab0ff;
+  --v-accent: #aab0ff;
+  --v-accent-soft: rgba(0, 0, 242, 0.18);
+  --border-color: rgba(242, 242, 242, 0.12);
+  --border-subtle: rgba(242, 242, 242, 0.07);
+  --sidebar-hover: rgba(242, 242, 242, 0.05);
+  --sidebar-active: rgba(0, 0, 242, 0.35);
+  --toc-border: rgba(242, 242, 242, 0.12);
+  --toc-active: #ffffff;
+  --code-bg: rgba(242, 242, 242, 0.06);
+  --code-text: #e8e8f6;
+  --badge-bg: rgba(242, 242, 242, 0.07);
+  color-scheme: dark;
 }
 
-:root[data-theme="dark"] body {
-  background:
-    linear-gradient(180deg, rgba(5,7,11,.55) 0%, rgba(5,7,11,.86) 55%, #05070b 100%),
-    url('../images/bg/carina-nebula.jpg') center top / cover no-repeat fixed,
-    #05070b;
-}
-:root[data-theme="dark"] .container { background: transparent; }
+/* electric blue frame around the whole window, and the stage inside it */
+:root { background: var(--nb-blue); }
+body { background: var(--nb-stage); }
+:root::after { content: ''; position: fixed; inset: 0; border: 5px solid var(--nb-blue); pointer-events: none; z-index: 10000; }
 
-/* header: flat, hairline, backdrop blur, uppercase mono links */
-:root[data-theme="dark"] header {
-  background: rgba(5, 7, 11, 0.62) !important;
-  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+/* announcement banner */
+.nb-banner {
+  display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+  background: var(--nb-blue); color: #fff; padding: 12px 16px; text-align: center;
+  font: 500 14px/1.2 var(--ys-label); font-stretch: 75%; letter-spacing: .04em; text-transform: uppercase;
+}
+.nb-banner a {
+  background: rgba(255,255,255,.12); color: #fff !important; padding: 6px 12px; text-decoration: none;
+  font-size: 12px; letter-spacing: .08em;
+}
+.nb-banner a:hover { background: rgba(255,255,255,.24); }
+
+/* header: flat navy, uppercase condensed links */
+header {
+  background: var(--nb-stage) !important; -webkit-backdrop-filter: none; backdrop-filter: none;
   border-bottom: 1px solid var(--border-color) !important;
 }
-:root[data-theme="dark"] .logo {
-  border: 0; padding: 0; font-family: var(--ys-mono) !important; font-weight: 500 !important;
-  font-size: .82rem !important; letter-spacing: .14em; color: var(--heading-color) !important;
+.logo {
+  border: 0; padding: 0; font-family: var(--ys-display) !important; font-weight: 400 !important;
+  font-size: 1.25rem !important; letter-spacing: .06em; color: var(--nb-ink) !important;
 }
-:root[data-theme="dark"] .logo:hover { background: none; color: var(--primary-color) !important; }
-:root[data-theme="dark"] .header-tab {
-  font-family: var(--ys-mono); font-size: .72rem; font-weight: 400; letter-spacing: .12em; color: var(--text-muted);
+.logo:hover { background: none; color: var(--nb-blue) !important; }
+.header-tab {
+  font-family: var(--ys-label); font-stretch: 75%; font-weight: 500; font-size: .9rem;
+  letter-spacing: .1em; color: var(--nb-ink);
 }
-:root[data-theme="dark"] .header-tab:hover { color: var(--heading-color); background: transparent; }
-:root[data-theme="dark"] .header-tab.active { background: transparent; color: var(--heading-color); box-shadow: inset 0 -1px 0 var(--heading-color); }
-:root[data-theme="dark"] .theme-toggle,
-:root[data-theme="dark"] .panel-toggle { color: var(--text-muted); border-color: var(--border-color); }
+.header-tab:hover { background: var(--nb-hover); color: var(--nb-ink); }
+.header-tab.active { background: var(--nb-blue); color: #fff; box-shadow: none; }
+.header-sep { background: var(--border-color); }
+.theme-toggle,
+.panel-toggle { color: var(--nb-ink); border-color: var(--border-color); }
 
-/* the page card sits on the photograph as frosted glass */
-:root[data-theme="dark"] main,
-:root[data-theme="dark"] #main-content {
-  background: var(--content-bg) !important;
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-  box-shadow: 0 0 0 1px var(--border-color) !important;
+/* page card and sidebars: plain navy, hairlines, no photo, no blur */
+main,
+#main-content {
+  background: var(--nb-stage) !important; box-shadow: 0 0 0 1px var(--border-color) !important;
 }
-:root[data-theme="dark"] .sidebar-left,
-:root[data-theme="dark"] .sidebar-right {
-  background: var(--sidebar-bg);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-}
-:root[data-theme="dark"] .search-box { background: rgba(255,255,255,.04); color: var(--text-color); }
+.sidebar-left,
+.sidebar-right { background: var(--nb-stage); }
+.search-box { background: var(--nb-stage-2); color: var(--nb-ink); border-color: var(--border-color); }
+.search-box:focus { outline: 2px solid var(--nb-blue); border-color: var(--nb-blue); }
+.sidebar-heading,
+.toc-title { font-family: var(--ys-label); font-stretch: 75%; font-weight: 500; letter-spacing: .12em; color: var(--nb-muted); }
+.sidebar-heading::before,
+.toc-title::before,
+.hero-sub::before,
+.sidebar-heading::after,
+.toc-title::after,
+.hero-sub::after { content: ''; }
+.cal-day.is-today { background: var(--nb-blue); color: #fff; }
 
-/* titles: large, light, sentence case */
-:root[data-theme="dark"] .article-title,
-:root[data-theme="dark"] .markdown-body h1,
-:root[data-theme="dark"] .markdown-body h2 {
-  font-family: var(--ys-display); font-weight: 300; text-transform: none; letter-spacing: -0.02em; color: var(--heading-color);
+/* titles: Oswald light, uppercase, like the Nous headings */
+.article-title,
+.markdown-body h1,
+.markdown-body h2 {
+  font-family: var(--ys-display); font-weight: 300; text-transform: uppercase; letter-spacing: 0; color: var(--nb-ink);
 }
-:root[data-theme="dark"] .article-title { font-size: clamp(2.2rem, 4.6vw, 3.6rem); line-height: 1.02; }
-:root[data-theme="dark"] .markdown-body h2 { font-size: 1.7rem; }
-:root[data-theme="dark"] .sidebar-heading::before,
-:root[data-theme="dark"] .toc-title::before,
-:root[data-theme="dark"] .hero-sub::before { content: '// '; opacity: .7; }
-:root[data-theme="dark"] .sidebar-heading::after,
-:root[data-theme="dark"] .toc-title::after,
-:root[data-theme="dark"] .hero-sub::after { content: ''; }
+.article-title { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1; }
+.markdown-body h2 { font-size: 1.9rem; }
+.article-tagline { font-family: var(--ys-label); font-stretch: 75%; font-weight: 500; letter-spacing: .12em; color: var(--nb-muted); }
 
-/* home hero: the nebula itself, left aligned, huge light title */
-:root[data-theme="dark"] .welcome-hero {
-  text-align: left; border: 0 !important; margin: -8px -8px 36px !important;
-  padding: clamp(72px, 14vw, 160px) clamp(18px, 4vw, 48px) clamp(40px, 6vw, 72px) !important;
+/* home hero: centred, tiny bold label, giant Oswald title, two flat buttons, blue dithered strip */
+.welcome-hero {
+  text-align: center; border: 0 !important; background: var(--nb-stage) !important; box-shadow: none;
+  margin: -8px -8px 40px !important; padding: clamp(56px, 9vw, 110px) 20px 0 !important; overflow: hidden;
+}
+.welcome-hero > .sky { display: none; }
+.hero-sub {
+  order: -1; font: 700 12px/1.4 var(--ys-label) !important; font-stretch: 100%; letter-spacing: .02em;
+  text-transform: uppercase; color: var(--nb-ink) !important; margin: 0 0 18px !important;
+}
+.welcome-hero h1 {
+  font-family: var(--ys-display) !important; font-weight: 300 !important; text-transform: uppercase;
+  font-size: clamp(52px, 11vw, 150px) !important; line-height: .95 !important; letter-spacing: 0;
+  color: var(--nb-ink) !important; margin: 0 0 28px !important;
+}
+.hero-tag { margin: 0 auto 36px !important; max-width: 62ch; color: var(--nb-body) !important; font-size: 1.05rem !important; }
+.welcome-hero::after {
+  content: ''; display: block; height: clamp(110px, 16vw, 200px); margin: 8px -20px 0;
   background:
-    linear-gradient(90deg, rgba(5,7,11,.88) 0%, rgba(5,7,11,.45) 55%, rgba(5,7,11,.15) 100%),
-    url('../images/bg/carina-nebula.jpg') center / cover no-repeat !important;
-  box-shadow: inset 0 0 0 1px var(--border-color);
+    radial-gradient(circle, rgba(170,176,255,.95) 0 1.1px, transparent 1.6px) 0 0 / 7px 7px,
+    radial-gradient(ellipse 60% 90% at 50% 120%, rgba(170,176,255,.55), transparent 70%),
+    var(--nb-blue);
+  -webkit-mask: linear-gradient(180deg, transparent 0, #000 30%);
+  mask: linear-gradient(180deg, transparent 0, #000 30%);
 }
-:root[data-theme="dark"] .welcome-hero > .sky { display: none; }
-:root[data-theme="dark"] .welcome-hero h1 {
-  font-family: var(--ys-display) !important; font-weight: 300 !important; text-transform: none;
-  font-size: clamp(48px, 8.5vw, 112px) !important; line-height: .95 !important; letter-spacing: -0.035em;
-  color: #fff !important;
+
+/* courses: flat navy cards, big grey numerals, uppercase condensed names */
+.semester-card { background: var(--nb-stage-2) !important; box-shadow: 0 0 0 1px var(--border-color) !important; }
+.semester-head { border-bottom: 1px solid var(--border-color) !important; }
+.semester-head h3 { font-family: var(--ys-label) !important; font-stretch: 75%; font-weight: 500 !important; letter-spacing: .12em; color: var(--nb-muted) !important; }
+.markdown-body .semester-body li::before { color: var(--nb-num) !important; font-family: var(--ys-display) !important; font-weight: 300 !important; font-size: 28px !important; }
+.semester-body li strong { font-family: var(--ys-display); text-transform: uppercase; font-weight: 400; letter-spacing: .01em; color: var(--nb-ink); }
+.semester-body small { font-family: var(--ys-label); font-stretch: 75%; font-weight: 500; letter-spacing: .1em; color: var(--nb-muted); }
+
+/* flat square buttons everywhere */
+.markdown-body a.btn, .graph-controls button { border-radius: 0; }
+.feedback-section { border-top: 1px solid var(--border-color) !important; color: var(--nb-muted); font-family: var(--ys-label); font-stretch: 75%; letter-spacing: .1em; }
+.markdown-body a { text-decoration-color: rgba(170,176,255,.4); }
+::selection { background: var(--nb-blue); color: #fff; }
+
+/* hero title on one line */
+.welcome-hero h1 { font-size: clamp(40px, 7.4vw, 104px) !important; white-space: nowrap; }
+@media (max-width: 560px) { .welcome-hero h1 { white-space: normal; font-size: 15vw !important; } }
+
+/* courses: three full-width rows, semester block on the left, course list on the right */
+.sem-num, .sem-sub { display: none; }
+.semester-grid { display: flex !important; flex-direction: column; gap: 14px; counter-reset: none; }
+.semester-card { display: grid; grid-template-columns: 230px 1fr; align-items: stretch; counter-reset: course; }
+.semester-head {
+  display: flex; flex-direction: column; justify-content: flex-start; gap: 6px; padding: 18px 18px !important;
+  border-bottom: 0 !important; border-right: 1px solid var(--border-color); background: var(--nb-stage) !important;
 }
-:root[data-theme="dark"] .hero-sub { color: var(--text-muted) !important; font-weight: 400 !important; letter-spacing: .14em; }
-:root[data-theme="dark"] .hero-tag { margin: 0 !important; max-width: 60ch; color: var(--text-color) !important; }
-
-/* numbered course cards, like the feature cards: thin frame, big grey numerals */
-:root[data-theme="dark"] .semester-card { background: rgba(8, 11, 17, 0.72) !important; box-shadow: 0 0 0 1px var(--border-color) !important; }
-:root[data-theme="dark"] .semester-head h3 { color: var(--text-muted) !important; letter-spacing: .14em; }
-:root[data-theme="dark"] .markdown-body .semester-body li::before { color: rgba(223,227,234,.28) !important; font-family: var(--ys-mono) !important; font-weight: 300 !important; font-size: 20px !important; }
-:root[data-theme="dark"] .semester-body li strong { font-family: var(--ys-display); text-transform: none; font-weight: 500; letter-spacing: -0.01em; color: var(--heading-color); }
-:root[data-theme="dark"] .semester-body small { color: var(--text-muted); letter-spacing: .1em; }
-
-:root[data-theme="dark"] .feedback-section { border-top: 1px solid var(--border-color) !important; color: var(--text-muted); letter-spacing: .1em; }
-:root[data-theme="dark"] .markdown-body a { text-decoration-color: rgba(159,196,255,.4); }
-
-@media (max-width: 800px) {
-  :root[data-theme="dark"] body { background-attachment: scroll; }
+.sem-num { display: block; font: 300 64px/.9 var(--ys-display); color: var(--nb-num); }
+.semester-head h3 { font: 400 1.35rem/1.1 var(--ys-display) !important; letter-spacing: .04em; color: var(--nb-ink) !important; text-transform: uppercase; }
+.sem-sub { display: block; margin: 0; font: 500 11px/1.5 var(--ys-label); font-stretch: 75%; letter-spacing: .1em; text-transform: uppercase; color: var(--nb-muted); }
+.semester-card#semester-3 .sem-num { ; }
+.semester-body ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 0; margin: 0; padding: 0 !important; }
+.markdown-body .semester-body li { padding: 14px 16px 14px 44px !important; border-bottom: 1px solid var(--border-subtle); border-left: 1px solid var(--border-subtle); }
+.markdown-body .semester-body li::before { top: 14px !important; left: 14px !important; font-size: 15px !important; font-family: var(--ys-label) !important; font-stretch: 75%; }
+.semester-body li:hover { background: var(--nb-hover-strong); }
+@media (max-width: 900px) {
+  .semester-card { grid-template-columns: 1fr; }
+  .semester-head { border-right: 0; border-bottom: 1px solid var(--border-color) !important; flex-direction: row; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+  .sem-num { font-size: 40px; }
+  .semester-body ul { grid-template-columns: 1fr; }
 }
