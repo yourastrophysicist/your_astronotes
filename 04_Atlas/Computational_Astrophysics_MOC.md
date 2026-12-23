@@ -32,57 +32,6 @@ The curriculum balances algorithmic theory with collaborative scientific softwar
 
 ---
 
-## Complete Lecture & Laboratory Notes
-
-
-### Pillar I: Scientific Software Engineering & Environment
-
-
-- 2026-10-16 Lecture 05 - First lab on `daneel` and Assignment 1. Modules, packages and imports, function arguments, the repository layout, `pyproject.toml` with hatchling and the `daneel` entry point, `pip install -e .`, conda environments, docstrings and Sphinx, the YAML input file, `argparse`, batman and the ExoCTK limb darkening calculator. Written from the recording, checked against the course repository, and cross-checked section by section (2026-12-02) against POD_CA25_Laboratory_PyModule.pdf (pp. 1 to 32; discrepancies marked for `import numpy as np` on p. 3, legacy `setup.py` on p. 11, and `yaml.FullLoader` on p. 16; ExoCTK `c1`/`c2` mean confirmed on p. 30).
-- 2026-10-09 Lecture 03 - Git and GitHub, fork of the course repository, the three layers (working directory, staging area, repository), undoing, remotes, branches, cherry-pick, rebase and merge conflicts. Slides: POD_CA25_Laboratory_Git.pdf.
-- 2026-10-06 Lecture 02 - Introduction to exoplanets as the science case, direct imaging, radial velocity and transit methods, orbital elements, limb darkening and the Mandel and Agol model. Slides: POD_CA25_Lecture1_introduction to_Exoplanets.pdf.
-- 2026-10-02 Lecture 01 — Course setup, AI policy, hypervisors, Docker hands-on, volumes, and the Tuesday/Friday time change. Slides: POD_CA25_Lecture0.pdf, POD_CA25_Laboratory0.pdf, and POD_CA25_Laboratory_Docker.pdf.
-- [[00_Course_Overview_and_Computational_Laboratories]] — Simulations as astrophysical laboratories, course roadmap, and grading policy. Slides: POD_CA25_Lecture0.pdf.
-- [[01_Linux_Containers_and_Docker_Architecture]] — Virtualization vs. containerization, Docker daemon, multi-layer Dockerfiles, bind mounts, and headless Jupyter. Slides: POD_CA25_Laboratory_Docker.pdf.
-- [[02_Version_Control_with_Git_and_GitLab]] — Distributed version control DAG, staging area, branching models, 3-way merges vs. rebasing, and GitLab workflows. Slides: POD_CA25_Laboratory_Git.pdf.
-- [[03_Modular_Python_Software_Architecture_and_Packaging]] — Module namespaces, `pyproject.toml`, editable installs (`pip -e .`), Sphinx documentation, and testing. Slides: POD_CA25_Laboratory_PyModule.pdf.
-
-### Pillar II: Exoplanet Mechanics & Transit Photometry
-
-
-- [[04_Exoplanet_Demographics_Orbital_Mechanics_and_Transits]] — Exoplanet detection methods, 3D Keplerian orbits, RV semi-amplitude, Mandel & Agol (2002) transit geometry, and Seager & Mallén-Ornelas stellar density inversion. Slides: POD_CA25_Lecture1_introduction to_Exoplanets.pdf.
-
-### Pillar III: Machine Learning & Deep Learning Foundations
-
-
-- 2026-10-27 Lecture 07 - Introduction to deep learning (Lecture 3, slides 3 to 102). Biological neuron and perceptron, deep and feed-forward networks written layer by layer, ReLU, sigmoid, tanh and softmax, MNIST with one-hot labels and cross-entropy, the training loop and the weight update, then CNNs (kernels, convolution, pooling, ReLU, deep stacking, fully connected vote) with the X and O example, the transit-stacking idea and the loss functions. Written from POD_CA26_Lecture3_Deep Learning.pdf, slides 3 to 102 and the recording, 17 slides embedded. GANs next time. Lessons of 30 October and three December dates to be rescheduled, mostly on Mondays. **Rescheduled on 29 Oct (Moodle):** Mon 9 Nov (LABP140), 16 Nov and 23 Nov (LABP036) hands-on, Mon 14 Dec theoretical lecture (P2C), all 16:30–18:30 in Ricci Curbastro, replacing 30 Oct and 1, 4, 11 Dec. See Master Year 2 Semester 1 Timetable.
-- 2026-10-20 Lecture 06 - Second half of the machine learning slides (Lecture 2, slides 39 to 71). Least squares for classification and why linear models are the baseline (Ariel Data Challenge), Fisher's linear discriminant, PCA and a linear classifier on the iris flowers in PyTorch, decision trees with the Gini impurity on a vetting example, random forests with out-of-bag error and feature importance, and the Deep Learning book. Written from POD_CA26_Lecture2_Machine_Learning.pdf, slides 39 to 71 and the recording. The note also keeps the deep learning outline (Lecture 3 slides) read before class, which starts next time. Lab of Friday 30 October to be rescheduled by poll.
-- 2026-10-13 Lecture 04 - Introduction to machine learning. Weak and strong AI, the AI winters, CPU, GPU and TPU, the kinds of learning, then linear models for regression with basis functions, Gaussian noise and maximum likelihood as least squares, the pseudo-inverse, gradient descent and stochastic gradient descent, and a linear regression in PyTorch. Written from the recording, with my handwritten page, checked against the slides (POD_CA26 Lecture 2) on 2026-10-20, checked against POD_CA26_Lecture2_Machine_Learning.pdf (slides 1 to 38 lectured; 39 to 70 summarised).
-- [[05_Machine_Learning_Foundations_and_Regression_Models]] — Supervised learning, linear basis models (polynomial, Gaussian, sigmoidal), OLS normal equations, Ridge/Lasso regularization, SGD, and Random Forests. Slides: POD_CA26_Lecture2_Machine_Learning.pdf.
-- [[06_Deep_Learning_Architectures_and_Optimization]] — Perceptrons, Multi-Layer Perceptrons, activation functions, backpropagation derivation, CNN convolution/pooling layers, and Zingales & Waldmann (2018) GAN exoplanet spectral generators. Slides: POD_CA26_Lecture3_Deep Learning.pdf.
-
-### Pillar IV: Atmospheric Physics, Inverse Modeling, & HPC
-
-
-- 2026-11-03 Lecture 08 - Introduction to radiation transfer (Lecture 4 deck, 61 slides, after Liou). Radiometric quantities and solid angle, Rayleigh and Mie scattering by size parameter, Planck, Stefan-Boltzmann, Wien and Kirchhoff with LTE, Bohr levels and the P and R branches, Lorentz, Doppler and Voigt broadening, Beer-Bouguer-Lambert, Schwarzschild's equation and the plane-parallel upward and downward solutions. No recording, written from the slides, with a slide-typo table (Wien constant, $C_1$, signs and squares). 8 slides embedded. Slides: POD_CA26_Lecture4_Introduction to Radiative Transfer.pdf. Assignment 2 out, due 30/11/2026.
-- 2026-11-10 Lecture 09 - Radiative transfer, continued from the same Lecture 4 deck (no new deck, no recording). The note points to the 3 November write-up and its zettels, and keeps the slide typos to remember. Slides: POD_CA26_Lecture4_Introduction to Radiative Transfer.pdf. Slides covered today still to be filled in.
-- 2026-11-17 Lecture 10 - Live note still an empty stub. Expected sources, the end of POD_CA26_Lecture4_Introduction to Radiative Transfer.pdf or the start of retrieval in POD_CA25_Lecture5_Retrieval_frameworks.pdf (2025/2026 deck). To fill from the recording or the decks.
-- 2026-11-24 Lecture 11 - Retrieval frameworks (Lecture 5 deck, 50 slides). The November 2026 census (6,473 NASA planets by method), de-trending with ICA and wavelet-ICA, the Spitzer data challenge, forward model against inverse retrieval, TauREx, the transmission and emission equations with the Guillot profile, RobERt, the ADI population study of thirty hot Jupiters, PlanetNet on Saturn, and ExoAI with AI sampling. No recording, written from the slides, with a diff against last year's deck. 8 slides embedded, 5 new zettels. Slides: POD_CA26_Lecture5_Retrieval_frameworks.pdf.
-- 2026-11-26 Lecture 12 - Introduction to Bayesian statistics (Lecture 6 deck, 49 slides, text identical to last year's). Conditional probability by Venn counting, the fake coin (1/3 then 1/5), Beta prior conjugate to the binomial with three priors on 80 heads in 200, HDI against ROPE, the beta-binomial evidence and Bayes factor 4.85 with the Lee and Wagenmakers scale, posterior predictive 0.162, and why retrievals need samplers. No recording, written from the slides, numbers checked with scipy, all slide links listed. 8 slides embedded, 3 new zettels. Slides: POD_CA26_Lecture6_Bayesian_methods.pdf.
-- 2026-12-01 - No class this week (1 and 4 Dec). The 23 Nov make-up hands-on replaced the lessons of 30 Oct and 1, 4, 11 Dec.
-- 2026-12-14 Lecture 13 - Nested sampling (Lecture 7 deck, 174 slides; 11 redundant recycling/MC-noise slides trimmed vs 2025). Typical set ($dV \propto r^{D-1}$), Skilling's 1D prior-mass integral and free posterior weights $\hat{p}_i = \hat{w}_i/\hat{\mathcal{Z}}$, Probability Integral Transform, $K$ live points with $\mathrm{Beta}(K,1)$ shrinkage, stopping criterion with uniform-slab bound and final particle recycling (exponential + uniform shrinkage), KL-divergence error $\mathbb{V}[\ln\hat{\mathcal{Z}}] \sim H/K$ and single-run strand bootstrapping, constrained samplers (`MultiNest`, Buchner balls/cubes, `PolyChord`, HMC), dynamic nested sampling ($I(G,i)$ allocation) with `dynesty`, and applications (linear regression, MVN, galaxy SEDs $D=15$, SN `LSQ12dlf` $D=12$, exoplanet atmospheres $D=20$). No recording used, numerical checks verified, 10 slides embedded, 4 new zettels, 4 zettels + topic note updated. Slides: POD_CA26_Lecture7_Nested_Sampling.pdf.
-- 2026-12-15 - Live note still an empty stub (12:45 session, P1C).
-- 2026-12-18 - Live note still an empty stub (08:45 session, LabP104).
-- 2026-12-22 - Live stub created 2026-12-22 (12:45 session, P1C; recording and slide deck not yet synced).
-- [[07_Atmospheric_Radiative_Transfer_and_Line_Profiles]] — Specific intensity, blackbody laws, Rayleigh vs. Mie scattering, line broadening (Lorentz, Doppler, Voigt), Beer-Lambert extinction, and plane-parallel Schwarzschild RTE. Slides: POD_CA26_Lecture4_Introduction to Radiative Transfer.pdf.
-- [[08_Exoplanet_Atmospheric_Retrieval_Frameworks_and_TauREx]] — Transmission and emission spectroscopy, slant optical depth, $T(P)$ profiles, and hands-on TauREx 3 configuration (`.par`). Slides: POD_CA25_Lecture5_Retrieval_frameworks.pdf and POD_CA25_Laboratory_TauREx.pdf.
-- [[09_Bayesian_Inference_and_Parameter_Estimation]] — Frequentist vs. Bayesian paradigms, Bayes' theorem, Beta conjugate priors, posterior updating, and Bayes Factors for model comparison. Slides: POD_CA25_Lecture6_Bayesian_methods.pdf.
-- [[10_Nested_Sampling_and_Evidence_Computation]] — The typical set problem, Skilling's 1D prior mass transformation, live points, prior shrinkage statistics, evidence accumulation, and MultiNest/PolyChord algorithms. Slides: POD_CA25_Lecture7_Nested_Sampling.pdf.
-- [[11_Parallel_Computing_Architectures_and_HPC_Scaling]] — Serial vs. parallel computing, Flynn's taxonomy, Shared vs. Distributed memory, Amdahl's Law (strong scaling limit), and Gustafson's Law (weak scaling). Slides: POD_CA25_Lecture8_Parallelization_and_MPI.pdf.
-- [[12_MPI_Distributed_Memory_Programming_with_Python]] — SPMD paradigm, `mpi4py` buffers vs. pickled objects, point-to-point non-blocking communication (`Isend`/`Irecv`), collective reductions, and domain decomposition. Slides: POD_CA25_Lecture8_Parallelization_and_MPI.pdf and POD_CA25_Lecture9_MPI.pdf.
-- [[13_CloudVeneto_HPC_Infrastructure_and_OpenStack_Deployment]] — CloudVeneto OpenStack architecture, SSH ProxyJump routing, local port forwarding, and remote VS Code development. Slides: POD_CA25_Lecture0.pdf, slides 33 and 35.
-
----
 
 ## Examination Structure & Grading (0 – 35 Scale)
 
