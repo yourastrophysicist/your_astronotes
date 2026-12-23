@@ -56,4 +56,3 @@ Combined with tidal dissipation at periastron, high-eccentricity Lidov-Kozai cyc
 - **Prof source**: lecture_09_12_2025.pdf, pp. 27 to 30
 - [[Solar System orbital architecture, coplanar prograde, and the retrograde exoplanet puzzle]]
 - [[Rossiter-McLaughlin effect and spin-orbit obliquity]]
-- [[Mutual inclinations of triple systems and von Zeipel-Lidov-Kozai peaks in Gaia DR4]]

@@ -4,7 +4,6 @@ type: zettel
 created: 2026-11-10
 moc:
   - "[[Exoplanetary_Astrophysics_MOC]]"
-  - "[[Gaia_DR4_MOC]]"
 tags:
   - zettel
   - theory
@@ -44,12 +43,11 @@ tags:
 ---
 
 ## Vault Connections
-- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]] | [[Gaia_DR4_MOC]]
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
 - **Source lecture note**: 2026-11-10 Exoplanetary Astrophysics, Prof. Piotto and 2026-12-07 Exoplanetary Astrophysics, Prof. Piotto
 - **Prof source**: lecture_EP_10_11_2026.pdf, slides 12 to 13 and lecture_EP_07_12_2026.pdf, slides 16 to 17
 - [[Keplerian orbital elements, conic sections and the two-body relative and barycentric orbit]]
 - [[Gaia astrometric planets on edge-on orbits as PLATO targets for inner transiting planets]]
 - [[Joint 3D astrometry and radial velocity orbits, breaking inclination and node degeneracies and solving multi-planet systems]]
-- [[DPACP-292_The_Exoplanet_Candidate_Catalogue]]
 - [[Direct imaging limits, angular resolution, contrast and the old and young planet regimes]]
 - **Verify**. He said "seven parameters" for the orbit. In the usual count that is six elements plus the period, or six plus the epoch, so check the slide for which seven are listed.

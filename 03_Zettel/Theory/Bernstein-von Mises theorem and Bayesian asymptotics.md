@@ -15,7 +15,7 @@ Let $D = \{x_1, x_2, \dots, x_N\}$ be independent and identically distributed ob
 4. The prior $p(\theta)$ is continuous and strictly positive at $\theta_0$ ($p(\theta_0) > 0$).
 
 Then the posterior distribution satisfies:
-$$\lim_{N\to\infty} \left\\lvert  p(\theta \mid D) - \mathcal{N}\left( \hat{\theta}_{\rm MLE}, F_N^{-1} \right) \right\\rvert_{\rm TV} = 0$$
+$$\lim_{N\to\infty} \left\lvert  p(\theta \mid D) - \mathcal{N}\left( \hat{\theta}_{\rm MLE}, F_N^{-1} \right) \right\rvert_{\rm TV} = 0$$
 where $F_N = N I(\theta_0)$ is the total Fisher Information Matrix, and $\\lvert \cdot\\rvert_{\rm TV}$ denotes total variation distance.
 
 ## Taylor Expansion Proof Sketch

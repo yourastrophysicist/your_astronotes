@@ -38,6 +38,5 @@ phase speeds:
 
 ## Linked References
 
-- [[Shear Alfven and magnetosonic wave modes in MHD]]
 
 

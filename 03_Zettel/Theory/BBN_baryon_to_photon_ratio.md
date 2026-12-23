@@ -42,7 +42,7 @@ a simple estimate gives $n_N = 1.38 \times 10^{-5}\,(\Omega_{0b} h^2)$ cm$^{-3}$
 with the photon number density $n_\gamma = (2\zeta(3)/\pi^2) T^3 \simeq 422$ cm$^{-3}$ at $T_0 = 2.725$ K (see [[Cosmic_inventory_photons]]):
 $$\boxed{\,\eta = \frac{n_N}{n_\gamma} = 2.68 \times 10^{-8}\, (\Omega_{0b} h^2) \quad \text{today}\,}$$
 
-> [!warning] 2.68 or 2.73? (check added 2026-10-20, by Claude, redo it yourself)
+> [!warning] 2.68 or 2.73? (check added 2026-10-20, redo it yourself)
 > The vault has both $2.68\times10^{-8}$ and $2.73\times10^{-8}$. The gap is the inputs, not the physics.
 > - $n_\gamma = (2\zeta(3)/\pi^2)(k_B T/\hbar c)^3$ is $410.7$ cm$^{-3}$ at $T_0 = 2.7255$ K (Fixsen 2009) and $421.9$ cm$^{-3}$ at $2.75$ K. So the 422 above belongs to 2.75 K, not 2.725 K.
 > - $n_N = \rho_{c}\,\Omega_{0b}/m = 1.878\times10^{-29}\,h^2\,\Omega_{0b}/m$ g cm$^{-3}$, which is $1.123\times10^{-5}$ with $m_p$ and $1.131\times10^{-5}$ with $m_u$ (in $\Omega_{0b}h^2$ cm$^{-3}$). The $1.38$ above looks like a typo for $1.13$, since $1.38/422$ would give $3.3\times10^{-8}$.

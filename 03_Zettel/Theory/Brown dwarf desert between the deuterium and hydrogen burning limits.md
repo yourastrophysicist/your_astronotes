@@ -4,7 +4,6 @@ type: zettel
 created: 2026-10-20
 moc:
   - "[[Exoplanetary_Astrophysics_MOC]]"
-  - "[[Gaia_DR4_MOC]]"
 tags:
   - zettel
   - theory
@@ -35,7 +34,7 @@ tags:
 
 ## In class (7 Dec 2026) and Gaia DR4 resolution
 - In 2026-12-07 Exoplanetary Astrophysics, Prof. Piotto strongly criticized Gaia DR4 press/overview plots that group **~8,200** astrometric candidates with $M_c < 30\,M_{\rm J}$ as "exoplanets", calling it **"absolutely unacceptable, absolutely creating confusion"** because deuterium burning above **$11\text{--}13\,M_{\rm J}$** places objects in $13\text{--}30\,M_{\rm J}$ in the brown dwarf regime (see [[Candidate versus confirmed exoplanets and the 13 Jupiter-mass boundary in Gaia DR4]]).
-- **Why DR4 chose $30\,M_{\rm J}$**: In [[The brown dwarf desert and host metallicity transition at 23 Jupiter masses in Gaia DR4]] (`DPACP-248`), the 1,800-companion G9-M1.5 gold sample reveals that the brown dwarf desert density minimum sits at **$20.2\,M_{\rm J}$** and the sharp host-metallicity drop (from $+0.21$ dex to $+0.06$ dex) occurs at **$23.1 \pm 1.2\,M_{\rm J}$**, motivating `DPACP-292`'s $30\,M_{\rm J}$ selection cut to span the full formation boundary.
+- **Why DR4 chose $30\,M_{\rm J}$**: In The brown dwarf desert and host metallicity transition at 23 Jupiter masses in Gaia DR4 (`DPACP-248`), the 1,800-companion G9-M1.5 gold sample reveals that the brown dwarf desert density minimum sits at **$20.2\,M_{\rm J}$** and the sharp host-metallicity drop (from $+0.21$ dex to $+0.06$ dex) occurs at **$23.1 \pm 1.2\,M_{\rm J}$**, motivating `DPACP-292`'s $30\,M_{\rm J}$ selection cut to span the full formation boundary.
 
 ![exo 2026-12-07 p13 mass period asoi 13mj](../../assets/images/exo_2026-12-07_p13_mass_period_asoi_13mj.png)
 *Mass vs. orbital period across exoplanet detection methods with Gaia DR4 ASOIs (blue crosses) extending above the $13\,M_{\rm J}$ deuterium-burning limit (dashed line) (p. 13 of lecture_EP_07_12_2026.pdf).*
@@ -58,10 +57,8 @@ tags:
 
 ## Vault Connections
 
-- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]] | [[Gaia_DR4_MOC]]
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
 - **Source lecture note**: 2026-10-20 Exoplanetary Astrophysics and 2026-12-07 Exoplanetary Astrophysics
 - [[Occurrence rate density in log mass and log period, power laws and the giant planet rise beyond the snow line]]
 - [[Candidate versus confirmed exoplanets and the 13 Jupiter-mass boundary in Gaia DR4]]
-- [[The brown dwarf desert and host metallicity transition at 23 Jupiter masses in Gaia DR4]]
-- [[DPACP-248_Brown_Dwarfs_and_Giant_Planets]]
 - **Slides**. lecture_20_10_2026.pdf, slide 8 (checked 2026-10-27), and lecture_EP_07_12_2026.pdf, slides 11 and 13 (checked 2026-12-13).

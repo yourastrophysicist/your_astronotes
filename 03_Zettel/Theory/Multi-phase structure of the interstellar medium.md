@@ -44,6 +44,5 @@ where magnetic pressure $P_B = B^2/8\pi$, turbulent ram pressure $P_{\text{turb}
 ## Linked References
 
 - [[Catalytic H2 formation on dust grains]]
-- [[Jeans gravitational instability and Jeans mass]]
 
 

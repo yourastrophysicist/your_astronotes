@@ -39,6 +39,5 @@ in cold molecular clouds, turbulence is supersonic ($\mathcal{M} \sim 5 - 20$), 
 
 ## Linked References
 
-- [[Kolmogorov K41 turbulence cascade and five-thirds law]]
 
 

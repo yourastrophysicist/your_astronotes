@@ -35,6 +35,5 @@ interstellar FUV photons ($11.2 - 13.6\text{ eV}$) photodissociate $H_2$ via the
 
 ## Linked References
 
-- [[Jeans gravitational instability and Jeans mass]]
 
 

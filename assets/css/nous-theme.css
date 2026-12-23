@@ -1,0 +1,122 @@
+/* Dark, quiet look in the spirit of hermesagent.com and nousresearch.com:
+   near-black ground, one real astronomy photograph behind everything, mono capitals for labels,
+   large light display titles, thin hairline borders. It is the default; the light/dark button
+   still switches back to the blue-on-grey theme from site-theme.css.
+   Background: NGC 3372, the Carina Nebula. NASA, ESA, N. Smith (UC Berkeley) and the Hubble
+   Heritage Team (STScI/AURA); CTIO image N. Smith and NOAO/AURA/NSF. Public domain, via
+   Wikimedia Commons, file "NGC 3372a-full.jpg". Darkened and resized for the web. */
+
+:root[data-theme="dark"] {
+  --bg-color: #05070b;
+  --content-bg: rgba(8, 11, 17, 0.82);
+  --text-color: #dfe3ea;
+  --text-muted: #8b94a5;
+  --heading-color: #f4f6fa;
+  --primary-color: #9fc4ff;
+  --primary-hover: #ffffff;
+  --link-visited: #9fc4ff;
+  --v-accent: #9fc4ff;
+  --v-accent-soft: rgba(159, 196, 255, 0.10);
+  --border-color: rgba(223, 227, 234, 0.16);
+  --border-subtle: rgba(223, 227, 234, 0.09);
+  --sidebar-bg: rgba(5, 7, 11, 0.72);
+  --sidebar-hover: rgba(223, 227, 234, 0.06);
+  --sidebar-active: rgba(159, 196, 255, 0.12);
+  --toc-bg: rgba(8, 11, 17, 0.82);
+  --toc-border: rgba(223, 227, 234, 0.16);
+  --toc-active: #9fc4ff;
+  --code-bg: rgba(223, 227, 234, 0.07);
+  --code-text: #dfe3ea;
+  --badge-bg: rgba(223, 227, 234, 0.08);
+  --list-marker: #8b94a5;
+  --quote-bar: #9fc4ff;
+  --ys-display: 'Inter Tight', 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+:root[data-theme="dark"] body {
+  background:
+    linear-gradient(180deg, rgba(5,7,11,.55) 0%, rgba(5,7,11,.86) 55%, #05070b 100%),
+    url('../images/bg/carina-nebula.jpg') center top / cover no-repeat fixed,
+    #05070b;
+}
+:root[data-theme="dark"] .container { background: transparent; }
+
+/* header: flat, hairline, backdrop blur, uppercase mono links */
+:root[data-theme="dark"] header {
+  background: rgba(5, 7, 11, 0.62) !important;
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-color) !important;
+}
+:root[data-theme="dark"] .logo {
+  border: 0; padding: 0; font-family: var(--ys-mono) !important; font-weight: 500 !important;
+  font-size: .82rem !important; letter-spacing: .14em; color: var(--heading-color) !important;
+}
+:root[data-theme="dark"] .logo:hover { background: none; color: var(--primary-color) !important; }
+:root[data-theme="dark"] .header-tab {
+  font-family: var(--ys-mono); font-size: .72rem; font-weight: 400; letter-spacing: .12em; color: var(--text-muted);
+}
+:root[data-theme="dark"] .header-tab:hover { color: var(--heading-color); background: transparent; }
+:root[data-theme="dark"] .header-tab.active { background: transparent; color: var(--heading-color); box-shadow: inset 0 -1px 0 var(--heading-color); }
+:root[data-theme="dark"] .theme-toggle,
+:root[data-theme="dark"] .panel-toggle { color: var(--text-muted); border-color: var(--border-color); }
+
+/* the page card sits on the photograph as frosted glass */
+:root[data-theme="dark"] main,
+:root[data-theme="dark"] #main-content {
+  background: var(--content-bg) !important;
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  box-shadow: 0 0 0 1px var(--border-color) !important;
+}
+:root[data-theme="dark"] .sidebar-left,
+:root[data-theme="dark"] .sidebar-right {
+  background: var(--sidebar-bg);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+:root[data-theme="dark"] .search-box { background: rgba(255,255,255,.04); color: var(--text-color); }
+
+/* titles: large, light, sentence case */
+:root[data-theme="dark"] .article-title,
+:root[data-theme="dark"] .markdown-body h1,
+:root[data-theme="dark"] .markdown-body h2 {
+  font-family: var(--ys-display); font-weight: 300; text-transform: none; letter-spacing: -0.02em; color: var(--heading-color);
+}
+:root[data-theme="dark"] .article-title { font-size: clamp(2.2rem, 4.6vw, 3.6rem); line-height: 1.02; }
+:root[data-theme="dark"] .markdown-body h2 { font-size: 1.7rem; }
+:root[data-theme="dark"] .sidebar-heading::before,
+:root[data-theme="dark"] .toc-title::before,
+:root[data-theme="dark"] .hero-sub::before { content: '// '; opacity: .7; }
+:root[data-theme="dark"] .sidebar-heading::after,
+:root[data-theme="dark"] .toc-title::after,
+:root[data-theme="dark"] .hero-sub::after { content: ''; }
+
+/* home hero: the nebula itself, left aligned, huge light title */
+:root[data-theme="dark"] .welcome-hero {
+  text-align: left; border: 0 !important; margin: -8px -8px 36px !important;
+  padding: clamp(72px, 14vw, 160px) clamp(18px, 4vw, 48px) clamp(40px, 6vw, 72px) !important;
+  background:
+    linear-gradient(90deg, rgba(5,7,11,.88) 0%, rgba(5,7,11,.45) 55%, rgba(5,7,11,.15) 100%),
+    url('../images/bg/carina-nebula.jpg') center / cover no-repeat !important;
+  box-shadow: inset 0 0 0 1px var(--border-color);
+}
+:root[data-theme="dark"] .welcome-hero > .sky { display: none; }
+:root[data-theme="dark"] .welcome-hero h1 {
+  font-family: var(--ys-display) !important; font-weight: 300 !important; text-transform: none;
+  font-size: clamp(48px, 8.5vw, 112px) !important; line-height: .95 !important; letter-spacing: -0.035em;
+  color: #fff !important;
+}
+:root[data-theme="dark"] .hero-sub { color: var(--text-muted) !important; font-weight: 400 !important; letter-spacing: .14em; }
+:root[data-theme="dark"] .hero-tag { margin: 0 !important; max-width: 60ch; color: var(--text-color) !important; }
+
+/* numbered course cards, like the feature cards: thin frame, big grey numerals */
+:root[data-theme="dark"] .semester-card { background: rgba(8, 11, 17, 0.72) !important; box-shadow: 0 0 0 1px var(--border-color) !important; }
+:root[data-theme="dark"] .semester-head h3 { color: var(--text-muted) !important; letter-spacing: .14em; }
+:root[data-theme="dark"] .markdown-body .semester-body li::before { color: rgba(223,227,234,.28) !important; font-family: var(--ys-mono) !important; font-weight: 300 !important; font-size: 20px !important; }
+:root[data-theme="dark"] .semester-body li strong { font-family: var(--ys-display); text-transform: none; font-weight: 500; letter-spacing: -0.01em; color: var(--heading-color); }
+:root[data-theme="dark"] .semester-body small { color: var(--text-muted); letter-spacing: .1em; }
+
+:root[data-theme="dark"] .feedback-section { border-top: 1px solid var(--border-color) !important; color: var(--text-muted); letter-spacing: .1em; }
+:root[data-theme="dark"] .markdown-body a { text-decoration-color: rgba(159,196,255,.4); }
+
+@media (max-width: 800px) {
+  :root[data-theme="dark"] body { background-attachment: scroll; }
+}

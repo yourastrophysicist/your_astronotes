@@ -98,13 +98,13 @@ Modern extreme radial velocity (X-RVs) and space astrometry missions (Gaia) appl
 
 ## In class (7 Dec 2026) and Gaia DR4 update
 - In 2026-12-07 Exoplanetary Astrophysics, Prof. Piotto highlighted Barnard's Star ($5.96$ ly, $0.16\,M_\odot$, $3195$ K, highest proper motion in the sky at $\sim 10.4''\text{ yr}^{-1}$) as a target discussed at the Venice Interstellar Symposium, noting that its extreme proper motion poses a major trajectory-aiming challenge for a fast $0.2c$ microchip probe, and that it is now known to host **4 confirmed sub-Earth terrestrial planets** all interior to the habitable zone (slide 28): **Barnard d** (2025, $2.3$ d, $0.0188$ AU, $0.263\,M_\oplus$), **Barnard b** (2024, $3.2$ d, $0.0229$ AU, $0.299\,M_\oplus$), **Barnard c** (2025, $4.1$ d, $0.0274$ AU, $0.335\,M_\oplus$), and **Barnard e** (2025, $6.7$ d, $0.0381$ AU, $0.193\,M_\oplus$).
-- In Gaia DR4 (`DPACP-226`), Barnard's Star also provides a modern astrometric warning: omitting **light travel time (LTT)** ($\delta t \approx v_r \Delta t/c$) in `epoch_astrometry` fits creates a **spurious $1.43\,M_{\rm J}$ planet at $P = 32$ d** ($\chi^2_{\rm red} = 13.63 \to 1.56$ once LTT is included; see [[High-accuracy nearby-star astrometry and light-travel-time false positives in Gaia DR4]]).
+- In Gaia DR4 (`DPACP-226`), Barnard's Star also provides a modern astrometric warning: omitting **light travel time (LTT)** ($\delta t \approx v_r \Delta t/c$) in `epoch_astrometry` fits creates a **spurious $1.43\,M_{\rm J}$ planet at $P = 32$ d** ($\chi^2_{\rm red} = 13.63 \to 1.56$ once LTT is included; see High-accuracy nearby-star astrometry and light-travel-time false positives in Gaia DR4).
 
 ---
 
 ## Connections & Zettel Links
 
-- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]] | [[Gaia_DR4_MOC]]
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
 - **Prof source**: lecture_EP_10_11_2026.pdf, slides 6, 7 and lecture_EP_07_12_2026.pdf, slides 26 to 28
 - **Lecture Context**: 2026-09-29 - Exoplanetary Astrophysics and 2026-12-07 - Exoplanetary Astrophysics
 - **Related Zettels**:
@@ -113,5 +113,3 @@ Modern extreme radial velocity (X-RVs) and space astrometry missions (Gaia) appl
   - [[03_Zettel/Theory/Keplerian radial velocity and Doppler semi-amplitude]]
   - [[03_Zettel/Theory/Exoplanetary Diversity and Solar System Non-Representativeness]]
   - [[Nearest planetary systems within 3 parsecs, Proxima Centauri, Barnard's Star and Lalande 21185]]
-  - [[High-accuracy nearby-star astrometry and light-travel-time false positives in Gaia DR4]]
-  - [[DPACP-226_High-Accuracy_Dynamics]]

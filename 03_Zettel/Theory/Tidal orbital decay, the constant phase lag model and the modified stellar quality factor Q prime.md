@@ -64,4 +64,3 @@ Population studies of hot Jupiters give $10^{5.5}$ to $10^{6.5}$ and theory give
 - [[Linear against quadratic ephemeris, the O-C diagram and the Delta BIC of a decaying orbit]]
 - [[Orbital decay against apsidal precession and the Roemer effect, what occultations and radial velocities tell apart]]
 - [[Roche lobe filling of a hot Jupiter, the Eggleton formula and WASP-12 b]]
-- [[Ellipsoidal tidal distortion and relativistic beaming in short-period compact binaries]]

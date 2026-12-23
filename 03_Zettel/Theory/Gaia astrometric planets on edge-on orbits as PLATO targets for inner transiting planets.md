@@ -4,7 +4,6 @@ type: zettel
 created: 2026-10-13
 moc:
   - "[[Exoplanetary_Astrophysics_MOC]]"
-  - "[[Gaia_DR4_MOC]]"
 tags:
   - zettel
   - theory
@@ -55,7 +54,7 @@ $$\alpha = \frac{M_p}{M_\star}\,\frac{a}{d}$$
 ## In class (7 Dec 2026) and Gaia DR4 status
 - Following the 2 December 2026 Gaia DR4 release, Prof. Piotto confirmed that **many hundreds of Gaia candidate planets lie inside the PLATO field** and that he is actively pushing his collaborators (**"I'm fighting with my collaborators since Friday"**) to extract the outer giants whose orbits lie nearly edge-on to the line of sight ($i \approx 90^\circ$).
 - While the outer Gaia giants ($1\text{--}5$ AU, $P \sim 10$ yr) themselves have **"really, really, really very low probability"** of transiting, pairing edge-on Gaia outer giants with PLATO inner transiting Earth-analogues is the direct route to testing **whether our Solar System architecture is unique or reproducible**.
-- **DR4 proof of concept (`DPACP-248`)**: Four new $< 13\,M_{\rm J}$ gold-sample outer giants already appear around known transiting-planet hosts (**TOI-1260**, **K2-284**, **TOI-1533**, **TIC 390586021**) with astrometric inclinations $i = 88^\circ, 91^\circ, 88^\circ, 96^\circ$, consistent with coplanarity ([[DPACP-248_Brown_Dwarfs_and_Giant_Planets\|DPACP-248, p. 22]]).
+- **DR4 proof of concept (`DPACP-248`)**: Four new $< 13\,M_{\rm J}$ gold-sample outer giants already appear around known transiting-planet hosts (**TOI-1260**, **K2-284**, **TOI-1533**, **TIC 390586021**) with astrometric inclinations $i = 88^\circ, 91^\circ, 88^\circ, 96^\circ$, consistent with coplanarity (DPACP-248, p. 22).
 
 ---
 
@@ -70,7 +69,7 @@ $$\alpha = \frac{M_p}{M_\star}\,\frac{a}{d}$$
 
 ## Vault Connections
 
-- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]] | [[Gaia_DR4_MOC]]
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
 - **Source lecture note**: 2026-10-13 Exoplanetary Astrophysics and 2026-12-07 Exoplanetary Astrophysics
 - **Prof source**: lecture_EP_07_10_2025.pdf, slide 35 (2025/2026 deck)
 - [[PLATO mission strategy, input catalogue and ground-based follow-up]]
@@ -78,4 +77,3 @@ $$\alpha = \frac{M_p}{M_\star}\,\frac{a}{d}$$
 - [[Solar System orbital architecture, coplanar prograde, and the retrograde exoplanet puzzle]]
 - [[Exoplanet detection methods compared, mass and semi-major axis coverage and biases]]
 - [[Kepler-90, the eight planet system and the record for planet multiplicity]]
-- [[DPACP-248_Brown_Dwarfs_and_Giant_Planets]]

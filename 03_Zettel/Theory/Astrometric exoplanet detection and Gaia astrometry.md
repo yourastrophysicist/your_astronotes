@@ -3,7 +3,6 @@ layout: "default"
 title: "Astrometric exoplanet detection and Gaia astrometry"
 moc:
   - "[[Exoplanetary_Astrophysics_MOC]]"
-  - "[[Gaia_DR4_MOC]]"
 ---
 astrometry measures the 2D positional wobble of a star across the plane of the sky induced by the gravitational pull of an orbiting exoplanet around the system barycenter.
 
@@ -136,6 +135,6 @@ $$\Theta\,[{\rm mas}] = 2\,a_{\rm wobble} = 1.91 \times \frac{a_{\rm comp}\,[{\r
 ## Gaia DR4 update
 - **Achieved DR4 astrometric precision and floor**: Across the 7 535 single-companion astrometric candidates in `gaia_exoplanet_candidates`, the smallest detected photocentric semi-major axis is $a_0 = 25\,\mu{\rm as}$ (median $163\,\mu{\rm as}$ overall, $106\,\mu{\rm as}$ for $P_{\rm exo} = 1.0$). In `RvConstrained` fits of 662 known RV planets, fitted $a_0$ values pile up near a $\sim 30\,\mu{\rm as}$ per-transit systematic floor for expected signals $< 50\,\mu{\rm as}$ (DPACP-292, pp. 6, 23; DPACP-223, pp. 9-10).
 - **Realised yield vs. forecasts**: DR4 delivers 8 230 astrometric candidates ($M_c < 30\,M_{\rm J}$; 3 654 below $13\,M_{\rm J}$; 922 at $P_{\rm exo} = 1.0$) mostly at $P \sim 300-2500$ d ($a \sim 0.5-3.5$ au), plus 19 single-star planet candidates within 10 pc down to $5.2 \pm 3.9\,M_\oplus$ around Proxima Centauri (DPACP-292, p. 46; DPACP-226, pp. 16-19).
-- **See also**: [[Gaia_DR4_MOC]], [[07_Non-Single_Stars]], [[DPACP-292_The_Exoplanet_Candidate_Catalogue]], [[DPACP-223_Astrometric_orbit_determination_for_exoplanet_discovery]], [[Gaia DR4 astrometric exoplanet detection limits in period and mass]], [[Astrometric false positives from twin binaries and partially resolved blends in Gaia DR4]].
+- **See also**: 07_Non-Single_Stars, DPACP-292_The_Exoplanet_Candidate_Catalogue, DPACP-223_Astrometric_orbit_determination_for_exoplanet_discovery, Gaia DR4 astrometric exoplanet detection limits in period and mass, Astrometric false positives from twin binaries and partially resolved blends in Gaia DR4.
 
 

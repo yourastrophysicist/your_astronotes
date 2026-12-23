@@ -4,7 +4,6 @@ type: zettel
 created: 2026-12-07
 moc:
   - "[[Exoplanetary_Astrophysics_MOC]]"
-  - "[[Gaia_DR4_MOC]]"
 tags:
   - zettel
   - theory
@@ -36,20 +35,17 @@ tags:
 
 ![exo 2026-12-07 p14 cumulative dec2 2026](../../assets/images/exo_2026-12-07_p14_cumulative_dec2_2026.png)
 *Annual and cumulative discovery jump on 2 December 2026 comparing NASA Exoplanet Archive confirmed planets (orange) with Gaia DR4 H-C and ASOI candidates (p. 14 of lecture_EP_07_12_2026.pdf, INAF/ESA).*
-- **Why `DPACP-292` chose `m2_lower < 30 MJ` (DR4 sync)**: In [[DPACP-248_Brown_Dwarfs_and_Giant_Planets]], the 1,800-companion gold sample shows that the empirical brown dwarf desert density minimum lies near **$20.2\,M_{\rm J}$** and the sharp host-metallicity drop from $+0.21$ dex (core accretion) to $+0.06$ dex (cloud fragmentation) occurs at **$23.1 \pm 1.2\,M_{\rm J}$**. Setting the catalogue cutoff at $30\,M_{\rm J}$ retains the full transition across the desert floor for demographic studies, even though objects above $13\,M_{\rm J}$ exceed the IAU deuterium-burning limit.
+- **Why `DPACP-292` chose `m2_lower < 30 MJ` (DR4 sync)**: In DPACP-248_Brown_Dwarfs_and_Giant_Planets, the 1,800-companion gold sample shows that the empirical brown dwarf desert density minimum lies near **$20.2\,M_{\rm J}$** and the sharp host-metallicity drop from $+0.21$ dex (core accretion) to $+0.06$ dex (cloud fragmentation) occurs at **$23.1 \pm 1.2\,M_{\rm J}$**. Setting the catalogue cutoff at $30\,M_{\rm J}$ retains the full transition across the desert floor for demographic studies, even though objects above $13\,M_{\rm J}$ exceed the IAU deuterium-burning limit.
 
 ![gdr4 p292 pexo vs m2lower](../../assets/images/gdr4_p292_pexo_vs_m2lower.png)
-*Fig. 1 of [[DPACP-292_The_Exoplanet_Candidate_Catalogue\|DPACP-292]], p. 4. `exoplanet_candidate_hrd_proba` ($P_{\rm exo}$) vs. `m2_lower`, marking the $13\,M_{\rm J}$ deuterium-burning line (dashed) inside the broader $30\,M_{\rm J}$ catalogue cut.*
+*Fig. 1 of DPACP-292, p. 4. `exoplanet_candidate_hrd_proba` ($P_{\rm exo}$) vs. `m2_lower`, marking the $13\,M_{\rm J}$ deuterium-burning line (dashed) inside the broader $30\,M_{\rm J}$ catalogue cut.*
 
 ---
 
 ## Vault Connections
-- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]] | [[Gaia_DR4_MOC]]
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
 - **Source lecture note**: 2026-12-07 Exoplanetary Astrophysics, Prof. Piotto
 - **Prof source**: lecture_EP_07_12_2026.pdf, slides 10 to 14
 - [[Gaia DR4 exoplanet candidates, why the release waited and what to expect]]
-- [[How the Gaia DR4 exoplanet candidate catalogue is built and vetted]]
 - [[Brown dwarf desert between the deuterium and hydrogen burning limits]]
-- [[The brown dwarf desert and host metallicity transition at 23 Jupiter masses in Gaia DR4]]
-- [[Validating Gaia DR4 astrometric exoplanets with radial velocities and proper motion anomalies]]
 - [[Joint 3D astrometry and radial velocity orbits, breaking inclination and node degeneracies and solving multi-planet systems]]

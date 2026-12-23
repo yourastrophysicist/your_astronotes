@@ -37,7 +37,6 @@ this is prof. carraro's equation (slide 14). by compiling $\text{RM}$ and $\text
 
 ## Linked References
 
-- [[Cold plasma dielectric tensor and Appleton-Hartree dispersion]]
 - [[Interstellar magnetic field tracers]]
 
 

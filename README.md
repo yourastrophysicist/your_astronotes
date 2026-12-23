@@ -5,7 +5,7 @@ title: "README"
 
 # Your AstroNotes
 
-These are my notes from the first year of the Master's in Astrophysics and Cosmology at the University of Padua, Semesters 1 and 2. I wrote them for myself while studying for the exams, and I keep them public because a set of notes that only I can read is not much use to anyone else.
+These are my notes from the Master's in Astrophysics and Cosmology at the University of Padua. The first year (Semesters 1 and 2) is complete, and the second year (Semester 1) is being added as the courses run. I wrote them for myself while studying for the exams, and I keep them public because a set of notes that only I can read is not much use to anyone else.
 
 Everything here was put together by one voyager only. There are lecture write-ups, notes on instruments and detectors, a lot of small notes on single ideas that link to each other, and a full set of cosmology derivations worked out step by step, one equation per file.
 
@@ -26,7 +26,7 @@ So instead of one long document per course, every idea gets its own note and lin
 
 ## The courses
 
-There are ten first-year courses and the Year 2 courses now in progress, each with its own map in `04_Atlas/`. A map is the best place to start, because it follows the order the course was taught.
+There are ten first-year courses and four Year 2 courses, each with its own map in `04_Atlas/`. A map is the best place to start, because it follows the order the course was taught.
 
 ### Semester 1
 
@@ -62,13 +62,27 @@ There are ten first-year courses and the Year 2 courses now in progress, each wi
 10. **[[Astronomical_Spectroscopy_MOC\|Astronomical Spectroscopy]]**, Prof. Stefano Ciroi
     Atomic structure and selection rules, line broadening, how a spectrograph works, dispersion and resolution, and measuring velocities from Doppler shifts.
 
+### Year 2, Semester 1 (in progress)
+
+11. **[[Astro-Statistics_and_Cosmology_MOC\|Astro-Statistics and Cosmology]]**, Prof. Michele Liguori
+    Statistical inference for cosmology, with the notes written as the lectures happen.
+
+12. **[[Exoplanetary_Astrophysics_MOC\|Exoplanetary Astrophysics]]**, Prof. Giampaolo Piotto, with guest lectures by Prof. Tiziano Zingales
+    Detection methods and the physics of planets and their systems.
+
+13. **[[Astrophysics_Laboratory_2_MOC\|Astrophysics Laboratory 2]]**, Prof. Luca Malavolta and Prof. Giampaolo Piotto
+    An end-to-end exoplanet transit analysis, from ground-based differential photometry to TESS data.
+
+14. **[[Computational_Astrophysics_MOC\|Computational Astrophysics]]**, Prof. Tiziano Zingales
+    Scientific Python and numerical methods applied to astrophysical problems.
+
 ---
 
 ## What is in the folders
 
 * `04_Atlas/` has the course maps and the [[04_Atlas\|main hub]] that links them.
 * `02_Literature/` has the lecture write-ups and my notes on the papers each course used.
-* `03_Zettel/` has 1,130 short notes, one idea each, linked both ways.
+* `03_Zettel/` has about 1,450 short notes, one idea each, linked both ways.
 * `03_Zettel/Derivations/` has the 25 derivations of Fundamentals of Astrophysics and Cosmology, from the Robertson-Walker metric to the Press-Schechter mass function, with an [[Fundamentals Derivations\|index]] that puts them in the order you would build them on a board.
 * `assets/images/` has the figures, about 3,400 of them, from slides, papers and my own sketches.
 

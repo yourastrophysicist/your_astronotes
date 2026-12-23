@@ -44,6 +44,5 @@ combining both produces the diagnostic P-Cygni profile: blue absorption trough +
 
 ## Linked References
 
-- [[Parker solar wind and transonic critical point]]
 
 

@@ -63,5 +63,4 @@ A cost of $\ln 44 = 3.8$ buys a decrease of 68 in $\chi^2$.
 - [[Mean period from a joint fit of a decaying orbit, and why it cannot predict later transits]]
 - [[Tidal orbital decay, the constant phase lag model and the modified stellar quality factor Q prime]]
 - [[Orbital decay against apsidal precession and the Roemer effect, what occultations and radial velocities tell apart]]
-- [[BIC model selection in Gaia DR4 NSS processing, the Delta BIC of 10 and the simplest-model rule]]
 - [[Transit timing variations and resonant multi-planet dynamics]]

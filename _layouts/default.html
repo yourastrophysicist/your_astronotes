@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script>try{var t=localStorage.getItem("yas-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script>try{var t=localStorage.getItem("yas-theme");document.documentElement.dataset.theme=(t==="dark"||t==="light")?t:"dark"}catch(e){}</script>
   <script>if(location.hostname==="yourastrophysicist.github.io"){location.replace("https://www.yourastro.space/notes"+location.pathname.replace(/^\/your_astronotes/,"")+location.search+location.hash);}</script>
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <title>{{ page.title }} | {{ site.title }}</title>
@@ -685,6 +685,7 @@ main {
   <link rel="stylesheet" href="{{ '/assets/css/velocity.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="stylesheet" href="{{ '/assets/css/layout.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="stylesheet" href="{{ '/assets/css/site-theme.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/nous-theme.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" type="image/png" href="/img/favicon.png?v=2">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=2">
   <meta name="theme-color" content="#f2f2f2">

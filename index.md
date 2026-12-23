@@ -59,8 +59,6 @@ title: "Master's Curriculum in Astrophysics & Cosmology"
         <li><a href="./04_Atlas/Exoplanetary_Astrophysics_MOC.html"><strong>Exoplanetary Astrophysics</strong></a><br><small>Prof. Giampaolo Piotto</small></li>
         <li><a href="./04_Atlas/Astrophysics_Laboratory_2_MOC.html"><strong>Astrophysics Laboratory 2</strong></a><br><small>Prof. Luca Malavolta &amp; Prof. Giampaolo Piotto</small></li>
         <li><a href="./04_Atlas/Computational_Astrophysics_MOC.html"><strong>Computational Astrophysics</strong></a><br><small>Prof. Tiziano Zingales</small></li>
-        <li><a href="./04_Atlas/Fluid_and_Plasma_Dynamics_MOC.html"><strong>Fluid and Plasma Dynamics</strong></a><br><small>Prof. Maurizio Giacomin</small></li>
-        <li><a href="./04_Atlas/Gaia_DR4_MOC.html"><strong>Gaia DR4 study set</strong></a><br><small>Chapter and paper notes</small></li>
       </ul>
     </div>
   </div>

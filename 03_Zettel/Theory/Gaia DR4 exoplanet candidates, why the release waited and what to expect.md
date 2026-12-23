@@ -4,7 +4,6 @@ type: zettel
 created: 2026-11-10
 moc:
   - "[[Exoplanetary_Astrophysics_MOC]]"
-  - "[[Gaia_DR4_MOC]]"
 tags:
   - zettel
   - theory
@@ -70,7 +69,7 @@ tags:
 - **Actual DR4 catalogue (`gaia_exoplanet_candidates`)**: Built from 66 months of data, Gaia DR4 delivers **8 230** astrometric exoplanet candidates (`Gaia-ASOI-*`, $M_c < 30\,M_{\rm J}$, including 7 535 single-companion TBO and 474 multiple-companion MAO/multi-channel solutions), **60** spectroscopic entries (`Gaia-RVOI-*`, 40 new), and **1 007** transit entries (`Gaia-TROI-*`, 362 new vetted candidates) (DPACP-292, p. 46).
 - **Mass and confidence breakdown**: Of the 8 230 astrometric candidates, **3 654** have $M_c < 13\,M_{\rm J}$, **2 829** have high planetary/dark probability ($P_{\rm exo}$ or $P_{\rm dark} > 0.5$), and **922** have $P_{\rm exo} = 1.0$ (median $M_c = 6.1\,M_{\rm J}$, median $a_0 = 106\,\mu{\rm as}$, median $P = 1511$ d) (DPACP-292, pp. 6-7, 46).
 - **Multiple systems**: The DR4 exoplanet pipeline (`OrbitalAlternativeMultiple`) does fit two-Keplerian models (1 088 triples total, 22 containing one companion $< 30\,M_{\rm J}$ plus one stellar/BD companion), but no two-planet Keplerian fit yet; 390 MAO candidates pair a single planet candidate with an acceleration or jerk term (DPACP-292, pp. 10-11; DPACP-223, p. 8).
-- **New confirmed planets**: Eight new Gaia planets (`Gaia-7 b` through `Gaia-14 b`) are confirmed via internal `AstroSpectroSB1` or archival RVs, plus **PDS 70 e** ($9.2^{+1.4}_{-1.1}\,M_{\rm J}$, $P = 865 \pm 26$ d) in [[DPACP-248_Brown_Dwarfs_and_Giant_Planets\|DPACP-248]] (DPACP-292, p. 46, Table 4; DPACP-248, p. 27).
+- **New confirmed planets**: Eight new Gaia planets (`Gaia-7 b` through `Gaia-14 b`) are confirmed via internal `AstroSpectroSB1` or archival RVs, plus **PDS 70 e** ($9.2^{+1.4}_{-1.1}\,M_{\rm J}$, $P = 865 \pm 26$ d) in DPACP-248 (DPACP-292, p. 46, Table 4; DPACP-248, p. 27).
 
 ---
 
@@ -83,7 +82,7 @@ tags:
 ---
 
 ## Vault Connections
-- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]] | [[Gaia_DR4_MOC]]
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
 - **Source lecture note**: 2026-11-10 Exoplanetary Astrophysics, Prof. Piotto and 2026-12-07 Exoplanetary Astrophysics, Prof. Piotto
 - **Prof source**: lecture_EP_10_11_2026.pdf, slides 16 to 18 and lecture_EP_07_12_2026.pdf, slides 3 to 17
 - [[Astrometric exoplanet detection and Gaia astrometry]]
@@ -92,12 +91,4 @@ tags:
 - [[Gaia astrometric planets on edge-on orbits as PLATO targets for inner transiting planets]]
 - [[PLATO mission strategy, input catalogue and ground-based follow-up]]
 - [[Proper motion anomaly, a reflex acceleration that picks direct imaging targets]]
-- [[DPACP-297_Content_and_Properties]]
-- [[DPACP-292_The_Exoplanet_Candidate_Catalogue]]
-- [[DPACP-223_Astrometric_orbit_determination_for_exoplanet_discovery]]
-- [[DPACP-248_Brown_Dwarfs_and_Giant_Planets]]
-- [[DPACP-256_Transiting_Planets]]
-- [[DPACP-226_High-Accuracy_Dynamics]]
-- [[How the Gaia DR4 exoplanet candidate catalogue is built and vetted]]
-- [[Gaia DR4 astrometric exoplanet detection limits in period and mass]]
 - **Verify**. Pre-release numbers settled against `lecture_EP_10_11_2026.pdf` (Perryman et al. 2014: $21{,}000 \pm 6{,}000$; Lammers & Winn 2026: $\approx 8{,}700$); actual DR4 release counts are in `## Gaia DR4 update` above, and slide 10–17 numbers were synced on 2026-12-13 against `lecture_EP_07_12_2026.pdf` (`8,153` new ASOI, `1,095` new TROI, `51` new RVOI; `LP 368-128` at $6.36$ pc; `HD 82943` F9 V two-planet 2:1 system).

@@ -42,10 +42,8 @@ when $v_s$ drops to $\sim 200\text{ km s}^{-1}$ ($T_s \sim 10^6\text{ K}$), atom
 
 ## Linked References
 
-- [[Helmholtz vortex theorems and baroclinic torque]]
 - [[Multi-phase structure of the interstellar medium]]
 - [[Rankine-Hugoniot shock jump conditions]]
-- [[Rayleigh-Taylor and Kelvin-Helmholtz hydrodynamic instabilities]]
 - [[Superbubbles galactic chimneys and fountains]]
 
 

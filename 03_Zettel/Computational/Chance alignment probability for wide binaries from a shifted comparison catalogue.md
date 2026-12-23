@@ -27,6 +27,3 @@ In DPACP-211 the separation cut $\theta\,[\mathrm{arcsec}] \le 100\,\varpi\,[\ma
 - DPACP-211, Sect. 6.1-6.3, pp. 14-16
 
 ## See Also
-- [[DPACP-211_Bottom_of_the_Main_Sequence]]
-- [[Resolved pairs in Gaia DR4, common-parallax fits and the nss_resolved_pair table]]
-- [[Gaia DR4 bottom of the main sequence catalogue gbms, M dwarfs and ultracool dwarfs for planet searches]]

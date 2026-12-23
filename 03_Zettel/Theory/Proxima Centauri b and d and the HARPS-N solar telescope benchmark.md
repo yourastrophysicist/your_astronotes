@@ -77,13 +77,11 @@ tags:
 
 ## Vault Connections
 
-- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]] | [[Gaia_DR4_MOC]]
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
 - **Source lecture note**: 2026-10-06 Exoplanetary Astrophysics, 2026-11-23 Exoplanetary Astrophysics (section 8), and 2026-12-07 Exoplanetary Astrophysics (section 6)
 - **Prof source**: lecture_06_10_2026.pdf, slides 7 to 11 and lecture_EP_07_12_2026.pdf, slides 22 to 25
 - [[Nearest planetary systems within 3 parsecs, Proxima Centauri, Barnard's Star and Lalande 21185]]
 - [[Precision radial velocity spectrographs HARPS-N ESPRESSO and the 10 cm per second goal]]
 - [[Stellar activity signals and radial velocity jitter mitigation]]
 - [[Habitable zone definition and its limits]]
-- [[DPACP-226_High-Accuracy_Dynamics]]
-- [[High-accuracy nearby-star astrometry and light-travel-time false positives in Gaia DR4]]
 - **Checked against the slides (2026-10-12)**. Slide 7 of the 2026-10-06 deck (Faria et al. 2022, ESPRESSO) prints $K = 127 \pm 7\ \text{cm/s}$ for Proxima b (labelled $K_c$ on the slide) and $K_d = 39 \pm 7\ \text{cm/s}$. Slides 9 and 10 give 9 cm/s for an Earth analogue (HARPS-N solar telescope, Klein et al. 2024).

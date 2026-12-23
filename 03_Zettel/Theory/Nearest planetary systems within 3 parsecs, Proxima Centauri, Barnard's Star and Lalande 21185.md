@@ -4,7 +4,6 @@ type: zettel
 created: 2026-12-13
 moc:
   - "[[Exoplanetary_Astrophysics_MOC]]"
-  - "[[Gaia_DR4_MOC]]"
 tags:
   - zettel
   - theory
@@ -49,12 +48,11 @@ tags:
 ---
 
 ## Vault Connections
-- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]] | [[Gaia_DR4_MOC]]
+- **Parent MOC**: [[Exoplanetary_Astrophysics_MOC]]
 - **Source lecture note**: 2026-12-07 Exoplanetary Astrophysics, Prof. Piotto
 - **Prof source**: lecture_EP_07_12_2026.pdf, slides 15 and 18 to 31
 - [[Proxima Centauri b and d and the HARPS-N solar telescope benchmark]]
 - [[Barnard star astrometric false alarm and telescope systematics]]
 - [[Breakthrough Starshot, a laser-pushed light sail to Proxima Centauri]]
 - [[Solar System scale model and distances to the nearest stars]]
-- [[High-accuracy nearby-star astrometry and light-travel-time false positives in Gaia DR4]]
 - [[Joint 3D astrometry and radial velocity orbits, breaking inclination and node degeneracies and solving multi-planet systems]]

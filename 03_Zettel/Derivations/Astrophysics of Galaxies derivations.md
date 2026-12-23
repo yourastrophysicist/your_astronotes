@@ -32,7 +32,7 @@ $$n_{\rm gal} = \int_0^\infty \Phi(L) dL = \phi^* \int_0^\infty \left(\frac{L}{L
   Because observed galaxy surveys consistently find $\alpha \approx -1.1$ to $-1.3$ (e.g. Blanton et al. 2003 find $\alpha = -1.20 \pm 0.03$ in the SDSS $r$-band), we have $\alpha + 1 < 0$.
   The Gamma function $\Gamma(z)$ has simple poles at non-positive integers ($z = 0, -1, -2, \dots$) and diverges as $x \to 0$ for $\alpha \le -1$:
   $$\int_0^\epsilon x^\alpha dx \approx \left[ \frac{x^{\alpha+1}}{\alpha+1} \right]_0^\epsilon \to \infty$$
-  **Physical Conclusion**: The total number of galaxies is mathematically infinite in an untruncated Schechter model. In real astrophysics, star formation is suppressed below a minimum halo mass $M_{\rm min} \sim 10^8\,\Msun$ by reionization and supernova feedback.
+  **Physical Conclusion**: The total number of galaxies is mathematically infinite in an untruncated Schechter model. In real astrophysics, star formation is suppressed below a minimum halo mass $M_{\rm min} \sim 10^8\,M_\odot$ by reionization and supernova feedback.
 
 ### Step 3 - Total Luminosity Density Integral
 Now compute the total luminosity emitted per unit comoving volume, $j$:

@@ -67,4 +67,4 @@ where $m_p$ is the proton mass and $\sigma_T$ the Thomson cross-section.
 ## Vault Cross-References
 - Core Theory: [[Accretion onto compact objects]], Eddington Luminosity
 - Related: Magnetorotational Instability MRI Derivation
-- Map of Content: [[Lab_High-Energy_MOC]], [[Fluid_and_Plasma_Dynamics_MOC]]
+- Map of Content: [[Lab_High-Energy_MOC]], Fluid_and_Plasma_Dynamics_MOC

@@ -46,5 +46,4 @@ Turner et al. (2021) quote a mass-loss timescale of about 300 Myr against 3 Myr 
 - **Paper**: [[Turner_2021_Decaying_Orbit_WASP-12b_TESS]]
 - **Paper**: [[Leonardi_2024_TASTE_V_WASP-12b_Orbital_Decay]]
 - [[Tidal orbital decay, the constant phase lag model and the modified stellar quality factor Q prime]]
-- [[Eclipsing binary model in Gaia DR4 NSS, Roche geometry, fill factors and g_rank]]
 - [[Exoplanet atmospheric scale height and transmission spectroscopy]]

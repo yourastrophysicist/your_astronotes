@@ -21,8 +21,6 @@ interstellar magnetic fields ($B \sim \text{few } \mu\text{G}$) are mapped acros
 
 ## Linked References
 
-- [[Cold plasma dielectric tensor and Appleton-Hartree dispersion]]
-- [[Cowling anti-dynamo theorem and turbulent alpha-Omega dynamo]]
 - [[Faraday rotation and pulsar dispersion measure]]
 
 

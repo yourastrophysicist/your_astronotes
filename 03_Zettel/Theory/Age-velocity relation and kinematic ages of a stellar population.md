@@ -26,6 +26,5 @@ DR4 result: for GBMS M dwarfs the kinematic age is about constant over 3000-3600
 - DPACP-211, Sect. 7.1-7.2, pp. 17-18
 
 ## See Also
-- [[DPACP-211_Bottom_of_the_Main_Sequence]]
 - [[Proper motion and stellar kinematics]]
 - [[Stellar kinematics measurements]]

@@ -42,7 +42,6 @@ Welcome to the central cartography of the astrophysics second brain. This direct
 | **Astro-Statistics and Cosmology** | Prof. M. Liguori | **[[Astro-Statistics_and_Cosmology_MOC]]** | 02_Literature/Lectures/Astrostatistics/ |
 | **Astrophysics Laboratory 2** | Prof. L. Malavolta & Prof. G. Piotto | **[[Astrophysics_Laboratory_2_MOC]]** | 02_Literature/Lectures/Astrophysics_Laboratory_2/ |
 | **Computational Astrophysics** | Prof. T. Zingales | **[[Computational_Astrophysics_MOC]]** | 02_Literature/Lectures/Computational_Astrophysics/ |
-| **Fluid and Plasma Dynamics** | Prof. M. Giacomin | **[[Fluid_and_Plasma_Dynamics_MOC]]** | 02_Literature/Lectures/Fluid_and_Plasma_Dynamics/ |
 
 ---
 
@@ -50,7 +49,6 @@ Welcome to the central cartography of the astrophysics second brain. This direct
 
 | Topic | Source | Map of Content | Notes Directory |
 |---|---|---|---|
-| **Gaia Data Release 4** | ESA/DPAC documentation 1.0 + 48 DR4 papers | **[[Gaia_DR4_MOC]]** | 02_Literature/Lectures/Gaia_DR4/, 02_Literature/Papers/18_Gaia_DR4/ |
 
 ---
 

@@ -50,7 +50,7 @@ this enters the **heating rate** of an HII region.
 ## relation to the ionisation parameter
 
 at distance $r$ from a source of ionising photons:
-$$\Gamma \approx Q \bar\sigma c/(4\pi r^2 c) = $ Q\bar\sigma/(4\pi r^2)$$
+$$\Gamma \approx Q \bar\sigma c/(4\pi r^2 c) = Q\bar\sigma/(4\pi r^2)$$
 
 dimensional combination with $n_H$ density:
 $$U \equiv \frac{Q}{4\pi r^2 n_H c}$$
